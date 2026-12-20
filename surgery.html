@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>General Surgery · MBBS Study Companion</title>
+<style>
+*{box-sizing:border-box}body{--paper:#f6f5ef;--card:#fff;--ink:#172f32;--low:#526669;--line:#dde3df;--brand:#11675c;--wash:#e4f1eb;--amber:#864618;--warm:#fff1dd;background:var(--paper);color:var(--ink);margin:0;font:16px/1.54 system-ui,sans-serif}
+body.dark{color-scheme:dark;--paper:#101919;--card:#1b292a;--ink:#eff6f0;--low:#b3c6c3;--line:#344646;--brand:#94e1c4;--wash:#203e36;--amber:#ffce90;--warm:#47331d}
+.wrap{width:min(100% - 32px,900px);margin:auto}header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:10px}header{padding:19px 0;font-weight:750;letter-spacing:-.4px}header span{display:flex;align-items:center;gap:8px}svg{flex:none}button,select{cursor:pointer;background:var(--card);color:inherit;font:inherit;border:1px solid var(--line);border-radius:13px;padding:11px 15px;min-height:46px;max-width:100%}button{font-weight:640;font-size:15px}button:hover,button:focus-visible,select:focus-visible{border-color:var(--brand)}button:disabled{cursor:default}#theme{padding:6px 11px;font-size:13px;min-height:38px}
+.hero{background:#093f40;color:#f6fbf4;border-radius:23px;padding:clamp(19px,4vw,36px);display:flex;align-items:center;justify-content:space-between;gap:10px;background-image:radial-gradient(ellipse at 95% 20%,#1b625e,transparent 65%)}small{font-size:11px;font-weight:750;letter-spacing:1.5px;text-transform:uppercase;color:var(--brand)}.hero small{color:#b3ebce}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.13;letter-spacing:-.6px;margin:12px 0}h1{font-size:clamp(29px,5vw,44px)}h2{font-size:clamp(25px,4vw,33px)}.hero p{color:#d6e4dc;margin:0;font-size:14px}.ring{width:clamp(78px,19vw,109px);aspect-ratio:1;flex:none;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#dafa99 var(--pct),#ffffff30 0)}.ring div{width:88%;height:88%;background:#104948;border-radius:50%;display:grid;place-content:center;text-align:center;font-size:12px}.ring b{font-size:21px}
+nav{margin:17px 0;gap:4px;background:var(--line);padding:4px;border-radius:15px}nav button{flex:1;background:none;border:0;padding:8px 2px;font-size:14px;color:var(--low)}nav [aria-pressed=true]{background:var(--card);color:var(--brand);box-shadow:0 2px 4px #0001}
+section{background:var(--card);border:1px solid var(--line);padding:clamp(16px,4vw,30px);border-radius:19px;margin-bottom:14px}p{margin:12px 0}a{color:var(--brand)}.low,footer{color:var(--low);font-size:14px}footer{padding:10px 0 32px}select{width:100%;margin-bottom:12px}summary{cursor:pointer;font-weight:650;padding:10px 0}details{border-top:1px solid var(--line);margin-top:14px}.option{width:100%;display:flex;gap:12px;align-items:center;text-align:left;margin:9px 0;font-weight:500}.option b{border-radius:8px;background:var(--paper);padding:3px 9px}.good,.info{background:var(--wash);color:var(--brand)}.miss{background:var(--warm);color:var(--amber)}.note{padding:15px;border-radius:13px;margin:14px 0}.primary{background:var(--ink);color:var(--card);width:100%;margin-top:12px}.row{flex-wrap:wrap}.row button{flex:auto}.metric{padding:14px 0;border-bottom:1px solid var(--line)}.metric strong{display:block;margin-bottom:4px}.metric button{margin-top:8px}li{margin:8px 0}ol{padding-left:22px}#warning{color:var(--amber)}@media(max-width:420px){header{font-size:14px}.hero{padding:17px 14px}.hero small{letter-spacing:1px;font-size:10px}.wrap{width:calc(100% - 24px)}}
+</style></head>
+<body><div class="wrap"><header><span><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#12665c"/><path d="M5 16h6l3-8 4 16 3-8h6" fill="none" stroke="#daffac" stroke-width="2.3" stroke-linejoin="round"/></svg>MBBS Study Companion</span><button id="theme">Dark</button></header>
+<div class="hero"><div><small>Final year · Unit 01</small><h1>General Surgery</h1><p id="summary"></p></div><div class="ring" id="ring"><div><b id="total"></b>answered</div></div></div>
+<nav aria-label="Study modes"><button>Cases</button><button>Viva</button><button>Essays</button><button>Progress</button></nav>
+<div id="warning" role="status"></div><select id="topic" aria-label="Surgery topic"></select>
+<main id="panel"></main>
+<footer>Student-built prototype · v2 preview<br>For exam practice only. Check answers against your course texts. Progress stays in this browser. <a href="./">Original flashcards</a></footer></div>
+<script>
+const units=[
+{title:'Inguinal hernia',source:'StatPearls · Inguinal ligament',url:'https://www.ncbi.nlm.nih.gov/books/NBK542321/',
+cases:[
+['During a groin repair, the surgeon sees a sac entering the deep inguinal ring lateral to the inferior epigastric vessels.','Which type of hernia follows this route?',['Direct inguinal','Indirect inguinal','Femoral'],1,'An indirect sac enters through the deep ring, lateral to the vessels. A direct sac pushes through the posterior wall medial to them.'],
+['A groin bulge comes through the posterior wall of the inguinal canal within Hesselbach’s triangle.','Where is the neck relative to the inferior epigastric vessels?',['Medial','Lateral','Inside the vessel sheath'],0,'This is the direct route. The inferior epigastric vessels form the lateral boundary of the triangle.']],
+viva:[['Name the boundaries of Hesselbach’s triangle.','Medial — lateral border of rectus abdominis. Lateral — inferior epigastric vessels. Inferior — inguinal ligament.'],['What landmark separates direct from indirect inguinal hernias?','The inferior epigastric vessels. Direct is medial, indirect is lateral at the neck.'],['Which type enters the deep ring?','An indirect inguinal hernia follows the deep ring into the canal.']],
+essay:'Compare direct and indirect inguinal hernias.',outline:['Define each route and identify the key vascular landmark.','Draw the deep ring, inferior epigastric vessels and Hesselbach’s triangle.','Compare the neck position and the path of each sac.','Describe examination of a groin swelling and relevant differential diagnoses.','Finish with complications and principles of repair from your prescribed text.']},
+{title:'Acute appendicitis',source:'StatPearls · Appendicitis',url:'https://www.ncbi.nlm.nih.gov/books/NBK493193/',
+cases:[
+['A student develops vague central abdominal pain and loss of appetite. Hours later, the pain is sharply localised to the right iliac fossa.','What best explains the later localisation?',['Increased gastric acidity','Isolated visceral stretching','Irritation of the adjacent parietal peritoneum'],2,'Somatic afferents from the parietal peritoneum localise pain more precisely than visceral afferents.'],
+['A patient with suspected appendicitis recalls that the initial pain was difficult to pinpoint around the umbilicus.','Which pathway best explains this early pain?',['Visceral afferents from the midgut','Somatic fibres from the abdominal wall','Phrenic nerve afferents'],0,'The appendix is a midgut structure. Early visceral pain is often referred to the periumbilical region. The classic sequence is not universal.']],
+viva:[['Describe the classic pain migration.','Vague central or periumbilical pain becomes localised to the right lower quadrant.'],['Why is early pain poorly localised?','Visceral afferent input is less precisely localised than somatic input from the parietal peritoneum.'],['Does absent migration exclude appendicitis?','No. Presentations vary, including with appendix position. Assess the full clinical picture.']],
+essay:'Explain the clinical presentation and evaluation of acute appendicitis.',outline:['Introduce the anatomy and variable position of the appendix.','Connect inflammation to the visceral and somatic phases of pain.','Organise symptoms and examination findings in chronological order.','Discuss alternative causes of right iliac fossa pain.','Describe the role and limitations of laboratory tests and imaging.']},
+{title:'Intestinal obstruction',source:'MSD Manual · Intestinal obstruction',url:'https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/intestinal-obstruction',
+cases:[
+['A patient with a previous laparotomy presents with crampy abdominal pain, vomiting and distension. Imaging shows a mechanical small bowel obstruction.','Which cause is especially suggested by the surgical history?',['Acute gastritis','Postoperative adhesions','Uncomplicated haemorrhoids'],1,'Scar bands following surgery can kink or tether bowel loops, producing mechanical obstruction. The history suggests a cause without proving it.'],
+['A patient with bowel obstruction initially has intermittent cramps. The pain becomes severe and continuous, with focal tenderness.','Which complication is most concerning?',['Simple reflux','Uncomplicated constipation','Strangulation with impaired blood supply'],2,'A change to severe steady pain raises concern for ischaemia. This pattern warrants urgent clinical assessment.']],
+viva:[['List four classic features of intestinal obstruction.','Colicky pain, vomiting, abdominal distension and obstipation. The pattern varies with the level and completeness of obstruction.'],['Can stool still pass in partial obstruction?','Yes. Some contents may pass a partial blockage. Diarrhoea can occur.'],['What makes an obstruction strangulated?','Compromised blood supply to the affected segment of bowel.']],
+essay:'Discuss the causes and presentation of mechanical intestinal obstruction.',outline:['Define mechanical obstruction and distinguish it from ileus.','Classify by level, completeness and vascular compromise.','Group causes and include adhesions, hernias and tumours.','Relate symptoms to the level of obstruction.','Discuss signs of vascular compromise and the role of imaging.']}
+];
+const $=id=>document.getElementById(id), key='mbbs-surgery-v2', day=86400000;
+let state={answers:{},due:{},dark:!!window.matchMedia?.('(prefers-color-scheme: dark)').matches},mode=0,u=0,i=0,shown=false;
+function warn(){$('warning').textContent='Storage unavailable. Progress may be lost when this page closes.'}
+try{const raw=localStorage.getItem(key);if(raw){const d=JSON.parse(raw);if(d?.answers&&d?.due)state=d}}catch{warn()}
+function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{warn()}}
+const nav=[...document.querySelectorAll('nav button')],panel=$('panel');
+units.forEach((x,n)=>$('topic').add(new Option(x.title,n)));
+function theme(){document.body.classList.toggle('dark',state.dark);$('theme').textContent=state.dark?'Light':'Dark'}
+$('theme').onclick=()=>{state.dark=!state.dark;theme();save()};
+function go(m,n=u,j=0){mode=m;u=n;i=j;shown=false;render()}
+nav.forEach((b,n)=>b.onclick=()=>go(n));$('topic').onchange=e=>go(mode,+e.target.value);
+const id=(n,j)=>n+'-'+j;
+function pending(n){return units[n].viva.map((_,j)=>j).filter(j=>!(state.due[id(n,j)]>Date.now()))}
+function stats(n){let done=0,right=0;units[n].cases.forEach((c,j)=>{let a=state.answers[id(n,j)];if(a!==undefined){done++;if(a===c[3])right++}});return {done,right}}
+function render(){
+const unit=units[u],all=units.map((_,n)=>stats(n)),done=all.reduce((s,x)=>s+x.done,0),right=all.reduce((s,x)=>s+x.right,0),count=units.reduce((s,x)=>s+x.cases.length,0);
+$('total').textContent=done+'/'+count;$('ring').style.setProperty('--pct',100*done/count+'%');
+$('summary').textContent=right+' correct · '+units.reduce((s,_,n)=>s+pending(n).length,0)+' viva cards due';
+nav.forEach((b,n)=>b.setAttribute('aria-pressed',n===mode));$('topic').hidden=mode===3;$('topic').value=u;
+const ref='<p class="low">Further reading · <a target="_blank" rel="noopener" href="'+unit.url+'">'+unit.source+'</a></p>';
+if(mode===0){
+ const [story,q,options,correct,why]=unit.cases[i],selected=state.answers[id(u,i)],answered=selected!==undefined;
+ panel.innerHTML='<section><small>Clinical case '+(i+1)+' of '+unit.cases.length+'</small><p>'+story+'</p><h2>'+q+'</h2>'+options.map((o,j)=>'<button data-choice="'+j+'" class="option '+(answered?(j===correct?'good':j===selected?'miss':''):'')+'" '+(answered?'disabled':'')+'><b>'+String.fromCharCode(65+j)+'</b>'+o+(j===selected?' · Your choice':'')+'</button>').join('')+
+ (answered?'<div role="status" class="note '+(selected===correct?'good':'miss')+'"><strong>'+(selected===correct?'Correct':'Answer · '+options[correct])+'</strong><br>'+why+'</div>':'')+
+ '<div class="row">'+(answered?'<button id="retry">Retry</button>':'')+'<button id="next">'+(i+1<unit.cases.length?'Next case':'Next topic')+' →</button></div>'+ref+'</section>';
+ panel.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{state.answers[id(u,i)]=+b.dataset.choice;save();render()});
+ if(answered)$('retry').onclick=()=>{delete state.answers[id(u,i)];save();render()};
+ $('next').onclick=()=>i+1<unit.cases.length?go(0,u,i+1):u+1<units.length?go(0,u+1):go(3);
+}else if(mode===1){
+ const queue=pending(u);if(!queue.length){const first=Math.min(...unit.viva.map((_,j)=>state.due[id(u,j)]));panel.innerHTML='<section><small>Viva</small><h2>All caught up</h2>Next review from '+new Date(first).toLocaleString()+'<button id="more" class="primary">View progress</button></section>';$('more').onclick=()=>go(3);return}
+ i=i%queue.length;const j=queue[i],[q,a]=unit.viva[j];
+ panel.innerHTML='<section><small>Viva · '+queue.length+' due</small><h2>'+q+'</h2>'+(shown?'<div class="note info">'+a+'</div><p class="low">When should this card return?</p><div class="row"><button id="soon">Tomorrow</button><button id="later">In 7 days</button></div>':'<p class="low">Answer aloud before checking.</p><button id="reveal" class="primary">Reveal answer</button>')+(queue.length>1?'<button class="primary" id="skip">Skip →</button>':'')+ref+'</section>';
+ if(!shown)$('reveal').onclick=()=>{shown=true;render()};else [1,7].forEach(d=>$(d===1?'soon':'later').onclick=()=>{state.due[id(u,j)]=Date.now()+d*day;save();go(1)});
+ if(queue.length>1)$('skip').onclick=()=>go(1,u,i+1);
+}else if(mode===2){
+ panel.innerHTML='<section><small>University exam practice</small><h2>'+unit.essay+'</h2><p>Write your headings on paper first. Then compare them with this suggested structure.</p><details><summary>Show essay outline</summary><ol>'+unit.outline.map(x=>'<li>'+x+'</li>').join('')+'</ol><p class="low">Study outline only. Use your department’s marking guidance.</p></details>'+ref+'</section>';
+}else{
+ panel.innerHTML='<section><small>Progress</small><h2>'+right+' correct out of '+done+' attempted</h2><p class="low">Each case counts once. Retry clears its previous answer.</p>'+units.map((x,n)=>'<div class="metric"><strong>'+x.title+'</strong>'+all[n].right+' correct · '+all[n].done+'/'+x.cases.length+' attempted<div class="row"><button data-unit="'+n+'">Cases</button><button data-viva="'+n+'">Viva · '+pending(n).length+' due</button></div></div>').join('')+'</section>';
+ panel.querySelectorAll('[data-unit]').forEach(b=>b.onclick=()=>{const n=+b.dataset.unit;go(0,n,Math.max(0,units[n].cases.findIndex((c,j)=>state.answers[id(n,j)]!==c[3])))});
+ panel.querySelectorAll('[data-viva]').forEach(b=>b.onclick=()=>go(1,+b.dataset.viva));
+}}
+theme();render();
+</script></body></html>
