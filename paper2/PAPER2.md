@@ -285,7 +285,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 - [x] Abdominal wall, peritoneum and mesentery · 22 · published, faculty review pending
 - [x] Gallbladder and pancreas · 22–23 · published, faculty review pending
 - [x] Liver · 23–24 · published, faculty review pending
-- [ ] Spleen · 24
+- [x] Spleen · 24 · published, faculty review pending
 - [ ] Miscellaneous · 24
 - [ ] Operative surgery · 25
 
@@ -340,7 +340,7 @@ All 12 prompts checked in the combined section, including both lettered pairs. T
 - [x] [S10 Hepatorenal syndrome](liver.html#S10) · SRB 620
 
 ### Chapter 13 · Spleen · HAQs p. 24
-Checked questions 1–5 and the bracketed Kehr’s sign as a separate linked note. Verify the live index and all 183 links to 181 answers. Next new HAQ is Miscellaneous 1, enhanced recovery after surgery (p. 24). Next retrospective review is Breast L1.
+Checked questions 1–5 and the bracketed Kehr’s sign as a separate linked note. Verified 6064f92f on Pages, index and 13 chapters matched, 183 links to 181 answers passed at 360 and 1280 px in both modes. Next new HAQ is Miscellaneous 1, enhanced recovery after surgery (p. 24). Next retrospective review is Breast L1.
 
 - [x] [S1 Rupture of the spleen](spleen.html#S1) · SRB 661–664
 - [x] [S1K Kehr’s sign](spleen.html#S1K) · SRB 662
@@ -348,3 +348,22 @@ Checked questions 1–5 and the bracketed Kehr’s sign as a separate linked not
 - [x] [S3 Splenic abscess](spleen.html#S3) · SRB 671
 - [x] [S4 Hypersplenism](spleen.html#S4) · SRB 665, 671
 - [x] [S5 Overwhelming post-splenectomy infection (OPSI)](spleen.html#S5) · SRB 661, 670
+
+03 Breast · L1 edited for recall, including investigations under management and connected axillary levels. Check the published L1 before continuing at S2 acute bacterial mastitis. No fixed percentage cuts.
+
+### Chapter 14 · Miscellaneous · HAQs p. 24 · draft checkpoint
+Q1 ERAS (expanded in the HAQ as “Early recovery after surgery”). SRB 6e p. 562 covers individual measures including analgesia, mobility, respiratory physiotherapy and thromboprophylaxis in the context of peritonitis. No standalone ERAS section verified. Use [ASCRS and SAGES 2023](https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982010/all/Enhanced_Recovery_After_Colon_and_Rectal_Surgery_from_ASCRS_and_SAGES__2023_) for the elective colorectal example.
+
+- **Enhanced recovery after surgery** is a coordinated perioperative pathway to reduce surgical stress and restore function safely.
+- **Before surgery** explain recovery goals and discharge criteria. Assess nutrition, anaemia, frailty and comorbidity to guide optimisation.
+- Encourage smoking cessation and prehabilitation in selected high-risk patients.
+- Avoid prolonged fasting. Follow anaesthesia instructions on clear fluids, carbohydrate drinks and aspiration risk.
+- **During surgery** use appropriately timed antibiotic prophylaxis and risk-based thromboprophylaxis.
+- Prefer minimally invasive surgery when appropriate. Maintain normothermia and avoid both fluid overload and hypovolaemia.
+- Combine opioid-sparing analgesia with nausea prophylaxis. Avoid routine nasogastric decompression after uncomplicated elective colorectal resection.
+- **After surgery** offer oral feeding within 24 hours when safe. Mobilise early with assistance.
+- Remove unnecessary tubes and catheters promptly, accounting for pelvic surgery and retention risk.
+- **Discharge pathway** stable observations → tolerating oral intake → pain controlled orally → safe mobility and support → written warning signs and follow-up.
+- Fever, increasing pain, tachycardia or persistent ileus requires reassessment for a complication such as leakage before discharge.
+
+Resume at Q2A SOFA and Q2B APACHE II. Incorporate Q1 above into the combined chapter before indexing. No Miscellaneous answers live yet.
