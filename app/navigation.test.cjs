@@ -25,7 +25,7 @@ async function boot(storage={},disk=new Map(),offline=false,hash=''){
   const ids=Object.fromEntries([...file('index.html').matchAll(/id="(.*?)"/g)].map(m=>[m[1],new Node(m[1])]));
   const events={},calls=[];
   const store={match:async k=>disk.get(k)?.clone(),put:async(k,v)=>disk.set(k,v),delete:async k=>disk.delete(k)};
-  const ctx=vm.createContext({notesCatalog:catalog,location:{hash},history:{},performance,console,crypto:globalThis.crypto,
+  const ctx=vm.createContext({notesCatalog:catalog,location:{hash},history:{},performance,console,MessageChannel,crypto:globalThis.crypto,
     localStorage:{getItem:key=>storage[key]??null,setItem:(k,v)=>storage[k]=v},
     matchMedia:()=>({matches:false}),scrollY:0,scrollTo:(x,y)=>{ctx.scrollY=y},clearTimeout,setTimeout,
     requestAnimationFrame:()=>{},requestIdleCallback:fn=>{ctx.idle=fn},
@@ -159,9 +159,28 @@ test('seven text sizes persist independently from font and keep the reader ancho
   await b.ids.resetSize.onclick();
   assert.equal(b.ids.fontScale.textContent,'100%');
 });
+function mockRegistration(a){
+  const registration={active:{postMessage({checkPaper},[port]){
+    port.postMessage(checkPaper.length>0&&checkPaper.every(path=>a.disk.has(path)));
+    port.close();
+  }}};
+  a.ctx.navigator.serviceWorker={ready:Promise.resolve(registration)};
+  return registration;
+}
+test('a waiting update requires reopening the app before confirming offline access',async()=>{
+  const a=await boot();
+  const registration=mockRegistration(a);
+  registration.waiting={};
+  assert.equal(await a.run('downloadPaper(1,{display(){}})'),'update');
+  const requests=a.calls.length;
+  registration.waiting=null;
+  assert.equal(await a.run('downloadPaper(1,{display(){}})'),'ready');
+  assert.equal(a.calls.length,requests);
+});
 test('both full papers survive a simulated offline cold restart, with deduplication and integrity checks',async()=>{
   const a=await boot();
-  a.run("shellAvailable=async()=>true;var job={display(){}}");
+  mockRegistration(a);
+  a.run("var job={display(){}}");
   await a.goto('surgery/1/ch1/LAQ');
   for(const p of [1,2]){
     assert.equal(await a.run('downloadPaper('+p+',job)'),'ready');
@@ -182,14 +201,14 @@ test('both full papers survive a simulated offline cold restart, with deduplicat
 });
 test('pausing, connection loss, missing shell and quota errors never produce false offline readiness',async()=>{
   const a=await boot();
-  a.run("shellAvailable=async()=>false;var job={display(){this.cancelled=true}}");
+  a.run("var job={display(){this.cancelled=true}}");
   assert.equal(await a.run('downloadPaper(2,job)'),'paused');
   assert.equal(a.calls.length,0);
   a.ctx.navigator.onLine=false;
   assert.equal(await a.run('downloadPaper(2,{display(){}})'),'partial');
   a.ctx.navigator.onLine=true;
   assert.equal(await a.run('downloadPaper(2,{display(){}})'),'shell');
-  a.run('shellAvailable=async()=>true');
+  mockRegistration(a);
   assert.equal(await a.run('downloadPaper(2,{display(){}})'),'ready');
   const cache=await a.ctx.caches.open();
   cache.put=async()=>{throw Error('quota')};

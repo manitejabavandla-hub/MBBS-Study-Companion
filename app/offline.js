@@ -2,22 +2,28 @@
 const transfers=new Map();
 const paperFiles=paper=>catalog.chapters.filter(c=>c.paper===paper).flatMap(c=>c.groups.map(g=>({c,g})));
 
-async function shellAvailable(files){
+async function shellState(files){
   const service=navigator.serviceWorker;
-  if(!service)return false;
-  let timer,channel;
-  const timeout=new Promise(resolve=>{timer=setTimeout(()=>resolve(false),7000)});
+  if(!service)return 'shell';
+  let timer,channel,finished=false;
+  const timeout=new Promise(resolve=>{timer=setTimeout(()=>resolve('shell'),7000)});
   const verify=async()=>{
     const registration=await service.ready;
-    if(!registration.active)return false;
+    if(finished||!registration.active)return 'shell';
+    // A previous release may not understand checkPaper. Never force an
+    // update while another tab could have an unsaved annotation.
+    if(registration.waiting)return 'update';
     channel=new MessageChannel();
-    const reply=new Promise(resolve=>{channel.port1.onmessage=e=>resolve(e.data===true)});
+    const reply=new Promise(resolve=>{
+      channel.port1.onmessage=e=>resolve(e.data===true?'ready':'shell');
+    });
     registration.active.postMessage({checkPaper:files.map(({g})=>g.asset)},[channel.port2]);
-    return reply;
+    const result=await reply;
+    return registration.waiting?'update':result;
   };
   try{return await Promise.race([timeout,verify()])}
-  catch{return false}
-  finally{clearTimeout(timer);channel?.port1.close()}
+  catch{return 'shell'}
+  finally{finished=true;clearTimeout(timer);channel?.port1.close()}
 }
 async function verifiedPage(cache,g){
   const response=await cache.match(g.asset);
@@ -57,7 +63,7 @@ async function downloadPaper(paper,job){
   await Promise.all([worker(),worker(),worker()]);
   if(job.cancelled)return 'paused';
   if(job.failed||(await inspectPaper(cache,files)).length)return 'partial';
-  return await shellAvailable(files)?'ready':'shell';
+  return await shellState(files);
 }
 function paperControl(paper){
   const container=el('div','','download');
@@ -74,7 +80,8 @@ function paperControl(paper){
       partial:['Download incomplete. Check connection and storage.','Retry'],
       continue:['Some sections are saved. Download the rest.','Continue'],
       paused:['Paused. Saved sections are kept.','Resume'],
-      shell:['Notes saved. Reopen online to finish offline setup.','Check again'],
+      update:['Update downloaded. Close all MBBS Companion tabs and the app, then reopen to check your paper.','Check again'],
+      shell:['Notes saved. Close all MBBS Companion tabs and the app, then reopen online to finish setup.','Check again'],
       unavailable:['Offline storage unavailable. Check browser settings.','Retry']
     };
     [label.textContent,button.textContent]=messages[key];
@@ -111,7 +118,7 @@ function paperControl(paper){
       const cache=await caches.open(pageCache);
       const missing=await inspectPaper(cache,files);
       const key=missing.length?(missing.length===files.length?'new':'continue'):
-        await shellAvailable(files)?'ready':'shell';
+        await shellState(files);
       if(generation===token)state(key);
     }catch{if(generation===token)state('unavailable')}
   }
