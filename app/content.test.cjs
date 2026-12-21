@@ -45,7 +45,7 @@ test('Shock alternatives include every block, preserving original first and OR l
 test('new directory entries are discovered and unknown markup fails closed',async()=>{
   const input=await inputs;
   const page=input.pages[1];
-  const copy={...page,file:'paper2/new.html',html:page.html.replace(/class="chapter" id="[^"]+"/,'class="chapter" id="new"')};
+  const copy={...page,file:'paper2/new.html',html:page.html.replace(/class="chapter" id="[^"]+"/,'class="chapter" id="new"').replaceAll('data-question-id="','data-question-id="new-')};
   const r=compile({...input,pages:[...input.pages,copy]});
   assert.equal(r.catalog.chapters.at(-1).id,'new');
   for(const extra of ['<script>bad()</script>','<div onclick="bad()">','<a href="javascript:bad()">','<details>']){

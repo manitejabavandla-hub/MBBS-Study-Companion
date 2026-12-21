@@ -48,7 +48,7 @@ async function sources(local,ref){
 // Exact author HTML is allowed only for the vocabulary used by the notes.
 // Fail the build for new active markup rather than silently dropping material.
 const tags=new Set('article small h2 h3 h4 p aside ul ol li mark b strong i em br wbr span div sup sub a figure figcaption svg g path circle ellipse rect title text line polygon polyline tspan table caption thead tbody tfoot tr th td'.split(' '));
-const attrs=new Set('id class role aria-label aria-labelledby href style width height colspan rowspan scope viewBox fill fill-opacity stroke stroke-width stroke-dasharray stroke-linecap stroke-linejoin font-size font-family text-anchor transform x y d r rx ry cx cy x1 y1 x2 y2 points'.split(' '));
+const attrs=new Set('data-question-id data-category data-answer-marks data-haq-label id class role aria-label aria-labelledby href style width height colspan rowspan scope viewBox fill fill-opacity stroke stroke-width stroke-dasharray stroke-linecap stroke-linejoin font-size font-family text-anchor transform x y d r rx ry cx cy x1 y1 x2 y2 points'.split(' '));
 function validate(html){
   for(const tag of html.matchAll(/<([^>]*)>/g)){
     if(/^!-- [a-zA-Z0-9: ._-]* --$/.test(tag[1]))continue;
@@ -83,14 +83,15 @@ function parsePage({file,paper,html}){
       if(m[1]){group=decode(m[1]);continue}
       const label=decode(m[3]),title=decode(m[4]),answer=m[5];
       const rawType=label.match(/^(LAQ|SAQ|VSAQ|VAQ)\b/)?.[1]||group.match(/^(LAQ|SAQ|VSAQ)/)?.[1];
-      const type=rawType==='VAQ'?'VSAQ':rawType;
+      const type=answer.match(/ data-category="([^"]+)"/)?.[1]||(rawType==='VAQ'?'VSAQ':rawType);
       check(types.includes(type)&&title&&answer.trimEnd().endsWith('</article>'),'Question structure '+id+' '+label);
       validate(answer);
       const anchor=m[2].match(/\bid="([\w-]+)"/)?.[1]||'q-'+digest(type+'|'+title);
       const explicit=label.match(/\b(15\s*\/\s*6|6\s*\/\s*3|6–7|15|3)\s*m(?:arks)?\b/i)?.[1];
-      const points=explicit||group.match(/· (15 \/ 6|15|6–7|3) marks/)?.[1]||marks[type];
+      const points=answer.match(/ data-answer-marks="([^"]+)"/)?.[1]||explicit||group.match(/· (15 \/ 6|15|6–7|3) marks/)?.[1]||marks[type];
       const stars=[...label.matchAll(/★+/g)].map(x=>x[0].length);
-      chapter.questions.push({id:anchor,order:chapter.questions.length+1,label,title,type,marks:points,stars,answer,
+      const uid=answer.match(/ data-question-id="([\w-]+)"/)?.[1]||'p'+paper+'-'+id+'-'+anchor;
+      chapter.questions.push({id:anchor,uid,order:chapter.questions.length+1,label,title,type,marks:points,stars,answer,
         legacy:digest([file,chapter.title,type,title].join('|'))});
       articles+=(answer.match(/<article>/g)||[]).length;
       total++;
@@ -103,6 +104,8 @@ function parsePage({file,paper,html}){
 }
 function compile({pages,ref}){
   const chapters=pages.flatMap(parsePage);
+  const ids=chapters.flatMap(c=>c.questions.map(q=>q.uid));
+  check(new Set(ids).size===ids.length,'Duplicate content IDs');
   const route=c=>'surgery/'+c.paper+'/'+c.id;
   check(new Set(chapters.map(route)).size===chapters.length,'Duplicate chapters');
   const assets=new Map();
@@ -122,7 +125,7 @@ function compile({pages,ref}){
       const data=JSON.stringify({key,questions:rows,references});
       const asset='pages/'+c.paper+'-'+c.id+'-'+type+'-'+digest(data)+'.json';
       const weights=[...new Set(rows.map(q=>q.marks.replace(/\s/g,'')))];
-      groups.push({type,asset,count:rows.length,marks:weights.join(' · '),anchors:rows.map(q=>q.id),legacy:rows.map(q=>q.legacy)});
+      groups.push({type,asset,count:rows.length,marks:weights.join(' · '),anchors:rows.map(q=>q.id),ids:rows.map(q=>q.uid),legacy:rows.map(q=>q.legacy)});
       assets.set(asset,data);
     }
     catalog.chapters.push({...meta,groups});
