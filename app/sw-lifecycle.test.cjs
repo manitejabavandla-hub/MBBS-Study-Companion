@@ -47,3 +47,18 @@ test('offline fallback is limited to exact public shell GET requests', async () 
   }
   assert.equal(dispatch(scope,'POST'), undefined);
 });
+test('clicking a review notification focuses a study window or opens the review deck',async()=>{
+  const handlers={}, calls=[],scope='https://example.org/app/';
+  const windows=[];
+  vm.runInNewContext(code,{URL,self:{registration:{scope},addEventListener:(k,v)=>handlers[k]=v,
+    clients:{matchAll:async()=>windows,openWindow:async url=>calls.push(url)}}});
+  const click=async()=>{
+    let p;
+    handlers.notificationclick({notification:{tag:'mbbs-review',close(){}},waitUntil:x=>p=x});
+    await p;
+  };
+  await click();
+  windows.push({url:scope+'#home',focus:async()=>calls.push('focus'),postMessage:m=>calls.push(m)});
+  await click();
+  assert.deepEqual(calls,[scope+'#review','focus','review']);
+});

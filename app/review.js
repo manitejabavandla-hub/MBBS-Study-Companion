@@ -265,6 +265,12 @@ document.addEventListener('visibilitychange',refreshReminders);
 setInterval(refreshReminders,30000);
 if(!$('review').hidden)openReview();
 refreshReminders();
+function allDecks(){
+  $('deck').value='';
+  $('topic').value='';
+  $('topic').disabled=false;
+}
+$('reminder').onclick=allDecks;
 navigator.serviceWorker?.addEventListener('message',event=>{
-  if(event.data==='review')location.hash='#review';
+  if(event.data==='review'){allDecks();location.hash='#review';if(!active)showDeck()}
 });

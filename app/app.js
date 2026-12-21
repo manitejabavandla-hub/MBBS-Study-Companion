@@ -109,8 +109,8 @@ function render(){
   $('home').hidden=idx>=0;
   $('reader').hidden=idx<0;
   if(idx<0){paint();return}
-  $('back').href=question?'#haqs':'#home';
-  $('back').textContent=question?'‹ HAQs':'‹ Chapters';
+  $('back').href=question?(globalThis.answerOrigin||'#haqs'):'#home';
+  $('back').textContent=question?({'#review':'‹ Cards','#tools':'‹ Tools'}[$('back').hash]||'‹ HAQs'):'‹ Chapters';
   const title=titles.get(path);
   $('title').textContent=title;
   $('original').href=source(path);

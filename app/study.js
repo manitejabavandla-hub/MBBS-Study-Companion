@@ -26,6 +26,9 @@ function action(label,fn,cls=''){
 function linkTo(label,href){
   const a=element('a',label);
   a.href=href;
+  if(href.startsWith('#answer/'))a.onclick=()=>{
+    globalThis.answerOrigin=location.hash.startsWith('#review')?'#review':location.hash==='#tools'?'#tools':'#haqs';
+  };
   return a;
 }
 function listSubjects(){
@@ -93,7 +96,7 @@ function openTab(){
   const key=location.hash.slice(1).split('/')[0];
   const tab=tabs.includes(key)?key:'home';
   const reading=!$('reader').hidden;
-  if(lastTab)scrollPositions.set(lastTab,window.scrollY);
+  if(lastTab&&!reading)scrollPositions.set(lastTab,window.scrollY);
   lastTab=reading?null:tab;
   if(reading)return;
   for(const name of tabs)$(name==='home'?'chapters':name).hidden=name!==tab;
@@ -103,9 +106,15 @@ function openTab(){
   });
   if(tab==='subjects')listSubjects();
   if(tab==='haqs')showQuestions();
-  if(tab==='review'&&globalThis.openReview)openReview();
+  if(tab==='review'&&globalThis.openReview){
+    openReview();
+    scrollPositions.set(tab,0);
+  }
   window.scrollTo(0,scrollPositions.get(tab)||0);
 }
 if('scrollRestoration' in history)history.scrollRestoration='manual';
+addEventListener('scroll',()=>{
+  if(lastTab&&!$('home').hidden)scrollPositions.set(lastTab,window.scrollY);
+},{passive:true});
 addEventListener('hashchange',openTab);
 openTab();

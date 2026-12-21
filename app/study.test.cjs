@@ -173,3 +173,16 @@ test('optional on-device viva uses only published excerpts and releases the mode
   await a.run('checkAI()');
   assert.equal(a.run('aiReady'),false);
 });
+test('review alert clears an unrelated subject filter and answer links return to their tool',()=>{
+  const a=setup();
+  a.goto('#review/1');
+  a.goto('#home');
+  a.ids.reminder.onclick();
+  a.goto('#review');
+  assert.equal(a.ids.deck.value,'');
+  a.goto('#tools');
+  a.ids.ask.value='thyroid storm';a.ids.askForm.onsubmit({preventDefault(){}});
+  const link=a.ids.matches.children[0].children.at(-1).children[0];
+  link.onclick();a.goto(link.href);
+  assert.equal(a.ids.back.href,'#tools');
+});

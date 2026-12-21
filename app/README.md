@@ -1,4 +1,26 @@
-# MBBS Study Companion · PWA preview 0.3.2
+# MBBS Study Companion · PWA 0.4
+
+## Current development checkpoint · 21 December 2026
+
+Work only on web-app under app/. The stable-v1 recovery branch points to 5d4a734. Leave main, the source notes and the isolated sandbox alone. No spending, credentials, real payments or medical content authoring. PYQ integration is deferred. HAQs are the important university questions marked in the existing notes.
+
+The Workers preview at https://mbbs-study-companion.manitejabavandla.workers.dev/app/ previously worked for the owner on 0.3.2. Publishing to web-app is expected to trigger its configured build. Verify deployment independently before describing a new release as live.
+
+### Run and verify
+
+Use Node 24 in the repository root. Run `node app/build-preview.cjs` before serving `app/.preview-dist` as the root, e.g. `python -m http.server 8080 --bind 127.0.0.1 --directory app/.preview-dist`. Visit /app/. The raw checkout lacks the generated question index. Build output is ignored. The 37-file public preview excludes tests, credentials and the sandbox. The build rejects a different Workers or Pages branch. Shell cache v6 includes public JS and the generated questions, never user data or full chapters. Bump the cache for future asset changes.
+
+Run `node --test app/*.test.cjs app/test.cjs app/sandbox/test.mjs`. All 25 groups passed on Node 24.24.0, including the real source index, offline allowlist, navigation, simulated DOM, scheduling, calendar, merge, simulated channels and AI API, plus disposable sandbox tests. JS syntax and static build passed. Run `node app/browser.cjs` after building with Playwright, Chromium and WebKit installed. The current workspace lacks both Playwright engines and its system Chromium launcher lacks the executable. No phone, browser layout, real WebRTC, on-device AI, calendar import, notification delivery or real PWA installation results are implied by Node tests.
+
+### What changed
+
+- fdee6c9 builds a deduplicated index from theory.html and eight Paper II pages. The app verifies exact disclosure positions, leaves source files untouched and ranks multipart entries by their longest star run. 203 entries, 116 starred. Preserve separate prompts and validate count tests if the owner updates notes.
+- 8e34d73 adds mobile navigation, 21 subject areas including allied subjects, personal cards for all, and HAQ review. Only General Surgery has supplied notes. Old routes, bookmarks, completed chapters and theme remain. New cards are unscheduled until rated. Again means ten minutes, Hard/Good/Easy start at 1/2/4 days. Later reviews use multipliers up to 365 days. Default reminders appear in-app at 08:00 IST or when overdue. Device alerts require permission and a running page. Calendar export supports daily recurrence or a snapshot of due dates. Closed-app background push is pending.
+- 1ff61e2 adds optional same-network WebRTC pairing with private manual signalling, plus plain JSON export and merge. Keep both devices open. Latest item timestamp wins including deletions. Device clocks must agree. The merge limit is 512K characters. No external signalling service, cloud storage, login or background account sync. Reminder preferences and recent chapter stay device-local.
+- 73c1493 adds offline weighted search across 797 groups of note bullets and recall exercises. Optional AI viva questions require an already available browser LanguageModel. No model downloads, external AI requests, patient data or API keys. Generated prompts require verification. No unrestricted medical chatbot.
+- This checkpoint includes reader return navigation, reminder filter fixes and notification-click tests. Next verify small screens, full reader disclosure links, offline restart and real two-device pairing on the deployed build. Check phone calendar behavior. Hosted account sync and reliable closed-app push need a private backend separate from the public notes and sandbox. Keep payments isolated and test-only.
+
+## Historical notes · 0.3.2 and earlier
 
 Serve the repository root on localhost or HTTPS and visit /app/. Keep the original chapter files at their existing relative paths. This preview is isolated on web-app. No deployment or merge performed.
 
