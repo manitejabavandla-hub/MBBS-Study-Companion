@@ -46,7 +46,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — continue uppergi.html at SAQ 12 surgical anatomy of stomach, HAQs p. 17. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — verify the full uppergi.html deployment with all 30 links before Chapter 05. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -81,15 +81,15 @@ The gastrointestinal tract heading begins here. Keep questions 15–23 on p. 18 
 - [x] 4 GERD (pathogenesis, features, management and complications), 5 hiatus hernia, 6 Barrett oesophagus
 - [x] 7A Plummer–Vinson syndrome, 7B achalasia, 7C barium swallow
 - [x] 8A strictures, 8B atresia, 9 Boerhaave syndrome, 10 congenital diaphragmatic hernia, 11 tracheo-oesophageal fistula
-- [ ] 12 stomach anatomy with blood supply and lymphatic drainage, 13A causes of massive haematemesis, 13B acute duodenal ulcer bleeding (causes, presentation, diagnosis and management), 14 highly selective vagotomy and advantages
-- [ ] 15 Mallory–Weiss syndrome, 16A gastric outlet obstruction (causes, features, electrolytes and management), 16B teapot stomach
-- [ ] 17 GIST, 18 gastric trichobezoar, 19 idiopathic hypertrophic pyloric stenosis
-- [ ] 20 bariatric surgery (types, indications, contraindications and complications), 21 dumping syndrome
-- [ ] 22A linitis plastica, 22B Troisier sign, 22C Krukenberg tumour, 23 gastric antral vascular ectasia
+- [x] 12 stomach anatomy with blood supply and lymphatic drainage, 13A causes of massive haematemesis, 13B acute duodenal ulcer bleeding (causes, presentation, diagnosis and management), 14 highly selective vagotomy and advantages
+- [x] 15 Mallory–Weiss syndrome, 16A gastric outlet obstruction (causes, features, electrolytes and management), 16B teapot stomach
+- [x] 17 GIST, 18 gastric trichobezoar, 19 idiopathic hypertrophic pyloric stenosis
+- [x] 20 bariatric surgery (types, indications, contraindications and complications), 21 dumping syndrome
+- [x] 22A linitis plastica, 22B Troisier sign, 22C Krukenberg tumour, 23 gastric antral vascular ectasia
 
 #### Chapter 04 progress
 
-[Oesophagus and stomach](uppergi.html) · 3 LAQs and SAQs 4–11 tested in both modes. SAQs 12–23 and final verification pending · Student revision notes pending faculty review.
+[Oesophagus and stomach](uppergi.html) · Checked all 3 LAQs and 27 combined short answers. Nine original diagrams. Mobile and desktop tests passed locally in both modes. Final live verification pending · Student revision notes pending faculty review.
 
 - [LAQ 1 · Dysphagia and lower-third oesophageal cancer](uppergi.html#L1)
 - [LAQ 2 · Perforated duodenal ulcer](uppergi.html#L2)
@@ -105,6 +105,22 @@ The gastrointestinal tract heading begins here. Keep questions 15–23 on p. 18 
 - [SAQ 9 · Boerhaave syndrome](uppergi.html#S9)
 - [SAQ 10 · Congenital diaphragmatic hernia](uppergi.html#S10)
 - [SAQ 11 · Tracheo-oesophageal fistula](uppergi.html#S11)
+- [SAQ 12 · Surgical anatomy of the stomach](uppergi.html#S12)
+- [SAQ 13A · Causes of massive haematemesis](uppergi.html#S13A)
+- [SAQ 13B · Acute bleeding from a duodenal ulcer](uppergi.html#S13B)
+- [SAQ 14 · Highly selective vagotomy](uppergi.html#S14)
+- [SAQ 15 · Mallory–Weiss syndrome](uppergi.html#S15)
+- [SAQ 16A · Gastric outlet obstruction](uppergi.html#S16A)
+- [SAQ 16B · Teapot stomach](uppergi.html#S16B)
+- [SAQ 17 · Gastrointestinal stromal tumour (GIST)](uppergi.html#S17)
+- [SAQ 18 · Gastric trichobezoar](uppergi.html#S18)
+- [SAQ 19 · Infantile hypertrophic pyloric stenosis](uppergi.html#S19)
+- [SAQ 20 · Bariatric and metabolic surgery](uppergi.html#S20)
+- [SAQ 21 · Dumping syndrome](uppergi.html#S21)
+- [SAQ 22A · Linitis plastica](uppergi.html#S22A)
+- [SAQ 22B · Troisier sign](uppergi.html#S22B)
+- [SAQ 22C · Krukenberg tumour](uppergi.html#S22C)
+- [SAQ 23 · Gastric antral vascular ectasia (GAVE)](uppergi.html#S23)
 
 ## Part A · Systemic surgery · 50 marks
 
