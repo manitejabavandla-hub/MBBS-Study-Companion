@@ -4,11 +4,25 @@
 
 Work only on web-app under app/. Main belongs to the two notes authors. Read it without committing to it. Do not rewrite answers, change the sandbox or import the other branch into web-app. No charges, payments, credentials or accounts. The published 0.6 rollback point is d42d98cd. Earlier dashboard documentation and source remain in that commit. Never clear student storage on upgrade.
 
-### Release history
+### Personal reading tools
+
+The last continuous-reader release was ec38a106. Its older interface description below is historical. Preserve original answer HTML and existing local data on upgrades.
+
+- 3c20f094 changes Aa to a dialog for standard or handwritten text and seven sizes from 85% to 160%. Browser keys are mbbs-readingFont and mbbs-textSize. The active question and relative offset are restored when changing size.
+- 5f9100e5 adds a whole-paper download to each chapter list. Each paper uses the same content-addressed files as ordinary reading. Verify the SHA-256 prefix in each URL and the active worker’s cached shell before reporting availability. Three parallel downloads share existing reader requests. Pause leaves completed pages intact. After new editions, reconnect and use Continue for missing or replaced pages. External reference sites are excluded. Storage can be evicted.
+- 2883aa95 adds a pen only on reading pages. Tap the pen and a bullet, or select text inside a single answer and choose Mark text. Add an underline, yellow highlight, margin note or handwriting. Tap an annotation to edit. My notes in pen mode lists the current category. Drawings are normalized strokes on a pad attached to the passage. The pen API supports a finger, mouse or stylus. It does not paint over diagrams. These records are private to this browser’s storage, keyed by mbbs-ink-v1- and the published question UID. They are accessible to anyone with the same browser profile. No cloud sync or user accounts. Clearing site data can lose annotations. A unique unchanged excerpt can reattach after surrounding changes. Unresolved excerpts remain listed for the same question. Never apply stored annotation content as HTML or alter source data.
+
+Build scripts hash offline.js and notes.js alongside the original shell. The browser loads them before app.js. Node tests cover all categories and simulated offline storage, worker messages, damaged or missing files, partial writes, annotation storage, handwriting coordinates and text reflow. The local Playwright binaries are unavailable. Run browser.cjs on supported test hardware and verify standalone iOS and Android offline launch and Apple Pencil input before claiming physical-device coverage.
+
+- 55648d91 distinguishes an update waiting for older tabs from a missing offline shell. Close all MBBS Companion tabs and any standalone instance, then reopen online and check the paper. Avoid forcing activation over unsaved work.
+
+Local verification on main snapshot f31bce0a passed 25/25 tests including the two existing sandbox tests. The 23 reader and build tests also passed with the older web-app fixtures. The simulated offline restart opened all 53 pages with zero network requests. On the live 2883aa95 deployment desktop Chrome opened the Shock LAQs, switched to Standard at 110%, restored Handwriting at 100%, and opened the annotation editor, highlight option and handwriting pad on a passage. No test note was saved in that browser. The Paper I download reached 29 of 29 but offline startup remained unconfirmed with older tabs open. Physical-device testing remains pending.
+
+### Previous release history
 
 - 839a527a introduced the build-time importer and fidelity tests.
 - dfe63bd2 added support for Paper II metadata published during development.
-- e90c61a3 replaced dashboard navigation and the chapter iframe with a Subjects-first reader. The only browser settings written are theme, reading font and a single reading location. Earlier review, progress and study records remain untouched. Compatible old question links and recent question identifiers resolve to the new category. Old chapter-only history has no precise question offset.
+- e90c61a3 replaced dashboard navigation and the chapter iframe with a Subjects-first reader. At that checkpoint the only browser settings written were theme, reading font and a single reading location. Earlier review, progress and study records remain untouched. Compatible old question links and recent question identifiers resolve to the new category. Old chapter-only history has no precise question offset.
 
 ### Publishing and source contract
 
@@ -18,7 +32,7 @@ Paper I uses theory.html as the canonical collection. Paper II follows links in 
 
 The original entry anchor is scoped by paper, chapter and category. Unanchored entries have a title-based fallback. Optional data-question-id, data-category and data-answer-marks take priority. Original labels, stars and article bodies travel intact. The importer uses category labels and group context on older pages. VAQ maps to VSAQ. SAQ-depth combined entries remain a single answer. The app maps source links to native routes, including cross-chapter references. The reader presents common chapter references at the end of each category. Medical content remains unreviewed student material.
 
-### Runtime
+### Original continuous-reader runtime
 
 Subjects → General Surgery → paper → chapter → category. Example route /app/#surgery/1/ch1/LAQ. Append the source question anchor after a slash to jump directly to it. A native index jumps within a continuous category. Resume stores the question ID, offset and relative position in localStorage. The Aa control changes reading font. The theme applies to the shell and notes. Diagrams retain the original author colours on a light inset for contrast.
 
