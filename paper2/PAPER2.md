@@ -287,7 +287,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 - [x] Liver · 23–24 · published, faculty review pending
 - [x] Spleen · 24 · published, faculty review pending
 - [x] Miscellaneous · 24 · published, faculty review pending
-- [ ] Operative surgery · 25
+- [x] Operative surgery · 25 · published, faculty review pending
 
 ## Part B · 50 marks
 
@@ -372,7 +372,7 @@ The chapter filename and fragment remain the canonical link. Each .group contain
 03 Breast · S3 ANDI and S4 fibroadenoma reviewed. Investigations and clinical assessment now under management, separated observation from operative indications. Next S5A.
 
 ### Chapter 15 · Operative surgery · HAQs p. 25
-All 14 combined prompts checked, including the breast abscess subpart of Q2. Q5 and Q6 retain 3-mark annotations at SAQ depth. Five original diagrams. Q13 and Q14 use SRB operative examples supplemented by device-specific sources. Confirm Pages and all 206 links to 204 distinct answers before marking published.
+All 14 combined prompts checked, including the breast abscess subpart of Q2. Q5 and Q6 retain 3-mark annotations at SAQ depth. Five original diagrams. Q13 and Q14 use SRB operative examples supplemented by device-specific sources. Pages a103f03a verified 21 December 2026, all 206 links to 204 distinct answers passed at 360 and 1280 px in both modes.
 
 - [x] [S1 Suture materials](operative.html#S1) · SRB 1153–1154
 - [x] [S2 Incision and drainage of an abscess](operative.html#S2) · SRB 41–42, 515–517
@@ -389,4 +389,32 @@ All 14 combined prompts checked, including the breast abscess subpart of Q2. Q5 
 - [x] [S13 Harmonic scalpel](operative.html#S13) · SRB 485, 656–657
 - [x] [S14 Robotic surgery](operative.html#S14) · SRB 483, 503, 790 (clinical examples)
 
-Next chapter · Part B, Orthopaedics · Fracture and complications, p. 26. Preserve skipped 9, both 11s and both 13B labels. Use Maheshwari. Resume at S1 after checking deployment.
+03 Breast · S5A galactocele and S5B nipple discharge reviewed. S5B keeps explicit assessment and references it in management. Next S6 gynaecomastia.
+
+### Chapter 16 · Orthopaedics · Fractures and complications · HAQs p. 26
+22 combined entries checked. The source skips 9 and repeats 11 and 13B. The second occurrence uses the existing -r suffix. Q13A is printed as “Delayed Non-UNION”, interpreted as delayed union because Q13B asks non-union separately. Nine original figures. Printed pages below refer to Essential Orthopaedics, fifth edition. Verify Pages and the 228 links to 226 answers before closing.
+
+- [x] [S1 Definition and classification of fractures](fractures.html#S1) · Maheshwari 1–3, 57–58
+- [x] [S2A Stress fracture](fractures.html#S2A) · Maheshwari 1, 7, 367
+- [x] [S2B Open fracture · classification and complications](fractures.html#S2B) · Maheshwari 2, 21–23, 42–43
+- [x] [S3 Pathological fracture](fractures.html#S3) · Maheshwari 1, 3–5, 38
+- [x] [S4 Fracture healing and influencing factors](fractures.html#S4) · Maheshwari 10–12
+- [x] [S5 Management of an open fracture](fractures.html#S5) · Maheshwari 13–14, 21–24
+- [x] [S6A Plaster of Paris](fractures.html#S6A) · Maheshwari 17–18, 26
+- [x] [S6B Kirschner wire](fractures.html#S6B) · Maheshwari 27, 103, 372
+- [x] [S7A Fixed and sliding traction](fractures.html#S7A) · Maheshwari 26–28
+- [x] [S7B Skin and skeletal traction](fractures.html#S7B) · Maheshwari 26–28, 372
+- [x] [S7C Balanced traction](fractures.html#S7C) · Maheshwari 26–28, 139, 141
+- [x] [S8A Thomas splint](fractures.html#S8A) · Maheshwari 25–27, 139, 141
+- [x] [S8B Böhler–Braun splint](fractures.html#S8B) · Maheshwari 25–28
+- [x] [S10 Ilizarov ring fixator](fractures.html#S10) · Maheshwari 33–35, 158, 372
+- [x] [S11 Greenstick fracture](fractures.html#S11) · Maheshwari 2, 57–59, 109
+- [x] [S11-r Crush syndrome](fractures.html#S11-r) · Maheshwari 44–45
+- [x] [S12 Acute compartment syndrome](fractures.html#S12) · Maheshwari 46–48
+- [x] [S13A Delayed union](fractures.html#S13A) · Maheshwari 48–50
+- [x] [S13B Non-union](fractures.html#S13B) · Maheshwari 48–50
+- [x] [S13B-r Malunion](fractures.html#S13B-r) · Maheshwari 49–50
+- [x] [S14 Post-traumatic myositis ossificans](fractures.html#S14) · Maheshwari 52–53
+- [x] [S15 Salter–Harris classification](fractures.html#S15) · Maheshwari 57–60
+
+Next new HAQ · Peripheral nerve injuries S1 Seddon classification, p. 27.
