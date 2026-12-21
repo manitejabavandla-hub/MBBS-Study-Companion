@@ -307,7 +307,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 - [x] Miscellaneous affections and regional diseases · 32 · published, faculty review pending
 - [x] Miscellaneous · 32 · published, faculty review pending
 - [x] Anaesthesia · 33 · published, faculty review pending
-- [ ] Radiation oncology and chemotherapy · 33
+- [x] Radiation oncology and chemotherapy · 33 · published, faculty review pending
 - [ ] Radiology and imageology · 33
 
 ## Scope to reconcile
@@ -627,7 +627,7 @@ Seven entries including both parts of Q4 and the double-star brachial plexus foc
 
 ### Chapter 30 · Radiation oncology and chemotherapy · HAQs p. 33
 
-Five combined entries checked, including the starred questions and both aspects of Q5. Verify Pages and Upper GI S5 with 353 links to 349 distinct answers.
+Five combined entries checked, including the starred questions and both aspects of Q5. Verified Pages bcc00623 and Upper GI S5 with 353 links to 349 distinct answers at both widths in both modes.
 
 - [x] [S1 Oxygen effect](oncology.html#S1) · SRB 1126–1128
 - [x] [S2 Brachytherapy](oncology.html#S2) · SRB 1127–1128
@@ -635,4 +635,17 @@ Five combined entries checked, including the starred questions and both aspects 
 - [x] [S4 Complications of radiotherapy](oncology.html#S4) · SRB 1126–1128
 - [x] [S5 Cyclophosphamide and complications](oncology.html#S5) · SRB 1129–1130
 
-Next · Radiology and imageology p. 33 S1 USG and EUS. Upper GI audit S6 Barrett oesophagus.
+04 Upper GI · S6 Barrett oesophagus, S7A Plummer–Vinson, S7B achalasia and S7C barium swallow reviewed. Investigations grouped within management where applicable. S7C retains the original 3m label and combined-list depth.
+
+### Chapter 31 · Radiology and imageology · HAQs p. 33
+
+Six entries. Both starred USG prompts are under Q1 including the 3-mark EUS focus, both CT regions under Q2, both duct studies under Q3. Verify Pages and Upper GI S6–S7C with 359 links to 355 distinct answers.
+
+- [x] [S1 Ultrasonography and endoscopic USG](radiology.html#S1) · SRB 781, 1138–1140
+- [x] [S2 CT of the abdomen and brain](radiology.html#S2) · SRB 1140–1142
+- [x] [S3 MRCP and ERCP](radiology.html#S3) · SRB 626, 648, 675, 1142
+- [x] [S4 Magnetic resonance imaging](radiology.html#S4) · SRB 1142–1143
+- [x] [S5 Positron emission tomography](radiology.html#S5) · SRB 1143
+- [x] [S6 Duplex imaging](radiology.html#S6) · SRB 1140
+
+Next · Verify chapter 31 and index, then 04 Upper GI S8A oesophageal strictures. AETCOM lacks a separate question list. Shared urology reuse awaits coordination with Paper I.
