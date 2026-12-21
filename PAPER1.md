@@ -25,3 +25,40 @@ Student notes pending faculty review. Checked boxes indicate deployment.
 - [ ] Penis, testis and scrotum (shared)
 - [ ] Thoracic surgery
 - [ ] Neurosurgery
+
+
+## Paper I master review
+
+Deployment above and the older rewrite markers are separate from faculty review and this audit. Student revision notes pending faculty review.
+
+### Baseline inventory at c4896c4
+
+The word counts include prompts, headings and chart labels. They flag items to inspect, never automatic cuts. The last column flags entries mentioning management without an investigation heading or keyword. Relevance and actual content require individual review.
+
+|Chapter|Entries|Approximate words per entry|Trees|Diagrams|Flags|
+|---|---:|---|---:|---:|---:|
+|1|9|664, 687, 241, 225, 276, 261, 244, 240, 244|5|0|2|
+|2|5|460, 211, 236, 223, 196|2|0|2|
+|3|8|248, 171, 202, 208, 214, 184, 198, 206|2|1|0|
+|4|10|90, 96, 93, 92, 99, 112, 151, 106, 109, 105|8|0|2|
+|5|3|686, 360, 147|3|1|0|
+|6|20|686, 145, 183, 159, 159, 199, 181, 182, 147, 153, 174, 178, 151, 87, 92, 84, 97, 105, 105, 84|7|1|6|
+|7|5|809, 289, 194, 181, 95|5|1|0|
+|8|11|736, 312, 166, 191, 140, 142, 366, 74, 212, 74, 122|13|2|2|
+|9|5|883, 318, 265, 83, 86|10|1|0|
+|10|5|299, 318, 258, 229, 79|11|1|1|
+|11|5|833, 183, 220, 206, 213|13|1|3|
+|12|7|796, 152, 121, 158, 125, 164, 158|4|2|2|
+|13|5|147, 125, 131, 156, 112|1|0|0|
+
+### Review gates
+
+For each chapter verify HAQ coverage and alternatives, mark-appropriate length, investigation placement and findings, treatment and operative detail, complications, branching trees and useful original figures, printed SRB pages and current sources, both notebook modes, mobile and desktop layout, commit and live links. Only mark complete after every applicable gate passes.
+
+### 01 · Shock and haemorrhage
+
+HAQs p. 2. Both 1A definitions and classifications, 1B hypovolaemic including haemorrhagic shock and septic alternative. SAQs 1, 2, 3A/B, 4, 5A/B, 6A/B including secondary haemorrhage for 3 marks. Nine answer panels. Printed SRB 104–115 checked by section. Emergency care runs alongside investigations. Separate investigation heading in hypovolaemic essay as asked. Operative haemostasis, abdominal source control, complications and follow-up revised. Two drawings and ten trees. Text length estimated, narrow and wide offline layout checks passed. Pending live review.
+
+### Next checkpoint
+
+Check Chapter 01 deployment and desktop/mobile display. Continue at Chapter 02, Q1A principles of blood transfusion, HAQs p. 2. Chapters 02–13 await content review. Chapters 14–23 await publication. Use the master instructions and preserve concurrent work.
