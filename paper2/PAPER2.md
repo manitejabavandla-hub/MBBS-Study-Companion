@@ -4,7 +4,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Chapter 01 · Thyroid surgery
 
-[Review the chapter](thyroid.html) · Draft checked against page 15. Awaiting author approval and faculty review. GitHub upload and publication pending. Shared navigation still points to the existing placeholder.
+[Review the chapter](thyroid.html) · Draft checked against page 15. Awaiting author approval and faculty review. [Live chapter](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/thyroid.html) verified on 21 December 2026. [Pages deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50705386467) succeeded. Shared navigation still points to the existing placeholder.
 
 | HAQ | Checked content | SRB sixth edition, chapter 6 |
 | --- | --- | --- |
@@ -23,14 +23,14 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 - [x] Local Chromium checks of all 13 anchors in both modes at 360 and 1280 pixels. Search checked with “storm”.
 - [ ] Author approval before starting the next chapter
 - [ ] Faculty review
-- [ ] Publish and check live access
+- [x] Publish and check live access · HTTP 200, byte-for-byte match to the tested chapter, all 13 answer links retested in both modes
 - [ ] Coordinate shared navigation with the owner
 
 ## Part A · Systemic surgery · 50 marks
 
 The gastrointestinal tract heading begins on p. 17. Chapter order follows the question pages.
 
-- [ ] Thyroid surgery · 15 · draft ready
+- [x] Thyroid surgery · 15 · published draft awaiting approval
 - [ ] Parathyroid and adrenals · 15
 - [ ] Breast · 16
 - [ ] Oesophagus and stomach · 17–18
