@@ -302,7 +302,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 - [x] Bone tumours · 30 · published, faculty review pending
 - [x] Arthritis and other degenerative disorders · 30 · published, faculty review pending
 - [x] Affections of the soft tissue · 31 · published, faculty review pending
-- [ ] Metabolic bone disease · 31
+- [x] Metabolic bone disease · 31 · published, faculty review pending
 - [ ] Amputations and prosthesis · 31
 - [ ] Miscellaneous affections and regional diseases · 32
 - [ ] Miscellaneous · 32
@@ -543,7 +543,7 @@ Six combined short answers including the original star counts. Two original diag
 
 ### Chapter 25 · Metabolic bone disease · HAQs p. 31
 
-Five entries and four new distinct answers. S4 (four stars) reuses parathyroid.html#S1 (three stars in its own list) with additional skeletal findings. Two original diagrams. Verify Pages with 304 links to 300 answers, including parathyroid S1 and Breast S12–14.
+Five entries and four new distinct answers. S4 (four stars) reuses parathyroid.html#S1 (three stars in its own list) with additional skeletal findings. Two original diagrams. Verified 26e49e05 on Pages including parathyroid S1 and Breast S12–14, 304 links to 300 answers in both modes at 360 and 1280 px.
 
 - [x] [S1 Osteoporosis](metabolic.html#S1) · Maheshwari 308–310
 - [x] [S2 Rickets](metabolic.html#S2) · Maheshwari 310–312
@@ -551,4 +551,19 @@ Five entries and four new distinct answers. S4 (four stars) reuses parathyroid.h
 - [x] [S4 Hyperparathyroidism](metabolic.html#S4) · Maheshwari 312–314
 - [x] [S5 Skeletal fluorosis](metabolic.html#S5) · Maheshwari 314–315
 
-Next · Amputations and prosthesis, p. 31 S1A above-knee amputation. Preserve the wording “Types of Ankle Foot” at S5, explain interpretation against S6 and Maheshwari. Audit 04 uppergi.html#L1.
+04 Oesophagus and stomach · L1 reviewed against 17 Q1A/B. Shortened bedside and symptom lists, separate T tree and wall diagram. Explicit investigations cross-referenced in management. Next L2.
+
+### Chapter 26 · Amputations and prosthesis · HAQs p. 31
+
+Eight entries checked, including both parts of Q1. Q5 “Types of Ankle Foot” is incomplete in the HAQ. Both prosthetic units and AFO designs are covered, with orthoses independently addressed in Q6. Maheshwari 332 discusses both. Two original diagrams. Verify Pages and Upper GI L1 with 312 links to 308 distinct answers.
+
+- [x] [S1A Above-knee amputation](amputations.html#S1A) · Maheshwari 328–333
+- [x] [S1B Below-knee amputation](amputations.html#S1B) · Maheshwari 328–333
+- [x] [S2 Syme’s amputation](amputations.html#S2) · Maheshwari 329, 332
+- [x] [S3 Phantom limb](amputations.html#S3) · Maheshwari 330–331
+- [x] [S4 Jaipur Foot](amputations.html#S4) · Maheshwari 331–332
+- [x] [S5 Types of ankle foot](amputations.html#S5) · Maheshwari 331–333
+- [x] [S6 Orthosis](amputations.html#S6) · Maheshwari 332–333
+- [x] [S7 Cervical collar](amputations.html#S7) · Maheshwari 298, 332–333
+
+Next · Miscellaneous affections and regional diseases, p. 32 S1 achondroplasia. Q9A overlaps lowerlimb.html#S3C (causes only), preserve the wider scope. Audit uppergi.html#L2.
