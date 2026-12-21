@@ -394,3 +394,10 @@ test('historical Paper I links and stored reading positions survive permanent ID
   assert.equal(b.run('annotations(uid).length'),1);
   assert.equal(b.run("legacy("+JSON.stringify(legacy)+").anchor"),'p1-12-vsaq2');
 });
+
+test('a new student with no reading history never resolves empty legacy alias slots',async()=>{
+  const a=await boot();
+  assert.equal(a.run('legacy(null).key'),'subjects');
+  assert.equal(a.run('legacy(undefined).key'),'subjects');
+  assert.equal(a.run('lastReading()'),null);
+});

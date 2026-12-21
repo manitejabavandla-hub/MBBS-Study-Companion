@@ -122,6 +122,7 @@ function resolveKey(path){
   return {paper,c,group,key:readingKey(c,group)};
 }
 function legacy(id){
+  if(typeof id!=='string'||!id)return {key:'subjects'};
   for(const c of catalog.chapters)for(const group of c.groups){
     let index=group.legacy.indexOf(id);
     if(index<0)index=group.previousLegacy?.indexOf(id)??-1;
