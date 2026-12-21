@@ -1,8 +1,18 @@
-# MBBS Study Companion · PWA 0.4
+# MBBS Study Companion · PWA 0.5
 
 ## Current development checkpoint · 21 December 2026
 
 Work only on web-app under app/. The stable-v1 recovery branch points to 5d4a734. Leave main, the source notes and the isolated sandbox alone. No spending, credentials, real payments or medical content authoring. PYQ integration is deferred. HAQs are the important university questions marked in the existing notes.
+
+### Today and mobile navigation · 0.5
+
+Resumed from 24d0307b. The local app subtree and all source note fixtures matched GitHub. Commit 8b18bde1 adds daily activity and dd3391e4 adds the Apple-inspired UI, new install icons and a compact WebP illustration.
+
+The initial view and #today now show a dashboard. #home still opens Surgery chapters, also available through Subjects. The last successfully read chapter or HAQ can be resumed from Today. The pencil edits the optional first name and daily review goal (10 by default, 1–500), both local. Each flashcard rating, including a retry, adds one review. Counts start with this version. Streaks use consecutive IST days with at least one rating. Yesterday’s streak stays active until the next midnight. The chart shows the last seven days. Activity counters are keyed by day and installation, merged by maximum for the same key, and included in progress files and live pairing. Older snapshots still import. The earlier app cannot retain the new counters on a round trip.
+
+Build from the repository root with `node app/build-preview.cjs`. Serve app/.preview-dist and open /app/. This release has 40 public files. Keep the public build allowlist, build test and service worker shell in sync and bump the shell version (currently v8) when shipping asset changes. All 23 source HTML files matched the originals byte for byte. Running `node --test app/*.test.cjs app/test.cjs app/sandbox/test.mjs` passed 31 groups under Node 24.24.0. All JS syntax checks passed. The updated `node app/browser.cjs` suite covers 320, 390, 820 and 1280 px but the local Playwright Chromium and WebKit executables are missing. Check Workers Builds on the latest web-app head. Verify on physical iPhone and Android, including theme, bottom navigation, installation, offline start and device pairing. The 0.4 limitations below still apply.
+
+### Previous checkpoint · 0.4
 
 Cloudflare Workers reported success for 8de85a7f at https://mbbs-study-companion.manitejabavandla.workers.dev/app/. Live desktop Chrome verified four year groups, 203 HAQs, a unique thyroid storm result, the expanded source answer, return to filters, flashcard reveal, 08:00 IST and appendicitis passage search. The browser had no ready AI model. This follow-up adds a manual copy action for ChatGPT with only public source excerpts and the viva instructions. No automatic submission. Check the Workers build on the new branch head before assuming deployment.
 
