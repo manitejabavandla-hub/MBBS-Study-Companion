@@ -143,6 +143,12 @@ Chapter 11 commit 924db2cadb2bbc0f14c76d281bec001093e8c408 verified. Pages 50806
 
 HAQs p. 8 Q1 A–G and Q2–7 including both parts of Q4, Q6 and Q7. Seven matching entries. Restored the adult Wallace illustration to the standalone page, retained the depth diagram, added branching zones, burn degrees and complications. Parkland calculation moved to 3 marks, separate from current adult fluid initiation. Emergency priorities, assessment, graft care and follow-up reviewed. SRB printed pp. 122–132, 316–319 and 328 checked with contemporary burns guidance. Live verification, mobile layout and physical handwriting length pending.
 
+Chapter 12 commit b2804660cebf1de478b6fe837e632371d1072ff4 verified. Pages 50863446961 succeeded.
+
+### 13 · Neoplasms
+
+HAQ p. 8 Q1–5 including 3-mark oncogenes. Five matching answers with clinical and pathological staging tree, specimen diagram and marker and oncogene trees. Checked SRB pp. 266–274 by section and NCI/RadiologyInfo sources. No dedicated SRB account of general oncogene activation verified. Mobile and live checks pending.
+
 ### Next checkpoint
 
-Check 08–12 live. Chapter 13 p. 8 Q1 TNM then Q2–5 including 3-mark oncogenes. 14–23 await publication.
+Check 08–13 publication. Next Chapter 14 Swellings p. 9 Q1A classification of cysts followed by Q1B epidermoid cyst. 14–23 await publication.
