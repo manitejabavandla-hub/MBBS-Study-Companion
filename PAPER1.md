@@ -71,6 +71,12 @@ Chapter 02 commit ff964582ae1cc76796711d89420dc106a7e8fccb verified. Pages run 5
 
 HAQ p. 3. Q1, Q2A (3 marks) and 2B, Q3, Q4A/B, Q5 and Q6. Printed SRB sections 87–100 and current guidance reviewed. Eleven trees, feeding access drawing revised. Narrow and wide offline checks passed. Pending live checks.
 
+Chapter 03 commit 3be1758736ab916dc978d0e5f27f18d957d67156 verified. Pages run 50801140803 succeeded.
+
+### 04 · Miscellaneous
+
+HAQs p. 3, VSAQs 1–10 including 5A/B and 6A/B. Seven trees, new labelled laparoscopic triangulation sketch. Existing compliant answers retained. SRB sections checked for audit/day surgery, transplantation, nutrition, sterilisation, laparoscopy and triage. Dedicated SRB coverage of Q2 general perioperative care, Q3 analgesic approach and Q4 biomedical waste not verified. Used NICE, WHO and MPCB guidance. Narrow and wide offline checks passed. Pending live checks and source gap.
+
 ### Next checkpoint
 
-Verify 01–03 reader links, modes and mobile layout. Resume Chapter 04 Miscellaneous, Q1 surgical audit cycle and steps, HAQs p. 3. Chapters 04–13 await master review. Chapters 14–23 await new publication.
+Check live 01–04 and record remaining verification gaps. Resume Chapter 05 Wounds Q1 first subpart, HAQ p. 3–4, verify page before writing. Chapters 05–13 await master review. Chapters 14–23 await new publication.
