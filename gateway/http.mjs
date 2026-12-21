@@ -2,9 +2,16 @@ import { createServer } from "node:http";
 import { landing, notes, renderPage, scripts } from "./pages.mjs";
 import { lifetime } from "./sessions.mjs";
 import { readerScope } from "./native.mjs";
+import {adminLanding,adminAccount} from "./admin.mjs";
+import {readFileSync} from "node:fs";
 import {normalizeProfile,maxProfileBytes} from "./profile-codec.mjs";
 
-export function buildServer({ origin, db, verify, stillValid, local = false, native = null }) {
+export function buildServer({ origin, db, verify, stillValid, local = false, native = null, adminUid = "" }) {
+  if(adminUid&&!/^[A-Za-z0-9_-]{1,128}$/.test(adminUid))throw Error("Invalid administrator configuration");
+  const adminEnabled=!!(native&&adminUid);
+  const accountPage=native?adminLanding(landing,adminEnabled):landing;
+  const accountSource=adminEnabled?adminAccount(scripts.get("/account.mjs")):"";
+  const adminSource=adminEnabled?readFileSync(new URL("./native-admin.js",import.meta.url),"utf8"):"";
   const cookieName = local ? "local_mbbs" : "__Host-mbbs";
   const cookiePattern = new RegExp("(?:^|; *)" + cookieName + "=([a-zA-Z0-9_-]{43})(?:;|$)");
   const cookieHeader = value => cookieName + "=" + value + "; HttpOnly; Path=/; SameSite=Strict; Max-Age="
@@ -59,7 +66,7 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
         return version===null?finish(409,"Profile changed on another browser"):finish(200,JSON.stringify({version}),"application/json");
       }
       if (req.method === "GET") {
-        if (path === "/" || path === "/index.html") return finish(200, native?landing.replace('data-host="private"','data-host="private" data-reader="/app/"'):landing, "text/html");
+        if (path === "/" || path === "/index.html") return finish(200, accountPage, "text/html");
         if(native&&(path==="/app"||path==="/app/index.html")){
           res.setHeader("Location","/app/");return finish(303);
         }
@@ -77,6 +84,8 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
           if(!asset)return finish(404);
           return finish(200,asset.body,asset.type);
         }
+        if(adminEnabled&&path==="/native-account.mjs")return finish(200,accountSource,"text/javascript");
+        if(adminEnabled&&path==="/native-admin.js")return finish(200,adminSource,"text/javascript");
         if (scripts.has(path)) return finish(200, scripts.get(path), "text/javascript");
         if(native)return finish(404); // Do not expose the legacy reader in native mode.
         const page = path === "/paper2/" ? "/paper2/index.html" : path;
@@ -116,6 +125,22 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
           return finish(401);
         }
         return finish(db.renew(cookie) ? 204 : 401);
+      }
+      if(path==="/admin/summary"||path==="/admin/reset"){
+        if(!adminEnabled)return finish(404);
+        const match=/^Bearer (\S+)$/.exec(req.headers.authorization||"");
+        if(!match)return finish(401);
+        const claims=await verify(match[1]);
+        if(!claims?.uid||claims.email_verified!==true||!["password","google.com"].includes(claims.firebase?.sign_in_provider))return finish(401);
+        if(claims.uid!==adminUid)return finish(403);
+        if(limited("admin:"+claims.uid,20))return finish(429);
+        if(path==="/admin/summary")return finish(200,JSON.stringify(db.summary()),"application/json");
+        const age=Math.floor(Date.now()/1000)-claims.auth_time;
+        if(!Number.isInteger(claims.auth_time)||age>300||age< -60)return finish(401);
+        const target=req.headers["x-mbbs-target-uid"];
+        if(typeof target!=="string"||!/^[A-Za-z0-9_-]{1,128}$/.test(target))return finish(400);
+        db.clear(target);
+        return finish(204);
       }
       if (path !== "/session/open" && path !== "/session/clear") return finish(404);
       const auth = /^Bearer (\S+)$/.exec(req.headers.authorization || "");

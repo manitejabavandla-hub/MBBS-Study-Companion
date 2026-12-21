@@ -2,6 +2,12 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Native owner dashboard (development)
+
+- Added optional server-configured MBBS_ADMIN_UID to native mode. Verified Firebase identity is checked on every admin call, no administrator access by default, and browser resets require a sign-in within five minutes. Dashboard returns aggregate current reader/browser/cloud-profile counts only, not identities or annotations. Admin reset targets an exact UID and removes only reader registrations; account disabling remains in Firebase Console. No third-party analytics or new tracking is enabled.
+- The native account controller is adapted from the existing tested controller. Admin panel is hidden until server authorization and cleared after 60 seconds, logout or hidden/offline. The owner UID must be configured in the private host environment, not source. Added server regression tests for unauthorized access, stale login, target-only reset and profile privacy. Adapter and script syntax checks passed in connector runtime; actual gateway and UI tests still required on this commit.
+- Native sync/account/gateway unit and native fixture checks on earlier commits passed; subsequent complete runs were cancelled by newer branch commits during emulator steps. Do not claim full suite success. No changes to medical main, web-app or live Firebase/hosting.
+
 ## 22 December 2026 · Native opt-in personalization UI
 
 - Added a compact Profile sheet to the existing native reader. A student can explicitly enable cloud sync, sync now, pause this browser, export either conflicting copy, select a copy or delete cloud data. Personal settings and annotations are checked automatically while the reader is visible (45-second interval), when returning home and best effort when ending reading. The original guest data is never read or uploaded. Remote pulls apply on Subjects only; active reading is not interrupted. Stale copies require explicit choice, rechecked against the reviewed revision. Storage failure rollback is best effort; local backup remains recommended.

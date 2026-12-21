@@ -58,6 +58,10 @@ export function sessions(path, clock = () => Math.floor(Date.now() / 1000)) {
     stop(cookie) { run("UPDATE devices SET activeUntil=0 WHERE id=?", hash(cookie)); },
     logout(cookie) { run("DELETE FROM devices WHERE id=?", hash(cookie)); },
     clear(uid) { run("DELETE FROM devices WHERE uid=?", uid); },
+    summary() {
+      const now=clock(),counts=get("SELECT count(*) AS browsers,count(DISTINCT uid) AS accounts,coalesce(sum(CASE WHEN activeUntil>? THEN 1 ELSE 0 END),0) AS active FROM devices WHERE expires>?",now,now);
+      return {...counts,profiles:get("SELECT count(*) AS n FROM personal_profile WHERE payload IS NOT NULL").n};
+    },
     profile(uid) {
       const row=get("SELECT version,payload FROM personal_profile WHERE uid=?",uid);
       return row?{version:row.version,payload:row.payload===null?null:JSON.parse(row.payload)}:{version:0,payload:null};

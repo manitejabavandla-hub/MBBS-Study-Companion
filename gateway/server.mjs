@@ -23,7 +23,7 @@ const auth = getAuth(initializeApp({projectId: local ? "demo-mbbs-local" : "mbbs
 const db = sessions(local ? ":memory:" : env.SESSION_DB);
 const native=env.NATIVE_READER_ROOT?loadNative(env.NATIVE_READER_ROOT):null;
 const server = buildServer({
-  origin, db, local, native,
+  origin, db, local, native, adminUid:env.MBBS_ADMIN_UID||"",
   async verify(token) {
     try { return await auth.verifyIdToken(token, true); }
     catch (e) {

@@ -56,3 +56,28 @@ test("native source transform preserves code and rejects changed template",()=>{
   assert.equal(native.has("/app/sw.js"),false);
   assert.equal(native.has("/app/../theory.html"),false);
 });
+
+test("owner administration is server-authorized, aggregate only and account-scoped",async t=>{
+  const now=Math.floor(Date.now()/1000),db=sessions(":memory:",()=>now);
+  const origin="https://reader.example.invalid",native={has:()=>false,response:()=>null};
+  const server=buildServer({origin,db,native,adminUid:"owner",
+    verify:async token=>({uid:token==="old"?"owner":token,email_verified:token!=="unverified",auth_time:token==="old"?now-400:now,firebase:{sign_in_provider:"password"}}),stillValid:async()=>true});
+  await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
+  t.after(()=>{server.close();db.close()});
+  const base="http://127.0.0.1:"+server.address().port;
+  const post=(path,token,target,from=origin)=>fetch(base+path,{method:"POST",headers:{origin:from,...(token?{authorization:"Bearer "+token}:{}),...(target?{"X-MBBS-Target-UID":target}:{})}});
+  const a=db.open("",{uid:"a",auth_time:now}),b=db.open("",{uid:"b",auth_time:now});
+  db.saveProfile("a",0,{private:"not returned"});
+  assert.equal((await post("/admin/summary","")).status,401);
+  assert.equal((await post("/admin/summary","a")).status,403);
+  assert.equal((await post("/admin/summary","unverified")).status,401);
+  assert.equal((await post("/admin/summary","owner",null,"https://wrong.invalid")).status,403);
+  assert.deepEqual(await (await post("/admin/summary","owner")).json(),{accounts:2,browsers:2,active:2,profiles:1});
+  assert.equal((await post("/admin/reset","old","a")).status,401);
+  assert.equal((await post("/admin/reset","a","b")).status,403);
+  assert.equal((await post("/admin/reset","owner","a")).status,204);
+  assert.equal(db.active(a.token),undefined);assert.ok(db.active(b.token));
+  assert.deepEqual(db.profile("a"),{version:1,payload:{private:"not returned"}});
+  const html=await (await fetch(base+"/")).text();
+  assert.ok(html.includes('id="native-admin"')&&html.includes("/native-account.mjs")&&!html.includes("not returned"));
+});
