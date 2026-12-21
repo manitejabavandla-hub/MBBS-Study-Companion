@@ -65,6 +65,12 @@ Chapter 01 commit 98a74da6acdbe70cd179a02f95e994946f2413a4 verified on main. Pag
 
 HAQs p. 2. Q1 A/B/C with acute reactions 3 marks, Q2 fresh frozen plasma and cryoprecipitate, Q3 massive transfusion and complications, Q5 grouping and compatibility, Q6 hyperbaric oxygen 3 marks. The booklet skips Q4. Printed SRB 111 and 115–119 checked. Current component indications and reaction response reviewed. Seven trees and one original grouping diagram. Offline widths checked. Pending live review.
 
+Chapter 02 commit ff964582ae1cc76796711d89420dc106a7e8fccb verified. Pages run 50800621430 succeeded.
+
+### 03 · Nutrition and acid–base balance
+
+HAQ p. 3. Q1, Q2A (3 marks) and 2B, Q3, Q4A/B, Q5 and Q6. Printed SRB sections 87–100 and current guidance reviewed. Eleven trees, feeding access drawing revised. Narrow and wide offline checks passed. Pending live checks.
+
 ### Next checkpoint
 
-Check deployment of 02 and both chapters’ direct links, reading modes and mobile layout. Next content review at 03 Nutrition and acid–base balance, first question on HAQ p. 3. Chapters 03–13 require retrospective review. Chapters 14–23 require new publication.
+Verify 01–03 reader links, modes and mobile layout. Resume Chapter 04 Miscellaneous, Q1 surgical audit cycle and steps, HAQs p. 3. Chapters 04–13 await master review. Chapters 14–23 await new publication.
