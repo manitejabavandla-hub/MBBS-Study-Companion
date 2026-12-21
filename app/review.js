@@ -1,0 +1,270 @@
+// Store dates for day intervals, absolute timestamps for ten-minute retries.
+const DAY=86400000, IST=330*60000;
+const goodTime=t=>/^([01]\d|2[0-3]):[0-5]\d$/.test(t);
+let alarm=read('alarm');
+if(!goodTime(alarm))alarm='08:00';
+const dayOf=ms=>Math.floor((ms+IST)/DAY);
+const atAlarm=(day,time=alarm)=>day*DAY-IST+(Number(time.slice(0,2))*60+Number(time.slice(3)))*60000;
+const dueTime=r=>r.retry||atAlarm(r.day);
+const dateLabel=ms=>new Date(ms).toLocaleString('en-IN',{day:'numeric',month:'short',hour:'numeric',minute:'2-digit',timeZone:'Asia/Kolkata'})+' IST';
+function schedule(prev,rating,now){
+  if(rating==='Again')return {retry:now+600000,interval:0,updated:now};
+  const days=prev?.interval||0;
+  const factor={Hard:1.3,Good:2.2,Easy:3.5}[rating];
+  const interval=Math.min(365,days?Math.ceil(days*factor):{Hard:1,Good:2,Easy:4}[rating]);
+  return {interval,day:dayOf(now)+interval,updated:now};
+}
+function records(key){
+  try{
+    const value=JSON.parse(read(key));
+    if(value&&typeof value==='object'&&!Array.isArray(value))return value;
+  }catch{}
+  return {};
+}
+const reviews=records('reviews'), personal=records('personal');
+const allRatings=['Again','Hard','Good','Easy'];
+function myCards(){
+  return Object.values(personal).filter(c=>c&&!c.deleted&&subjectNames.includes(c.subject));
+}
+function allCards(){
+  return [...myCards(),...bank];
+}
+function inDeck(c){
+  return (!$('deck').value||(c.subject||surgery)===$('deck').value)&&(!$('topic').value||c.chapter===$('topic').value);
+}
+function queue(cards,now=Date.now()){
+  const due=[],fresh=[],later=[];
+  for(const c of cards){
+    const r=reviews[c.id];
+    if(!r)fresh.push(c);
+    else (dueTime(r)<=now?due:later).push(c);
+  }
+  const byTime=(a,b)=>dueTime(reviews[a.id])-dueTime(reviews[b.id]);
+  due.sort(byTime);later.sort(byTime);
+  fresh.sort((a,b)=>(b.stars??10)-(a.stars??10));
+  return {due,fresh,later};
+}
+function option(name){
+  const el=element('option',name);
+  el.value=name;
+  return el;
+}
+for(const subject of subjectNames){
+  $('deck').append(option(subject));
+  $('cardSubject').append(option(subject));
+}
+for(const chapter of new Set(bank.map(q=>q.chapter)))$('topic').append(option(chapter));
+let active=null, editing=null, chosen=null;
+function practiceQuestion(q){
+  chosen=q;
+  location.hash='#review';
+}
+function openReview(){
+  const part=location.hash.split('/')[1];
+  if(part!==undefined||chosen){
+    $('deck').value=chosen?surgery:subjectNames[Number(part)]||'';
+    $('topic').value='';
+  }
+  $('topic').disabled=!!$('deck').value&&$('deck').value!==surgery;
+  $('editor').hidden=true;
+  active=null;
+  showDeck();
+  if(chosen){studyCard(chosen);chosen=null}
+  refreshReminders();
+}
+$('deck').onchange=()=>{
+  $('topic').value='';
+  $('topic').disabled=!!$('deck').value&&$('deck').value!==surgery;
+  if(location.hash!=='#review')history.replaceState(null,'','#review');
+  showDeck();
+};
+$('topic').onchange=showDeck;
+function showDeck(){
+  active=null;
+  const {due,fresh,later}=queue(allCards().filter(inDeck));
+  const count=element('h2',due.length+' due now');
+  const stats=panel('sheet deck',element('small',$('deck').value||'All subjects'),count,
+    element('p',fresh.length+' new · '+later.length+' scheduled'));
+  if(later.length)stats.append(element('p','Next review · '+dateLabel(dueTime(reviews[later[0].id]))));
+  if(due.length||fresh.length){
+    stats.append(action(due.length?'Review due cards':'Study a new card',()=>studyCard(due[0]||fresh[0]),'primary'));
+  }else if(!later.length){
+    stats.append(element('p','No cards here yet. Create a question and answer to start this deck.'));
+  }
+  if(!$('deck').value||$('deck').value===surgery)stats.append(linkTo('Choose an exam HAQ →','#haqs'));
+  $('session').replaceChildren(stats);
+  $('myCards').replaceChildren();
+  const cards=myCards().filter(inDeck);
+  if(!cards.length)$('myCards').append(element('p','Your personal cards for this selection will appear here.'));
+  for(const c of cards){
+    $('myCards').append(panel('row',action(c.title,()=>studyCard(c)),action('Edit',()=>editCard(c)),action('Delete',()=>{
+      if(!confirm('Delete this flashcard and its review schedule?'))return;
+      personal[c.id]={id:c.id,deleted:true,updated:Date.now()};
+      delete reviews[c.id];
+      saveStudy();$('editor').hidden=true;showDeck();
+    })));
+  }
+}
+function editCard(c){
+  editing=c?.id;
+  $('cardSubject').value=c?.subject||$('deck').value||surgery;
+  $('front').value=c?.title||'';
+  $('reverse').value=c?.answer||'';
+  $('editor').hidden=false;
+  $('front').focus();
+}
+$('addCard').onclick=()=>editCard();
+$('cancelCard').onclick=()=>{$('editor').hidden=true};
+$('editor').onsubmit=event=>{
+  event.preventDefault();
+  const title=$('front').value.trim(),answer=$('reverse').value.trim();
+  if(!title||!answer){$(title?'reverse':'front').focus();return}
+  const id=editing||'my-'+crypto.randomUUID();
+  const subject=$('cardSubject').value;
+  personal[id]={id,title,answer,subject,updated:Date.now()};
+  delete reviews[id];
+  saveStudy();
+  $('editor').hidden=true;
+  $('deck').value=subject;
+  $('deck').onchange();
+  studyCard(personal[id]);
+};
+function saveStudy(){
+  write('personal',JSON.stringify(personal));
+  write('reviews',JSON.stringify(reviews));
+  refreshReminders();
+  globalThis.progressChanged?.();
+}
+function studyCard(c){
+  active=c;
+  const face=panel('sheet flash',element('small',c.chapter||c.subject),
+    element('h2',c.ask||c.title));
+  if(c.label)face.append(element('strong',c.label));
+  const foot=panel('row',action('End session',showDeck));
+  if(c.path)foot.append(linkTo('Full answer →',questionRoute(c)));
+  const flip=action('Reveal answer',()=>{
+    flip.hidden=true;
+    face.append(element('h3',c.points?'Recall cues from the notes':'Answer'));
+    if(c.points){
+      const list=element('ul','');
+      list.append(...c.points.map(text=>element('li',text)));
+      face.append(list,element('p','Opening points only. Check the full answer for the rest.'));
+    }else face.append(element('p',c.answer));
+    const grades=panel('grades');
+    for(const rating of allRatings){
+      const plan=schedule(reviews[c.id],rating,Date.now());
+      const b=action(rating,()=>{
+        if(active!==c)return;
+        const result=schedule(reviews[c.id],rating,Date.now());
+        reviews[c.id]=result;
+        saveStudy();
+        const {due,fresh}=queue(allCards().filter(inDeck));
+        const next=due[0]||fresh[0];
+        const note=panel('sheet',element('small','Review scheduled'),element('h2',dateLabel(dueTime(result))),
+          element('p',c.title));
+        if(next)note.append(action(due.length?'Next due card':'Next new card',()=>studyCard(next),'primary'));
+        note.append(action('Back to deck',showDeck));
+        active=null;
+        $('session').replaceChildren(note);
+      });
+      b.append(element('span',plan.retry?'10 min':plan.interval+'d'));
+      grades.append(b);
+    }
+    face.append(grades);
+  },'primary');
+  face.append(flip);
+  $('session').replaceChildren(face,foot);
+  $('session').scrollIntoView({block:'nearest'});
+}
+$('reviewTime').value=alarm;
+$('alerts').checked=read('alerts')!=='off';
+$('alerts').onchange=()=>{
+  write('alerts',$('alerts').checked?'on':'off');
+  refreshReminders();
+};
+$('reviewTime').onchange=()=>{
+  if(goodTime($('reviewTime').value)){
+    alarm=$('reviewTime').value;
+    write('alarm',alarm);
+    if(!active)showDeck();
+    refreshReminders();
+  }else $('reviewTime').value=alarm;
+};
+function notificationEnabled(){
+  return globalThis.Notification?.permission==='granted'&&read('notify')==='on';
+}
+function notifyButton(){
+  $('notify').textContent=notificationEnabled()?'Disable device alerts':'Enable device alerts';
+}
+$('notify').onclick=async()=>{
+  try{
+    if(notificationEnabled()){
+      write('notify','off');
+    }else{
+      if(!globalThis.Notification?.requestPermission||!navigator.serviceWorker)throw Error();
+      const permission=await Notification.requestPermission();
+      if(permission!=='granted')throw Error();
+      write('notify','on');
+    }
+    $('notifyInfo').textContent='Device alerts work while the app is running. Use a calendar when closed.';
+  }catch{
+    $('notifyInfo').textContent='Device permission unavailable. Use a calendar reminder or check your browser settings.';
+  }
+  notifyButton();
+  refreshReminders();
+};
+let lastAlert='',lastDue='';
+function refreshReminders(){
+  const {due,later}=queue(allCards());
+  const n=due.length;
+  $('dueHome').textContent=n?n+' due':'→';
+  $('badge').hidden=!n;
+  $('badge').textContent=n;
+  $('reminder').hidden=!n||!$('alerts').checked||location.hash.startsWith('#review');
+  $('reminder').textContent=n+' flashcard'+(n===1?'':'s')+' due · Review now →';
+  $('calendar').disabled=!n&&!later.length;
+  $('nextDue').textContent=n+' due now'+(later.length?' · Next '+dateLabel(dueTime(reviews[later[0].id])):'');
+  const stamp=due.map(c=>c.id+':'+dueTime(reviews[c.id])).join(',');
+  if(stamp!==lastDue&&!$('review').hidden&&!active&&$('editor').hidden)showDeck();
+  lastDue=stamp;
+  if(n&&notificationEnabled()&&stamp!==lastAlert&&stamp!==read('notified')){
+    lastAlert=stamp;
+    navigator.serviceWorker?.ready.then(reg=>reg.showNotification('MBBS Companion',{
+      body:n+' flashcard'+(n===1?' is':'s are')+' due for review.',tag:'mbbs-review'
+    })).then(()=>write('notified',stamp)).catch(()=>{lastAlert='';$('notifyInfo').textContent='Device alerts failed. Use a calendar reminder.'});
+  }
+}
+function calendarText(daily,now=Date.now()){
+  const stamp=t=>new Date(t).toISOString().replace(/[-:]/g,'').slice(0,15)+'Z';
+  const times=new Set();
+  if(daily)times.add(atAlarm(dayOf(now)+(atAlarm(dayOf(now))<=now?1:0)));
+  else for(const c of allCards())if(reviews[c.id])times.add(Math.max(dueTime(reviews[c.id]),now+60000));
+  const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//MBBS Companion//Study//EN'];
+  for(const t of times){
+    lines.push('BEGIN:VEVENT','UID:'+(daily?'daily':t)+'@mbbs-companion','DTSTAMP:'+stamp(now),
+      'DTSTART:'+stamp(t),'DURATION:PT10M','SUMMARY:Review MBBS flashcards');
+    if(daily)lines.push('RRULE:FREQ=DAILY');
+    lines.push('BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Time to review flashcards',
+      'TRIGGER:PT0S','END:VALARM','END:VEVENT');
+  }
+  return [...lines,'END:VCALENDAR',''].join('\r\n');
+}
+function download(name,data,type){
+  const url=URL.createObjectURL(new Blob([data],{type}));
+  const a=linkTo(name,url);
+  a.download=name;
+  document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),60000);
+}
+$('daily').onclick=()=>download('mbbs-daily.ics',calendarText(true),'text/calendar;charset=utf-8');
+$('calendar').onclick=()=>download('mbbs-reviews.ics',calendarText(false),'text/calendar;charset=utf-8');
+notifyButton();
+addEventListener('hashchange',refreshReminders);
+addEventListener('pageshow',refreshReminders);
+document.addEventListener('visibilitychange',refreshReminders);
+setInterval(refreshReminders,30000);
+if(!$('review').hidden)openReview();
+refreshReminders();
+navigator.serviceWorker?.addEventListener('message',event=>{
+  if(event.data==='review')location.hash='#review';
+});

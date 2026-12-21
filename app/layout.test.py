@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 root=Path(__file__).parent
-html=(root/'index.html').read_text().replace('<script defer src="app.js"></script>','').replace('<link rel="stylesheet" href="app.css">','').replace('<link rel="manifest" href="manifest.webmanifest">','').replace('<link rel="apple-touch-icon" href="180.png">','').replace('<link rel="icon" href="icon.svg">','').replace('src="icon.svg"','')
+html=(root/'index.html').read_text().replace('<script defer src="review.js"></script>','').replace('<script defer src="questions-data.js"></script>','').replace('<script defer src="study.js"></script>','').replace('<script defer src="app.js"></script>','').replace('<link rel="stylesheet" href="app.css">','').replace('<link rel="manifest" href="manifest.webmanifest">','').replace('<link rel="apple-touch-icon" href="180.png">','').replace('<link rel="icon" href="icon.svg">','').replace('src="icon.svg"','')
 with sync_playwright() as p:
     browser=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'))
     for w in [320,390,820,1280]:
@@ -14,6 +14,7 @@ with sync_playwright() as p:
         page.add_style_tag(content=(root/'app.css').read_text())
         page.evaluate('''() => {const data=new Map();Object.defineProperty(window,'localStorage',{value:{getItem:k=>data.get(k),setItem:(k,v)=>data.set(k,v)}});Object.defineProperty(navigator,'onLine',{value:false})}''')
         page.add_script_tag(content=(root/'app.js').read_text())
+        page.add_script_tag(content=(root/'study.js').read_text())
         assert page.locator('article').count()==21
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
         page.select_option('#paper','2')

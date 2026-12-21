@@ -2,37 +2,115 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#103d45">
 <title>MBBS Study Companion</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="180.png">
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="app.css">
+<script defer src="questions-data.js"></script>
 <script defer src="app.js"></script>
+<script defer src="study.js"></script>
+<script defer src="review.js"></script>
 </head>
 <body>
+<p id="warning" role="alert" hidden>Storage is unavailable. Changes may last only until you reload.</p>
 <main id="home">
-<header><img src="icon.svg" width="40" height="40" alt=""><strong>MBBS Companion</strong><button id="theme">Dark mode</button></header>
+<header><img src="icon.svg" width="37" height="37" alt=""><strong>MBBS Companion</strong><button id="theme">Dark mode</button></header>
+<section id="chapters">
 <section class="hero">
 <small>FINAL YEAR &nbsp; / &nbsp; THEORY</small>
 <h1>General Surgery</h1>
 <div id="status" role="status"></div>
 <progress id="meter" aria-label="Revision progress"></progress>
 <a id="resume" hidden></a>
+<svg class="art" viewBox="0 0 172 160" fill="none" aria-hidden="true">
+<circle cx="88" cy="83" r="74" fill="#ffffff" opacity=".06"/>
+<g transform="rotate(-12 80 90)">
+<rect x="30" y="40" width="96" height="114" rx="10" fill="#092f38"/>
+<rect x="30" y="35" width="96" height="114" rx="9" fill="#6aae9c"/>
+<rect x="34" y="38" width="90" height="107" rx="7" fill="#f6ebcb"/>
+<rect x="30" y="30" width="96" height="109" rx="8" fill="#b5efda"/>
+<path d="M44 31v107" stroke="#69b49e" stroke-width="3"/>
+<path d="M62 54h40M62 62h26" stroke="#277b72" stroke-width="4" stroke-linecap="round"/>
+<path d="M77 85v24m-12-12h24" stroke="#277b72" stroke-width="9"/>
+<path d="M94 139v14l6-4 6 4v-14" fill="#f0b25d"/>
+</g>
+<path d="M104 24c-7 3-13 6-10 16l6 14c6 15 31 9 30-9l-1-14q-1-11-12-10" stroke="#fdf1d1" stroke-width="5"/>
+<path d="M116 63c3 29 34 8 36 30 2 24-37 40-42 11" stroke="#103d45" stroke-width="7"/>
+<g fill="#efaf55"><circle cx="105" cy="24" r="5"/><circle cx="117" cy="21" r="5"/><circle cx="109" cy="98" r="11" stroke="#15444b" stroke-width="4"/></g>
+</svg>
 </section>
-<p id="warning" hidden>Storage is unavailable. Changes may last only until you reload.</p>
+<div class="shortcuts"><a href="#haqs">Exam HAQs <b id="haqCount"></b></a><a href="#review">Flashcards <b id="dueHome">→</b></a></div>
+<div class="row"><h2>Chapters</h2><a href="#subjects">All subjects →</a></div>
 <input type="search" id="search" placeholder="Search chapters across both papers" aria-label="Search chapters">
+<div class="paper-filter">
 <nav aria-label="Study filters"><button>All</button><button>Saved</button><button>Completed</button></nav>
-<div class="paper-filter"><label for="paper">Paper</label><select id="paper"><option value="all">Both papers</option><option value="1">Paper I</option><option value="2">Paper II</option></select><button id="clear" hidden>Clear filters</button></div>
+<label for="paper" class="sr">Paper</label><select id="paper"><option value="all">Both papers</option><option value="1">Paper I</option><option value="2">Paper II</option></select><button id="clear" hidden>Clear filters</button></div>
 <p id="results" role="status"></p>
 <div id="library"></div>
-<details><summary>Install on your phone</summary>
-<p>Open the hosted app in Safari and choose Share → Add to Home Screen, or use Install app in the Chrome menu on Android.</p></details>
-<footer>Progress stays on this device. Chapters need an internet connection. Student notes await faculty review.</footer>
+</section>
+<section id="subjects" hidden>
+<h1>Subjects</h1>
+<p>Choose a subject for notes or your own flashcards.</p>
+<input type="search" id="subjectSearch" aria-label="Find a subject" placeholder="Find a subject, e.g. ENT or OBG">
+<div id="subjectList"></div>
+</section>
+<section id="haqs" hidden>
+<h1>Exam HAQs</h1>
+<p>General Surgery · Stars follow your notes. For multipart questions, the highest rating determines the order.</p>
+<input type="search" id="findQ" aria-label="Search HAQs" placeholder="Search questions, e.g. thyroid storm">
+<div class="picker">
+<select id="qPaper" aria-label="HAQ paper"><option value="">Both papers</option><option value="1">Paper I</option><option value="2">Paper II</option></select>
+<select id="qType" aria-label="Answer type"><option value="">All types</option><option>LAQ</option><option>SAQ</option><option>VSAQ</option></select>
+<select id="qSort" aria-label="Order"><option value="top">Top rated</option><option value="stars">Starred only</option><option value="source">Book order</option></select>
+<select id="qChapter" aria-label="HAQ chapter"><option value="">All chapters</option></select>
+</div>
+<div class="row"><span id="qCount" role="status"></span><button id="resetQ">Reset filters</button></div>
+<div id="questionList" class="stack"></div>
+<button id="moreQ" hidden>Show more</button>
+</section>
+<section id="review" hidden>
+<div class="row"><h1>Flashcards</h1><button id="addCard">+ New card</button></div>
+<div class="picker"><select id="deck" aria-label="Subject deck"><option value="">All subjects</option></select><select id="topic" aria-label="Flashcard chapter"><option value="">All chapters</option></select></div>
+<form id="editor" hidden class="sheet">
+<label>Subject<select id="cardSubject"></select></label>
+<label>Question<textarea id="front" required maxlength="400" rows="2"></textarea></label>
+<label>Answer<textarea id="reverse" required maxlength="1800" rows="4"></textarea></label>
+<p>Keep patient information out of your cards.</p>
+<div class="row"><button type="button" id="cancelCard">Cancel</button><button class="primary">Save card</button></div>
+</form>
+<div id="session"></div>
+<details><summary>My flashcards</summary><div id="myCards"></div></details>
+<details id="reminders" open><summary>Review reminders</summary>
+<p>Every rating schedules the next review. Daily intervals use India time. “Again” brings the card back in 10 minutes.</p>
+<label class="row">Review time (IST)<input type="time" id="reviewTime" value="08:00" required></label>
+<label><input type="checkbox" id="alerts" checked> Show in-app reminders</label>
+<p id="nextDue"></p>
+<button id="notify">Enable device alerts</button>
+<p id="notifyInfo" role="status">Device alerts need permission and the app running. For a reminder while closed, import a calendar below.</p>
+<div class="row"><button id="daily">Daily calendar</button><button id="calendar">Scheduled reviews</button></div>
+<p>The daily calendar repeats every day. Scheduled reviews export your current due dates only. Replace the import after rescheduling.</p>
+</details>
+</section>
+<section id="tools" hidden>
+<h1>Study tools</h1>
+<details open><summary>Install on your phone</summary>
+<p>In Safari, choose Share → Add to Home Screen. On Android, use Install app in the Chrome menu.</p></details>
+</section>
+<footer>Student revision notes await faculty review. Full chapters require a connection.</footer>
+<a href="#review" id="reminder" hidden role="status"></a>
+<nav id="dock" aria-label="Main navigation">
+<a href="#subjects"><svg viewBox="0 0 24 24"><path d="M3 4h7v7H3zM14 4h7v7h-7zM3 15h7v6H3zM14 15h7v6h-7z"/></svg>Subjects</a>
+<a href="#home"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg>Chapters</a>
+<a href="#haqs"><svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1 7-6-3.5-6 3.5 1-7-5-5 7-1Z"/></svg>HAQs</a>
+<a href="#review"><svg viewBox="0 0 24 24"><path d="M3 9h18v12H3zM5 5h14M8 2h8M9 15h6"/></svg>Cards<span id="badge" hidden></span></a>
+<a href="#tools"><svg viewBox="0 0 24 24"><path d="M12 2q0 10 10 10-10 0-10 10 0-10-10-10 10 0 10-10Z"/></svg>Tools</a>
+</nav>
 </main>
 <section id="reader" hidden aria-label="Chapter reader">
-<header><a href="#home">‹ Library</a><strong id="title"></strong><a id="original" target="_blank" rel="noopener">Original ↗</a></header>
+<header><a href="#home" id="back">‹ Chapters</a><strong id="title"></strong><a id="original" target="_blank" rel="noopener">Original ↗</a></header>
 <div id="page"></div>
 <div class="controls"><a id="prev">‹ Prev</a><button id="bookmark" aria-label="Bookmark chapter"></button><button id="finish"></button><a id="next">Next ›</a></div>
 </section>

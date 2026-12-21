@@ -58,7 +58,7 @@ test('manifest dimensions and offline shell allowlist',async()=>{
   if(size!==180) assert.ok(JSON.parse(file('manifest.webmanifest')).icons.some(i=>i.src===size+'.png'));
  }
  const handlers={},scope='https://example.org/repo/app/';
- const cache={addAll:items=>items.forEach(p=>file(p==='./'?'index.html':p)),match:req=>req.url};
+ const cache={addAll:items=>items.forEach(p=>p==='./questions-data.js'?assert.ok(file('build-preview.cjs').includes('questions-data.js')):file(p==='./'?'index.html':p)),match:req=>req.url};
  vm.runInNewContext(file('sw.js'),{self:{registration:{scope},addEventListener:(k,v)=>handlers[k]=v},
  URL,fetch:()=>Promise.reject(),caches:{open:async()=>cache}});
  let wait;

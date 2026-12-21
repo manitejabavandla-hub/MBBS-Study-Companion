@@ -69,7 +69,7 @@ function paint(){
   const paperChoice=$('paper').value;
   let matches=0;
   $('clear').hidden=!query&&filter===0&&(!paperChoice||paperChoice==='all');
-  document.querySelectorAll('nav button').forEach((button,i)=>{
+  document.querySelectorAll('.paper-filter button:not(#clear)').forEach((button,i)=>{
     button.setAttribute('aria-pressed',filter===i);
     button.onclick=()=>{filter=i;paint()};
   });
@@ -100,12 +100,15 @@ function paint(){
   if(!matches) box.append(element('p',query?'No matching sections.':filter===1?'No saved sections match these filters.':filter===2?'No completed sections match these filters.':'No sections match these filters.'));
 }
 function render(){
-  const path=location.hash.startsWith('#read/')?location.hash.slice(6):'';
+  const question=location.hash.startsWith('#answer/') && globalThis.examQuestions?.find(q=>q.id===location.hash.slice(8));
+  const path=question?question.path:location.hash.startsWith('#read/')?location.hash.slice(6):'';
   const idx=entries.findIndex(([p])=>p===path);
   $('page').replaceChildren();
   $('home').hidden=idx>=0;
   $('reader').hidden=idx<0;
   if(idx<0){paint();return}
+  $('back').href=question?'#haqs':'#home';
+  $('back').textContent=question?'‹ HAQs':'‹ Chapters';
   const title=titles.get(path);
   $('title').textContent=title;
   $('original').href=source(path);
@@ -135,12 +138,20 @@ function render(){
     if(!frame.isConnected) return;
     const doc=frame.contentDocument;
     if(!doc?.querySelector('h1')){unavailable();return}
+    if(question){
+      const target=doc.querySelectorAll('details.entry')[question.position];
+      const heading=target?.querySelector('summary')?.textContent.replace(/\s+/g,' ').trim();
+      if(!heading?.endsWith(question.title)){unavailable();return}
+      for(let el=target;el;el=el.parentElement) if(el.tagName==='DETAILS') el.open=true;
+      target.scrollIntoView();
+    }
     recent=path;
     write('recent',path);
     doc.addEventListener('click',event=>{
       const a=event.target.closest('a[href]');
       if(!a||a.getAttribute('href').startsWith('#')) return;
       event.preventDefault();
+      if(a.getAttribute('href')==='./#cards'){location.hash='#review';return}
       const dest=entries.find(([p])=>new URL('../'+p,location.href).pathname===a.pathname);
       if(dest&&dest[0]!==path) location.hash=route(dest[0]);
       else if(dest) frame.contentWindow.location.hash=a.hash;

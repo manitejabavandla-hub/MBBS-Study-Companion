@@ -4,7 +4,7 @@ const {createServer}=require('node:http');
 const {readFileSync}=require('node:fs');
 const {resolve,extname,sep}=require('node:path');
 const assert=require('node:assert/strict');
-const root=resolve(__dirname,'..');
+const root=resolve(__dirname,'.preview-dist');
 const types={'.js':'text/javascript','.html':'text/html','.css':'text/css','.png':'image/png',
  '.svg':'image/svg+xml','.webmanifest':'application/manifest+json'};
 const server=createServer((req,res)=>{
@@ -17,7 +17,7 @@ const server=createServer((req,res)=>{
   }catch{res.writeHead(404).end()}
 });
 async function check(engine,base){
-  const browser=await engine.launch();
+  const browser=await engine.launch(engine===chromium&&process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{});
   try{
     for(const width of [320,390,820,1280]){
       const page=await browser.newPage({viewport:{width,height:800}});
