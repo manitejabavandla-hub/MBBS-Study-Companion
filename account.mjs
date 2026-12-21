@@ -10,6 +10,7 @@ const config = {
 };
 const sdk = "https://www.gstatic.com/firebasejs/13.5.1/";
 const homeURL = new URL("./", import.meta.url).href;
+const ANALYTICS_APPROVED = false; // Enable only after privacy validation.
 const $ = id => document.getElementById("account-" + id);
 const status = (message, error = false) => {
   $("status").textContent = message;
@@ -43,6 +44,7 @@ const control = () => {
 };
 function mode(value) {
   registering = value;
+  $("password").value = "";
   $("name-wrap").hidden = !value;
   $("name").required = value;
   $("password").autocomplete = value ? "new-password" : "current-password";
@@ -88,7 +90,7 @@ async function act(message, task) {
   if (!ready || busy) return;
   busy = true; control(); status(message);
   try { await task(); }
-  catch (error) { status(friendly(error), true); }
+  catch (error) { $("password").value = ""; status(friendly(error), true); }
   finally { busy = false; control(); }
 }
 function report(event) {
@@ -97,7 +99,7 @@ function report(event) {
   try { analyticsAPI.logEvent(analytics, event, {page_location: homeURL, page_title:"MBBS Study Companion"}); } catch {}
 }
 async function setAnalytics(value) {
-  if (analyticsBusy) return;
+  if (!ANALYTICS_APPROVED || analyticsBusy) return;
   analyticsBusy = true; optedIn = value;
   $("analytics").disabled = true;
   try {
@@ -139,6 +141,7 @@ async function start() {
     $("google").onclick = () => act("Opening Google sign-in…", async () => {
       // Call popup directly from a user gesture. Do not use cross-site redirect on GitHub Pages.
       const credential = await A.signInWithPopup(auth, new A.GoogleAuthProvider());
+      if (auth.currentUser?.uid !== credential.user.uid) return;
       render(credential.user); report("login_success"); status("Signed in with Google.");
     });
     $("form").onsubmit = e => {
@@ -149,15 +152,19 @@ async function start() {
       act(isRegistration ? "Creating account…" : "Signing in…", async () => {
         if (!isRegistration) {
           const result = await A.signInWithEmailAndPassword(auth,email,password);
+          if (auth.currentUser?.uid !== result.user.uid) return;
           render(result.user); report("login_success");
           status(result.user.emailVerified ? "Signed in." : "Check your inbox to verify your email.");
           return;
         }
         const {user} = await A.createUserWithEmailAndPassword(auth,email,password);
+        if (auth.currentUser?.uid !== user.uid) return;
         report("registration_success");
         let profileSaved = true, emailSent = true;
         try { await A.updateProfile(user,{displayName:name}); } catch { profileSaved = false; }
+        if (auth.currentUser?.uid !== user.uid) return;
         try { await A.sendEmailVerification(user); } catch { emailSent = false; }
+        if (auth.currentUser?.uid !== user.uid) return;
         render(user);
         status((emailSent ? "Account created. Check your inbox and spam folder to verify your email." : "Account created, but verification email could not be sent. Use Resend verification email.") + (profileSaved ? "" : " You can edit your name after verification."), !emailSent || !profileSaved);
       });
@@ -185,17 +192,25 @@ async function start() {
       if (!name) {status("Enter your name.",true);return;}
       act("Saving profile…", async () => {
         const user=auth.currentUser;if (!user?.emailVerified) return;
-        await A.updateProfile(user,{displayName:name}); if (auth.currentUser?.uid===user.uid) render(user); status("Profile saved.");
+        await A.updateProfile(user,{displayName:name});
+        if (auth.currentUser?.uid === user.uid) { render(user); status("Profile saved."); }
       });
     };
     $("logout").onclick = () => act("Signing out…",async () => { await A.signOut(auth); render(null); status("Signed out."); });
     A.onAuthStateChanged(auth, user => {
       ready = true; render(user);
-      if (!busy) status(user ? (user.emailVerified ? "Signed in." : "Please verify your email.") : "Sign in or create a student account.");
-    }, () => {ready=false; control(); status("Could not restore your session. Reload and try again.",true);});
-    $("analytics").disabled = false;
-    $("analytics").onchange = () => { void setAnalytics($("analytics").checked); };
-    try { if (localStorage.getItem("mbbs-analytics-consent") === "yes") { $("analytics").checked = true; void setAnalytics(true); } } catch {}
+      if (!busy || !user) status(user ? (user.emailVerified ? "Signed in." : "Please verify your email.") : "Sign in or create a student account.");
+    }, () => {ready=false; render(null); $("guest").hidden=true; control(); status("Could not restore your session. Reload and try again.",true);});
+    if (ANALYTICS_APPROVED) {
+      $("analytics").disabled = false;
+      $("analytics").onchange = () => { void setAnalytics($("analytics").checked); };
+      try { if (localStorage.getItem("mbbs-analytics-consent") === "yes") { $("analytics").checked = true; void setAnalytics(true); } } catch {}
+    } else {
+      $("analytics").checked = false;
+      $("analytics").disabled = true;
+      $("analytics-status").textContent = "Analytics is disabled pending privacy validation.";
+      try { localStorage.removeItem("mbbs-analytics-consent"); } catch {}
+    }
   } catch { status("Sign-in could not load. Check your internet connection or browser settings and reload.", true); }
 }
 void start();
