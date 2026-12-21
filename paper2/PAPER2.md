@@ -295,7 +295,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 
 - [x] Fracture, including complications · 26 · published, faculty review pending
 - [x] Peripheral nerve injuries · 27 · published, faculty review pending
-- [ ] Upper limb injuries · 27–28
+- [x] Upper limb injuries · 27–28 · published, faculty review pending
 - [ ] Lower limb injuries · 28
 - [ ] Congenital malformations · 29
 - [ ] Orthopaedic infections · 29
@@ -439,7 +439,7 @@ All 14 combined prompts checked, including the breast abscess subpart of Q2. Q5 
 
 ### Chapter 18 · Upper limb injuries · HAQs pp. 27–28
 
-Two 15-mark essays and 14 combined short answers. S1A carries 15/6 in source, retained in combined group. Eight original diagrams. Check Pages for 256 links to 254 distinct answers and Breast S9B.
+Two 15-mark essays and 14 combined short answers. S1A carries 15/6 in source, retained in combined group. Eight original diagrams. Pages verified 0d5ecbcc including Breast S9B. All 18 pages and index matched, 256 links to 254 distinct answers, both modes at 360 and 1280 px.
 
 - [x] [L1 Supracondylar fracture of the humerus](upperlimb.html#L1) · Maheshwari 96–103, 107
 - [x] [L2 Colles’ fracture](upperlimb.html#L2) · Maheshwari 111–114, 116
