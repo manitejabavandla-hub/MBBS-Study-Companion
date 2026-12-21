@@ -52,7 +52,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — verify Chapter 08 deployment of 114 links to 112 distinct answers, then begin Chapter 09 Hernia, HAQs p. 21 LAQ 1A. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — verify the first four Chapter 09 entries on Pages (118 links, 116 distinct answers) then continue p. 21 SAQ 4A hernioplasty and 4B complications of hernia surgery. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -201,7 +201,7 @@ The heading combines question types. Question 1 is explicitly labelled 15 marks.
 
 ### Chapter 08 checklist · Rectum and anal canal · HAQs p. 20
 
-[Pages deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50751358687) verified for the first two answers. The index and all eight chapter files matched commit 3a8acc2. Tested all 99 links at 360 and 1280 px in both modes. Chapter remains in progress.
+[Pages deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50751358687) verified for the first two answers. The index and all eight chapter files matched commit 3a8acc2. Tested all 99 links at 360 and 1280 px in both modes.
 
 [SAQs 2–6 deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50760378426) verified 21 December 2026. The public index and eight chapters matched d93a92c. All 105 links, classification connectors and Chapter 08 drawing widths passed at 360 and 1280 px in both modes.
 
@@ -218,6 +218,21 @@ The heading combines question types. Question 1 is explicitly labelled 15 marks.
 - [x] [13 Imperforate anus](obstruction.html#S7D) · shared answer reviewed, pp. 957–958
 - [x] [14 Painless rectal bleeding](rectum.html#S14) · pp. 945–948, 961–964, 980–983 and [15 Lower GI bleeding differential](rectum.html#S15) · pp. 981–983
 
+[Final Chapter 08 deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50766119525) verified 21 December 2026. All 114 links to 112 unique answers tested in both modes at 360 and 1280 px. Index and eight chapters matched 9176c74.
+
+### Chapter 09 · Hernia · HAQs p. 21
+
+- [x] [LAQ 1A and B](hernia.html#L1) inguinal canal anatomy, causes, clinical features, complications and management · SRB 739–752, 757–762
+- [x] [2A Classification](hernia.html#S2A) and [2B Indirect versus direct](hernia.html#S2B) · 739–749, 755–756
+- [x] [3 Groin swelling differential](hernia.html#S3) · 747–749, 763–764
+- [ ] 4A hernioplasty, 4B complications of surgery
+- [ ] 5 complications including A obstructed and B strangulated hernia. There is no number 6 in the HAQs.
+- [ ] 7 recurrence causes
+- [ ] 8 A pantaloon, B Littre, C Maydl, D Richter, E sliding and the unlettered Spigelian hernia
+- [ ] 9A anatomy of femoral canal, 9B femoral hernia causes, features, differential, treatment and complications
+- [ ] 10A infant umbilical hernia, 10B adult paraumbilical hernia, 10C Mayo’s operation
+- [ ] 11 incisional hernia
+
 ## Part A · Systemic surgery · 50 marks
 
 The gastrointestinal tract heading begins on p. 17. Chapter order follows the question pages.
@@ -229,7 +244,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 - [x] Small intestine and large intestine · 18 · published, faculty review pending
 - [x] Intestinal obstruction · 19 · published, faculty review pending
 - [x] Appendix · 19 · published, faculty review pending
-- [ ] Rectum and anal canal · 20
+- [x] Rectum and anal canal · 20 · published, faculty review pending
 - [ ] Hernia · 21
 - [ ] Abdominal wall, peritoneum and mesentery · 22
 - [ ] Gallbladder and pancreas · 22–23
