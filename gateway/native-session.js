@@ -2,7 +2,7 @@
 (() => {
   const root=document.documentElement;
   const scope=document.querySelector('meta[name="reader-scope"]')?.content;
-  const channel=typeof BroadcastChannel==="function"?new BroadcastChannel("mbbs-native-lease"):null;
+  const channel=typeof BroadcastChannel==="function"?new BroadcastChannel("mbbs-lease"):null;
   globalThis.readerScope=scope;
   let checking=false,ended=false,stopping=false,until=0;
   const hide=()=>root.removeAttribute("data-reading");

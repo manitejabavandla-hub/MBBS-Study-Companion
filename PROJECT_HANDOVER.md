@@ -2,6 +2,11 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Native browser validation fixture
+
+- Added a loopback-only fixture with synthetic identities and in-memory SQLite, and Chromium/WebKit browser tests of the compiled native reader. Tests exercise two registered browser slots, third-browser refusal, account-scoped annotations, consented snapshot upload, second-browser restore of reading location and annotations, competing edits, explicit cloud choice, account isolation, cloud deletion and offline lock. No real Firebase accounts or production traffic. Fixture must never be deployed. Full browser tests still need actual successful CI results.
+- Aligned native reader BroadcastChannel with the existing account logout signal so same-origin open readers lock on logout rather than waiting for lease expiry. Stopped cancelling earlier running validation jobs on newer commits, so the full emulator run can finish. No actual private host, owner UID, live Firestore rules or publication.
+
 ## 22 December 2026 · Native owner dashboard (development)
 
 - Added optional server-configured MBBS_ADMIN_UID to native mode. Verified Firebase identity is checked on every admin call, no administrator access by default, and browser resets require a sign-in within five minutes. Dashboard returns aggregate current reader/browser/cloud-profile counts only, not identities or annotations. Admin reset targets an exact UID and removes only reader registrations; account disabling remains in Firebase Console. No third-party analytics or new tracking is enabled.

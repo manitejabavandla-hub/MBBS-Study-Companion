@@ -40,3 +40,7 @@ The staging test uses Firebase Lite with loopback emulator routing and a Playwri
 Run `node tests/backup-routes.mjs`. It validates portable annotation data and pinned Paper II directory completeness without network access. Before staging publication, additionally use the Firestore emulator to validate verified owner create/read/update/delete, concurrent same-version writes (only one succeeds), missing/invalid fields, oversized payloads, unauthenticated, unverified, cross-account and admin access denial, and list denial. Test upload/download with a synthetic reader backup in Chromium and WebKit. The cloud control uses existing Spark Firestore, no new service. Do not publish the rules or the staging panel until these checks pass. Include staging/backup.js when publishing a tested staging version.
 
 Run `node --test gateway/capacity.test.mjs` for the local 250-account SQLite regression. This is not an HTTP/Firebase load test.
+
+## Native reader end-to-end
+
+With NATIVE_READER_ROOT set to an absolute built app directory, run `python tests/native-browser.py` after installing Playwright Chromium and WebKit. It starts a loopback-only synthetic-auth fixture and closes it for each engine. Never use the fixture for staging or production. The real Firebase emulator suite is separate. No real accounts or private source copies are uploaded.
