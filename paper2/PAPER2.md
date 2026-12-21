@@ -305,7 +305,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 - [x] Metabolic bone disease · 31 · published, faculty review pending
 - [x] Amputations and prosthesis · 31 · published, faculty review pending
 - [x] Miscellaneous affections and regional diseases · 32 · published, faculty review pending
-- [ ] Miscellaneous · 32
+- [x] Miscellaneous · 32 · published, faculty review pending
 - [ ] Anaesthesia · 33
 - [ ] Radiation oncology and chemotherapy · 33
 - [ ] Radiology and imageology · 33
@@ -588,7 +588,7 @@ Eleven entries checked including Q9A (full clinical topic versus causes alone in
 
 ### Chapter 28 · Miscellaneous orthopaedics · HAQs p. 32
 
-18 combined entries checked, including S2A–D, S3A–B and S5A–B. S1 follows EAU safety advice on assisted bladder emptying. S12 deals with bursal anatomy rather than duplicating bursitis. S13 focuses on the three components of deformity. Three original diagrams. Verify Pages, Upper GI L3 and 341 links to 337 answers.
+18 combined entries checked, including S2A–D, S3A–B and S5A–B. S1 follows EAU safety advice on assisted bladder emptying. S12 deals with bursal anatomy rather than duplicating bursitis. S13 focuses on the three components of deformity. Three original diagrams. Pages verified 16b913d6, including Upper GI L3. 341 links to 337 answers, 360 and 1280 px, both modes.
 
 - [x] [S1 Autonomous bladder](orthomisc.html#S1) · Maheshwari 279
 - [x] [S2A Spondylosis](orthomisc.html#S2A) · Maheshwari 297–299
@@ -609,4 +609,18 @@ Eleven entries checked including Q9A (full clinical topic versus causes alone in
 - [x] [S12 Bursa](orthomisc.html#S12) · Maheshwari 301, 326
 - [x] [S13 Triple deformity of the knee](orthomisc.html#S13) · Maheshwari 199–201
 
-Next · Anaesthesia p. 33 S1 common drugs used in general anaesthesia. Audit uppergi.html#S4.
+04 Upper GI · S4 GERD reviewed. Separated investigations, medical and operative care and clarified indications for repair. Next S5.
+
+### Chapter 29 · Anaesthesia · HAQs p. 33
+
+Seven entries including both parts of Q4 and the double-star brachial plexus focus in Q5. SRB 1135–1137 supports postoperative monitoring and regional methods, supplemented with NICE NG180 for analgesia. Verify Pages and Upper GI S4 with 348 links to 344 distinct answers.
+
+- [x] [S1 Common drugs in general anaesthesia](anaesthesia.html#S1) · SRB 1133–1135
+- [x] [S2 General versus regional anaesthesia](anaesthesia.html#S2) · SRB 1133–1137
+- [x] [S3 Local anaesthetics](anaesthesia.html#S3) · SRB 1136–1137
+- [x] [S4A Complications of spinal anaesthesia](anaesthesia.html#S4A) · SRB 1136–1137
+- [x] [S4B Epidural anaesthesia](anaesthesia.html#S4B) · SRB 1136–1137
+- [x] [S5 Nerve blocks · brachial plexus block](anaesthesia.html#S5) · SRB 1136–1137
+- [x] [S6 Postoperative pain management](anaesthesia.html#S6) · SRB 1135–1137
+
+Next · Radiation oncology and chemotherapy p. 33 S1 oxygen effect. Upper GI audit S5 hiatus hernia.
