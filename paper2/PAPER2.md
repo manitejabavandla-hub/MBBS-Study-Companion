@@ -303,7 +303,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 - [x] Arthritis and other degenerative disorders · 30 · published, faculty review pending
 - [x] Affections of the soft tissue · 31 · published, faculty review pending
 - [x] Metabolic bone disease · 31 · published, faculty review pending
-- [ ] Amputations and prosthesis · 31
+- [x] Amputations and prosthesis · 31 · published, faculty review pending
 - [ ] Miscellaneous affections and regional diseases · 32
 - [ ] Miscellaneous · 32
 - [ ] Anaesthesia · 33
@@ -555,7 +555,7 @@ Five entries and four new distinct answers. S4 (four stars) reuses parathyroid.h
 
 ### Chapter 26 · Amputations and prosthesis · HAQs p. 31
 
-Eight entries checked, including both parts of Q1. Q5 “Types of Ankle Foot” is incomplete in the HAQ. Both prosthetic units and AFO designs are covered, with orthoses independently addressed in Q6. Maheshwari 332 discusses both. Two original diagrams. Verify Pages and Upper GI L1 with 312 links to 308 distinct answers.
+Eight entries checked, including both parts of Q1. Q5 “Types of Ankle Foot” is incomplete in the HAQ. Both prosthetic units and AFO designs are covered, with orthoses independently addressed in Q6. Maheshwari 332 discusses both. Two original diagrams. Pages verified 548d4855 including Upper GI L1 with 312 links to 308 distinct answers, 360 and 1280 px, both modes.
 
 - [x] [S1A Above-knee amputation](amputations.html#S1A) · Maheshwari 328–333
 - [x] [S1B Below-knee amputation](amputations.html#S1B) · Maheshwari 328–333
@@ -566,4 +566,22 @@ Eight entries checked, including both parts of Q1. Q5 “Types of Ankle Foot” 
 - [x] [S6 Orthosis](amputations.html#S6) · Maheshwari 332–333
 - [x] [S7 Cervical collar](amputations.html#S7) · Maheshwari 298, 332–333
 
-Next · Miscellaneous affections and regional diseases, p. 32 S1 achondroplasia. Q9A overlaps lowerlimb.html#S3C (causes only), preserve the wider scope. Audit uppergi.html#L2.
+04 Upper GI · L2 perforated duodenal ulcer reviewed. Reduced repetition and moved investigations into management after emergency measures. Next L3 gastric carcinoma.
+
+### Chapter 27 · Miscellaneous affections and regional diseases · HAQs p. 32
+
+Eleven entries checked including Q9A (full clinical topic versus causes alone in lower limb S3C) and Q9B. Q7 standardised as Morrant Baker’s cyst. Two original figures. Verify Pages including Upper GI L2 and 323 links to 319 distinct answers.
+
+- [x] [S1 Achondroplasia](regional.html#S1) · Maheshwari 316–317
+- [x] [S2 Osteogenesis imperfecta](regional.html#S2) · Maheshwari 316–317
+- [x] [S3 Multiple exostoses](regional.html#S3) · Maheshwari 247–248, 317–318
+- [x] [S4 Paget’s disease of bone](regional.html#S4) · Maheshwari 317
+- [x] [S5 Perthes disease](regional.html#S5) · Maheshwari 318–319, 323
+- [x] [S6 Torticollis](regional.html#S6) · Maheshwari 321–322
+- [x] [S7 Morrant Baker’s cyst](regional.html#S7) · Maheshwari 326
+- [x] [S8 Flat foot](regional.html#S8) · Maheshwari 326–327
+- [x] [S9A Genu valgum](regional.html#S9A) · Maheshwari 76–77, 324–325
+- [x] [S9B Genu varum](regional.html#S9B) · Maheshwari 324–325
+- [x] [S10 Avascular necrosis of bone](regional.html#S10) · Maheshwari 318–319
+
+Next · Orthopaedics miscellaneous p. 32 S1 autonomous bladder. Review overlapping questions before generating e.g. 12 bursa versus soft tissue S6 bursitis. Audit uppergi.html#L3 including Sister Joseph nodule.
