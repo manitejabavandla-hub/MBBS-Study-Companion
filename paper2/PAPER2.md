@@ -52,7 +52,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — verify the Chapter 11 deployment through SAQ 9 (158 links, 156 distinct answers), then continue HAQs p. 23 at SAQ 10 carcinoma of pancreas. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — verify the complete Chapter 11 deployment (165 links, 163 distinct answers), then begin Chapter 12 Liver at HAQs p. 23, question 1A surgical anatomy. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -259,7 +259,9 @@ No question category is printed for this section. Unlabelled prompts use SAQ dep
 - [x] [5 Murphy’s sign](biliary.html#V5) · pp. 636, 640 and [6 gallbladder empyema](biliary.html#S6) · pp. 634–639
 - [x] [7A ERCP](biliary.html#S7A) · SRB pp. 643–644, [7B PTC](biliary.html#S7B) · pp. 644, 648–650 and [7C HIDA](biliary.html#S7C) · pp. 636, 640
 - [x] [8A Laparoscopic cholecystectomy](biliary.html#S8A) · pp. 655–659, [8B CBD exploration indications](biliary.html#V8B) · pp. 643–645 and [9 choledochal cyst](biliary.html#S9) · pp. 625–630
-- [ ] 10 pancreatic carcinoma including differential, 11A insulinoma triad, 11B gastrinoma, 12 Ranson score and significance, 13 pancreatic pseudocyst (15/6 annotation within combined list), 14 annular pancreas, 15 Caroli’s disease
+- [x] [10 Pancreatic carcinoma](biliary.html#S10) including differential · SRB pp. 693, 696–700
+- [x] [11A Whipple’s triad](biliary.html#V11A) · p. 693 and [11B gastrinoma](biliary.html#S11B) · pp. 702–704
+- [x] [12 Ranson score](biliary.html#V12) · p. 679, [13 pancreatic pseudocyst](biliary.html#S13) · pp. 682–685, [14 annular pancreas](biliary.html#V14) · pp. 672, 675, 704 and [15 Caroli’s disease](biliary.html#V15) · pp. 630, 653–654
 
 ## Part A · Systemic surgery · 50 marks
 
@@ -275,7 +277,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 - [x] Rectum and anal canal · 20 · published, faculty review pending
 - [x] Hernia · 21 · published, faculty review pending
 - [x] Abdominal wall, peritoneum and mesentery · 22 · published, faculty review pending
-- [ ] Gallbladder and pancreas · 22–23
+- [x] Gallbladder and pancreas · 22–23 · published, faculty review pending
 - [ ] Liver · 23–24
 - [ ] Spleen · 24
 - [ ] Miscellaneous · 24
