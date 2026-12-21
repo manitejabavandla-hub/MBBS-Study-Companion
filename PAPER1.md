@@ -175,6 +175,10 @@ Chapter 16 commit a40804d63aed89c8a2aca5b88c704e022d5ddff2 verified. Pages 50866
 
 Spacing commit 00baf5091529faf8da6d1e2c8ec679562a5ad06a verified, Pages run 50866698281 succeeded. After reload, all 16 SVGs in chapters 08–16 passed the live desktop text bounding-box check in both modes (no label pairs overlapping or labels extending outside the SVG by more than 1 px). This checks text rectangles only, not anatomy, device readability or every leader line. Public total 16/23 chapters, 119 answer entries. Mobile rendering remains unverified because the local browser executable was unavailable. No final completion claim.
 
+### 17 · Neck
+
+HAQ p. 10 Q1, Q2 (3 marks), Q3A/B, Q4, Q5, Q6A/B and Q7 mapped to nine answers. Q1 diagnostic work-up separate. Q5 airway before imaging. Q6A vascular imaging without biopsy. Five branching charts, two original diagrams. SRB 6e selected printed pp. 417, 419–421, 424–426, 427–434 checked, references linked. Q7 differential synthesised by level, no single enumerated SRB list verified. Preserved existing tree style because thyroid.html could not be located on main. Existing 01–16 index unchanged except count. All 03–16 standalone articles matched the index at a319896. Student notes pending faculty review. Live links, layout, mobile, exam length and final audit pending.
+
 ### Next checkpoint
 
-Chapter 17 Neck, HAQ p. 10 Q1 tuberculous lymphadenitis, starting with etiopathogenesis. Located corresponding SRB PDF pp. 443–446. Verify printed numerals and current guidance before drafting. Continue Q2 (3 marks), Q3 A/B, Q4, Q5, Q6 A/B, Q7. Chapters 17–23 remain, followed by outstanding checks and full booklet audit.
+Verify Chapter 17 deployment and modes. Resume Urology shared I/II on HAQ p. 11, Chapter 18 Q1 polycystic kidney disease. Present Q3 and Q4 as long answers first. Chapters 18–23 and final verification remain.
