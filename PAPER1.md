@@ -91,6 +91,10 @@ These results supersede earlier pending desktop checks. All 35 answer links open
 
 Keep 01–05 open for real mobile rendering and handwritten length confirmation. Chapter 04 Q2–4 still lack verified dedicated SRB pages. Do not infer faculty approval.
 
+### 06 · Surgical infections
+
+HAQs pp. 4–5 Q1–17 including Q3 A–D. 20 entries, each linked in theory.html and infections.html. Tetanus 15/6, necrotising fasciitis 6/3, specified 3-mark questions retained. All original numbering and stars checked. Ten trees including three additions and three diagrams including new Hilton and nail sketches. Checked SRB selections listed in the chapter and contemporary guidance. PIRO uses an external source, no dedicated SRB page verified. Revised emergency priorities and test interpretation. Markup and matching articles checked. Deployment, live layout, mobile and actual handwritten length pending.
+
 ### Next checkpoint
 
-Resume Chapter 06 Surgical infections, HAQ p. 4 Q1 Tetanus, aetiology and mode of infection followed by clinical features, management and complications (15/6). Check continuation on p. 5. Chapters 06–13 await retrospective review. Chapters 14–23 await new publication.
+Verify Chapter 06 publication first. Resume Chapter 07 Ulcer, HAQ p. 5 Q1A definition and classification, then B diabetic foot and C Amit Jain classification. Chapters 07–13 await retrospective review. Chapters 14–23 await new publication.
