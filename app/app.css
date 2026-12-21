@@ -189,3 +189,29 @@ dialog blockquote{margin:0 0 16px;border-left:3px solid var(--blue);padding:6px 
 #backupStatus{font-size:15px;overflow-wrap:anywhere}
 #backupStatus:empty{display:none}
 #scope{margin-top:14px}
+
+/* Focus keeps the same header height, then lets it scroll off the page. */
+#focusMode{width:100%;margin:8px 0;background:var(--tint)}
+#exitFocus{display:block;width:100%;min-height:65px;background:none;font-size:14px}
+.focused #bar{position:relative}
+.focused .toolbar{display:none}
+@media(max-width:540px){#exitFocus{min-height:58px}}
+figure svg{cursor:zoom-in;width:100%;max-width:660px;margin:auto;min-width:0}
+.expand{display:block;margin:-10px auto 12px;background:transparent;font:600 14px/1.35 system-ui,sans-serif;padding-inline:14px}
+.expand::before{content:"⤢  " attr(aria-label)}
+body:has(#viewer[open]){overflow:hidden}
+#viewer{width:min(1000px,100%);height:min(96dvh,1024px);max-height:100dvh;max-width:100%;margin:auto;
+ padding:max(12px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+#viewer[open]{display:flex;flex-direction:column}
+#viewer .sheetHead{margin:0 0 8px}
+#viewer .sizeLine{margin:10px 0 0}
+#pan{flex:1;overflow:auto;overscroll-behavior:contain;background:var(--page);color:var(--pen);border-radius:12px;min-height:0}
+#pan svg{display:block;max-width:none!important;height:auto;background:#fffdf5;color:#173870}
+#pan table{border-collapse:separate;border-spacing:0}
+#pan thead th{position:sticky;top:0}
+#pan tbody tr:nth-child(even){background:var(--bg)}
+#pan [data-personal]{cursor:auto}
+@media(max-width:540px){
+ #viewer{height:100dvh;border-radius:0}
+ #viewer .sizeLine button{width:60px}
+}

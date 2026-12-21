@@ -29,6 +29,7 @@
 <svg viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
 </button>
 </div>
+<button hidden id="exitFocus">Exit focus · Tap the page to show controls</button>
 <div id="markBar" hidden>
 <span id="markHelp" role="status">Tap a line or select text.</span>
 <button id="useText" hidden>Mark text</button><button id="myNotes">My notes</button>
@@ -43,6 +44,8 @@
 <output id="fontScale" aria-live="polite"></output><button id="larger" aria-label="Increase text size">A+</button></div>
 <div id="sample">Anatomy and physiology</div>
 <button id="resetSize">Reset size</button>
+<button id="focusMode">Focus mode</button>
+<p class="privacy">Hide the toolbar while reading. Tap the text or press Escape to bring it back.</p>
 </dialog>
 <dialog id="noteSheet" aria-labelledby="noteTitle">
 <div class="sheetHead"><h2 id="noteTitle">My annotation</h2><button id="cancelMark">Cancel</button></div>
@@ -75,6 +78,16 @@
 <button id="pickBackup">Choose a backup to restore</button>
 <p role="status" id="backupStatus"></p>
 <button id="restoreNotes" hidden>Restore new annotations</button>
+</dialog>
+<dialog id="viewer" aria-labelledby="viewerTitle">
+<div class="sheetHead"><h2 id="viewerTitle">Diagram</h2><button id="closeViewer" autofocus>Done</button></div>
+<div id="pan" tabindex="0" role="region" aria-label="Enlarged view"></div>
+<div class="sizeLine">
+<button id="zoomOut" aria-label="Zoom out">−</button>
+<output id="zoomValue" aria-live="polite"></output>
+<button id="zoomIn" aria-label="Zoom in">+</button>
+<button id="fitView">Reset</button>
+</div>
 </dialog>
 </body>
 </html>

@@ -16,6 +16,11 @@ class Node{
   setAttribute(k,v){this[k]=v}
   insertAdjacentHTML(_,html){this.html=html}
   querySelectorAll(){return []}
+  addEventListener(name,listener){this['listen'+name]=listener}
+  get firstElementChild(){return this.children[0]}
+  showModal(){this.open=true}
+  close(){this.open=false;this.onclose?.()}
+  getAttribute(name){return this[name]??null}
   focus(){}
   getBoundingClientRect(){return {top:60,bottom:60,height:1000}}
 }
@@ -311,4 +316,57 @@ test('invalid backups cannot partially write, stale previews and full storage ar
   assert.equal(a.run('applyRestore(pending)'),0);
   assert.equal(a.run('applyRestore(restorePlan(data))'),1);
   assert.equal(a.run('annotations(uid).length'),2);
+});
+test('focus uses the page edge, exits on tap and never carries over to another route',async()=>{
+  const a=await boot();
+  await a.goto('surgery/1/ch1/LAQ');
+  a.ids.type.onclick();
+  a.ids.focusMode.onclick();
+  assert.equal(a.ids.readingSettings.open,false);
+  assert.equal(a.ids.exitFocus.hidden,false);
+  assert.equal(a.run('readingTop()'),0);
+  a.ids.view.listenclick({target:{closest:()=>null}});
+  assert.equal(a.run('focused'),false);
+  assert.equal(a.run('readingTop()'),60);
+  a.ids.focusMode.onclick();
+  await a.goto('subjects');
+  assert.equal(a.ids.exitFocus.hidden,true);
+  assert.equal(a.run('focused'),false);
+});
+test('table and SVG zoom stay bounded and preserve the original content and local paint references',async()=>{
+  const a=await boot();
+  a.ctx.getComputedStyle=()=>({font:'16px system-ui'});
+  const {pan,viewer,zoomValue,zoomIn,zoomOut,fitView,closeViewer}=a.ids;
+  Object.assign(pan,{clientHeight:450,clientWidth:300,scrollHeight:800,scrollWidth:900,scrollTop:0,scrollLeft:0});
+  const diagram={id:'front',fill:'url(#net)','aria-labelledby':'title',cloneNode(){return Object.assign(new Node('svg'),this)}};
+  const table={tagName:'TABLE',cloneNode(){return Object.assign(new Node('table'),this)}};
+  for(const [kind,source] of [['diagram',diagram],['table',table]]){
+    a.ctx.source=source;a.ctx.kind=kind;
+    const container={after(el){this.button=el}};
+    a.ctx.container=container;
+    a.run('addExpand(container,source,kind)');
+    assert.equal(container.button.text,'');
+    assert.equal(container.button['aria-label'],'Enlarge '+kind);
+    container.button.onclick();
+    assert.equal(viewer.open,true);
+    assert.equal(zoomValue.textContent,'100%');
+    assert.equal(zoomOut.disabled,true);
+    for(let i=0;i<10;i++)zoomIn.onclick();
+    assert.equal(zoomValue.textContent,'400%');
+    assert.equal(zoomIn.disabled,true);
+    const copy=pan.firstElementChild;
+    assert.equal(copy.style.width,'400%');
+    if(kind==='diagram'){
+      assert.equal(copy.fill,'url(#viewer-net)');
+      assert.equal(copy['aria-labelledby'],'viewer-title');
+      assert.equal(diagram.fill,'url(#net)');
+      assert.equal(diagram.id,'front');
+    }else assert.match(copy.style.fontSize,/\* 4\)/);
+    zoomOut.onclick();
+    assert.equal(zoomValue.textContent,'300%');
+    fitView.onclick();
+    assert.equal(pan.scrollTop,0);
+    closeViewer.onclick();
+    assert.equal(pan.childElementCount,0);
+  }
 });

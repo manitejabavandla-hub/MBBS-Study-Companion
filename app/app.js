@@ -232,9 +232,29 @@ function loadPage(c,g){
   if(!pages.has(g.asset))pages.set(g.asset,fetchPage(c,g).catch(e=>{pages.delete(g.asset);throw e}));
   return pages.get(g.asset);
 }
+let focused=false;
+function focusReading(on){
+  focused=on;
+  document.body.classList.toggle('focused',on);
+  $('exitFocus').hidden=!on;
+}
+$('focusMode').onclick=()=>{
+  $('readingSettings').close();
+  showMarking(false);
+  focusReading(true);
+  view.focus({preventScroll:true});
+};
+$('exitFocus').onclick=()=>focusReading(false);
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&focused&&!document.querySelector('dialog[open]'))focusReading(false);
+});
+view.addEventListener('click',e=>{
+  if(focused&&!selectedRange()&&!e.target.closest('button,a,svg,[data-personal],table'))focusReading(false);
+});
+function readingTop(){return focused?0:$('bar').getBoundingClientRect().bottom}
 function position(){
   if(!active)return;
-  const top=$('bar').getBoundingClientRect().bottom;
+  const top=readingTop();
   let node=active.nodes[0];
   for(const n of active.nodes){
     if(n.getBoundingClientRect().top<=top+2)node=n;
@@ -257,7 +277,7 @@ function restore(where){
   if(!n)return;
   const box=n.getBoundingClientRect();
   const offset=where.height&&Math.abs(where.height-box.height)>5&&where.offset>0?where.ratio*box.height:where.offset;
-  scrollTo(0,scrollY+box.top-$('bar').getBoundingClientRect().bottom+(Number.isFinite(offset)?offset:0));
+  scrollTo(0,scrollY+box.top-readingTop()+(Number.isFinite(offset)?offset:0));
 }
 addEventListener('scroll',()=>{
   if(!active)return;
@@ -266,6 +286,53 @@ addEventListener('scroll',()=>{
 addEventListener('pagehide',remember);
 document.addEventListener('visibilitychange',()=>{if(document.hidden)remember()});
 
+// Keep inserted controls text-free so offsets of existing annotations never change.
+function addExpand(container,source,kind){
+  const button=el('button','','expand');
+  button.setAttribute('aria-label','Enlarge '+kind);
+  button.setAttribute('aria-haspopup','dialog');
+  button.onclick=()=>openViewer(source,kind);
+  container.after(button);
+  return button;
+}
+const zoomLevels=[100,125,150,200,250,300,400];
+let zoomIndex=0;
+function zoomTo(index){
+  const pan=$('pan'),item=pan.firstElementChild;
+  if(!item||!zoomLevels[index])return;
+  const centerX=(pan.scrollLeft+pan.clientWidth/2)/pan.scrollWidth;
+  const centerY=(pan.scrollTop+pan.clientHeight/2)/pan.scrollHeight;
+  zoomIndex=index;
+  const percent=zoomLevels[index]+'%';
+  item.style.width=percent;
+  if(item.tagName==='TABLE')item.style.fontSize='calc(1rem * var(--scale,1) * '+zoomLevels[index]/100+')';
+  $('zoomValue').textContent=percent;
+  $('zoomOut').disabled=$('fitView').disabled=index===0;
+  $('zoomIn').disabled=index===zoomLevels.length-1;
+  pan.scrollLeft=index?pan.scrollWidth*centerX-pan.clientWidth/2:0;
+  pan.scrollTop=index?pan.scrollHeight*centerY-pan.clientHeight/2:0;
+}
+function openViewer(source,kind){
+  const copy=source.cloneNode(true);
+  if(kind==='diagram')copy.style.font=getComputedStyle(source).font;
+  // SVG labels and paint servers must remain local to the copy.
+  for(const node of [copy,...copy.querySelectorAll('*')]){
+    if(node.id)node.id='viewer-'+node.id;
+    const label=node.getAttribute('aria-labelledby');
+    if(label)node.setAttribute('aria-labelledby',label.split(/\s+/).map(id=>'viewer-'+id).join(' '));
+    const fill=node.getAttribute('fill');
+    if(fill?.startsWith('url(#'))node.setAttribute('fill',fill.replace('url(#','url(#viewer-'));
+  }
+  $('viewerTitle').textContent=kind==='diagram'?'Diagram':'Table';
+  $('pan').replaceChildren(copy);
+  $('viewer').showModal();
+  zoomTo(0);
+}
+$('zoomIn').onclick=()=>zoomTo(zoomIndex+1);
+$('zoomOut').onclick=()=>zoomTo(zoomIndex-1);
+$('fitView').onclick=()=>zoomTo(0);
+$('closeViewer').onclick=()=>$('viewer').close();
+$('viewer').onclose=()=>$('pan').replaceChildren();
 function localLinks(root,c){
   for(const a of root.querySelectorAll('a[href]')){
     const href=a.getAttribute('href');
@@ -280,6 +347,11 @@ function localLinks(root,c){
   }
   for(const table of root.querySelectorAll('table')){
     const wrapper=el('div','','wide');table.replaceWith(wrapper);wrapper.append(table);
+    addExpand(wrapper,table,'table');
+  }
+  for(const svg of root.querySelectorAll('figure svg')){
+    const button=addExpand(svg.closest('figure'),svg,'diagram');
+    svg.onclick=()=>button.click();
   }
 }
 async function reader(r,where,version){
@@ -332,6 +404,8 @@ async function reader(r,where,version){
 function render(r,where){
   const version=++revision;
   if($('readingSettings').open)$('readingSettings').close();
+  focusReading(false);
+  if($('viewer').open)$('viewer').close();
   resetNotes();
   active=null;current=r.key;
   const home=r.key==='subjects';
