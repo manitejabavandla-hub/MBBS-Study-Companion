@@ -314,3 +314,6 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 
 - AETCOM appears in the outline but has no separate question section before the PDF ends on p. 33.
 - Urology on pp. 11–12 explicitly applies to both papers. The Paper I tracker already lists kidneys and ureter, bladder and urethra, prostate and seminal vesicle, and penis, testis and scrotum. Coordinate reuse before linking or duplicating these sections.
+
+### Retrospective management and length review
+01 Thyroid · reviewed 13 entries for scope. Tightened L1 and L2 individually, clarified management in S1A–C, S3–5 and added the operative decision tree in S4. Retain the focused test, complication, procedure and emergency answers. Verify deployment before counting the revision. Next review 02 Parathyroid, first entry, then subsequent published chapters in order. Check LAQs for repeated points and excessive handwriting burden including figures. No fixed percentage cuts. Chapter 11 has five examples revised, not a full review.
