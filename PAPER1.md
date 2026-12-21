@@ -23,7 +23,7 @@ Student notes pending faculty review. Checked boxes indicate deployment.
 - [x] Bladder and urethra (shared)
 - [x] Prostate (shared)
 - [x] Penis, testis and scrotum (shared)
-- [ ] Thoracic surgery
+- [x] Thoracic surgery
 - [ ] Neurosurgery
 
 
@@ -209,6 +209,12 @@ Chapter 21 commit 05ad2e5c797f639b38cc6125f6a3e149de3d501e verified. Pages 50870
 
 HAQ p. 13 Q1–7 and separate Q1 stove-in chest. Three SAQs and five 3-mark answers. One original flail diagram, one branching tree. SRB printed pp. 1098–1099, 1101–1105, 1112, 1125 and PDF p. 1112 (printed numeral unclear). Current definition, emergency decompression and pleural drainage checked against linked sources. Student revision notes pending faculty review. Mobile, handwritten length and final audit pending.
 
+Chapter 22 commit 47eb786dc39b5cb410e764ff7ce48ab1fbe203e0 verified. Pages 50920113601 succeeded. All eight live links and both modes at 1363 px passed the desktop checks with no measured horizontal overflow or diagram label collisions.
+
+### 23 · Neurosurgery
+
+HAQ p. 13 Q1 A/B, Q2, Q3, Q4 (6/3), Q5 and Q6. Five SAQ entries and two VSAQs. Five trees, one original CT comparison. Selected SRB printed pp. 1078–1082 and 1084–1086 plus linked guidelines. Checked surgical thresholds, non-testable GCS components and CSF leak guidance. Student revision notes pending faculty review. Live, mobile, handwritten length and final review pending.
+
 ### Next checkpoint
 
-Verify 22 live and both modes. Then p. 13 Neurosurgery Q1A extradural haematoma through Q6. Finish audit before pausing.
+Verify Chapter 23 live and audit HAQs pp. 2–13 against all 23 chapters, including outstanding source and layout checks. No Paper II changes.
