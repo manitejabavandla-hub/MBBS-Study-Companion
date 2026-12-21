@@ -2,7 +2,7 @@
 
 ## Classification and diagram standard
 
-Use the connected .classification trees from thyroid.html for types, subtypes, grades and stages. Keep separate labelled anatomical and operative drawings where useful. Chapters 01–07 passed local checks for 48 trees in both modes at 360 and 1280 px. Added fibroadenoma, phyllodes, achalasia and oesophageal atresia drawings. Deployment verification pending.
+Use the connected .classification trees from thyroid.html for types, subtypes, grades and stages. Keep separate labelled anatomical and operative drawings where useful. Chapters 01–07 passed local checks for 48 trees in both modes at 360 and 1280 px. Added fibroadenoma, phyllodes, achalasia and oesophageal atresia drawings. [Pages run](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50750825597) verified against all eight published HTML files and 97 links in both modes.
 
 Student revision notes pending faculty review. Based on Surgery HAQs, first edition (2025), printed pp. 14–33. A checked chapter means published and verified. Question checks below mean the draft covers the prompt.
 
@@ -52,7 +52,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — start Chapter 08, Rectum and anal canal, HAQs p. 20, LAQ 1A surgical anatomy of rectum (SRB pp. 942–943). Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — check the Chapter 08 deployment of rectum.html and index.html (99 entries) then continue HAQs p. 20, SAQ 2 colostomy (SRB pp. 901–907). Keep the in-progress label until all prompts below are checked. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -201,8 +201,9 @@ The heading combines question types. Question 1 is explicitly labelled 15 marks.
 
 ### Chapter 08 checklist · Rectum and anal canal · HAQs p. 20
 
-- [ ] LAQ 1A surgical anatomy of rectum, 1B rectal carcinoma (pathogenesis, risk factors, types, clinical features, investigations, spread, staging and treatment)
-- [ ] 1 colonoscopy, 2 colostomy (types, indications, advantages and complications), 3 rectal prolapse (types, causes and treatment)
+- [x] [LAQ 1A surgical anatomy of rectum](rectum.html#L1) (SRB pp. 942–943, 945–952), 1B rectal carcinoma (pathogenesis, risk factors, types, clinical features, investigations, spread, staging and treatment)
+- [x] [1 colonoscopy](rectum.html#S1) (SRB pp. 945–946) at combined-list depth
+- [ ] 2 colostomy (types, indications, advantages and complications), 3 rectal prolapse (types, causes and treatment)
 - [ ] 4 haemorrhoids or piles (definition, aetiology, classification, clinical features, complications, investigations and treatment)
 - [ ] 5 anorectal abscess, A perianal and B ischiorectal abscess
 - [ ] 6 fistula in ano including Goodsall’s rule
