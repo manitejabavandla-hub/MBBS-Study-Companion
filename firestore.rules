@@ -25,6 +25,25 @@ service cloud.firestore {
         && request.resource.data.updatedAt == request.time;
       allow delete: if verified() && request.auth.uid == uid;
     }
+    // Cloud transfer is private even from the profile directory administrator.
+    match /mbbsAnnotationBackups/{uid} {
+      function owner() { return verified() && request.auth.uid == uid; }
+      function validBackup() {
+        return request.resource.data.keys().hasOnly(['format','payload','version','updatedAt'])
+          && request.resource.data.format == 'mbbs-annotations-v1'
+          && request.resource.data.payload is string
+          && request.resource.data.payload.size() <= 200000
+          && request.resource.data.version is int
+          && request.resource.data.version > 0
+          && request.resource.data.version <= 2147483647
+          && request.resource.data.updatedAt == request.time;
+      }
+      allow get: if owner();
+      allow create: if owner() && validBackup() && request.resource.data.version == 1;
+      allow update: if owner() && validBackup()
+        && request.resource.data.version == resource.data.version + 1;
+      allow delete: if owner();
+    }
     // No web client access to any other path, including notes and leases.
     match /{path=**} {
       allow read, write: if false;

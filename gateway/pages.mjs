@@ -1,16 +1,21 @@
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
+import { isAbsolute, join } from "node:path";
+import { paperRoutes } from "./routes.mjs";
 
+// An optional private, pinned medical checkout preserves the latest authors' files.
+// The account shell and scripts always come from this development release.
+const contentRoot = process.env.NOTES_ROOT;
+if (contentRoot && !isAbsolute(contentRoot)) throw Error("NOTES_ROOT must be absolute");
+const read = path => readFileSync(new URL("../" + path, import.meta.url), "utf8");
+const readNote = path => contentRoot ? readFileSync(join(contentRoot,path),"utf8") : read(path);
+const listPaper = contentRoot ? readdirSync(join(contentRoot,"paper2")) : readdirSync(new URL("../paper2/",import.meta.url));
 const chapters = [
   "arteries", "bladder", "burns", "genitalia", "infections", "kidneys", "lymph", "misc",
   "neck", "neoplasms", "nutrition", "oral-cavity", "prostate", "salivary", "skin",
   "surgery", "swellings", "theory", "ulcer", "veins", "wounds",
-  ...["appendix", "biliary", "boneinfection", "breast", "congenital", "fractures",
-    "hernia", "index", "intestine", "liver", "lowerlimb", "miscellaneous", "nerves",
-    "obstruction", "operative", "parathyroid", "peritoneum", "rectum", "spleen",
-    "thyroid", "uppergi", "upperlimb"].map(name => "paper2/" + name)
+  ...paperRoutes(readNote("paper2/index.html"),listPaper)
 ];
-const read = path => readFileSync(new URL("../" + path, import.meta.url), "utf8");
 const index = read("index.html");
 const start = index.indexOf('<section id="mbbs-account"');
 const end = index.indexOf('</section><a class="surg"');
@@ -46,7 +51,7 @@ function protect(html) {
   return result;
 }
 export const notes = new Map([["/study.html", protect(study)]]);
-for (const name of chapters) notes.set("/" + name + ".html", protect(read(name + ".html")));
+for (const name of chapters) notes.set("/" + name + ".html", protect(readNote(name + ".html")));
 export const scripts = new Map([
   ["/account.mjs", read("account.mjs")],
   ["/reader.js", read("gateway/reader.js")]

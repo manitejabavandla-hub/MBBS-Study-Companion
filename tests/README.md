@@ -34,3 +34,7 @@ npx --yes firebase-tools@16.0.1 emulators:exec --only auth,firestore --project d
 ```
 
 The staging test uses Firebase Lite with loopback emulator routing and a Playwright relay for cross-port Firestore requests. It tests SDK and rules behavior, not production CORS. The emulator fixture grants a disposable role and removes it. Never use emulator credentials on a real project. Re-run the normal browser suite without --stage for the existing homepage and gateway. Only the three static staging files belong on the Pages test path. See [the iPad guide](../IPAD_SETUP.md) for the manual console operations.
+
+## Annotation transfer and current chapter discovery
+
+Run `node --experimental-default-type=module tests/backup-routes.mjs`. It validates portable annotation data and pinned Paper II directory completeness without network access. Before staging publication, additionally use the Firestore emulator to validate verified owner create/read/update/delete, concurrent same-version writes (only one succeeds), missing/invalid fields, oversized payloads, unauthenticated, unverified, cross-account and admin access denial, and list denial. Test upload/download with a synthetic reader backup in Chromium and WebKit. The cloud control uses existing Spark Firestore, no new service. Do not publish the rules or the staging panel until these checks pass. Include staging/backup.js when publishing a tested staging version.

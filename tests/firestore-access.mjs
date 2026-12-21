@@ -9,10 +9,10 @@ assert.equal(signup.status,200);
 const {idToken,localId} = await signup.json();
 assert.ok(idToken && localId);
 for (const token of [null,idToken]) {
-  for (const path of ["mbbsAdmins/","mbbsTestProfiles/","notes/"]) {
+  for (const path of ["mbbsAdmins/","mbbsTestProfiles/","mbbsAnnotationBackups/","notes/"]) {
     const res = await fetch("http://127.0.0.1:8080/v1/projects/demo-mbbs-local/databases/(default)/documents/"+path+localId,
       {headers:token?{Authorization:"Bearer "+token}:{}});
     assert.equal(res.status,403,path);
   }
 }
-console.log("PASS signed-out and unverified requests denied on roles, profiles and notes");
+console.log("PASS signed-out and unverified requests denied on roles, profiles, backups and notes");

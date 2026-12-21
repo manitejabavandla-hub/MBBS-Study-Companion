@@ -48,3 +48,7 @@ The Firebase SDK can confirm a request, not arrival in the inbox. The updated co
 - Firestore here is for opt-in test profiles and administrator membership only. No web client can write roles. Other client access is denied by these rules. Never put restricted notes on GitHub Pages. Production reader enforcement requires a trusted server with HTTPS and persistent storage. This setup does not move or secure public releases.
 
 [Firebase Firestore setup](https://firebase.google.com/docs/firestore/quickstart) · [Rules editor](https://firebase.google.com/docs/firestore/security/get-started) · [Locations](https://firebase.google.com/docs/firestore/locations)
+
+## 5. Annotation backup transfer (development only)
+
+Do not publish the expanded rules until the emulator and browser checks in tests/README.md pass. After the tested release, use Pen → My notes in the continuous reader to export a backup file. In the staging account, use Private annotation transfer to save the file to your verified account (200 KB limit). A new upload replaces the cloud snapshot only at the next revision. On another device sign into the same account, download the backup and restore in the reader. Keep a private local copy; the cloud is not end-to-end encrypted. This is manual transfer, not automatic in-reader sync. Only the verified owner may access the backup; the admin directory has no backup access. Verify that with a second account before inviting students.
