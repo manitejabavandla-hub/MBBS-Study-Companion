@@ -351,19 +351,17 @@ Checked questions 1–5 and the bracketed Kehr’s sign as a separate linked not
 
 03 Breast · L1 edited for recall, including investigations under management and connected axillary levels. Check the published L1 before continuing at S2 acute bacterial mastitis. No fixed percentage cuts.
 
-### Chapter 14 · Miscellaneous · HAQs p. 24 · draft checkpoint
-Q1 ERAS (expanded in the HAQ as “Early recovery after surgery”). SRB 6e p. 562 covers individual measures including analgesia, mobility, respiratory physiotherapy and thromboprophylaxis in the context of peritonitis. No standalone ERAS section verified. Use [ASCRS and SAGES 2023](https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982010/all/Enhanced_Recovery_After_Colon_and_Rectal_Surgery_from_ASCRS_and_SAGES__2023_) for the elective colorectal example.
+03 Breast L1 verified at 6b709aa. S2 mastitis and breast abscess reviewed, investigations under management, separate drainage. Next review S3 ANDI.
 
-- **Enhanced recovery after surgery** is a coordinated perioperative pathway to reduce surgical stress and restore function safely.
-- **Before surgery** explain recovery goals and discharge criteria. Assess nutrition, anaemia, frailty and comorbidity to guide optimisation.
-- Encourage smoking cessation and prehabilitation in selected high-risk patients.
-- Avoid prolonged fasting. Follow anaesthesia instructions on clear fluids, carbohydrate drinks and aspiration risk.
-- **During surgery** use appropriately timed antibiotic prophylaxis and risk-based thromboprophylaxis.
-- Prefer minimally invasive surgery when appropriate. Maintain normothermia and avoid both fluid overload and hypovolaemia.
-- Combine opioid-sparing analgesia with nausea prophylaxis. Avoid routine nasogastric decompression after uncomplicated elective colorectal resection.
-- **After surgery** offer oral feeding within 24 hours when safe. Mobilise early with assistance.
-- Remove unnecessary tubes and catheters promptly, accounting for pelvic surgery and retention risk.
-- **Discharge pathway** stable observations → tolerating oral intake → pain controlled orally → safe mobility and support → written warning signs and follow-up.
-- Fever, increasing pain, tachycardia or persistent ileus requires reassessment for a complication such as leakage before discharge.
+### Chapter 14 · Miscellaneous · HAQs p. 24
+Nine prompts, stars and order checked. No marks or category specified for this list. SAQ depth is an editorial study target. SRB p. 562 corroborates selected recovery measures only, so the ERAS pathway cites ASCRS/SAGES separately. No shared urology answer duplicated. Local index has 192 question links to 190 distinct answers. Verify public files before checking off the chapter. Next new HAQ is Operative Surgery Q1, p. 25.
 
-Resume at Q2A SOFA and Q2B APACHE II. Incorporate Q1 above into the combined chapter before indexing. No Miscellaneous answers live yet.
+- [x] [S1 Enhanced recovery after surgery (ERAS)](miscellaneous.html#S1) · SRB 562 (selected measures only) · ASCRS/SAGES guidance
+- [x] [S2A Sequential Organ Failure Assessment (SOFA)](miscellaneous.html#S2A) · SRB 43
+- [x] [S2B APACHE II score](miscellaneous.html#S2B) · SRB 560, 679
+- [x] [S3 White bile](miscellaneous.html#S3) · SRB 1178
+- [x] [S4A Foley’s catheter](miscellaneous.html#S4A) · SRB 990, 1152
+- [x] [S4B Pigtail catheter](miscellaneous.html#S4B) · SRB 592–593
+- [x] [S5 Causes of haematuria](miscellaneous.html#S5) · SRB 993–994
+- [x] [S6 Graft rejection](miscellaneous.html#S6) · SRB 328–329
+- [x] [S7 Immunosuppressive therapy](miscellaneous.html#S7) · SRB 328–329, 1129
