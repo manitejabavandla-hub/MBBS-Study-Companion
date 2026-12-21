@@ -298,7 +298,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 - [x] Upper limb injuries · 27–28 · published, faculty review pending
 - [x] Lower limb injuries · 28 · published, faculty review pending
 - [x] Congenital malformations · 29 · published, faculty review pending
-- [ ] Orthopaedic infections · 29
+- [x] Orthopaedic infections · 29 · published, faculty review pending
 - [ ] Bone tumours · 30
 - [ ] Arthritis and other degenerative disorders · 30
 - [ ] Affections of the soft tissue · 31
@@ -486,7 +486,7 @@ Four combined answers. Three original figures. S3 uses the standard Denis Browne
 
 ### Chapter 21 · Orthopaedic infections · HAQs p. 29
 
-Both LAQs and nine combined short answers checked, including both 3 and 6 subparts. Four original figures. Verify Pages with 281 links to 278 distinct answers.
+Both LAQs and nine combined short answers checked, including both 3 and 6 subparts. Four original figures. Pages verified dfd338f7, index and 21 chapters matched. All 281 links to 278 distinct answers passed at 360 and 1280 px in both modes.
 
 - [x] [L1 Acute pyogenic osteomyelitis](boneinfection.html#L1) · Maheshwari 168–175
 - [x] [L2 Pott’s disease · spinal tuberculosis](boneinfection.html#L2) · Maheshwari 182–194
@@ -500,4 +500,4 @@ Both LAQs and nine combined short answers checked, including both 3 and 6 subpar
 - [x] [S6B Psoas abscess](boneinfection.html#S6B) · Maheshwari 187–191
 - [x] [S7 Tuberculosis of the knee](boneinfection.html#S7) · Maheshwari 182–185, 199–202
 
-Next · Bone tumours p. 30 LAQ 1 classification and osteogenic sarcoma. Breast audit next second S9A (S9A-r).
+Next · Bone tumours p. 30 LAQ 1 classification and osteogenic sarcoma. Breast audit next second S9A (S9A-r). Review omission criteria including unifocal ductal histology and endocrine therapy against ASCO 2025 Table 1, DOI 10.1200/JCO-25-00099.
