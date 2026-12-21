@@ -161,6 +161,10 @@ Chapter 14 commit 04c956e261f5bf38e0185c7867cf3d0e0b6100e6 verified. Pages run 5
 
 The public index shows 14/23 chapters, 105 Paper I entries. All 45 links in 08–14 opened their articles. At 1363 px both handwriting and hybrid modes rendered 64 trees with 356 connector styles and 13 SVGs. No horizontal overflow detected on inspected nodes, limbs, lists, articles or SVGs. Parkland search found the 3-mark VSAQ. This supersedes earlier deployment and desktop pending notes. Mobile, detailed visual overlap, handwritten length and listed source gaps remain open.
 
+### 15 · Oral cavity and faciomaxillary diseases
+
+HAQ p. 9, Q4 erythroplakia and carcinoma tongue (15/6), Q1 ranula, Q2 leukoplakia, Q3 premalignant conditions, Q5 clefts, Q6 epulis, Q7 A/B ameloblastoma and its older name, Q8 dentigerous cyst, Q9 tongue-tie and Q10 noma. Ten matching articles in oral-cavity.html and theory.html. Eleven branching trees and two original drawings. Staging investigations separate for Q4. Sources include selected printed SRB pp. 339–342, 350–352, 357–360 and 381–385 plus linked references. Q3 textbook list also read on PDF p. 373, printed numeral not confirmed there. Print length, mobile layout, live checks and final audit pending. Student revision notes pending faculty review.
+
 ### Next checkpoint
 
-Chapter 15 Oral cavity and faciomaxillary diseases, HAQ p. 9 Q1 ranula. Present Q4 first as the LAQ. Chapters 15–23 await publication.
+Verify Chapter 15 deployment and both modes. Resume Chapter 16 Salivary glands, HAQ p. 10 Q1. Chapters 16–23 await publication.
