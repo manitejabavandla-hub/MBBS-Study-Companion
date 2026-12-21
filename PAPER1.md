@@ -19,7 +19,7 @@ Student notes pending faculty review. Checked boxes indicate deployment.
 - [x] Oral cavity
 - [x] Salivary glands
 - [x] Neck
-- [ ] Kidneys and ureter (shared)
+- [x] Kidneys and ureter (shared)
 - [ ] Bladder and urethra (shared)
 - [ ] Prostate (shared)
 - [ ] Penis, testis and scrotum (shared)
@@ -185,6 +185,12 @@ Chapter 17 a0585a2097f625020e2a5856db0a31904ff5ab45 verified, Pages 50867988521 
 
 HAQ p. 11 Q1–8. Two long answers covering Q3 A–D including ESWL (3 marks) and PCNL, Q4 A/B including both pyelograms. Six short answers. Q6 ambiguous “d/” covered as diagnosis and differential. Eight branching charts, original hydronephrosis and horseshoe sketches. Selected printed SRB pp. 986–987, 993–994, 998–1000, 1002–1007, 1011–1015 and linked clinical guidance reviewed. Updated adult stone thresholds, infected obstruction, drug-sensitive renal TB duration and protocol-specific Wilms therapy. Student revision notes pending faculty review. Verify live, mobile and handwritten length before final audit.
 
+Chapter 18 commit d6400143eaa3e248ad8920d0bb91e549396eeaab verified. Pages 50868924985 succeeded. Eight links opened. At 1363 px both modes showed 33 branch connectors with no inspected overflow or SVG text overlap. Mobile and final audit pending.
+
+### 19 · Urinary bladder and urethra · shared I/II
+
+HAQ p. 11 Q1–6 including Q3 A/B, Q4 A/B. Eight articles, two explicit 3-mark answers, eight trees, original bladder leak comparison. Selected SRB printed pp. 1019–1027 and 1041–1044 checked. No dedicated SRB bladder diverticulum passage verified. External clinical review linked. Student notes pending faculty review. Mobile, length, live and final audit pending.
+
 ### Next checkpoint
 
-Verify Chapter 18, then shared Chapter 19 HAQ p. 11 Q1 vesical calculus types. Chapters 19–23 and final audit remain.
+Verify Chapter 19 deployment and both modes. Chapter 20 shared Urology p. 12 Q1A causes of acute retention. Chapters 20–23 and final audit remain.
