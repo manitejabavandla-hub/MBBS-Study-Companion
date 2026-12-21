@@ -46,7 +46,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — start Chapter 07, Appendix, HAQs p. 19, question 1A differential diagnosis of a right iliac fossa mass. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — verify appendix.html on GitHub Pages and retest all four answers before Chapter 08. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -174,14 +174,21 @@ The combined SAQ and VSAQ section restarts at question 1 after GAVE. Preserve al
 
 ### Chapter 07 checklist · Appendix · HAQs p. 19 · SRB chapter 24
 
-The heading combines question types. Preserve the explicit 15/6 label on question 1 and give questions 2–4 SAQ depth.
+The heading combines question types. Question 1 is explicitly labelled 15 marks. Questions 2–4 use SAQ depth, including the two 3m entries.
 
-- [ ] 1A differential diagnosis of a right iliac fossa mass
-- [ ] 1B surgical anatomy of the appendix
-- [ ] 1C acute appendicitis (aetiopathogenesis, clinical features, investigations, differential diagnosis, complications and management)
-- [ ] 2 appendicular mass or lump (clinical features, investigations and treatment)
-- [ ] 3 Ochsner–Sherren regimen
-- [ ] 4 post-appendicectomy faecal fistula
+- [x] 1A differential diagnosis of a right iliac fossa mass
+- [x] 1B surgical anatomy of the appendix
+- [x] 1C acute appendicitis (aetiopathogenesis, clinical features, investigations, differential diagnosis, complications and management)
+- [x] 2 appendicular mass or lump (clinical features, investigations and treatment)
+- [x] 3 Ochsner–Sherren regimen
+- [x] 4 post-appendicectomy faecal fistula
+
+[Appendix](appendix.html) · One three-part LAQ and three short answers with four original diagrams. All prompts checked against HAQs p. 19. Local links, search and both reading modes checked at 360 and 1280 pixels. Faculty review pending. Deployment pending.
+
+- [LAQ 1 · Right iliac fossa mass, surgical anatomy and acute appendicitis](appendix.html#L1) · SRB pp. 928–938, 940–941
+- [SAQ 2 · Appendicular mass or lump](appendix.html#S2) · SRB pp. 937–938
+- [SAQ 3 · Ochsner–Sherren regimen](appendix.html#S3) · SRB pp. 937–938
+- [SAQ 4 · Post-appendicectomy faecal fistula](appendix.html#S4) · SRB pp. 935, 937–938, 941
 
 ## Part A · Systemic surgery · 50 marks
 
