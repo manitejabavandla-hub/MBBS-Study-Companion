@@ -320,3 +320,21 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 
 For management questions, put Investigations inside Management as a clearly labelled subsection before conservative and operative treatment. Prioritise urgent stabilisation or intervention when necessary. Give each test’s purpose and decisive finding. If investigations are an explicit separate subpart, preserve that heading and cross-reference it under Management without duplication. Apply to prior and future chapters.
 01 Thyroid · previous revision verified live at 5f05194. Updated heading order for L1, L2, S1A–C, S3–5 and S7. Keep investigations integrated with each complication in S6A. Next review 02 Parathyroid.
+
+02 Parathyroid and adrenals · all six reviewed. Moved investigations into management and separated treatment priorities. Next review 03 Breast, first entry.
+
+### Chapter 12 · Liver · HAQs pp. 23–24
+All 12 prompts checked in the combined section, including both lettered pairs. Three original labelled figures. Verify Pages, the revised Parathyroid page and 177 links to 175 distinct answers before closing. Next HAQ is Spleen 1 including Kehr’s sign on p. 24.
+
+- [x] [S1A Surgical anatomy of the liver](liver.html#S1A) · SRB 584–585, 621
+- [x] [S1B Liver trauma](liver.html#S1B) · SRB 586–589
+- [x] [S2 Pyogenic liver abscess](liver.html#S2) · SRB 593–594
+- [x] [S3 Amoebic liver abscess](liver.html#S3) · SRB 589–593
+- [x] [S4 Hydatid cyst of the liver](liver.html#S4) · SRB 594–598
+- [x] [S5 Hepatocellular carcinoma](liver.html#S5) · SRB 599–604
+- [x] [S6 Child–Turcotte–Pugh score](liver.html#S6) · SRB 615
+- [x] [S7 Transjugular intrahepatic portosystemic shunt (TIPSS)](liver.html#S7) · SRB 612, 614–617
+- [x] [S8 Budd–Chiari syndrome](liver.html#S8) · SRB 619–620
+- [x] [S9A Signs of liver cell failure](liver.html#S9A) · SRB 609, 620
+- [x] [S9B Liver transplantation](liver.html#S9B) · SRB 331–333
+- [x] [S10 Hepatorenal syndrome](liver.html#S10) · SRB 620
