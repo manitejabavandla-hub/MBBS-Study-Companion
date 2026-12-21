@@ -46,7 +46,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — continue uppergi.html at SAQ 4 GERD, HAQs p. 17, after the three LAQs. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — continue uppergi.html at SAQ 12 surgical anatomy of stomach, HAQs p. 17. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -78,9 +78,9 @@ The gastrointestinal tract heading begins here. Keep questions 15–23 on p. 18 
 - [x] LAQ 1A dysphagia causes and differential diagnosis, 1B lower-third oesophageal cancer (etiopathogenesis, presentation, investigations and treatment)
 - [x] LAQ 2 perforated duodenal ulcer (cause, mechanism, clinical features, management and complications)
 - [x] LAQ 3 gastric carcinoma (risk factors, premalignant lesions, pathogenesis, clinical features including Sister Mary Joseph nodule, staging, spread, investigations and treatment)
-- [ ] 4 GERD (pathogenesis, features, management and complications), 5 hiatus hernia, 6 Barrett oesophagus
-- [ ] 7A Plummer–Vinson syndrome, 7B achalasia, 7C barium swallow
-- [ ] 8A strictures, 8B atresia, 9 Boerhaave syndrome, 10 congenital diaphragmatic hernia, 11 tracheo-oesophageal fistula
+- [x] 4 GERD (pathogenesis, features, management and complications), 5 hiatus hernia, 6 Barrett oesophagus
+- [x] 7A Plummer–Vinson syndrome, 7B achalasia, 7C barium swallow
+- [x] 8A strictures, 8B atresia, 9 Boerhaave syndrome, 10 congenital diaphragmatic hernia, 11 tracheo-oesophageal fistula
 - [ ] 12 stomach anatomy with blood supply and lymphatic drainage, 13A causes of massive haematemesis, 13B acute duodenal ulcer bleeding (causes, presentation, diagnosis and management), 14 highly selective vagotomy and advantages
 - [ ] 15 Mallory–Weiss syndrome, 16A gastric outlet obstruction (causes, features, electrolytes and management), 16B teapot stomach
 - [ ] 17 GIST, 18 gastric trichobezoar, 19 idiopathic hypertrophic pyloric stenosis
@@ -89,11 +89,22 @@ The gastrointestinal tract heading begins here. Keep questions 15–23 on p. 18 
 
 #### Chapter 04 progress
 
-[Oesophagus and stomach](uppergi.html) · Three LAQs tested locally in both modes. Short answers and final publication verification pending · Student revision notes pending faculty review.
+[Oesophagus and stomach](uppergi.html) · 3 LAQs and SAQs 4–11 tested in both modes. SAQs 12–23 and final verification pending · Student revision notes pending faculty review.
 
 - [LAQ 1 · Dysphagia and lower-third oesophageal cancer](uppergi.html#L1)
 - [LAQ 2 · Perforated duodenal ulcer](uppergi.html#L2)
 - [LAQ 3 · Gastric carcinoma](uppergi.html#L3)
+- [SAQ 4 · Gastro-oesophageal reflux disease](uppergi.html#S4)
+- [SAQ 5 · Hiatus hernia](uppergi.html#S5)
+- [SAQ 6 · Barrett oesophagus](uppergi.html#S6)
+- [SAQ 7A · Plummer–Vinson syndrome](uppergi.html#S7A)
+- [SAQ 7B · Achalasia cardia](uppergi.html#S7B)
+- [SAQ 7C · Barium swallow](uppergi.html#S7C)
+- [SAQ 8A · Oesophageal strictures](uppergi.html#S8A)
+- [SAQ 8B · Oesophageal atresia](uppergi.html#S8B)
+- [SAQ 9 · Boerhaave syndrome](uppergi.html#S9)
+- [SAQ 10 · Congenital diaphragmatic hernia](uppergi.html#S10)
+- [SAQ 11 · Tracheo-oesophageal fistula](uppergi.html#S11)
 
 ## Part A · Systemic surgery · 50 marks
 
