@@ -83,6 +83,14 @@ Chapter 04 commit cb4d86d0bd2937c502c8bc25854249a2b84f1f62 verified. Pages run 5
 
 HAQs p. 4. Q1 A/B/C (4+5+6), Q2 compartment syndrome, Q3 raised scars (3 marks). SRB selected printed pp. 1–13 checked. Retained useful classes and scar sketch. Added branching phases, factors and operative approaches plus a leg compartment drawing. BOAST and AO guidance cross-checked. Offline widths checked.
 
+Chapter 05 commit b729865043c125ea3e60f270497316d1ef9bf4a5 verified. Pages run 50801908307 succeeded.
+
+### Live checks for 01–05
+
+These results supersede earlier pending desktop checks. All 35 answer links opened their articles on GitHub Pages in theory.html. At 1363 px, both handwriting and hybrid showed 220 tree items with connector borders and no branch width overflow. Seven SVG illustrations were present. Searching Hyperbaric isolated the correct VSAQ. Handwriting restored.
+
+Keep 01–05 open for real mobile rendering and handwritten length confirmation. Chapter 04 Q2–4 still lack verified dedicated SRB pages. Do not infer faculty approval.
+
 ### Next checkpoint
 
-Verify 01–05 live links, modes and remaining mobile checks. Resume Chapter 06 Surgical infections, HAQ p. 4 Q1 Tetanus, aetiology and mode of infection followed by clinical features, management and complications (15/6). Check continuation on p. 5. Chapters 06–13 await retrospective review. Chapters 14–23 await new publication.
+Resume Chapter 06 Surgical infections, HAQ p. 4 Q1 Tetanus, aetiology and mode of infection followed by clinical features, management and complications (15/6). Check continuation on p. 5. Chapters 06–13 await retrospective review. Chapters 14–23 await new publication.
