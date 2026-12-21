@@ -46,7 +46,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — verify obstruction.html on GitHub Pages and retest all 12 answers before Chapter 07. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — start Chapter 07, Appendix, HAQs p. 19, question 1A differential diagnosis of a right iliac fossa mass. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -157,7 +157,7 @@ The combined SAQ and VSAQ section restarts at question 1 after GAVE. Preserve al
 - [x] 7A Ladd’s band, 7B volvulus neonatorum, 7C meconium ileus, 7D imperforate anus
 - [x] 8 paralytic ileus, 9 causes of intestinal obstruction
 
-[Intestinal obstruction](obstruction.html) · One LAQ and 11 short answers with six original diagrams. All prompts checked on HAQs p. 19. Faculty review pending. Deployment pending.
+[Intestinal obstruction](obstruction.html) · One LAQ and 11 short answers with six original diagrams. All prompts checked on HAQs p. 19. Faculty review pending. [Published chapter](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/obstruction.html) verified 21 December 2026 after [successful deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50735554958). HTTP 200, exact match to the commit. All 12 answer links and search tested on the published file, with both reading modes checked at 360 and 1280 pixels.
 
 - [LAQ 1 · Acute intestinal obstruction](obstruction.html#L1) · SRB pp. 908–916, 924–927
 - [SAQ 2 · Sigmoid volvulus](obstruction.html#S2) · SRB pp. 922–924
@@ -172,6 +172,17 @@ The combined SAQ and VSAQ section restarts at question 1 after GAVE. Preserve al
 - [SAQ 8 · Paralytic ileus](obstruction.html#S8) · SRB pp. 908–909, 924–925
 - [SAQ 9 · Causes of intestinal obstruction](obstruction.html#S9) · SRB pp. 908–911, 916–927
 
+### Chapter 07 checklist · Appendix · HAQs p. 19 · SRB chapter 24
+
+The heading combines question types. Preserve the explicit 15/6 label on question 1 and give questions 2–4 SAQ depth.
+
+- [ ] 1A differential diagnosis of a right iliac fossa mass
+- [ ] 1B surgical anatomy of the appendix
+- [ ] 1C acute appendicitis (aetiopathogenesis, clinical features, investigations, differential diagnosis, complications and management)
+- [ ] 2 appendicular mass or lump (clinical features, investigations and treatment)
+- [ ] 3 Ochsner–Sherren regimen
+- [ ] 4 post-appendicectomy faecal fistula
+
 ## Part A · Systemic surgery · 50 marks
 
 The gastrointestinal tract heading begins on p. 17. Chapter order follows the question pages.
@@ -181,7 +192,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 - [x] Breast · 16 · published, faculty review pending
 - [x] Oesophagus and stomach · 17–18 · published, faculty review pending
 - [x] Small intestine and large intestine · 18 · published, faculty review pending
-- [ ] Intestinal obstruction · 19
+- [x] Intestinal obstruction · 19 · published, faculty review pending
 - [ ] Appendix · 19
 - [ ] Rectum and anal canal · 20
 - [ ] Hernia · 21
