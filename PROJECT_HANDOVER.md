@@ -2,6 +2,11 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Physical email delivery confirmed
+
+- Owner supplied a photo of the inbox showing four MBBS Study Companion verification emails (latest displayed at 04:09 IST). This confirms actual delivery for the controlled test mailbox on the existing Spark configuration. It does not establish delivery latency or delivery to other addresses. No SMTP changes needed on this evidence. No action URL, code, address, or private screenshot copied into GitHub.
+- Remaining physical test: owner opens the newest verification link privately, returns to staging and uses the verification refresh control. Confirm verified profile access, then test password reset separately. The updated diagnostics controller is still on development only; full browser/emulator validation remains outstanding. No verification bypass or deployment changes. Main observed at 503754b57ef3.
+
 ## 22 December 2026 · Owner console inspection
 
 - Owner supplied screenshots of Authentication → Templates → Email address verification. Spark no-cost plan confirmed in sidebar. Default project Firebase sender and hosted action-handler preview are present, standard verification template in English, sender display name not provided. No evident template misconfiguration. SMTP enablement, usage and live resend outcome are not visible; do not infer them. No credentials or real action links recorded.
