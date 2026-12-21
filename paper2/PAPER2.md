@@ -52,7 +52,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — verify the Chapter 10 deployment (144 links, 142 unique answers), then begin Chapter 11 Gallbladder and pancreas p. 22 LAQ 1A classify gallstones. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — begin Chapter 11 Gallbladder and pancreas p. 22 LAQ 1A classify gallstones (SRB pp. 631–633). Check Saint’s triad on p. 645 and acute cholecystitis on pp. 635–638. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -248,6 +248,8 @@ No question category is printed for this section. Unlabelled prompts use SAQ dep
 - [x] [5 Burst abdomen](peritoneum.html#V5) · pp. 732–733
 - [x] [6A Desmoid tumour](peritoneum.html#S6A) · pp. 570, 734 and [6B umbilical adenoma](peritoneum.html#S6B) · pp. 730–732
 
+[Chapter 10 deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50768377768) verified 21 December 2026. Index and ten published chapters matched c46beed. All 144 question links to 142 distinct answers passed in both modes at 360 and 1280 px.
+
 ### Chapter 11 · Gallbladder and pancreas · HAQs pp. 22–23
 
 - [ ] LAQ 1A gallstone classification, B aetiopathogenesis, clinical features, investigations, complications and management plus Saint’s triad (3 marks), C acute calculous cholecystitis management
@@ -269,7 +271,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 - [x] Appendix · 19 · published, faculty review pending
 - [x] Rectum and anal canal · 20 · published, faculty review pending
 - [x] Hernia · 21 · published, faculty review pending
-- [ ] Abdominal wall, peritoneum and mesentery · 22
+- [x] Abdominal wall, peritoneum and mesentery · 22 · published, faculty review pending
 - [ ] Gallbladder and pancreas · 22–23
 - [ ] Liver · 23–24
 - [ ] Spleen · 24
