@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="app.css">
 <script defer src="catalog.js"></script>
 <script defer src="offline.js"></script>
+<script defer src="notes.js"></script>
 <script defer src="app.js"></script>
 </head>
 <body>
@@ -21,11 +22,17 @@
 <a href="#subjects" id="brand"><img src="icon.svg" alt="" width="34" height="34">MBBS Companion</a>
 <a href="#subjects" hidden id="back"><svg viewBox="0 0 24 24"><path d="M16 4l-8 8 8 8"/></svg><span id="backLabel"></span></a>
 <div id="jumpWrap" hidden><svg viewBox="0 0 24 24"><path d="M3 6h1m4 0h13M3 12h1m4 0h13M3 18h1m4 0h13"/></svg>Index<select id="jump" aria-label="Question index"></select></div>
+<button id="pen" hidden aria-label="Annotate" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 16 17 3a2.8 2.8 0 0 1 4 4L8 20l-6 2 2-6Zm10-10 4 4M4 16l4 4"/></svg></button>
 <button id="type" aria-label="Reading settings" aria-haspopup="dialog" hidden>Aa</button>
 <button id="theme" aria-label="Dark mode">
 <svg viewBox="0 0 24 24" class="moon"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z"/></svg>
 <svg viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
 </button>
+</div>
+<div id="markBar" hidden>
+<span id="markHelp" role="status">Tap a line or select text.</span>
+<button id="useText" hidden>Mark text</button><button id="myNotes">My notes</button>
+<button id="stopMarking">Done</button>
 </div>
 </header>
 <main id="view" tabindex="-1"><h1>Subjects</h1><noscript>Enable JavaScript to open the notes.</noscript></main>
@@ -36,6 +43,27 @@
 <output id="fontScale" aria-live="polite"></output><button id="larger" aria-label="Increase text size">A+</button></div>
 <div id="sample">Anatomy and physiology</div>
 <button id="resetSize">Reset size</button>
+</dialog>
+<dialog id="noteSheet" aria-labelledby="noteTitle">
+<div class="sheetHead"><h2 id="noteTitle">My annotation</h2><button id="cancelMark">Cancel</button></div>
+<blockquote id="quote"></blockquote>
+<div class="segment" role="group" aria-label="Mark style">
+<button id="under">Underline</button><button id="yellow">Highlight</button><button id="noteOnly">Note only</button>
+</div>
+<label for="margin">Margin note</label>
+<textarea id="margin" maxlength="2400" rows="3" placeholder="Add your own explanation…" autocomplete="off"></textarea>
+<button id="handwriting" aria-controls="inkBox" aria-expanded="false">Add handwriting</button>
+<div id="inkBox" hidden>
+<canvas id="ink" width="1080" height="570" aria-label="Write with a stylus or finger"></canvas>
+<button id="undoStroke">Undo stroke</button>
+</div>
+<p class="privacy">Saved in this browser only. Clearing site data erases your annotations.</p>
+<p id="noteError" role="alert"></p>
+<div class="sheetFoot"><button id="deleteMark" hidden>Delete</button><button id="saveMark">Save</button></div>
+</dialog>
+<dialog id="markList" aria-labelledby="listTitle">
+<div class="sheetHead"><h2 id="listTitle">My notes</h2><button id="closeList">Close</button></div>
+<p id="scope"></p><div id="marks"></div>
 </dialog>
 </body>
 </html>

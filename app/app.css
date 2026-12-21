@@ -145,3 +145,40 @@ figcaption,.references,.answers small{font-size:calc(14px * max(1,var(--scale,1)
 .download[data-state=ready] span{color:var(--blue);font-weight:600}
 .download[data-state=ready] span::before{content:'✓ ';font-weight:700}
 .download[data-state=ready] button{background:transparent}
+
+/* Passage controls are only shown on selection or in pen mode. */
+#pen{display:grid;place-items:center}
+#pen[aria-pressed=true]{background:var(--blue);color:white}
+#markBar{position:fixed;left:50%;transform:translateX(-50%);bottom:max(12px,env(safe-area-inset-bottom));display:flex;gap:6px;align-items:center;
+ width:max-content;max-width:calc(100% - 20px);border-radius:22px;background:var(--paper);box-shadow:0 4px 30px #0003;
+ border:1px solid var(--rule);padding:5px 10px;font-size:14px}
+#markBar button{padding:0 8px;white-space:nowrap}
+#markHelp{color:var(--muted);padding-left:5px;max-width:270px}
+#useText,#saveMark{padding:8px 17px;color:white;background:var(--blue)}
+.dark :is(#useText,#saveMark),.dark #pen[aria-pressed=true]{color:#101114}
+#noteSheet,#markList{width:min(510px,calc(100% - 20px));overflow-wrap:anywhere}
+dialog blockquote{margin:0 0 16px;border-left:3px solid var(--blue);padding:6px 12px;max-height:114px;overflow:auto;font-size:16px;white-space:pre-wrap}
+#noteSheet .segment button{font-size:14px}
+#noteSheet label{display:block;font-size:15px;font-weight:600;margin:16px 0 6px}
+#margin{width:100%;font:inherit;font-size:16px;color:var(--ink);padding:12px;border:1px solid var(--rule);background:var(--bg);resize:vertical;border-radius:14px}
+#ink{width:100%;display:block;touch-action:none;cursor:crosshair;background:repeating-linear-gradient(#fffefa 0 25px,#dce7fa 25px 26px);border-radius:14px;border:1px solid var(--rule)}
+.privacy,#noteError,#scope,.savedMark small{font-size:14px;color:var(--muted)}
+#noteError:empty{display:none}
+#deleteMark,#noteError{color:#bf2845}
+.dark :is(#deleteMark,#noteError){color:#ffa5ae}
+.sheetFoot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+#saveMark{margin-left:auto;min-width:95px}
+.savedMark{border-top:1px solid var(--rule);padding:16px 0 5px}
+.savedMark p{white-space:pre-wrap;color:var(--ink)}
+[data-personal]{cursor:pointer}
+.under,#under{text-decoration:underline solid var(--blue) 2px;text-underline-offset:3px}
+.yellow{color:#30250b;background:#ffe05e;border-radius:3px}
+#yellow{text-decoration:underline solid #e2b700 3px;text-underline-offset:2px}
+[data-personal].noteOnly{text-decoration:underline dotted var(--blue) 2px;text-underline-offset:3px}
+[data-margin=true]::after{content:"✎";display:inline-block;color:var(--blue);font:600 15px/1 system-ui;margin-left:3px;vertical-align:super}
+@media(max-width:440px){
+ #jumpWrap{font-size:0;gap:0;min-width:44px;justify-content:center}
+ #jumpWrap svg{width:22px}
+ #markBar:has(#useText:not([hidden])) #markHelp{display:none}
+ #noteSheet .segment button{font-size:13px}
+}

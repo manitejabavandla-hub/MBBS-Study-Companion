@@ -10,6 +10,7 @@ function build(input,out=path.join(root,'.preview-dist')){
   for(const [file,body] of [
     ['app.css',text('app.css').replace('notes.ttf',catalog.font)],
     ['offline.js',text('offline.js')],
+    ['notes.js',text('notes.js')],
     ['app.js',text('app.js')],
     ['catalog.js','globalThis.notesCatalog='+JSON.stringify(catalog)+';']
   ]){

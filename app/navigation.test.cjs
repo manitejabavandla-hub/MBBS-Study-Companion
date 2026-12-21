@@ -35,6 +35,7 @@ async function boot(storage={},disk=new Map(),offline=false,hash=''){
     fetch:async url=>{calls.push(url);if(!ctx.navigator.onLine)throw Error('offline');return new Response(assets.get(url))}});
   const run=s=>vm.runInContext(s,ctx);
   run(file('offline.js'));
+  run(file('notes.js'));
   run(file('app.js'));
   const goto=async path=>{ctx.location.hash='#'+path;events.hashchange();await turn()};
   await turn();
@@ -193,4 +194,58 @@ test('pausing, connection loss, missing shell and quota errors never produce fal
   const cache=await a.ctx.caches.open();
   cache.put=async()=>{throw Error('quota')};
   assert.equal(await a.run('downloadPaper(1,{display(){}})'),'partial');
+});
+test('annotation storage is per question and persists literal text and strokes across restarts',async()=>{
+  const a=await boot();
+  const uid=a.catalog.chapters[0].groups[0].ids[0];
+  a.ctx.uid=uid;
+  a.run("var draft=makeMark('One two three',4,7);draft.style='yellow';draft.body='<i>literal</i>';draft.lines=[[10,20,30,40]]");
+  assert.equal(a.run('storeMark(uid,draft)'),'');
+  assert.equal(a.run("annotations('other').length"),0);
+  const b=await boot(a.storage);
+  b.ctx.uid=uid;
+  b.run('var note=annotations(uid)[0]');
+  assert.equal(b.run('note.quote'),'two');
+  assert.equal(b.run('note.body'),'<i>literal</i>');
+  assert.equal(b.run('note.style'),'yellow');
+  assert.equal(b.run('note.lines[0].join()'),'10,20,30,40');
+  assert.equal(b.run("storeMark(uid,{...note,body:'updated'})"),'');
+  assert.match(b.run('storeMark(uid,note,true)'),/changed/);
+  assert.equal(b.run('storeMark(uid,annotations(uid)[0],true)'),'');
+  assert.equal(a.run('annotations(uid).length'),0);
+});
+test('anchoring follows unique quotes, protects changed passages and resolves overlaps',async()=>{
+  const a=await boot();
+  a.run("var text='the original passage',note=makeMark(text,4,12)");
+  assert.equal(a.run("locate('new '+text,note)"),8);
+  assert.equal(a.run("locate('rewritten',note)"),-1);
+  assert.equal(a.run("locate('original or original',note)"),-1);
+  assert.equal(a.run('locateOverlap(text,[note],makeMark(text,0,7))===note'),true);
+  assert.equal(a.run('locateOverlap(text,[note],makeMark(text,13,text.length))'),undefined);
+  assert.equal(a.run("makeMark('   ',0,3)"),null);
+  assert.equal(a.run("makeMark('x'.repeat(4001),0,4001)"),null);
+});
+test('quota failures and unreadable local data cannot silently replace existing notes',async()=>{
+  const a=await boot({'mbbs-ink-v1-A':'invalid'});
+  a.run("var mark=makeMark('original',0,8)");
+  assert.match(a.run("storeMark('A',mark)"),/Could not read/);
+  assert.equal(a.storage['mbbs-ink-v1-A'],'invalid');
+  assert.match(a.run("storeMark('B',{...mark,style:'noteOnly'})"),/Write/);
+  a.ctx.localStorage.setItem=()=>{throw Error('quota')};
+  assert.match(a.run("storeMark('B',mark)"),/Not saved/);
+});
+test('handwriting uses relative pad coordinates, ignores secondary touches and can undo strokes',async()=>{
+  const a=await boot(),pad=a.ids.ink;
+  pad.width=1080;pad.height=570;
+  pad.getBoundingClientRect=()=>({left:20,top:15,width:540,height:285});
+  pad.setPointerCapture=()=>{};
+  pad.getContext=()=>({beginPath(){},clearRect(){},moveTo(){},lineTo(){},stroke(){}});
+  a.run('editor={mark:{lines:[]}}');
+  pad.onpointerdown({button:0,pointerId:1,clientX:60,clientY:45});
+  pad.onpointermove({pointerId:2,clientX:100,clientY:95});
+  pad.onpointermove({pointerId:1,clientX:120,clientY:115});
+  pad.onpointerup({pointerId:1});
+  assert.equal(a.run('editor.mark.lines[0].join()'),'80,60,200,200');
+  a.ids.undoStroke.onclick();
+  assert.equal(a.run('editor.mark.lines.length'),0);
 });

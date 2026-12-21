@@ -316,6 +316,7 @@ async function reader(r,where,version){
   doc.append(refs);localLinks(doc,r.c);
   loading.replaceWith(doc);
   active={...r,nodes};
+  attachNotes();
   $('jumpWrap').hidden=false;
   $('jump').onchange=()=>{
     if($('jump').value)restore({id:$('jump').value,offset:0});
@@ -331,6 +332,7 @@ async function reader(r,where,version){
 function render(r,where){
   const version=++revision;
   if($('readingSettings').open)$('readingSettings').close();
+  resetNotes();
   active=null;current=r.key;
   const home=r.key==='subjects';
   $('brand').hidden=!home;$('back').hidden=home;
@@ -355,6 +357,7 @@ function navigate(path,back=false){
   if(r.key===current&&active&&where){restore(where);remember();return}
   render(r,where);
 }
+initNotes();
 history.scrollRestoration='manual';
 document.addEventListener('click',e=>{
   const a=e.target.closest('a[href^="#"]');
