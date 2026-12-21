@@ -284,7 +284,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 - [x] Hernia · 21 · published, faculty review pending
 - [x] Abdominal wall, peritoneum and mesentery · 22 · published, faculty review pending
 - [x] Gallbladder and pancreas · 22–23 · published, faculty review pending
-- [ ] Liver · 23–24
+- [x] Liver · 23–24 · published, faculty review pending
 - [ ] Spleen · 24
 - [ ] Miscellaneous · 24
 - [ ] Operative surgery · 25
@@ -324,7 +324,7 @@ For management questions, put Investigations inside Management as a clearly labe
 02 Parathyroid and adrenals · all six reviewed. Moved investigations into management and separated treatment priorities. Next review 03 Breast, first entry.
 
 ### Chapter 12 · Liver · HAQs pp. 23–24
-All 12 prompts checked in the combined section, including both lettered pairs. Three original labelled figures. Verify Pages, the revised Parathyroid page and 177 links to 175 distinct answers before closing. Next HAQ is Spleen 1 including Kehr’s sign on p. 24.
+All 12 prompts checked in the combined section, including both lettered pairs. Three original labelled figures. Verified 6dcad04c1b on Pages, including revised Parathyroid and 177 links to 175 answers at 360 and 1280 px in both modes.
 
 - [x] [S1A Surgical anatomy of the liver](liver.html#S1A) · SRB 584–585, 621
 - [x] [S1B Liver trauma](liver.html#S1B) · SRB 586–589
@@ -338,3 +338,13 @@ All 12 prompts checked in the combined section, including both lettered pairs. T
 - [x] [S9A Signs of liver cell failure](liver.html#S9A) · SRB 609, 620
 - [x] [S9B Liver transplantation](liver.html#S9B) · SRB 331–333
 - [x] [S10 Hepatorenal syndrome](liver.html#S10) · SRB 620
+
+### Chapter 13 · Spleen · HAQs p. 24
+Checked questions 1–5 and the bracketed Kehr’s sign as a separate linked note. Verify the live index and all 183 links to 181 answers. Next new HAQ is Miscellaneous 1, enhanced recovery after surgery (p. 24). Next retrospective review is Breast L1.
+
+- [x] [S1 Rupture of the spleen](spleen.html#S1) · SRB 661–664
+- [x] [S1K Kehr’s sign](spleen.html#S1K) · SRB 662
+- [x] [S2 Splenectomy](spleen.html#S2) · SRB 664–670
+- [x] [S3 Splenic abscess](spleen.html#S3) · SRB 671
+- [x] [S4 Hypersplenism](spleen.html#S4) · SRB 665, 671
+- [x] [S5 Overwhelming post-splenectomy infection (OPSI)](spleen.html#S5) · SRB 661, 670
