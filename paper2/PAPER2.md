@@ -369,20 +369,24 @@ Nine prompts, stars and order checked. No marks or category specified for this l
 ### Paper II content extraction
 The chapter filename and fragment remain the canonical link. Each .group contains the questions in HAQ order. Read .entry > summary for the original label, alternative, stars and title, and article for source, prompt (.ask), structured answer, figures and trees. The .ask carries a stable data-question-id, data-category, data-answer-marks and data-haq-label. Answer marks are study depth. Retain differing printed marks in the label. Resolve .reuse against the current chapter and preserve the canonical target. No styles, routes or shared code changed. Chapters open every entry inside the selected group by default. Keep this convention on later additions.
 
-### Chapter 15 · Operative surgery · p. 25 · draft checkpoint
-Q1 Suture materials · combined SAQ depth, no stars. SRB 6e pp. 1153–1154 and [EHS/AHS abdominal wall closure guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC10364727/).
+03 Breast · S3 ANDI and S4 fibroadenoma reviewed. Investigations and clinical assessment now under management, separated observation from operative indications. Next S5A.
 
-- A suture approximates tissues or ligates a vessel. Match support duration to healing time.
-- Ideal properties include adequate tensile strength, minimal tissue reaction, predictable absorption, easy handling and secure knots.
-- Insert the two classification trees below in the chapter.
-- Monofilaments have low capillarity but may retain memory. Braids handle easily but their interstices can harbour bacteria.
-- Synthetic absorbables such as polyglactin undergo hydrolysis. Catgut undergoes enzymatic degradation. Loss of strength precedes complete absorption.
-- Choose the smallest diameter that provides adequate support. In the zero series, 4-0 is finer than 2-0.
-- Skin may be closed with nylon or a subcuticular absorbable monofilament. Polypropylene suits vascular anastomoses.
-- For elective midline fascial closure, consider a continuous small-bites technique with slowly absorbable monofilament.
-- Excessive tension may cause ischaemia and cut-through. Other problems include infection, stitch sinus and foreign-body granuloma.
+### Chapter 15 · Operative surgery · HAQs p. 25
+All 14 combined prompts checked, including the breast abscess subpart of Q2. Q5 and Q6 retain 3-mark annotations at SAQ depth. Five original diagrams. Q13 and Q14 use SRB operative examples supplemented by device-specific sources. Confirm Pages and all 206 links to 204 distinct answers before marking published.
 
-<div class="classification"><span class="root">Suture material by persistence and origin</span><div class="children"><div class="branch"><span class="node">Absorbable</span><div class="children"><div class="branch"><span class="node">Natural · plain or chromic catgut</span></div><div class="branch"><span class="node">Synthetic · polyglactin, polydioxanone</span></div></div></div><div class="branch"><span class="node">Non-absorbable</span><div class="children"><div class="branch"><span class="node">Natural · silk</span></div><div class="branch"><span class="node">Synthetic · nylon, polypropylene</span></div><div class="branch"><span class="node">Metallic · stainless steel</span></div></div></div></div></div>
-<div class="classification"><span class="root">Filament structure</span><div class="children"><div class="branch"><span class="node">Monofilament · polypropylene, polydioxanone</span></div><div class="branch"><span class="node">Multifilament · braided silk, polyglactin</span></div></div></div>
+- [x] [S1 Suture materials](operative.html#S1) · SRB 1153–1154
+- [x] [S2 Incision and drainage of an abscess](operative.html#S2) · SRB 41–42, 515–517
+- [x] [S3 Circumcision](operative.html#S3) · SRB 1049–1050, 1157
+- [x] [S4 Vasectomy](operative.html#S4) · SRB 1157
+- [x] [S5 Indications for tracheostomy](operative.html#S5) · SRB 1157–1159
+- [x] [S6 Indications for amputation](operative.html#S6) · SRB 307–309
+- [x] [S7 Appendicectomy](operative.html#S7) · SRB 933–936, 940
+- [x] [S8 Bassini’s herniorrhaphy](operative.html#S8) · SRB 751–753
+- [x] [S9 Staplers in surgery](operative.html#S9) · SRB 1160–1161
+- [x] [S10 Laparoscopic surgery](operative.html#S10) · SRB 1161–1163
+- [x] [S11 Mesh repair](operative.html#S11) · SRB 749–753, 757–758
+- [x] [S12 Bipolar electrocautery](operative.html#S12) · SRB 1155
+- [x] [S13 Harmonic scalpel](operative.html#S13) · SRB 485, 656–657
+- [x] [S14 Robotic surgery](operative.html#S14) · SRB 483, 503, 790 (clinical examples)
 
-Resume with Q2 incision and drainage of abscess (three stars) including breast abscess (two stars). Incorporate Q1 before building the full chapter. Next retrospective review Breast S3.
+Next chapter · Part B, Orthopaedics · Fracture and complications, p. 26. Preserve skipped 9, both 11s and both 13B labels. Use Maheshwari. Resume at S1 after checking deployment.
