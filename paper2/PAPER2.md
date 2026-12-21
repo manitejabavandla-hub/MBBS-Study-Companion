@@ -52,7 +52,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — continue Chapter 08 at HAQs p. 20, SAQ 2 colostomy (SRB pp. 901–907). Keep the in-progress label until all prompts below are checked. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — verify Chapter 08 deployment through SAQ 6 (105 entries), then continue HAQs p. 20, SAQ 7 fissure in ano and sentinel pile (SRB pp. 968–970). Link SAQ 8 to the same answer. Keep the in-progress label until all prompts below are checked. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -205,10 +205,11 @@ The heading combines question types. Question 1 is explicitly labelled 15 marks.
 
 - [x] [LAQ 1A surgical anatomy of rectum](rectum.html#L1) (SRB pp. 942–943, 945–952), 1B rectal carcinoma (pathogenesis, risk factors, types, clinical features, investigations, spread, staging and treatment)
 - [x] [1 colonoscopy](rectum.html#S1) (SRB pp. 945–946) at combined-list depth
-- [ ] 2 colostomy (types, indications, advantages and complications), 3 rectal prolapse (types, causes and treatment)
-- [ ] 4 haemorrhoids or piles (definition, aetiology, classification, clinical features, complications, investigations and treatment)
-- [ ] 5 anorectal abscess, A perianal and B ischiorectal abscess
-- [ ] 6 fistula in ano including Goodsall’s rule
+- [x] [2 Colostomy](rectum.html#S2) · types, indications, advantages and complications (SRB pp. 901–905)
+- [x] [3 Rectal prolapse](rectum.html#S3) · types, causes and treatment (pp. 953–957)
+- [x] [4 Haemorrhoids](rectum.html#S4) · definition, aetiology, classification, features, complications, investigations and treatment (pp. 961–968)
+- [x] 5 Anorectal abscess · [A perianal](rectum.html#S5A) and [B ischiorectal](rectum.html#S5B) (pp. 970–972)
+- [x] [6 Fistula in ano](rectum.html#S6) including Goodsall’s rule (pp. 971–976, rule on p. 973)
 - [ ] 7 fissure in ano (aetiopathogenesis, classification, clinical features, diagnosis and treatment) including sentinel pile. Preserve 8 anal fissure (aetiology, clinical features, diagnosis and treatment) as a second link to the same full answer.
 - [ ] 9 pilonidal sinus (clinical features, diagnosis and treatment), 10 pruritus ani (definition, causes and treatment)
 - [ ] 11 hidradenitis suppurativa, 12 solitary rectal ulcer
