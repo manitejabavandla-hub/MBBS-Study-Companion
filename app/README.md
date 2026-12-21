@@ -1,8 +1,18 @@
-# MBBS Study Companion · PWA 0.5
+# MBBS Study Companion · PWA 0.6
 
 ## Current development checkpoint · 21 December 2026
 
 Work only on web-app under app/. The stable-v1 recovery branch points to 5d4a734. Leave main, the source notes and the isolated sandbox alone. No spending, credentials, real payments or medical content authoring. PYQ integration is deferred. HAQs are the important university questions marked in the existing notes.
+
+### Flashcards and university exam preparation · 0.6
+
+Resumed from 6c8da52d. The iPhone screenshots showed the navigation overlapping long lists. Below 901px the main study area now scrolls above the bottom dock. Verify this on installed iOS and Android and check that returning from a full answer restores the flashcard. Only General Surgery has supplied notes. Source notes and PYQs remain unchanged.
+
+- d939caa1 adds 239 short questions for the existing 203 Surgery HAQs. Each of 18 LAQs has three cards. app/recall.json pairs each prompt with a hash of an exact bullet within its parent HAQ. The builder looks up the sentence in app/questions.cjs. If a sentence changes, recheck the prompt against its source before updating the hash. Keep the first prompt on the original ID to preserve review dates. New subcards have their own IDs and schedules. Source content remains student material pending faculty review.
+- 425b4fbd adds five-card sessions, due first, and one answer per card. An HAQ opens only its own cards. Each rating saves immediately and advances. Exit early to leave remaining dates unchanged. Reopening a source answer in the reader and returning to Cards preserves the in-memory session.
+- 8d2c6479 adds app/exam.js. Choose the Surgery exam date in HAQs to display an IST countdown there and on Today. This date is device-local. Status is manual for the whole HAQ and syncs via pairing or file merge. A flashcard rating does not mark the essay completed. Quick revision picks up to ten distinct filtered topics, weak first, then highest rated. Completed topics are excluded unless specifically filtered. An early rating reschedules the chosen card. Mixed marks appear in both groups. Explicit labels take priority over the VSAQ/SAQ/LAQ fallback of 3, 6–7 and 15 marks. Study tools and sync participants should use the updated app to understand subcard identifiers.
+
+Build with `node app/build-preview.cjs` and serve app/.preview-dist. Its 41 public files exclude authoring data, tests and sandbox. All 23 source HTML files matched byte for byte. Public shell cache v9. All 38 groups passed under Node 24 with `node --test app/*.test.cjs app/test.cjs app/sandbox/test.mjs`. JS syntax, asset paths and static element references checked. Local Playwright Chromium and WebKit binaries are still unavailable. The automated multi-width suite could not launch. Check the latest Workers build and live version before reporting deployment. Next verify physical phone session layout and native date picker, reconnect paired devices on the same release, and gather feedback on prompt clarity. Do not add PYQs without a new decision.
 
 ### Today and mobile navigation · 0.5
 
