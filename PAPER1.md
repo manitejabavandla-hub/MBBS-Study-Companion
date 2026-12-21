@@ -137,6 +137,12 @@ HAQ p. 7 Q1–5 including both 6/3 versions. Five matching answers, 13 trees, re
 
 Live review, mobile layout and handwritten length still pending.
 
+Chapter 11 commit 924db2cadb2bbc0f14c76d281bec001093e8c408 verified. Pages 50806025946 succeeded.
+
+### 12 · Burns and skin grafting
+
+HAQs p. 8 Q1 A–G and Q2–7 including both parts of Q4, Q6 and Q7. Seven matching entries. Restored the adult Wallace illustration to the standalone page, retained the depth diagram, added branching zones, burn degrees and complications. Parkland calculation moved to 3 marks, separate from current adult fluid initiation. Emergency priorities, assessment, graft care and follow-up reviewed. SRB printed pp. 122–132, 316–319 and 328 checked with contemporary burns guidance. Live verification, mobile layout and physical handwriting length pending.
+
 ### Next checkpoint
 
-Verify 08–11 live. Next 12 HAQ p. 8 Q1A definition and classification of burns. Preserve richer inline material and correct Q2 to 3 marks. Then 13 and new chapters 14–23.
+Check 08–12 live. Chapter 13 p. 8 Q1 TNM then Q2–5 including 3-mark oncogenes. 14–23 await publication.
