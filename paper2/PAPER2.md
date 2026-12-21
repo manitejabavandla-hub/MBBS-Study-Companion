@@ -46,7 +46,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — start Chapter 06, Intestinal obstruction, HAQs p. 19, LAQ 1A definition and classification (SRB pp. 908–909). Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — verify obstruction.html on GitHub Pages and retest all 12 answers before Chapter 07. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -149,13 +149,28 @@ The combined SAQ and VSAQ section restarts at question 1 after GAVE. Preserve al
 
 ### Chapter 06 checklist · Intestinal obstruction · HAQs p. 19
 
-- [ ] LAQ 1A definition and classification, 1B acute intestinal obstruction (aetiology, clinical features, diagnosis and management)
-- [ ] 2 sigmoid volvulus (precipitating factors, clinical features, diagnosis and treatment)
-- [ ] 3 “Diverticulum” (site unspecified in the HAQ, clarify scope against SRB), 4 causes of adhesions
-- [ ] 5 intussusception (definition, types, aetiopathogenesis, clinical features, investigations and treatment)
-- [ ] 6 Hirschsprung disease or congenital megacolon
-- [ ] 7A Ladd’s band, 7B volvulus neonatorum, 7C meconium ileus, 7D imperforate anus
-- [ ] 8 paralytic ileus, 9 causes of intestinal obstruction
+- [x] LAQ 1A definition and classification, 1B acute intestinal obstruction (aetiology, clinical features, diagnosis and management)
+- [x] 2 sigmoid volvulus (precipitating factors, clinical features, diagnosis and treatment)
+- [x] 3 “Diverticulum” (site unspecified in the HAQ, general classification plus Meckel’s as an obstructive example), 4 causes of adhesions
+- [x] 5 intussusception (definition, types, aetiopathogenesis, clinical features, investigations and treatment)
+- [x] 6 Hirschsprung disease or congenital megacolon
+- [x] 7A Ladd’s band, 7B volvulus neonatorum, 7C meconium ileus, 7D imperforate anus
+- [x] 8 paralytic ileus, 9 causes of intestinal obstruction
+
+[Intestinal obstruction](obstruction.html) · One LAQ and 11 short answers with six original diagrams. All prompts checked on HAQs p. 19. Faculty review pending. Deployment pending.
+
+- [LAQ 1 · Acute intestinal obstruction](obstruction.html#L1) · SRB pp. 908–916, 924–927
+- [SAQ 2 · Sigmoid volvulus](obstruction.html#S2) · SRB pp. 922–924
+- [SAQ 3 · Diverticulum](obstruction.html#S3) · SRB pp. 853–855, 879–883, 927
+- [SAQ 4 · Adhesions and their causes](obstruction.html#S4) · SRB pp. 924–927
+- [SAQ 5 · Intussusception](obstruction.html#S5) · SRB pp. 919–922
+- [SAQ 6 · Hirschsprung disease or congenital megacolon](obstruction.html#S6) · SRB pp. 877–879
+- [SAQ 7A · Ladd’s band](obstruction.html#S7A) · SRB pp. 917–918, 927
+- [SAQ 7B · Volvulus neonatorum](obstruction.html#S7B) · SRB pp. 917–918, 922
+- [SAQ 7C · Meconium ileus](obstruction.html#S7C) · SRB pp. 918–919
+- [SAQ 7D · Imperforate anus](obstruction.html#S7D) · SRB pp. 957–958
+- [SAQ 8 · Paralytic ileus](obstruction.html#S8) · SRB pp. 908–909, 924–925
+- [SAQ 9 · Causes of intestinal obstruction](obstruction.html#S9) · SRB pp. 908–911, 916–927
 
 ## Part A · Systemic surgery · 50 marks
 
