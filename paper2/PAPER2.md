@@ -4,7 +4,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Chapter 01 · Thyroid surgery
 
-[Review the chapter](thyroid.html) · Draft checked against page 15. Awaiting author approval and faculty review. [Live chapter](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/thyroid.html) verified on 21 December 2026. [Pages deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50705386467) succeeded. Shared navigation still points to the existing placeholder.
+[Review the chapter](thyroid.html) · Draft checked against page 15. Author approved the chapter format and continuation. Faculty review pending. [Live chapter](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/thyroid.html) verified on 21 December 2026. [Pages deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50705386467) succeeded. Shared navigation still points to the existing placeholder.
 
 | HAQ | Checked content | SRB sixth edition, chapter 6 |
 | --- | --- | --- |
@@ -21,16 +21,44 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 - [x] Two LAQs and seven combined entries, with 11 separately accessible short answers. The scan and storm retain their 3m labels at SAQ depth. No standalone VSAQ section appears on page 15.
 - [x] Three original diagrams and linked clinical updates. Orthopaedic reference reserved for the orthopaedic section.
 - [x] Local Chromium checks of all 13 anchors in both modes at 360 and 1280 pixels. Search checked with “storm”.
-- [ ] Author approval before starting the next chapter
+- [x] Author approval before starting the next chapter
 - [ ] Faculty review
 - [x] Publish and check live access · HTTP 200, byte-for-byte match to the tested chapter, all 13 answer links retested in both modes
 - [ ] Coordinate shared navigation with the owner
+
+## Chapter 02 · Parathyroid and adrenals
+
+[Review the chapter](parathyroid.html) · HAQs p. 15 · SRB sixth edition, chapter 7. Five combined questions, six SAQ-level answers. Student revision notes pending faculty review.
+
+| HAQ | Answer | Printed SRB pages |
+| --- | --- | --- |
+| 1 | [Hyperparathyroidism](parathyroid.html#S1) | 489–496 |
+| 2 | [MEN syndromes](parathyroid.html#S2) | 496–497 |
+| 3 | [Phaeochromocytoma and management](parathyroid.html#S3) | 498–499, 502–503 |
+| 4A | [Hypocalcaemia and tetany](parathyroid.html#S4A) | 497–498 |
+| 4B | [Hypercalcaemic crisis](parathyroid.html#S4B) | 490–493 |
+| 5 | [Cushing’s syndrome, symptoms, signs and management](parathyroid.html#S5) | 498–500 |
+
+- [x] Checked against all five HAQs, including 4A and 4B. Two original diagrams show posterior gland positions and an adrenal medullary tumour.
+- [x] Tested all six answer links, search and both reading modes at 360 and 1280 pixels.
+- [ ] Verify Chapter 02 deployment
+- [ ] Faculty review
+
+## Resume point and production rules
+
+Next step — verify Chapter 02 deployment, then start Breast, HAQs p. 16, LAQ 1A. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+
+- Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
+- Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
+- Write original revision notes, pending faculty review. Introduce each answer briefly. Use one idea per bullet, clinical features, tests with purposes and stepwise management. Highlight scoring terms, diagnostic findings and numerical thresholds. Include flowcharts and original labelled anatomical or operative diagrams, particularly for systemic surgery and orthopaedics.
+- LAQs carry 15 marks and should fill 3–4 handwritten pages. Use 6–7 mark depth for SAQs and combined lists, 3 marks for separate VSAQs.
+- Record exact remaining work after each batch. Test both modes, mobile and desktop, and compare the public page with the committed file before checking a chapter. Keep faculty review separate.
 
 ## Part A · Systemic surgery · 50 marks
 
 The gastrointestinal tract heading begins on p. 17. Chapter order follows the question pages.
 
-- [x] Thyroid surgery · 15 · published draft awaiting approval
+- [x] Thyroid surgery · 15 · approved format, faculty review pending
 - [ ] Parathyroid and adrenals · 15
 - [ ] Breast · 16
 - [ ] Oesophagus and stomach · 17–18
