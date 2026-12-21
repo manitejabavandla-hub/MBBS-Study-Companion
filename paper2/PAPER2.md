@@ -46,7 +46,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — verify the published breast.html file and all 21 answer links before starting Oesophagus and stomach, HAQs p. 17, LAQ 1A (dysphagia). Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — start Oesophagus and stomach, HAQs p. 17, LAQ 1A (dysphagia). Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -69,7 +69,23 @@ The source repeats 9 and 10 and skips 11. Preserve each occurrence with a distin
 - [x] 12 antibioma, 13 duct ectasia, 14 benign breast diseases · [S12](breast.html#S12) / [S13](breast.html#S13) / [S14](breast.html#S14)
 
 
-[Breast surgery](breast.html) · 1 LAQ and 20 combined short answers. All prompts checked against HAQs p. 16. Five original diagrams cover the breast in section, axillary levels, TRAM vascular supply, sentinel nodes and peau d’orange. Local search, answer anchors and both modes tested at 360 and 1280 pixels. Faculty review pending. Pages verification pending.
+[Breast surgery](breast.html) · 1 LAQ and 20 combined short answers. All prompts checked against HAQs p. 16. Five original diagrams cover the breast in section, axillary levels, TRAM vascular supply, sentinel nodes and peau d’orange. Local search, answer anchors and both modes tested at 360 and 1280 pixels. Faculty review pending. [Published chapter](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/breast.html) verified 21 December 2026 after [successful deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50714580634). HTTP 200, byte-identical to the tested chapter. All 21 answer links retested in both modes at both widths.
+
+### Chapter 04 checklist · Oesophagus and stomach · HAQs pp. 17–18
+
+The gastrointestinal tract heading begins here. Keep questions 15–23 on p. 18 with this chapter. The small and large intestine list restarts at 1.
+
+- [ ] LAQ 1A dysphagia causes and differential diagnosis, 1B lower-third oesophageal cancer (etiopathogenesis, presentation, investigations and treatment)
+- [ ] LAQ 2 perforated duodenal ulcer (cause, mechanism, clinical features, management and complications)
+- [ ] LAQ 3 gastric carcinoma (risk factors, premalignant lesions, pathogenesis, clinical features including Sister Mary Joseph nodule, staging, spread, investigations and treatment)
+- [ ] 4 GERD (pathogenesis, features, management and complications), 5 hiatus hernia, 6 Barrett oesophagus
+- [ ] 7A Plummer–Vinson syndrome, 7B achalasia, 7C barium swallow
+- [ ] 8A strictures, 8B atresia, 9 Boerhaave syndrome, 10 congenital diaphragmatic hernia, 11 tracheo-oesophageal fistula
+- [ ] 12 stomach anatomy with blood supply and lymphatic drainage, 13A causes of massive haematemesis, 13B acute duodenal ulcer bleeding (causes, presentation, diagnosis and management), 14 highly selective vagotomy and advantages
+- [ ] 15 Mallory–Weiss syndrome, 16A gastric outlet obstruction (causes, features, electrolytes and management), 16B teapot stomach
+- [ ] 17 GIST, 18 gastric trichobezoar, 19 idiopathic hypertrophic pyloric stenosis
+- [ ] 20 bariatric surgery (types, indications, contraindications and complications), 21 dumping syndrome
+- [ ] 22A linitis plastica, 22B Troisier sign, 22C Krukenberg tumour, 23 gastric antral vascular ectasia
 
 ## Part A · Systemic surgery · 50 marks
 
@@ -77,7 +93,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 
 - [x] Thyroid surgery · 15 · approved format, faculty review pending
 - [x] Parathyroid and adrenals · 15 · published, faculty review pending
-- [ ] Breast · 16
+- [x] Breast · 16 · published, faculty review pending
 - [ ] Oesophagus and stomach · 17–18
 - [ ] Small intestine and large intestine · 18
 - [ ] Intestinal obstruction · 19
