@@ -2,6 +2,11 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Validation-only GitHub Actions
+
+- Added a development-branch-only validation workflow using standard public-repository runners, read-only contents permission, no deployment, no secrets and no live Firebase project. Official setup actions pinned to verified commit IDs. Full account, gateway, generated staging, browser/emulator and intercepted analytics checks are requested. Public logs suppress raw emulator/browser diagnostic output; no private logs or artifacts uploaded. Check actual Actions conclusion before release; this workflow does not imply the tests have passed.
+- Free Firestore Standard quota documentation: 50,000 reads, 20,000 writes, 20,000 deletes per day and 1 GiB stored. A manual snapshot at 200 KB for 250 students totals at most about 50 MB of payload before overhead. Do not use frequent Firestore writes for reader heartbeats. Spark remains unchanged.
+
 ## 22 December 2026 · Reader session capacity checks
 
 - Ran the existing SQLite session implementation byte-for-byte (Git blob 15aa8b522ca3a2df766ae4ef169faabe716d03f2) in Node 22.16.0. Two new test groups passed, covering 250 independent simulated accounts, 750 initial browser registration attempts, one active browser per account, blocked third registrations, renewals, transfer, logout, expiry, SQLite disk reopen and account-scoped removal. This tests session storage, not HTTP concurrency, Firebase lookup throughput or real device capacity. Production still requires Node 24 and the full gateway suite.
