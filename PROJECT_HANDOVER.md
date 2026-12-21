@@ -2,6 +2,12 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## Latest physical test report and account transfer
+
+- Owner reports Google sign-in worked on staging and an email/password account was created. The verification email did not arrive. Verification remains unresolved. No live mailbox, resend outcome or Firebase Console error was observed by the developer. Do not mark email delivery as tested successfully.
+- **Next task** is to diagnose missing verification mail before release. Check the exact result of one resend, recipient spelling and spam filtering. Check Authentication → Users and Templates → Email address verification on iPad. The registration handler catches send errors generically. Resend uses the friendly error mapping. If needed, add safe SDK error categories in account.mjs, regenerate staging with tests/build-staging.py and retest before publishing. Never collect passwords, tokens, full links or actual addresses in logs. Firestore setup is independent of Auth mail.
+- Continue on dev/firebase-auth from 8f76976 plus this handover-only update. Main is now 32023fb, including clinical updates 1db2787 and 32023fb. Staging files match the development branch. Preserve newer clinical work and recheck the gateway route list against latest main before integration. No source or deployment changes in this transfer. Use GitHub and the Web SDK, with iPad console steps only when needed. No desktop plugin or billing.
+
 ## iPad staging checkpoint · 22 December 2026 IST
 
 - Current development branch **dev/firebase-auth**. Implementation commit **dac2eaa6ff16e1e8479daf0aa507eee50185e9cc**. The handover commit follows it and includes the matching staging commit as a second parent. Check the current tip with `git rev-parse origin/dev/firebase-auth`.
