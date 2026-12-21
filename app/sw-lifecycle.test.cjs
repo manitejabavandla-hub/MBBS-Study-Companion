@@ -27,3 +27,15 @@ test('offline app shell only serves exact local public GET URLs',async()=>{
   for(const url of ['?secret=x','app-123.js?x','sandbox/','pages/missing.json'])assert.equal(dispatch(url),undefined);
   assert.equal(dispatch('','POST'),undefined);
 });
+test('offline readiness checks current edition, shell, shared font and not just registration',async()=>{
+  const check=async asset=>{
+    let result,p;
+    handlers.message({data:{checkPaper:[asset]},ports:[{postMessage:value=>result=value}],waitUntil:promise=>p=promise});
+    await p;return result;
+  };
+  assert.equal(await check('pages/old.json'),false);
+  assert.equal(await check('pages/current.json'),true);
+  const old=cache.match;
+  cache.match=async key=>key.endsWith('.js')?undefined:key;
+  try{assert.equal(await check('pages/current.json'),false)}finally{cache.match=old}
+});

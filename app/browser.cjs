@@ -32,6 +32,8 @@ async function check(engine,base){
       await page.fill('input','');
       await page.getByText('General Surgery',{exact:true}).click();
       await page.getByText('Paper I',{exact:true}).click();
+      await page.getByRole('button',{name:'Download'}).click();
+      await page.getByText('Available offline').waitFor();
       await page.getByText('Shock and haemorrhage').click();
       await fit();
       await page.locator('a[href$="/LAQ"]').click();

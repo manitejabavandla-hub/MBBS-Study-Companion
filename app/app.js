@@ -186,7 +186,7 @@ function menu(r){
     view.append(el('h1',surgery));
     for(const p of [1,2])grid.append(row('surgery/'+p,paperName(p),'',p===1?'I':'II'));
   }else if(!r.c){
-    view.append(el('small',surgery,'context'),el('h1',paperName(r.paper)));
+    view.append(el('small',surgery,'context'),el('h1',paperName(r.paper)),paperControl(r.paper));
     for(const c of catalog.chapters.filter(ch=>ch.paper===r.paper))grid.append(row(chapterKey(c),c.title,'',c.number));
   }else{
     view.append(el('small',surgery+' · '+paperName(r.paper),'context'),el('h1',r.c.title));

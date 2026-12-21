@@ -29,3 +29,16 @@ self.addEventListener('fetch',e=>{
     return await cache.match(target)||fetch(req);
   })());
 });
+// Verify that the active worker has this edition and the full offline shell.
+self.addEventListener('message',event=>{
+  const assets=event.data?.checkPaper,port=event.ports?.[0];
+  if(!port||!Array.isArray(assets)||!assets.length)return;
+  event.waitUntil((async()=>{
+    try{
+      if(!assets.every(asset=>release.pages.includes(asset)))return port.postMessage(false);
+      const shell=await caches.open(shellName);
+      for(const href of allowed)if(!await shell.match(href))return port.postMessage(false);
+      port.postMessage(true);
+    }catch{port.postMessage(false)}
+  })());
+});

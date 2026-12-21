@@ -138,3 +138,10 @@ figcaption,.references,.answers small{font-size:calc(14px * max(1,var(--scale,1)
  dialog{margin:auto auto max(10px,env(safe-area-inset-bottom));padding:16px}
  .classification,.classTree,.flow{font-size:calc(15px * var(--scale,1))}
 }
+
+.download{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:-4px 0 16px;min-height:44px}
+.download span{font-size:14px;color:var(--muted)}
+.download button{padding:8px 15px;font-size:14px;background:var(--tint);flex:none}
+.download[data-state=ready] span{color:var(--blue);font-weight:600}
+.download[data-state=ready] span::before{content:'✓ ';font-weight:700}
+.download[data-state=ready] button{background:transparent}
