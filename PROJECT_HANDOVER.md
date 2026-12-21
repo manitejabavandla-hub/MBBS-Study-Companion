@@ -2,6 +2,11 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Repair validation checkout
+
+- GitHub Actions run 50920772869 failed before gateway, browser or Firestore checks because `git show b8972fc500a61a64f51131f96f6b766628bc4628:index.html` could not access the historical baseline in a shallow checkout. Set checkout fetch-depth to 0. No production changes. The rerun must actually pass before any release; later failures may remain.
+- Inspected dev/firebase-auth f500b19, web-app b13ede4 and medical main d43af66. Draft PR #1 remains open.
+
 ## 22 December 2026 · Validation-only GitHub Actions
 
 - Added a development-branch-only validation workflow using standard public-repository runners, read-only contents permission, no deployment, no secrets and no live Firebase project. Official setup actions pinned to verified commit IDs. Full account, gateway, generated staging, browser/emulator and intercepted analytics checks are requested. Public logs suppress raw emulator/browser diagnostic output; no private logs or artifacts uploaded. Check actual Actions conclusion before release; this workflow does not imply the tests have passed.
