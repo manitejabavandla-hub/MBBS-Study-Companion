@@ -6,6 +6,21 @@ const {createHash} = require('node:crypto');
 const clean = html => html.replace(/<[^>]+>/g,' ').replace(/&gt;/g,'>').replace(/&lt;/g,'<')
   .replace(/&amp;/g,'&').replace(/\s+/g,' ').replace(/ ([.,;)])/g,'$1').trim();
 
+// Match a prompt to its original sentence, even if the notes are reordered.
+// A changed sentence must be reviewed before the card can be published.
+const prompts=require('./recall.json');
+function recallCards(id,sections){
+  const lines=new Map();
+  sections.forEach(({lines:points},section)=>points.forEach((text,line)=>{
+    const key=createHash('sha256').update(text).digest('hex').slice(0,16);
+    lines.set(key,{section,line});
+  }));
+  return (prompts[id]||[]).map(([key,front],index)=>{
+    if(!lines.has(key))throw Error('Recheck recall prompt for '+id+' / '+key);
+    // Keep every pre-existing review schedule on the first card.
+    return {id:index?id+'-'+key:id,front,...lines.get(key)};
+  });
+}
 function questions(root, paths){
   const items=[];
   for(const path of paths){
@@ -34,7 +49,7 @@ function questions(root, paths){
             sections.at(-1).lines.push(clean(value));
           }
         }
-        items.push({id,path,position:position++,chapter,type,label,stars,title:clean(title),ask,points:points.slice(0,3),sections});
+        items.push({id,path,position:position++,chapter,type,label,stars,title:clean(title),ask,points:points.slice(0,3),sections,recall:recallCards(id,sections)});
       }
     }
     if(!position || position!==html.split('class="entry"').length-1) throw Error('Incomplete question index in '+path);

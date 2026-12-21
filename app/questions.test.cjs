@@ -27,3 +27,20 @@ test('preserves HAQ subpart ratings and alternative prompts',()=>{
   assert.equal(rows[1].type,'LAQ');
   assert.equal(rows[1].title,'Septic shock');
 });
+test('all 203 HAQs have focused prompts bound to real source lines, with 3 for each LAQ',()=>{
+  const keys=new Set();
+  for(const q of rows){
+    assert.equal(q.recall.length,q.type==='LAQ'?3:1);
+    assert.equal(q.recall[0].id,q.id);
+    for(const c of q.recall){
+      assert.match(c.front,/^[^?]{1,105}\?$/);
+      assert.ok(q.sections[c.section].lines[c.line].length>5);
+      assert.ok(!keys.has(c.id));
+      keys.add(c.id);
+    }
+  }
+  assert.equal(keys.size,239);
+  const thyroid=rows.find(q=>q.stars===7);
+  assert.match(thyroid.recall[1].front,/goitre/);
+  assert.match(thyroid.sections[thyroid.recall[1].section].lines[thyroid.recall[1].line],/^Goitre/);
+});

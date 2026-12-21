@@ -16,6 +16,7 @@ test('preview copies only public assets and rejects other branches', t => {
   }
   const script=path.join(root,'app/build-preview.cjs');
   fs.copyFileSync(path.join(__dirname,'build-preview.cjs'),script);
+  fs.writeFileSync(path.join(root,'app/recall.json'),'{}');
   fs.copyFileSync(path.join(__dirname,'questions.cjs'),path.join(root,'app/questions.cjs'));
   for(const name of files.filter(n=>n==='theory.html'||n.startsWith('paper2/')&&!n.endsWith('index.html'))){
     fs.writeFileSync(path.join(root,name),'<details class="chapter"><summary><div><span>1</span>Topic</div></summary><details class="entry"><summary><div><span>SAQ 1</span>Title</div></summary><article><li>Answer</li></article></details></details>');
