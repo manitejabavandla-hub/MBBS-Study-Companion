@@ -255,6 +255,18 @@ Outstanding checks for all chapters: physical handwritten length and narrow-devi
 
 Content 7443d6dfb0979f5c7133f093325bbfc44f0652b5, Pages run 50921123194 succeeded. Live corrected Ch03 SAQ5 viewBox confirmed. Reopened 176/176 links (15 LAQ, 115 SAQ, 46 VSAQ IDs). At 1363 px in both modes, 38 SVGs, 177 classification trees, 1001/1001 connector styles, no measured label collisions or horizontal overflow in checked elements. This verifies the Pages reader only. App deployment and mobile checks remain separate.
 
+### Source reconciliation · 22 December 2026
+
+Compared all 176 IDs with the inventory in order and all 162 standalone entry bodies (03–23) against theory.html. Chapter 01–02 inline source unchanged. The following checks supersede earlier source flags only where specified.
+
+- 04 Q2 pre/intra/postoperative care · SRB assessment p. 1132 by contents, pp. 1133 and 1135 by printed scan. Risk-based testing and recovery reviewed with NICE NG45, NG180 and WHO checklist. Q3 analgesics p. 337 plus NG180. Q4 colours and containers checked with MPCB toolkit, no dedicated SRB passage established.
+- 06 Q7 · SSI pp. 62–64, PIRO external PMID 19242329 only. Clarified urgent assessment, drainage, drug indications and complications using IDSA, MSD and the linked wound review. One additional process flow.
+- 08 Q8 · printed p. 213 verifies the definition. Pulmonary management remains external (NCBI Bookshelf NBK539806). Separated observation, surgery and complication.
+- 16 Q1D and Q4 · printed p. 411 visible on PDF 423. 19 Q3A · pp. 1029–1030 supported by index and matching pages, checked against NBK580557. Separated investigations from treatment.
+- 20 Q3 · PSA p. 1032 confirmed by contents, index and PDF 1044 topic. 22 Q1 and stove-in chest · p. 1100 by contents and matching PDF 1112, with fracture ribs indexed at 1100. These two corner numerals remain obscured. No inferred page offsets used.
+
+No new diagrams or classification trees. Keep prior gates open for final clinical and subpart review, mobile and desktop retest, handwriting length and faculty review. No dedicated SRB passages confirmed for 04 Q4, 06 PIRO, 07 Amit Jain, 08 pulmonary treatment, 09 cutdown or 13 oncogene activation. External sources retained.
+
 ### Next checkpoint
 
-Resume source reconciliation at 04 Q2 perioperative care and address remaining source gaps, length and mobile checks. All 23 chapters already published. Do not pause until verified.
+Verify deployment and changed answers 04 Q2–3, 06 Q7, 08 Q8, 19 Q3A and citation updates. Then 07 Q1C Amit Jain source review, followed by 09 Q1 A–F length including diagrams, Q5 cutdown and 13 Q5. Keep all unverified gates pending.
