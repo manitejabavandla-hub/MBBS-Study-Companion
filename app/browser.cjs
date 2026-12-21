@@ -43,6 +43,9 @@ async function check(engine,base){
       await fit();
       await page.click('#theme');
       await page.click('#type');
+      await page.click('#larger');
+      await page.click('#plainFont');
+      await page.click('#fontDone');
       await fit();
       await page.selectOption('#jump',{index:2});
       const selected=page.locator('.question').nth(1);

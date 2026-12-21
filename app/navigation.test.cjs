@@ -5,7 +5,7 @@ const ready=sources(local).then(compile);
 const turn=()=>new Promise(resolve=>setImmediate(resolve));
 class Node{
   constructor(tag,text=''){
-    this.tag=tag;this.textContent=text;this.children=[];this.dataset={};this.classList={items:new Set(),toggle(k,on){if(on)this.items.add(k);else this.items.delete(k)},contains(k){return this.items.has(k)}};
+    this.style={setProperty:(k,v)=>this.style[k]=v};this.tag=tag;this.textContent=text;this.children=[];this.dataset={};this.classList={items:new Set(),toggle(k,on){if(on)this.items.add(k);else this.items.delete(k)},contains(k){return this.items.has(k)}};
   }
   append(...args){for(const x of args){x.parent=this;this.children.push(x)}}
   prepend(x){this.children.unshift(x)}
@@ -137,4 +137,23 @@ test('a malformed cached page is removed and reloads from a validated fresh resp
   a.ids.view.children.at(-1).onclick();await turn();
   assert.equal(a.run('readyPages.size'),1);
   assert.equal(a.calls.length,1);
+});
+test('seven text sizes persist independently from font and keep the reader anchored',async()=>{
+  const a=await boot({'mbbs-textSize':'900'});
+  assert.equal(a.ids.fontScale.textContent,'100%');
+  await a.goto('surgery/1/ch1/LAQ');
+  a.run('active.nodes.forEach((n,i)=>n.getBoundingClientRect=()=>({height:scale*10,top:60+i*scale*10-scrollY}))');
+  a.ctx.scrollY=1300;
+  await a.ids.larger.onclick();
+  assert.equal(a.ctx.scrollY,1430);
+  await a.ids.plainFont.onclick();
+  const b=await boot(a.storage);
+  assert.equal(b.ids.fontScale.textContent,'110%');
+  assert.equal(b.ids.plainFont['aria-pressed'],true);
+  for(let i=0;i<9;i++)await b.ids.larger.onclick();
+  assert.equal(b.ids.larger.disabled,true);
+  for(let i=0;i<9;i++)await b.ids.smaller.onclick();
+  assert.equal(b.ids.smaller.disabled,true);
+  await b.ids.resetSize.onclick();
+  assert.equal(b.ids.fontScale.textContent,'100%');
 });

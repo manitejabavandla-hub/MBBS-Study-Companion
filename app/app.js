@@ -71,18 +71,35 @@ $('theme').onclick=()=>{
   const dark=!document.body.classList.contains('dark');
   setTheme(dark);write('theme',dark?'dark':'light');
 };
+const scales=[85,90,100,110,125,140,160];
+let scale=scales.includes(Number(read('textSize')))?Number(read('textSize')):100;
 function setFont(standard){
   document.body.classList.toggle('standard',standard);
-  $('type').setAttribute('aria-label',standard?'Use handwriting':'Use standard font');
+  document.body.style.setProperty('--scale',scale/100);
+  $('plainFont').setAttribute('aria-pressed',standard);
+  $('handFont').setAttribute('aria-pressed',!standard);
+  $('fontScale').textContent=scale+'%';
+  $('smaller').disabled=scale===scales[0];
+  $('larger').disabled=scale===scales.at(-1);
+  $('resetSize').disabled=scale===100;
+}
+async function changeFont(value,standard=document.body.classList.contains('standard')){
+  const where=position(),key=current;
+  if(!scales.includes(value))return;
+  scale=value;setFont(standard);
+  write('readingFont',standard?'standard':'hand');
+  write('textSize',String(scale));
+  await fontReady();
+  if(key===current&&where){restore(where);remember()}
 }
 setFont(read('readingFont')==='standard');
-$('type').onclick=async()=>{
-  const where=position(),key=current;
-  const standard=!document.body.classList.contains('standard');
-  setFont(standard);write('readingFont',standard?'standard':'hand');
-  await fontReady();
-  if(key===current&&where)restore(where);
-};
+$('type').onclick=()=>$('readingSettings').showModal();
+$('fontDone').onclick=()=>$('readingSettings').close();
+$('handFont').onclick=()=>changeFont(scale,false);
+$('plainFont').onclick=()=>changeFont(scale,true);
+$('smaller').onclick=()=>changeFont(scales[scales.indexOf(scale)-1]);
+$('larger').onclick=()=>changeFont(scales[scales.indexOf(scale)+1]);
+$('resetSize').onclick=()=>changeFont(100);
 function resolveKey(path){
   const [name,p,id,type,anchor,...more]=path.split('/');
   if(name==='answer')return legacy(p);
@@ -313,6 +330,7 @@ async function reader(r,where,version){
 }
 function render(r,where){
   const version=++revision;
+  if($('readingSettings').open)$('readingSettings').close();
   active=null;current=r.key;
   const home=r.key==='subjects';
   $('brand').hidden=!home;$('back').hidden=home;

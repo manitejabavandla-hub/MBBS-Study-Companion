@@ -112,3 +112,29 @@ th{color:var(--red);background:var(--tint)}
  figure svg{min-width:350px}
  #jumpWrap svg{width:18px}
 }
+
+/* Reading preferences affect the notes, leaving toolbar hit targets fixed. */
+dialog{border:0;border-radius:24px;padding:20px;width:min(420px,calc(100% - 24px));background:var(--paper);color:var(--ink);box-shadow:0 15px 64px #0003;max-height:88dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#05081266}
+.sheetHead,.sizeLine,.segment{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.sheetHead h2{margin:0;font-size:20px}
+.sheetHead{margin-bottom:14px}
+.segment{background:var(--bg);padding:4px;border-radius:16px;gap:3px}
+.segment button{flex:1;background:none;color:var(--muted);font-size:15px;border-radius:13px}
+.segment button[aria-pressed=true]{background:var(--paper);color:var(--blue);box-shadow:0 1px 5px #0001}
+.sizeLine{margin:15px 0;font-weight:600}
+.sizeLine button{background:var(--tint);width:68px}
+#larger{font-size:21px}
+#resetSize{display:block;margin:10px auto 0;font-size:15px}
+button:disabled{opacity:.52;cursor:default}
+#sample{padding:16px;background:var(--page);color:var(--pen);border-radius:16px;text-align:center;overflow-wrap:anywhere;font:700 24px/1.32 Notes,system-ui,sans-serif}
+.standard #sample{font:450 18px/1.62 system-ui,sans-serif}
+#sample,.question{font-size:calc(clamp(23px,3.6vw,26px) * var(--scale,1))}
+.standard #sample,.standard .question{font-size:calc(18px * var(--scale,1))}
+.answers h2{font-size:calc(clamp(21px,4vw,25px) * var(--scale,1))}
+.ask,.hint,.reuse,.classification,.classTree,.flow,table{font-size:calc(16px * var(--scale,1))}
+figcaption,.references,.answers small{font-size:calc(14px * max(1,var(--scale,1)))}
+@media(max-width:540px){
+ dialog{margin:auto auto max(10px,env(safe-area-inset-bottom));padding:16px}
+ .classification,.classTree,.flow{font-size:calc(15px * var(--scale,1))}
+}
