@@ -1,0 +1,60 @@
+// Run with Playwright and its Chromium and WebKit binaries installed.
+const {chromium,webkit}=require('playwright');
+const {createServer}=require('node:http');
+const {readFileSync}=require('node:fs');
+const {resolve,extname,sep}=require('node:path');
+const assert=require('node:assert/strict');
+const root=resolve(__dirname,'..');
+const types={'.js':'text/javascript','.html':'text/html','.css':'text/css','.png':'image/png',
+ '.svg':'image/svg+xml','.webmanifest':'application/manifest+json'};
+const server=createServer((req,res)=>{
+  const path=resolve(root,'.'+(req.url==='/app/'?'/app/index.html':req.url));
+  const type=types[extname(path)];
+  if(!type||!path.startsWith(root+sep)) return res.writeHead(404).end();
+  try{
+    const bytes=readFileSync(path);
+    res.writeHead(200,{'Content-Type':type}).end(bytes);
+  }catch{res.writeHead(404).end()}
+});
+async function check(engine,base){
+  const browser=await engine.launch();
+  try{
+    for(const width of [320,390,820,1280]){
+      const page=await browser.newPage({viewport:{width,height:800}});
+      page.setDefaultTimeout(8000);
+      const fit=async()=>assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+      await page.goto(base);
+      await page.waitForSelector('article');
+      await fit();
+      await page.fill('#search','appendix');
+      await page.click('article button:first-of-type');
+      await page.click('article a');
+      await page.frameLocator('#page iframe').locator('h1').waitFor();
+      await fit();
+      await page.click('#finish');
+      await page.click('#prev');
+      await page.waitForSelector('iframe[src*=obstruction]');
+      await page.frameLocator('#page iframe').locator('h1').waitFor();
+      assert.match(page.url(),/obstruction.html$/);
+      await page.click('#reader header a:first-child');
+      await page.reload();
+      await page.click('nav button:nth-child(2)');
+      assert.equal(await page.locator('article').count(),1);
+      assert.match(await page.locator('#status').innerText(),/^1 of /);
+      await page.waitForFunction(()=>navigator.serviceWorker.controller!==null);
+      await page.context().setOffline(true);
+      await page.reload();
+      await page.waitForSelector('article');
+      await page.close();
+      console.log(engine.name(),width,'passed');
+    }
+  }finally{await browser.close()}
+}
+server.listen(0,'127.0.0.1',async()=>{
+  try{
+    for(const engine of [chromium,webkit]){
+      try{await check(engine,'http://127.0.0.1:'+server.address().port+'/app/')}
+      catch(error){console.error(error.message.split('\n')[0]);process.exitCode=1}
+    }
+  }finally{server.close()}
+});

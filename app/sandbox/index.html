@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Student account · Local test</title>
+<link rel="stylesheet" href="/app.css"><script defer src="/account.js"></script>
+</head><body><main>
+<section class="hero"><small>MBBS COMPANION / LOCAL TEST</small>
+<h1>Student account</h1>
+Use a made-up username and a throwaway password. All data disappears when this server stops. No money moves.</section>
+<p role="status" id="message">Start the local sandbox to continue.</p>
+<form id="auth" hidden method="post">
+<label>Test username<input required pattern="[a-z0-9_]{3,24}" id="username" placeholder="3–24 lowercase letters, digits or _" autocomplete="off"></label>
+<p><label>Test password<input required type="password" id="password" minlength="12" maxlength="128" placeholder="At least 12 characters" autocomplete="off"></label></p>
+<button value="/login">Sign in</button> <button value="/register">Create test account</button>
+</form>
+<section hidden id="account">
+<h2 id="student"></h2>
+<button id="simulate">Simulate ₹1 payment</button>
+<button id="logout">Sign out</button>
+<p id="resource"></p>
+</section>
+</main></body></html>

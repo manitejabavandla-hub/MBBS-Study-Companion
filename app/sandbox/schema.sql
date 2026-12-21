@@ -1,0 +1,21 @@
+PRAGMA foreign_keys = ON;
+CREATE TABLE students (
+  id INTEGER PRIMARY KEY,
+  username TEXT UNIQUE NOT NULL,
+  salt BLOB NOT NULL,
+  digest BLOB NOT NULL
+) STRICT;
+CREATE TABLE sessions (
+  token_hash TEXT PRIMARY KEY,
+  student INTEGER NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  expires INTEGER NOT NULL
+) STRICT;
+CREATE TABLE orders (
+  id TEXT PRIMARY KEY,
+  student INTEGER UNIQUE NOT NULL REFERENCES students(id) ON DELETE CASCADE,
+  amount INTEGER NOT NULL CHECK(amount=100),
+  currency TEXT NOT NULL CHECK(currency='INR'),
+  payment TEXT UNIQUE
+) STRICT;
+CREATE VIEW access AS
+ SELECT student FROM orders WHERE payment IS NOT NULL;

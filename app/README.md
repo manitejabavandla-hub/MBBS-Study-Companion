@@ -1,8 +1,8 @@
-# MBBS Study Companion · PWA preview 0.2
+# MBBS Study Companion · PWA preview 0.3
 
 Serve the repository root on localhost or HTTPS and visit /app/. Keep the original chapter files at their existing relative paths. This preview is isolated on web-app. No deployment or merge performed.
 
-## Checkpoint · 21 December 2026
+## Previous checkpoint 0.2 · 21 December 2026
 
 Reviewed main inventory and web-app parent 8d949ee. The library links 13 existing Paper I/overview resources and eight Paper II pages. Counts refer to pages, not individual questions. The reader embeds the repository's trusted HTML with its existing scripts and styling. Only the shell follows the app theme. Use Original to open the source page. Bookmarks, completed pages and last opened page stay local. The service worker caches only named shell assets. Bump cacheName when changing them. Chapters require connectivity.
 
@@ -13,3 +13,15 @@ Run `node --test app/test.cjs` from the repository root. On Node 24 all three gr
 Test in Chromium and WebKit at phone, tablet and desktop widths, then verify on iOS and Android over HTTPS. Review chapter links and back navigation before release. Student material awaits faculty review.
 
 No accounts, backend, paid content, checkout or sync. Keep this public reader separate from privileged sessions and private content. Next backend checkpoint should include private schema and per-user access tests. Hosted integration needs a configured backend, auth redirects and payment sandbox access. Use server-side test credentials only. Never cache private data or collect real payments here.
+
+## 0.3 · 21 December 2026
+
+Main now also lists paper2/hernia.html. It is absent from this branch, so the library still has 21 resources. Added narrow-screen reader toolbar rules, updated the shell cache and added app/browser.cjs. Use Node 24 and Playwright with Chromium and WebKit installed to run `node app/browser.cjs`. The suite targets widths 320, 390, 820 and 1280. Both local launches stopped before assertions because binaries were missing. Check rendering, navigation and offline startup before any release.
+
+### Isolated account lab
+
+Run `node app/sandbox/server.mjs` with Node 24 and open http://127.0.0.1:4179/ directly. Use throwaway credentials. Create a temporary account, simulate payment, sign out, then sign back in to check access. Restart to erase all state. This is a separate loopback origin. Keep it separate from the public reader and never deploy the simulator. Exclude sandbox/ and test scripts from static builds.
+
+The in-memory SQLite schema, server-side session checks and owner-scoped orders protect a synthetic response only. There is no real premium content. The simulator creates its own synthetic order and signed event. No gateway calls, real keys or money. HTTP-only strict cookies are local development cookies. Production requires HTTPS, Secure cookies, durable private storage, an audited account recovery flow and removal of the simulation endpoint. The public site has no sign-in or purchase flow.
+
+Verified with `node --test app/test.cjs app/sandbox/test.mjs` (five passing groups). The two new groups exercise actual loopback HTTP with disposable databases, authentication, session expiry, order ownership, signature verification, amount/currency/status mismatches and duplicate delivery. No Razorpay test account was connected. Next verify browser checks, then implement provider test orders and independent server-side payment lookup with sandbox credentials held outside the repository. No merge or deployment.
