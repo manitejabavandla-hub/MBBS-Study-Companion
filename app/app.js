@@ -47,7 +47,9 @@ let filter=0, recent=read('recent');
 function toggle(list,path){
   if(list.has(path)) list.delete(path);
   else list.add(path);
-  write(list===saved?'saved':'done',JSON.stringify([...list]));
+  const key=list===saved?'saved':'done';
+  write(key,JSON.stringify([...list]));
+  globalThis.markProgress?.(key,path,list.has(path));
 }
 function element(tag,label){
   const node=document.createElement(tag);

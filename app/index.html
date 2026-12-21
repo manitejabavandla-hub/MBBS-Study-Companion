@@ -13,6 +13,7 @@
 <script defer src="app.js"></script>
 <script defer src="study.js"></script>
 <script defer src="review.js"></script>
+<script defer src="sync.js"></script>
 </head>
 <body>
 <p id="warning" role="alert" hidden>Storage is unavailable. Changes may last only until you reload.</p>
@@ -96,7 +97,23 @@
 </section>
 <section id="tools" hidden>
 <h1>Study tools</h1>
-<details open><summary>Install on your phone</summary>
+<details open><summary>Sync progress</summary>
+<p>Pair your own devices on the same Wi-Fi. Keep both apps open to sync bookmarks, completed chapters, personal cards and review dates. The latest change to each item wins.</p>
+<p>Pairing text can include local network details. Exchange it privately with your other device only. No account is needed.</p>
+<div class="row"><button id="host">Start pairing</button><button id="join">Join a device</button></div>
+<div id="pairPanel" hidden>
+<p id="instruction"></p>
+<textarea id="pairText" rows="3" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Private pairing text"></textarea>
+<div class="row"><button id="pairStep">Continue</button><button id="disconnect">Disconnect</button></div>
+</div>
+<p id="syncState" role="status">This device only</p>
+<h3>Transfer a progress file</h3>
+<p>The file includes personal flashcards in plain text. Keep it private. Import on your other device to merge changes.</p>
+<div class="row"><button id="exportData">Save progress</button><button id="importData">Import progress</button></div>
+<input id="progressFile" type="file" accept=".json,application/json" hidden>
+<p id="fileState" role="status"></p>
+</details>
+<details><summary>Install on your phone</summary>
 <p>In Safari, choose Share → Add to Home Screen. On Android, use Install app in the Chrome menu.</p></details>
 </section>
 <footer>Student revision notes await faculty review. Full chapters require a connection.</footer>

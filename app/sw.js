@@ -1,5 +1,5 @@
 const cacheName = 'mbbs-shell-v6';
-const shell = ['./','./index.html','./app.css','./app.js','./study.js','./review.js','./questions-data.js','./manifest.webmanifest','./icon.svg','./180.png','./192.png','./512.png'];
+const shell = ['./','./index.html','./app.css','./app.js','./study.js','./review.js','./sync.js','./questions-data.js','./manifest.webmanifest','./icon.svg','./180.png','./192.png','./512.png'];
 const scope = self.registration.scope;
 const allowed = new Set(shell.map(path => new URL(path,scope).href));
 self.addEventListener('install', event => event.waitUntil(

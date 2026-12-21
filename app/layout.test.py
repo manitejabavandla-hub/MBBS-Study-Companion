@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 root=Path(__file__).parent
-html=(root/'index.html').read_text().replace('<script defer src="review.js"></script>','').replace('<script defer src="questions-data.js"></script>','').replace('<script defer src="study.js"></script>','').replace('<script defer src="app.js"></script>','').replace('<link rel="stylesheet" href="app.css">','').replace('<link rel="manifest" href="manifest.webmanifest">','').replace('<link rel="apple-touch-icon" href="180.png">','').replace('<link rel="icon" href="icon.svg">','').replace('src="icon.svg"','')
+html=(root/'index.html').read_text().replace('<script defer src="sync.js"></script>','').replace('<script defer src="review.js"></script>','').replace('<script defer src="questions-data.js"></script>','').replace('<script defer src="study.js"></script>','').replace('<script defer src="app.js"></script>','').replace('<link rel="stylesheet" href="app.css">','').replace('<link rel="manifest" href="manifest.webmanifest">','').replace('<link rel="apple-touch-icon" href="180.png">','').replace('<link rel="icon" href="icon.svg">','').replace('src="icon.svg"','')
 with sync_playwright() as p:
     browser=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH'))
     for w in [320,390,820,1280]:

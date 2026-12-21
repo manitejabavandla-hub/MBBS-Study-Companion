@@ -15,7 +15,7 @@ function setup(storage={}){
   const ctx=vm.createContext({document:{createElement:node,getElementById:k=>ids[k],hidden:false,addEventListener(){},
     querySelectorAll:s=>s.includes('paper-filter')?filters:[],body:{classList:{toggle(){}}}},
     navigator:{onLine:true},history:{replaceState(){}},location:{hash:''},scrollTo(){},setInterval(){},clearInterval(){},
-    addEventListener:(k,f)=>(events[k]??=[]).push(f),crypto:globalThis.crypto,URL,Blob,TextEncoder,TextDecoder,
+    addEventListener:(k,f)=>(events[k]??=[]).push(f),crypto:globalThis.crypto,URL,Blob,ArrayBuffer,TextEncoder,TextDecoder,
     localStorage:{getItem:k=>storage[k]??null,setItem:(k,v)=>storage[k]=v},examQuestions:rows});
   ctx.window=ctx;
   const run=s=>vm.runInContext(s,ctx);
@@ -99,4 +99,46 @@ test('personal cards in other subjects, overdue reminders and settings',()=>{
   assert.equal(ids.reminder.hidden,false);
   ids.alerts.checked=false;ids.alerts.onchange();
   assert.equal(setup(storage).ids.reminder.hidden,true);
+});
+test('progress merges in both directions, including unmarks, personal edits and deletions',()=>{
+  const a=setup({'mbbs-saved':'["burns.html"]'}),b=setup();
+  b.run("toggle(done,'veins.html');reviews[bank[0].id]=schedule(null,'Hard',1000)");
+  a.run("personal['my-00000000-0000-0000-0000-000000000000']={id:'my-00000000-0000-0000-0000-000000000000',subject:surgery,title:'😀',answer:'Hello',updated:1}");
+  const merge=(x,y)=>{y.ctx.received=x.run('snapshot()');y.run('mergeProgress(parseProgress(received))')};
+  merge(a,b);merge(b,a);
+  assert.equal(a.run('done.size'),1);
+  assert.equal(b.run('saved.size'),1);
+  assert.equal(a.run('reviews[bank[0].id].interval'),1);
+  assert.equal(b.run('myCards()[0].title'),'😀');
+  b.run("toggle(saved,'burns.html');const id=myCards()[0].id;personal[id]={id,deleted:true,updated:5}");
+  merge(b,a);merge(a,b);
+  assert.equal(a.run('saved.size'),0);
+  assert.equal(a.run('myCards().length'),0);
+  assert.equal(setup(a.storage).run('myCards().length'),0);
+});
+test('rejects malformed or oversize snapshots before applying changes',()=>{
+  const a=setup(),before=a.run('snapshot()');
+  for(const obj of [{marks:{'saved/other':{value:true,updated:0}}},{personal:{bad:{}}},{reviews:{bad:{}}},{format:'other'}]){
+    a.ctx.bad=JSON.stringify({...JSON.parse(before),...obj});
+    assert.throws(()=>a.run('mergeProgress(parseProgress(bad))'));
+    assert.equal(a.run('snapshot()'),before);
+  }
+  assert.throws(()=>a.run("parseProgress(' '.repeat(progressLimit+1))"));
+});
+test('connected channels transmit chunked changes including Unicode and stop at disconnect',()=>{
+  const a=setup(),b=setup();
+  function connect(x,y){
+    x.ctx.link={label:'mbbs',readyState:'open',bufferedAmount:0,send:chunk=>{
+      y.ctx.link.onmessage({data:typeof chunk==='string'?chunk:chunk.buffer});
+    }};
+    x.run('attachChannel(link)');
+  }
+  connect(a,b);connect(b,a);
+  a.run("for(let i=0;i<20;i++){const id='my-'+crypto.randomUUID();personal[id]={id,subject:surgery,title:'Study',answer:'🏥'.repeat(700),updated:1}};saveStudy()");
+  assert.equal(b.run('myCards().length'),20);
+  assert.equal(b.run('myCards()[0].answer'),'🏥'.repeat(700));
+  b.run("toggle(saved,'burns.html')");
+  assert.equal(a.run('saved.size'),1);
+  a.run("disconnect();toggle(done,'burns.html')");
+  assert.equal(b.run('done.size'),0);
 });
