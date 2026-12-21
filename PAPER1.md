@@ -121,6 +121,14 @@ HAQ p. 7 Q1 A–F and Q2–5 checked, including 3-mark Q4–5. Five matching pan
 
 Live review, mobile layout and handwritten length still pending.
 
+Chapter 09 commit 07f70b36c7b246a0fbbb070fdc5dd6f0c4ee0e09 verified, Pages pending at checkpoint.
+
+### 10 · Lymphatics
+
+HAQ p. 7 Q1–5. Five matching entries, 11 trees, retained staging diagram and added a lymphaticovenous bypass sketch. Clarified lymphatic imaging, preoperative assessment and tumour staging. Reviewed SRB selections pp. 240–257, NCI, WHO and surgical references. Q5 kept to 3 marks.
+
+Live review, mobile layout and handwritten length still pending.
+
 ### Next checkpoint
 
-Verify 08–09 on Pages. Chapter 10 HAQ p. 7 Q1 lymphoedema classification, causes, features and management next. 10–13 pending review and 14–23 pending publication.
+Check 08–10 publication then 11 skin tumours p. 7 Q1 melanoma aetiology, clinical features and management. Chapters 11–13 pending review, 14–23 pending publication.
