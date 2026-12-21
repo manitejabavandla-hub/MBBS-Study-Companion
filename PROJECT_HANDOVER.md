@@ -2,6 +2,13 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Verification diagnostics checkpoint
+
+- Resumed from 3358828; main inspected at a63a3e2 (new clinical content) and web-app at 933943ee. Draft PR #1 remains open. GitHub reports read/write permissions. No medical content, main, cloud settings, billing or analytics changed.
+- Fixed the controller's generic registration send error, preserved per-user send results across verification refreshes/return from Mail, and unified registration and resend diagnostics. Only fixed codes/messages reach the UI. An accepted SDK call is not proof of inbox delivery. Thirty-second resend pause applies after initial send, successful resend and failed attempts. Stale-user send outcomes are ignored. The existing Firebase action handler and config remain unchanged.
+- 15/15 mock account checks passed against account.mjs and 15/15 against the regenerated staging controller (dashboard functions stubbed). Tests include safe error mapping, unknown-code redaction, cooldown, identity changes, verification gate and unchanged public flashcard script. Existing browser test now waits for initial cooldown and expects the accepted-request message. This session did not run the full browser/emulator or gateway suites; no production account/mail test or Firebase Console access. Physical delivery remains unresolved. No public staging publication or production merge.
+- Next: follow updated IPAD_SETUP.md verification checklist, run the full browser/emulator tests on the development revision before updating the public staging page, then confirm a single real resend and reset. If the SDK accepts the request but two controlled mailboxes do not receive it, inspect templates, usage and delivery with Firebase support. Keep Firestore role/rules setup, analytics and protected reader gates in place. Do not set verified manually or upgrade Spark.
+
 ## Latest physical test report and account transfer
 
 - Owner reports Google sign-in worked on staging and an email/password account was created. The verification email did not arrive. Verification remains unresolved. No live mailbox, resend outcome or Firebase Console error was observed by the developer. Do not mark email delivery as tested successfully.

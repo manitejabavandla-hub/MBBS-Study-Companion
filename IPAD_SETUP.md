@@ -11,6 +11,19 @@ Use Safari in a normal tab. If the console sidebar is missing, open Safari’s p
 5. Repeat on your other devices. Record device, browser, step and error text only. Never share passwords, verification URLs, reset links, ID tokens or private keys.
 6. For missing messages, check spam and [Authentication](https://console.firebase.google.com/project/mbbs-study-companion/authentication/users) → **Users**. Verify the account exists. In **Sign-in method** confirm Google and Email/Password are enabled. In **Settings** → **Authorized domains**, look for manitejabavandla-hub.github.io without a path. No new domain is needed for this stage.
 
+### Verification email troubleshooting (updated development controller)
+ 
+The Firebase SDK can confirm a request, not arrival in the inbox. The updated controller shows a safe error code or an accepted-request message, preserves it when returning from Mail, and pauses resends for 30 seconds after an attempt. These improvements are on the development branch; the public test URL still needs a tested staging release.
+ 
+1. Open the test page in Safari, sign in with the existing unverified test account, confirm the displayed address privately and request **one** resend. If it fails, record only the displayed safe error category. If accepted, search All Mail, Spam/Junk and any quarantine for the project name and Firebase sender. Allow for mail delays, then use only the newest link.
+2. In [Firebase Authentication](https://console.firebase.google.com/project/mbbs-study-companion/authentication/users), confirm the correct project and that the test user exists. Check **Sign-in method** → Email/Password and **Settings** → Authorized domains (the Pages hostname, no path).
+3. Open **Templates** → **Email address verification**. Inspect the sender, project/public-facing name, and action URL. If using the default handler, the URL should be the project's Firebase-hosted auth action handler. Do not replace a working shared template or set a new SMTP server blindly. If a custom sender is configured, check its verification status. Never paste a verification URL or token into chat.
+4. If Firebase accepts the request but mail does not arrive, try one other mailbox you own (not 250 student accounts). If neither receives mail, review project usage, email templates and any provider-side restrictions before contacting Firebase support. Do not repeatedly resend or mark users verified manually.
+5. Firebase documents Spark limits of 1,000 verification emails/day, 150 password reset emails/day, and 100 new accounts/hour/IP. Other abuse controls apply. Campus NAT may require staggered registration. No billing upgrade.
+6. Once the link succeeds, return to Safari and tap **I've verified my email**. Confirm verified state and test a single password reset separately. Do not share passwords, addresses, tokens or action links.
+ 
+[Auth limits](https://firebase.google.com/docs/auth/limits) · [Manage users](https://firebase.google.com/docs/auth/web/manage-users) · [Email templates](https://firebase.google.com/docs/auth/customize-auth-emails)
+ 
 ## 2. Create Firestore only if absent
 
 1. Open [Firestore in the existing project](https://console.firebase.google.com/project/mbbs-study-companion/firestore). Confirm project ID **mbbs-study-companion** and Spark. If a database exists, skip creation. Do not replace existing rules if the database already supports another app. Save its current rules and have them reconciled with this set first.

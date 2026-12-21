@@ -238,8 +238,9 @@ def run(browser, width, sdk):
         assert len(action_codes(email, "VERIFY_EMAIL")) == 1
         el("refresh").click()
         status("Email not verified yet")
+        expect(el("resend")).to_be_enabled(timeout=35000)
         el("resend").click()
-        status("Verification email sent")
+        status("Firebase accepted the verification email request")
         expect(el("resend")).to_be_disabled()
         codes = action_codes(email, "VERIFY_EMAIL")
         assert len(codes) >= 2
