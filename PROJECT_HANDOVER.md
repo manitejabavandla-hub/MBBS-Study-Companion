@@ -2,6 +2,12 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Reader session capacity checks
+
+- Ran the existing SQLite session implementation byte-for-byte (Git blob 15aa8b522ca3a2df766ae4ef169faabe716d03f2) in Node 22.16.0. Two new test groups passed, covering 250 independent simulated accounts, 750 initial browser registration attempts, one active browser per account, blocked third registrations, renewals, transfer, logout, expiry, SQLite disk reopen and account-scoped removal. This tests session storage, not HTTP concurrency, Firebase lookup throughput or real device capacity. Production still requires Node 24 and the full gateway suite.
+- Added the capacity regression tests to gateway/capacity.test.mjs and the Firestore browser suite now includes a two-writer version conflict, owner backup creation/read/deletion, and eight denials even with an admin role. The new Firestore suite is not run yet. Do not publish the expanded rules until it passes with a second verified account. No live Firebase changes, hosting or analytics enabled.
+- Annotation transfer remains manual. One active reader means one active browser cookie, not every tab; copied cookies and previous public files are not preventable by this design. Preserve the user-facing distinction.
+
 ## 22 December 2026 · Security and annotation transfer development
 
 - Owner reports successful password reset and verified sign-in. All requested authentication flows now have owner physical confirmation. Latest main inspected at 6d6fc68609e9, web-app at 933943ee; draft PR #1 remains open.

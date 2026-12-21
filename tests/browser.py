@@ -128,6 +128,33 @@ def test_database(page, el):
     role(True)
     page.click("#list")
     expect(page.locator("#profiles")).to_contain_text("Updated student")
+    # Verify an admin can list opted-in profiles but not read any other backup.
+    assert page.evaluate("""async cdn => {
+        const F = await import(cdn+"firebase-firestore-lite.js");
+        const db = F.getFirestore(testAuth.app), uid = testAuth.currentUser.uid;
+        const own = F.doc(db,"mbbsAnnotationBackups",uid);
+        const other = F.doc(db,"mbbsAnnotationBackups","other");
+        const value = version => ({format:"mbbs-annotations-v1",payload:"{}",version,updatedAt:F.serverTimestamp()});
+        await F.setDoc(own,value(1));
+        if ((await F.getDoc(own)).data().version !== 1) return false;
+        const results = await Promise.allSettled([F.setDoc(own,value(2)),F.setDoc(own,value(2))]);
+        if (results.filter(x=>x.status==="fulfilled").length !== 1 ||
+            results.filter(x=>x.status==="rejected" && x.reason.code==="permission-denied").length !== 1) return false;
+        for (const deny of [
+          () => F.getDoc(other),
+          () => F.getDocs(F.query(F.collection(db,"mbbsAnnotationBackups"),F.limit(25))),
+          () => F.setDoc(other,value(1)),
+          () => F.deleteDoc(other),
+          () => F.setDoc(own,value(2)),
+          () => F.setDoc(own,{...value(3),extra:true}),
+          () => F.setDoc(own,{...value(3),payload:"x".repeat(200001)}),
+          () => F.setDoc(own,{...value(3),updatedAt:new Date(0)})
+        ]) {
+          try { await deny(); return false; } catch(e) { if(e.code!=="permission-denied") return false; }
+        }
+        await F.deleteDoc(own);
+        return !(await F.getDoc(own)).exists();
+    }""", CDN)
     role(False)
     page.click("#list")
     expect(page.locator("#result")).to_have_text("Administrator access required.")

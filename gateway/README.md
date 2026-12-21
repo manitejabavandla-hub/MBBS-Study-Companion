@@ -41,3 +41,5 @@ See the official [Firebase session guidance](https://firebase.google.com/docs/au
 ### Current source integration
 
 The optional absolute `NOTES_ROOT` points to a private pinned content checkout. Paper II routes are derived from its index links and checked against the HTML filenames; incomplete or unlisted files abort startup. The account shell and controller still come from the development release. Keep private content outside any static document root. The old fixed Paper I list remains in place; check it against the latest source before release. This adapter applies to the original HTML gateway, not the continuous web-app reader. No host has been provisioned.
+
+The separate capacity.test.mjs checks 250 simulated accounts and persistent SQLite restart. It does not establish Firebase lookup throughput or peak network capacity.
