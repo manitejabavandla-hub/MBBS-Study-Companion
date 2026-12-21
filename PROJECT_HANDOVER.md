@@ -2,6 +2,11 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Owner console inspection
+
+- Owner supplied screenshots of Authentication → Templates → Email address verification. Spark no-cost plan confirmed in sidebar. Default project Firebase sender and hosted action-handler preview are present, standard verification template in English, sender display name not provided. No evident template misconfiguration. SMTP enablement, usage and live resend outcome are not visible; do not infer them. No credentials or real action links recorded.
+- Next controlled test: check the SMTP enable toggle without exposing credentials, then sign in to the existing unverified staging account and request one resend; record only the UI result. Search inbox including Spam/All Mail; if accepted but missing, test another controlled mailbox. Public staging still uses the prior controller. No verification bypass, production deployment or billing change. Main observed at 548d4855c5df.
+
 ## 22 December 2026 · Verification diagnostics checkpoint
 
 - Resumed from 3358828; main inspected at a63a3e2 (new clinical content) and web-app at 933943ee. Draft PR #1 remains open. GitHub reports read/write permissions. No medical content, main, cloud settings, billing or analytics changed.
