@@ -15,7 +15,7 @@ Student notes pending faculty review. Checked boxes indicate deployment.
 - [x] Skin tumours
 - [x] Burns and skin grafting
 - [x] Neoplasms
-- [ ] Swellings
+- [x] Swellings
 - [ ] Oral cavity
 - [ ] Salivary glands
 - [ ] Neck
@@ -155,6 +155,12 @@ Chapter 13 commit 6980f2d691d5bb88ec078badb86f0a1c66ff54d0 verified. Pages run 5
 
 HAQ p. 9 Q1A/B (15/6), Q2A, Q2B (3), Q3, Q4, Q5 (3) and Q6 (3) checked. Seven matching entries with six branching trees and an original section through an epidermoid cyst. Clarified the classical term sebaceous cyst, acute drainage versus definitive excision and reasons for recurrence. Selected printed SRB pp. 68–77, 80, 82 checked, contemporary sources linked in both versions. Student notes pending faculty review. Deployment, live rendering, mobile and handwriting length checks pending.
 
+Chapter 14 commit 04c956e261f5bf38e0185c7867cf3d0e0b6100e6 verified. Pages run 50864342889 succeeded.
+
+### Live checks through 14
+
+The public index shows 14/23 chapters, 105 Paper I entries. All 45 links in 08–14 opened their articles. At 1363 px both handwriting and hybrid modes rendered 64 trees with 356 connector styles and 13 SVGs. No horizontal overflow detected on inspected nodes, limbs, lists, articles or SVGs. Parkland search found the 3-mark VSAQ. This supersedes earlier deployment and desktop pending notes. Mobile, detailed visual overlap, handwritten length and listed source gaps remain open.
+
 ### Next checkpoint
 
-Verify 08–14 publication. Resume p. 9 Chapter 15 oral cavity and faciomaxillary diseases Q1 ranula, including continuation before the next chapter. Chapters 15–23 await publication.
+Chapter 15 Oral cavity and faciomaxillary diseases, HAQ p. 9 Q1 ranula. Present Q4 first as the LAQ. Chapters 15–23 await publication.
