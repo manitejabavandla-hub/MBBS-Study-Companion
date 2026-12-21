@@ -173,6 +173,8 @@ HAQ p. 10 Q1A parotid anatomy, Q1B tumour classification, Q1C pleomorphic adenom
 
 Chapter 16 commit a40804d63aed89c8a2aca5b88c704e022d5ddff2 verified. Pages 50866262463 succeeded, all four links opened in the live index. At 1363 px both modes showed 30 branch connectors without measured horizontal overflow. The 59 articles and nine reference blocks for chapters 08–16 were matched against their standalone copies. Five close pairs of SVG text boxes identified across 08, 09, 11, 12 and 15. Spacing adjusted in both copies.
 
+Spacing commit 00baf5091529faf8da6d1e2c8ec679562a5ad06a verified, Pages run 50866698281 succeeded. After reload, all 16 SVGs in chapters 08–16 passed the live desktop text bounding-box check in both modes (no label pairs overlapping or labels extending outside the SVG by more than 1 px). This checks text rectangles only, not anatomy, device readability or every leader line. Public total 16/23 chapters, 119 answer entries. Mobile rendering remains unverified because the local browser executable was unavailable. No final completion claim.
+
 ### Next checkpoint
 
-Check revised SVG label spacing live in both modes. Continue Chapter 17 Neck p. 10 Q1 tuberculous lymphadenitis, starting with etiopathogenesis. Chapters 17–23 await publication. Mobile browser testing remains pending.
+Chapter 17 Neck, HAQ p. 10 Q1 tuberculous lymphadenitis, starting with etiopathogenesis. Located corresponding SRB PDF pp. 443–446. Verify printed numerals and current guidance before drafting. Continue Q2 (3 marks), Q3 A/B, Q4, Q5, Q6 A/B, Q7. Chapters 17–23 remain, followed by outstanding checks and full booklet audit.
