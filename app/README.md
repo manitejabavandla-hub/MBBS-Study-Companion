@@ -1,0 +1,2 @@
+# MBBS Study Companion PWA preview
+Static, zero-cost shell linking existing public chapter pages. No authentication, premium content, payment processing or cross-device sync yet. Local bookmarks and completion flags only. Deploy over HTTPS; verify installation on iOS and Android and add PNG icons for compatibility. Existing public notes must not be treated as protected content. Next: private backend, access policies, verified payment webhooks, tests, and licensing review. Do not cache premium content in the public service worker.
