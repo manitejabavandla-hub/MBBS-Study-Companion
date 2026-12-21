@@ -21,7 +21,7 @@ Student notes pending faculty review. Checked boxes indicate deployment.
 - [x] Neck
 - [x] Kidneys and ureter (shared)
 - [x] Bladder and urethra (shared)
-- [ ] Prostate (shared)
+- [x] Prostate (shared)
 - [ ] Penis, testis and scrotum (shared)
 - [ ] Thoracic surgery
 - [ ] Neurosurgery
@@ -197,6 +197,12 @@ Chapter 19 commit cd77e7d4054d68586dfd44a693543fbb1c93918a verified. Pages 50869
 
 HAQ p. 12 Q1A, Q1B (six stars), Q2 and Q3 (3 marks). Four matched articles, three trees, one original TURP comparison. Q1 diagnostic work-up separate. Q2 emphasises surgical selection and aftercare. SRB pp. 1033–1035, 1047 and PDF p. 1044 verified, printed numeral on PDF 1044 unclear. Linked current guidance. Student notes pending faculty review. Mobile, length and final checks pending.
 
+Chapter 20 commit 4e2949b15df490bd66dcfbdbd08a54e102bbd253 verified. Pages 50869750218 succeeded. Four live links opened. At 1363 px both modes showed 25 branch connectors without detected overflow or SVG label collisions. Updated Ch19 p. 1029 citation verified live.
+
+### 21 · Penis, testis and scrotum · shared I/II
+
+HAQ p. 12 Q1, both Q2 entries, Q3, Q4, Q5 A/B, Q6, Q7, Q8 A/B, Q9, Q10, Q11. 13 answers with 13 trees and original nodal and torsion diagrams. Q5A and Q11 are three marks. SRB printed selections in notes. PDF 1060–1061, 1068, 1081 printed numerals unverified. Q3 differential supplemented by CDC. EAU therapy and emergency guidance checked. Student notes pending faculty review. Mobile, length, deployment and final audit pending.
+
 ### Next checkpoint
 
-Verify Chapter 20 deployment and both modes. Chapter 21 shared I/II p. 12 Q1 phimosis. Retain both number 2 questions. Chapters 21–23 and final audit remain.
+Verify Chapter 21 deployment and both modes. Chapter 22 p. 13 Q1 flail chest including stove-in chest (3 marks), then 23 and final audit.
