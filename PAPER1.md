@@ -59,6 +59,12 @@ For each chapter verify HAQ coverage and alternatives, mark-appropriate length, 
 
 HAQs p. 2. Both 1A definitions and classifications, 1B hypovolaemic including haemorrhagic shock and septic alternative. SAQs 1, 2, 3A/B, 4, 5A/B, 6A/B including secondary haemorrhage for 3 marks. Nine answer panels. Printed SRB 104–115 checked by section. Emergency care runs alongside investigations. Separate investigation heading in hypovolaemic essay as asked. Operative haemostasis, abdominal source control, complications and follow-up revised. Two drawings and ten trees. Text length estimated, narrow and wide offline layout checks passed. Pending live review.
 
+Chapter 01 commit 98a74da6acdbe70cd179a02f95e994946f2413a4 verified on main. Pages run 50800319443 succeeded. Live interaction checks pending.
+
+### 02 · Blood transfusion
+
+HAQs p. 2. Q1 A/B/C with acute reactions 3 marks, Q2 fresh frozen plasma and cryoprecipitate, Q3 massive transfusion and complications, Q5 grouping and compatibility, Q6 hyperbaric oxygen 3 marks. The booklet skips Q4. Printed SRB 111 and 115–119 checked. Current component indications and reaction response reviewed. Seven trees and one original grouping diagram. Offline widths checked. Pending live review.
+
 ### Next checkpoint
 
-Check Chapter 01 deployment and desktop/mobile display. Continue at Chapter 02, Q1A principles of blood transfusion, HAQs p. 2. Chapters 02–13 await content review. Chapters 14–23 await publication. Use the master instructions and preserve concurrent work.
+Check deployment of 02 and both chapters’ direct links, reading modes and mobile layout. Next content review at 03 Nutrition and acid–base balance, first question on HAQ p. 3. Chapters 03–13 require retrospective review. Chapters 14–23 require new publication.
