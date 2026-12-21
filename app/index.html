@@ -124,9 +124,9 @@
 <p>Keep patient information out of your cards.</p>
 <div class="row"><button type="button" id="cancelCard">Cancel</button><button class="primary">Save card</button></div>
 </form>
-<div id="session"></div>
+<div id="session" aria-live="polite"></div>
 <details><summary>My flashcards</summary><div id="myCards"></div></details>
-<details id="reminders" open><summary>Review reminders</summary>
+<details id="reminders"><summary>Review reminders</summary>
 <p>Every rating schedules the next review. Daily intervals use India time. “Again” brings the card back in 10 minutes.</p>
 <label class="row">Review time (IST)<input type="time" id="reviewTime" value="08:00" required></label>
 <label><input type="checkbox" id="alerts" checked> Show in-app reminders</label>

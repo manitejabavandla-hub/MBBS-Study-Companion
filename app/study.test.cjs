@@ -271,3 +271,41 @@ test('review shortcut starts the next due item even after a different deck was s
   assert.equal(a.ids.goalCount.textContent,'1 of 10 reviews');
   assert.equal(a.ids.goalPercent.textContent,'10%');
 });
+test('three thyroid prompts have separate schedules and retain a revealed card across the reader',()=>{
+  const a=setup();
+  a.run('practiceQuestion(bank.find(q=>q.stars===7))');
+  a.goto('#review');
+  const grade=()=>{
+    const face=a.ids.session.children[0];
+    face.children.at(-1).onclick();
+    face.children.at(-1).children[2].onclick();
+  };
+  assert.match(a.run('active.title'),/two hormones/);
+  grade();
+  assert.equal(a.run('active.title'),'What is a goitre?');
+  const face=a.ids.session.children[0];
+  face.children.at(-1).onclick();
+  assert.match(a.run('active.answer'),/^Goitre is/);
+  const source=a.ids.session.children[1].children.at(-1);
+  source.onclick();a.goto(source.href);a.goto('#review');
+  assert.equal(a.ids.session.children[0],face);
+  face.children.at(-1).children[1].onclick();
+  assert.match(a.run('active.title'),/Graves/);
+  grade();
+  assert.equal(a.run('active'),null);
+  assert.equal(a.run('queue(allCards()).later.length'),3);
+  assert.equal(a.run("activitySummary(Date.now()).count"),3);
+  const b=setup();
+  b.ctx.data=a.run('snapshot()');
+  b.run('mergeProgress(parseProgress(data))');
+  assert.equal(b.run('queue(allCards()).later.length'),3);
+});
+test('new session covers five distinct cards and ending early leaves ungraded cards untouched',()=>{
+  const a=setup();
+  a.ids.reviewNow.onclick();a.goto('#review');
+  assert.equal(a.run('new Set(round.cards.map(c=>c.id)).size'),5);
+  a.ids.session.children[1].children[0].onclick();
+  assert.equal(a.run('queue(allCards()).fresh.length'),239);
+  assert.equal(a.run('round'),null);
+  assert.equal(a.ids.review['data-studying'],undefined);
+});

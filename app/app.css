@@ -311,3 +311,27 @@ iframe{border:none;width:100%;height:100%;background:white;color-scheme:light}
  #reader strong{grid-column:1/-1;grid-row:2}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* One question at a time */
+#review[data-studying]>:not(#session){display:none}
+#session{scroll-margin-top:10px}
+.roundHead{display:flex;align-items:center;justify-content:space-between;gap:12px;color:var(--sub);font-variant-numeric:tabular-nums;font-size:14px}
+.roundHead small,.answerBox small{color:var(--blue);font-size:14px;font-weight:650}
+.roundHead span{white-space:nowrap}
+.flash progress{width:100%;height:7px;margin:12px 0 15px}
+#session .flash h2{margin:10px 0 5px;font-size:clamp(22px,4vw,28px);letter-spacing:-.035em}
+.flash h2:focus,.answerBox:focus{outline:none}
+.answerBox{border-radius:16px;background:var(--tint);padding:16px;margin:16px 0 11px;white-space:pre-line}
+.answerBox p{margin:6px 0 0;color:var(--ink);font-size:18px;line-height:1.46}
+.flash h3{margin:8px 0 0}
+.flash h3+p{font-size:14px;margin:4px 0 6px}
+.grades{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:9px}
+#session .grades button{margin:0;min-height:62px;font-size:15px}
+.grades button:first-child{background:color-mix(in srgb,#f14654 10%,var(--paper));color:#ad2238}
+.dark .grades button:first-child{color:#ffabb3}
+.grades button:nth-child(2){color:var(--gold);background:color-mix(in srgb,#ffad0a 12%,var(--paper))}
+.grades button:nth-child(4){background:color-mix(in srgb,#13af86 12%,var(--paper));color:#087655}
+.dark .grades button:nth-child(4){color:#6bdfb9}
+.summary a{text-align:center;padding:12px}
+#review[data-studying] .row{font-size:14px}
+#review[data-studying] .row button{background:none;padding-inline:0}

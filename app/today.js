@@ -120,8 +120,8 @@ $('quickSaved').onclick=()=>visitChapters(true);
 $('quickReview').onclick=allDecks;
 $('reviewNow').onclick=()=>{
   allDecks();
-  const {due,fresh}=queue(allCards());
-  chosen=due[0]||fresh[0]||null;
+  const cards=roundFor(allCards());
+  chosen=cards.length?{cards,origin:'deck'}:null;
 };
 // The first route is resolved before review.js and today.js have loaded.
 if(!$('today').hidden)showToday();

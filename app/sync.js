@@ -42,7 +42,7 @@ function parseProgress(str){
           &&typeof answer==='string'&&answer.trim()&&answer.length<=1800);
         clean.personal[id]={id,subject,title,answer,updated};
       }else{
-        requireValid(cardById.has(id)||Object.hasOwn(clean.personal,id));
+        requireValid(reviewIds.has(id)||Object.hasOwn(clean.personal,id));
         const {interval,day,retry}=item;
         requireValid(Number.isInteger(interval)&&interval>=0&&interval<=365);
         if(interval===0){

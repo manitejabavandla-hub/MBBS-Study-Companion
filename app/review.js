@@ -26,8 +26,16 @@ const allRatings=['Again','Hard','Good','Easy'];
 function myCards(){
   return Object.values(personal).filter(c=>c&&!c.deleted&&subjectNames.includes(c.subject));
 }
+function cardsFor(q){
+  return q.recall.map(c=>({
+    id:c.id,title:c.front,answer:q.sections[c.section].lines[c.line],
+    chapter:q.chapter,source:q,stars:q.stars
+  }));
+}
+const recallDeck=bank.flatMap(cardsFor);
+const reviewIds=new Set(recallDeck.map(c=>c.id));
 function allCards(){
-  return [...myCards(),...bank];
+  return [...myCards(),...recallDeck];
 }
 function inDeck(c){
   return (!$('deck').value||(c.subject||surgery)===$('deck').value)&&(!$('topic').value||c.chapter===$('topic').value);
@@ -54,22 +62,27 @@ for(const subject of subjectNames){
   $('cardSubject').append(option(subject));
 }
 for(const chapter of new Set(bank.map(q=>q.chapter)))$('topic').append(option(chapter));
-let active=null, editing=null, chosen=null;
+let active=null,editing=null,chosen=null,round=null,readingCard=false;
 function practiceQuestion(q){
-  chosen=q;
+  chosen={cards:cardsFor(q),origin:'exam'};
   location.hash='#review';
 }
 function openReview(){
   const part=location.hash.split('/')[1];
+  if(readingCard&&round&&!chosen&&part===undefined){
+    readingCard=false;
+    return;
+  }
+  readingCard=false;
   if(part!==undefined||chosen){
-    $('deck').value=chosen?(chosen.subject||surgery):subjectNames[Number(part)]||'';
+    $('deck').value=chosen?(chosen.origin==='exam'?surgery:''):subjectNames[Number(part)]||'';
     $('topic').value='';
   }
   $('topic').disabled=!!$('deck').value&&$('deck').value!==surgery;
   $('editor').hidden=true;
   active=null;
   showDeck();
-  if(chosen){studyCard(chosen);chosen=null}
+  if(chosen){beginRound(chosen.cards,chosen.origin);chosen=null}
   refreshReminders();
 }
 $('deck').onchange=()=>{
@@ -80,14 +93,18 @@ $('deck').onchange=()=>{
 };
 $('topic').onchange=showDeck;
 function showDeck(){
+  $('review').removeAttribute('data-studying');
+  round=null;
   active=null;
   const {due,fresh,later}=queue(allCards().filter(inDeck));
-  const count=element('h2',due.length+' due now');
+  const count=element('h2',due.length?due.length+' due now':fresh.length?'Ready to practise':'No cards due');
   const stats=panel('sheet deck',element('small',$('deck').value||'All subjects'),count,
     element('p',fresh.length+' new · '+later.length+' scheduled'));
   if(later.length)stats.append(element('p','Next review · '+dateLabel(dueTime(reviews[later[0].id]))));
   if(due.length||fresh.length){
-    stats.append(action(due.length?'Review due cards':'Study a new card',()=>studyCard(due[0]||fresh[0]),'primary'));
+    const next=[...due,...fresh].slice(0,5);
+    stats.append(element('p','Think of your answer, check it, then rate your recall. Due cards come first.'),
+      action('Start '+next.length+' card'+(next.length===1?'':'s'),()=>beginRound(next),'primary'));
   }else if(!later.length){
     stats.append(element('p','No cards here yet. Create a question and answer to start this deck.'));
   }
@@ -135,46 +152,87 @@ function saveStudy(){
   refreshReminders();
   globalThis.progressChanged?.();
 }
-function studyCard(c){
+function roundFor(cards){
+  const {due,fresh}=queue(cards);
+  return [...due,...fresh].slice(0,5);
+}
+function beginRound(items,origin='deck'){
+  const cards=items.filter(Boolean);
+  if(!cards.length){showDeck();return}
+  round={cards,index:0,origin,missed:0};
+  present();
+}
+function studyCard(c){beginRound([c])}
+function present(){
+  const c=round.cards[round.index];
   active=c;
-  const face=panel('sheet flash',element('small',c.chapter||c.subject),
-    element('h2',c.ask||c.title));
-  if(c.label)face.append(element('strong',c.label));
+  $('review').setAttribute('data-studying','true');
+  const label=element('small',c.chapter||c.subject);
+  const position=element('span',(round.index+1)+' of '+round.cards.length);
+  const bar=element('progress','');
+  bar.max=round.cards.length;
+  bar.value=round.index+1;
+  bar.setAttribute('aria-label','Card number');
+  const question=element('h2',c.title);
+  question.setAttribute('tabindex','-1');
+  const face=panel('sheet flash',panel('roundHead',label,position),bar,question);
+  const help=element('p','Try answering from memory first.');
   const foot=panel('row',action('End session',showDeck));
-  if(c.path)foot.append(linkTo('Full answer →',questionRoute(c)));
-  const flip=action('Reveal answer',()=>{
-    flip.hidden=true;
-    face.append(element('h3',c.points?'Recall cues from the notes':'Answer'));
-    if(c.points){
-      const list=element('ul','');
-      list.append(...c.points.map(text=>element('li',text)));
-      face.append(list,element('p','Opening points only. Check the full answer for the rest.'));
-    }else face.append(element('p',c.answer));
+  if(c.source){
+    const link=linkTo('Full exam answer →',questionRoute(c.source));
+    link.onclick=()=>{
+      globalThis.answerOrigin='#review';
+      readingCard=true;
+    };
+    foot.append(link);
+  }
+  const flip=action('Show answer',()=>{
+    if(flip.hidden)return;
+    flip.hidden=help.hidden=true;
+    const answer=panel('answerBox',element('small','Answer'),element('p',c.answer));
+    face.append(answer,element('h3','How did you do?'),element('p','Choose when to see this card again.'));
     const grades=panel('grades');
-    for(const rating of allRatings){
+    const labels=['Forgot','Needed help','Got it','Easy'];
+    allRatings.forEach((rating,i)=>{
       const plan=schedule(reviews[c.id],rating,Date.now());
-      const b=action(rating,()=>{
+      const b=action(labels[i],()=>{
         if(active!==c)return;
         const result=schedule(reviews[c.id],rating,Date.now());
         reviews[c.id]=result;
         logReview(result.updated);
         saveStudy();
-        const {due,fresh}=queue(allCards().filter(inDeck));
-        const next=due[0]||fresh[0];
-        const note=panel('sheet',element('small','Review scheduled'),element('h2',dateLabel(dueTime(result))),
-          element('p',c.title));
-        if(next)note.append(action(due.length?'Next due card':'Next new card',()=>studyCard(next),'primary'));
-        note.append(action('Back to deck',showDeck));
-        active=null;
-        $('session').replaceChildren(note);
+        if(i<2)round.missed++;
+        round.index++;
+        if(round.index<round.cards.length)present();
+        else finishRound();
       });
-      b.append(element('span',plan.retry?'10 min':plan.interval+'d'));
+      b.append(element('span',plan.retry?'10 min':plan.interval+(plan.interval===1?' day':' days')));
       grades.append(b);
-    }
+    });
     face.append(grades);
+    answer.setAttribute('tabindex','-1');
+    answer.focus({preventScroll:true});
+    grades.scrollIntoView({block:'nearest'});
   },'primary');
-  face.append(flip);
+  face.append(help,flip);
   $('session').replaceChildren(face,foot);
+  question.focus({preventScroll:true});
+  $('session').scrollIntoView({block:'start'});
+}
+function finishRound(){
+  const n=round.cards.length;
+  const note=panel('sheet summary',element('small','Session complete'),
+    element('h2',n+' card'+(n===1?'':'s')+' reviewed'),
+    element('p',(n-round.missed)+' recalled · '+round.missed+' to practise again'));
+  const first=Math.min(...round.cards.map(c=>dueTime(reviews[c.id])));
+  note.append(element('p','Next review for this set · '+dateLabel(first)));
+  const next=roundFor(allCards().filter(inDeck));
+  if(round.origin==='exam')note.append(linkTo('Back to exam HAQs','#haqs'));
+  else if(next.length)note.append(action('Study '+next.length+' more',()=>beginRound(next),'primary'));
+  note.append(action('Back to decks',showDeck));
+  active=null;
+  round=null;
+  $('session').replaceChildren(note);
   $('session').scrollIntoView({block:'nearest'});
 }
 $('reviewTime').value=alarm;

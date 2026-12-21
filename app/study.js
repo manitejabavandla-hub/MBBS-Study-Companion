@@ -106,6 +106,7 @@ function openTab(){
   if(tab==='today'&&globalThis.showToday)showToday();
   if(tab==='subjects')listSubjects();
   if(tab==='haqs')showQuestions();
+  if(tab!=='review'&&globalThis.openReview)readingCard=false;
   if(tab==='review'&&globalThis.openReview){
     openReview();
     scrollPositions.set(tab,0);
