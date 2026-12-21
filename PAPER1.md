@@ -77,6 +77,12 @@ Chapter 03 commit 3be1758736ab916dc978d0e5f27f18d957d67156 verified. Pages run 5
 
 HAQs p. 3, VSAQs 1–10 including 5A/B and 6A/B. Seven trees, new labelled laparoscopic triangulation sketch. Existing compliant answers retained. SRB sections checked for audit/day surgery, transplantation, nutrition, sterilisation, laparoscopy and triage. Dedicated SRB coverage of Q2 general perioperative care, Q3 analgesic approach and Q4 biomedical waste not verified. Used NICE, WHO and MPCB guidance. Narrow and wide offline checks passed. Pending live checks and source gap.
 
+Chapter 04 commit cb4d86d0bd2937c502c8bc25854249a2b84f1f62 verified. Pages run 50801550710 succeeded.
+
+### 05 · Wound healing and care
+
+HAQs p. 4. Q1 A/B/C (4+5+6), Q2 compartment syndrome, Q3 raised scars (3 marks). SRB selected printed pp. 1–13 checked. Retained useful classes and scar sketch. Added branching phases, factors and operative approaches plus a leg compartment drawing. BOAST and AO guidance cross-checked. Offline widths checked.
+
 ### Next checkpoint
 
-Check live 01–04 and record remaining verification gaps. Resume Chapter 05 Wounds Q1 first subpart, HAQ p. 3–4, verify page before writing. Chapters 05–13 await master review. Chapters 14–23 await new publication.
+Verify 01–05 live links, modes and remaining mobile checks. Resume Chapter 06 Surgical infections, HAQ p. 4 Q1 Tetanus, aetiology and mode of infection followed by clinical features, management and complications (15/6). Check continuation on p. 5. Chapters 06–13 await retrospective review. Chapters 14–23 await new publication.
