@@ -13,7 +13,7 @@ with sync_playwright() as p:
         page.set_content(html)
         page.add_style_tag(content=(root/'app.css').read_text())
         page.evaluate('''() => {const data=new Map();Object.defineProperty(window,'localStorage',{value:{getItem:k=>data.get(k),setItem:(k,v)=>data.set(k,v)}});Object.defineProperty(navigator,'onLine',{value:false})}''')
-        for script in ['app.js','study.js','review.js','activity.js','sync.js','assistant.js','today.js']:
+        for script in ['app.js','study.js','review.js','activity.js','exam.js','sync.js','assistant.js','today.js']:
             page.add_script_tag(content=(root/script).read_text())
         page.click('#continue')
         assert page.locator('article').count()==21

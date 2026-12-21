@@ -47,7 +47,11 @@ async function check(engine,base){
       await page.click('.grades button:nth-child(3)');
       await page.click('#dock [href="#haqs"]');
       await page.fill('#findQ','thyroid storm');
+      await page.click('#mark3');
+      await page.click('#moreFilters');
       await page.selectOption('#qPaper','2');
+      await page.selectOption('.mastery','Weak');
+      await page.getByText('1 of 203 HAQs').waitFor();
       await fit();
       await page.click('#questionList a');
       await page.frameLocator('#page iframe').locator('details.entry[open] summary').filter({hasText:'Thyroid storm'}).waitFor();

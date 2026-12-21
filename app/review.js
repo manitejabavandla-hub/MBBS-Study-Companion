@@ -75,7 +75,7 @@ function openReview(){
   }
   readingCard=false;
   if(part!==undefined||chosen){
-    $('deck').value=chosen?(chosen.origin==='exam'?surgery:''):subjectNames[Number(part)]||'';
+    $('deck').value=chosen?(chosen.origin==='deck'?'':surgery):subjectNames[Number(part)]||'';
     $('topic').value='';
   }
   $('topic').disabled=!!$('deck').value&&$('deck').value!==surgery;
@@ -167,7 +167,7 @@ function present(){
   const c=round.cards[round.index];
   active=c;
   $('review').setAttribute('data-studying','true');
-  const label=element('small',c.chapter||c.subject);
+  const label=element('small',(round.origin==='sprint'?'Quick revision · ':'')+(c.chapter||c.subject));
   const position=element('span',(round.index+1)+' of '+round.cards.length);
   const bar=element('progress','');
   bar.max=round.cards.length;
@@ -177,7 +177,7 @@ function present(){
   question.setAttribute('tabindex','-1');
   const face=panel('sheet flash',panel('roundHead',label,position),bar,question);
   const help=element('p','Try answering from memory first.');
-  const foot=panel('row',action('End session',showDeck));
+  const foot=panel('row',round.origin==='deck'?action('End session',showDeck):linkTo('Back to HAQs','#haqs'));
   if(c.source){
     const link=linkTo('Full exam answer →',questionRoute(c.source));
     link.onclick=()=>{
@@ -227,7 +227,7 @@ function finishRound(){
   const first=Math.min(...round.cards.map(c=>dueTime(reviews[c.id])));
   note.append(element('p','Next review for this set · '+dateLabel(first)));
   const next=roundFor(allCards().filter(inDeck));
-  if(round.origin==='exam')note.append(linkTo('Back to exam HAQs','#haqs'));
+  if(round.origin!=='deck')note.append(linkTo('Back to exam HAQs','#haqs'));
   else if(next.length)note.append(action('Study '+next.length+' more',()=>beginRound(next),'primary'));
   note.append(action('Back to decks',showDeck));
   active=null;
@@ -276,6 +276,7 @@ let lastAlert='',lastDue='';
 function refreshReminders(){
   const {due,later}=queue(allCards());
   const n=due.length;
+  globalThis.updateCountdown?.();
   if(globalThis.showToday&&!$('today').hidden)showToday();
   $('dueHome').textContent=n?n+' due':'→';
   $('badge').hidden=!n;

@@ -10,7 +10,7 @@ function markProgress(name,path,value){
   progressChanged();
 }
 function snapshot(){
-  return JSON.stringify({format:'mbbs-study-1',marks,personal,reviews,activity});
+  return JSON.stringify({format:'mbbs-study-1',marks,personal,reviews,activity,mastery});
 }
 function validObject(v){
   return v!==null&&typeof v==='object'&&!Array.isArray(v);
@@ -58,12 +58,19 @@ function parseProgress(str){
   const days=data.activity??{};
   requireValid(validObject(days)&&Object.entries(days).every(([k,v])=>validCount(k,v)));
   clean.activity=days;
+  clean.mastery={};
+  const states=data.mastery??{};
+  requireValid(validObject(states));
+  for(const [id,entry] of Object.entries(states)){
+    requireValid(cardById.has(id)&&validObject(entry)&&validStamp(entry.updated)&&examStates.includes(entry.value));
+    clean.mastery[id]={value:entry.value,updated:entry.updated};
+  }
   return clean;
 }
 function mergeProgress(incoming){
   // Validate the entire file before any mutation. Retain explicit unmarks and deletions.
   const next=parseProgress(snapshot());
-  for(const key of ['marks','personal','reviews']){
+  for(const key of ['marks','personal','reviews','mastery']){
     for(const [id,value] of Object.entries(incoming[key])){
       const old=next[key][id];
       if(!old||value.updated>old.updated||
@@ -79,6 +86,9 @@ function mergeProgress(incoming){
   requireValid(JSON.stringify(next).length+40<=progressLimit);
   combineActivity(next.activity);
   write('activity',JSON.stringify(activity));
+  Object.assign(mastery,next.mastery);
+  write('mastery',JSON.stringify(mastery));
+  if(!$('haqs').hidden)showQuestions();
   Object.assign(marks,next.marks);
   Object.assign(personal,next.personal);
   for(const id of Object.keys(reviews))delete reviews[id];

@@ -54,48 +54,16 @@ for(const name of new Set(bank.map(q=>q.chapter))){
   $('qChapter').append(option);
 }
 const paperNumber=q=>q.path==='theory.html'?'1':'2';
-function filterQuestions(list,term,paper,type,chapter,sort){
-  const terms=term.toLowerCase().trim().split(/\s+/);
-  const matches=list.filter(q=>(!paper||paper===paperNumber(q))&&(!type||type===q.type)
-    &&(!chapter||chapter===q.chapter)&&(sort!=='stars'||q.stars)
-    &&terms.every(t=>(q.title+' '+q.ask+' '+q.chapter+' '+q.label).toLowerCase().includes(t)));
-  return sort==='source'?matches:matches.sort((a,b)=>b.stars-a.stars);
-}
-let limit=15;
-function showQuestions(){
-  const rows=filterQuestions(bank,$('findQ').value,$('qPaper').value,$('qType').value,$('qChapter').value,$('qSort').value);
-  $('qCount').textContent=rows.length+' of '+bank.length+' HAQs';
-  $('questionList').replaceChildren();
-  for(const q of rows.slice(0,limit)){
-    const heading=element('h3',q.title);
-    const item=panel('sheet',element('small','Paper '+paperNumber(q)+' · '+q.chapter),heading,element('strong',q.label));
-    if(q.ask)item.append(element('p',q.ask));
-    const actions=panel('row',linkTo('Read answer →',questionRoute(q)));
-    if(globalThis.practiceQuestion)actions.append(action('Flashcard',()=>practiceQuestion(q)));
-    item.append(actions);
-    $('questionList').append(item);
-  }
-  $('moreQ').hidden=rows.length<=limit;
-  if(!rows.length)$('questionList').append(element('p',bank.length?'No matching HAQs. Try resetting the filters.':'Question index unavailable. Reconnect and reload.'));
-}
-for(const id of ['findQ','qPaper','qChapter','qType','qSort']){
-  $(id)[id==='findQ'?'oninput':'onchange']=()=>{limit=15;showQuestions()};
-}
-$('moreQ').onclick=()=>{limit+=15;showQuestions()};
-$('resetQ').onclick=()=>{
-  for(const id of ['findQ','qPaper','qType','qChapter'])$(id).value='';
-  $('qSort').value='top';
-  limit=15;
-  showQuestions();
-};
 const tabs=['today','subjects','home','haqs','review','tools'];
 const scrollPositions=new Map();
 let lastTab;
+const mobileScroll=()=>globalThis.matchMedia?.('(max-width:900px)').matches;
+const pageOffset=()=>mobileScroll()?$('home').scrollTop:window.scrollY;
 function openTab(){
   const key=location.hash.slice(1).split('/')[0];
   const tab=tabs.includes(key)?key:'today';
   const reading=!$('reader').hidden;
-  if(lastTab&&!reading)scrollPositions.set(lastTab,window.scrollY);
+  if(lastTab&&!reading)scrollPositions.set(lastTab,pageOffset());
   lastTab=reading?null:tab;
   if(reading)return;
   for(const name of tabs)$(name==='home'?'chapters':name).hidden=name!==tab;
@@ -105,17 +73,22 @@ function openTab(){
   });
   if(tab==='today'&&globalThis.showToday)showToday();
   if(tab==='subjects')listSubjects();
-  if(tab==='haqs')showQuestions();
+  if(tab==='haqs'&&globalThis.showQuestions)showQuestions();
   if(tab!=='review'&&globalThis.openReview)readingCard=false;
   if(tab==='review'&&globalThis.openReview){
     openReview();
     scrollPositions.set(tab,0);
   }
-  window.scrollTo(0,scrollPositions.get(tab)||0);
+  const top=scrollPositions.get(tab)||0;
+  if(mobileScroll())$('home').scrollTop=top;
+  else window.scrollTo(0,top);
 }
 if('scrollRestoration' in history)history.scrollRestoration='manual';
+$('home').addEventListener('scroll',()=>{
+  if(lastTab&&mobileScroll()&&!$('home').hidden)scrollPositions.set(lastTab,pageOffset());
+},{passive:true});
 addEventListener('scroll',()=>{
-  if(lastTab&&!$('home').hidden)scrollPositions.set(lastTab,window.scrollY);
+  if(lastTab&&!$('home').hidden)scrollPositions.set(lastTab,pageOffset());
 },{passive:true});
 addEventListener('hashchange',openTab);
 openTab();

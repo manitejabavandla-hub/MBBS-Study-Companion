@@ -335,3 +335,51 @@ iframe{border:none;width:100%;height:100%;background:white;color-scheme:light}
 .summary a{text-align:center;padding:12px}
 #review[data-studying] .row{font-size:14px}
 #review[data-studying] .row button{background:none;padding-inline:0}
+
+/* University exam revision */
+.examHeading{margin:0 0 15px}
+#countdown{background:var(--paper);border-radius:22px}
+#todayExam{display:block;background:var(--tint);border-radius:14px;padding:12px 16px;margin:0 0 14px;font-size:15px}
+.examPlan{padding:18px;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.examPlan h2{font-size:19px}
+.examPlan p{margin:4px 0 0;font-size:14px}
+#sprint{background:var(--action);color:white;border-radius:24px}
+#marksBar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:3px;margin-top:12px;border-radius:14px;background:color-mix(in srgb,var(--ink) 7%,transparent)}
+#marksBar button{padding:6px 2px;background:none;color:var(--sub);font-size:14px;border-radius:11px}
+#marksBar button[aria-pressed=true]{background:var(--paper);box-shadow:var(--shadow);color:var(--ink)}
+.mainFilters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#extraFilters p{font-size:13px}
+#resetQ{padding:4px;background:none}
+#extraFilters+.row{margin:3px 0}
+.examMeta{display:flex;align-items:center;justify-content:space-between;gap:9px}
+.examMeta small{color:var(--blue);font-size:13px;font-weight:630}
+.mastery{padding:6px 8px;font-size:14px;color:var(--sub);background:var(--soft);border:none;flex:none;max-width:50%}
+.mastery.weak{color:var(--gold);background:color-mix(in srgb,#f9a51c 12%,var(--paper))}
+.mastery.completed{color:#087655;background:color-mix(in srgb,#12b380 12%,var(--paper))}
+.dark .mastery.completed{color:#79ebc6}
+.examItem details{margin-top:6px;padding:0;border-radius:0;box-shadow:none}
+.examItem summary{color:var(--sub);font-weight:520;padding:11px 0;font-size:14px}
+.examItem details[open] summary{margin-bottom:0}
+.examItem details p{margin:0 0 10px}
+.examItem .row{padding-top:8px}
+@media(max-width:500px){
+ .examPlan{padding:13px;gap:9px}
+ .examPlan h2{font-size:17px}
+ .examPlan p{font-size:12px}
+ #sprint{font-size:13px;padding-inline:11px}
+ #marksBar button{font-size:13px}
+ #countdown{padding-inline:11px;font-size:13px}
+ .examHeading h1{font-size:28px}
+ .examItem{padding:14px 16px}
+ .examItem .row{font-size:14px}
+}
+@media(max-width:380px){
+ #marksBar button{font-size:12px}
+ .examHeading h1{font-size:25px}
+ #sprint{width:100%}
+}
+/* End the scrollable list above the dock, including in installed iOS mode. */
+@media(max-width:900px){
+ main#home{height:calc(100vh - 86px - env(safe-area-inset-bottom));height:calc(100dvh - 86px - env(safe-area-inset-bottom));overflow-y:auto;scroll-padding:10px 0 16px;padding-bottom:18px}
+ main#home:has(#reminder:not([hidden])){padding-bottom:82px;scroll-padding-bottom:76px}
+}
