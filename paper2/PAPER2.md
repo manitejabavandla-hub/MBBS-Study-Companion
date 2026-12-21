@@ -52,6 +52,10 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
+For new and existing Paper II answers, apply management headings only where relevant to the HAQ and marks. Show investigations with purpose and decisive findings, initial stabilisation and conservative or medical care when appropriate, then emphasise definitive surgical or procedural treatment with indications, timing, operation of choice, alternatives and key steps. Put emergency intervention first when required. Include relevant disease and postoperative complications and follow-up without padding focused signs, anatomy or definitions. Use decision flowcharts, connected classification trees and separate labelled diagrams. Audit published chapters 01–11 progressively alongside new work, record per-chapter review in PAPER2.md and verify live revisions before pausing.
+
+Management review started with Chapter 11 questions 4A, 6, 9, 10 and 13. Review other applicable answers in chapters 01–11 alongside new chapters.
+
 Next step — begin Chapter 12 Liver at HAQs p. 23, question 1A surgical anatomy. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
