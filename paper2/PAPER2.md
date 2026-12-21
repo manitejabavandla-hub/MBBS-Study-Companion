@@ -52,7 +52,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — verify the partial Chapter 11 deployment (147 links, 145 distinct answers), then continue HAQs p. 22 at SAQ 4A obstructive jaundice. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — verify the Chapter 11 deployment through SAQ 6 (152 links, 150 distinct answers), then continue HAQs p. 23 at SAQ 7A ERCP. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -255,7 +255,8 @@ No question category is printed for this section. Unlabelled prompts use SAQ dep
 - [x] [LAQ 1A gallstone classification](biliary.html#L1), B aetiopathogenesis, clinical features, investigations, complications and management plus Saint’s triad (3 marks), C acute calculous cholecystitis management · SRB 631–638, 640–645, 656–657
 - [x] [LAQ 2 acute pancreatitis](biliary.html#L2) · SRB 675–683 · definition, classification, aetiopathogenesis, clinical features, investigations, treatment and complications
 - [x] [3 Calot’s triangle](biliary.html#S3) · SRB 623–624, 656–657
-- [ ] 4A obstructive jaundice, 4B Courvoisier’s law and exceptions, 4C Charcot’s triad and significance, 5 Murphy’s sign, 6 gallbladder empyema
+- [x] [4A Obstructive jaundice](biliary.html#S4A) · SRB pp. 646–650, [4B Courvoisier’s law](biliary.html#V4B) · pp. 646–648, [4C Charcot’s triad](biliary.html#S4C) · p. 648
+- [x] [5 Murphy’s sign](biliary.html#V5) · pp. 636, 640 and [6 gallbladder empyema](biliary.html#S6) · pp. 634–639
 - [ ] 7A ERCP, 7B PTC, 7C HIDA scan, 8A laparoscopic cholecystectomy, 8B CBD exploration indications, 9 choledochal cyst
 - [ ] 10 pancreatic carcinoma including differential, 11A insulinoma triad, 11B gastrinoma, 12 Ranson score and significance, 13 pancreatic pseudocyst (15/6 annotation within combined list), 14 annular pancreas, 15 Caroli’s disease
 
