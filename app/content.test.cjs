@@ -53,3 +53,13 @@ test('new directory entries are discovered and unknown markup fails closed',asyn
   }
   assert.throws(()=>parsePage({...page,html:page.html.replace('class="entry"','class="moved"')}));
 });
+test('SVG pattern fills preserve local diagram detail and exclude external paints',async()=>{
+  const page=(await inputs).pages[0];
+  const parse=svg=>parsePage({...page,html:page.html.replace('<article>','<article>'+svg)});
+  const svg='<svg><defs><pattern id="net" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 0H9V9H0Z"/></pattern></defs><rect fill="url(#net)"/></svg>';
+  assert.ok(parse(svg)[0].questions[0].answer.includes(svg));
+  for(const value of ['https://example.org/#net','data:text/plain,abc','#net) url(another']){
+    assert.throws(()=>parse(svg.replace('#net',value)),/Unexpected paint/);
+  }
+  assert.throws(()=>parse(svg.replace('userSpaceOnUse','other')),/Unsupported attribute/);
+});

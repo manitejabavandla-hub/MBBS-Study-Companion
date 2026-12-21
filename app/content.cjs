@@ -47,7 +47,7 @@ async function sources(local,ref){
 
 // Exact author HTML is allowed only for the vocabulary used by the notes.
 // Fail the build for new active markup rather than silently dropping material.
-const tags=new Set('article small h2 h3 h4 p aside ul ol li mark b strong i em br wbr span div sup sub a figure figcaption svg g path circle ellipse rect title text line polygon polyline tspan table caption thead tbody tfoot tr th td'.split(' '));
+const tags=new Set('article small h2 h3 h4 p aside ul ol li mark b strong i em br wbr span div sup sub a figure figcaption svg defs pattern g path circle ellipse rect title text line polygon polyline tspan table caption thead tbody tfoot tr th td'.split(' '));
 const attrs=new Set('data-question-id data-category data-answer-marks data-haq-label id class role aria-label aria-labelledby href style width height colspan rowspan scope viewBox fill fill-opacity stroke stroke-width stroke-dasharray stroke-linecap stroke-linejoin font-size font-family text-anchor transform x y d r rx ry cx cy x1 y1 x2 y2 points'.split(' '));
 function validate(html){
   for(const tag of html.matchAll(/<([^>]*)>/g)){
@@ -55,6 +55,8 @@ function validate(html){
     const m=check(tag[1].match(/^\/?([a-z0-9]+)([\s\S]*?)\/?$/),'Unexpected markup '+tag[1].slice(0,40));
     check(tags.has(m[1]),'Unsupported note tag '+m[1]);
     const remaining=m[2].replace(/\s+([\w:-]+)="([^"]*)"/g,(_,name,value)=>{
+      if(name==='patternUnits'&&m[1]==='pattern'&&value==='userSpaceOnUse')return '';
+      if(name==='fill'&&/^url\(#[a-zA-Z][\w-]*\)$/.test(value))return '';
       check(attrs.has(name)&&!value.includes('<'),'Unsupported attribute '+name);
       if(name==='href')check(m[1]==='a'&&/^(?:https:\/\/[^\s]+|(?:[\w-]+\.html)?#[\w-]+)$/.test(value),'Unsupported reference '+value);
       if(name==='style')check(/^[a-z0-9:#; .,%-]+$/i.test(value)&&value.split(';').every(s=>!s.trim()||/^\s*(?:display|width|max-width|margin|background|font|fill|border-radius):/.test(s)),'Review diagram styles');
