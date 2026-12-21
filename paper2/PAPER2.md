@@ -500,4 +500,17 @@ Both LAQs and nine combined short answers checked, including both 3 and 6 subpar
 - [x] [S6B Psoas abscess](boneinfection.html#S6B) · Maheshwari 187–191
 - [x] [S7 Tuberculosis of the knee](boneinfection.html#S7) · Maheshwari 182–185, 199–202
 
-Next · Bone tumours p. 30 LAQ 1 classification and osteogenic sarcoma. Breast audit next second S9A (S9A-r). Review omission criteria including unifocal ductal histology and endocrine therapy against ASCO 2025 Table 1, DOI 10.1200/JCO-25-00099.
+03 Breast · second 9A (S9A-r) updated the SLNB omission criteria per ASCO 2025 Table 1 including tumour histology, endocrine intent, axillary concordance and irradiation. Next second 9B (S9B-r).
+
+### Chapter 22 · Bone tumours · HAQs p. 30
+
+LAQ 1 and combined questions 2–6 checked against HAQs, including eight stars and the mixed marks at S2. Four original diagrams. Verify Pages, Breast S9A-r, index and all 287 links to 284 distinct answers.
+
+- [x] [L1 Classification of bone tumours and osteogenic sarcoma](bonetumours.html#L1) · Maheshwari 235–247
+- [x] [S2 Osteoid osteoma](bonetumours.html#S2) · Maheshwari 235–236
+- [x] [S3 Osteoclastoma · giant cell tumour of bone](bonetumours.html#S3) · Maheshwari 236–239
+- [x] [S4 Ewing sarcoma](bonetumours.html#S4) · Maheshwari 242–244
+- [x] [S5 Osteochondroma](bonetumours.html#S5) · Maheshwari 247–248
+- [x] [S6 Simple bone cyst](bonetumours.html#S6) · Maheshwari 248–249
+
+Next · Arthritis and other degenerative disorders, HAQs p. 30 S1 rheumatoid arthritis. Breast audit second S9B-r.
