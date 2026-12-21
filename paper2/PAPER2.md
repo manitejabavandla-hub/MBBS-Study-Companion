@@ -294,7 +294,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, and AETCOM. On p. 33 the oncology questions precede radiology. The list follows the actual question order.
 
 - [x] Fracture, including complications · 26 · published, faculty review pending
-- [ ] Peripheral nerve injuries · 27
+- [x] Peripheral nerve injuries · 27 · published, faculty review pending
 - [ ] Upper limb injuries · 27–28
 - [ ] Lower limb injuries · 28
 - [ ] Congenital malformations · 29
@@ -420,7 +420,7 @@ All 14 combined prompts checked, including the breast abscess subpart of Q2. Q5 
 03 Breast · S6 gynaecomastia, S7 phyllodes and S8 Paget disease reviewed. Next first S9A triple assessment.
 
 ### Chapter 17 · Peripheral nerve injuries · HAQs p. 27
-12 combined entries checked, including both parts of 2, 6 and 9. Printed “Foments test” interpreted as Froment’s test per Maheshwari p. 68. Four original figures. Verify Pages with 240 links to 238 answers.
+12 combined entries checked, including both parts of 2, 6 and 9. Printed “Foments test” interpreted as Froment’s test per Maheshwari p. 68. Four original figures. Pages verified b0d0c5ee with 240 links to 238 answers, 360 and 1280 px, both modes.
 
 - [x] [S1 Seddon’s classification of nerve injuries](nerves.html#S1) · Maheshwari 61–64, 69–74
 - [x] [S2A Muscles supplied by the ulnar nerve](nerves.html#S2A) · Maheshwari 67–68
@@ -435,4 +435,27 @@ All 14 combined prompts checked, including the breast abscess subpart of Q2. Q5 
 - [x] [S9A Card test](nerves.html#S9A) · Maheshwari 67–68
 - [x] [S9B Froment’s test](nerves.html#S9B) · Maheshwari 67–68
 
-Next · Upper limb injuries LAQ 1 supracondylar humerus fracture, HAQ p. 27. Preserve the later lower limb Q3B link to upper limb cubitus varus S2A.
+03 Breast · first S9A triple assessment and S9B mammography reviewed as focused tests. BI-RADS converted to a connected tree. Next first S10A.
+
+### Chapter 18 · Upper limb injuries · HAQs pp. 27–28
+
+Two 15-mark essays and 14 combined short answers. S1A carries 15/6 in source, retained in combined group. Eight original diagrams. Check Pages for 256 links to 254 distinct answers and Breast S9B.
+
+- [x] [L1 Supracondylar fracture of the humerus](upperlimb.html#L1) · Maheshwari 96–103, 107
+- [x] [L2 Colles’ fracture](upperlimb.html#L2) · Maheshwari 111–114, 116
+- [x] [S1A Anterior dislocation of the shoulder](upperlimb.html#S1A) · Maheshwari 89–92, 95
+- [x] [S1B Recurrent anterior shoulder dislocation](upperlimb.html#S1B) · Maheshwari 90–92
+- [x] [S1C Frozen shoulder](upperlimb.html#S1C) · Maheshwari 304–305
+- [x] [S1D Sprengel’s shoulder](upperlimb.html#S1D) · Maheshwari 224
+- [x] [S2A Cubitus varus deformity](upperlimb.html#S2A) · Maheshwari 101–103, 105
+- [x] [S2B Volkmann’s ischaemic contracture](upperlimb.html#S2B) · Maheshwari 47–48, 101–103
+- [x] [S3A Monteggia fracture-dislocation](upperlimb.html#S3A) · Maheshwari 108–111
+- [x] [S3B Galeazzi fracture-dislocation](upperlimb.html#S3B) · Maheshwari 108–111
+- [x] [S3C Colles’ versus Smith’s fracture](upperlimb.html#S3C) · Maheshwari 111–114
+- [x] [S3D Fracture shaft of radius](upperlimb.html#S3D) · Maheshwari 108–111
+- [x] [S3E Scaphoid fracture](upperlimb.html#S3E) · Maheshwari 115–116, 122
+- [x] [S4 Fall on an outstretched hand](upperlimb.html#S4) · Maheshwari 89–90, 97–98, 108–116
+- [x] [S5A Bennett’s fracture](upperlimb.html#S5A) · Maheshwari 117–118
+- [x] [S5B Mallet finger](upperlimb.html#S5B) · Maheshwari 118–119
+
+Next · Lower limb injuries LAQ 1 intracapsular fracture neck of femur, HAQ p. 28. Reuse upperlimb.html#S2A for lower limb Q3B.
