@@ -51,6 +51,18 @@ article small a{display:inline}
 .flow div:first-child{color:white}
 #finder{margin-bottom:4px}
 @media print{nav,label,#finder,.hint{display:none}details{overflow:visible}li,.flow{break-inside:avoid}}
+.classification{--pen:#345989;--arm:1.05em;line-height:1.27;margin:14px 0 20px;overflow-wrap:anywhere;break-inside:avoid}
+.classification .root,.classification .node{display:inline-block;max-width:100%;border:1.5px solid var(--pen);background:#fffefa;border-radius:6px;padding:.16em .48em;vertical-align:top}
+.classification .root{font-weight:700;color:#982b3a;border-color:#982b3a;background:#fff3bd}
+.classification .children{margin-left:.68em}
+.classification .branch{position:relative;padding:.42em 0 0 var(--arm)}
+.classification .branch:before,.classification .branch:after{content:"";position:absolute;left:0;top:0;border-left:2px solid var(--pen);height:100%;box-sizing:border-box}
+.classification .branch:after{height:1.26em;width:var(--arm);border-bottom:2px solid var(--pen);border-bottom-left-radius:5px}
+.classification .branch:last-child:before{display:none}
+.classification .branch:has(>.children)>.node{color:#922a39;font-weight:700}
+.classification .branch>.children{margin-left:.55em}
+@media(max-width:530px){.classification{--arm:.82em;font-size:.95em}.classification .children{margin-left:.45em}}
+@media print{.classification{break-inside:auto}.classification .node,.classification .root{break-inside:avoid}}
 </style></head><body id="top">
 <input type="checkbox" id="script" checked><label for="script">Handwritten · untick for hybrid</label>
 <nav><a href="https://manitejabavandla-hub.github.io/MBBS-Study-Companion/theory.html">Surgery theory</a><a href="#sources">References</a></nav>
@@ -66,12 +78,24 @@ article small a{display:inline}
 <li>Abdominal tuberculosis (TB) is infection by the Mycobacterium tuberculosis complex involving the gastrointestinal tract, peritoneum, abdominal nodes or viscera.</li>
 </ul>
 <h3>Classification</h3>
-<ul>
-<li>Intestinal disease commonly affects the <mark>ileocaecal region</mark> and may be ulcerative, hypertrophic or ulcerohypertrophic.</li>
-<li>Ileal disease may heal with multiple strictures.</li>
-<li>Peritoneal forms include free ascitic, encysted, fibrous adhesive and purulent disease.</li>
-<li>Other sites include mesenteric nodes, omentum, anorectum, liver and spleen.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Abdominal tuberculosis"><span class="root">Abdominal tuberculosis</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Intestinal · often ileocaecal, may heal with strictures</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Ulcerative</span></div>
+<div role="listitem" class="branch"><span class="node">Hypertrophic</span></div>
+<div role="listitem" class="branch"><span class="node">Ulcerohypertrophic</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Peritoneal</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Free ascitic</span></div>
+<div role="listitem" class="branch"><span class="node">Encysted</span></div>
+<div role="listitem" class="branch"><span class="node">Fibrous adhesive</span></div>
+<div role="listitem" class="branch"><span class="node">Purulent</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Other sites</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Mesenteric nodes</span></div>
+<div role="listitem" class="branch"><span class="node">Omentum</span></div>
+<div role="listitem" class="branch"><span class="node">Anorectum</span></div>
+<div role="listitem" class="branch"><span class="node">Liver</span></div>
+<div role="listitem" class="branch"><span class="node">Spleen</span></div>
+</div></div>
+</div></div>
+
 <h3>Routes and pathogenesis</h3>
 <ul>
 <li>Routes include swallowed infected sputum, haematogenous spread, lymphatic spread and direct extension from adjacent disease.</li>
@@ -317,11 +341,16 @@ article small a{display:inline}
 <li>Colorectal cancer may arise from a discrete precursor lesion or develop in mucosa predisposed by chronic inflammation or inherited susceptibility.</li>
 </ul>
 <h3>Precursor lesions</h3>
+
+<div class="classification" role="group" aria-label="Colorectal precursor lesions"><span class="root">Colorectal precursor lesions</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Conventional adenomas · advanced features include ≥10 mm, villous architecture or high-grade dysplasia</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Tubular</span></div>
+<div role="listitem" class="branch"><span class="node">Tubulovillous</span></div>
+<div role="listitem" class="branch"><span class="node">Villous</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Serrated precursors</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Sessile serrated lesion · often proximal and flat</span></div>
+<div role="listitem" class="branch"><span class="node">Traditional serrated adenoma</span></div>
+</div></div>
+</div></div>
 <ul>
-<li>Conventional adenomas include tubular, tubulovillous and villous adenomas.</li>
-<li>Important advanced features are <mark>size ≥10 mm, villous architecture or high-grade dysplasia</mark>.</li>
-<li>Sessile serrated lesions often occur in the proximal colon and can be flat and subtle.</li>
-<li>Traditional serrated adenomas are also precursors.</li>
 <li>A small distal hyperplastic polyp generally carries low malignant potential.</li>
 </ul>
 <h3>Conditions associated with increased risk</h3>
@@ -346,21 +375,27 @@ article small a{display:inline}
 <li>It was developed for rectal cancer and later applied more widely.</li>
 </ul>
 <h3>Classical wall-based classification</h3>
-<ul>
-<li><mark>A</mark> denotes tumour confined to the bowel wall without regional nodal spread.</li>
-<li><mark>B</mark> denotes extension through the muscularis propria into surrounding tissue with negative regional nodes.</li>
-<li><mark>C</mark> denotes regional lymph node metastasis irrespective of primary tumour depth.</li>
-<li>A later extension adds <mark>D</mark> for distant metastasis, such as liver or lung deposits.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Dukes staging"><span class="root">Dukes staging</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">A · confined to bowel wall, nodes negative</span></div>
+<div role="listitem" class="branch"><span class="node">B · through muscularis propria into surrounding tissue, nodes negative</span></div>
+<div role="listitem" class="branch"><span class="node">C · regional nodal disease at any local depth</span></div>
+<div role="listitem" class="branch"><span class="node">D · distant metastasis, e.g. liver or lung (<mark>later addition</mark>)</span></div>
+</div></div>
+
 <figure><svg viewBox="0 0 360 232" role="img" aria-labelledby="dukes"><title id="dukes">Classical Dukes A–C · The red deposits show invasive tumour. Regional nodal disease takes priority over depth.</title><text x="4" y="18">Lumen</text><text x="135" y="18">A</text><text x="217" y="18">B</text><text x="298" y="18">C</text><rect x="105" y="32" width="245" height="33" fill="#ffe5a2"/><text x="4" y="53">Mucosa</text><rect x="105" y="65" width="245" height="33" fill="#f8d5c6"/><text x="4" y="86">Submucosa</text><rect x="105" y="98" width="245" height="33" fill="#dbabb1"/><text x="4" y="119">Muscle</text><rect x="105" y="131" width="245" height="33" fill="#f5efce"/><text x="4" y="152">Outer fat</text><g fill="#af3b50"><path d="M120 32 Q140 8 160 32 L151 111 L132 113Z"/><path d="M200 32 Q221 8 241 32 L233 148 L216 145Z"/><path d="M282 32 Q304 8 323 32 L312 81 H292Z"/><circle cx="304" cy="192" r="12"/></g>
 <path d="M304 82 V179" stroke-dasharray="3 3"/><path d="M180 191 H291"/><text x="4" y="196">Involved node</text></svg><figcaption>Classical Dukes A–C · The red deposits show invasive tumour. Regional nodal disease takes priority over depth.</figcaption></figure><h3>Subdivisions used in examinations</h3>
-<ul>
-<li>In the Gabriel–Dukes subdivision, C1 spares the apical node and C2 involves it.</li>
-<li>The apical node lies at the high vascular tie of the resection specimen.</li>
-<li>In the Astler–Coller system, A is confined to mucosa.</li>
-<li>B1 invades into but not through muscularis propria and B2 extends beyond it, with nodes negative.</li>
-<li>C1 and C2 in this system describe corresponding B1 and B2 depths with involved nodes.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Two distinct subdivisions"><span class="root">Two distinct subdivisions</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Gabriel–Dukes · apical node at the high vascular tie</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">C1 · apical node spared</span></div>
+<div role="listitem" class="branch"><span class="node">C2 · apical node involved</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Astler–Coller · depth and nodes</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">A · mucosa only</span></div>
+<div role="listitem" class="branch"><span class="node">B1 · into but not through muscularis propria, nodes negative</span></div>
+<div role="listitem" class="branch"><span class="node">B2 · beyond muscularis propria, nodes negative</span></div>
+<div role="listitem" class="branch"><span class="node">C1 · B1 depth with involved nodes</span></div>
+<div role="listitem" class="branch"><span class="node">C2 · B2 depth with involved nodes</span></div>
+</div></div>
+</div></div>
+
 <h3>Application</h3>
 <ul>
 <li>A tumour invading pericolic fat with clear nodes and no distant spread is Dukes B.</li>

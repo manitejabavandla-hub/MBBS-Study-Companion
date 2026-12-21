@@ -50,6 +50,18 @@ article small a{display:inline}
 .flow div:first-child{color:white}
 #finder{margin-bottom:4px}
 @media print{nav,label,#finder,.hint{display:none}details{overflow:visible}li,.flow{break-inside:avoid}}
+.classification{--pen:#345989;--arm:1.05em;line-height:1.27;margin:14px 0 20px;overflow-wrap:anywhere;break-inside:avoid}
+.classification .root,.classification .node{display:inline-block;max-width:100%;border:1.5px solid var(--pen);background:#fffefa;border-radius:6px;padding:.16em .48em;vertical-align:top}
+.classification .root{font-weight:700;color:#982b3a;border-color:#982b3a;background:#fff3bd}
+.classification .children{margin-left:.68em}
+.classification .branch{position:relative;padding:.42em 0 0 var(--arm)}
+.classification .branch:before,.classification .branch:after{content:"";position:absolute;left:0;top:0;border-left:2px solid var(--pen);height:100%;box-sizing:border-box}
+.classification .branch:after{height:1.26em;width:var(--arm);border-bottom:2px solid var(--pen);border-bottom-left-radius:5px}
+.classification .branch:last-child:before{display:none}
+.classification .branch:has(>.children)>.node{color:#922a39;font-weight:700}
+.classification .branch>.children{margin-left:.55em}
+@media(max-width:530px){.classification{--arm:.82em;font-size:.95em}.classification .children{margin-left:.45em}}
+@media print{.classification{break-inside:auto}.classification .node,.classification .root{break-inside:avoid}}
 </style></head><body id="top">
 <input type="checkbox" id="script" checked><label for="script">Handwritten · untick for hybrid</label>
 <nav><a href="https://manitejabavandla-hub.github.io/MBBS-Study-Companion/theory.html">Surgery theory</a><a href="#sources">References</a></nav>
@@ -65,11 +77,17 @@ article small a{display:inline}
 <li>Hyperparathyroidism is excessive secretion of parathyroid hormone (PTH) relative to the calcium concentration.</li>
 </ul>
 <h3>Types and mechanism</h3>
-<ul>
-<li>Primary disease usually reflects a <mark>single adenoma</mark>, occasionally multigland hyperplasia or rarely carcinoma.</li>
-<li>Secondary disease is a compensatory response to chronic kidney disease or vitamin D deficiency.</li>
-<li>Tertiary disease develops when chronically stimulated glands become autonomous and calcium rises.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Hyperparathyroidism"><span class="root">Hyperparathyroidism</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Primary · autonomous PTH excess</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Single adenoma · usual</span></div>
+<div role="listitem" class="branch"><span class="node">Multigland hyperplasia</span></div>
+<div role="listitem" class="branch"><span class="node">Carcinoma · rare</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Secondary · compensatory PTH rise</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Chronic kidney disease</span></div>
+<div role="listitem" class="branch"><span class="node">Vitamin D deficiency</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Tertiary · prolonged stimulation leads to autonomy and hypercalcaemia</span></div>
+</div></div>
+
 <div class="flow"><div>Excess PTH in primary disease</div><i>↓</i><div>Increased bone turnover and renal calcium retention</div><i>↓</i><div>Increased calcitriol production with renal phosphate loss</div><i>↓</i><div>Hypercalcaemia with low or low-normal phosphate</div></div><figure><svg viewBox="0 0 360 225" role="img" aria-labelledby="glands"><title id="glands">Posterior view · Typical parathyroid positions. Inferior glands vary more in location.</title><rect x="152" y="37" width="56" height="154" rx="10" fill="#e8efff"/>
 <path d="M152 58H208 M152 73H208 M152 88H208 M152 103H208 M152 118H208 M152 133H208 M152 148H208 M152 163H208 M152 178H208"/>
 <path fill="#f8d7cd" d="M146 58 C125 6 96 80 106 158 Q110 188 140 170 Q164 149 146 58Z M214 58 C235 6 264 80 254 158 Q250 188 220 170 Q196 149 214 58Z"/>
@@ -107,21 +125,15 @@ article small a{display:inline}
 <li>Multiple endocrine neoplasia (MEN) comprises inherited syndromes that predispose to tumours in more than one endocrine organ.</li>
 <li>The classical syndromes show <mark>autosomal dominant</mark> inheritance.</li>
 </ul>
-<h3>MEN 1 · Wermer syndrome</h3>
-<ul>
-<li>Loss of menin function follows mutation of the MEN1 tumour suppressor gene on chromosome 11.</li>
-<li>Remember the <mark>three Ps</mark>.</li>
-<li>Parathyroid multigland disease presents with stones or hypercalcaemia.</li>
-<li>Pancreatic or duodenal neuroendocrine tumours include insulinoma and gastrinoma.</li>
-<li>Pituitary adenomas commonly secrete prolactin.</li>
-</ul>
-<h3>MEN 2 · Activating RET variants</h3>
-<ul>
-<li>MEN 2A combines medullary thyroid carcinoma, phaeochromocytoma and primary hyperparathyroidism.</li>
-<li>MEN 2B combines early aggressive medullary thyroid carcinoma with phaeochromocytoma, mucosal neuromas and a marfanoid habitus.</li>
-<li>Look for nodules on the lips and tongue in MEN 2B.</li>
-<li>Hyperparathyroidism is unusual in MEN 2B.</li>
-</ul>
+<div class="classification" role="group" aria-label="Classical MEN syndromes"><span class="root">Classical MEN syndromes</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">MEN 1 · Wermer syndrome, loss of menin on chromosome 11</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Parathyroid multigland disease · stones or hypercalcaemia</span></div>
+<div role="listitem" class="branch"><span class="node">Pancreatic or duodenal neuroendocrine tumours · insulinoma or gastrinoma</span></div>
+<div role="listitem" class="branch"><span class="node">Pituitary adenoma · often prolactinoma</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">MEN 2 · activating RET variants</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node"><mark>2A</mark> · medullary thyroid carcinoma, phaeochromocytoma and primary hyperparathyroidism</span></div>
+<div role="listitem" class="branch"><span class="node"><mark>2B</mark> · early aggressive medullary carcinoma, phaeochromocytoma, mucosal neuromas on lips or tongue and marfanoid habitus. Hyperparathyroidism is unusual.</span></div>
+</div></div>
+</div></div>
+
 <h3>Assessment and management</h3>
 <ul>
 <li>Construct a pedigree and offer genetic counselling with germline testing.</li>
@@ -249,11 +261,17 @@ article small a{display:inline}
 <li><mark>Cushing’s disease</mark> specifically denotes a pituitary ACTH-secreting tumour.</li>
 </ul>
 <h3>Causes</h3>
-<ul>
-<li>Prescribed glucocorticoids are the commonest overall cause.</li>
-<li>Endogenous ACTH excess may arise from pituitary or ectopic secretion.</li>
-<li>Adrenal adenoma, carcinoma or nodular disease may secrete cortisol autonomously.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Glucocorticoid excess"><span class="root">Glucocorticoid excess</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Exogenous · prescribed glucocorticoids, commonest overall</span></div>
+<div role="listitem" class="branch"><span class="node">Endogenous ACTH-dependent</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Pituitary secretion · Cushing’s disease</span></div>
+<div role="listitem" class="branch"><span class="node">Ectopic ACTH secretion</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Endogenous ACTH-independent</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Adrenal adenoma</span></div>
+<div role="listitem" class="branch"><span class="node">Adrenal carcinoma</span></div>
+<div role="listitem" class="branch"><span class="node">Autonomous adrenal nodular disease</span></div>
+</div></div>
+</div></div>
+
 <h3>Symptoms and signs</h3>
 <ul>
 <li>Central weight gain contrasts with thin limbs from muscle wasting.</li>

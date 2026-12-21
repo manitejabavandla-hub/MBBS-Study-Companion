@@ -50,6 +50,18 @@ article small a{display:inline}
 .flow div:first-child{color:white}
 #finder{margin-bottom:4px}
 @media print{nav,label,#finder,.hint{display:none}details{overflow:visible}li,.flow{break-inside:avoid}}
+.classification{--pen:#345989;--arm:1.05em;line-height:1.27;margin:14px 0 20px;overflow-wrap:anywhere;break-inside:avoid}
+.classification .root,.classification .node{display:inline-block;max-width:100%;border:1.5px solid var(--pen);background:#fffefa;border-radius:6px;padding:.16em .48em;vertical-align:top}
+.classification .root{font-weight:700;color:#982b3a;border-color:#982b3a;background:#fff3bd}
+.classification .children{margin-left:.68em}
+.classification .branch{position:relative;padding:.42em 0 0 var(--arm)}
+.classification .branch:before,.classification .branch:after{content:"";position:absolute;left:0;top:0;border-left:2px solid var(--pen);height:100%;box-sizing:border-box}
+.classification .branch:after{height:1.26em;width:var(--arm);border-bottom:2px solid var(--pen);border-bottom-left-radius:5px}
+.classification .branch:last-child:before{display:none}
+.classification .branch:has(>.children)>.node{color:#922a39;font-weight:700}
+.classification .branch>.children{margin-left:.55em}
+@media(max-width:530px){.classification{--arm:.82em;font-size:.95em}.classification .children{margin-left:.45em}}
+@media print{.classification{break-inside:auto}.classification .node,.classification .root{break-inside:avoid}}
 </style></head><body id="top">
 <input type="checkbox" id="script" checked><label for="script">Handwritten · untick for hybrid</label>
 <nav><a href="https://manitejabavandla-hub.github.io/MBBS-Study-Companion/theory.html">Surgery theory</a><a href="#sources">References</a></nav>
@@ -98,11 +110,27 @@ article small a{display:inline}
 <h3>B · Definition and classification</h3>
 <ul>
 <li><mark>Goitre</mark> is enlargement of the thyroid gland irrespective of cause or function.</li>
-<li>Simple non-toxic forms include diffuse hyperplastic, colloid, solitary nodular and multinodular goitre.</li>
-<li>Toxic forms include diffuse Graves’ goitre, toxic multinodular goitre and autonomous adenoma.</li>
-<li>Tumours · follicular adenoma, thyroid carcinomas and lymphoma.</li>
-<li>Inflammatory causes include Hashimoto, de Quervain, suppurative and Riedel thyroiditis.</li>
 </ul>
+<div class="classification" role="group" aria-label="Goitre"><span class="root">Goitre</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Simple non-toxic</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Diffuse hyperplastic</span></div>
+<div role="listitem" class="branch"><span class="node">Colloid</span></div>
+<div role="listitem" class="branch"><span class="node">Solitary nodular</span></div>
+<div role="listitem" class="branch"><span class="node">Multinodular</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Toxic</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Diffuse · Graves’ disease</span></div>
+<div role="listitem" class="branch"><span class="node">Toxic multinodular goitre</span></div>
+<div role="listitem" class="branch"><span class="node">Autonomous adenoma</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Neoplastic</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Follicular adenoma</span></div>
+<div role="listitem" class="branch"><span class="node">Thyroid carcinoma</span></div>
+<div role="listitem" class="branch"><span class="node">Lymphoma</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Inflammatory</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Hashimoto thyroiditis</span></div>
+<div role="listitem" class="branch"><span class="node">De Quervain thyroiditis</span></div>
+<div role="listitem" class="branch"><span class="node">Suppurative thyroiditis</span></div>
+<div role="listitem" class="branch"><span class="node">Riedel thyroiditis</span></div>
+</div></div>
+</div></div>
+
 <h3>C · Thyrotoxicosis and Graves’ disease</h3>
 <h4>Causes and mechanism</h4>
 <ul>
@@ -268,9 +296,13 @@ article small a{display:inline}
 <li>It can be the patient’s only functioning thyroid.</li>
 </ul>
 <h3>Development and sites</h3>
-<div class="flow"><div>Median thyroid primordium at foramen caecum</div><i>↓</i><div>Incomplete descent along the thyroglossal pathway</div><i>↓</i><div>Functioning tissue left at the tongue base or along the neck</div></div><ul>
-<li><mark>Lingual thyroid</mark> is the commonest site.</li>
-<li>Sublingual, suprahyoid and infrahyoid rests also occur.</li>
+<div class="flow"><div>Median thyroid primordium at foramen caecum</div><i>↓</i><div>Incomplete descent along the thyroglossal pathway</div><i>↓</i><div>Functioning tissue left at the tongue base or along the neck</div></div>
+<div class="classification" role="group" aria-label="Sites of ectopic thyroid"><span class="root">Sites of ectopic thyroid</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Lingual · commonest</span></div>
+<div role="listitem" class="branch"><span class="node">Sublingual</span></div>
+<div role="listitem" class="branch"><span class="node">Suprahyoid</span></div>
+<div role="listitem" class="branch"><span class="node">Infrahyoid</span></div>
+</div></div>
+<ul>
 <li>A lateral thyroid-containing neck mass requires exclusion of metastatic thyroid cancer.</li>
 </ul>
 <h3>Presentation</h3>
@@ -387,13 +419,16 @@ article small a{display:inline}
 <li>Use laboratory-specific intervals and pregnancy-specific ranges where appropriate.</li>
 </ul>
 <h3>Interpreting paired results</h3>
-<ul>
-<li>High TSH with low free T4 indicates <mark>overt primary hypothyroidism</mark>.</li>
-<li>High TSH with normal free T4 suggests subclinical hypothyroidism if persistent.</li>
-<li>Suppressed TSH with raised free T4 or T3 indicates overt primary thyrotoxicosis.</li>
-<li>Low TSH with normal free T4 and T3 suggests subclinical hyperthyroidism if persistent.</li>
-<li>Low free T4 with low or inappropriately normal TSH suggests central hypothyroidism after excluding illness and interference.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Thyroid function patterns"><span class="root">Thyroid function patterns</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Primary hypothyroidism</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Overt · high TSH and low free T4</span></div>
+<div role="listitem" class="branch"><span class="node">Subclinical · persistently high TSH and normal free T4</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Primary thyroid hormone excess</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Overt · suppressed TSH and raised free T4 or T3</span></div>
+<div role="listitem" class="branch"><span class="node">Subclinical · persistently low TSH and normal free T4 and T3</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Central hypothyroidism · low free T4 with low or inappropriately normal TSH after excluding illness and interference</span></div>
+</div></div>
+
 <h3>Finding the cause and following treatment</h3>
 <ul>
 <li>TSH receptor antibodies support Graves’ disease.</li>
@@ -419,11 +454,13 @@ article small a{display:inline}
 <li>It can locate an ectopic gland before planned neck surgery.</li>
 </ul>
 <h3>How to read the scan</h3>
+
+<div class="classification" role="group" aria-label="Thyroid scan patterns"><span class="root">Thyroid scan patterns</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Diffuse high uptake · Graves’ disease</span></div>
+<div role="listitem" class="branch"><span class="node">Single hot focus with suppressed background · toxic adenoma</span></div>
+<div role="listitem" class="branch"><span class="node">Patchy hot and cold areas · toxic multinodular goitre</span></div>
+<div role="listitem" class="branch"><span class="node">Very low uptake · destructive thyroiditis, exogenous hormone or recent iodine exposure</span></div>
+</div></div>
 <ul>
-<li>Diffuse homogeneous increased uptake favours <mark>Graves’ disease</mark>.</li>
-<li>A single hot focus with suppression of the surrounding gland suggests toxic adenoma.</li>
-<li>Multiple irregular hot and cold areas suggest toxic multinodular goitre.</li>
-<li>Very low uptake suggests destructive thyroiditis, exogenous hormone or recent iodine exposure.</li>
 <li>A cold nodule may be a cyst, benign solid lesion or malignancy.</li>
 </ul>
 <h3>Precautions and next steps</h3>
@@ -445,9 +482,18 @@ article small a{display:inline}
 <li>Ultrasound may instead reveal a dominant nodule within multinodular disease.</li>
 </ul>
 <h3>Causes and clinical assessment</h3>
+
+<div class="classification" role="group" aria-label="Solitary thyroid nodule"><span class="root">Solitary thyroid nodule</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Benign</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Colloid nodule</span></div>
+<div role="listitem" class="branch"><span class="node">Cyst</span></div>
+<div role="listitem" class="branch"><span class="node">Follicular adenoma</span></div>
+<div role="listitem" class="branch"><span class="node">Focal thyroiditis</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Malignancy to exclude</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Papillary carcinoma</span></div>
+<div role="listitem" class="branch"><span class="node">Follicular carcinoma</span></div>
+<div role="listitem" class="branch"><span class="node">Medullary carcinoma</span></div>
+</div></div>
+</div></div>
 <ul>
-<li>Benign causes include colloid nodules, cysts, follicular adenoma and focal thyroiditis.</li>
-<li>Exclude papillary, follicular and medullary carcinoma.</li>
 <li>A painless lump usually rises on swallowing.</li>
 <li>Acute pain may indicate intracystic haemorrhage.</li>
 <li>Ask about irradiation and familial thyroid cancer.</li>

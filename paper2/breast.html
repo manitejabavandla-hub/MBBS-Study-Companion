@@ -51,6 +51,18 @@ article small a{display:inline}
 .flow div:first-child{color:white}
 #finder{margin-bottom:4px}
 @media print{nav,label,#finder,.hint{display:none}details{overflow:visible}li,.flow{break-inside:avoid}}
+.classification{--pen:#345989;--arm:1.05em;line-height:1.27;margin:14px 0 20px;overflow-wrap:anywhere;break-inside:avoid}
+.classification .root,.classification .node{display:inline-block;max-width:100%;border:1.5px solid var(--pen);background:#fffefa;border-radius:6px;padding:.16em .48em;vertical-align:top}
+.classification .root{font-weight:700;color:#982b3a;border-color:#982b3a;background:#fff3bd}
+.classification .children{margin-left:.68em}
+.classification .branch{position:relative;padding:.42em 0 0 var(--arm)}
+.classification .branch:before,.classification .branch:after{content:"";position:absolute;left:0;top:0;border-left:2px solid var(--pen);height:100%;box-sizing:border-box}
+.classification .branch:after{height:1.26em;width:var(--arm);border-bottom:2px solid var(--pen);border-bottom-left-radius:5px}
+.classification .branch:last-child:before{display:none}
+.classification .branch:has(>.children)>.node{color:#922a39;font-weight:700}
+.classification .branch>.children{margin-left:.55em}
+@media(max-width:530px){.classification{--arm:.82em;font-size:.95em}.classification .children{margin-left:.45em}}
+@media print{.classification{break-inside:auto}.classification .node,.classification .root{break-inside:avoid}}
 </style></head><body id="top">
 <input type="checkbox" id="script" checked><label for="script">Handwritten · untick for hybrid</label>
 <nav><a href="https://manitejabavandla-hub.github.io/MBBS-Study-Companion/theory.html">Surgery theory</a><a href="#sources">References</a></nav>
@@ -106,15 +118,30 @@ article small a{display:inline}
 <li>Protect the thoracodorsal nerve to preserve latissimus dorsi.</li>
 </ul>
 <h3>B · Classification of tumours</h3>
-<ul>
-<li>Benign epithelial · intraductal papilloma, nipple adenoma.</li>
-<li>Fibroepithelial · fibroadenoma and phyllodes (benign, borderline or malignant).</li>
-<li>Benign mesenchymal · lipoma and haemangioma.</li>
-<li>In situ · ductal carcinoma in situ (DCIS).</li>
-<li>Classical lobular carcinoma in situ is a risk marker and non-obligate precursor.</li>
-<li>Invasive · no special type, lobular, tubular and mucinous carcinoma.</li>
-<li>Other malignancies include angiosarcoma, lymphoma and metastatic deposits.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Breast tumours"><span class="root">Breast tumours</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Benign epithelial</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Intraductal papilloma</span></div>
+<div role="listitem" class="branch"><span class="node">Nipple adenoma</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Fibroepithelial</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Fibroadenoma</span></div>
+<div role="listitem" class="branch"><span class="node">Phyllodes tumour</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Benign mesenchymal</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Lipoma</span></div>
+<div role="listitem" class="branch"><span class="node">Haemangioma</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">In situ lesions</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Ductal carcinoma in situ (DCIS)</span></div>
+<div role="listitem" class="branch"><span class="node">Classical LCIS · risk marker and non-obligate precursor</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Invasive carcinomas</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">No special type</span></div>
+<div role="listitem" class="branch"><span class="node">Lobular</span></div>
+<div role="listitem" class="branch"><span class="node">Tubular</span></div>
+<div role="listitem" class="branch"><span class="node">Mucinous</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Other malignancies</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Angiosarcoma</span></div>
+<div role="listitem" class="branch"><span class="node">Lymphoma</span></div>
+<div role="listitem" class="branch"><span class="node">Metastatic deposits</span></div>
+</div></div>
+</div></div>
+
 <h3>C · Breast carcinoma</h3>
 <h4>1 · Risk factors</h4>
 <ul>
@@ -151,26 +178,43 @@ article small a{display:inline}
 <li>Stage distant disease if locally advanced or symptomatic.</li>
 </ul>
 <h4>5 · Clinical TNM · AJCC 8 anatomic categories</h4>
-<ul>
-<li>T0 means no detectable primary. Tis includes DCIS.</li>
-<li><mark>T1 ≤2 cm</mark>, T2 over 2 through 5 cm, T3 over 5 cm.</li>
-<li>T4a · chest wall invasion beyond pectoral muscle alone.</li>
-<li>T4b · skin ulceration, satellite skin nodules or oedema.</li>
-<li>T4c · both. T4d · inflammatory carcinoma.</li>
-<li>N0 · no clinical regional nodal metastasis.</li>
-<li>N1 · mobile ipsilateral level I–II axillary nodes.</li>
-<li>N2 · fixed or matted level I–II nodes, or clinical ipsilateral internal mammary disease alone.</li>
-<li>N3 · ipsilateral infraclavicular, combined internal mammary and axillary, or supraclavicular disease.</li>
-<li>M0 means no evidence of distant spread. <mark>M1 means stage IV</mark>.</li>
-</ul>
-<h4>Anatomic groups for M0 disease</h4>
-<ul>
-<li>Stage 0 is Tis N0. IA is T1 N0.</li>
-<li>IB is T0–1 with nodal micrometastasis (<mark>N1mi</mark>).</li>
-<li>IIA is T0–1 N1 or T2 N0. IIB is T2 N1 or T3 N0.</li>
-<li>IIIA is T0–2 N2 or T3 N1–2.</li>
-<li>IIIB is T4 N0–2. IIIC is any T with N3.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Breast cancer · clinical TNM"><span class="root">Breast cancer · clinical TNM</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">T · primary tumour</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">T0 · no detectable primary</span></div>
+<div role="listitem" class="branch"><span class="node">Tis · includes DCIS</span></div>
+<div role="listitem" class="branch"><span class="node">T1 · <mark>≤2 cm</mark></span></div>
+<div role="listitem" class="branch"><span class="node">T2 · <mark>&gt;2 to 5 cm</mark></span></div>
+<div role="listitem" class="branch"><span class="node">T3 · <mark>&gt;5 cm</mark></span></div>
+<div role="listitem" class="branch"><span class="node">T4a · chest wall invasion beyond pectoral muscle alone</span></div>
+<div role="listitem" class="branch"><span class="node">T4b · skin ulceration, satellite skin nodules or oedema</span></div>
+<div role="listitem" class="branch"><span class="node">T4c · both a and b</span></div>
+<div role="listitem" class="branch"><span class="node">T4d · inflammatory carcinoma</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">N · regional nodes, ipsilateral</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">N0 · clinically negative</span></div>
+<div role="listitem" class="branch"><span class="node">N1 · mobile level I–II axillary nodes</span></div>
+<div role="listitem" class="branch"><span class="node">N2a · fixed or matted level I–II nodes</span></div>
+<div role="listitem" class="branch"><span class="node">N2b · clinical internal mammary disease without axillary involvement</span></div>
+<div role="listitem" class="branch"><span class="node">N3a · infraclavicular</span></div>
+<div role="listitem" class="branch"><span class="node">N3b · internal mammary and axillary</span></div>
+<div role="listitem" class="branch"><span class="node">N3c · supraclavicular</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">M · distant spread</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">M0 · absent</span></div>
+<div role="listitem" class="branch"><span class="node">M1 · present, stage IV</span></div>
+</div></div>
+</div></div>
+
+<div class="classification" role="group" aria-label="Anatomic stage groups · M0"><span class="root">Anatomic stage groups · M0</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">0 · Tis N0</span></div>
+<div role="listitem" class="branch"><span class="node">I</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">IA · T1 N0</span></div>
+<div role="listitem" class="branch"><span class="node">IB · T0–1 N1mi (nodal micrometastasis)</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">II</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">IIA · T0–1 N1 or T2 N0</span></div>
+<div role="listitem" class="branch"><span class="node">IIB · T2 N1 or T3 N0</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">III</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">IIIA · T0–2 N2 or T3 N1–2</span></div>
+<div role="listitem" class="branch"><span class="node">IIIB · T4 N0–2</span></div>
+<div role="listitem" class="branch"><span class="node">IIIC · any T with N3</span></div>
+</div></div>
+</div></div>
+
 <h4>6 · Management by extent and biology</h4>
 <ul>
 <li>DCIS → excision with appropriate radiotherapy or mastectomy if extensive.</li>
@@ -235,25 +279,20 @@ article small a{display:inline}
 <li><mark>ANDI</mark> explains many benign breast disorders as exaggerated changes during development, cyclical activity or involution.</li>
 <li>It links a normal process to a minor disorder and, at the severe end, a disease requiring intervention.</li>
 </ul>
-<h3>Development</h3>
-<ul>
-<li>Normal lobular growth can give rise to a discrete fibroadenoma.</li>
-<li>Excessive growth may produce a giant fibroadenoma.</li>
-<li>Exaggerated stromal development may cause juvenile breast hypertrophy.</li>
-<li>Failure of normal nipple eversion can cause longstanding inversion.</li>
-</ul>
-<h3>Reproductive years</h3>
-<ul>
-<li>Hormonal cycling normally produces premenstrual fullness.</li>
-<li>Exaggeration causes bilateral cyclical pain and diffuse nodularity.</li>
-<li>Pain severe enough to restrict daily activity merits assessment and treatment.</li>
-</ul>
-<h3>Involution</h3>
-<ul>
-<li>Uneven lobular regression may produce microcysts or palpable macrocysts.</li>
-<li>Persistent stroma can produce fibrosis and sclerosing adenosis.</li>
-<li>Major duct dilatation may cause coloured discharge and nipple retraction.</li>
-</ul>
+<div class="classification" role="group" aria-label="ANDI · changes across reproductive life"><span class="root">ANDI · changes across reproductive life</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Development</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Lobular growth · fibroadenoma or giant fibroadenoma</span></div>
+<div role="listitem" class="branch"><span class="node">Stromal overgrowth · juvenile hypertrophy</span></div>
+<div role="listitem" class="branch"><span class="node">Failed nipple eversion · longstanding inversion</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Reproductive years</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Normal premenstrual fullness</span></div>
+<div role="listitem" class="branch"><span class="node">Exaggerated response · cyclical pain and nodularity</span></div>
+<div role="listitem" class="branch"><span class="node">Disabling pain · assess and treat</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Involution</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Uneven lobular regression · microcysts or palpable macrocysts</span></div>
+<div role="listitem" class="branch"><span class="node">Persistent stroma · fibrosis and sclerosing adenosis</span></div>
+<div role="listitem" class="branch"><span class="node">Duct dilatation · coloured discharge and nipple retraction</span></div>
+</div></div>
+</div></div>
+
 <h3>Clinical application</h3>
 <ul>
 <li>Ask whether pain fluctuates with menstruation and whether a <mark>discrete lump persists</mark>.</li>
@@ -275,8 +314,14 @@ article small a{display:inline}
 <h3>Pathology</h3>
 <ul>
 <li>The cut surface is firm, circumscribed and grey-white with slit-like spaces.</li>
-<li>In the pericanalicular pattern, stroma surrounds open ducts.</li>
-<li>In the intracanalicular pattern, proliferating stroma compresses ducts into clefts.</li>
+</ul>
+<div class="classification" role="group" aria-label="Fibroadenoma · microscopic patterns"><span class="root">Fibroadenoma · microscopic patterns</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Pericanalicular · stroma surrounds open ducts</span></div>
+<div role="listitem" class="branch"><span class="node">Intracanalicular · stroma compresses ducts into clefts</span></div>
+</div></div><figure><svg viewBox="0 0 360 200" role="img" aria-label="Fibroadenoma · Compare duct shape in the two stromal growth patterns."><g fill="#f3d3bc"><rect x="5" y="37" width="168" height="113" rx="20"/><rect x="187" y="37" width="168" height="113" rx="20"/></g>
+<g fill="#fffefa" stroke="#a73f57" stroke-width="5"><ellipse cx="89" cy="94" rx="40" ry="31"/><path d="M204 80 Q231 113 272 91 T340 102 Q310 87 274 102 T204 80Z"/></g>
+<text x="21" y="24">Pericanalicular</text><text x="193" y="24">Intracanalicular</text>
+<path d="M77 169 L88 94 M270 169 L258 102"/><text x="32" y="187">Open duct</text><text x="203" y="187">Slit-like lumen</text></svg><figcaption>Fibroadenoma · Compare duct shape in the two stromal growth patterns.</figcaption></figure>
+<ul>
 <li>A lesion over <mark>5 cm</mark> is commonly termed giant.</li>
 </ul>
 <h3>Clinical features</h3>
@@ -342,11 +387,16 @@ article small a{display:inline}
 <li><mark>Spontaneous, unilateral, single-duct</mark> discharge is particularly suspicious.</li>
 </ul>
 <h3>Causes by pattern</h3>
+
+<div class="classification" role="group" aria-label="Nipple discharge by appearance"><span class="root">Nipple discharge by appearance</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Bloody or clear serous</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Intraductal papilloma</span></div>
+<div role="listitem" class="branch"><span class="node">DCIS</span></div>
+<div role="listitem" class="branch"><span class="node">Invasive cancer</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Thick green or brown, multiduct · duct ectasia</span></div>
+<div role="listitem" class="branch"><span class="node">Purulent · periductal infection or abscess</span></div>
+<div role="listitem" class="branch"><span class="node">Bilateral milky · pregnancy, drugs, hyperprolactinaemia or hypothyroidism</span></div>
+</div></div>
 <ul>
-<li>Blood-stained or clear serous fluid may arise from intraductal papilloma, DCIS or invasive cancer.</li>
-<li>Thick green or brown multiduct discharge suggests duct ectasia.</li>
-<li>Purulent fluid suggests periductal infection or abscess.</li>
-<li>Bilateral milky discharge suggests pregnancy, drugs, hyperprolactinaemia or hypothyroidism.</li>
 <li>Colour alone cannot exclude malignancy.</li>
 </ul>
 <h3>Assessment</h3>
@@ -376,14 +426,23 @@ article small a{display:inline}
 <li>Pseudogynaecomastia is enlargement due to fat alone.</li>
 </ul>
 <h3>Causes</h3>
-<ul>
-<li>Physiological peaks occur in neonates, at puberty and with ageing.</li>
-<li>Drugs include spironolactone and antiandrogens.</li>
-<li>Anabolic steroid exposure or withdrawal may disturb the hormonal balance.</li>
-<li>Hypogonadism, including Klinefelter syndrome, reduces androgen action.</li>
-<li>Consider liver disease, renal failure and hyperthyroidism.</li>
-<li>Testicular or other hCG-secreting tumours are important secondary causes.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Causes of gynaecomastia"><span class="root">Causes of gynaecomastia</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Physiological</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Neonatal</span></div>
+<div role="listitem" class="branch"><span class="node">Pubertal</span></div>
+<div role="listitem" class="branch"><span class="node">Age-related</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Drug-related</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Spironolactone</span></div>
+<div role="listitem" class="branch"><span class="node">Antiandrogens</span></div>
+<div role="listitem" class="branch"><span class="node">Anabolic steroids or withdrawal</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Pathological</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Hypogonadism including Klinefelter syndrome</span></div>
+<div role="listitem" class="branch"><span class="node">Liver disease</span></div>
+<div role="listitem" class="branch"><span class="node">Renal failure</span></div>
+<div role="listitem" class="branch"><span class="node">Hyperthyroidism</span></div>
+<div role="listitem" class="branch"><span class="node">Testicular or other hCG-secreting tumours</span></div>
+</div></div>
+</div></div>
+
 <h3>Clinical features and evaluation</h3>
 <ul>
 <li>A rubbery, concentric <mark>subareolar disc</mark> may be unilateral or bilateral.</li>
@@ -409,8 +468,14 @@ article small a{display:inline}
 <li>A phyllodes tumour is a fibroepithelial neoplasm with proliferating stroma projecting into epithelial-lined clefts in a <mark>leaf-like pattern</mark>.</li>
 </ul>
 <h3>Types</h3>
+
+<div class="classification" role="group" aria-label="Histological grade of phyllodes tumour"><span class="root">Histological grade of phyllodes tumour</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Benign</span></div>
+<div role="listitem" class="branch"><span class="node">Borderline</span></div>
+<div role="listitem" class="branch"><span class="node">Malignant</span></div>
+</div></div><figure><svg viewBox="0 0 360 200" role="img" aria-label="Phyllodes tumour · Leaf-shaped stromal projections extend into an epithelial-lined cleft."><path fill="#f6d6c5" d="M10 17 H190 V180 H10Z"/>
+<path stroke="#a4425a" stroke-width="4" fill="#fff" d="M34 164 Q55 136 41 98 Q34 54 76 44 Q53 71 69 108 Q84 137 97 99 Q112 65 94 33 Q148 54 121 101 Q101 142 150 109 L173 85 Q176 132 129 143 Q74 145 34 164Z"/>
+<path d="M86 78 L212 35 M124 93 L212 96 M145 124 L212 158"/><text x="215" y="32">Stromal leaf</text><text x="215" y="90">Epithelial</text><text x="215" y="108">lining</text><text x="215" y="163">Cleft</text></svg><figcaption>Phyllodes tumour · Leaf-shaped stromal projections extend into an epithelial-lined cleft.</figcaption></figure>
 <ul>
-<li>Histology classifies tumours as benign, borderline or malignant.</li>
 <li>Grading considers stromal cellularity, atypia, mitoses, overgrowth and infiltrative margins.</li>
 <li>The stromal component determines malignant behaviour.</li>
 </ul>
@@ -558,8 +623,11 @@ article small a{display:inline}
 <h3>Indications and variants</h3>
 <ul>
 <li>Examples include extensive operable carcinoma with axillary disease requiring clearance and operable inflammatory carcinoma after systemic treatment.</li>
-<li>The Patey operation removes pectoralis minor.</li>
-<li>Pectoral-preserving modifications retain both muscles.</li>
+</ul>
+<div class="classification" role="group" aria-label="Modified radical mastectomy"><span class="root">Modified radical mastectomy</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Patey · removes pectoralis minor</span></div>
+<div role="listitem" class="branch"><span class="node">Pectoral-preserving variants · retain both muscles</span></div>
+</div></div>
+<ul>
 <li>A simple mastectomy alone does not include axillary clearance.</li>
 </ul>
 <h3>Operative outline</h3>
@@ -578,8 +646,18 @@ article small a{display:inline}
 <h3>Aftercare and complications</h3>
 <ul>
 <li>Check flap viability, drain output and shoulder movement.</li>
-<li>Early problems include haematoma, seroma, infection and skin necrosis.</li>
-<li>Late problems include lymphoedema, shoulder stiffness and medial arm numbness.</li>
+</ul>
+<div class="classification" role="group" aria-label="Complications after mastectomy"><span class="root">Complications after mastectomy</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Early</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Haematoma</span></div>
+<div role="listitem" class="branch"><span class="node">Seroma</span></div>
+<div role="listitem" class="branch"><span class="node">Infection</span></div>
+<div role="listitem" class="branch"><span class="node">Skin necrosis</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Late</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Lymphoedema</span></div>
+<div role="listitem" class="branch"><span class="node">Shoulder stiffness</span></div>
+<div role="listitem" class="branch"><span class="node">Medial arm numbness</span></div>
+</div></div>
+</div></div>
+<ul>
 <li>Review margins and nodes to plan adjuvant treatment.</li>
 </ul><small><a href="#S10A">Link to SAQ 10A</a> · <a href="#breast">Questions ↑</a></small></article></details>
 
@@ -624,11 +702,12 @@ article small a{display:inline}
 <li>A <mark>transverse rectus abdominis myocutaneous flap</mark> uses lower abdominal skin, subcutaneous fat and a portion of rectus muscle to reconstruct a breast mound.</li>
 </ul>
 <h3>Types and vascular basis</h3>
-<ul>
-<li>The pedicled TRAM remains connected to the <mark>superior epigastric vessels</mark>.</li>
-<li>The free TRAM is transferred on the <mark>deep inferior epigastric vessels</mark> and revascularised microsurgically.</li>
-<li>A muscle-sparing free TRAM retains more rectus muscle in the abdomen.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="TRAM flap"><span class="root">TRAM flap</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Pedicled · superior epigastric vessels remain attached</span></div>
+<div role="listitem" class="branch"><span class="node">Free · deep inferior epigastric vessels reconnected by microsurgery</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Muscle-sparing free TRAM preserves more rectus muscle</span></div>
+</div></div>
+</div></div>
+
 <figure><svg viewBox="0 0 360 232" role="img" aria-labelledby="tram"><title id="tram">3 · TRAM blood supply. A pedicled flap stays connected above. A free flap uses the inferior pedicle.</title><rect x="134" y="23" width="40" height="185" rx="15" fill="#edb8b3"/><rect x="183" y="23" width="40" height="185" rx="15" fill="#f4d6ca"/>
 <path d="M80 140 Q177 119 278 140 Q252 198 177 194 Q105 195 80 140Z" fill="#ffe689" fill-opacity=".7"/>
 <path d="M153 9 V104 M153 82 L141 68 M153 95 L164 76 M117 217 L153 179 V107 M153 161 L122 148 M153 152 L192 139" stroke="#aa3444" stroke-width="3"/>
@@ -865,15 +944,32 @@ article small a{display:inline}
 <li>Symptoms may overlap with malignancy.</li>
 </ul>
 <h3>Classification with examples</h3>
-<ul>
-<li>Developmental anomalies include accessory breast tissue and congenital nipple inversion.</li>
-<li>Hormonal and involutional changes include cyclical mastalgia, cysts and adenosis.</li>
-<li>Benign tumours include fibroadenoma, lipoma and intraductal papilloma.</li>
-<li>Lactation-related conditions include galactocele and puerperal mastitis.</li>
-<li>Duct disorders include duct ectasia and periductal mastitis.</li>
-<li>Inflammatory lesions include abscess and granulomatous mastitis.</li>
-<li>Other causes include traumatic fat necrosis and Mondor disease.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Benign breast disease"><span class="root">Benign breast disease</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Developmental</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Accessory breast tissue</span></div>
+<div role="listitem" class="branch"><span class="node">Congenital nipple inversion</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Hormonal and involutional</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Cyclical mastalgia</span></div>
+<div role="listitem" class="branch"><span class="node">Cysts</span></div>
+<div role="listitem" class="branch"><span class="node">Adenosis</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Benign tumours</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Fibroadenoma</span></div>
+<div role="listitem" class="branch"><span class="node">Lipoma</span></div>
+<div role="listitem" class="branch"><span class="node">Intraductal papilloma</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Lactation-related</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Galactocele</span></div>
+<div role="listitem" class="branch"><span class="node">Puerperal mastitis</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Duct disorders</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Duct ectasia</span></div>
+<div role="listitem" class="branch"><span class="node">Periductal mastitis</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Inflammatory</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Abscess</span></div>
+<div role="listitem" class="branch"><span class="node">Granulomatous mastitis</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Other</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Traumatic fat necrosis</span></div>
+<div role="listitem" class="branch"><span class="node">Mondor disease</span></div>
+</div></div>
+</div></div>
+
 <h3>Evaluation</h3>
 <ul>
 <li>Ask about cyclical variation, lactation, trauma, medication and cancer risk.</li>

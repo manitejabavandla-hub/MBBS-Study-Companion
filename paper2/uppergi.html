@@ -51,6 +51,18 @@ article small a{display:inline}
 .flow div:first-child{color:white}
 #finder{margin-bottom:4px}
 @media print{nav,label,#finder,.hint{display:none}details{overflow:visible}li,.flow{break-inside:avoid}}
+.classification{--pen:#345989;--arm:1.05em;line-height:1.27;margin:14px 0 20px;overflow-wrap:anywhere;break-inside:avoid}
+.classification .root,.classification .node{display:inline-block;max-width:100%;border:1.5px solid var(--pen);background:#fffefa;border-radius:6px;padding:.16em .48em;vertical-align:top}
+.classification .root{font-weight:700;color:#982b3a;border-color:#982b3a;background:#fff3bd}
+.classification .children{margin-left:.68em}
+.classification .branch{position:relative;padding:.42em 0 0 var(--arm)}
+.classification .branch:before,.classification .branch:after{content:"";position:absolute;left:0;top:0;border-left:2px solid var(--pen);height:100%;box-sizing:border-box}
+.classification .branch:after{height:1.26em;width:var(--arm);border-bottom:2px solid var(--pen);border-bottom-left-radius:5px}
+.classification .branch:last-child:before{display:none}
+.classification .branch:has(>.children)>.node{color:#922a39;font-weight:700}
+.classification .branch>.children{margin-left:.55em}
+@media(max-width:530px){.classification{--arm:.82em;font-size:.95em}.classification .children{margin-left:.45em}}
+@media print{.classification{break-inside:auto}.classification .node,.classification .root{break-inside:avoid}}
 </style></head><body id="top">
 <input type="checkbox" id="script" checked><label for="script">Handwritten · untick for hybrid</label>
 <nav><a href="https://manitejabavandla-hub.github.io/MBBS-Study-Companion/theory.html">Surgery theory</a><a href="#sources">References</a></nav>
@@ -66,28 +78,22 @@ article small a{display:inline}
 <li><mark>Dysphagia</mark> means difficulty starting a swallow or moving food to the stomach.</li>
 </ul>
 <h3>A · Causes and differential diagnosis</h3>
-<h4>1 · Oropharyngeal dysphagia</h4>
-<ul>
-<li>Clues · difficulty initiating swallowing, nasal regurgitation or coughing during meals.</li>
-<li>Neurological or muscular causes · stroke, Parkinson disease, myasthenia gravis.</li>
-<li>Local causes · pharyngeal tumour or Zenker diverticulum.</li>
-<li>Assess aspiration risk before offering oral feeds.</li>
-</ul>
-<h4>2 · Oesophageal obstruction</h4>
-<ul>
-<li>Sudden obstruction → food bolus or foreign body.</li>
-<li>Cervical web with iron deficiency → Plummer–Vinson syndrome.</li>
-<li>Intermittent solid-food dysphagia → Schatzki ring or eosinophilic oesophagitis.</li>
-<li>Strictures may follow reflux, caustic injury, irradiation or surgery.</li>
-<li>Progressive narrowing with weight loss → exclude cancer.</li>
-<li>External compression · mediastinal nodes, retrosternal goitre or aortic aneurysm.</li>
-</ul>
-<h4>3 · Motility disorders</h4>
-<ul>
-<li>Achalasia impairs lower sphincter relaxation and abolishes normal peristalsis.</li>
-<li>Distal oesophageal spasm produces intermittent dysphagia and chest pain.</li>
-<li>Systemic sclerosis weakens distal peristalsis.</li>
-</ul>
+<div class="classification" role="group" aria-label="Dysphagia"><span class="root">Dysphagia</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Oropharyngeal · difficult initiation, nasal regurgitation or cough. Check aspiration risk before oral feeds.</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Neuromuscular · stroke, Parkinson disease, myasthenia gravis</span></div>
+<div role="listitem" class="branch"><span class="node">Local · pharyngeal tumour or Zenker diverticulum</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Oesophageal obstruction</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Sudden · food bolus or foreign body</span></div>
+<div role="listitem" class="branch"><span class="node">Cervical web with iron deficiency · Plummer–Vinson syndrome</span></div>
+<div role="listitem" class="branch"><span class="node">Intermittent symptoms · Schatzki ring or eosinophilic oesophagitis</span></div>
+<div role="listitem" class="branch"><span class="node">Stricture after reflux, caustic injury, radiotherapy or surgery</span></div>
+<div role="listitem" class="branch"><span class="node">Progression with weight loss · exclude carcinoma</span></div>
+<div role="listitem" class="branch"><span class="node">Compression by nodes, retrosternal goitre or aortic aneurysm</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Oesophageal dysmotility</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Achalasia · impaired relaxation and absent normal peristalsis</span></div>
+<div role="listitem" class="branch"><span class="node">Distal spasm · intermittent dysphagia and chest pain</span></div>
+<div role="listitem" class="branch"><span class="node">Systemic sclerosis · weak distal peristalsis</span></div>
+</div></div>
+</div></div>
+
 <h4>Bedside distinction</h4>
 <ul>
 <li><mark>Solids first, liquids later</mark> suggests a mechanical block.</li>
@@ -274,17 +280,21 @@ article small a{display:inline}
 <li>Germline <mark>CDH1</mark> variants predispose to hereditary diffuse cancer.</li>
 </ul>
 <h3>B · Etiopathogenesis and pathology</h3>
-<div class="flow"><div>Persistent mucosal inflammation</div><i>↓</i><div>Multifocal atrophic gastritis</div><i>↓</i><div>Intestinal metaplasia</div><i>↓</i><div>Dysplasia</div><i>↓</i><div>Invasive gland-forming adenocarcinoma</div></div><ul>
-<li>Intestinal type follows the <mark>Correa cascade</mark> shown above.</li>
-</ul>
-<ul>
-<li>Diffuse type · loss of adhesion allows poorly cohesive cells to infiltrate the wall.</li>
-<li>Mucin pushes the nucleus aside in <mark>signet-ring cells</mark>.</li>
-<li>Diffuse wall thickening produces a rigid <mark>linitis plastica</mark> stomach.</li>
-</ul>
+<div class="flow"><div>Persistent mucosal inflammation</div><i>↓</i><div>Multifocal atrophic gastritis</div><i>↓</i><div>Intestinal metaplasia</div><i>↓</i><div>Dysplasia</div><i>↓</i><div>Invasive gland-forming adenocarcinoma</div></div>
+<div class="classification" role="group" aria-label="Main histological patterns"><span class="root">Main histological patterns</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Intestinal · gland-forming cancer following the Correa cascade above</span></div>
+<div role="listitem" class="branch"><span class="node">Diffuse · loss of adhesion and poorly cohesive cells</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node"><mark>Signet-ring cells</mark> · mucin displaces the nucleus</span></div>
+<div role="listitem" class="branch"><span class="node"><mark>Linitis plastica</mark> · diffuse infiltration produces a rigid stomach</span></div>
+</div></div>
+</div></div>
+
 <h4>Gross morphology</h4>
+
+<div class="classification" role="group" aria-label="Borrmann types of advanced gastric cancer"><span class="root">Borrmann types of advanced gastric cancer</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">I · polypoid</span></div>
+<div role="listitem" class="branch"><span class="node">II · sharply defined ulcer</span></div>
+<div role="listitem" class="branch"><span class="node">III · ulceroinfiltrative</span></div>
+<div role="listitem" class="branch"><span class="node">IV · diffusely infiltrative</span></div>
+</div></div>
 <ul>
-<li>Borrmann types · I polypoid, II sharply ulcerated, III ulceroinfiltrative, IV diffuse.</li>
 <li>Early gastric cancer is confined to mucosa or submucosa <mark>irrespective of nodal status</mark>.</li>
 </ul>
 <h3>C · Clinical features</h3>
@@ -314,27 +324,40 @@ article small a{display:inline}
 <li>Peritoneal spread → ascites, pelvic deposits or ovarian metastases (Krukenberg tumours).</li>
 </ul>
 <h4>AJCC 8 · pathological TNM after upfront resection</h4>
-<ul>
-<li>Tis denotes intraepithelial disease without lamina propria invasion.</li>
-<li>T1a reaches lamina propria or muscularis mucosae. T1b reaches submucosa.</li>
-<li>T2 invades muscularis propria. T3 reaches subserosal connective tissue.</li>
-<li><mark>T4a</mark> breaches the visceral peritoneum. <mark>T4b</mark> invades adjacent structures.</li>
-<li>N0 indicates no metastatic regional nodes.</li>
-<li>N1 denotes 1–2 involved nodes and N2 denotes 3–6.</li>
-<li>N3a denotes 7–15 and N3b denotes 16 or more positive regional nodes.</li>
-<li>Aim to examine <mark>at least 16 nodes</mark> for reliable pathological staging.</li>
-<li>M0 means no distant metastasis. M1 includes positive peritoneal cytology.</li>
-</ul>
-<h4>Stage groups · M0 unless stated</h4>
-<ul>
-<li>Stage 0 is Tis N0. IA is T1 N0. IB is T1 N1 or T2 N0.</li>
-<li>IIA includes T1 N2, T2 N1 and T3 N0.</li>
-<li>IIB includes T1 N3a, T2 N2, T3 N1 and T4a N0.</li>
-<li>IIIA includes T2 N3a, T3 N2, T4a N1–2 and T4b N0.</li>
-<li>IIIB includes T1–2 N3b, T3 or T4a N3a and T4b N1–2.</li>
-<li>IIIC includes T3 or T4a N3b and T4b N3a–b.</li>
-<li>Any T and N with M1 is stage IV.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Gastric cancer · pathological TNM"><span class="root">Gastric cancer · pathological TNM</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">T · depth</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Tis · intraepithelial, no invasion of lamina propria</span></div>
+<div role="listitem" class="branch"><span class="node">T1a · lamina propria or muscularis mucosae</span></div>
+<div role="listitem" class="branch"><span class="node">T1b · submucosa</span></div>
+<div role="listitem" class="branch"><span class="node">T2 · muscularis propria</span></div>
+<div role="listitem" class="branch"><span class="node">T3 · subserosal connective tissue</span></div>
+<div role="listitem" class="branch"><span class="node">T4a · visceral peritoneum</span></div>
+<div role="listitem" class="branch"><span class="node">T4b · adjacent structures</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">N · involved regional nodes, examine <mark>at least 16</mark></span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">N0 · none</span></div>
+<div role="listitem" class="branch"><span class="node">N1 · 1–2</span></div>
+<div role="listitem" class="branch"><span class="node">N2 · 3–6</span></div>
+<div role="listitem" class="branch"><span class="node">N3a · 7–15</span></div>
+<div role="listitem" class="branch"><span class="node">N3b · ≥16</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">M · distant metastasis</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">M0 · absent</span></div>
+<div role="listitem" class="branch"><span class="node">M1 · present, including positive peritoneal cytology</span></div>
+</div></div>
+</div></div>
+
+<div class="classification" role="group" aria-label="Stage groups · M0 unless stated"><span class="root">Stage groups · M0 unless stated</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">0 · Tis N0</span></div>
+<div role="listitem" class="branch"><span class="node">I</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">IA · T1 N0</span></div>
+<div role="listitem" class="branch"><span class="node">IB · T1 N1 or T2 N0</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">II</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">IIA · T1 N2, T2 N1 or T3 N0</span></div>
+<div role="listitem" class="branch"><span class="node">IIB · T1 N3a, T2 N2, T3 N1 or T4a N0</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">III</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">IIIA · T2 N3a, T3 N2, T4a N1–2 or T4b N0</span></div>
+<div role="listitem" class="branch"><span class="node">IIIB · T1–2 N3b, T3 N3a, T4a N3a or T4b N1–2</span></div>
+<div role="listitem" class="branch"><span class="node">IIIC · T3 N3b, T4a N3b or T4b N3a–b</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">IV · any T, any N, <mark>M1</mark></span></div>
+</div></div>
+
 <h3>E · Investigations</h3>
 <ul>
 <li><mark>Upper GI endoscopy with multiple biopsies</mark> confirms histology.</li>
@@ -414,12 +437,13 @@ article small a{display:inline}
 <li>A hiatus hernia is displacement of abdominal contents through the oesophageal hiatus into the thorax.</li>
 </ul>
 <h3>Types</h3>
-<ul>
-<li>Type I or <mark>sliding hernia</mark> displaces the gastro-oesophageal junction above the diaphragm.</li>
-<li>Type II or <mark>rolling hernia</mark> places the fundus beside the oesophagus while the junction stays below the diaphragm.</li>
-<li>Type III combines displacement of both junction and fundus.</li>
-<li>Type IV contains another abdominal organ, such as colon, within the hernia.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Hiatus hernia"><span class="root">Hiatus hernia</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">I · sliding · gastro-oesophageal junction above diaphragm</span></div>
+<div role="listitem" class="branch"><span class="node">II · rolling · fundus beside oesophagus, junction remains below diaphragm</span></div>
+<div role="listitem" class="branch"><span class="node">III · mixed · both fundus and junction displaced</span></div>
+<div role="listitem" class="branch"><span class="node">IV · another organ such as colon enters the hernia</span></div>
+</div></div>
+
 <figure><svg viewBox="0 0 360 232" role="img" aria-labelledby="hiatus"><title id="hiatus">The junction (red dot) moves above the diaphragm in type I. In type II the fundus rises alongside it.</title><path fill="#f9d1bc" d="M62 28 V80 Q49 110 42 151 Q31 205 94 187 C173 164 163 37 106 53 Q85 57 82 80 V28 M229 28 V150 Q202 203 270 186 C335 185 352 56 303 53 C258 48 279 154 249 150 V28"/>
 <path d="M13 115 H164 M192 115 H348" stroke="#337862" stroke-width="4" stroke-dasharray="6 3"/>
 <g fill="#b7334a"><circle cx="72" cy="80" r="6"/><circle cx="239" cy="150" r="6"/></g>
@@ -521,10 +545,15 @@ article small a{display:inline}
 <li>Rapid weight loss in an older patient raises concern for pseudoachalasia, warranting CT or endoscopic ultrasound when indicated.</li>
 <li>Timed barium swallow assesses retention and smooth distal <mark>bird-beak narrowing</mark>.</li>
 <li>High-resolution manometry confirms the diagnosis and guides treatment.</li>
-<li>Type I shows failed contractions with little pressurisation.</li>
-<li>Type II shows panesophageal pressurisation.</li>
-<li>Type III has premature spastic contractions.</li>
 </ul>
+<div class="classification" role="group" aria-label="Achalasia on high-resolution manometry"><span class="root">Achalasia on high-resolution manometry</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">I · failed contractions, little pressurisation</span></div>
+<div role="listitem" class="branch"><span class="node">II · panesophageal pressurisation</span></div>
+<div role="listitem" class="branch"><span class="node">III · premature spastic contractions</span></div>
+</div></div><figure><svg viewBox="0 0 360 222" role="img" aria-label="Achalasia · Contrast pools above the smooth bird-beak taper at the gastro-oesophageal junction."><path fill="#e8eff9" d="M54 10 C41 77 44 102 87 135 Q101 148 101 169 H112 Q112 145 126 132 C162 90 161 44 148 10"/>
+<path fill="#435c8a" d="M53 57 H148 Q147 103 117 132 L106 160 L95 135 Q51 104 53 57Z"/>
+<path d="M101 169 Q66 191 92 214 M112 169 C143 146 193 175 169 215 M159 32 H195 M99 78 L192 76 M109 150 L192 131 M142 163 L201 192"/>
+<text x="198" y="29">Dilated</text><text x="198" y="46">oesophagus</text><text x="197" y="81">Retained contrast</text><text x="197" y="135">Smooth taper</text><text x="205" y="198">Stomach</text></svg><figcaption>Achalasia · Contrast pools above the smooth bird-beak taper at the gastro-oesophageal junction.</figcaption></figure>
+
 <h3>Management</h3>
 <ul>
 <li>Definitive treatment reduces junctional resistance.</li>
@@ -573,11 +602,16 @@ article small a{display:inline}
 <li>The first task is to distinguish benign scarring from malignancy.</li>
 </ul>
 <h3>Causes and presentation</h3>
+
+<div class="classification" role="group" aria-label="Oesophageal strictures"><span class="root">Oesophageal strictures</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Benign</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Peptic · short distal reflux stricture</span></div>
+<div role="listitem" class="branch"><span class="node">Corrosive · long, tortuous or multiple strictures</span></div>
+<div role="listitem" class="branch"><span class="node">Anastomotic fibrosis</span></div>
+<div role="listitem" class="branch"><span class="node">Radiation injury</span></div>
+<div role="listitem" class="branch"><span class="node">Eosinophilic oesophagitis</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Malignant · irregular infiltrating carcinoma</span></div>
+</div></div>
 <ul>
-<li>Reflux injury commonly produces a short distal peptic narrowing.</li>
-<li>Corrosive injury may produce long, tortuous or multiple strictures.</li>
-<li>Other causes include anastomotic fibrosis, radiotherapy and eosinophilic oesophagitis.</li>
-<li>Carcinoma can produce an irregular infiltrative stenosis.</li>
 <li>Patients report progressive solid-food dysphagia, regurgitation or food impaction.</li>
 <li>Weight loss, anaemia and rapid progression increase suspicion of cancer.</li>
 </ul>
@@ -605,12 +639,16 @@ article small a{display:inline}
 <li>Oesophageal atresia is congenital interruption of oesophageal continuity, usually with a blind upper pouch and a distal tracheo-oesophageal fistula.</li>
 </ul>
 <h3>Anatomical forms</h3>
-<ul>
-<li><mark>Gross type C</mark> with a distal fistula is the commonest pattern.</li>
-<li>Type A is isolated atresia without fistula.</li>
-<li>Types B and D have proximal and dual fistulae respectively.</li>
-<li>Type E is an isolated H-type fistula with an intact oesophagus.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Gross classification · atresia and fistula"><span class="root">Gross classification · atresia and fistula</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Atresia</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">A · no fistula</span></div>
+<div role="listitem" class="branch"><span class="node">B · proximal fistula</span></div>
+<div role="listitem" class="branch"><span class="node"><mark>C · distal fistula</mark>, commonest</span></div>
+<div role="listitem" class="branch"><span class="node">D · proximal and distal fistulas</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Intact oesophagus</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">E · isolated H-type fistula</span></div>
+</div></div>
+</div></div><figure><svg viewBox="0 0 360 205" role="img" aria-label="Gross A–E · A gap represents atresia. A red connection to the airway represents a fistula."><g transform="translate(0,0)"><text x="29" y="19">A</text><path stroke="#597599" stroke-width="12" d="M19 36 V124 M19 115 L7 131 M19 115 L32 131"/><path d="M50 36 V75 M50 110 V159" stroke="#b45154" stroke-width="10" stroke-linecap="round"/></g><g transform="translate(72,0)"><text x="29" y="19">B</text><path stroke="#597599" stroke-width="12" d="M19 36 V124 M19 115 L7 131 M19 115 L32 131"/><path d="M50 36 V75 M50 110 V159 M50 75 L19 58" stroke="#b45154" stroke-width="10" stroke-linecap="round"/></g><g transform="translate(144,0)"><text x="29" y="19">C</text><path stroke="#597599" stroke-width="12" d="M19 36 V124 M19 115 L7 131 M19 115 L32 131"/><path d="M50 36 V75 M50 110 V159 M50 110 L19 95" stroke="#b45154" stroke-width="10" stroke-linecap="round"/></g><g transform="translate(216,0)"><text x="29" y="19">D</text><path stroke="#597599" stroke-width="12" d="M19 36 V124 M19 115 L7 131 M19 115 L32 131"/><path d="M50 36 V75 M50 110 V159 M50 75 L19 58 M50 110 L19 95" stroke="#b45154" stroke-width="10" stroke-linecap="round"/></g><g transform="translate(288,0)"><text x="29" y="19">E</text><path stroke="#597599" stroke-width="12" d="M19 36 V124 M19 115 L7 131 M19 115 L32 131"/><path d="M50 36 V159 M50 88 L19 78" stroke="#b45154" stroke-width="10" stroke-linecap="round"/></g><path d="M12 187 H33" stroke="#597599" stroke-width="8"/><text x="40" y="192">Trachea</text><path d="M163 187 H184" stroke="#b45154" stroke-width="8"/><text x="192" y="192">Oesophagus</text></svg><figcaption>Gross A–E · A gap represents atresia. A red connection to the airway represents a fistula.</figcaption></figure>
+
 <h3>Recognition</h3>
 <ul>
 <li>Antenatal polyhydramnios may reflect impaired swallowing.</li>
@@ -668,12 +706,11 @@ article small a{display:inline}
 <div class="ask">Write a short note on congenital diaphragmatic hernia.</div>
 <ul>
 <li>A congenital diaphragmatic defect allows abdominal organs to enter the thorax and impair lung development.</li>
-<li>The commonest form is a <mark>posterolateral Bochdalek defect</mark>, usually left-sided.</li>
 </ul>
-<h3>Types and mechanism</h3>
-<ul>
-<li>A Morgagni defect is anterior and parasternal.</li>
-</ul>
+<div class="classification" role="group" aria-label="Congenital diaphragmatic hernia"><span class="root">Congenital diaphragmatic hernia</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Bochdalek · posterolateral, usually left, most common</span></div>
+<div role="listitem" class="branch"><span class="node">Morgagni · anterior, parasternal</span></div>
+</div></div>
+
 <div class="flow"><div>Fetal visceral herniation</div><i>↓</i><div>Pulmonary hypoplasia and abnormal pulmonary vessels</div><i>↓</i><div>Persistent pulmonary hypertension after birth</div><i>↓</i><div>Right-to-left shunting and hypoxaemia</div></div><h3>Clinical features and diagnosis</h3>
 <ul>
 <li>Antenatal ultrasound may show stomach or bowel in the chest.</li>
@@ -770,18 +807,25 @@ article small a{display:inline}
 <li>Major bleeding is recognised by haemodynamic compromise or substantial blood loss rather than an estimated volume alone.</li>
 </ul>
 <h3>Causes by anatomical source</h3>
-<ul>
-<li>Oesophageal or gastric varices may rupture in portal hypertension.</li>
-<li>A Mallory–Weiss mucosal tear usually follows retching.</li>
-<li>Severe oesophagitis or an ulcerating oesophageal cancer can bleed.</li>
-<li>A gastric ulcer may erode a branch of the left gastric artery.</li>
-<li>A <mark>posterior duodenal ulcer</mark> can erode the gastroduodenal artery.</li>
-<li>Erosive gastroduodenitis occurs with NSAIDs, alcohol or critical illness.</li>
-<li>Ulcerated gastric carcinoma and gastrointestinal stromal tumours may bleed.</li>
-<li>A Dieulafoy lesion exposes a disproportionately large submucosal artery through a small mucosal defect.</li>
-<li>Other causes include vascular ectasia, haemobilia and bleeding through the pancreatic duct.</li>
-<li>Consider <mark>aortoenteric fistula</mark> after aortic graft surgery, especially after a herald bleed.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Sources of major haematemesis"><span class="root">Sources of major haematemesis</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Oesophagus and junction</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Oesophageal varices in portal hypertension</span></div>
+<div role="listitem" class="branch"><span class="node">Mallory–Weiss tear after retching</span></div>
+<div role="listitem" class="branch"><span class="node">Severe oesophagitis or ulcerating cancer</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Stomach and duodenum</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Gastric varices</span></div>
+<div role="listitem" class="branch"><span class="node">Gastric ulcer · left gastric branch</span></div>
+<div role="listitem" class="branch"><span class="node">Posterior duodenal ulcer · gastroduodenal artery</span></div>
+<div role="listitem" class="branch"><span class="node">Erosive gastroduodenitis · NSAIDs, alcohol or critical illness</span></div>
+<div role="listitem" class="branch"><span class="node">Ulcerated gastric cancer or GIST</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Other sources</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Dieulafoy lesion · large exposed submucosal artery</span></div>
+<div role="listitem" class="branch"><span class="node">Vascular ectasia</span></div>
+<div role="listitem" class="branch"><span class="node">Haemobilia</span></div>
+<div role="listitem" class="branch"><span class="node">Pancreatic duct bleeding</span></div>
+<div role="listitem" class="branch"><span class="node">Aortoenteric fistula · herald bleed after aortic grafting</span></div>
+</div></div>
+</div></div>
+
 <h3>Immediate priorities</h3>
 <ul>
 <li>Protect the airway where necessary and resuscitate before definitive endoscopy.</li>
@@ -894,10 +938,17 @@ article small a{display:inline}
 <li>Gastric outlet obstruction impairs passage of stomach contents through the distal stomach, pylorus or proximal duodenum.</li>
 </ul>
 <h3>Causes</h3>
-<ul>
-<li>Benign causes include acute ulcer oedema, chronic peptic scarring, corrosive injury and bezoars.</li>
-<li>Malignant causes include distal gastric carcinoma and compression or invasion from pancreatic or duodenal cancer.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Gastric outlet obstruction"><span class="root">Gastric outlet obstruction</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Benign</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Acute ulcer oedema</span></div>
+<div role="listitem" class="branch"><span class="node">Chronic peptic scarring</span></div>
+<div role="listitem" class="branch"><span class="node">Corrosive injury</span></div>
+<div role="listitem" class="branch"><span class="node">Bezoar</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Malignant</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Distal gastric carcinoma</span></div>
+<div role="listitem" class="branch"><span class="node">Invasion or compression from pancreatic or duodenal cancer</span></div>
+</div></div>
+</div></div>
+
 <h3>Clinical features</h3>
 <ul>
 <li>Early satiety and upper abdominal fullness progress to large-volume vomiting of stale food.</li>
@@ -1061,12 +1112,13 @@ article small a{display:inline}
 <li>Metabolic and bariatric surgery treats obesity and associated disease by altering gastric capacity, gut hormone signalling or nutrient absorption.</li>
 </ul>
 <h3>Types</h3>
-<ul>
-<li>Sleeve gastrectomy removes much of the greater curvature and leaves a tubular stomach.</li>
-<li>Adjustable gastric banding is a less frequently used restrictive operation.</li>
-<li>Roux-en-Y gastric bypass combines a small pouch with intestinal diversion.</li>
-<li>Biliopancreatic diversion with duodenal switch has a greater malabsorptive component.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Bariatric operations"><span class="root">Bariatric operations</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Sleeve gastrectomy · greater curvature resection leaves a tubular stomach</span></div>
+<div role="listitem" class="branch"><span class="node">Adjustable gastric band · restrictive, now less common</span></div>
+<div role="listitem" class="branch"><span class="node">Roux-en-Y gastric bypass · small pouch and intestinal diversion</span></div>
+<div role="listitem" class="branch"><span class="node">Biliopancreatic diversion with duodenal switch · greater malabsorptive effect</span></div>
+</div></div>
+
 <h3>Adult indications · ASMBS and IFSO 2022</h3>
 <ul>
 <li>Recommend assessment for surgery at <mark>BMI ≥35 kg/m²</mark> irrespective of comorbidities.</li>
@@ -1093,11 +1145,11 @@ article small a{display:inline}
 <ul>
 <li>Dumping syndrome results from rapid delivery of nutrients to the small intestine after operations that reduce gastric reservoir function or bypass pyloric regulation.</li>
 </ul>
-<h3>Early dumping</h3>
-<ul>
-<li>Symptoms usually occur <mark>within the first hour</mark> after a meal.</li>
-</ul>
-<div class="flow"><div>Rapid entry of hyperosmolar contents</div><i>↓</i><div>Fluid movement into the bowel and gut peptide release</div><i>↓</i><div>Distension and reduced effective circulating volume</div><i>↓</i><div>Cramps, diarrhoea, flushing, palpitations and dizziness</div></div><h3>Late dumping</h3>
+<div class="classification" role="group" aria-label="Dumping syndrome by onset after food"><span class="root">Dumping syndrome by onset after food</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Early · within the first hour</span></div>
+<div role="listitem" class="branch"><span class="node">Late · 1–3 hours</span></div>
+</div></div>
+
+<h4>Early dumping</h4><div class="flow"><div>Rapid entry of hyperosmolar contents</div><i>↓</i><div>Fluid movement into the bowel and gut peptide release</div><i>↓</i><div>Distension and reduced effective circulating volume</div><i>↓</i><div>Cramps, diarrhoea, flushing, palpitations and dizziness</div></div><h3>Late dumping</h3>
 <ul>
 <li>Symptoms usually occur <mark>1–3 hours after food</mark>.</li>
 <li>Rapid glucose absorption provokes exaggerated incretin and insulin release.</li>

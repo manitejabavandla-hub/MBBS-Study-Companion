@@ -51,6 +51,18 @@ article small a{display:inline}
 .flow div:first-child{color:white}
 #finder{margin-bottom:4px}
 @media print{nav,label,#finder,.hint{display:none}details{overflow:visible}li,.flow{break-inside:avoid}}
+.classification{--pen:#345989;--arm:1.05em;line-height:1.27;margin:14px 0 20px;overflow-wrap:anywhere;break-inside:avoid}
+.classification .root,.classification .node{display:inline-block;max-width:100%;border:1.5px solid var(--pen);background:#fffefa;border-radius:6px;padding:.16em .48em;vertical-align:top}
+.classification .root{font-weight:700;color:#982b3a;border-color:#982b3a;background:#fff3bd}
+.classification .children{margin-left:.68em}
+.classification .branch{position:relative;padding:.42em 0 0 var(--arm)}
+.classification .branch:before,.classification .branch:after{content:"";position:absolute;left:0;top:0;border-left:2px solid var(--pen);height:100%;box-sizing:border-box}
+.classification .branch:after{height:1.26em;width:var(--arm);border-bottom:2px solid var(--pen);border-bottom-left-radius:5px}
+.classification .branch:last-child:before{display:none}
+.classification .branch:has(>.children)>.node{color:#922a39;font-weight:700}
+.classification .branch>.children{margin-left:.55em}
+@media(max-width:530px){.classification{--arm:.82em;font-size:.95em}.classification .children{margin-left:.45em}}
+@media print{.classification{break-inside:auto}.classification .node,.classification .root{break-inside:avoid}}
 </style></head><body id="top">
 <input type="checkbox" id="script" checked><label for="script">Handwritten · untick for hybrid</label>
 <nav><a href="https://manitejabavandla-hub.github.io/MBBS-Study-Companion/theory.html">Surgery theory</a><a href="#sources">References</a></nav>
@@ -66,42 +78,49 @@ article small a{display:inline}
 <ul>
 <li>Intestinal obstruction is failure of normal onward transit due to a physical block or impaired propulsion.</li>
 </ul>
-<h4>By mechanism</h4>
-<ul>
-<li><mark>Dynamic</mark> · mechanical block with initial hyperperistalsis.</li>
-<li><mark>Adynamic</mark> · impaired propulsion, as in paralytic ileus.</li>
-</ul>
-<h4>By anatomy and course</h4>
-<ul>
-<li>Site · high or low small bowel, or large bowel.</li>
-<li>Course · acute, chronic, acute on chronic or recurrent.</li>
-<li>Degree · partial (some transit) or complete (no transit).</li>
-</ul>
-<h4>By configuration and vascular status</h4>
-<ul>
-<li>Simple obstruction preserves blood supply initially.</li>
-<li><mark>Closed loop</mark> · two points of obstruction trap a bowel segment.</li>
-<li><mark>Strangulation</mark> · compromised blood supply requiring urgent surgery.</li>
-</ul>
+<div class="classification" role="group" aria-label="Intestinal obstruction"><span class="root">Intestinal obstruction</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Mechanism</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Dynamic · mechanical block, initial hyperperistalsis</span></div>
+<div role="listitem" class="branch"><span class="node">Adynamic · impaired propulsion, e.g. paralytic ileus</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Site</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">High small bowel</span></div>
+<div role="listitem" class="branch"><span class="node">Low small bowel</span></div>
+<div role="listitem" class="branch"><span class="node">Large bowel</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Course</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Acute</span></div>
+<div role="listitem" class="branch"><span class="node">Chronic</span></div>
+<div role="listitem" class="branch"><span class="node">Acute on chronic</span></div>
+<div role="listitem" class="branch"><span class="node">Recurrent</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Degree</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Partial · some transit</span></div>
+<div role="listitem" class="branch"><span class="node">Complete · no transit</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Configuration</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Single point of obstruction</span></div>
+<div role="listitem" class="branch"><span class="node"><mark>Closed loop</mark> · segment trapped between two points</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Blood supply</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Simple · perfusion preserved</span></div>
+<div role="listitem" class="branch"><span class="node"><mark>Strangulated</mark> · ischaemia requiring urgent surgery</span></div>
+</div></div>
+</div></div>
+
 <figure><svg viewBox="0 0 360 232" role="img" aria-labelledby="loop"><title id="loop">Closed loop · One fibrous band traps two limbs. The intervening bowel dilates as gas and liquid accumulate.</title><path d="M30 162 Q63 190 131 105" stroke="#213f71" stroke-width="27" stroke-linecap="round"/><path d="M30 162 Q63 190 131 105" stroke="#f3c7ae" stroke-width="24" stroke-linecap="round"/><path d="M213 105 Q244 152 325 136" stroke="#213f71" stroke-width="15" stroke-linecap="round"/><path d="M213 105 Q244 152 325 136" stroke="#f3c7ae" stroke-width="12" stroke-linecap="round"/><path d="M131 105 C14 -3 330 -3 213 105" stroke="#213f71" stroke-width="41" stroke-linecap="round"/><path d="M131 105 C14 -3 330 -3 213 105" stroke="#f3c7ae" stroke-width="38" stroke-linecap="round"/><path d="M91 96 L243 96 L251 111 L87 111 Z" fill="#b34a55"/><path d="M116 85 L139 117 M139 85 L116 117 M205 85 L226 117 M226 85 L205 117 M78 40 L129 45 M278 79 L239 100 M120 173 L101 144 M258 173 L268 144"/><text x="4" y="22">Distended</text><text x="4" y="39">loop</text><text x="275" y="74">Band</text><text x="8" y="196">Proximal limb</text><text x="221" y="196">Distal limb</text><text x="85" y="222">× = site of obstruction</text></svg><figcaption>Closed loop · One fibrous band traps two limbs. The intervening bowel dilates as gas and liquid accumulate.</figcaption></figure><h3>B · Aetiology</h3>
-<h4>Outside the bowel</h4>
-<ul>
-<li>Adhesions, congenital bands, incarcerated hernias or external tumours.</li>
-</ul>
-<h4>Within the wall</h4>
-<ul>
-<li>Strictures from Crohn disease, tuberculosis or diverticulitis.</li>
-<li>Annular left-sided colon cancer or congenital stenosis.</li>
-</ul>
-<h4>Within the lumen</h4>
-<ul>
-<li>Impacted gallstone, worm bolus, bezoar or faecal impaction.</li>
-</ul>
-<h4>Distortion and functional causes</h4>
-<ul>
-<li>Volvulus twists bowel. Intussusception telescopes one segment into another.</li>
-<li>Functional causes · surgery, peritonitis, opioids and hypokalaemia.</li>
-</ul>
+<div class="classification" role="group" aria-label="Causes by mechanism"><span class="root">Causes by mechanism</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Extraluminal</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Adhesions or congenital bands</span></div>
+<div role="listitem" class="branch"><span class="node">Incarcerated hernia</span></div>
+<div role="listitem" class="branch"><span class="node">External tumour</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Mural</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Strictures · Crohn disease, TB or diverticulitis</span></div>
+<div role="listitem" class="branch"><span class="node">Annular left colon cancer</span></div>
+<div role="listitem" class="branch"><span class="node">Congenital stenosis</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Intraluminal</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Impacted gallstone</span></div>
+<div role="listitem" class="branch"><span class="node">Worm bolus</span></div>
+<div role="listitem" class="branch"><span class="node">Bezoar</span></div>
+<div role="listitem" class="branch"><span class="node">Faecal impaction</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Distortion</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Volvulus · twisting</span></div>
+<div role="listitem" class="branch"><span class="node">Intussusception · telescoping</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Functional · surgery, peritonitis, opioids or hypokalaemia</span></div>
+</div></div>
+
 <h3>Pathophysiology</h3>
 <div class="flow"><div>Block with continued secretion and swallowed air</div><i>↓</i><div>Proximal distension and distal collapse</div><i>↓</i><div>Sequestration into lumen and bowel wall plus vomiting</div><i>↓</i><div>Hypovolaemia, electrolyte loss and acute kidney injury</div></div><ul>
 <li>Prolonged gastric losses → <mark>hypochloraemic, hypokalaemic metabolic alkalosis</mark>.</li>
@@ -225,11 +244,15 @@ article small a{display:inline}
 </ul>
 <aside>The HAQ specifies no site. The general classification is followed by Meckel’s diverticulum because it can cause small bowel obstruction.</aside>
 <h3>Classification</h3>
-<ul>
-<li>A <mark>true diverticulum</mark> contains all layers of the bowel wall.</li>
-<li>A <mark>false diverticulum</mark> contains mucosa and submucosa protruding through a muscular defect, as in most acquired colonic diverticula.</li>
-<li>Pulsion results from raised intraluminal pressure. Traction results from an external fibrous pull.</li>
-</ul>
+
+<div class="classification" role="group" aria-label="Diverticula"><span class="root">Diverticula</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">By wall composition</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">True · all bowel wall layers</span></div>
+<div role="listitem" class="branch"><span class="node">False · mucosa and submucosa herniate through muscle, as in most acquired colonic diverticula</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">By mechanism</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Pulsion · raised pressure within the lumen</span></div>
+<div role="listitem" class="branch"><span class="node">Traction · external fibrous pull</span></div>
+</div></div>
+</div></div>
+
 <h3>Meckel’s diverticulum</h3>
 <ul>
 <li>Persistence of the intestinal end of the vitellointestinal duct forms a congenital true pouch.</li>
@@ -292,10 +315,18 @@ article small a{display:inline}
 <li>Intussusception is telescoping of bowel, the <mark>intussusceptum</mark>, into a receiving segment, the <mark>intussuscipiens</mark>, dragging its mesentery with it.</li>
 </ul>
 <h3>Types and causes</h3>
+
+<div class="classification" role="group" aria-label="Intussusception"><span class="root">Intussusception</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">By segment</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node"><mark>Ileocolic</mark> · commonest in children</span></div>
+<div role="listitem" class="branch"><span class="node">Ileoileal</span></div>
+<div role="listitem" class="branch"><span class="node">Ileoileocolic</span></div>
+<div role="listitem" class="branch"><span class="node">Jejunojejunal</span></div>
+<div role="listitem" class="branch"><span class="node">Colocolic</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">By direction</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Antegrade · along peristalsis, usual</span></div>
+<div role="listitem" class="branch"><span class="node">Retrograde · rare</span></div>
+</div></div>
+</div></div>
 <ul>
-<li><mark>Ileocolic</mark> is the commonest childhood type.</li>
-<li>Other patterns include ileoileal, ileoileocolic, jejunojejunal and colocolic.</li>
-<li>Most travel in the direction of peristalsis. Retrograde forms are rare.</li>
 <li>In infants, enlarged Peyer patches after infection may initiate telescoping.</li>
 <li>Consider a lead point such as Meckel’s diverticulum, a polyp or lymphoma in older children or recurrent episodes.</li>
 <li>Adults often have a structural lesion, including carcinoma in the colon.</li>
@@ -329,8 +360,12 @@ article small a{display:inline}
 <h3>Pathogenesis</h3>
 <ul>
 <li>Failure of enteric neural crest development produces continuous aganglionosis extending proximally from the distal rectum.</li>
-<li>The rectosigmoid is most often involved. Long-segment and total colonic forms occur.</li>
 </ul>
+<div class="classification" role="group" aria-label="Hirschsprung disease by extent"><span class="root">Hirschsprung disease by extent</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Rectosigmoid · most common</span></div>
+<div role="listitem" class="branch"><span class="node">Long segment</span></div>
+<div role="listitem" class="branch"><span class="node">Total colonic</span></div>
+</div></div>
+
 <div class="flow"><div>Distal bowel fails to relax</div><i>↓</i><div>Functional obstruction</div><i>↓</i><div>Proximal ganglionated bowel dilates and hypertrophies</div></div><figure><svg viewBox="0 0 360 232" role="img" aria-labelledby="hd"><title id="hd">Short-segment Hirschsprung disease · The calibre change suggests the transition zone. Biopsy confirms aganglionosis.</title><path d="M26 33 Q210 -4 180 106 Q155 145 155 165 V219 H129 V165 Q129 140 117 118 Q115 104 110 88 Q99 71 26 95Z" fill="#efc19d"/><path d="M129 164 H155 V219 H129Z" fill="#b64155"/><path d="M145 45 H206 M160 137 L209 119 M145 190 H206"/><text x="210" y="38">Dilated proximal</text><text x="210" y="55">colon</text><text x="210" y="113">Transition zone</text><text x="210" y="185">Narrow distal</text><text x="210" y="202">aganglionic bowel</text></svg><figcaption>Short-segment Hirschsprung disease · The calibre change suggests the transition zone. Biopsy confirms aganglionosis.</figcaption></figure><h3>Clinical features</h3>
 <ul>
 <li>A term neonate with delayed meconium beyond <mark>24–48 hours</mark>, distension and bilious vomiting needs assessment.</li>
@@ -429,10 +464,15 @@ article small a{display:inline}
 <li>It is strongly associated with <mark>cystic fibrosis</mark>.</li>
 <li>Defective chloride and fluid transport contributes to dehydrated intestinal contents.</li>
 </ul>
-<div class="flow"><div>Thick meconium plugs distal ileum</div><i>↓</i><div>Proximal small bowel dilates</div><i>↓</i><div>Unused distal colon remains small or microcolon</div></div><ul>
-<li>Simple disease has intact bowel without another surgical complication.</li>
-<li>Complex disease includes atresia, volvulus, perforation or meconium peritonitis.</li>
-</ul>
+<div class="flow"><div>Thick meconium plugs distal ileum</div><i>↓</i><div>Proximal small bowel dilates</div><i>↓</i><div>Unused distal colon remains small or microcolon</div></div>
+<div class="classification" role="group" aria-label="Meconium ileus"><span class="root">Meconium ileus</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Simple · intact bowel without another surgical complication</span></div>
+<div role="listitem" class="branch"><span class="node">Complex · associated complications</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Atresia</span></div>
+<div role="listitem" class="branch"><span class="node">Volvulus</span></div>
+<div role="listitem" class="branch"><span class="node">Perforation</span></div>
+<div role="listitem" class="branch"><span class="node">Meconium peritonitis</span></div>
+</div></div>
+</div></div>
+
 <h3>Features and investigations</h3>
 <ul>
 <li>Failure to pass meconium, progressive distension and bilious vomiting begin soon after birth.</li>
@@ -458,10 +498,18 @@ article small a{display:inline}
 <li>Imperforate anus is an anorectal malformation in which the normal anal opening is absent. The rectum may end blindly or communicate through a fistula.</li>
 </ul>
 <h3>Types</h3>
+
+<div class="classification" role="group" aria-label="Anorectal malformations"><span class="root">Anorectal malformations</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Traditional level relative to pelvic floor</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Low</span></div>
+<div role="listitem" class="branch"><span class="node">Intermediate</span></div>
+<div role="listitem" class="branch"><span class="node">High</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Fistula site, if present · define before surgery</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Perineal</span></div>
+<div role="listitem" class="branch"><span class="node">Rectourethral</span></div>
+<div role="listitem" class="branch"><span class="node">Rectovesical</span></div>
+<div role="listitem" class="branch"><span class="node">Rectovestibular</span></div>
+</div></div>
+</div></div>
 <ul>
-<li>Traditional low, intermediate and high lesions describe the level relative to the pelvic floor.</li>
-<li>Describe the fistula precisely for operative planning.</li>
-<li>Examples include perineal, rectourethral, rectovesical and rectovestibular fistulas.</li>
 <li>A single perineal opening in a girl raises concern for <mark>persistent cloaca</mark>.</li>
 </ul>
 <h3>Recognition at birth</h3>
@@ -528,38 +576,29 @@ article small a{display:inline}
 <ul>
 <li>Intestinal transit fails when a lesion blocks the lumen or when intestinal propulsion fails. Organise mechanical causes by their relation to the bowel wall.</li>
 </ul>
-<h3>Mechanical causes</h3>
-<h4>Extraluminal</h4>
-<ul>
-<li><mark>Postoperative adhesions</mark> and inflammatory bands kink or trap small bowel.</li>
-<li>External hernias include inguinal, femoral and incisional hernias.</li>
-<li>Internal herniation occurs through a mesenteric defect or peritoneal recess.</li>
-<li>Pelvic tumours and abscesses can compress adjacent bowel.</li>
-</ul>
-<h4>Mural</h4>
-<ul>
-<li>Congenital atresia or stenosis causes neonatal obstruction.</li>
-<li>Crohn disease and tuberculosis cause strictures, often in the terminal ileum.</li>
-<li><mark>Colorectal cancer</mark> and diverticular strictures obstruct the colon.</li>
-<li>Ischaemic injury and irradiation may heal with fibrosis.</li>
-</ul>
-<h4>Intraluminal</h4>
-<ul>
-<li>Meconium ileus obstructs the newborn distal ileum.</li>
-<li>Roundworms, bezoars and gallstones obstruct the small bowel.</li>
-<li>Faecal impaction commonly affects the rectum or sigmoid.</li>
-</ul>
-<h4>Altered anatomy</h4>
-<ul>
-<li>Intussusception telescopes bowel, especially in infancy.</li>
-<li><mark>Volvulus</mark> twists the neonatal midgut or an adult sigmoid loop.</li>
-</ul>
-<h3>Functional causes</h3>
-<ul>
-<li>Paralytic ileus follows surgery, peritonitis, hypokalaemia or opioid exposure.</li>
-<li>Hirschsprung disease causes distal functional obstruction through aganglionosis.</li>
-<li>Acute colonic pseudo-obstruction may complicate severe illness or trauma.</li>
-</ul>
+<div class="classification" role="group" aria-label="Causes of intestinal obstruction"><span class="root">Causes of intestinal obstruction</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Mechanical · outside bowel</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Postoperative adhesions or inflammatory bands</span></div>
+<div role="listitem" class="branch"><span class="node">Inguinal, femoral or incisional hernia</span></div>
+<div role="listitem" class="branch"><span class="node">Internal hernia through a mesenteric defect or peritoneal recess</span></div>
+<div role="listitem" class="branch"><span class="node">Pelvic tumour or abscess</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Mechanical · wall</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Congenital atresia or stenosis in neonates</span></div>
+<div role="listitem" class="branch"><span class="node">Ileal stricture from Crohn disease or TB</span></div>
+<div role="listitem" class="branch"><span class="node">Colorectal cancer or diverticular stricture</span></div>
+<div role="listitem" class="branch"><span class="node">Fibrosis after ischaemia or radiation</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Mechanical · lumen</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Meconium ileus in newborns</span></div>
+<div role="listitem" class="branch"><span class="node">Roundworms, bezoars or gallstones in small bowel</span></div>
+<div role="listitem" class="branch"><span class="node">Rectosigmoid faecal impaction</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Mechanical · distorted anatomy</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Intussusception in infancy</span></div>
+<div role="listitem" class="branch"><span class="node">Volvulus of neonatal midgut or adult sigmoid</span></div>
+</div></div>
+<div role="listitem" class="branch"><span class="node">Functional</span><div class="children" role="list"><div role="listitem" class="branch"><span class="node">Paralytic ileus after surgery, peritonitis, hypokalaemia or opioids</span></div>
+<div role="listitem" class="branch"><span class="node">Hirschsprung disease · distal aganglionosis</span></div>
+<div role="listitem" class="branch"><span class="node">Acute colonic pseudo-obstruction after illness or trauma</span></div>
+</div></div>
+</div></div>
+
 <aside>A painful irreducible hernia or a closed loop with threatened perfusion demands urgent surgical assessment regardless of the underlying cause.</aside>
 <small><a href="#S9">Link to SAQ 9</a> · <a href="#obstruction">Questions ↑</a></small></article></details>
 </details></div></details></div></details>
