@@ -52,7 +52,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — check the Chapter 08 deployment of rectum.html and index.html (99 entries) then continue HAQs p. 20, SAQ 2 colostomy (SRB pp. 901–907). Keep the in-progress label until all prompts below are checked. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — continue Chapter 08 at HAQs p. 20, SAQ 2 colostomy (SRB pp. 901–907). Keep the in-progress label until all prompts below are checked. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -200,6 +200,8 @@ The heading combines question types. Question 1 is explicitly labelled 15 marks.
 - [SAQ 4 · Post-appendicectomy faecal fistula](appendix.html#S4) · SRB pp. 935, 937–938, 941
 
 ### Chapter 08 checklist · Rectum and anal canal · HAQs p. 20
+
+[Pages deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50751358687) verified for the first two answers. The index and all eight chapter files matched commit 3a8acc2. Tested all 99 links at 360 and 1280 px in both modes. Chapter remains in progress.
 
 - [x] [LAQ 1A surgical anatomy of rectum](rectum.html#L1) (SRB pp. 942–943, 945–952), 1B rectal carcinoma (pathogenesis, risk factors, types, clinical features, investigations, spread, staging and treatment)
 - [x] [1 colonoscopy](rectum.html#S1) (SRB pp. 945–946) at combined-list depth
