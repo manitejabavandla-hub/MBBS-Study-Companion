@@ -2,6 +2,8 @@
 
 Student revision notes pending faculty review. Based on Surgery HAQs, first edition (2025), printed pp. 14–33. A checked chapter means published and verified. Question checks below mean the draft covers the prompt.
 
+[Search published chapters](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/) · Initial directory deployment pending.
+
 ## Chapter 01 · Thyroid surgery
 
 [Review the chapter](thyroid.html) · Draft checked against page 15. Author approved the chapter format and continuation. Faculty review pending. [Live chapter](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/thyroid.html) verified on 21 December 2026. [Pages deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50705386467) succeeded. Shared navigation still points to the existing placeholder.
@@ -52,6 +54,7 @@ Next step — start Chapter 08, Rectum and anal canal, HAQs p. 20, LAQ 1A surgic
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
 - Write original revision notes, pending faculty review. Introduce each answer briefly. Use one idea per bullet, clinical features, tests with purposes and stepwise management. Highlight scoring terms, diagnostic findings and numerical thresholds. Include flowcharts and original labelled anatomical or operative diagrams, particularly for systemic surgery and orthopaedics.
 - Keep 15-mark LAQs concise and easy to revise. Aim for about 3–4 handwritten pages including diagrams. Use short bullets, group examples and remove repeated explanations. Preserve every subpart, key clinical distinctions, treatment decisions and safety qualifiers. Use 6–7 mark depth for SAQs and combined lists, 3 marks for separate VSAQs.
+- Use the eight revised LAQs as length examples (31% less text overall). Do not repeatedly shorten them. Run `python paper2/build_index.py` after finishing each chapter, commit the regenerated index with the chapter and test all new links on Pages.
 - Record exact remaining work after each batch. Test both modes, mobile and desktop, and compare the public page with the committed file before checking a chapter. Keep faculty review separate.
 
 The eight LAQs in Chapters 01, 03, 04, 06 and 07 were shortened on 21 December 2026. The original HAQ prompts, diagrams, flowcharts and short answers are unchanged. [Deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50746284154) verified on 21 December 2026. All five live pages matched the commit. All eight LAQ links passed in both modes at 360 and 1280 pixels.
