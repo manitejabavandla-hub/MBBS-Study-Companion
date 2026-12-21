@@ -286,7 +286,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 - [x] Gallbladder and pancreas · 22–23 · published, faculty review pending
 - [x] Liver · 23–24 · published, faculty review pending
 - [x] Spleen · 24 · published, faculty review pending
-- [ ] Miscellaneous · 24
+- [x] Miscellaneous · 24 · published, faculty review pending
 - [ ] Operative surgery · 25
 
 ## Part B · 50 marks
@@ -354,7 +354,7 @@ Checked questions 1–5 and the bracketed Kehr’s sign as a separate linked not
 03 Breast L1 verified at 6b709aa. S2 mastitis and breast abscess reviewed, investigations under management, separate drainage. Next review S3 ANDI.
 
 ### Chapter 14 · Miscellaneous · HAQs p. 24
-Nine prompts, stars and order checked. No marks or category specified for this list. SAQ depth is an editorial study target. SRB p. 562 corroborates selected recovery measures only, so the ERAS pathway cites ASCRS/SAGES separately. No shared urology answer duplicated. Local index has 192 question links to 190 distinct answers. Verify public files before checking off the chapter. Next new HAQ is Operative Surgery Q1, p. 25.
+Nine prompts, stars and order checked. No marks or category specified for this list. SAQ depth is an editorial study target. SRB p. 562 corroborates selected recovery measures only, so the ERAS pathway cites ASCRS/SAGES separately. No shared urology answer duplicated. Local index has 192 question links to 190 distinct answers. Pages e2a81cc4 verified on 21 December 2026. All 192 links passed both modes at 360 and 1280 px.
 
 - [x] [S1 Enhanced recovery after surgery (ERAS)](miscellaneous.html#S1) · SRB 562 (selected measures only) · ASCRS/SAGES guidance
 - [x] [S2A Sequential Organ Failure Assessment (SOFA)](miscellaneous.html#S2A) · SRB 43
@@ -365,3 +365,24 @@ Nine prompts, stars and order checked. No marks or category specified for this l
 - [x] [S5 Causes of haematuria](miscellaneous.html#S5) · SRB 993–994
 - [x] [S6 Graft rejection](miscellaneous.html#S6) · SRB 328–329
 - [x] [S7 Immunosuppressive therapy](miscellaneous.html#S7) · SRB 328–329, 1129
+
+### Paper II content extraction
+The chapter filename and fragment remain the canonical link. Each .group contains the questions in HAQ order. Read .entry > summary for the original label, alternative, stars and title, and article for source, prompt (.ask), structured answer, figures and trees. The .ask carries a stable data-question-id, data-category, data-answer-marks and data-haq-label. Answer marks are study depth. Retain differing printed marks in the label. Resolve .reuse against the current chapter and preserve the canonical target. No styles, routes or shared code changed. Chapters open every entry inside the selected group by default. Keep this convention on later additions.
+
+### Chapter 15 · Operative surgery · p. 25 · draft checkpoint
+Q1 Suture materials · combined SAQ depth, no stars. SRB 6e pp. 1153–1154 and [EHS/AHS abdominal wall closure guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC10364727/).
+
+- A suture approximates tissues or ligates a vessel. Match support duration to healing time.
+- Ideal properties include adequate tensile strength, minimal tissue reaction, predictable absorption, easy handling and secure knots.
+- Insert the two classification trees below in the chapter.
+- Monofilaments have low capillarity but may retain memory. Braids handle easily but their interstices can harbour bacteria.
+- Synthetic absorbables such as polyglactin undergo hydrolysis. Catgut undergoes enzymatic degradation. Loss of strength precedes complete absorption.
+- Choose the smallest diameter that provides adequate support. In the zero series, 4-0 is finer than 2-0.
+- Skin may be closed with nylon or a subcuticular absorbable monofilament. Polypropylene suits vascular anastomoses.
+- For elective midline fascial closure, consider a continuous small-bites technique with slowly absorbable monofilament.
+- Excessive tension may cause ischaemia and cut-through. Other problems include infection, stitch sinus and foreign-body granuloma.
+
+<div class="classification"><span class="root">Suture material by persistence and origin</span><div class="children"><div class="branch"><span class="node">Absorbable</span><div class="children"><div class="branch"><span class="node">Natural · plain or chromic catgut</span></div><div class="branch"><span class="node">Synthetic · polyglactin, polydioxanone</span></div></div></div><div class="branch"><span class="node">Non-absorbable</span><div class="children"><div class="branch"><span class="node">Natural · silk</span></div><div class="branch"><span class="node">Synthetic · nylon, polypropylene</span></div><div class="branch"><span class="node">Metallic · stainless steel</span></div></div></div></div></div>
+<div class="classification"><span class="root">Filament structure</span><div class="children"><div class="branch"><span class="node">Monofilament · polypropylene, polydioxanone</span></div><div class="branch"><span class="node">Multifilament · braided silk, polyglactin</span></div></div></div>
+
+Resume with Q2 incision and drainage of abscess (three stars) including breast abscess (two stars). Incorporate Q1 before building the full chapter. Next retrospective review Breast S3.

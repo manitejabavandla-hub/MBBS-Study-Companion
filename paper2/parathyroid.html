@@ -72,7 +72,7 @@ article small a{display:inline}
 <div class="hint" id="count" aria-live="polite">5 combined questions · 6 answers including both parts of Q4.</div>
 <details class="group" open><summary>SAQs &amp; VSAQs · 6–7 marks</summary><p class="hint">The HAQs combine these sections. All answers use SAQ depth.</p>
 <details class="entry" id="S1"><summary><div><span>SAQ 1 · ★★★</span>Hyperparathyroidism</div></summary><article><small>SRB 6th ed. · pp. 489–496</small>
-<div class="ask">Write a short note on hyperparathyroidism.</div>
+<div class="ask" data-question-id="p2-02-S1" data-category="SAQ" data-answer-marks="6–7" data-haq-label="SAQ 1 · ★★★">Write a short note on hyperparathyroidism.</div>
 <ul>
 <li>Hyperparathyroidism is excessive secretion of parathyroid hormone (PTH) relative to the calcium concentration.</li>
 </ul>
@@ -120,7 +120,7 @@ article small a{display:inline}
 </ul><small><a href="#S1">Link to SAQ 1</a> · <a href="#parathyroid">Questions ↑</a></small></article></details>
 
 <details class="entry" id="S2"><summary><div><span>SAQ 2 · MEN syndromes</span>Multiple endocrine neoplasia</div></summary><article><small>SRB 6th ed. · pp. 496–497</small>
-<div class="ask">Describe the multiple endocrine neoplasia syndromes.</div>
+<div class="ask" data-question-id="p2-02-S2" data-category="SAQ" data-answer-marks="6–7" data-haq-label="SAQ 2 · MEN syndromes">Describe the multiple endocrine neoplasia syndromes.</div>
 <ul>
 <li>Multiple endocrine neoplasia (MEN) comprises inherited syndromes that predispose to tumours in more than one endocrine organ.</li>
 <li>The classical syndromes show <mark>autosomal dominant</mark> inheritance.</li>
@@ -147,7 +147,7 @@ article small a{display:inline}
 </ul><small><a href="#S2">Link to SAQ 2</a> · <a href="#parathyroid">Questions ↑</a></small></article></details>
 
 <details class="entry" id="S3"><summary><div><span>SAQ 3 · ★★★★</span>Phaeochromocytoma</div></summary><article><small>SRB 6th ed. · pp. 498–499, 502–503</small>
-<div class="ask">Write a short note on pheochromocytoma and its management.</div>
+<div class="ask" data-question-id="p2-02-S3" data-category="SAQ" data-answer-marks="6–7" data-haq-label="SAQ 3 · ★★★★">Write a short note on pheochromocytoma and its management.</div>
 <ul>
 <li>A phaeochromocytoma is a chromaffin cell tumour of the adrenal medulla, usually secreting catecholamines.</li>
 <li>A related extra-adrenal tumour is called a paraganglioma.</li>
@@ -187,7 +187,7 @@ article small a{display:inline}
 </ul><small><a href="#S3">Link to SAQ 3</a> · <a href="#parathyroid">Questions ↑</a></small></article></details>
 
 <details class="entry" id="S4A"><summary><div><span>SAQ 4A · ★★★</span>Hypocalcaemia and tetany</div></summary><article><small>SRB 6th ed. · pp. 497–498</small>
-<div class="ask">Describe hypocalcaemia and tetany.</div>
+<div class="ask" data-question-id="p2-02-S4A" data-category="SAQ" data-answer-marks="6–7" data-haq-label="SAQ 4A · ★★★">Describe hypocalcaemia and tetany.</div>
 <ul>
 <li>Hypocalcaemia denotes low circulating calcium. A fall in <mark>ionised calcium</mark> increases neuromuscular excitability and may produce tetany.</li>
 </ul>
@@ -220,7 +220,7 @@ article small a{display:inline}
 </ul><small><a href="#S4A">Link to SAQ 4A</a> · <a href="#parathyroid">Questions ↑</a></small></article></details>
 
 <details class="entry" id="S4B"><summary><div><span>SAQ 4B · ★★★</span>Hypercalcaemic crisis</div></summary><article><small>SRB 6th ed. · pp. 490–493</small>
-<div class="ask">Write a short note on hypercalcaemic crisis.</div>
+<div class="ask" data-question-id="p2-02-S4B" data-category="SAQ" data-answer-marks="6–7" data-haq-label="SAQ 4B · ★★★">Write a short note on hypercalcaemic crisis.</div>
 <ul>
 <li>Hypercalcaemic crisis is acute severe hypercalcaemia with organ dysfunction.</li>
 <li>Adjusted calcium above <mark>3.5 mmol/L (about 14 mg/dL)</mark> requires urgent correction. A rapid rise can cause symptoms at lower levels.</li>
@@ -255,7 +255,7 @@ article small a{display:inline}
 </ul><small><a href="#S4B">Link to SAQ 4B</a> · <a href="#parathyroid">Questions ↑</a></small></article></details>
 
 <details class="entry" id="S5"><summary><div><span>SAQ 5 · Clinical features and management</span>Cushing’s syndrome</div></summary><article><small>SRB 6th ed. · pp. 498–500</small>
-<div class="ask">Describe the signs, symptoms and management of Cushing’s syndrome.</div>
+<div class="ask" data-question-id="p2-02-S5" data-category="SAQ" data-answer-marks="6–7" data-haq-label="SAQ 5 · Clinical features and management">Describe the signs, symptoms and management of Cushing’s syndrome.</div>
 <ul>
 <li>Cushing’s syndrome results from prolonged glucocorticoid excess.</li>
 <li><mark>Cushing’s disease</mark> specifically denotes a pituitary ACTH-secreting tumour.</li>
@@ -313,6 +313,8 @@ article small a{display:inline}
 </article></details></section>
 <footer>Student revision notes pending faculty review · <a href="#top">Back to top</a></footer>
 <script>
+// Present every answer in the selected category without separate taps.
+document.querySelectorAll(".group .entry").forEach(answer => { answer.open = true });
 const searchBox=document.querySelector('#finder'), groups=[...document.querySelectorAll('.group')], count=document.querySelector('#count'), initial=count.textContent;
 function filter(){
  const term=searchBox.value.trim().toLowerCase();

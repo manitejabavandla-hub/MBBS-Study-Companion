@@ -73,7 +73,7 @@ article small a{display:inline}
 <div class="hint" id="count" aria-live="polite">1 LAQ with parts A–C · 3 combined short answers.</div>
 <details class="group" open><summary>LAQs · 15 marks</summary>
 <details class="entry" id="L1"><summary><div><span>LAQ 1 · ★★★★ · 15 marks</span>Right iliac fossa mass, surgical anatomy and acute appendicitis</div></summary><article><small>SRB 6th ed. · pp. 928–938, 940–941</small>
-<div class="ask">A. Give the differential diagnosis of a right iliac fossa mass. B. Describe the surgical anatomy of the appendix. C. Discuss the aetiopathogenesis, clinical features, investigations, differential diagnosis, complications and management of acute appendicitis.</div>
+<div class="ask" data-question-id="p2-07-L1" data-category="LAQ" data-answer-marks="15" data-haq-label="LAQ 1 · ★★★★ · 15 marks">A. Give the differential diagnosis of a right iliac fossa mass. B. Describe the surgical anatomy of the appendix. C. Discuss the aetiopathogenesis, clinical features, investigations, differential diagnosis, complications and management of acute appendicitis.</div>
 <ul>
 <li>Acute appendicitis is inflammation of the vermiform appendix. Local containment can produce a right iliac fossa (RIF) mass.</li>
 </ul>
@@ -209,7 +209,7 @@ article small a{display:inline}
 </ul><small><a href="#L1">Link to LAQ 1</a> · <a href="#appendix">Questions ↑</a></small></article></details>
 </details><details class="group"><summary>SAQs &amp; VSAQs · 6–7 marks</summary><p class="hint">The HAQs combine these sections. All answers use SAQ depth.</p>
 <details class="entry" id="S2"><summary><div><span>SAQ 2 · ★★★</span>Appendicular mass or lump</div></summary><article><small>SRB 6th ed. · pp. 937–938</small>
-<div class="ask">Describe the clinical features, investigations and treatment of an appendicular mass.</div>
+<div class="ask" data-question-id="p2-07-S2" data-category="SAQ" data-answer-marks="6–7" data-haq-label="SAQ 2 · ★★★">Describe the clinical features, investigations and treatment of an appendicular mass.</div>
 <ul>
 <li>An appendicular mass or <mark>phlegmon</mark> is a localised inflammatory conglomerate usually forming <mark>3–5 days</mark> after the onset of acute appendicitis.</li>
 </ul>
@@ -247,7 +247,7 @@ article small a{display:inline}
 <small><a href="#S2">Link to SAQ 2</a> · <a href="#appendix">Questions ↑</a></small></article></details>
 
 <details class="entry" id="S3"><summary><div><span>SAQ 3 · 3m in HAQs · SAQ depth</span>Ochsner–Sherren regimen</div></summary><article><small>SRB 6th ed. · pp. 937–938</small>
-<div class="ask">Write a short note on the Ochsner–Sherren regimen.</div>
+<div class="ask" data-question-id="p2-07-S3" data-category="SAQ" data-answer-marks="6–7" data-haq-label="SAQ 3 · 3m in HAQs · SAQ depth">Write a short note on the Ochsner–Sherren regimen.</div>
 <ul>
 <li>The Ochsner–Sherren regimen is supervised conservative treatment of a <mark>well-localised appendicular mass</mark> in a stable patient.</li>
 </ul>
@@ -279,7 +279,7 @@ article small a{display:inline}
 <small><a href="#S3">Link to SAQ 3</a> · <a href="#appendix">Questions ↑</a></small></article></details>
 
 <details class="entry" id="S4"><summary><div><span>SAQ 4 · 3m in HAQs · SAQ depth</span>Post-appendicectomy faecal fistula</div></summary><article><small>SRB 6th ed. · pp. 935, 937–938, 941</small>
-<div class="ask">Write a short note on faecal fistula after appendicectomy.</div>
+<div class="ask" data-question-id="p2-07-S4" data-category="SAQ" data-answer-marks="6–7" data-haq-label="SAQ 4 · 3m in HAQs · SAQ depth">Write a short note on faecal fistula after appendicectomy.</div>
 <ul>
 <li>A postoperative faecal fistula is an abnormal communication from bowel to skin through the incision or drain track after appendicectomy.</li>
 </ul>
@@ -325,6 +325,8 @@ article small a{display:inline}
 </article></details></section>
 <footer>Student revision notes pending faculty review · <a href="#top">Back to top</a></footer>
 <script>
+// Present every answer in the selected category without separate taps.
+document.querySelectorAll(".group .entry").forEach(answer => { answer.open = true });
 const searchBox=document.querySelector('#finder'), groups=[...document.querySelectorAll('.group')], count=document.querySelector('#count'), initial=count.textContent;
 function filter(){
  const term=searchBox.value.trim().toLowerCase();
