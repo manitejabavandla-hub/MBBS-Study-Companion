@@ -52,7 +52,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — check publication of Chapter 09 (135 question links, 133 unique answers), then begin Chapter 10 abdominal wall, peritoneum and mesentery at HAQs p. 22. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — verify the Chapter 10 deployment (144 links, 142 unique answers), then begin Chapter 11 Gallbladder and pancreas p. 22 LAQ 1A classify gallstones. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -235,6 +235,27 @@ The heading combines question types. Question 1 is explicitly labelled 15 marks.
 
 [Initial deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50766717249) verified through SAQ 3, 118 links across both modes and widths.
 
+[Final Chapter 09 deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50767674818) verified on 21 December 2026. Public files matched 6f26856, all 135 links and both modes passed at 360 and 1280 pixels.
+
+### Chapter 10 · Abdominal wall, peritoneum and mesentery · HAQs p. 22
+
+No question category is printed for this section. Unlabelled prompts use SAQ depth. The two explicit 3-mark prompts have their own VSAQ entries.
+
+- [x] [1 Acute peritonitis](peritoneum.html#S1) causes, pathogenesis, clinical features, management and complications · SRB pp. 557–564. [Hippocratic facies](peritoneum.html#V1) · pp. 563–564
+- [x] [2 Subphrenic abscess](peritoneum.html#S2) · pp. 567–569
+- [x] [3A SBP](peritoneum.html#S3A) · pp. 558, 564, 617–618 and [3B pseudomyxoma peritonei](peritoneum.html#S3B) · pp. 572, 939
+- [x] [4 Mesenteric cyst](peritoneum.html#S4) · pp. 569–570
+- [x] [5 Burst abdomen](peritoneum.html#V5) · pp. 732–733
+- [x] [6A Desmoid tumour](peritoneum.html#S6A) · pp. 570, 734 and [6B umbilical adenoma](peritoneum.html#S6B) · pp. 730–732
+
+### Chapter 11 · Gallbladder and pancreas · HAQs pp. 22–23
+
+- [ ] LAQ 1A gallstone classification, B aetiopathogenesis, clinical features, investigations, complications and management plus Saint’s triad (3 marks), C acute calculous cholecystitis management
+- [ ] LAQ 2 acute pancreatitis definition, classification, aetiopathogenesis, clinical features, investigations, treatment and complications
+- [ ] 3 Calot’s triangle, 4A obstructive jaundice, 4B Courvoisier’s law and exceptions, 4C Charcot’s triad and significance, 5 Murphy’s sign, 6 gallbladder empyema
+- [ ] 7A ERCP, 7B PTC, 7C HIDA scan, 8A laparoscopic cholecystectomy, 8B CBD exploration indications, 9 choledochal cyst
+- [ ] 10 pancreatic carcinoma including differential, 11A insulinoma triad, 11B gastrinoma, 12 Ranson score and significance, 13 pancreatic pseudocyst (15/6 annotation within combined list), 14 annular pancreas, 15 Caroli’s disease
+
 ## Part A · Systemic surgery · 50 marks
 
 The gastrointestinal tract heading begins on p. 17. Chapter order follows the question pages.
@@ -247,7 +268,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 - [x] Intestinal obstruction · 19 · published, faculty review pending
 - [x] Appendix · 19 · published, faculty review pending
 - [x] Rectum and anal canal · 20 · published, faculty review pending
-- [ ] Hernia · 21
+- [x] Hernia · 21 · published, faculty review pending
 - [ ] Abdominal wall, peritoneum and mesentery · 22
 - [ ] Gallbladder and pancreas · 22–23
 - [ ] Liver · 23–24
