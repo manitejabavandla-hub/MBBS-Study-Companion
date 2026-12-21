@@ -1,0 +1,73 @@
+# Surgery Paper II · Progress tracker
+
+Student revision notes pending faculty review. Based on Surgery HAQs, first edition (2025), printed pp. 14–33. A checked chapter means published and verified. Question checks below mean the draft covers the prompt.
+
+## Chapter 01 · Thyroid surgery
+
+[Review the chapter](thyroid.html) · Draft checked against page 15. Awaiting author approval and faculty review. GitHub upload and publication pending. Shared navigation still points to the existing placeholder.
+
+| HAQ | Checked content | SRB sixth edition, chapter 6 |
+| --- | --- | --- |
+| [LAQ 1](thyroid.html#L1) | A surgical anatomy, B definition and classification of goitre, C causes, features, tests and management of both thyrotoxicosis and Graves’ disease | 443–445, 450, 458–467, 479–486 |
+| [LAQ 2](thyroid.html#L2) | Multinodular goitre, aetiology, clinical features and management including investigation-based decisions | 450–458, 464–466, 479–486 |
+| SAQ 1 | [A ectopic thyroid](thyroid.html#S1A), [B thyroglossal cyst](thyroid.html#S1B), [C thyroglossal fistula](thyroid.html#S1C) | 443, 445–448 |
+| SAQ 2 | [A thyroid function tests](thyroid.html#S2A), [B thyroid scan](thyroid.html#S2B) | 445–449, 453–463, 466, 485 |
+| [SAQ 3](thyroid.html#S3) | Solitary nodular goitre, causes, clinical features, diagnosis and management | 453–457 |
+| [SAQ 4](thyroid.html#S4) | Papillary thyroid carcinoma | 467–470, 472–474 |
+| [SAQ 5](thyroid.html#S5) | Hashimoto’s autoimmune thyroiditis | 478, 485 |
+| SAQ 6 | [A thyroidectomy complications](thyroid.html#S6A), [B hemithyroidectomy](thyroid.html#S6B) | 479–488 |
+| [SAQ 7](thyroid.html#S7) | Thyroid storm | 464–466, 483–485 |
+
+- [x] Two LAQs and seven combined entries, with 11 separately accessible short answers. The scan and storm retain their 3m labels at SAQ depth. No standalone VSAQ section appears on page 15.
+- [x] Three original diagrams and linked clinical updates. Orthopaedic reference reserved for the orthopaedic section.
+- [x] Local Chromium checks of all 13 anchors in both modes at 360 and 1280 pixels. Search checked with “storm”.
+- [ ] Author approval before starting the next chapter
+- [ ] Faculty review
+- [ ] Publish and check live access
+- [ ] Coordinate shared navigation with the owner
+
+## Part A · Systemic surgery · 50 marks
+
+The gastrointestinal tract heading begins on p. 17. Chapter order follows the question pages.
+
+- [ ] Thyroid surgery · 15 · draft ready
+- [ ] Parathyroid and adrenals · 15
+- [ ] Breast · 16
+- [ ] Oesophagus and stomach · 17–18
+- [ ] Small intestine and large intestine · 18
+- [ ] Intestinal obstruction · 19
+- [ ] Appendix · 19
+- [ ] Rectum and anal canal · 20
+- [ ] Hernia · 21
+- [ ] Abdominal wall, peritoneum and mesentery · 22
+- [ ] Gallbladder and pancreas · 22–23
+- [ ] Liver · 23–24
+- [ ] Spleen · 24
+- [ ] Miscellaneous · 24
+- [ ] Operative surgery · 25
+
+## Part B · 50 marks
+
+The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, and AETCOM. On p. 33 the oncology questions precede radiology. The list follows the actual question order.
+
+- [ ] Fracture, including complications · 26
+- [ ] Peripheral nerve injuries · 27
+- [ ] Upper limb injuries · 27–28
+- [ ] Lower limb injuries · 28
+- [ ] Congenital malformations · 29
+- [ ] Orthopaedic infections · 29
+- [ ] Bone tumours · 30
+- [ ] Arthritis and other degenerative disorders · 30
+- [ ] Affections of the soft tissue · 31
+- [ ] Metabolic bone disease · 31
+- [ ] Amputations and prosthesis · 31
+- [ ] Miscellaneous affections and regional diseases · 32
+- [ ] Miscellaneous · 32
+- [ ] Anaesthesia · 33
+- [ ] Radiation oncology and chemotherapy · 33
+- [ ] Radiology and imageology · 33
+
+## Scope to reconcile
+
+- AETCOM appears in the outline but has no separate question section before the PDF ends on p. 33.
+- Urology on pp. 11–12 explicitly applies to both papers. The Paper I tracker already lists kidneys and ureter, bladder and urethra, prostate and seminal vesicle, and penis, testis and scrotum. Coordinate reuse before linking or duplicating these sections.
