@@ -51,8 +51,10 @@ Next step — start Chapter 08, Rectum and anal canal, HAQs p. 20, LAQ 1A surgic
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
 - Write original revision notes, pending faculty review. Introduce each answer briefly. Use one idea per bullet, clinical features, tests with purposes and stepwise management. Highlight scoring terms, diagnostic findings and numerical thresholds. Include flowcharts and original labelled anatomical or operative diagrams, particularly for systemic surgery and orthopaedics.
-- LAQs carry 15 marks and should fill 3–4 handwritten pages. Use 6–7 mark depth for SAQs and combined lists, 3 marks for separate VSAQs.
+- Keep 15-mark LAQs concise and easy to revise. Aim for about 3–4 handwritten pages including diagrams. Use short bullets, group examples and remove repeated explanations. Preserve every subpart, key clinical distinctions, treatment decisions and safety qualifiers. Use 6–7 mark depth for SAQs and combined lists, 3 marks for separate VSAQs.
 - Record exact remaining work after each batch. Test both modes, mobile and desktop, and compare the public page with the committed file before checking a chapter. Keep faculty review separate.
+
+The eight LAQs in Chapters 01, 03, 04, 06 and 07 were shortened on 21 December 2026. The original HAQ prompts, diagrams, flowcharts and short answers are unchanged. Recheck publication of these revisions.
 
 ### Chapter 03 checklist · Breast · HAQs p. 16 · SRB chapter 8, pp. 504–556
 
