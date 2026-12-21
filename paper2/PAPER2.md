@@ -41,12 +41,12 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 - [x] Checked against all five HAQs, including 4A and 4B. Two original diagrams show posterior gland positions and an adrenal medullary tumour.
 - [x] Tested all six answer links, search and both reading modes at 360 and 1280 pixels.
-- [ ] Verify Chapter 02 deployment
+- [x] [Live Chapter 02](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/parathyroid.html) verified on 21 December 2026 · HTTP 200, exact file match, all six answers tested again in both modes
 - [ ] Faculty review
 
 ## Resume point and production rules
 
-Next step — verify Chapter 02 deployment, then start Breast, HAQs p. 16, LAQ 1A. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — start Breast, HAQs p. 16, LAQ 1A. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -54,12 +54,26 @@ Next step — verify Chapter 02 deployment, then start Breast, HAQs p. 16, LAQ 1
 - LAQs carry 15 marks and should fill 3–4 handwritten pages. Use 6–7 mark depth for SAQs and combined lists, 3 marks for separate VSAQs.
 - Record exact remaining work after each batch. Test both modes, mobile and desktop, and compare the public page with the committed file before checking a chapter. Keep faculty review separate.
 
+### Chapter 03 checklist · Breast · HAQs p. 16 · SRB chapter 8, pp. 504–556
+
+The source repeats 9 and 10 and skips 11. Preserve each occurrence with a distinct link. All short questions belong to the combined list, including those marked 3M.
+
+- [ ] LAQ 1A surgical anatomy, 1B tumour classification, 1C carcinoma (risk factors, aetiopathology, clinical features, TNM, management and prognosis)
+- [ ] 2 acute bacterial mastitis and breast abscess (pathogenesis, presentation, treatment and complications)
+- [ ] 3 ANDI, 4 fibroadenoma, 5A galactocele, 5B abnormal nipple discharge
+- [ ] 6 gynaecomastia (causes, clinical features and treatment), 7 phyllodes tumour (types, clinical features, diagnosis and treatment), 8 Paget disease
+- [ ] First 9A triple assessment and 9B mammography
+- [ ] First 10A modified radical mastectomy, 10B breast conservation and 10C TRAM reconstruction
+- [ ] Second 9A sentinel lymph node biopsy and 9B peau d’orange
+- [ ] Second 10A male breast carcinoma and 10B Mondor disease
+- [ ] 12 antibioma, 13 duct ectasia, 14 benign breast diseases
+
 ## Part A · Systemic surgery · 50 marks
 
 The gastrointestinal tract heading begins on p. 17. Chapter order follows the question pages.
 
 - [x] Thyroid surgery · 15 · approved format, faculty review pending
-- [ ] Parathyroid and adrenals · 15
+- [x] Parathyroid and adrenals · 15 · published, faculty review pending
 - [ ] Breast · 16
 - [ ] Oesophagus and stomach · 17–18
 - [ ] Small intestine and large intestine · 18
