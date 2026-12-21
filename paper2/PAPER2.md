@@ -584,10 +584,29 @@ Eleven entries checked including Q9A (full clinical topic versus causes alone in
 - [x] [S9B Genu varum](regional.html#S9B) · Maheshwari 324–325
 - [x] [S10 Avascular necrosis of bone](regional.html#S10) · Maheshwari 318–319
 
-Next · Orthopaedics miscellaneous p. 32 S1 autonomous bladder. Review overlapping questions before generating e.g. 12 bursa versus soft tissue S6 bursitis. Audit uppergi.html#L3 including Sister Joseph nodule.
+04 Upper GI · L3 gastric carcinoma reviewed against p. 17 including Sister Mary Joseph nodule. Condensed clinical features, retained both staging trees and separated E investigations from the management cross-reference. Next S4 GERD.
 
-### Chapter 28 · source check in progress, no answers published
+### Chapter 28 · Miscellaneous orthopaedics · HAQs p. 32
 
-- HAQ p. 32, second section · 18 combined short prompts. Preserve S2A–D, S3A–B and S5A–B.
-- Resume S1 autonomous bladder (Maheshwari p. 279). Distinguish sacral/root injury from automatic bladder. Review [EAU Neuro-urology §3.4.2](https://uroweb.org/guidelines/neuro-urology/chapter/the-guideline) for safety before describing assisted emptying. Do not routinely recommend abdominal straining or suprapubic compression.
-- Source leads · S2 pp. 280–285 and 297–299, S3 pp. 230–232, S4 pp. 226–229, S5 pp. 334–341. Check exact sections when drafting. S6 bone scan p. 7. Appendix offset changes after joint replacement. Confirm printed page labels, especially Trendelenburg pp. 347–348, 353 and McMurray p. 356. S9–11 pp. 80–81. S12 bursa p. 301 complements bursitis. S13 triple deformity pp. 200–201 complements TB knee.
+18 combined entries checked, including S2A–D, S3A–B and S5A–B. S1 follows EAU safety advice on assisted bladder emptying. S12 deals with bursal anatomy rather than duplicating bursitis. S13 focuses on the three components of deformity. Three original diagrams. Verify Pages, Upper GI L3 and 341 links to 337 answers.
+
+- [x] [S1 Autonomous bladder](orthomisc.html#S1) · Maheshwari 279
+- [x] [S2A Spondylosis](orthomisc.html#S2A) · Maheshwari 297–299
+- [x] [S2B Spondylolysis](orthomisc.html#S2B) · Maheshwari 262, 283–285
+- [x] [S2C Spondylolisthesis](orthomisc.html#S2C) · Maheshwari 283–285
+- [x] [S2D Scoliosis](orthomisc.html#S2D) · Maheshwari 280–283
+- [x] [S3A Spina bifida aperta](orthomisc.html#S3A) · Maheshwari 230–232
+- [x] [S3B Meningomyelocele](orthomisc.html#S3B) · Maheshwari 230–232
+- [x] [S4 Post-polio residual paralysis in a 12-year-old](orthomisc.html#S4) · Maheshwari 226–229, 332–333
+- [x] [S5A Arthroscopy](orthomisc.html#S5A) · Maheshwari 334–337
+- [x] [S5B Arthroplasty](orthomisc.html#S5B) · Maheshwari 78, 338–341
+- [x] [S6 Bone scan](orthomisc.html#S6) · Maheshwari 7, 170, 241, 247
+- [x] [S7 Trendelenburg’s test](orthomisc.html#S7) · Maheshwari 348, 353–354
+- [x] [S8 McMurray’s test](orthomisc.html#S8) · Maheshwari 151–152, 356
+- [x] [S9 Role of physiotherapy in orthopaedics](orthomisc.html#S9) · Maheshwari 80–82, 228–229, 331
+- [x] [S10 Therapeutic ultrasound](orthomisc.html#S10) · Maheshwari 81, 301, 303–306
+- [x] [S11 Shortwave diathermy](orthomisc.html#S11) · Maheshwari 81, 261, 306
+- [x] [S12 Bursa](orthomisc.html#S12) · Maheshwari 301, 326
+- [x] [S13 Triple deformity of the knee](orthomisc.html#S13) · Maheshwari 199–201
+
+Next · Anaesthesia p. 33 S1 common drugs used in general anaesthesia. Audit uppergi.html#S4.
