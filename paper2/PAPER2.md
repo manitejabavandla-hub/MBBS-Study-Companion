@@ -52,7 +52,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — verify the first four Chapter 09 entries on Pages (118 links, 116 distinct answers) then continue p. 21 SAQ 4A hernioplasty and 4B complications of hernia surgery. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — check publication of Chapter 09 (135 question links, 133 unique answers), then begin Chapter 10 abdominal wall, peritoneum and mesentery at HAQs p. 22. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -225,13 +225,15 @@ The heading combines question types. Question 1 is explicitly labelled 15 marks.
 - [x] [LAQ 1A and B](hernia.html#L1) inguinal canal anatomy, causes, clinical features, complications and management · SRB 739–752, 757–762
 - [x] [2A Classification](hernia.html#S2A) and [2B Indirect versus direct](hernia.html#S2B) · 739–749, 755–756
 - [x] [3 Groin swelling differential](hernia.html#S3) · 747–749, 763–764
-- [ ] 4A hernioplasty, 4B complications of surgery
-- [ ] 5 complications including A obstructed and B strangulated hernia. There is no number 6 in the HAQs.
-- [ ] 7 recurrence causes
-- [ ] 8 A pantaloon, B Littre, C Maydl, D Richter, E sliding and the unlettered Spigelian hernia
-- [ ] 9A anatomy of femoral canal, 9B femoral hernia causes, features, differential, treatment and complications
-- [ ] 10A infant umbilical hernia, 10B adult paraumbilical hernia, 10C Mayo’s operation
-- [ ] 11 incisional hernia
+- [x] [4A Hernioplasty](hernia.html#S4A) and [4B complications](hernia.html#S4B) · 749–753, 755–760, 774–775
+- [x] 5 [A Obstructed](hernia.html#S5A) and [B strangulated](hernia.html#S5B) · 742–743, 749, 760–762. The HAQs skip 6.
+- [x] [7 Recurrence](hernia.html#S7) · 755–757, 768–769, 774–775
+- [x] 8 [A Pantaloon](hernia.html#S8A), [B Littre](hernia.html#S8B), [C Maydl](hernia.html#S8C), [D Richter](hernia.html#S8D), [E sliding](hernia.html#S8E) and [Rare Spigelian](hernia.html#S8F) · individual SRB pages in entries. S8F is an internal anchor only.
+- [x] [9A Femoral canal](hernia.html#S9A), [9B femoral hernia](hernia.html#S9B) causes, features, differential, treatment and complications · 763–765
+- [x] [10A Infant umbilical](hernia.html#S10A), [10B adult paraumbilical](hernia.html#S10B), [10C Mayo’s operation](hernia.html#S10C) · 769–771
+- [x] [11 Incisional hernia](hernia.html#S11) · 766–769
+
+[Initial deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50766717249) verified through SAQ 3, 118 links across both modes and widths.
 
 ## Part A · Systemic surgery · 50 marks
 
