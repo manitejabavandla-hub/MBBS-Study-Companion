@@ -4,6 +4,12 @@
 
 Work only on web-app under app/. Main belongs to the two notes authors. Read it without committing to it. Do not rewrite answers, change the sandbox or import the other branch into web-app. No charges, payments, credentials or accounts. The published 0.6 rollback point is d42d98cd. Earlier dashboard documentation and source remain in that commit. Never clear student storage on upgrade.
 
+## 22 December 2026 · Completed Paper I integration
+
+- Medical source: main 75741630c633a08d94b1cc590f6bcfb7c1e4c105, theory.html blob a9f3c8f2f4bb46e04a79f1c13e99185af91d53b6. 23 chapters, 176 entries (15 LAQ, 115 SAQ, 46 VSAQ), 54 native category pages, 38 SVG diagrams, 95 flowcharts and 177 classification trees. Every original answer HTML fragment, permanent source anchor, star run and reference section matched the importer output. The authors' files are unchanged.
+- Twelve answers that previously lacked IDs (chapters 12–13) now have permanent source anchors. Keep the previous storage UIDs and recognize their previous hashed anchors and dashboard links. Parkland formula and Oncogenes moved from SAQ to VSAQ; Resume resolves by UID across categories. All 98 entries in the former published snapshot 8ca2c124 retain their storage UID, old direct/legacy links and relative resume offset in the tested catalog. No storage migration or deletion. Passage anchoring still requires an unchanged/unambiguous quotation; altered text may remain in My notes.
+- Connector-runtime checks executed the actual parser/compiler with a JavaScript SHA-256 adapter (standard known vectors verified), and the actual routing/resume functions for every prior Paper I entry. All 27 Paper II chapter files at the same main revision separately passed the unchanged markup parser; no Paper II sources changed. The local environment cannot resolve GitHub or obtain a full checkout. New Node regressions are included but full Node/browser suite and actual iPad reading have not run here. The existing Cloudflare build remains the deployment verification; check the actual result. No auth, security or deployment infrastructure change.
+
 ### Reader update after 97069c4d
 
 - 1351b187 supports the local SVG mesh pattern in Operative Surgery. Keep pattern fills restricted to local fragment IDs. The latest 18 source HTML files matched GitHub main 8ca2c124 byte for byte. The build imported 29 chapters, 326 questions, 55 category pages and 108 diagrams. It found no HTML tables in the published answers.

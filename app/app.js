@@ -109,13 +109,22 @@ function resolveKey(path){
   const paper=Number(p);
   const c=catalog.chapters.find(ch=>ch.paper===paper&&ch.id===id);
   if(!c)return {paper,key:'surgery/'+paper};
+  // A published question can move to another category without losing old links.
+  if(anchor){
+    for(const group of c.groups){
+      let i=group.anchors.indexOf(anchor);
+      if(i<0)i=group.previousAnchors?.indexOf(anchor)??-1;
+      if(i>=0)return {paper,c,group,key:readingKey(c,group),anchor:group.anchors[i]};
+    }
+  }
   const group=c.groups.find(g=>g.type===type);
   if(!group)return {paper,c,key:chapterKey(c)};
-  return {paper,c,group,key:readingKey(c,group),anchor:group.anchors.includes(anchor)?anchor:undefined};
+  return {paper,c,group,key:readingKey(c,group)};
 }
 function legacy(id){
   for(const c of catalog.chapters)for(const group of c.groups){
-    const index=group.legacy.indexOf(id);
+    let index=group.legacy.indexOf(id);
+    if(index<0)index=group.previousLegacy?.indexOf(id)??-1;
     if(index>=0)return {key:readingKey(c,group),paper:c.paper,c,group,anchor:group.anchors[index]};
   }
   return {key:'subjects'};
@@ -124,9 +133,18 @@ function lastReading(){
   try{
     const prev=JSON.parse(read('reading'));
     const r=resolveKey(prev.key);
-    const index=r.group?.ids.indexOf(prev.uid);
-    const id=index>=0?r.group.anchors[index]:prev.id;
-    if(r.group?.anchors.includes(id))return {...r,id,offset:prev.offset,ratio:prev.ratio,height:prev.height};
+    if(r.c){
+      // Resolve by stable storage UID across categories before falling back to
+      // the previous anchor. Never reset or copy the student's stored ink.
+      for(const group of r.c.groups){
+        const index=group.ids.indexOf(prev.uid);
+        if(index>=0)return {...r,group,key:readingKey(r.c,group),id:group.anchors[index],offset:prev.offset,ratio:prev.ratio,height:prev.height};
+      }
+      if(typeof prev.id==='string'&&prev.id){
+        const found=resolveKey(chapterKey(r.c)+'/'+(r.group?.type||'LAQ')+'/'+prev.id);
+        if(found.anchor)return {...found,id:found.anchor,offset:prev.offset,ratio:prev.ratio,height:prev.height};
+      }
+    }
   }catch{}
   const old=legacy(read('recentQuestion'));
   if(old.group)return {...old,id:old.anchor,offset:0};

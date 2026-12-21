@@ -68,6 +68,71 @@ function validate(html){
 }
 const types=['LAQ','SAQ','VSAQ'];
 const marks={LAQ:'15',SAQ:'6–7',VSAQ:'3'};
+// The published Paper I anchors below replaced title-derived IDs after the
+// 8ca2c124 release. Keep the original storage UID and old link aliases.
+// These are identifier mappings only, not copied medical content.
+const paper1Aliases=Object.freeze({
+  "p1-12-laq1": {
+    "chapter": "ch12",
+    "anchor": "q-74a50875b67c70c4",
+    "legacy": "b0260ba88adbc1be"
+  },
+  "p1-12-vsaq2": {
+    "chapter": "ch12",
+    "anchor": "q-2080983582c8f9bd",
+    "legacy": "7af6fb6dd3900825"
+  },
+  "p1-12-saq3": {
+    "chapter": "ch12",
+    "anchor": "q-3f05160cf8fe5663",
+    "legacy": "847ab120b4c06279"
+  },
+  "p1-12-saq4": {
+    "chapter": "ch12",
+    "anchor": "q-3a83c0529a6b001f",
+    "legacy": "5dee7fc4aa974d93"
+  },
+  "p1-12-saq5": {
+    "chapter": "ch12",
+    "anchor": "q-9043d6b918df3af5",
+    "legacy": "74f4cbf8e90b840a"
+  },
+  "p1-12-saq6": {
+    "chapter": "ch12",
+    "anchor": "q-06cc9f8be00f2d84",
+    "legacy": "f1162c57c86ca65c"
+  },
+  "p1-12-saq7": {
+    "chapter": "ch12",
+    "anchor": "q-64b308fbb43cfbeb",
+    "legacy": "352cb9980765214d"
+  },
+  "p1-13-saq1": {
+    "chapter": "ch13",
+    "anchor": "q-98a26e3b33d78ae0",
+    "legacy": "93d3a0bfdc90382c"
+  },
+  "p1-13-saq2": {
+    "chapter": "ch13",
+    "anchor": "q-28e3bc0b5997a808",
+    "legacy": "4bf879b14f9366db"
+  },
+  "p1-13-saq3": {
+    "chapter": "ch13",
+    "anchor": "q-2dd2034559f565e4",
+    "legacy": "c307644080f5cc18"
+  },
+  "p1-13-saq4": {
+    "chapter": "ch13",
+    "anchor": "q-d75767edffcec4ea",
+    "legacy": "e1dc85fd8e21ebd7"
+  },
+  "p1-13-vsaq5": {
+    "chapter": "ch13",
+    "anchor": "q-42452a0762a7458b",
+    "legacy": "88f3bfb81b7c5d04"
+  }
+});
 function parsePage({file,paper,html}){
   const chapters=[];
   const starts=html.split(/<details class="chapter" id="([\w-]+)"[^>]*>/);
@@ -92,9 +157,11 @@ function parsePage({file,paper,html}){
       const explicit=label.match(/\b(15\s*\/\s*6|6\s*\/\s*3|6–7|15|3)\s*m(?:arks)?\b/i)?.[1];
       const points=answer.match(/ data-answer-marks="([^"]+)"/)?.[1]||explicit||group.match(/· (15 \/ 6|15|6–7|3) marks/)?.[1]||marks[type];
       const stars=[...label.matchAll(/★+/g)].map(x=>x[0].length);
-      const uid=answer.match(/ data-question-id="([\w-]+)"/)?.[1]||'p'+paper+'-'+id+'-'+anchor;
+      const prior=paper===1&&Object.hasOwn(paper1Aliases,anchor)?paper1Aliases[anchor]:null;
+      if(prior)check(prior.chapter===id,'Historical question moved to another chapter '+anchor);
+      const uid=prior?'p1-'+id+'-'+prior.anchor:answer.match(/ data-question-id="([\w-]+)"/)?.[1]||'p'+paper+'-'+id+'-'+anchor;
       chapter.questions.push({id:anchor,uid,order:chapter.questions.length+1,label,title,type,marks:points,stars,answer,
-        legacy:digest([file,chapter.title,type,title].join('|'))});
+        legacy:digest([file,chapter.title,type,title].join('|')),...(prior?{previousAnchor:prior.anchor,previousLegacy:prior.legacy}:{})});
       articles+=(answer.match(/<article>/g)||[]).length;
       total++;
     }
@@ -130,6 +197,10 @@ function compile({pages,ref}){
       if(weights.includes('6–7')&&weights.includes('6'))weights.splice(weights.indexOf('6'),1);
       weights.sort((a,b)=>parseInt(a)-parseInt(b));
       groups.push({type,asset,count:rows.length,marks:weights.join(' or '),anchors:rows.map(q=>q.id),ids:rows.map(q=>q.uid),legacy:rows.map(q=>q.legacy)});
+      if(rows.some(q=>q.previousAnchor)){
+        groups.at(-1).previousAnchors=rows.map(q=>q.previousAnchor||null);
+        groups.at(-1).previousLegacy=rows.map(q=>q.previousLegacy||null);
+      }
       assets.set(asset,data);
     }
     catalog.chapters.push({...meta,groups});

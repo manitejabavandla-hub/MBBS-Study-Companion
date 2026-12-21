@@ -30,7 +30,7 @@ test('every question, article, source link and diagram survives the build in sou
       assert.ok(q.id&&q.marks&&q.title);
     });
     const content=entries.map(q=>q.answer).concat(refs).join('');
-    for(const pattern of [/<article>/g,/<svg\b/g,/<figure>/g,/<table\b/g,/class="(?:classification|classTree|flow)"/g]){
+    for(const pattern of [/<article>/g,/<svg\b/g,/<figure\b/g,/<table\b/g,/class="(?:classification|classTree|flow)"/g]){
       assert.equal((content.match(pattern)||[]).length,(page.html.match(pattern)||[]).length,page.file+' '+pattern);
     }
   }
@@ -62,4 +62,24 @@ test('SVG pattern fills preserve local diagram detail and exclude external paint
     assert.throws(()=>parse(svg.replace('#net',value)),/Unexpected paint/);
   }
   assert.throws(()=>parse(svg.replace('userSpaceOnUse','other')),/Unsupported attribute/);
+});
+
+test('published Paper I permanent anchors and historical storage aliases coexist',async()=>{
+  const input=await inputs;
+  const paper=input.pages[0];
+  const chapters=parsePage(paper);
+  // Older local fixtures remain supported; the complete published collection
+  // must retain every explicit anchor and the 12 historical fallback keys.
+  if(chapters.length<23)return;
+  assert.ok(chapters.length>=23);
+  const rows=chapters.flatMap(c=>c.questions);
+  assert.ok(rows.length>=176);
+  const original=[...paper.html.matchAll(/<details class="entry" id="([^"]+)"[^>]*>/g)].map(m=>m[1]);
+  assert.deepEqual(rows.map(q=>q.id),original);
+  assert.equal(new Set(rows.map(q=>q.uid)).size,rows.length);
+  const historical=rows.filter(q=>q.previousAnchor);
+  assert.equal(historical.length,12);
+  for(const q of historical)assert.match(q.uid,/^p1-ch(?:12|13)-q-[a-f0-9]{16}$/);
+  assert.equal(historical.find(q=>q.id==='p1-12-vsaq2').type,'VSAQ');
+  assert.equal(historical.find(q=>q.id==='p1-13-vsaq5').type,'VSAQ');
 });

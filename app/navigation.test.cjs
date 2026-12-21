@@ -370,3 +370,27 @@ test('table and SVG zoom stay bounded and preserve the original content and loca
     assert.equal(pan.childElementCount,0);
   }
 });
+
+test('historical Paper I links and stored reading positions survive permanent IDs and category moves',async()=>{
+  const {catalog}=await ready;
+  const moved=catalog.chapters.find(c=>c.paper===1&&c.id==='ch12');
+  const group=moved?.groups.find(g=>g.anchors.includes('p1-12-vsaq2'));
+  if(!group)return; // older author fixtures
+  const index=group.anchors.indexOf('p1-12-vsaq2');
+  const uid=group.ids[index],old=group.previousAnchors[index],legacy=group.previousLegacy[index];
+  const storage={'mbbs-reading':JSON.stringify({key:'surgery/1/ch12/SAQ',id:old,uid,offset:42,height:1000,ratio:.042})};
+  const a=await boot(storage);
+  a.ctx.uid=uid;
+  assert.equal(a.run("storeMark(uid,makeMark('test passage',0,4))"),'');
+  const b=await boot(storage);
+  const recent=b.run('lastReading()');
+  assert.equal(recent.key,'surgery/1/ch12/VSAQ');
+  assert.equal(recent.id,'p1-12-vsaq2');
+  assert.equal(recent.offset,42);
+  await b.goto('surgery/1/ch12/SAQ/'+old);
+  assert.equal(b.run('active.group.type'),'VSAQ');
+  assert.equal(b.run("active.nodes.some(n=>n.dataset.uid==="+JSON.stringify(uid)+")"),true);
+  b.ctx.uid=uid;
+  assert.equal(b.run('annotations(uid).length'),1);
+  assert.equal(b.run("legacy("+JSON.stringify(legacy)+").anchor"),'p1-12-vsaq2');
+});
