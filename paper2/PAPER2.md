@@ -308,7 +308,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 - [x] Miscellaneous · 32 · published, faculty review pending
 - [x] Anaesthesia · 33 · published, faculty review pending
 - [x] Radiation oncology and chemotherapy · 33 · published, faculty review pending
-- [ ] Radiology and imageology · 33
+- [x] Radiology and imageology · 33 · published, faculty review pending
 
 ## Scope to reconcile
 
@@ -639,7 +639,7 @@ Five combined entries checked, including the starred questions and both aspects 
 
 ### Chapter 31 · Radiology and imageology · HAQs p. 33
 
-Six entries. Both starred USG prompts are under Q1 including the 3-mark EUS focus, both CT regions under Q2, both duct studies under Q3. Verify Pages and Upper GI S6–S7C with 359 links to 355 distinct answers.
+Six entries. Both starred USG prompts are under Q1 including the 3-mark EUS focus, both CT regions under Q2, both duct studies under Q3. Verified Pages e2ce7e50 and Upper GI S6–S7C with 359 links to 355 distinct answers. All 31 chapters and the index matched main, both reading modes at 360 and 1280 px passed continuous reading, connector, filter and link checks.
 
 - [x] [S1 Ultrasonography and endoscopic USG](radiology.html#S1) · SRB 781, 1138–1140
 - [x] [S2 CT of the abdomen and brain](radiology.html#S2) · SRB 1140–1142
@@ -648,4 +648,8 @@ Six entries. Both starred USG prompts are under Q1 including the 3-mark EUS focu
 - [x] [S5 Positron emission tomography](radiology.html#S5) · SRB 1143
 - [x] [S6 Duplex imaging](radiology.html#S6) · SRB 1140
 
-Next · Verify chapter 31 and index, then 04 Upper GI S8A oesophageal strictures. AETCOM lacks a separate question list. Shared urology reuse awaits coordination with Paper I.
+### Review checkpoint · 22 December 2026
+
+04 Upper GI · Reviewed S8A–S14 against HAQs p. 17. S8A–S11 prioritise stabilisation where necessary and group investigations under management. S12 and S14 retain focused anatomy and operative content. S13A preserves the 3m annotation at combined depth. S13B separates resuscitation, diagnosis, endoscopic control and surgical rescue. Removed repeated S7C heading. Rebuilding the index produced no further change.
+
+Next · Verify Upper GI S7C–S14 on Pages, then continue 04 Upper GI S15 on p. 18 and remaining audits through 11. AETCOM lacks a separate question list. Shared urology reuse awaits coordination with Paper I. Student revision notes pending faculty review.
