@@ -182,3 +182,10 @@ dialog blockquote{margin:0 0 16px;border-left:3px solid var(--blue);padding:6px 
  #markBar:has(#useText:not([hidden])) #markHelp{display:none}
  #noteSheet .segment button{font-size:13px}
 }
+
+#backups,#backupSheet>button{width:100%;padding:8px 12px;background:var(--tint);font-size:15px}
+#backupSheet>button{margin-top:12px}
+#backupSheet .privacy,#backupStatus{margin-top:12px}
+#backupStatus{font-size:15px;overflow-wrap:anywhere}
+#backupStatus:empty{display:none}
+#scope{margin-top:14px}

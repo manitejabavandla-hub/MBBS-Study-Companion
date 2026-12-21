@@ -63,7 +63,18 @@
 </dialog>
 <dialog id="markList" aria-labelledby="listTitle">
 <div class="sheetHead"><h2 id="listTitle">My notes</h2><button id="closeList">Close</button></div>
+<button id="backups" aria-haspopup="dialog">Back up or restore all annotations</button>
 <p id="scope"></p><div id="marks"></div>
+</dialog>
+<dialog id="backupSheet" aria-labelledby="backupTitle">
+<div class="sheetHead"><h2 id="backupTitle">All annotations</h2><button id="closeBackup">Done</button></div>
+<p>Save highlights, underlines, notes and handwriting from every chapter to a file.</p>
+<p class="privacy">Anyone with the file can read your notes. Store it somewhere private.</p>
+<button id="exportNotes">Save backup</button>
+<input id="backupFile" type="file" accept=".json,application/json" hidden>
+<button id="pickBackup">Choose a backup to restore</button>
+<p role="status" id="backupStatus"></p>
+<button id="restoreNotes" hidden>Restore new annotations</button>
 </dialog>
 </body>
 </html>

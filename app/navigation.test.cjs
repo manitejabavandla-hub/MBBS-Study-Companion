@@ -26,7 +26,7 @@ async function boot(storage={},disk=new Map(),offline=false,hash=''){
   const events={},calls=[];
   const store={match:async k=>disk.get(k)?.clone(),put:async(k,v)=>disk.set(k,v),delete:async k=>disk.delete(k)};
   const ctx=vm.createContext({notesCatalog:catalog,location:{hash},history:{},performance,console,MessageChannel,crypto:globalThis.crypto,
-    localStorage:{getItem:key=>storage[key]??null,setItem:(k,v)=>storage[k]=v},
+    localStorage:{get length(){return Object.keys(storage).length},key:i=>Object.keys(storage)[i],getItem:key=>storage[key]??null,setItem:(k,v)=>storage[k]=v},
     matchMedia:()=>({matches:false}),scrollY:0,scrollTo:(x,y)=>{ctx.scrollY=y},clearTimeout,setTimeout,
     requestAnimationFrame:()=>{},requestIdleCallback:fn=>{ctx.idle=fn},
     document:{getElementById:k=>ids[k],querySelector:()=>({}),body:new Node('body'),addEventListener(){},
@@ -267,4 +267,48 @@ test('handwriting uses relative pad coordinates, ignores secondary touches and c
   assert.equal(a.run('editor.mark.lines[0].join()'),'80,60,200,200');
   a.ids.undoStroke.onclick();
   assert.equal(a.run('editor.mark.lines.length'),0);
+});
+async function backupFixture(){
+  const a=await boot({'mbbs-theme':'dark','unrelated':'unrelated'});
+  for(const chapter of a.catalog.chapters.slice(0,2)){
+    a.ctx.uid=chapter.groups[0].ids[0];
+    assert.equal(a.run("storeMark(uid,{...makeMark('example',0,7),body:'<b>literal</b>',lines:[[3,4,9,12]]})"),'');
+  }
+  return JSON.parse(a.run('JSON.stringify(backupData())'));
+}
+test('backup preserves ink and literal text across chapters, merging without replacing edits',async()=>{
+  const data=await backupFixture();
+  assert.equal(data.entries.length,2);
+  assert.doesNotMatch(JSON.stringify(data),/unrelated|mbbs-theme/);
+  const a=await boot();
+  a.ctx.data=data;
+  data.entries.push({uid:'retired',marks:data.entries[1].marks});
+  assert.equal(a.run('var plan=restorePlan(data);plan.unavailable'),1);
+  assert.equal(a.run('applyRestore(plan)'),2);
+  assert.equal(a.run('restorePlan(data).added'),0);
+  a.ctx.uid=data.entries[0].uid;
+  assert.deepEqual(JSON.parse(a.run('JSON.stringify(annotations(uid))')),data.entries[0].marks);
+  assert.equal(a.run("storeMark(uid,{...annotations(uid)[0],body:'edited'})"),'');
+  assert.equal(a.run('applyRestore(restorePlan(data))'),0);
+  assert.equal(a.run('annotations(uid)[0].body'),'edited');
+});
+test('invalid backups cannot partially write, stale previews and full storage are recoverable',async()=>{
+  const a=await boot(),data=await backupFixture();
+  for(const bad of [{start:-1},{style:'foo'},{lines:[[1]]},{lines:[['2',3]]},{quote:''},{id:12},{body:'a'.repeat(2401)}]){
+    a.ctx.data=structuredClone(data);
+    Object.assign(a.ctx.data.entries[1].marks[0],bad);
+    assert.throws(()=>a.run('applyRestore(restorePlan(data))'));
+    assert.equal(Object.keys(a.storage).length,0);
+  }
+  a.ctx.data=data;
+  const original=a.ctx.localStorage.setItem;
+  a.ctx.localStorage.setItem=(k,v)=>{if(Object.keys(a.storage).length)throw Error('full');original(k,v)};
+  assert.equal(a.run('applyRestore(restorePlan(data))'),1);
+  a.ctx.localStorage.setItem=original;
+  a.run('var pending=restorePlan(data)');
+  a.ctx.uid=data.entries[1].uid;
+  a.run("storeMark(uid,makeMark('new note',0,3))");
+  assert.equal(a.run('applyRestore(pending)'),0);
+  assert.equal(a.run('applyRestore(restorePlan(data))'),1);
+  assert.equal(a.run('annotations(uid).length'),2);
 });
