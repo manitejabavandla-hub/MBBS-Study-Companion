@@ -2,6 +2,11 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · CI account checks passed
+
+- Full-history run 50926307671 passed all 15 account checks on Node 24, then stopped because Node no longer supports --experimental-default-type=module. Removed the flag from the backup regression invocation. The ESM file uses an explicit .mjs entry and Node 24 detects the imported module's syntax. Remaining checks have not passed yet.
+- Added an independent native validation job to generate a build from the pinned reader and main snapshots in temporary runner directories and test the gateway. No publication, credentials or artifact uploads. If a newer medical markup fails the existing importer, do not change the authors' files; diagnose the importer separately. The CI build is only a validation fixture, not a production deployment.
+
 ## 22 December 2026 · Native online reader gateway (development only)
 
 - Added an opt-in NATIVE_READER_ROOT mode that consumes an existing compiled web-app reader on a dedicated HTTPS origin, without rebuilding its design or duplicating medical answers. All category assets and shell files require an active verified server lease, no-store, and category requests/pulses bind to the server-derived profile scope. Legacy content routes are disabled in this mode. The account controller enters /app/ after opening a lease. Existing per-browser annotation and reading keys are namespaced by account in the private edition; no guest records are deleted. The existing portable file import is the migration path across origins.

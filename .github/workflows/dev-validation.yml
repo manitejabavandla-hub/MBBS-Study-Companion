@@ -31,7 +31,7 @@ jobs:
       - name: Account, backup and generated staging
         run: |
           node tests/account.test.mjs
-          node --experimental-default-type=module tests/backup-routes.mjs
+          node tests/backup-routes.mjs
           python tests/build-staging.py
           git diff --exit-code -- staging
       - name: Private reader unit tests
@@ -69,3 +69,25 @@ jobs:
             exit 1
           fi
           echo "PASS intercepted analytics test"
+
+  native:
+    if: github.ref == 'refs/heads/dev/firebase-auth'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - name: Build pinned native reader privately and test gateway
+        shell: bash
+        run: |
+          set -euo pipefail
+          umask 077
+          git worktree add --detach "$RUNNER_TEMP/mbbs-reader" b13ede4b61609c2c81aafb1b5968722d11bb87e7
+          git worktree add --detach "$RUNNER_TEMP/mbbs-notes" d43af66cf2f5eef157643085a2c41ba24184630f
+          NOTES_ROOT="$RUNNER_TEMP/mbbs-notes" node "$RUNNER_TEMP/mbbs-reader/app/build-preview.cjs"
+          NATIVE_READER_ROOT="$RUNNER_TEMP/mbbs-reader/app/.preview-dist/app" node --test gateway/native.test.mjs
