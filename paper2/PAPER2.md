@@ -54,7 +54,7 @@ Next step — start Chapter 08, Rectum and anal canal, HAQs p. 20, LAQ 1A surgic
 - Keep 15-mark LAQs concise and easy to revise. Aim for about 3–4 handwritten pages including diagrams. Use short bullets, group examples and remove repeated explanations. Preserve every subpart, key clinical distinctions, treatment decisions and safety qualifiers. Use 6–7 mark depth for SAQs and combined lists, 3 marks for separate VSAQs.
 - Record exact remaining work after each batch. Test both modes, mobile and desktop, and compare the public page with the committed file before checking a chapter. Keep faculty review separate.
 
-The eight LAQs in Chapters 01, 03, 04, 06 and 07 were shortened on 21 December 2026. The original HAQ prompts, diagrams, flowcharts and short answers are unchanged. Recheck publication of these revisions.
+The eight LAQs in Chapters 01, 03, 04, 06 and 07 were shortened on 21 December 2026. The original HAQ prompts, diagrams, flowcharts and short answers are unchanged. [Deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50746284154) verified on 21 December 2026. All five live pages matched the commit. All eight LAQ links passed in both modes at 360 and 1280 pixels.
 
 ### Chapter 03 checklist · Breast · HAQs p. 16 · SRB chapter 8, pp. 504–556
 
