@@ -2,6 +2,11 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Native opt-in personalization UI
+
+- Added a compact Profile sheet to the existing native reader. A student can explicitly enable cloud sync, sync now, pause this browser, export either conflicting copy, select a copy or delete cloud data. Personal settings and annotations are checked automatically while the reader is visible (45-second interval), when returning home and best effort when ending reading. The original guest data is never read or uploaded. Remote pulls apply on Subjects only; active reading is not interrupted. Stale copies require explicit choice, rechecked against the reviewed revision. Storage failure rollback is best effort; local backup remains recommended.
+- Fixed the private reader's end-state flag so pagehide cannot overwrite the previously saved reading position after lock. Pinned-reader HTML/JS transformation and new script syntax checks passed in connector runtime. This is not a live release or a browser sync test. Need actual cross-browser transfer, conflict, deletion and storage tests, then review private host throughput and retention. The profile data is server-readable, not end-to-end encrypted. No production, medical, billing or live rules changes.
+
 ## 22 December 2026 · Private profile storage API
 
 - Native fixture job in GitHub Actions run 50926848295 passed: pinned reader and medical main built successfully and native access checks passed. Account/backup/generated staging and private gateway unit steps also passed; browser/emulator and privacy validation were still in progress at last check.

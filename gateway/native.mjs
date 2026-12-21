@@ -29,7 +29,7 @@ export function onlineController(s) {
   }
 `+s.slice(to);
   s=once(s,"if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});","");
-  s=once(s,"function remember(){","function remember(){\n  if(document.documentElement.dataset.ended)return;");
+  s=once(s,"function remember(){","function remember(){\n  if(Object.hasOwn(document.documentElement.dataset,'ended'))return;");
   s=once(s,"const home=r.key==='subjects';","const home=r.key==='subjects';\n  $('readerAccount').hidden=!home;");
   s=once(s,"These notes aren’t stored on this device yet. Connect to the internet and retry.","Connect to the internet to read.");
   if(/caches\.|serviceWorker\.register|paperControl\(/.test(s))throw Error("Unexpected offline behavior");
@@ -44,7 +44,8 @@ export function onlineIndex(s,offlineFile) {
   s=once(s,'<link rel="manifest" href="manifest.webmanifest">','');
   s=once(s,'<script defer src="'+offlineFile+'"></script>','');
   s=once(s,'<title>','<meta name="reader-scope" content="__READER_SCOPE__"><style>html:not([data-reading]) body{visibility:hidden!important}</style><script defer src="native-session.js"></script><title>');
-  s=once(s,'<button id="theme"','<button id="readerAccount" hidden aria-label="End reading and open account">Account</button><button id="theme"');
+  s=once(s,'<button id="theme"','<button id="readerAccount" hidden aria-label="Open profile">Profile</button><button id="theme"');
+  s=once(s,"</body>","<dialog id=\"profileSheet\" aria-labelledby=\"profileTitle\"><div class=\"sheetHead\"><h2 id=\"profileTitle\">Profile</h2><button id=\"profileClose\">Done</button></div>\n<p>Optional cloud sync keeps your reading location, preferences and annotations on your account. The server stores this data; it is not end-to-end encrypted. Do not include patient details. Your guest notes on the old app remain separate. Annotations up to 200 KB can sync; export larger collections.</p>\n<p id=\"profileStatus\" role=\"status\">Cloud sync is off.</p>\n<button id=\"profileEnable\">Enable cloud sync</button> <button id=\"profileSync\" hidden>Sync now</button> <button id=\"profileOff\" hidden>Pause sync on this browser</button>\n<div id=\"profileConflict\" hidden><p>Choose which copy to keep. Export annotations first to avoid losing edits.</p><button id=\"profileExportLocal\">Export this device</button> <button id=\"profileExportCloud\">Export cloud annotations</button><button id=\"profilePull\">Use cloud copy</button> <button id=\"profilePush\">Use this device's copy</button></div>\n<p><button id=\"profileErase\">Delete cloud copy</button></p><button id=\"readerEnd\">End reading and open account</button></dialog><script type=\"module\" src=\"native-sync.js\"></script></body>");
   return s;
 }
 const safeFile=/^(?:app|catalog|offline|notes)-[a-f0-9]{16}\.(?:css|js)$/;
@@ -80,7 +81,7 @@ export function loadNative(root) {
   put(catalog.file,"text/javascript",catalog.body);
   put(style.file,"text/css",style.body);
   put(font.file,"font/ttf",font.body);
-  put("native-session.js","text/javascript",readFileSync(new URL("./native-session.js",import.meta.url)));
+  for(const file of ["native-session.js","native-sync.js","profile-plan.mjs"])put(file,"text/javascript",readFileSync(new URL("./"+file,import.meta.url)));
   for(const [file,type] of [["icon.svg","image/svg+xml"],["180.png","image/png"]])put(file,type,read(file));
   const html=onlineIndex(index,offline.file);
   return {
