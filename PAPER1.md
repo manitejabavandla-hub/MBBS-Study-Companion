@@ -17,7 +17,7 @@ Student notes pending faculty review. Checked boxes indicate deployment.
 - [x] Neoplasms
 - [x] Swellings
 - [x] Oral cavity
-- [ ] Salivary glands
+- [x] Salivary glands
 - [ ] Neck
 - [ ] Kidneys and ureter (shared)
 - [ ] Bladder and urethra (shared)
@@ -171,6 +171,8 @@ Chapter 15 commit d3f0b9582ce82c44fdbb3df71f59432c4f9b0d8e verified, Pages 50865
 
 HAQ p. 10 Q1A parotid anatomy, Q1B tumour classification, Q1C pleomorphic adenoma aetiopathogenesis, presentation, diagnosis and treatment, Q1D complications (15/6). Q3 Warthin tumour (SAQ), Q2 calculus and Q4 Frey syndrome (3 marks each). Four matching articles, three trees and original parotid sketch. Selected printed pp. 393, 397, 400–404, 410, 412 checked. PDF p. 423 complications read but printed numeral unclear. External references in the notes. Student revision notes pending faculty review. Handwritten page length, mobile and final visual checks pending.
 
+Chapter 16 commit a40804d63aed89c8a2aca5b88c704e022d5ddff2 verified. Pages 50866262463 succeeded, all four links opened in the live index. At 1363 px both modes showed 30 branch connectors without measured horizontal overflow. The 59 articles and nine reference blocks for chapters 08–16 were matched against their standalone copies. Five close pairs of SVG text boxes identified across 08, 09, 11, 12 and 15. Spacing adjusted in both copies.
+
 ### Next checkpoint
 
-Verify Chapter 16 deployment and modes, then HAQ p. 10 Chapter 17 Neck Q1 tuberculous lymphadenitis, starting with etiopathogenesis. Chapters 17–23 await publication.
+Check revised SVG label spacing live in both modes. Continue Chapter 17 Neck p. 10 Q1 tuberculous lymphadenitis, starting with etiopathogenesis. Chapters 17–23 await publication. Mobile browser testing remains pending.
