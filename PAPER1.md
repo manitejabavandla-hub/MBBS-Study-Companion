@@ -107,6 +107,12 @@ Chapter 07 commit 81936ddf4b7f934ca7691988294834d51ef3b73c verified on main. Pag
 
 Supersedes earlier pending deployment and desktop checks. All 25 direct links in theory.html opened their answers. In both handwriting and hybrid modes, 15 trees had 75 branches with connector borders, five diagrams rendered, and there was no measured width overflow in articles, lists, branches or SVGs. Search for Amit Jain isolated Q1. Restored handwriting. Offline text-width checks found long hybrid words requiring wrapping at 130 px, with wrapping enabled in CSS. Live phone layout and actual handwritten page count remain pending. Dedicated SRB citations for PIRO and Amit Jain remain unverified. Faculty review pending.
 
+### 08 · Arterial diseases and vascular lesions
+
+HAQ p. 6. Both groups Q1–2 and Q1–9 matched, including aneurysms A–D and haemangioma A/B. 11 linked answers, 13 trees, 3 diagrams. Retained both three-star aneurysm subparts. Separated the two 3-mark answers. Added original balloon embolectomy drawing. Revised distal perfusion, exclusion tests, threatened limb urgency, arterial repair and postoperative monitoring. Checked SRB selections listed in the chapter and vascular, imaging and skin references. Separate dedicated SRB treatment of pulmonary hamartoma not confirmed. Both copies match.
+
+Live review, mobile layout and handwritten length still pending.
+
 ### Next checkpoint
 
-Chapter 08 Arterial diseases and vascular lesions, HAQ p. 6 Q1 Buerger’s disease, aetiology, clinical features, pathogenesis, investigations and management (15/6). Page 6 inventory compared with all 11 existing entries. Q1 SRB pp. 172–175 located. Resume with Q1 aetiology, then improve investigation findings and operative planning. Keep both numbering groups. Q5B and Q5C each need three stars. Chapters 08–13 await retrospective revision. Chapters 14–23 await new publication.
+Check 08 live. Resume 09 p. 7 Q1A varicose veins definition and classification. 09–13 pending revision, 14–23 pending publication.
