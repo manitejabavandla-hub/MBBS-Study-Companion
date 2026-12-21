@@ -304,7 +304,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 - [x] Affections of the soft tissue · 31 · published, faculty review pending
 - [x] Metabolic bone disease · 31 · published, faculty review pending
 - [x] Amputations and prosthesis · 31 · published, faculty review pending
-- [ ] Miscellaneous affections and regional diseases · 32
+- [x] Miscellaneous affections and regional diseases · 32 · published, faculty review pending
 - [ ] Miscellaneous · 32
 - [ ] Anaesthesia · 33
 - [ ] Radiation oncology and chemotherapy · 33
@@ -570,7 +570,7 @@ Eight entries checked, including both parts of Q1. Q5 “Types of Ankle Foot” 
 
 ### Chapter 27 · Miscellaneous affections and regional diseases · HAQs p. 32
 
-Eleven entries checked including Q9A (full clinical topic versus causes alone in lower limb S3C) and Q9B. Q7 standardised as Morrant Baker’s cyst. Two original figures. Verify Pages including Upper GI L2 and 323 links to 319 distinct answers.
+Eleven entries checked including Q9A (full clinical topic versus causes alone in lower limb S3C) and Q9B. Q7 standardised as Morrant Baker’s cyst. Two original figures. Verified Pages 503754b5 including Upper GI L2, all 27 chapters and index, 323 links to 319 distinct answers. Continuous reading, classification connectors and links checked at 360 and 1280 px in handwritten and hybrid modes.
 
 - [x] [S1 Achondroplasia](regional.html#S1) · Maheshwari 316–317
 - [x] [S2 Osteogenesis imperfecta](regional.html#S2) · Maheshwari 316–317
@@ -585,3 +585,9 @@ Eleven entries checked including Q9A (full clinical topic versus causes alone in
 - [x] [S10 Avascular necrosis of bone](regional.html#S10) · Maheshwari 318–319
 
 Next · Orthopaedics miscellaneous p. 32 S1 autonomous bladder. Review overlapping questions before generating e.g. 12 bursa versus soft tissue S6 bursitis. Audit uppergi.html#L3 including Sister Joseph nodule.
+
+### Chapter 28 · source check in progress, no answers published
+
+- HAQ p. 32, second section · 18 combined short prompts. Preserve S2A–D, S3A–B and S5A–B.
+- Resume S1 autonomous bladder (Maheshwari p. 279). Distinguish sacral/root injury from automatic bladder. Review [EAU Neuro-urology §3.4.2](https://uroweb.org/guidelines/neuro-urology/chapter/the-guideline) for safety before describing assisted emptying. Do not routinely recommend abdominal straining or suprapubic compression.
+- Source leads · S2 pp. 280–285 and 297–299, S3 pp. 230–232, S4 pp. 226–229, S5 pp. 334–341. Check exact sections when drafting. S6 bone scan p. 7. Appendix offset changes after joint replacement. Confirm printed page labels, especially Trendelenburg pp. 347–348, 353 and McMurray p. 356. S9–11 pp. 80–81. S12 bursa p. 301 complements bursitis. S13 triple deformity pp. 200–201 complements TB knee.
