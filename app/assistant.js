@@ -42,7 +42,7 @@ async function checkAI(){
     aiReady=!!globalThis.LanguageModel&&await LanguageModel.availability(aiOptions)==='available';
   }catch{aiReady=false}
   $('aiInfo').textContent=aiReady?'On-device AI can create a viva question from a passage. Verify it against the full answer.':
-    'Local search and recall are ready. AI viva questions require a browser with an installed language model.';
+    'Search and recall work offline. This browser has no ready AI model. Copy a viva prompt to use in ChatGPT.';
 }
 async function viva(p,button,output){
   let model;
@@ -55,6 +55,32 @@ async function viva(p,button,output){
   }catch{
     output.textContent='AI unavailable. Use the recall exercise instead.';
   }finally{model?.destroy();button.disabled=false}
+}
+// A manual alternative for phones without a built-in model. No query, progress
+// or personal flashcard content is included and no third-party request is sent.
+function studyPrompt(p){
+  return [
+    'Act as my MBBS university viva examiner. Use only the student-note excerpt below.',
+    'Ask one short recall question and wait for my answer. Then give feedback using the excerpt and ask the next question.',
+    'If the excerpt is insufficient, say so. Do not provide patient-specific advice.',
+    'General Surgery · Paper '+paperNumber(p.q)+' · '+p.q.chapter+' · '+p.q.type,
+    p.q.title,p.heading,...p.lines
+  ].filter(Boolean).join('\n');
+}
+async function copyStudyPrompt(p,output){
+  const prompt=studyPrompt(p);
+  try{
+    await navigator.clipboard.writeText(prompt);
+    output.textContent='Copied. Paste into ChatGPT to start a viva. Only the public topic and excerpt are included.';
+  }catch{
+    const field=element('textarea','');
+    field.readOnly=true;
+    field.rows=6;
+    field.value=prompt;
+    field.setAttribute('aria-label','Viva prompt');
+    output.replaceChildren(element('p','Select and copy this prompt, then paste it into ChatGPT.'),field);
+    field.select();
+  }
 }
 function recallExercise(p,output){
   const line=p.lines[0];
@@ -82,6 +108,7 @@ $('askForm').onsubmit=event=>{
     const output=panel('exercise');
     output.setAttribute('aria-live','polite');
     const buttons=panel('row',action('Try recall',()=>{source.open=false;recallExercise(p,output)}));
+    buttons.append(action('Copy viva prompt',()=>copyStudyPrompt(p,output)));
     if(aiReady){
       const b=action('AI viva',()=>{source.open=false;viva(p,b,output)});
       buttons.append(b);

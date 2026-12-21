@@ -1,4 +1,4 @@
-const cacheName = 'mbbs-shell-v6';
+const cacheName = 'mbbs-shell-v7';
 const shell = ['./','./index.html','./app.css','./app.js','./study.js','./review.js','./sync.js','./assistant.js','./questions-data.js','./manifest.webmanifest','./icon.svg','./180.png','./192.png','./512.png'];
 const scope = self.registration.scope;
 const allowed = new Set(shell.map(path => new URL(path,scope).href));
@@ -7,7 +7,7 @@ self.addEventListener('install', event => event.waitUntil(
 ));
 self.addEventListener('activate', event => event.waitUntil((async () => {
   // CacheStorage is shared by the origin; remove only older app shell caches.
-  await Promise.all(['mbbs-shell-v1','mbbs-shell-v2','mbbs-shell-v3','mbbs-shell-v4','mbbs-shell-v5']
+  await Promise.all(['mbbs-shell-v1','mbbs-shell-v2','mbbs-shell-v3','mbbs-shell-v4','mbbs-shell-v5','mbbs-shell-v6']
     .map(key => caches.delete(key)));
   // The first installed worker should control the already-open app, too.
   await self.clients.claim();

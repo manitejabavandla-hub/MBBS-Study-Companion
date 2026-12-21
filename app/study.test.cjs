@@ -186,3 +186,15 @@ test('review alert clears an unrelated subject filter and answer links return to
   link.onclick();a.goto(link.href);
   assert.equal(a.ids.back.href,'#tools');
 });
+test('manual viva prompt uses published content only and requires an explicit copy',async()=>{
+  const a=setup();
+  let copied='';
+  a.ctx.navigator.clipboard={writeText:async s=>{copied=s}};
+  a.ids.ask.value='thyroid storm privatequery';
+  a.run("const example=findPassages('thyroid storm')[0]");
+  assert.equal(copied,'');
+  await a.run("copyStudyPrompt(example,$('matches'))");
+  assert.match(copied,/Thyroid storm/);
+  assert.doesNotMatch(copied,/privatequery/);
+  assert.match(a.ids.matches.textContent,/Copied/);
+});
