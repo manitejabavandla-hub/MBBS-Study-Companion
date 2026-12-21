@@ -113,6 +113,14 @@ HAQ p. 6. Both groups Q1–2 and Q1–9 matched, including aneurysms A–D and h
 
 Live review, mobile layout and handwritten length still pending.
 
+Chapter 08 commit f355d1ccab21fdc0292b65b197ff15f5b118c951 verified. Pages 50805214673 succeeded.
+
+### 09 · Venous diseases
+
+HAQ p. 7 Q1 A–F and Q2–5 checked, including 3-mark Q4–5. Five matching panels. Ten trees, retained reflux diagram, new medial ankle drawing. Added reflux threshold, thermal closure steps and post-treatment checks, clarified thrombosis investigations and emergency escalation. SRB printed pp. 214–234 checked by section including Bisgaard p. 234. Dedicated SRB cutdown reference unconfirmed, external sources used. NICE and SVS guidance reviewed.
+
+Live review, mobile layout and handwritten length still pending.
+
 ### Next checkpoint
 
-Check 08 live. Resume 09 p. 7 Q1A varicose veins definition and classification. 09–13 pending revision, 14–23 pending publication.
+Verify 08–09 on Pages. Chapter 10 HAQ p. 7 Q1 lymphoedema classification, causes, features and management next. 10–13 pending review and 14–23 pending publication.
