@@ -20,7 +20,7 @@ Student notes pending faculty review. Checked boxes indicate deployment.
 - [x] Salivary glands
 - [x] Neck
 - [x] Kidneys and ureter (shared)
-- [ ] Bladder and urethra (shared)
+- [x] Bladder and urethra (shared)
 - [ ] Prostate (shared)
 - [ ] Penis, testis and scrotum (shared)
 - [ ] Thoracic surgery
@@ -191,6 +191,12 @@ Chapter 18 commit d6400143eaa3e248ad8920d0bb91e549396eeaab verified. Pages 50868
 
 HAQ p. 11 Q1–6 including Q3 A/B, Q4 A/B. Eight articles, two explicit 3-mark answers, eight trees, original bladder leak comparison. Selected SRB printed pp. 1019–1027 and 1041–1044 checked. No dedicated SRB bladder diverticulum passage verified. External clinical review linked. Student notes pending faculty review. Mobile, length, live and final audit pending.
 
+Chapter 19 commit cd77e7d4054d68586dfd44a693543fbb1c93918a verified. Pages 50869388575 succeeded. Eight links opened. At 1363 px both modes showed 39 connector styles and no inspected horizontal overflow or text collisions. Update superseding the diverticulum gap above — printed p. 1029 verified, cited in both copies.
+
+### 20 · Prostate and seminal vesicle · shared I/II
+
+HAQ p. 12 Q1A, Q1B (six stars), Q2 and Q3 (3 marks). Four matched articles, three trees, one original TURP comparison. Q1 diagnostic work-up separate. Q2 emphasises surgical selection and aftercare. SRB pp. 1033–1035, 1047 and PDF p. 1044 verified, printed numeral on PDF 1044 unclear. Linked current guidance. Student notes pending faculty review. Mobile, length and final checks pending.
+
 ### Next checkpoint
 
-Verify Chapter 19 deployment and both modes. Chapter 20 shared Urology p. 12 Q1A causes of acute retention. Chapters 20–23 and final audit remain.
+Verify Chapter 20 deployment and both modes. Chapter 21 shared I/II p. 12 Q1 phimosis. Retain both number 2 questions. Chapters 21–23 and final audit remain.
