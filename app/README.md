@@ -4,6 +4,16 @@
 
 Work only on web-app under app/. Main belongs to the two notes authors. Read it without committing to it. Do not rewrite answers, change the sandbox or import the other branch into web-app. No charges, payments, credentials or accounts. The published 0.6 rollback point is d42d98cd. Earlier dashboard documentation and source remain in that commit. Never clear student storage on upgrade.
 
+### Reader update after 97069c4d
+
+- 1351b187 supports the local SVG mesh pattern in Operative Surgery. Keep pattern fills restricted to local fragment IDs. The latest 18 source HTML files matched GitHub main 8ca2c124 byte for byte. The build imported 29 chapters, 326 questions, 55 category pages and 108 diagrams. It found no HTML tables in the published answers.
+- 42332e5f adds a file backup for all chapters under Pen → My notes. The JSON contains private annotation text, quotations and strokes in plain text. No upload or sync. Restore previews counts, validates records and adds missing IDs only. Existing annotations win. Unknown question IDs are skipped. Keep the original file if some questions are unavailable. A quota failure or changed record stops further writes, reports the saved count and allows retry without duplicating successful writes. The file limit is 12 MB.
+- f43d510d adds Focus mode under Aa. Tap answer text or press Escape to return. The toolbar resets on route changes. Tap a diagram or use Enlarge to open the viewer at 100–400%. Tables have the same control. Inserted buttons use accessible labels without changing passage text offsets. Cloned SVG IDs and pattern references stay scoped to the viewer.
+
+All 30 Node tests passed against a103f03a and again against 8ca2c124 including the two existing sandbox tests. All 28 reader and build tests passed against the older web-app fixtures. Table zoom was tested with a synthetic table. Local Playwright Chromium and WebKit executables are unavailable. Verify standalone cold start, real touch scrolling, Apple Pencil, iOS Files export and restore, and phone rotation on hardware.
+
+The Cloudflare build for f43d510d succeeded. Live desktop Chrome verified the 14 Operative Surgery SAQs, opened the mesh repair SVG at 100%, zoomed to 150%, reset it, entered focus mode, restored the toolbar by clicking the answer heading, and opened the backup dialog without exporting private data. The deployed chapter menu also picked up Fractures and complications with 22 SAQs during this release. File round trips and quota failures were tested in Node using simulated storage.
+
 ### Personal reading tools
 
 The last continuous-reader release was ec38a106. Its older interface description below is historical. Preserve original answer HTML and existing local data on upgrades.
