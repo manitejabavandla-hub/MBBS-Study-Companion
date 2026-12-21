@@ -296,7 +296,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 - [x] Fracture, including complications · 26 · published, faculty review pending
 - [x] Peripheral nerve injuries · 27 · published, faculty review pending
 - [x] Upper limb injuries · 27–28 · published, faculty review pending
-- [ ] Lower limb injuries · 28
+- [x] Lower limb injuries · 28 · published, faculty review pending
 - [ ] Congenital malformations · 29
 - [ ] Orthopaedic infections · 29
 - [ ] Bone tumours · 30
@@ -460,7 +460,7 @@ Two 15-mark essays and 14 combined short answers. S1A carries 15/6 in source, re
 
 ### Chapter 19 · Lower limb injuries · HAQs p. 28
 
-Ten HAQ links including S3B shared with Upper Limb S2A, nine distinct new answers. Five original figures. S3D uses the MRC scale and published examination technique because a matching textbook grading table was not located. S4B distinguishes the textbook’s broad base-fracture term from modern zone 2 Jones injury. Verify Pages with 266 links to 263 answers.
+Ten HAQ links including S3B shared with Upper Limb S2A, nine distinct new answers. Five original figures. S3D uses the MRC scale and published examination technique because a matching textbook grading table was not located. S4B distinguishes the textbook’s broad base-fracture term from modern zone 2 Jones injury. Verified 8529bf2b on Pages, 266 links to 263 answers, 360 and 1280 px in both modes.
 
 - [x] [L1 Intracapsular fracture of the femoral neck](lowerlimb.html#L1) · Maheshwari 5th ed. · pp. 132–137
 - [x] [S1 Pelvic fracture](lowerlimb.html#S1) · Maheshwari 5th ed. · pp. 123–128
@@ -473,4 +473,15 @@ Ten HAQ links including S3B shared with Upper Limb S2A, nine distinct new answer
 - [x] [S4A Injuries around the ankle](lowerlimb.html#S4A) · Maheshwari 5th ed. · pp. 159–165
 - [x] [S4B Jones fracture](lowerlimb.html#S4B) · Maheshwari 5th ed. · pp. 166
 
-Next · Congenital malformations, HAQ p. 29 S1 CTEV. 03 Breast · first S10A MRM, S10B conservation and S10C TRAM reviewed for scope. Retain focused operative outlines and existing variant trees. Next second S9A (S9A-r).
+03 Breast · first S10A MRM, S10B conservation and S10C TRAM reviewed for scope. Retain focused operative outlines and existing variant trees. Next second S9A (S9A-r).
+
+### Chapter 20 · Congenital malformations · HAQs p. 29
+
+Four combined answers. Three original figures. S3 uses the standard Denis Browne spelling. S4 follows AAP gentle hip assessment without posterior force. Verify 270 links and 267 distinct answers on Pages.
+
+- [x] [S1 Congenital talipes equinovarus (CTEV)](congenital.html#S1) · Maheshwari 210–218
+- [x] [S2 Congenital dislocation of the hip](congenital.html#S2) · Maheshwari 219–224
+- [x] [S3 Denis Browne splint](congenital.html#S3) · Maheshwari 216–218
+- [x] [S4 Barlow and Ortolani signs](congenital.html#S4) · Maheshwari 220–221
+
+Next · Orthopaedic infections, p. 29 LAQ 1 acute pyogenic osteomyelitis (A–D), then LAQ 2 spinal TB and nine short answers. Continue Breast audit at second S9A.
