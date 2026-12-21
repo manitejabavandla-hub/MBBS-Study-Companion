@@ -38,8 +38,8 @@
     channel?.postMessage("lock");
     lock();
   };
-  // Append so the pages' sibling selectors for handwritten mode remain intact.
-  document.body.append(stop);
+  // Keep the exit visible before long chapters without changing the order of existing siblings.
+  document.body.prepend(stop);
   if (channel) channel.onmessage = e => { if (e.data === "lock") lock(); };
   addEventListener("offline", lock);
   addEventListener("pagehide", hide);

@@ -259,6 +259,17 @@ def run(browser, width, sdk):
         page.goto(GATEWAY + "/")
         el("open").click()
         expect(page.locator("#cards")).to_be_visible()
+        page.click("#known")
+        page.fill("#q", "Personal question")
+        page.fill("#a", "Personal answer")
+        page.click("#add button")
+        saved = page.evaluate("""() => Object.keys(localStorage).filter(k=>k.startsWith('mbbs-v1-'))
+                              .map(k=>JSON.parse(localStorage.getItem(k)))""")
+        assert len(saved) == 1 and set(saved[0]) == {"due", "custom"}
+        assert len(saved[0]["due"]) == 12 and len(saved[0]["custom"]) == 1
+        assert saved[0]["custom"][0]["a"] == "Personal answer"
+        page.reload()
+        expect(page.locator("#progress")).to_contain_text("12 cards due • 13 total")
         page.evaluate("window.dispatchEvent(new Event('offline'))")
         expect(el("open")).to_be_visible()
         el("logout").click()

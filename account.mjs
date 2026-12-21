@@ -9,7 +9,7 @@ const config = {
   measurementId: "G-64QXZTLDQK"
 };
 const sdk = "https://www.gstatic.com/firebasejs/13.5.1/";
-const homeURL = new URL("./", import.meta.url).href;
+const METRICS_ORIGIN = "https://mbbs-study-companion.web.app";
 const ANALYTICS_APPROVED = false; // Enable only after privacy validation.
 const $ = id => document.getElementById("account-" + id);
 const status = (message, error = false) => {
@@ -39,7 +39,7 @@ const errorMessages = {
 const friendly = error => errorMessages[error?.code] || "Something went wrong. Please try again.";
 const privateHost = $("notice").dataset.host === "private";
 let busy = false, registering = false, ready = false;
-let auth, A, app, analytics, analyticsAPI, analyticsBusy = false, optedIn = false;
+let auth, A, app, analyticsFrame, analyticsTimer, optedIn = false;
 const cooldown = new Map();
 function pauseButton(id) {
   const button = $(id);
@@ -72,13 +72,14 @@ function mode(value) {
   $("hint").hidden = !value;
   $("reset").hidden = value;
   registering = value;
+  $("title").textContent = value ? "Create account" : "Sign in";
   $("password").value = "";
   $("name-wrap").hidden = !value;
   $("name").required = value;
   $("password").autocomplete = value ? "new-password" : "current-password";
   $("password").minLength = value ? 8 : 1;
   $("submit").textContent = value ? "Register" : "Sign in";
-  $("switch").textContent = value ? "Already registered? Sign in" : "Create an account";
+  $("switch").textContent = value ? "Sign in" : "Create an account";
 }
 function render(user) {
   hidePassword();
@@ -95,6 +96,7 @@ function render(user) {
   $("edit-name").value = "";
   $("verification").textContent = "";
   if (user) {
+    $("title").textContent = "Student account";
     $("email").value = "";
     $("name").value = "";
     $("display").textContent = user.displayName || "Student";
@@ -126,40 +128,57 @@ async function act(message, task) {
   finally { busy = false; control(); }
 }
 function report(event) {
-  if (!optedIn || !analytics || !analyticsAPI) return;
+  if (!optedIn || !analyticsFrame) return;
   if (!["login_success","registration_success","account_page_view"].includes(event)) return;
-  try { analyticsAPI.logEvent(analytics, event, {page_location: homeURL, page_title:"MBBS Study Companion"}); } catch {}
+  // Only a fixed event name may cross to the separate measurement origin.
+  analyticsFrame.contentWindow.postMessage(event, METRICS_ORIGIN);
 }
-async function setAnalytics(value) {
-  if (!ANALYTICS_APPROVED || analyticsBusy) return;
-  analyticsBusy = true; optedIn = value;
-  $("analytics").disabled = true;
-  try {
-    if (!value) {
-      localStorage.removeItem("mbbs-analytics-consent");
-      if (analytics) {
-        analyticsAPI.setAnalyticsCollectionEnabled(analytics, false);
-        analyticsAPI.setConsent({analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
-      }
-      $("analytics-status").textContent = "Analytics disabled.";
+function stopAnalytics(message) {
+  clearTimeout(analyticsTimer);
+  optedIn = false;
+  analyticsFrame?.remove();
+  analyticsFrame = undefined;
+  $("analytics").checked = false;
+  $("analytics-status").textContent = message;
+}
+function enableAnalytics() {
+  if (!ANALYTICS_APPROVED || privateHost) return;
+  if (location.origin !== "https://manitejabavandla-hub.github.io" || location.search || location.hash) return stopAnalytics("Analytics stays off on pages with link parameters.");
+  $("analytics-status").textContent = "Connecting to optional analytics…";
+  const frame = document.createElement("iframe");
+  frame.hidden = true;
+  frame.title = "Optional analytics";
+  frame.sandbox = "allow-scripts allow-same-origin";
+  frame.referrerPolicy = "no-referrer";
+  frame.src = METRICS_ORIGIN + "/analytics.html";
+  analyticsFrame = frame;
+  analyticsTimer = setTimeout(() => stopAnalytics("Analytics unavailable. Sign-in is unaffected."), 15000);
+  document.body.append(frame);
+}
+function setupAnalytics() {
+  try { localStorage.removeItem("mbbs-analytics-consent"); } catch {}
+  $("analytics").checked = false;
+  $("analytics").disabled = !ANALYTICS_APPROVED || privateHost;
+  if ($("analytics").disabled) {
+    $("analytics-status").textContent = privateHost ? "Off in the private reader." : "Off pending privacy validation.";
+    return;
+  }
+  window.addEventListener("message", e => {
+    if (!analyticsFrame || e.source !== analyticsFrame.contentWindow || e.origin !== METRICS_ORIGIN) return;
+    if (e.data === "metrics-frame" && $("analytics").checked) {
+      e.source.postMessage("enable-metrics", METRICS_ORIGIN);
       return;
     }
-    // Fail closed on action links or unexpected query strings that could contain personal data.
-    if (location.search || location.hash) throw Error("Unexpected URL");
-    analyticsAPI ||= await import(sdk + "firebase-analytics.js");
-    if (!await analyticsAPI.isSupported()) throw Error("Unsupported analytics");
-    analyticsAPI.setConsent({analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
-    analytics ||= analyticsAPI.initializeAnalytics(app, {config:{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:homeURL,page_title:"MBBS Study Companion",page_referrer:""}});
-    analyticsAPI.setAnalyticsCollectionEnabled(analytics, true);
-    localStorage.setItem("mbbs-analytics-consent", "yes");
-    $("analytics-status").textContent = "Optional analytics enabled.";
+    if (e.data === "analytics-unavailable") return stopAnalytics("Analytics unavailable. Sign-in is unaffected.");
+    if (e.data !== "analytics-ready" || optedIn) return;
+    clearTimeout(analyticsTimer);
+    optedIn = true;
+    $("analytics-status").textContent = "Analytics is on for this visit. Untick to stop.";
     report("account_page_view");
-  } catch {
-    optedIn = false; $("analytics").checked = false;
-    try { localStorage.removeItem("mbbs-analytics-consent"); } catch {}
-    try { if (analytics) analyticsAPI.setAnalyticsCollectionEnabled(analytics,false); } catch {}
-    $("analytics-status").textContent = "Analytics unavailable; sign-in is unaffected.";
-  } finally { analyticsBusy = false; $("analytics").disabled = false; }
+  });
+  $("analytics").onchange = () => $("analytics").checked ? enableAnalytics() : stopAnalytics("Analytics off.");
+  window.addEventListener("pagehide", () => stopAnalytics("Analytics off."));
+  window.addEventListener("hashchange", () => stopAnalytics("Analytics off."));
 }
 function lockReaders() {
   if (typeof BroadcastChannel !== "function") return;
@@ -231,7 +250,7 @@ async function start() {
         location.replace(path + location.hash);
       });
     }
-    $("switch").onclick = () => { mode(!registering); status(registering ? "Create your student account." : "Sign in to your account."); };
+    $("switch").onclick = () => { mode(!registering); status(registering ? "Create your student account." : "Use Google or your email address."); };
     $("google").onclick = () => act("Opening Google sign-in…", async () => {
       // Call popup directly from a user gesture. Do not use cross-site redirect on GitHub Pages.
       const credential = await A.signInWithPopup(auth, new A.GoogleAuthProvider());
@@ -316,18 +335,9 @@ async function start() {
     A.onAuthStateChanged(auth, user => {
       clearTimeout(watchdog); $("retry").hidden = true;
       ready = true; render(user);
-      if (!busy || !user) status(user ? (user.emailVerified ? "Signed in." : "Please verify your email.") : "Sign in or create a student account.");
+      if (!busy || !user) status(user ? (user.emailVerified ? "Signed in." : "Please verify your email.") : "Use Google or your email address.");
     }, () => {clearTimeout(watchdog); ready=false; render(null); $("guest").hidden=true; control(); unavailable("Could not restore your session. Reload and try again.");});
-    if (ANALYTICS_APPROVED) {
-      $("analytics").disabled = false;
-      $("analytics").onchange = () => { void setAnalytics($("analytics").checked); };
-      try { if (localStorage.getItem("mbbs-analytics-consent") === "yes") { $("analytics").checked = true; void setAnalytics(true); } } catch {}
-    } else {
-      $("analytics").checked = false;
-      $("analytics").disabled = true;
-      $("analytics-status").textContent = "Analytics is disabled pending privacy validation.";
-      try { localStorage.removeItem("mbbs-analytics-consent"); } catch {}
-    }
+    setupAnalytics();
   } catch { clearTimeout(watchdog); unavailable("Sign-in could not load. Check your internet connection or browser settings and reload."); }
 }
 void start();

@@ -1,0 +1,39 @@
+# Private online reader
+
+This is an optional origin server for the existing Pages interface. It is **not live**. Never deploy a static copy of this directory or give the reverse proxy a document root containing the notes. Anyone can still obtain the current answers from public sources.
+
+## Trust boundary
+
+- The public entry page contains the account form. Only two JavaScript files are publicly served by the application server. An explicit route list maps the 44 protected HTML responses, including the flashcard home at /study.html. A request without an active reader cookie receives a redirect without any answer text. No general file server, database endpoint, service worker, download or offline cache is exposed.
+- On Open study companion, Firebase Admin checks the ID token against the existing project with revocation checks. A verified email and an allowed sign-in provider are mandatory. Any student can self-register. Email ownership alone cannot establish enrolment.
+- One SQLite transaction assigns up to two browser sessions per UID and one active reading lease. Cookie values are random, rotated on entry, stored as hashes and sent with HttpOnly, Secure, host-only and SameSite=Strict attributes in production. The cookie expires after seven days. A waiting browser can resume after release or lease expiry. A recent sign-in within five minutes allows removal of both registered browsers if a device is lost.
+- A verified login on the Firebase account page alone does not occupy a reader slot. Firebase Auth can still be signed in elsewhere. This limits **reader browsers**, not physical devices. Private browsing and different browser profiles count separately. Copying a session cookie can defeat browser separation.
+- The server checks the account with Firebase Admin and rechecks the lease for each protected page and pulse. The active lease lasts 60 seconds and renews roughly every 25 seconds while visible. Hidden tabs hide content and recheck on return. The UI locks on an offline event, failed renewal or local timeout. End reading releases the lease, and online sign-out deletes the browser slot. A disconnected sign-out cannot instantly delete a server cookie. Existing responses may remain visible until the next check. Browsers can suspend timers.
+- The gateway sends no-store responses. The reader stores review dates and personal cards under per-account local keys. Personal content remains readable to others with access to the browser profile. No protected answers are included in those progress records. Disable shared browser profiles for sensitive personal notes. The public app keeps its original storage behavior.
+- SQLite stays outside the web root with private filesystem permissions. The service never reads or writes Firestore, Realtime Database or Cloud Storage. If any of these services already exist, review their actual rules before rollout. No rules were deployed or replaced. Never place a service account file, cookie, ID token, emulator log or private note in this public repository.
+
+## Local validation and staging
+
+Follow [the test guide](../tests/README.md). The test runner uses a loopback backend, a memory-only SQLite instance, local Firebase Auth and a browser-level Firebase configuration override. The local server flag alone is **not** a standalone browser test setup. Use the runner to keep the frontend off production.
+
+For a real staging deployment use a dedicated HTTPS origin with no existing service worker. Use a private copy of the release with the original relative file layout. Supply an existing managed identity through Application Default Credentials with only the Firebase Auth read permissions needed to verify revocation and look up users. Keep credentials out of source control and the public static host. Use one Node 24 process with a persistent local disk.
+
+```sh
+npm ci --prefix gateway --ignore-scripts --omit=optional
+PUBLIC_ORIGIN=https://reader.example.invalid SESSION_DB=/var/lib/mbbs/sessions.sqlite node gateway/server.mjs
+```
+
+Replace the example origin with the approved TLS endpoint. Bind the proxy only to the correct host and forward all requests to 127.0.0.1 port 8810. Disable proxy caching and redact authorization headers, cookies and URL parameters from logs. Register the new domain in Firebase Auth. Never run with emulator variables or the local test flag in production. Validate strict headers, Google popup, mail links and session expiration through the real reverse proxy. Add monitoring, per-IP edge rate limits with campus NAT in mind and resource limits. The included process counters are basic throttles. Validate Firebase quotas and simulate the expected peak load before inviting 250 students. Active browser pulses alone could mean around ten Firebase user lookups per second with 250 simultaneous readers.
+
+## Migration before protected release
+
+1. Preserve a private, verified backup and agree which existing openly licensed materials can be retired. New restricted content must originate in private storage. Never commit it to the public notes repository or a public build artifact.
+2. Validate each route, chapter, figure, deep link and personal-data upgrade on staging. Keep a rollback copy. Coordinate with the authors before moving the source and the separate Cloudflare build.
+3. Replace the public Pages contents with a safe shell only after private delivery is verified. Review public branches, tags, history, GitHub artifacts, the separate Workers build, previous releases and caches. Retire the public export of restricted pages and remove protected-page precaching and downloads in any future private edition. Preserve personal annotations, drawings and original progress during this transition. Do not delete student storage wholesale.
+4. Verify direct URLs once again without cookies. Existing downloads, forks, screenshots, browser caches and earlier open-source releases cannot be recalled. No server can prevent a person from photographing or copying an answer they have received.
+
+## Cost boundary
+
+Firebase Authentication stays on the existing Spark project. An existing trusted host with TLS and persistent disk can run this server without adding a Firebase bill. No host has been provisioned. A free external compute option would require a persistent, transactional store and separate quota checks. A static Cloudflare Workers deployment is not enough. A Spark-only alternative is to move notes into Firestore and require verified identities via deny-by-default rules. That approach alone would not distinguish two devices holding the same Firebase identity. Per-student heartbeat writes would quickly exceed free daily allowances. Cloud Functions deployment and Cloud Storage for Firebase require Blaze. No billing changes were made.
+
+See the official [Firebase session guidance](https://firebase.google.com/docs/auth/admin/manage-sessions), [Auth quotas](https://firebase.google.com/docs/auth/limits), [Firestore quotas](https://firebase.google.com/docs/firestore/quotas), [Functions setup](https://firebase.google.com/docs/functions/get-started) and [Cloud Storage requirements](https://firebase.google.com/docs/storage/faqs-storage-changes-announced-sept-2024).

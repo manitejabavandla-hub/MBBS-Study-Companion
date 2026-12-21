@@ -1,5 +1,5 @@
 import { createServer } from "node:http";
-import { landing, notes, scripts } from "./pages.mjs";
+import { landing, notes, renderPage, scripts } from "./pages.mjs";
 import { lifetime } from "./sessions.mjs";
 
 export function buildServer({ origin, db, verify, stillValid, local = false }) {
@@ -46,7 +46,7 @@ export function buildServer({ origin, db, verify, stillValid, local = false }) {
           db.logout(cookie);
           return finish(401, "Your session has ended. Sign in again.");
         }
-        return finish(200, notes.get(page), "text/html");
+        return finish(200, renderPage(page, active.uid), "text/html");
       }
       if (req.method !== "POST") return finish(405);
       if (req.headers.origin !== origin || req.headers["transfer-encoding"] ||

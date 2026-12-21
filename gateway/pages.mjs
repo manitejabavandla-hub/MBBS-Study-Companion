@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 
 const chapters = [
@@ -17,8 +18,24 @@ if (start < 0 || end < start || index.indexOf('<script>') < end) throw Error("Ch
 export const landing = index.slice(0, end)
   .replace(/id="account-notice">[^<]+/, 'id="account-notice" data-host="private">Verify your email to open the online reader. Two registered browsers can share an account. Only one can read at a time.')
   + '</section><script type="module" src="/account.mjs"></script></html>';
-const study = index.slice(0, start) + index.slice(end + "</section>".length)
+// Store scheduling data and the student's own cards only. Fail the private build if
+// the source format changes, so a later edit cannot silently persist supplied answers.
+function replaceOnce(html, match, replacement) {
+  if (html.split(match).length !== 2) throw Error("Check flashcard storage template");
+  return html.replace(match, replacement);
+}
+let study = index.slice(0, start) + index.slice(end + "</section>".length)
   .replace('<script type="module" src="./account.mjs"></script>', '');
+study = replaceOnce(study, "if(saved)cards=JSON.parse(saved)", `
+  if(saved){
+    const progress=JSON.parse(saved);
+    cards.forEach((card,i)=>{if(Number.isFinite(progress.due?.[i]))card.due=progress.due[i]});
+    if(Array.isArray(progress.custom))cards.push(...progress.custom.filter(c=>
+      c && typeof c.q==="string" && typeof c.a==="string" &&
+      typeof c.s==="string" && Number.isFinite(c.due)));
+  }`);
+study = replaceOnce(study, "JSON.stringify(cards)",
+  "JSON.stringify({due:cards.slice(0,seed.length).map(c=>c.due),custom:cards.slice(seed.length)})");
 const guard = '<style>html:not([data-reading]) body{display:none!important}</style><script defer src="/reader.js"></script>';
 function protect(html) {
   const result = html.replace(/<title>/i, guard + "<title>")
@@ -34,3 +51,12 @@ export const scripts = new Map([
   ["/account.mjs", read("account.mjs")],
   ["/reader.js", read("gateway/reader.js")]
 ]);
+
+export function renderPage(page, uid) {
+  const html = notes.get(page);
+  if (page !== "/study.html" && page !== "/surgery.html") return html;
+  // Namespace progress on shared browsers. This does not encrypt local user data.
+  const suffix = createHash("sha256").update("mbbs-local-progress:" + uid).digest("hex");
+  return html.replaceAll("mbbs-v1", "mbbs-v1-" + suffix)
+    .replaceAll("mbbs-surgery-v2", "mbbs-surgery-v2-" + suffix);
+}
