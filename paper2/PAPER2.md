@@ -52,7 +52,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — verify the complete Chapter 11 deployment (165 links, 163 distinct answers), then begin Chapter 12 Liver at HAQs p. 23, question 1A surgical anatomy. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — begin Chapter 12 Liver at HAQs p. 23, question 1A surgical anatomy. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -251,6 +251,8 @@ No question category is printed for this section. Unlabelled prompts use SAQ dep
 [Chapter 10 deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50768377768) verified 21 December 2026. Index and ten published chapters matched c46beed. All 144 question links to 142 distinct answers passed in both modes at 360 and 1280 px.
 
 ### Chapter 11 · Gallbladder and pancreas · HAQs pp. 22–23
+
+[Final Chapter 11 deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50790586471) verified 21 December 2026. The index and all eleven published chapters matched ce695d8. All 165 question links to 163 distinct answers passed at 360 and 1280 px in both modes.
 
 - [x] [LAQ 1A gallstone classification](biliary.html#L1), B aetiopathogenesis, clinical features, investigations, complications and management plus Saint’s triad (3 marks), C acute calculous cholecystitis management · SRB 631–638, 640–645, 656–657
 - [x] [LAQ 2 acute pancreatitis](biliary.html#L2) · SRB 675–683 · definition, classification, aetiopathogenesis, clinical features, investigations, treatment and complications
