@@ -2,7 +2,7 @@
 
 Student revision notes pending faculty review. Based on Surgery HAQs, first edition (2025), printed pp. 14–33. A checked chapter means published and verified. Question checks below mean the draft covers the prompt.
 
-[Search published chapters](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/) · Initial directory deployment pending.
+[Search published chapters](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/) · [Initial deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50747650051) verified 21 December 2026. The directory and all seven chapter files matched the commit. Tested 97 links in both modes at 360 and 1280 pixels.
 
 ## Chapter 01 · Thyroid surgery
 
