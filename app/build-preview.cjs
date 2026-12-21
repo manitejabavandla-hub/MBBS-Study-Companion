@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 const output = path.join(__dirname, '.preview-dist');
-const shell = ['index.html','app.css','app.js','study.js','review.js','activity.js','sync.js','assistant.js','sw.js','manifest.webmanifest','icon.svg','180.png','192.png','512.png'].map(name => 'app/'+name);
+const shell = ['index.html','app.css','app.js','study.js','review.js','activity.js','sync.js','assistant.js','today.js','study.webp','sw.js','manifest.webmanifest','icon.svg','180.png','192.png','512.png'].map(name => 'app/'+name);
 const notes = ['index','theory','nutrition','misc','wounds','infections','ulcer','arteries','veins','lymph','skin','burns','neoplasms','surgery'].map(name => name+'.html');
 const paper2 = ['index','thyroid','parathyroid','breast','uppergi','intestine','obstruction','appendix','rectum'].map(name => 'paper2/'+name+'.html');
 const files = [...shell,...notes,...paper2];

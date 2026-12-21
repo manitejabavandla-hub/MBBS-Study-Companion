@@ -5,7 +5,7 @@ const {readFileSync}=require('node:fs');
 const {resolve,extname,sep}=require('node:path');
 const assert=require('node:assert/strict');
 const root=resolve(__dirname,'.preview-dist');
-const types={'.js':'text/javascript','.html':'text/html','.css':'text/css','.png':'image/png',
+const types={'.webp':'image/webp','.js':'text/javascript','.html':'text/html','.css':'text/css','.png':'image/png',
  '.svg':'image/svg+xml','.webmanifest':'application/manifest+json'};
 const server=createServer((req,res)=>{
   const path=resolve(root,'.'+(req.url==='/app/'?'/app/index.html':req.url));
@@ -26,7 +26,13 @@ async function check(engine,base){
       const errors=[];
       page.on('pageerror',err=>errors.push(err.message));
       await page.goto(base);
-      await page.waitForSelector('article');
+      await page.waitForSelector('#today');
+      await page.locator('.feature img').evaluate(img=>img.decode());
+      await fit();
+      await page.click('#editGoal');
+      await page.fill('#goalInput','5');
+      await page.click('#settings button[type=submit]');
+      await page.getByText('0 of 5 reviews').waitFor();
       await fit();
       await page.click('#dock [href="#subjects"]');
       await page.fill('#subjectSearch','obg');
@@ -51,7 +57,9 @@ async function check(engine,base){
       await page.click('#askForm button');
       await page.waitForSelector('#matches details');
       await fit();
-      await page.click('#dock [href="#home"]');
+      await page.click('#dock [href="#today"]');
+      await page.getByText('1 of 5 reviews').waitFor();
+      await page.click('#featuredSubjects a[href="#home"]');
       await page.fill('#search','appendix');
       await page.click('article button:first-of-type');
       await page.click('article a');
@@ -71,6 +79,9 @@ async function check(engine,base){
       await page.context().setOffline(true);
       await page.reload();
       await page.waitForSelector('article');
+      await page.click('#dock [href="#today"]');
+      await page.getByText('1 of 5 reviews').waitFor();
+      await fit();
       await page.click('#dock [href="#review"]');
       await page.getByText(/1 scheduled/).waitFor();
       await page.click('#dock [href="#haqs"]');

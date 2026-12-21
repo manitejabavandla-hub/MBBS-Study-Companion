@@ -62,7 +62,7 @@ function practiceQuestion(q){
 function openReview(){
   const part=location.hash.split('/')[1];
   if(part!==undefined||chosen){
-    $('deck').value=chosen?surgery:subjectNames[Number(part)]||'';
+    $('deck').value=chosen?(chosen.subject||surgery):subjectNames[Number(part)]||'';
     $('topic').value='';
   }
   $('topic').disabled=!!$('deck').value&&$('deck').value!==surgery;
@@ -218,6 +218,7 @@ let lastAlert='',lastDue='';
 function refreshReminders(){
   const {due,later}=queue(allCards());
   const n=due.length;
+  if(globalThis.showToday&&!$('today').hidden)showToday();
   $('dueHome').textContent=n?n+' due':'→';
   $('badge').hidden=!n;
   $('badge').textContent=n;

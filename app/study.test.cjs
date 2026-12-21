@@ -12,7 +12,7 @@ function setup(storage={}){
   const ids=Object.fromEntries([...html.matchAll(/id="(.*?)"/g)].map(m=>[m[1],node()]));
   const filters=[node(),node(),node()];
   ids.qSort.value='top';ids.paper.value='all';
-  const ctx=vm.createContext({document:{createElement:node,getElementById:k=>ids[k],hidden:false,addEventListener(){},
+  const ctx=vm.createContext({document:{createElementNS:(_,tag)=>node(tag),createElement:node,getElementById:k=>ids[k],hidden:false,addEventListener(){},
     querySelectorAll:s=>s.includes('paper-filter')?filters:[],body:{classList:{toggle(){}}}},
     navigator:{onLine:true},history:{replaceState(){}},location:{hash:''},scrollTo(){},setInterval(){},clearInterval(){},
     addEventListener:(k,f)=>(events[k]??=[]).push(f),crypto:globalThis.crypto,URL,Blob,ArrayBuffer,TextEncoder,TextDecoder,
@@ -220,4 +220,54 @@ test('weekly activity merges per device without double counting and accepts olde
   b.run("mergeProgress(parseProgress(JSON.stringify({format:'mbbs-study-1',marks:{},personal:{},reviews:{}})))");
   assert.equal(b.run('activitySummary(Date.now()).count'),3);
   assert.throws(()=>b.run("parseProgress(JSON.stringify({...JSON.parse(data),activity:{bad:23}}))"));
+});
+test('Today opens with real counts, saved chapters and last-read resume',()=>{
+  const {ids,goto,run}=setup({'mbbs-saved':'["burns.html"]','mbbs-recent':'paper2/thyroid.html'});
+  assert.equal(ids.today.hidden,false);
+  assert.equal(ids.chapters.hidden,true);
+  assert.equal(ids.continue.href,'#read/paper2/thyroid.html');
+  assert.equal(ids.quickSavedCount.textContent,'1 chapter');
+  assert.equal(ids.quickHAQ.textContent,'203 questions');
+  assert.equal(ids.goalCount.textContent,'0 of 10 reviews');
+  assert.equal(ids.featuredSubjects.children.length,3);
+  assert.equal(ids.bars.children.length,7);
+  ids.quickSaved.onclick();goto('#home');
+  assert.equal(ids.results.textContent,'1 of 21 sections shown');
+  goto('#today');ids.featuredSubjects.children[0].onclick();goto('#home');
+  assert.equal(ids.results.textContent,'21 of 21 sections shown');
+  assert.equal(run('new Set(subjectSymbols).size'),21);
+});
+test('custom goal and name persist, percent caps at 100, and an exact HAQ resumes',()=>{
+  const q=rows.find(x=>x.title==='Thyroid storm');
+  const {ids,run,storage}=setup({'mbbs-recent':q.path,'mbbs-recentQuestion':q.id});
+  assert.equal(ids.continue.href,'#answer/'+q.id);
+  assert.equal(ids.focusTitle.textContent,q.title);
+  ids.firstName.value='  Student  ';ids.goalInput.value='2';
+  ids.preferences.close=()=>{};
+  ids.settings.onsubmit({preventDefault(){}});
+  run('logReview(Date.now())');
+  const b=setup(storage);
+  assert.equal(b.ids.greeting.textContent,'Hello, Student');
+  assert.equal(b.ids.goalPercent.textContent,'50%');
+  b.run('logReview(Date.now());logReview(Date.now());showToday()');
+  assert.equal(b.ids.goalPercent.textContent,'100%');
+  assert.equal(b.ids.weeklyTotal.textContent,3);
+  assert.equal(b.ids.streak.textContent,'1 day streak');
+  assert.equal(b.run("goalValue('-5')"),10);
+  assert.doesNotMatch(b.run('snapshot()'),/Student/);
+});
+test('review shortcut starts the next due item even after a different deck was selected',()=>{
+  const a=setup();
+  a.goto('#review/1');
+  a.run('reviews[bank[4].id]=schedule(null,"Again",Date.now()-700000)');
+  a.goto('#today');
+  assert.equal(a.ids.quickCards.textContent,'1 due');
+  a.ids.reviewNow.onclick();a.goto('#review');
+  assert.equal(a.run('active.id'),rows[4].id);
+  const face=a.ids.session.children[0];
+  face.children.at(-1).onclick();
+  face.children.at(-1).children[2].onclick();
+  a.goto('#today');
+  assert.equal(a.ids.goalCount.textContent,'1 of 10 reviews');
+  assert.equal(a.ids.goalPercent.textContent,'10%');
 });

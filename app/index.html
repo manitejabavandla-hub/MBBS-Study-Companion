@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#103d45">
+<meta name="theme-color" content="#f5f5f7">
 <title>MBBS Study Companion</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="180.png">
@@ -16,37 +16,77 @@
 <script defer src="activity.js"></script>
 <script defer src="sync.js"></script>
 <script defer src="assistant.js"></script>
+<script defer src="today.js"></script>
 </head>
 <body>
 <p id="warning" role="alert" hidden>Storage is unavailable. Changes may last only until you reload.</p>
 <main id="home">
-<header><img src="icon.svg" width="37" height="37" alt=""><strong>MBBS Companion</strong><button id="theme">Dark mode</button></header>
+<header class="bar">
+<a class="brand" href="#today"><img src="icon.svg" width="36" height="36" alt="">MBBS Companion</a>
+<nav id="dock" aria-label="Main navigation">
+<a href="#today"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="17" rx="4"/><path d="M3 10h18M8 2v5m8-5v5m-8 8h2v2H8z"/></svg>Today</a>
+<a href="#subjects"><svg viewBox="0 0 24 24"><path d="M3 4h7v7H3zM14 4h7v7h-7zM3 15h7v6H3zM14 15h7v6h-7z"/></svg>Subjects</a>
+
+<a href="#haqs"><svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1 7-6-3.5-6 3.5 1-7-5-5 7-1Z"/></svg>HAQs</a>
+<a href="#review"><svg viewBox="0 0 24 24"><path d="M5 9h14q2 0 2 2v8q0 2-2 2H5q-2 0-2-2v-8q0-2 2-2ZM5 5.5h14M8 2h8"/></svg>Cards<span id="badge" hidden></span></a>
+<a href="#tools"><svg viewBox="0 0 24 24"><path d="M10 5q0 8 8 9-8 1-8 9-1-8-9-9 8-1 9-9ZM19 1v8m-4-4h8"/></svg>Tools</a>
+</nav>
+<button id="theme" aria-label="Dark mode"></button>
+</header>
+<section id="today" hidden>
+<div class="dateRow"><div><div id="date"></div><h1 id="greeting">Today</h1></div>
+<div class="streak" title="Consecutive days with a flashcard review"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ff8521" d="M13 1c2 7-4 8-2 13 2-1 4-3 5-6 7 6 5 15-4 15-8 0-11-8-6-14 0 2 1 3 2 3C7 7 12 6 13 1Z"/><path fill="#ffd350" d="M13 13c0 4 4 4 2 8-2 3-8 1-6-3 1-2 3-2 4-5Z"/></svg><span id="streak"></span></div></div>
+<div class="topGrid">
+<section class="feature">
+<img src="study.webp" width="720" height="480" fetchpriority="high" alt="">
+<div class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg><span id="studyLabel">Study notes</span></div>
+<h2 id="focusTitle">General Surgery</h2>
+<p id="focusDetail"></p>
+<a id="continue" class="pill" href="#home"><span id="continueText">View chapters</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+</section>
+<section class="goal tile">
+<div class="row"><h2>Daily goal</h2><button id="editGoal" aria-label="Edit daily goal and name"><svg viewBox="0 0 24 24"><path d="M15 5l4 4M4 16l-1 5 5-1L21 7c2-2-2-6-4-4Z"/></svg></button></div>
+<div class="goalBody">
+<div class="ring"><svg viewBox="0 0 112 112" aria-hidden="true"><circle cx="56" cy="56" r="50"/><circle id="ringFill" cx="56" cy="56" r="50" pathLength="100" stroke-dasharray="0 100"/></svg>
+<div><strong id="goalPercent">0%</strong></div></div>
+<div><strong id="goalCount"></strong><p id="goalHint"></p><a href="#review" id="reviewNow">Review cards</a></div>
+</div>
+</section>
+</div>
+<dialog id="preferences" aria-labelledby="prefTitle">
+<form id="settings">
+<h2 id="prefTitle">Personalise Today</h2>
+<label>First name (optional)<input type="text" id="firstName" maxlength="22" autocomplete="given-name"></label>
+<label>Daily flashcard reviews<input id="goalInput" type="number" inputmode="numeric" min="1" max="500" required></label>
+<p>Each rating counts as one review. Review at least once a day to keep your streak. Days reset at midnight IST.</p>
+<p>Your name and goal stay on this device.</p>
+<div class="row"><button type="button" id="cancelGoal">Cancel</button><button class="pill" type="submit">Save</button></div>
+</form>
+</dialog>
+<h2 class="sectionTitle">Quick access</h2>
+<div class="quick">
+<a href="#haqs"><svg class="glyph gold" viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1 7-6-3.5-6 3.5 1-7-5-5 7-1Z"/></svg><span>Exam HAQs<small id="quickHAQ"></small></span></a>
+<a href="#review" id="quickReview"><svg class="glyph violet" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M5 5.5h14M8 2h8"/></svg><span>Flashcards<small id="quickCards"></small></span></a>
+<a href="#home" id="quickSaved"><svg class="glyph pink" viewBox="0 0 24 24"><path d="M5 5q0-2 2-2h10q2 0 2 2v16l-7-5-7 5Z"/></svg><span>Saved<small id="quickSavedCount"></small></span></a>
+<a href="#tools"><svg class="glyph aqua" viewBox="0 0 24 24"><path d="M10 5q0 8 8 9-8 1-8 9-1-8-9-9 8-1 9-9ZM19 1v8m-4-4h8"/></svg><span>Study assistant<small>Ask your notes</small></span></a>
+</div>
+<div class="bottomGrid">
+<section><div class="row sectionTitle"><h2>Subjects</h2><a href="#subjects">See all</a></div><div id="featuredSubjects" class="tile"></div></section>
+<section><div class="row sectionTitle"><h2>Activity</h2><span>Last 7 days</span></div>
+<div class="tile activity"><div><strong id="weeklyTotal"></strong> <span id="weekLabel"></span></div><div id="bars"></div></div></section>
+</div>
+</section>
 <section id="chapters">
+<a class="crumb" href="#subjects">‹ Subjects</a>
 <section class="hero">
-<small>FINAL YEAR &nbsp; / &nbsp; THEORY</small>
+<small>Final year · Theory</small>
 <h1>General Surgery</h1>
 <div id="status" role="status"></div>
 <progress id="meter" aria-label="Revision progress"></progress>
 <a id="resume" hidden></a>
-<svg class="art" viewBox="0 0 172 160" fill="none" aria-hidden="true">
-<circle cx="88" cy="83" r="74" fill="#ffffff" opacity=".06"/>
-<g transform="rotate(-12 80 90)">
-<rect x="30" y="40" width="96" height="114" rx="10" fill="#092f38"/>
-<rect x="30" y="35" width="96" height="114" rx="9" fill="#6aae9c"/>
-<rect x="34" y="38" width="90" height="107" rx="7" fill="#f6ebcb"/>
-<rect x="30" y="30" width="96" height="109" rx="8" fill="#b5efda"/>
-<path d="M44 31v107" stroke="#69b49e" stroke-width="3"/>
-<path d="M62 54h40M62 62h26" stroke="#277b72" stroke-width="4" stroke-linecap="round"/>
-<path d="M77 85v24m-12-12h24" stroke="#277b72" stroke-width="9"/>
-<path d="M94 139v14l6-4 6 4v-14" fill="#f0b25d"/>
-</g>
-<path d="M104 24c-7 3-13 6-10 16l6 14c6 15 31 9 30-9l-1-14q-1-11-12-10" stroke="#fdf1d1" stroke-width="5"/>
-<path d="M116 63c3 29 34 8 36 30 2 24-37 40-42 11" stroke="#103d45" stroke-width="7"/>
-<g fill="#efaf55"><circle cx="105" cy="24" r="5"/><circle cx="117" cy="21" r="5"/><circle cx="109" cy="98" r="11" stroke="#15444b" stroke-width="4"/></g>
-</svg>
 </section>
 <div class="shortcuts"><a href="#haqs">Exam HAQs <b id="haqCount"></b></a><a href="#review">Flashcards <b id="dueHome">→</b></a></div>
-<div class="row"><h2>Chapters</h2><a href="#subjects">All subjects →</a></div>
+<h2 class="sectionTitle">Chapters</h2>
 <input type="search" id="search" placeholder="Search chapters across both papers" aria-label="Search chapters">
 <div class="paper-filter">
 <nav aria-label="Study filters"><button>All</button><button>Saved</button><button>Completed</button></nav>
@@ -128,13 +168,7 @@
 </section>
 <footer>Student revision notes await faculty review. Full chapters require a connection.</footer>
 <a href="#review" id="reminder" hidden role="status"></a>
-<nav id="dock" aria-label="Main navigation">
-<a href="#subjects"><svg viewBox="0 0 24 24"><path d="M3 4h7v7H3zM14 4h7v7h-7zM3 15h7v6H3zM14 15h7v6h-7z"/></svg>Subjects</a>
-<a href="#home"><svg viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg>Chapters</a>
-<a href="#haqs"><svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1 7-6-3.5-6 3.5 1-7-5-5 7-1Z"/></svg>HAQs</a>
-<a href="#review"><svg viewBox="0 0 24 24"><path d="M3 9h18v12H3zM5 5h14M8 2h8M9 15h6"/></svg>Cards<span id="badge" hidden></span></a>
-<a href="#tools"><svg viewBox="0 0 24 24"><path d="M12 2q0 10 10 10-10 0-10 10 0-10-10-10 10 0 10-10Z"/></svg>Tools</a>
-</nav>
+
 </main>
 <section id="reader" hidden aria-label="Chapter reader">
 <header><a href="#home" id="back">‹ Chapters</a><strong id="title"></strong><a id="original" target="_blank" rel="noopener">Original ↗</a></header>

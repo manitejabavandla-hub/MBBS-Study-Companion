@@ -110,7 +110,7 @@ function render(){
   $('reader').hidden=idx<0;
   if(idx<0){paint();return}
   $('back').href=question?(globalThis.answerOrigin||'#haqs'):'#home';
-  $('back').textContent=question?({'#review':'‹ Cards','#tools':'‹ Tools'}[$('back').hash]||'‹ HAQs'):'‹ Chapters';
+  $('back').textContent=question?({'#today':'‹ Today','#review':'‹ Cards','#tools':'‹ Tools'}[$('back').hash]||'‹ HAQs'):'‹ Chapters';
   const title=titles.get(path);
   $('title').textContent=title;
   $('original').href=source(path);
@@ -149,6 +149,7 @@ function render(){
     }
     recent=path;
     write('recent',path);
+    write('recentQuestion',question?question.id:'');
     doc.addEventListener('click',event=>{
       const a=event.target.closest('a[href]');
       if(!a||a.getAttribute('href').startsWith('#')) return;
@@ -164,9 +165,11 @@ function render(){
 }
 function theme(dark){
   document.body.classList.toggle('dark',dark);
-  $('theme').textContent=dark?'Light mode':'Dark mode';
+  $('theme').setAttribute('aria-label',dark?'Light mode':'Dark mode');
+  $('theme').title=dark?'Light mode':'Dark mode';
+  document.querySelector?.('meta[name="theme-color"]')?.setAttribute('content',dark?'#101114':'#f5f5f7');
 }
-theme(read('theme')==='dark');
+theme(read('theme')==='dark'||(!read('theme')&&globalThis.matchMedia?.('(prefers-color-scheme: dark)').matches));
 $('theme').onclick=()=>{
   const dark=!document.body.classList.contains('dark');
   theme(dark);
