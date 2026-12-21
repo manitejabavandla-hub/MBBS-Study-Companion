@@ -1,1 +1,16 @@
-const CACHE='mbbs-shell-v1';self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(['./','./index.html','./manifest.webmanifest','./icon.svg']))));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('mbbs-shell-')&&k!==CACHE).map(k=>caches.delete(k))))));self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||!u.pathname.startsWith(new URL(self.registration.scope).pathname))return;e.respondWith(fetch(e.request).catch(()=>caches.match(e.request).then(r=>r||Response.error())))});
+const cacheName = 'mbbs-shell-v2';
+const shell = ['./','./index.html','./app.css','./app.js','./manifest.webmanifest','./icon.svg','./180.png','./192.png','./512.png'];
+const scope = self.registration.scope;
+const allowed = new Set(shell.map(path => new URL(path,scope).href));
+self.addEventListener('install', event => event.waitUntil(
+  caches.open(cacheName).then(cache => cache.addAll(shell))
+));
+self.addEventListener('activate', event => event.waitUntil(caches.delete('mbbs-shell-v1')));
+self.addEventListener('fetch', event => {
+  const req = event.request;
+  if (req.method !== 'GET' || !allowed.has(req.url)) return;
+  event.respondWith(fetch(req).catch(async () => {
+    const cache = await caches.open(cacheName);
+    return await cache.match(req) || Response.error();
+  }));
+});
