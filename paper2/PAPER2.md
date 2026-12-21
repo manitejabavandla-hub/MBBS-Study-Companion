@@ -46,7 +46,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — verify intestine.html on GitHub Pages with all 11 links before Chapter 06. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — start Chapter 06, Intestinal obstruction, HAQs p. 19, LAQ 1A definition and classification (SRB pp. 908–909). Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -133,7 +133,7 @@ The combined SAQ and VSAQ section restarts at question 1 after GAVE. Preserve al
 - [x] 7 premalignant conditions of colon, 8 Dukes staging of colorectal cancer
 - [x] 9 colonic diverticula, 10 amoeboma
 
-[Small and large intestine](intestine.html) · 11 combined short answers and five original diagrams. Local search and all answer links checked in both modes at 360 and 1280 pixels. Faculty review pending. Deployment pending.
+[Small and large intestine](intestine.html) · 11 combined short answers and five original diagrams. Local search and all answer links checked in both modes at 360 and 1280 pixels. Faculty review pending. [Published chapter](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/intestine.html) verified 21 December 2026 after [successful deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50728315140). HTTP 200, byte-identical to the commit. All 11 links retested in both modes at both widths.
 
 - [SAQ 1 · Abdominal tuberculosis](intestine.html#S1)
 - [SAQ 2A · Ulcerative colitis](intestine.html#S2A)
@@ -147,6 +147,16 @@ The combined SAQ and VSAQ section restarts at question 1 after GAVE. Preserve al
 - [SAQ 9 · Colonic diverticula and diverticulitis](intestine.html#S9)
 - [SAQ 10 · Amoeboma](intestine.html#S10)
 
+### Chapter 06 checklist · Intestinal obstruction · HAQs p. 19
+
+- [ ] LAQ 1A definition and classification, 1B acute intestinal obstruction (aetiology, clinical features, diagnosis and management)
+- [ ] 2 sigmoid volvulus (precipitating factors, clinical features, diagnosis and treatment)
+- [ ] 3 “Diverticulum” (site unspecified in the HAQ, clarify scope against SRB), 4 causes of adhesions
+- [ ] 5 intussusception (definition, types, aetiopathogenesis, clinical features, investigations and treatment)
+- [ ] 6 Hirschsprung disease or congenital megacolon
+- [ ] 7A Ladd’s band, 7B volvulus neonatorum, 7C meconium ileus, 7D imperforate anus
+- [ ] 8 paralytic ileus, 9 causes of intestinal obstruction
+
 ## Part A · Systemic surgery · 50 marks
 
 The gastrointestinal tract heading begins on p. 17. Chapter order follows the question pages.
@@ -155,7 +165,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 - [x] Parathyroid and adrenals · 15 · published, faculty review pending
 - [x] Breast · 16 · published, faculty review pending
 - [x] Oesophagus and stomach · 17–18 · published, faculty review pending
-- [ ] Small intestine and large intestine · 18
+- [x] Small intestine and large intestine · 18 · published, faculty review pending
 - [ ] Intestinal obstruction · 19
 - [ ] Appendix · 19
 - [ ] Rectum and anal canal · 20
