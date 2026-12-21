@@ -652,4 +652,6 @@ Six entries. Both starred USG prompts are under Q1 including the 3-mark EUS focu
 
 04 Upper GI · Reviewed S8A–S14 against HAQs p. 17. S8A–S11 prioritise stabilisation where necessary and group investigations under management. S12 and S14 retain focused anatomy and operative content. S13A preserves the 3m annotation at combined depth. S13B separates resuscitation, diagnosis, endoscopic control and surgical rescue. Removed repeated S7C heading. Rebuilding the index produced no further change.
 
-Next · Verify Upper GI S7C–S14 on Pages, then continue 04 Upper GI S15 on p. 18 and remaining audits through 11. AETCOM lacks a separate question list. Shared urology reuse awaits coordination with Paper I. Student revision notes pending faculty review.
+Verified e9f15e94 · Pages index and Upper GI matched main. All 30 Upper GI links, open entries and tree connectors passed both modes at 360 and 1280 px.
+
+Next · Continue 04 Upper GI S15 Mallory–Weiss syndrome on p. 18 and remaining audits through 11. AETCOM lacks a separate question list. Shared urology reuse awaits coordination with Paper I. Student revision notes pending faculty review.
