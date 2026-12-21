@@ -149,6 +149,12 @@ Chapter 12 commit b2804660cebf1de478b6fe837e632371d1072ff4 verified. Pages 50863
 
 HAQ p. 8 Q1–5 including 3-mark oncogenes. Five matching answers with clinical and pathological staging tree, specimen diagram and marker and oncogene trees. Checked SRB pp. 266–274 by section and NCI/RadiologyInfo sources. No dedicated SRB account of general oncogene activation verified. Mobile and live checks pending.
 
+Chapter 13 commit 6980f2d691d5bb88ec078badb86f0a1c66ff54d0 verified. Pages run 50863721902 succeeded.
+
+### 14 · Swellings
+
+HAQ p. 9 Q1A/B (15/6), Q2A, Q2B (3), Q3, Q4, Q5 (3) and Q6 (3) checked. Seven matching entries with six branching trees and an original section through an epidermoid cyst. Clarified the classical term sebaceous cyst, acute drainage versus definitive excision and reasons for recurrence. Selected printed SRB pp. 68–77, 80, 82 checked, contemporary sources linked in both versions. Student notes pending faculty review. Deployment, live rendering, mobile and handwriting length checks pending.
+
 ### Next checkpoint
 
-Check 08–13 publication. Next Chapter 14 Swellings p. 9 Q1A classification of cysts followed by Q1B epidermoid cyst. 14–23 await publication.
+Verify 08–14 publication. Resume p. 9 Chapter 15 oral cavity and faciomaxillary diseases Q1 ranula, including continuation before the next chapter. Chapters 15–23 await publication.
