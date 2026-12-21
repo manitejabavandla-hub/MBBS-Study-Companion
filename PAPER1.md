@@ -129,6 +129,14 @@ HAQ p. 7 Q1–5. Five matching entries, 11 trees, retained staging diagram and a
 
 Live review, mobile layout and handwritten length still pending.
 
+Pages 09 run 50805501338 succeeded. Chapter 10 commit de52c8eaacb0324bc325b11db32e97bd0c90c508 verified, Pages 50805701718 succeeded.
+
+### 11 · Skin tumours
+
+HAQ p. 7 Q1–5 including both 6/3 versions. Five matching answers, 13 trees, retained Breslow illustration and added rolled-edge profile. SRB printed sections 280–294 and contemporary melanoma management, nodal staging, basal and squamous histology reviewed. Shortened repetitive examination and staging text.
+
+Live review, mobile layout and handwritten length still pending.
+
 ### Next checkpoint
 
-Check 08–10 publication then 11 skin tumours p. 7 Q1 melanoma aetiology, clinical features and management. Chapters 11–13 pending review, 14–23 pending publication.
+Verify 08–11 live. Next 12 HAQ p. 8 Q1A definition and classification of burns. Preserve richer inline material and correct Q2 to 3 marks. Then 13 and new chapters 14–23.
