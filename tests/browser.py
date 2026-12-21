@@ -18,6 +18,7 @@ GATEWAY = "http://127.0.0.1:8812"
 HOME = "http://127.0.0.1:9099/MBBS-Study-Companion/"
 AUTH = "http://127.0.0.1:9099"
 CDN = "https://www.gstatic.com/firebasejs/13.5.1/"
+STAGE = "--stage" in sys.argv
 SDK = {
     "firebase-app.js": "5e91c45ba27eba8764731a071d7892413bd3aede7d5ea3ad718bbb82c61b9115",
     "firebase-auth.js": "ff4b1670d5e7b94fb34f9cb5e74268bba34cbc7c3820898ff5c50dd7afeac2a7",
@@ -25,21 +26,37 @@ SDK = {
 FILES = {p.relative_to(ROOT).as_posix(): p for p in ROOT.rglob("*.html")
          if p.parent in (ROOT, ROOT / "paper2")}
 FILES["account.mjs"] = ROOT / "account.mjs"
+if STAGE:
+    HOME += "staging/"
+    FILES = {p.name: p for p in (ROOT / "staging").iterdir()}
+    SDK["firebase-firestore-lite.js"] = "ef7cd75a1347fd49b53c2e77c6f941b2e1b5ec1a8319bf80ac979ea3202f8fb9"
 # Only the SDK entry points are wrapped. The HTML and account module run unchanged.
 WRAPPERS = {
     "firebase-app.js": """
         export * from './real-firebase-app.js';
         import {initializeApp as init} from './real-firebase-app.js';
-        export function initializeApp(config) {
+        export function initializeApp(config, name) {
           if (config.projectId !== 'mbbs-study-companion') throw Error('Unexpected target');
           return init({projectId:'demo-mbbs-local',apiKey:'fake-key',
-            appId:'1:123:web:demo',authDomain:'demo-mbbs-local.firebaseapp.com'});
+            appId:'1:123:web:demo',authDomain:'demo-mbbs-local.firebaseapp.com'}, name);
+        }""",
+    "firebase-firestore-lite.js": """
+        export * from './real-firebase-firestore-lite.js';
+        import * as F from './real-firebase-firestore-lite.js';
+        let db;
+        export function getFirestore(app) {
+          if (!db) {
+            db = F.getFirestore(app);
+            F.connectFirestoreEmulator(db,"127.0.0.1",8080);
+          }
+          return db;
         }""",
     "firebase-auth.js": """
         export * from './real-firebase-auth.js';
         import * as A from './real-firebase-auth.js';
         export function getAuth(app) {
           const auth = A.getAuth(app);
+          if (app.name === "mbbs-staging") globalThis.testAuth = auth;
           A.connectAuthEmulator(auth,'http://127.0.0.1:9099',{disableWarnings:true});
           return auth;
         }"""
@@ -72,6 +89,54 @@ def load_sdk():
     return files
 
 
+def test_database(page, el):
+    uid = page.evaluate("testAuth.currentUser.uid")
+    assert page.evaluate("testAuth.app.name") == "mbbs-staging"
+    page.click("#save")
+    expect(page.locator("#result")).to_have_text("Test profile saved.", timeout=12000)
+    page.click("#list")
+    expect(page.locator("#result")).to_have_text("Administrator access required.")
+    assert page.evaluate("""async cdn => {
+        const F = await import(cdn+"firebase-firestore-lite.js");
+        const db = F.getFirestore(testAuth.app);
+        const uid = testAuth.currentUser.uid;
+        const own = F.doc(db,"mbbsTestProfiles",uid);
+        const tests = [
+          () => F.setDoc(F.doc(db,"mbbsAdmins",uid),{enabled:true}),
+          () => F.getDoc(F.doc(db,"mbbsTestProfiles","other")),
+          () => F.getDocs(F.query(F.collection(db,"mbbsTestProfiles"),F.limit(25))),
+          () => F.setDoc(own,{name:"A",role:"admin",updatedAt:F.serverTimestamp()}),
+          () => F.setDoc(own,{name:"A",updatedAt:new Date(0)}),
+          () => F.deleteDoc(F.doc(db,"mbbsTestProfiles","other")),
+          () => F.getDoc(F.doc(db,"notes","private"))
+        ];
+        const results = [];
+        for (const attempt of tests) {
+          try { await attempt(); results.push("allowed"); }
+          catch(e) { results.push(e.code); }
+        }
+        return results;
+    }""", CDN) == ["permission-denied"] * 7
+    target = ("http://127.0.0.1:8080/v1/projects/demo-mbbs-local/databases/(default)"
+              "/documents/mbbsAdmins/" + uid)
+    def role(value):
+        req = Request(target, method="PATCH", data=json.dumps({
+            "fields":{"enabled":{"booleanValue":value}}}).encode(),
+            headers={"Authorization":"Bearer owner","Content-Type":"application/json"})
+        with build_opener(ProxyHandler({})).open(req,timeout=5) as response:
+            assert response.status == 200
+    role(True)
+    page.click("#list")
+    expect(page.locator("#profiles")).to_contain_text("Updated student")
+    role(False)
+    page.click("#list")
+    expect(page.locator("#result")).to_have_text("Administrator access required.")
+    expect(page.locator("#profiles li")).to_have_count(0)
+    page.click("#remove")
+    expect(page.locator("#result")).to_contain_text("Test profile removed")
+    print("PASS owner profile, seven denied requests, console grant, admin listing and revocation", flush=True)
+
+
 def run(browser, width, sdk):
     mobile = width <= 768
     ctx = browser.new_context(viewport={"width": width, "height": 844 if mobile else 900},
@@ -83,14 +148,17 @@ def run(browser, width, sdk):
 
     def route(r):
         url = r.request.url
+        if STAGE and url.startswith("http://127.0.0.1:8080/"):
+            response = r.fetch()
+            return r.fulfill(response=response, headers={**response.headers,"access-control-allow-origin":urlparse(HOME).scheme+"://"+urlparse(HOME).netloc})
         if url.startswith(GATEWAY + "/"):
             return r.continue_()
         if url.startswith(AUTH + "/") and not url.startswith(HOME):
             return r.continue_()
         if url.startswith(HOME):
-            name = urlparse(url).path.removeprefix("/MBBS-Study-Companion/") or "index.html"
+            name = urlparse(url).path.removeprefix(urlparse(HOME).path) or "index.html"
             if name in FILES:
-                return r.fulfill(path=FILES[name], content_type="text/javascript" if name.endswith(".mjs")
+                return r.fulfill(path=FILES[name], content_type="text/javascript" if name.endswith((".mjs", ".js"))
                                  else "text/html; charset=utf-8")
         if url.startswith(CDN):
             if offline:
@@ -121,6 +189,9 @@ def run(browser, width, sdk):
                 data = data.replace(b'"gapi_onload"', ('"' + callback[1] + '"').encode())
             return r.fulfill(body=data, content_type="text/javascript")
         # The emulator's Google account picker references optional styling on third-party CDNs.
+        if url.startswith("https://apis.google.com/") and r.request.resource_type != "script":
+            # Block optional GAPI diagnostics. No non-script traffic leaves the browser.
+            return r.abort()
         if urlparse(url).hostname not in ("unpkg.com", "fonts.googleapis.com", "fonts.gstatic.com",
                                          "cdnjs.cloudflare.com", "lh3.googleusercontent.com"):
             blocked.append(urlparse(url).hostname)
@@ -181,6 +252,9 @@ def run(browser, width, sdk):
         status("Profile saved")
         page.reload()
         expect(el("display")).to_have_text("Updated student")
+        if STAGE:
+            test_database(page, el)
+            check_width()
         other = ctx.new_page()
         other.goto(HOME)
         expect(other.locator("#account-address")).to_have_text(email)
@@ -217,6 +291,11 @@ def run(browser, width, sdk):
         expect(el("guest")).to_be_visible()
         print("PASS simulated Google provider popup", flush=True)
 
+        if STAGE:
+            expect(page.locator("#tools")).to_be_hidden()
+            assert not page.locator("#cards, #finder, #profiles li").count()
+            assert not errors and not blocked, (errors, blocked)
+            return
         expect(page.locator("#progress")).to_contain_text("12 cards due")
         page.select_option("#subject", label="Surgery")
         expect(page.locator("#progress")).to_contain_text("3 cards due")
@@ -308,7 +387,7 @@ if __name__ == "__main__":
             raise RuntimeError("Local gateway startup timed out")
         with sync_playwright() as pw:
             for engine, widths in (("chromium", (360, 1280)), ("webkit", (390, 768))):
-                if len(sys.argv) > 1 and engine not in sys.argv:
+                if set(sys.argv) & {"webkit","chromium"} and engine not in sys.argv:
                     continue
                 path = os.getenv("CHROMIUM_PATH") if engine == "chromium" else None
                 browser = getattr(pw, engine).launch(executable_path=path)

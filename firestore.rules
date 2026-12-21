@@ -1,0 +1,33 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function verified() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.firebase.sign_in_provider in ['google.com', 'password'];
+    }
+    function admin() {
+      return verified()
+        && get(/databases/$(database)/documents/mbbsAdmins/$(request.auth.uid)).data.enabled == true;
+    }
+    match /mbbsAdmins/{uid} {
+      allow get: if verified() && request.auth.uid == uid;
+      // Only the console or a trusted administrator can grant membership.
+    }
+    match /mbbsTestProfiles/{uid} {
+      allow get: if verified() && (request.auth.uid == uid || admin());
+      allow list: if admin() && request.query.limit <= 25;
+      allow create, update: if verified() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['name', 'updatedAt'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0
+        && request.resource.data.name.size() <= 100
+        && request.resource.data.updatedAt == request.time;
+      allow delete: if verified() && request.auth.uid == uid;
+    }
+    // No web client access to any other path, including notes and leases.
+    match /{path=**} {
+      allow read, write: if false;
+    }
+  }
+}

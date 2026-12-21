@@ -22,3 +22,15 @@ The browser command starts and stops the separate gateway on 127.0.0.1 port 8812
 Run `python tests/privacy.py` after installing Playwright. Leave SDK_DIR unset to fetch only the public Google tag, or provide gtag.js in the local asset directory. The runner changes the disabled switch solely in memory, supplies synthetic fields, serves the frame from a simulated second origin, intercepts every collection request and checks submitted fields, opt-in and withdrawal. No live reporting is asserted. Tag behavior can change, so inspect the requests again before each release.
 
 The optional bridge in privacy/analytics.html requires a separate trusted origin. Its planned URL is https://mbbs-study-companion.web.app/analytics.html on the existing project. Verify existing Hosting content and domain ownership before staging. Do not overwrite an existing site. Require a response CSP frame-ancestors directive limited to the authorized Pages origin. No public analytics tag runs until the host switch is enabled, the user opts in and the parent and frame confirm their origins. The private reader disables collection independently. The tag can send standard page views, pseudonymous device and connection data even with fixed custom event names. Confirm enhanced measurement, data redaction and privacy settings in GA4. Test that no real form fields, identity data, links with parameters or titles containing identifiers are sent. The simulation does not prove universal anonymity.
+
+## iPad staging and Firestore
+
+Run the above package installation first. Use Java 25 for this Firestore emulator. Regenerate the staging account panel after any changes to index.html or account.mjs. No project registration or production credentials are required.
+
+```sh
+python tests/build-staging.py
+git diff --exit-code -- staging
+npx --yes firebase-tools@16.0.1 emulators:exec --only auth,firestore --project demo-mbbs-local "node tests/firestore-access.mjs && python tests/browser.py --stage"
+```
+
+The staging test uses Firebase Lite with loopback emulator routing and a Playwright relay for cross-port Firestore requests. It tests SDK and rules behavior, not production CORS. The emulator fixture grants a disposable role and removes it. Never use emulator credentials on a real project. Re-run the normal browser suite without --stage for the existing homepage and gateway. Only the three static staging files belong on the Pages test path. See [the iPad guide](../IPAD_SETUP.md) for the manual console operations.
