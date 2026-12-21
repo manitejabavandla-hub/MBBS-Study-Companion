@@ -9,7 +9,7 @@ export async function runTests(source,html,baseline){
  class TestURL{constructor(value,base){if(value==="./"&&base)value=base.slice(0,base.lastIndexOf("/")+1);const m=/^(https?:)\/\/([^/]+)(\/.*)?$/.exec(value);if(!m)throw Error("invalid URL");this.protocol=m[1];this.hostname=m[2];this.href=value}}
  async function setup(o={}){
   const nodes=new Map(ids.map(id=>[id,{id,value:"",hidden:true,disabled:false,checked:false,dataset:{},textContent:"",removeAttribute(k){delete this[k]},addEventListener(){},checkValidity(){return this.value.includes("@")},focus(){}}]));
-  const el=id=>nodes.get("account-"+id),document={getElementById:id=>nodes.get(id),querySelectorAll:()=>[...nodes.values()].filter(n=>n.id!=="account-analytics")};
+  const el=id=>nodes.get("account-"+id),document={addEventListener(){},getElementById:id=>nodes.get(id),querySelectorAll:()=>[...nodes.values()].filter(n=>n.id!=="account-analytics")};
   const store=new Map(o.consent?[["mbbs-analytics-consent","yes"]]:[]),localStorage={getItem:k=>store.get(k)??null,setItem:(k,v)=>store.set(k,v),removeItem:k=>store.delete(k)};
   const calls=[],auth={currentUser:o.user||null};let observer,fail;
   const emit=u=>{auth.currentUser=u;observer?.(u)},err=code=>Object.assign(Error(code),{code}),user=(email,verified=false)=>({uid:"mock",email,emailVerified:verified,displayName:"",photoURL:null});
@@ -24,7 +24,7 @@ export async function runTests(source,html,baseline){
   const loadSDK=async url=>{if(o.offline)throw Error("offline");if(url.endsWith("firebase-app.js"))return{initializeApp:()=>({})};if(url.endsWith("firebase-auth.js"))return sdk;calls.push("analytics-import");throw Error("unexpected analytics")};
   const code=source.replaceAll("import.meta.url",JSON.stringify("https://test.invalid/account.mjs")).replace(/\bimport\(/g,"loadSDK(").replace(/void start\(\);\s*$/,"return start();");
   assert(code.endsWith("return start();"),"transform failed");
-  await new Function("document","localStorage","location","loadSDK","URL",code)(document,localStorage,{search:"",hash:""},loadSDK,TestURL);
+  await new Function("document","localStorage","location","loadSDK","URL","setTimeout",code)(document,localStorage,{search:"",hash:""},loadSDK,TestURL,()=>0);
   return{el,calls,emit,fail,store,click:async id=>{await el(id).onclick()},submit:async()=>{el("form").onsubmit({preventDefault(){}});for(let j=0;j<20;j++)await Promise.resolve()},fill:()=>{el("email").value="student@example.invalid";el("password").value="fake-password";el("name").value="Student Name"}};
  }
  async function test(n,f){await f();results.push(n)}

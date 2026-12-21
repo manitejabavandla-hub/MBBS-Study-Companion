@@ -1,0 +1,12 @@
+node_modules/
+*.sqlite
+*.sqlite-*
+.env
+.env.*
+*-debug.log
+*.log
+__pycache__/
+.firebase/
+*.pem
+*service-account*.json
+*firebase-adminsdk*.json
