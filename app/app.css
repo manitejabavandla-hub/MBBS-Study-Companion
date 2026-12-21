@@ -5,7 +5,7 @@ body.dark{--paper:#163036;--line:#34545a;--accent:#95e8ce;--muted:#b2caca;backgr
 main{width:min(960px,100%);margin:auto;padding:16px clamp(14px,4vw,36px)}
 header,nav,.controls,article{display:flex;align-items:center;gap:8px}
 header strong{flex:1;line-height:1.25}
-button,input,.controls a{background:var(--paper);color:inherit;border:1px solid var(--line);border-radius:12px;font:inherit;padding:10px;min-height:44px}
+button,input,select,.controls a{background:var(--paper);color:inherit;border:1px solid var(--line);border-radius:12px;font:inherit;padding:10px;min-height:44px}
 button,summary{cursor:pointer}
 button,.controls a,header a{font-size:14px;font-weight:600}
 button[aria-pressed=true]{background:#10685d;color:white;border-color:transparent}
@@ -48,4 +48,15 @@ iframe{border:none;width:100%;height:100%;background:white;color-scheme:light}
   .controls button{padding-inline:6px}
   article{gap:4px;padding:6px}
   article button{flex-shrink:0}
+}
+
+/* Keep paper filters and reader actions usable on narrow phones. */
+.paper-filter{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.paper-filter label,#results{font-size:14px;color:var(--muted)}
+.paper-filter select{flex:1;min-width:120px;max-width:220px}
+#results{margin:10px 0 0}
+.controls button{min-width:0;white-space:normal}
+@media(max-width:380px){
+  .controls{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1.4fr) auto}
+  .controls a{padding-inline:3px}
 }

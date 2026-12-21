@@ -17,13 +17,15 @@
 <section class="hero">
 <small>FINAL YEAR &nbsp; / &nbsp; THEORY</small>
 <h1>General Surgery</h1>
-<div id="status"></div>
+<div id="status" role="status"></div>
 <progress id="meter" aria-label="Revision progress"></progress>
 <a id="resume" hidden></a>
 </section>
 <p id="warning" hidden>Storage is unavailable. Changes may last only until you reload.</p>
 <input type="search" id="search" placeholder="Search chapters across both papers" aria-label="Search chapters">
 <nav aria-label="Study filters"><button>All</button><button>Saved</button><button>Completed</button></nav>
+<div class="paper-filter"><label for="paper">Paper</label><select id="paper"><option value="all">Both papers</option><option value="1">Paper I</option><option value="2">Paper II</option></select><button id="clear" hidden>Clear filters</button></div>
+<p id="results" role="status"></p>
 <div id="library"></div>
 <details><summary>Install on your phone</summary>
 <p>Open the hosted app in Safari and choose Share → Add to Home Screen, or use Install app in the Chrome menu on Android.</p></details>
@@ -32,6 +34,6 @@
 <section id="reader" hidden aria-label="Chapter reader">
 <header><a href="#home">‹ Library</a><strong id="title"></strong><a id="original" target="_blank" rel="noopener">Original ↗</a></header>
 <div id="page"></div>
-<div class="controls"><a id="prev">‹ Prev</a><button id="finish"></button><a id="next">Next ›</a></div>
+<div class="controls"><a id="prev">‹ Prev</a><button id="bookmark" aria-label="Bookmark chapter"></button><button id="finish"></button><a id="next">Next ›</a></div>
 </section>
 </body></html>

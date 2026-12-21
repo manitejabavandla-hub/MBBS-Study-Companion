@@ -18,10 +18,10 @@ test('activation removes only obsolete shell caches before claiming clients', as
   });
   let activation;
   handlers.activate({waitUntil: promise => {activation = promise}});
-  assert.deepEqual(calls, ['mbbs-shell-v1','mbbs-shell-v2','mbbs-shell-v3']);
+  assert.deepEqual(calls, ['mbbs-shell-v1','mbbs-shell-v2','mbbs-shell-v3','mbbs-shell-v4']);
   finishDelete();
   await activation;
-  assert.deepEqual(calls, ['mbbs-shell-v1','mbbs-shell-v2','mbbs-shell-v3','claim']);
+  assert.deepEqual(calls, ['mbbs-shell-v1','mbbs-shell-v2','mbbs-shell-v3','mbbs-shell-v4','claim']);
 });
 
 test('offline fallback is limited to exact public shell GET requests', async () => {
@@ -31,7 +31,7 @@ test('offline fallback is limited to exact public shell GET requests', async () 
     URL, Response, self: {registration: {scope}, addEventListener: (name, fn) => handlers[name] = fn},
     fetch: async () => {throw new Error('offline')},
     caches: {open: async key => {
-      assert.equal(key, 'mbbs-shell-v4');
+      assert.equal(key, 'mbbs-shell-v5');
       return {match: async req => req.url === scope ? cached : undefined};
     }}
   });

@@ -66,16 +66,21 @@ function paint(){
     $('resume').textContent='Resume · '+titles.get(recent)+' →';
   }
   const query=$('search').value.trim().toLowerCase();
+  const paperChoice=$('paper').value;
+  let matches=0;
+  $('clear').hidden=!query&&filter===0&&(!paperChoice||paperChoice==='all');
   document.querySelectorAll('nav button').forEach((button,i)=>{
     button.setAttribute('aria-pressed',filter===i);
     button.onclick=()=>{filter=i;paint()};
   });
   papers.forEach((paper,i)=>{
+    if(paperChoice&&paperChoice!=='all'&&paperChoice!==String(i+1)) return;
     const grid=element('div','');
     grid.className='grid';
     paper.forEach(([path,title],j)=>{
       if(filter===1&&!saved.has(path)||filter===2&&!done.has(path)) return;
       if(!(title+' '+path).toLowerCase().includes(query)) return;
+      matches++;
       const card=element('article','');
       const link=element('a',title);
       link.href=route(path);
@@ -91,7 +96,8 @@ function paint(){
     });
     if(grid.children.length) box.append(element('h2',i?'Paper II':'Paper I'),grid);
   });
-  if(!box.children.length) box.append(element('p',query?'No matching sections.':filter===1?'Tap a star to save a section.':'Tap a tick to mark a section complete.'));
+  $('results').textContent=matches+' of '+entries.length+' sections shown';
+  if(!matches) box.append(element('p',query?'No matching sections.':filter===1?'No saved sections match these filters.':filter===2?'No completed sections match these filters.':'No sections match these filters.'));
 }
 function render(){
   const path=location.hash.startsWith('#read/')?location.hash.slice(6):'';
@@ -110,9 +116,12 @@ function render(){
   function update(){
     $('finish').textContent=done.has(path)?'✓ Completed':'Mark complete';
     $('finish').setAttribute('aria-pressed',done.has(path));
+    $('bookmark').textContent=saved.has(path)?'★ Saved':'☆ Save';
+    $('bookmark').setAttribute('aria-pressed',saved.has(path));
   }
   update();
   $('finish').onclick=()=>{toggle(done,path);update()};
+  $('bookmark').onclick=()=>{toggle(saved,path);update()};
   function unavailable(){
     const retry=element('button','Retry');
     retry.onclick=render;
@@ -151,6 +160,14 @@ $('theme').onclick=()=>{
   write('theme',dark?'dark':'light');
 };
 $('search').oninput=paint;
+$('paper').onchange=paint;
+$('clear').onclick=()=>{
+  $('search').value='';
+  $('paper').value='all';
+  filter=0;
+  paint();
+  $('search').focus();
+};
 addEventListener('hashchange',render);
 render();
 if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{
