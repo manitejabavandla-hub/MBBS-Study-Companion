@@ -16,7 +16,7 @@ Student notes pending faculty review. Checked boxes indicate deployment.
 - [x] Burns and skin grafting
 - [x] Neoplasms
 - [x] Swellings
-- [ ] Oral cavity
+- [x] Oral cavity
 - [ ] Salivary glands
 - [ ] Neck
 - [ ] Kidneys and ureter (shared)
@@ -165,6 +165,12 @@ The public index shows 14/23 chapters, 105 Paper I entries. All 45 links in 08�
 
 HAQ p. 9, Q4 erythroplakia and carcinoma tongue (15/6), Q1 ranula, Q2 leukoplakia, Q3 premalignant conditions, Q5 clefts, Q6 epulis, Q7 A/B ameloblastoma and its older name, Q8 dentigerous cyst, Q9 tongue-tie and Q10 noma. Ten matching articles in oral-cavity.html and theory.html. Eleven branching trees and two original drawings. Staging investigations separate for Q4. Sources include selected printed SRB pp. 339–342, 350–352, 357–360 and 381–385 plus linked references. Q3 textbook list also read on PDF p. 373, printed numeral not confirmed there. Print length, mobile layout, live checks and final audit pending. Student revision notes pending faculty review.
 
+Chapter 15 commit d3f0b9582ce82c44fdbb3df71f59432c4f9b0d8e verified, Pages 50865686800 succeeded. All ten links opened, 67 branch connector styles and no measured horizontal overflow at 1363 px in either mode. Mobile and final visual checks pending.
+
+### 16 · Salivary glands
+
+HAQ p. 10 Q1A parotid anatomy, Q1B tumour classification, Q1C pleomorphic adenoma aetiopathogenesis, presentation, diagnosis and treatment, Q1D complications (15/6). Q3 Warthin tumour (SAQ), Q2 calculus and Q4 Frey syndrome (3 marks each). Four matching articles, three trees and original parotid sketch. Selected printed pp. 393, 397, 400–404, 410, 412 checked. PDF p. 423 complications read but printed numeral unclear. External references in the notes. Student revision notes pending faculty review. Handwritten page length, mobile and final visual checks pending.
+
 ### Next checkpoint
 
-Verify Chapter 15 deployment and both modes. Resume Chapter 16 Salivary glands, HAQ p. 10 Q1. Chapters 16–23 await publication.
+Verify Chapter 16 deployment and modes, then HAQ p. 10 Chapter 17 Neck Q1 tuberculous lymphadenitis, starting with etiopathogenesis. Chapters 17–23 await publication.
