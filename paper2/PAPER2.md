@@ -46,7 +46,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — start Chapter 05, Small intestine and large intestine, HAQs p. 18, question 1 abdominal tuberculosis. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — verify intestine.html on GitHub Pages with all 11 links before Chapter 06. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -126,12 +126,26 @@ The gastrointestinal tract heading begins here. Keep questions 15–23 on p. 18 
 
 The combined SAQ and VSAQ section restarts at question 1 after GAVE. Preserve all 11 topics at SAQ depth, including mixed 15/6 and 3-mark labels.
 
-- [ ] 1 abdominal tuberculosis (definition, classification, routes and pathogenesis, investigations and treatment)
-- [ ] 2A ulcerative colitis (complications and indications for surgery), 2B Crohn disease
-- [ ] 3 surgical complications of enteric fever, 4 Peutz–Jeghers syndrome, 5 carcinoid syndrome
-- [ ] 6 colonic carcinoma with caecal emphasis (etiopathogenesis, clinical features, investigations and treatment)
-- [ ] 7 premalignant conditions of colon, 8 Dukes staging of colorectal cancer
-- [ ] 9 colonic diverticula, 10 amoeboma
+- [x] 1 abdominal tuberculosis (definition, classification, routes and pathogenesis, investigations and treatment)
+- [x] 2A ulcerative colitis (complications and indications for surgery), 2B Crohn disease
+- [x] 3 surgical complications of enteric fever, 4 Peutz–Jeghers syndrome, 5 carcinoid syndrome
+- [x] 6 colonic carcinoma with caecal emphasis (etiopathogenesis, clinical features, investigations and treatment)
+- [x] 7 premalignant conditions of colon, 8 Dukes staging of colorectal cancer
+- [x] 9 colonic diverticula, 10 amoeboma
+
+[Small and large intestine](intestine.html) · 11 combined short answers and five original diagrams. Local search and all answer links checked in both modes at 360 and 1280 pixels. Faculty review pending. Deployment pending.
+
+- [SAQ 1 · Abdominal tuberculosis](intestine.html#S1)
+- [SAQ 2A · Ulcerative colitis](intestine.html#S2A)
+- [SAQ 2B · Crohn disease](intestine.html#S2B)
+- [SAQ 3 · Surgical complications of enteric fever](intestine.html#S3)
+- [SAQ 4 · Peutz–Jeghers syndrome](intestine.html#S4)
+- [SAQ 5 · Carcinoid syndrome](intestine.html#S5)
+- [SAQ 6 · Carcinoma of the colon and caecum](intestine.html#S6)
+- [SAQ 7 · Premalignant conditions of the colon](intestine.html#S7)
+- [SAQ 8 · Dukes staging of colorectal carcinoma](intestine.html#S8)
+- [SAQ 9 · Colonic diverticula and diverticulitis](intestine.html#S9)
+- [SAQ 10 · Amoeboma](intestine.html#S10)
 
 ## Part A · Systemic surgery · 50 marks
 
