@@ -24,7 +24,7 @@ Student notes pending faculty review. Checked boxes indicate deployment.
 - [x] Prostate (shared)
 - [x] Penis, testis and scrotum (shared)
 - [x] Thoracic surgery
-- [ ] Neurosurgery
+- [x] Neurosurgery
 
 
 ## Paper I master review
@@ -215,6 +215,42 @@ Chapter 22 commit 47eb786dc39b5cb410e764ff7ce48ab1fbe203e0 verified. Pages 50920
 
 HAQ p. 13 Q1 A/B, Q2, Q3, Q4 (6/3), Q5 and Q6. Five SAQ entries and two VSAQs. Five trees, one original CT comparison. Selected SRB printed pp. 1078–1082 and 1084–1086 plus linked guidelines. Checked surgical thresholds, non-testable GCS components and CSF leak guidance. Student revision notes pending faculty review. Live, mobile, handwritten length and final review pending.
 
+Chapter 23 commit 91492c646954c0a4c61e9d58557974675d5ea511 verified. Pages 50920455758 succeeded.
+
+### Full booklet and live index check · 22 December 2026
+
+Compared page 2 through 13 headings, numbers, explicit short marks and alternatives with every published entry. No missing numbered topic found. Both shock alternatives, blood Q3 to Q5 numbering gap, repeated arterial numbering, both genital Q2 entries and the stove-in chest subquestion are intentional. A match does not certify all medical subparts or faculty approval. Answer suffixes below use p1-NN- prefixes.
+
+|Chapter|Count|Answer IDs|
+|---|---:|---|
+|01|9|laq1a, laq1b, saq1, saq2, saq3, saq4, saq5a, saq5b, saq6|
+|02|5|saq1, saq2, saq3, saq5, vsaq6|
+|03|8|saq1, vsaq2a, saq2b, saq3, saq4a, saq4b, saq5, saq6|
+|04|10|vsaq1, vsaq2, vsaq3, vsaq4, vsaq5, vsaq6, vsaq7, vsaq8, vsaq9, vsaq10|
+|05|3|laq1, saq2, vsaq3|
+|06|20|laq1, saq3a, saq3b, saq3d, saq4, saq6, saq7, saq8, saq11, saq12, saq14, saq15, saq16, vsaq2, vsaq3c, vsaq5, vsaq9, vsaq10, vsaq13, vsaq17|
+|07|5|laq1, saq3, saq4, saq5, vsaq2|
+|08|11|laq1, saq2, saq1b, saq2b, saq3, saq4, saq5, saq7, saq9, vsaq6, vsaq8|
+|09|5|laq1, saq2, saq3, vsaq4, vsaq5|
+|10|5|saq1, saq2, saq3, saq4, vsaq5|
+|11|5|laq1, saq2, saq3, saq4, saq5|
+|12|7|laq1, saq3, saq4, saq5, saq6, saq7, vsaq2|
+|13|5|saq1, saq2, saq3, saq4, vsaq5|
+|14|7|laq1, saq2a, saq3, saq4, vsaq2b, vsaq5, vsaq6|
+|15|10|laq4, saq1, saq2, saq3, saq5, saq6, saq7, saq8, saq9, saq10|
+|16|4|laq1, saq3, vsaq2, vsaq4|
+|17|9|saq1, saq3a, saq3b, saq4, saq5, saq6a, saq6b, saq7, vsaq2|
+|18|8|laq3, laq4, saq1, saq2, saq5, saq6, saq7, saq8|
+|19|8|saq1, saq2, saq3b, saq4a, saq4b, saq5, vsaq3a, vsaq6|
+|20|4|saq1a, saq1b, saq2, vsaq3|
+|21|13|laq8, saq1, saq2a, saq2b, saq3, saq4, saq5b, saq6, saq7, saq9, saq10, vsaq5a, vsaq11|
+|22|8|saq1, saq2, saq5, vsaq1, vsaq3, vsaq4, vsaq6, vsaq7|
+|23|7|saq1a, saq1b, saq4, saq5, saq6, vsaq2, vsaq3|
+
+All 176 direct links opened their articles in live theory.html at desktop width. At 1363 px, 177 class trees with 1001 styled connectors and 38 SVG diagrams were detected in each mode. No horizontal overflow in inspected articles, nodes, limbs, SVGs or list items. One close pair of label boxes in Ch03 SAQ5 identified and adjusted in both copies. Existing pages and new standalone chapters match their inline content. No changes to app or Paper II. The separate app imports a fixed content revision during its own build. A site-only commit does not deploy the app.
+
+Outstanding checks for all chapters: physical handwritten length and narrow-device verification, final clinical subpart and presentation review as specified under Review gates. Actual word counts flag 09 LAQ1 (908 including chart labels) for targeted length review. Retain individual source gaps above, including 04 Q2–4, 06 PIRO, 07 Amit Jain, 08 hamartoma, 09 cutdown, 13 oncogene section and unclear printed page numerals. Do not recreate completed entries.
+
 ### Next checkpoint
 
-Verify Chapter 23 live and audit HAQs pp. 2–13 against all 23 chapters, including outstanding source and layout checks. No Paper II changes.
+Verify adjusted 03 SAQ5 labels in both modes. Resume source reconciliation at 04 Q2 perioperative care and address remaining source gaps, length and mobile checks. All 23 chapters already published. Do not pause until verified.
