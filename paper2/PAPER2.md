@@ -297,7 +297,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 - [x] Peripheral nerve injuries · 27 · published, faculty review pending
 - [x] Upper limb injuries · 27–28 · published, faculty review pending
 - [x] Lower limb injuries · 28 · published, faculty review pending
-- [ ] Congenital malformations · 29
+- [x] Congenital malformations · 29 · published, faculty review pending
 - [ ] Orthopaedic infections · 29
 - [ ] Bone tumours · 30
 - [ ] Arthritis and other degenerative disorders · 30
@@ -477,11 +477,27 @@ Ten HAQ links including S3B shared with Upper Limb S2A, nine distinct new answer
 
 ### Chapter 20 · Congenital malformations · HAQs p. 29
 
-Four combined answers. Three original figures. S3 uses the standard Denis Browne spelling. S4 follows AAP gentle hip assessment without posterior force. Verify 270 links and 267 distinct answers on Pages.
+Four combined answers. Three original figures. S3 uses the standard Denis Browne spelling. S4 follows AAP gentle hip assessment without posterior force. Verified on Pages at b280466 (content 9d28be2e), 270 links to 267 distinct answers at 360 and 1280 px in both modes.
 
 - [x] [S1 Congenital talipes equinovarus (CTEV)](congenital.html#S1) · Maheshwari 210–218
 - [x] [S2 Congenital dislocation of the hip](congenital.html#S2) · Maheshwari 219–224
 - [x] [S3 Denis Browne splint](congenital.html#S3) · Maheshwari 216–218
 - [x] [S4 Barlow and Ortolani signs](congenital.html#S4) · Maheshwari 220–221
 
-Next · Orthopaedic infections, p. 29 LAQ 1 acute pyogenic osteomyelitis (A–D), then LAQ 2 spinal TB and nine short answers. Continue Breast audit at second S9A.
+### Chapter 21 · Orthopaedic infections · HAQs p. 29
+
+Both LAQs and nine combined short answers checked, including both 3 and 6 subparts. Four original figures. Verify Pages with 281 links to 278 distinct answers.
+
+- [x] [L1 Acute pyogenic osteomyelitis](boneinfection.html#L1) · Maheshwari 168–175
+- [x] [L2 Pott’s disease · spinal tuberculosis](boneinfection.html#L2) · Maheshwari 182–194
+- [x] [S1 Chronic osteomyelitis](boneinfection.html#S1) · Maheshwari 171–175
+- [x] [S2 Brodie’s abscess](boneinfection.html#S2) · Maheshwari 175
+- [x] [S3A Sequestrum](boneinfection.html#S3A) · Maheshwari 169, 171–174
+- [x] [S3B Involucrum](boneinfection.html#S3B) · Maheshwari 169, 171–174
+- [x] [S4 Septic arthritis](boneinfection.html#S4) · Maheshwari 175–177
+- [x] [S5 Pott’s paraplegia](boneinfection.html#S5) · Maheshwari 191–194
+- [x] [S6A Cold abscess](boneinfection.html#S6A) · Maheshwari 182–185, 187–191
+- [x] [S6B Psoas abscess](boneinfection.html#S6B) · Maheshwari 187–191
+- [x] [S7 Tuberculosis of the knee](boneinfection.html#S7) · Maheshwari 182–185, 199–202
+
+Next · Bone tumours p. 30 LAQ 1 classification and osteogenic sarcoma. Breast audit next second S9A (S9A-r).
