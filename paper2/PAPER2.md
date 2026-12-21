@@ -46,7 +46,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — verify the full uppergi.html deployment with all 30 links before Chapter 05. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — start Chapter 05, Small intestine and large intestine, HAQs p. 18, question 1 abdominal tuberculosis. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -89,7 +89,7 @@ The gastrointestinal tract heading begins here. Keep questions 15–23 on p. 18 
 
 #### Chapter 04 progress
 
-[Oesophagus and stomach](uppergi.html) · Checked all 3 LAQs and 27 combined short answers. Nine original diagrams. Mobile and desktop tests passed locally in both modes. Final live verification pending · Student revision notes pending faculty review.
+[Oesophagus and stomach](uppergi.html) · Checked all 3 LAQs and 27 combined short answers. Nine original diagrams. [Published chapter](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/uppergi.html) verified 21 December 2026 after [deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50722239406). HTTP 200 and byte-for-byte match. Retested all 30 answer anchors and search on the published file in handwritten and hybrid modes at 360 and 1280 pixels · Student revision notes pending faculty review.
 
 - [LAQ 1 · Dysphagia and lower-third oesophageal cancer](uppergi.html#L1)
 - [LAQ 2 · Perforated duodenal ulcer](uppergi.html#L2)
@@ -122,6 +122,17 @@ The gastrointestinal tract heading begins here. Keep questions 15–23 on p. 18 
 - [SAQ 22C · Krukenberg tumour](uppergi.html#S22C)
 - [SAQ 23 · Gastric antral vascular ectasia (GAVE)](uppergi.html#S23)
 
+### Chapter 05 checklist · Small intestine and large intestine · HAQs p. 18
+
+The combined SAQ and VSAQ section restarts at question 1 after GAVE. Preserve all 11 topics at SAQ depth, including mixed 15/6 and 3-mark labels.
+
+- [ ] 1 abdominal tuberculosis (definition, classification, routes and pathogenesis, investigations and treatment)
+- [ ] 2A ulcerative colitis (complications and indications for surgery), 2B Crohn disease
+- [ ] 3 surgical complications of enteric fever, 4 Peutz–Jeghers syndrome, 5 carcinoid syndrome
+- [ ] 6 colonic carcinoma with caecal emphasis (etiopathogenesis, clinical features, investigations and treatment)
+- [ ] 7 premalignant conditions of colon, 8 Dukes staging of colorectal cancer
+- [ ] 9 colonic diverticula, 10 amoeboma
+
 ## Part A · Systemic surgery · 50 marks
 
 The gastrointestinal tract heading begins on p. 17. Chapter order follows the question pages.
@@ -129,7 +140,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 - [x] Thyroid surgery · 15 · approved format, faculty review pending
 - [x] Parathyroid and adrenals · 15 · published, faculty review pending
 - [x] Breast · 16 · published, faculty review pending
-- [ ] Oesophagus and stomach · 17–18
+- [x] Oesophagus and stomach · 17–18 · published, faculty review pending
 - [ ] Small intestine and large intestine · 18
 - [ ] Intestinal obstruction · 19
 - [ ] Appendix · 19
