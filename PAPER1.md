@@ -95,6 +95,12 @@ Keep 01–05 open for real mobile rendering and handwritten length confirmation.
 
 HAQs pp. 4–5 Q1–17 including Q3 A–D. 20 entries, each linked in theory.html and infections.html. Tetanus 15/6, necrotising fasciitis 6/3, specified 3-mark questions retained. All original numbering and stars checked. Ten trees including three additions and three diagrams including new Hilton and nail sketches. Checked SRB selections listed in the chapter and contemporary guidance. PIRO uses an external source, no dedicated SRB page verified. Revised emergency priorities and test interpretation. Markup and matching articles checked. Deployment, live layout, mobile and actual handwritten length pending.
 
+Chapter 06 commit a3680a96cd7203ba12a4208c25b1750826e183c4 verified on main. Pages run 50803380345 succeeded.
+
+### 07 · Ulcer
+
+HAQ p. 5 Q1A–C including 3-mark classification, Q2 (3 marks) and Q3–5 checked. Five linked entries match across both files. Verified SRB sections and the Amit Jain classification independently from Table 1 of the linked study (dedicated SRB table not located). Refined nested ulcer tree, retained four other trees, added heel offloading sketch. Separate diabetic foot investigations, severe ischaemia referral thresholds and surgical source control reviewed. Deployment, live layout, mobile and handwritten length pending.
+
 ### Next checkpoint
 
-Verify Chapter 06 publication first. Resume Chapter 07 Ulcer, HAQ p. 5 Q1A definition and classification, then B diabetic foot and C Amit Jain classification. Chapters 07–13 await retrospective review. Chapters 14–23 await new publication.
+Verify 06–07 live links and reading modes. Then Chapter 08 Arterial diseases and vascular lesions, HAQ p. 6 Q1 Buerger’s disease, aetiology, clinical features, pathogenesis, investigations and management (15/6). Chapters 08–13 await retrospective review. Chapters 14–23 await new publication.
