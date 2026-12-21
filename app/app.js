@@ -1,192 +1,351 @@
-const papers = [
-  [
-    ['theory.html','Surgery theory · Shock & blood transfusion'],
-    ['nutrition.html','Nutrition and acid–base balance'],
-    ['misc.html','Miscellaneous'],
-    ['wounds.html','Wound healing and care'],
-    ['infections.html','Surgical infections'],
-    ['ulcer.html','Ulcers'],
-    ['arteries.html','Arterial diseases'],
-    ['veins.html','Venous diseases'],
-    ['lymph.html','Lymphatics'],
-    ['skin.html','Skin tumours'],
-    ['burns.html','Burns and skin grafting'],
-    ['neoplasms.html','Neoplasms'],
-    ['surgery.html','Surgery overview']
-  ],
-  ['thyroid:Thyroid surgery','parathyroid:Parathyroid & adrenals','breast:Breast surgery',
-   'uppergi:Oesophagus and stomach','intestine:Small and large intestine',
-   'obstruction:Intestinal obstruction','appendix:Appendix','rectum:Rectum and anal canal']
-    .map(item => {
-      const [slug,title] = item.split(':');
-      return ['paper2/'+slug+'.html',title];
-    })
+const subjects=[
+  ['Final year',['General Surgery','General Medicine','Obstetrics & Gynaecology','Paediatrics','Orthopaedics','Dermatology, Venereology & Leprosy','Psychiatry','Anaesthesiology','Radiodiagnosis','Respiratory Medicine','Dentistry']],
+  ['Third year',['Community Medicine','Forensic Medicine & Toxicology','Ophthalmology','Otorhinolaryngology']],
+  ['Second year',['Pathology','Pharmacology','Microbiology']],
+  ['First year',['Anatomy','Physiology','Biochemistry']]
 ];
-const entries = papers.flat();
-const titles = new Map(entries);
-const $ = id => document.getElementById(id);
-const route = path => '#read/'+path;
-const source = path => '../'+path+(path==='theory.html'?'#paper1':'');
-function read(key){
-  try {return localStorage.getItem('mbbs-'+key)}
-  catch {$('warning').hidden=false}
+const subjectNames=subjects.flatMap(([,names])=>names);
+const surgery=subjectNames[0];
+const aliases={'Otorhinolaryngology':'ent ear nose throat','Obstetrics & Gynaecology':'obg obgyn obstetrics gynecology','Community Medicine':'psm spm','Forensic Medicine & Toxicology':'fmt','Radiodiagnosis':'radiology','Paediatrics':'pediatrics','Dermatology, Venereology & Leprosy':'skin dvl','Anaesthesiology':'anaesthesia anesthesia'};
+const subjectSymbols=[
+  'M3 20q4 1 7-2L21 6a2 2 0 0 0-3-3L7 15Z M9 13l4 3',
+  'M4 3H2v5a5 5 0 0 0 10 0V3h-2M7 13v3a6 6 0 0 0 12 0v-3m0 0a3 3 0 1 0 0-6 3 3 0 1 0 0 6',
+  'M12 2a7 7 0 1 0 0 14 7 7 0 1 0 0-14M12 16v6m-3-2h6',
+  'M12 4a9 9 0 1 0 .1 0M12 4c-3 0-3 4 0 4m-4 4h.2m7.6 0h.2M9 16q3 3 6 0',
+  'M8 5a3 3 0 1 0-5 3q-1 4 4 3l6 6q-1 5 3 4a3 3 0 1 0 3-5q2-4-3-4L11 7q0-5-3-2Z',
+  'M2 7q5-5 10 0t10 0M2 12q5-5 10 0t10 0M2 17q5-5 10 0t10 0',
+  'M8 22v-5c-9-11 7-21 11-9l3 5h-3v5h-5v4M8 8h5m-2-2v5',
+  'M6 16l-3 4m2-6 5 5m-3-3 9-10 3 3-9 9M14 4l7 7M18 7l3-4',
+  'M3 7V3h5m8 0h5v4m0 10v4h-5m-8 0H3v-4M7 12h10m-5-5v10',
+  'M12 2v9m0 0-4 4m4-4 4 4M9 9C8 2 2 12 2 19q0 4 7 0Zm6 0c1-7 7 3 7 10q0 4-7 0Z',
+  'M12 5C6 0 1 5 5 13l2 7q2 5 4-4 1-4 2 0 2 9 4 4l2-7c4-8-1-13-7-8Z',
+  'M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8M2 21v-2a7 6 0 0 1 14 0v2m0-17a4 4 0 0 1 0 7m3 3q4 1 3 7',
+  'M12 3v18M6 21h12M3 6h18M6 6l-4 9q4 4 8 0L6 6m12 0-4 9q4 4 8 0l-4-9',
+  'M1 12Q12-4 23 12 12 28 1 12Zm11-4a4 4 0 1 0 0 8 4 4 0 1 0 0-8',
+  'M5 9a7 7 0 1 1 12 5l-4 6a4 4 0 0 1-7-2m3-9q2-6 6-1c2 4-4 3-4 7',
+  'M8 3h5v9H8zM4 16h11M3 21h18M14 7c9 1 9 13 0 14M10 12v4',
+  'M5 11 11 5a6 6 0 0 1 8 8l-6 6a6 6 0 0 1-8-8ZM8 8l8 8',
+  'M12 5a7 7 0 1 0 .1 0M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2M9 11h.2m5 3h.2',
+  'M12 2a2.5 2.5 0 1 0 .1 0M3 8l9 2 9-2M12 10v4l-5 8m5-8 5 8',
+  'M1 13h5l3-9 5 16 3-10 2 3h4',
+  'M8 2h8m-6 0v7L3 20q0 2 2 2h14q2 0 2-2L14 9V2M7 15h10'
+];
+function subjectIcon(index){
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
+  const path=document.createElementNS(svg.namespaceURI,'path');
+  path.setAttribute('d',subjectSymbols[index]);
+  svg.setAttribute('viewBox','0 0 24 24');
+  svg.setAttribute('aria-hidden','true');
+  svg.setAttribute('class','glyph '+['blue','aqua','pink','gold','violet'][index%5]);
+  svg.append(path);
+  return svg;
 }
-function write(key,value){
-  try {localStorage.setItem('mbbs-'+key,value)}
-  catch {$('warning').hidden=false}
+
+const $=id=>document.getElementById(id);
+const view=$('view'),catalog=globalThis.notesCatalog;
+const pageCache='mbbs-reading-pages-v1';
+const pages=new Map(),positions=new Map();
+const paperName=p=>p===1?'Paper I':'Paper II';
+const chapterKey=c=>'surgery/'+c.paper+'/'+c.id;
+const readingKey=(c,g)=>chapterKey(c)+'/'+g.type;
+const read=key=>{try{return localStorage.getItem('mbbs-'+key)}catch{return null}};
+function write(key,value){try{localStorage.setItem('mbbs-'+key,value)}catch{}}
+function el(tag,text='',cls=''){
+  const n=document.createElement(tag);
+  if(cls)n.className=cls;
+  if(text)n.textContent=text;
+  return n;
 }
-function restore(key){
-  try {
-    const data=JSON.parse(read(key));
-    if(Array.isArray(data)) return new Set(data.filter(path=>titles.has(path)));
-  } catch {}
-  return new Set();
+function link(key,text,cls){
+  const a=el('a',text,cls);
+  a.href='#'+key;
+  return a;
 }
-const saved=restore('saved'), done=restore('done');
-let filter=0, recent=read('recent');
-function toggle(list,path){
-  if(list.has(path)) list.delete(path);
-  else list.add(path);
-  const key=list===saved?'saved':'done';
-  write(key,JSON.stringify([...list]));
-  globalThis.markProgress?.(key,path,list.has(path));
-}
-function element(tag,label){
-  const node=document.createElement(tag);
-  node.textContent=label;
-  return node;
-}
-function paint(){
-  const box=$('library');
-  box.replaceChildren();
-  $('meter').max=entries.length;
-  $('meter').value=done.size;
-  $('status').textContent=done.size+' of '+entries.length+' sections completed';
-  if(titles.has(recent)){
-    $('resume').hidden=false;
-    $('resume').href=route(recent);
-    $('resume').textContent='Resume · '+titles.get(recent)+' →';
-  }
-  const query=$('search').value.trim().toLowerCase();
-  const paperChoice=$('paper').value;
-  let matches=0;
-  $('clear').hidden=!query&&filter===0&&(!paperChoice||paperChoice==='all');
-  document.querySelectorAll('.paper-filter button:not(#clear)').forEach((button,i)=>{
-    button.setAttribute('aria-pressed',filter===i);
-    button.onclick=()=>{filter=i;paint()};
-  });
-  papers.forEach((paper,i)=>{
-    if(paperChoice&&paperChoice!=='all'&&paperChoice!==String(i+1)) return;
-    const grid=element('div','');
-    grid.className='grid';
-    paper.forEach(([path,title],j)=>{
-      if(filter===1&&!saved.has(path)||filter===2&&!done.has(path)) return;
-      if(!(title+' '+path).toLowerCase().includes(query)) return;
-      matches++;
-      const card=element('article','');
-      const link=element('a',title);
-      link.href=route(path);
-      card.append(element('span',String(j+1).padStart(2,'0')),link);
-      for(const [list,label] of [[saved,'Bookmark'],[done,'Completed']]){
-        const b=element('button',list===done?'✓':saved.has(path)?'★':'☆');
-        b.setAttribute('aria-label',label+' '+title);
-        b.setAttribute('aria-pressed',list.has(path));
-        b.onclick=()=>{toggle(list,path);paint()};
-        card.append(b);
-      }
-      grid.append(card);
-    });
-    if(grid.children.length) box.append(element('h2',i?'Paper II':'Paper I'),grid);
-  });
-  $('results').textContent=matches+' of '+entries.length+' sections shown';
-  if(!matches) box.append(element('p',query?'No matching sections.':filter===1?'No saved sections match these filters.':filter===2?'No completed sections match these filters.':'No sections match these filters.'));
-}
-function render(){
-  const question=location.hash.startsWith('#answer/') && globalThis.examQuestions?.find(q=>q.id===location.hash.slice(8));
-  const path=question?question.path:location.hash.startsWith('#read/')?location.hash.slice(6):'';
-  const idx=entries.findIndex(([p])=>p===path);
-  $('page').replaceChildren();
-  $('home').hidden=idx>=0;
-  $('reader').hidden=idx<0;
-  if(idx<0){paint();return}
-  $('back').href=question?(globalThis.answerOrigin||'#haqs'):'#home';
-  $('back').textContent=question?({'#today':'‹ Today','#review':'‹ Cards','#tools':'‹ Tools'}[$('back').hash]||'‹ HAQs'):'‹ Chapters';
-  const title=titles.get(path);
-  $('title').textContent=title;
-  $('original').href=source(path);
-  for(const [id,n] of [['prev',idx-1],['next',idx+1]]){
-    if(entries[n]) $(id).href=route(entries[n][0]);
-    else $(id).removeAttribute('href');
-  }
-  function update(){
-    $('finish').textContent=done.has(path)?'✓ Completed':'Mark complete';
-    $('finish').setAttribute('aria-pressed',done.has(path));
-    $('bookmark').textContent=saved.has(path)?'★ Saved':'☆ Save';
-    $('bookmark').setAttribute('aria-pressed',saved.has(path));
-  }
-  update();
-  $('finish').onclick=()=>{toggle(done,path);update()};
-  $('bookmark').onclick=()=>{toggle(saved,path);update()};
-  function unavailable(){
-    const retry=element('button','Retry');
-    retry.onclick=render;
-    $('page').replaceChildren(element('p','Chapter unavailable. Check your connection and retry.'),retry);
-  }
-  if(!navigator.onLine){unavailable();return}
-  const frame=element('iframe','');
-  frame.title=title;
-  frame.src=source(path);
-  frame.onload=()=>{
-    if(!frame.isConnected) return;
-    const doc=frame.contentDocument;
-    if(!doc?.querySelector('h1')){unavailable();return}
-    if(question){
-      const target=doc.querySelectorAll('details.entry')[question.position];
-      const heading=target?.querySelector('summary')?.textContent.replace(/\s+/g,' ').trim();
-      if(!heading?.endsWith(question.title)){unavailable();return}
-      for(let el=target;el;el=el.parentElement) if(el.tagName==='DETAILS') el.open=true;
-      target.scrollIntoView();
-    }
-    recent=path;
-    write('recent',path);
-    write('recentQuestion',question?question.id:'');
-    doc.addEventListener('click',event=>{
-      const a=event.target.closest('a[href]');
-      if(!a||a.getAttribute('href').startsWith('#')) return;
-      event.preventDefault();
-      if(a.getAttribute('href')==='./#cards'){location.hash='#review';return}
-      const dest=entries.find(([p])=>new URL('../'+p,location.href).pathname===a.pathname);
-      if(dest&&dest[0]!==path) location.hash=route(dest[0]);
-      else if(dest) frame.contentWindow.location.hash=a.hash;
-      else if(a.protocol==='https:'||a.protocol==='http:') window.open(a.href,'_blank','noopener');
-    });
-  };
-  $('page').append(frame);
-}
-function theme(dark){
+function setTheme(dark){
   document.body.classList.toggle('dark',dark);
   $('theme').setAttribute('aria-label',dark?'Light mode':'Dark mode');
-  $('theme').title=dark?'Light mode':'Dark mode';
-  document.querySelector?.('meta[name="theme-color"]')?.setAttribute('content',dark?'#101114':'#f5f5f7');
+  document.querySelector('meta[name="theme-color"]').content=dark?'#101114':'#f5f5f7';
 }
-theme(read('theme')==='dark'||(!read('theme')&&globalThis.matchMedia?.('(prefers-color-scheme: dark)').matches));
+setTheme(read('theme')?read('theme')==='dark':matchMedia('(prefers-color-scheme: dark)').matches);
 $('theme').onclick=()=>{
   const dark=!document.body.classList.contains('dark');
-  theme(dark);
-  write('theme',dark?'dark':'light');
+  setTheme(dark);write('theme',dark?'dark':'light');
 };
-$('search').oninput=paint;
-$('paper').onchange=paint;
-$('clear').onclick=()=>{
-  $('search').value='';
-  $('paper').value='all';
-  filter=0;
-  paint();
-  $('search').focus();
+function setFont(standard){
+  document.body.classList.toggle('standard',standard);
+  $('type').setAttribute('aria-label',standard?'Use handwriting':'Use standard font');
+}
+setFont(read('readingFont')==='standard');
+$('type').onclick=async()=>{
+  const where=position(),key=current;
+  const standard=!document.body.classList.contains('standard');
+  setFont(standard);write('readingFont',standard?'standard':'hand');
+  await fontReady();
+  if(key===current&&where)restore(where);
 };
-addEventListener('hashchange',render);
-render();
-if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(()=>{
-  $('warning').hidden=false;
-  $('warning').textContent='Offline start unavailable. Keep your connection active.';
+function resolveKey(path){
+  const [name,p,id,type,anchor,...more]=path.split('/');
+  if(name==='answer')return legacy(p);
+  if(name!=='surgery'||more.length)return {key:'subjects'};
+  if(!p)return {key:'surgery'};
+  if(p!=='1'&&p!=='2')return {key:'subjects'};
+  const paper=Number(p);
+  const c=catalog.chapters.find(ch=>ch.paper===paper&&ch.id===id);
+  if(!c)return {paper,key:'surgery/'+paper};
+  const group=c.groups.find(g=>g.type===type);
+  if(!group)return {paper,c,key:chapterKey(c)};
+  return {paper,c,group,key:readingKey(c,group),anchor:group.anchors.includes(anchor)?anchor:undefined};
+}
+function legacy(id){
+  for(const c of catalog.chapters)for(const group of c.groups){
+    const index=group.legacy.indexOf(id);
+    if(index>=0)return {key:readingKey(c,group),paper:c.paper,c,group,anchor:group.anchors[index]};
+  }
+  return {key:'subjects'};
+}
+function lastReading(){
+  try{
+    const prev=JSON.parse(read('reading'));
+    const r=resolveKey(prev.key);
+    const index=r.group?.ids.indexOf(prev.uid);
+    const id=index>=0?r.group.anchors[index]:prev.id;
+    if(r.group?.anchors.includes(id))return {...r,id,offset:prev.offset,ratio:prev.ratio,height:prev.height};
+  }catch{}
+  const old=legacy(read('recentQuestion'));
+  if(old.group)return {...old,id:old.anchor,offset:0};
+  return null;
+}
+
+let search='',current='',active=null,revision=0,timer,resumeTarget;
+const groupNames={LAQ:'Long answers',SAQ:'Short answers',VSAQ:'Very short answers'};
+function row(key,title,description='',badge=''){
+  const a=key?link(key,'','row'):el('div','','row');
+  if(badge)a.append(el('span',badge,'number'));
+  const text=el('div');
+  text.append(el('strong',title));
+  if(description)text.append(el('small',description));
+  a.append(text);
+  return a;
+}
+function subjectsView(){
+  view.append(el('h1','Subjects'));
+  const recent=lastReading();
+  if(recent){
+    const resume=link(recent.key,'','resume');
+    const info=el('div');
+    info.append(el('small','Continue studying'),el('strong',recent.c.title),
+      el('span',surgery+' · '+paperName(recent.paper)+' · '+recent.group.type+'s'));
+    resume.append(info,el('b','Resume ›'));
+    resume.onclick=e=>{if(!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey)resumeTarget=recent};
+    view.append(resume);
+  }
+  const input=el('input'),list=el('div');
+  input.type='search';
+  input.placeholder='Find a subject, e.g. ENT or OBG';
+  input.setAttribute('aria-label','Find a subject');
+  input.value=search;
+  const filter=()=>{
+    search=input.value;
+    const term=search.trim().toLowerCase();
+    list.replaceChildren();
+    for(const [year,names] of subjects){
+      const grid=el('div','','grid');
+      for(const name of names){
+        if(!(name+' '+(aliases[name]||'')).toLowerCase().includes(term))continue;
+        const i=subjectNames.indexOf(name);
+        const a=row(i===0?'surgery':'',name,i===0?'Paper I & Paper II':'Notes coming soon');
+        a.prepend(subjectIcon(i));grid.append(a);
+      }
+      if(grid.childElementCount)list.append(el('h2',year),grid);
+    }
+    if(!list.childElementCount)list.append(el('p','No matching subjects.'));
+  };
+  input.oninput=filter;
+  view.append(input,list);filter();
+}
+function menu(r){
+  const grid=el('div','','grid');
+  if(!r.paper){
+    view.append(el('h1',surgery));
+    for(const p of [1,2])grid.append(row('surgery/'+p,paperName(p),'',p===1?'I':'II'));
+  }else if(!r.c){
+    view.append(el('small',surgery,'context'),el('h1',paperName(r.paper)));
+    for(const c of catalog.chapters.filter(ch=>ch.paper===r.paper))grid.append(row(chapterKey(c),c.title,'',c.number));
+  }else{
+    view.append(el('small',surgery+' · '+paperName(r.paper),'context'),el('h1',r.c.title));
+    for(const g of r.c.groups){
+      const a=row(readingKey(r.c,g),g.type+'s · '+g.marks+' marks',groupNames[g.type]+' · '+g.count+(g.count===1?' question':' questions'));
+      a.onpointerdown=()=>warm(r.c,g);
+      grid.append(a);
+    }
+    const idle=globalThis.requestIdleCallback||((fn)=>setTimeout(fn,120));
+    if(!navigator.connection?.saveData)idle(()=>{if(current===r.key)warm(r.c,r.c.groups[0])});
+  }
+  view.append(grid);
+}
+function fontReady(){
+  if(document.body.classList.contains('standard')||!document.fonts)return Promise.resolve();
+  return document.fonts.load('700 24px Notes').catch(()=>{});
+}
+function warm(c,g){fontReady();loadPage(c,g).catch(()=>{})}
+async function fetchPage(c,g){
+  let cache,response;
+  try{
+    cache=await caches.open(pageCache);
+    response=await cache.match(g.asset);
+  }catch{}
+  const hit=!!response;
+  if(!response)response=await fetch(g.asset);
+  // Discard broken cached content so Retry can fetch a fresh copy.
+  try{
+  if(!response.ok)throw Error('Notes unavailable');
+  const copy=!hit&&cache?response.clone():null;
+  const data=await response.json();
+  if(data.key!==readingKey(c,g)||data.questions.length!==g.count||
+    data.questions.some((q,i)=>q.id!==g.anchors[i]||q.type!==g.type))throw Error('Wrong edition');
+  if(copy)await cache.put(g.asset,copy).catch(()=>{});
+  return data;
+  }catch(error){
+    if(hit)await cache.delete(g.asset).catch(()=>{});
+    throw error;
+  }
+}
+function loadPage(c,g){
+  if(!pages.has(g.asset))pages.set(g.asset,fetchPage(c,g).catch(e=>{pages.delete(g.asset);throw e}));
+  return pages.get(g.asset);
+}
+function position(){
+  if(!active)return;
+  const top=$('bar').getBoundingClientRect().bottom;
+  let node=active.nodes[0];
+  for(const n of active.nodes){
+    if(n.getBoundingClientRect().top<=top+2)node=n;
+    else break;
+  }
+  const box=node.getBoundingClientRect(),offset=top-box.top;
+  return {key:active.key,subject:surgery,paper:active.paper,chapter:active.c.id,category:active.group.type,
+    id:node.dataset.id,uid:node.dataset.uid,offset,ratio:offset/box.height,height:box.height};
+}
+function remember(){
+  clearTimeout(timer);
+  const where=position();
+  if(where){
+    positions.set(where.key,where);
+    write('reading',JSON.stringify(where));
+  }else if(current)positions.set(current,scrollY);
+}
+function restore(where){
+  const n=active?.nodes.find(n=>n.dataset.id===where.id);
+  if(!n)return;
+  const box=n.getBoundingClientRect();
+  const offset=where.height&&Math.abs(where.height-box.height)>5&&where.offset>0?where.ratio*box.height:where.offset;
+  scrollTo(0,scrollY+box.top-$('bar').getBoundingClientRect().bottom+(Number.isFinite(offset)?offset:0));
+}
+addEventListener('scroll',()=>{
+  if(!active)return;
+  clearTimeout(timer);timer=setTimeout(remember,160);
+},{passive:true});
+addEventListener('pagehide',remember);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)remember()});
+
+function localLinks(root,c){
+  for(const a of root.querySelectorAll('a[href]')){
+    const href=a.getAttribute('href');
+    if(href.startsWith('https://')){a.target='_blank';a.rel='noopener noreferrer';continue}
+    const [file,id]=href.split('#');
+    const ch=file?catalog.chapters.find(item=>item.file==='paper2/'+file):c;
+    const g=ch?.groups.find(g=>g.anchors.includes(id));
+    if(g)a.href='#'+readingKey(ch,g)+'/'+id;
+    else if(ch&&id===ch.id)a.href='#'+chapterKey(ch);
+    else if(id==='sources')a.onclick=e=>{e.preventDefault();$('references').scrollIntoView()};
+    else a.removeAttribute('href');
+  }
+  for(const table of root.querySelectorAll('table')){
+    const wrapper=el('div','','wide');table.replaceWith(wrapper);wrapper.append(table);
+  }
+}
+async function reader(r,where,version){
+  const started=performance.now(),warmPage=pages.has(r.group.asset);
+  const title=el('h1',r.c.title);
+  const loading=el('p','Opening notes…');loading.setAttribute('role','status');
+  view.append(el('small',paperName(r.paper)+' · '+r.group.type+'s','context'),title,loading);
+  let data;
+  try{
+    [data]=await Promise.all([loadPage(r.c,r.group),fontReady()]);
+  }catch{
+    if(version!==revision)return;
+    loading.textContent=navigator.onLine?'Couldn’t load this edition. Retry or reopen the app for updates.':'These notes aren’t stored on this device yet. Connect to the internet and retry.';
+    const retry=el('button','Retry');retry.onclick=()=>render(r,where);
+    view.append(retry);return;
+  }
+  if(version!==revision)return;
+  const doc=el('div','','answers');
+  const nodes=[];
+  $('jump').replaceChildren(new Option('Jump to a question',''));
+  for(const q of data.questions){
+    const section=el('section','','question');
+    section.dataset.id=q.id;section.dataset.uid=q.uid;
+    section.append(el('small',q.label,'serial'),el('h2',q.title));
+    // Only allowlisted, build-validated author fragments enter the document.
+    section.insertAdjacentHTML('beforeend',q.answer);
+    doc.append(section);nodes.push(section);
+    $('jump').append(new Option(q.label+' · '+q.title,q.id));
+  }
+  const refs=el('section','','references');
+  refs.id='references';
+  refs.append(el('h2','References'));
+  refs.insertAdjacentHTML('beforeend',data.references);
+  doc.append(refs);localLinks(doc,r.c);
+  loading.replaceWith(doc);
+  active={...r,nodes};
+  $('jumpWrap').hidden=false;
+  $('jump').onchange=()=>{
+    if($('jump').value)restore({id:$('jump').value,offset:0});
+    $('jump').value='';remember();
+  };
+  if(where)restore(where);
+  remember();
+  // Local diagnostics only. No subject, reading position or telemetry.
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{
+    if(revision===version)console.debug('Reader '+(warmPage?'warm':'first')+' render '+Math.round(performance.now()-started)+' ms');
+  }));
+}
+function render(r,where){
+  const version=++revision;
+  active=null;current=r.key;
+  const home=r.key==='subjects';
+  $('brand').hidden=!home;$('back').hidden=home;
+  $('type').hidden=!r.group;$('jumpWrap').hidden=true;
+  $('back').href='#'+(r.group?chapterKey(r.c):r.c?'surgery/'+r.paper:r.paper?'surgery':'subjects');
+  $('backLabel').textContent=r.group?r.c.title:r.c?paperName(r.paper):r.paper?surgery:'Subjects';
+  view.className=r.group?'reading':'';
+  view.replaceChildren();
+  if(home)subjectsView();
+  else if(r.group)reader(r,where,version);
+  else menu(r);
+  document.title=(r.c?r.c.title:r.paper?paperName(r.paper):home?'Subjects':surgery)+' · MBBS Companion';
+  view.focus({preventScroll:true});
+  scrollTo(0,typeof where==='number'?where:0);
+}
+function navigate(path,back=false){
+  remember();
+  const r=resolveKey(path);
+  const resume=resumeTarget;
+  resumeTarget=null;
+  const where=resume?.key===r.key?resume:r.anchor?{id:r.anchor,offset:0}:back||!r.group?positions.get(r.key):undefined;
+  if(r.key===current&&active&&where){restore(where);remember();return}
+  render(r,where);
+}
+history.scrollRestoration='manual';
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');
+  if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;
+  e.preventDefault();
+  if(a===$('back')&&history.state?.from===a.hash.slice(1)){history.back();return}
+  if(location.hash!==a.hash)history.pushState({from:current},'',a.hash);
+  navigate(a.hash.slice(1));
 });
+addEventListener('hashchange',()=>navigate(location.hash.slice(1),true));
+const initial=resolveKey(location.hash.slice(1)),recent=lastReading();
+render(initial,initial.anchor?{id:initial.anchor,offset:0}:initial.key===recent?.key?recent:null);
+if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});

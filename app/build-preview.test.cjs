@@ -1,39 +1,42 @@
-const test = require('node:test');
-const assert = require('node:assert/strict');
-const fs = require('node:fs');
-const os = require('node:os');
-const path = require('node:path');
-const {spawnSync} = require('node:child_process');
-
-test('preview copies only public assets and rejects other branches', t => {
-  const root = fs.mkdtempSync(path.join(os.tmpdir(),'mbbs-preview-'));
-  t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
-  const files = ['app/index.html','app/app.css','app/app.js','app/study.js','app/review.js','app/activity.js','app/exam.js','app/sync.js','app/assistant.js','app/today.js','app/study.webp','app/sw.js','app/manifest.webmanifest','app/icon.svg','app/180.png','app/192.png','app/512.png','index.html','theory.html','nutrition.html','misc.html','wounds.html','infections.html','ulcer.html','arteries.html','veins.html','lymph.html','skin.html','burns.html','neoplasms.html','surgery.html','paper2/index.html','paper2/thyroid.html','paper2/parathyroid.html','paper2/breast.html','paper2/uppergi.html','paper2/intestine.html','paper2/obstruction.html','paper2/appendix.html','paper2/rectum.html'];
-  const excluded = ['app/sandbox/server.mjs','app/sandbox/index.html','app/test.cjs','app/.env','README.md','paper2/build_index.py'];
-  for (const name of [...files,...excluded]) {
-    const file=path.join(root,name);
-    fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,name);
-  }
-  const script=path.join(root,'app/build-preview.cjs');
-  fs.copyFileSync(path.join(__dirname,'build-preview.cjs'),script);
-  fs.writeFileSync(path.join(root,'app/recall.json'),'{}');
-  fs.copyFileSync(path.join(__dirname,'questions.cjs'),path.join(root,'app/questions.cjs'));
-  for(const name of files.filter(n=>n==='theory.html'||n.startsWith('paper2/')&&!n.endsWith('index.html'))){
-    fs.writeFileSync(path.join(root,name),'<details class="chapter"><summary><div><span>1</span>Topic</div></summary><details class="entry"><summary><div><span>SAQ 1</span>Title</div></summary><article><li>Answer</li></article></details></details>');
-  }
-  const run=branch=>spawnSync(process.execPath,[script],{env:{...process.env,CF_PAGES_BRANCH:branch},encoding:'utf8'});
-  const out=path.join(root,'app/.preview-dist');
-  assert.notEqual(run('main').status,0);
-  assert.equal(fs.existsSync(out),false);
-  assert.equal(run('web-app').status,0);
-  const walk=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):[path.relative(out,path.join(dir,e.name))]);
-  assert.deepEqual(walk(out).sort(),[...files,'app/questions-data.js'].sort());
-  for(const name of files) assert.equal(fs.readFileSync(path.join(out,name),'utf8'),fs.readFileSync(path.join(root,name),'utf8'));
-  fs.writeFileSync(path.join(out,'stale.txt'),'old');
-  assert.equal(run('web-app').status,0);
-  assert.equal(fs.existsSync(path.join(out,'stale.txt')),false);
-  const original=fs.readFileSync(path.join(root,'theory.html'),'utf8');
-  fs.unlinkSync(path.join(root,'theory.html'));
-  assert.notEqual(run('web-app').status,0);
-  assert.equal(fs.readFileSync(path.join(out,'theory.html'),'utf8'),original);
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const {spawnSync}=require('node:child_process');
+const build=require('./build-preview.cjs'),{sources}=require('./content.cjs');
+const local=process.env.NOTES_ROOT||fs.existsSync(__dirname+'/.sources')&&__dirname+'/.sources'||__dirname+'/..';
+test('only web-app deploys and only hashed reader assets and install files are published',async t=>{
+  const out=fs.mkdtempSync(path.join(__dirname,'.preview-dist-next-'));
+  t.after(()=>fs.rmSync(out,{force:true,recursive:true}));
+  const denied=spawnSync(process.execPath,[__dirname+'/build-preview.cjs'],{env:{...process.env,WORKERS_CI_BRANCH:'main',NOTES_ROOT:local}});
+  assert.notEqual(denied.status,0);assert.match(denied.stderr.toString(),/restricted/);
+  const input=await sources(local);
+  const {assets,shell,pages,version}=build(input,out);
+  const index=assets.get('index.html');
+  assert.doesNotMatch(index,/iframe|details|Today|dock|review|dashboard|flashcard|assistant|sync\.js/i);
+  for(const [,href] of index.matchAll(/(?:src|href)="([^"#]+)"/g))assert.ok(shell.includes(href),href);
+  for(const name of assets.keys())assert.ok(!/sandbox|recall|study.webp|\.test\.|\.md|\.cjs|theory.html|questions-data/.test(name));
+  assert.equal(pages.length,new Set(pages).size);
+  assert.equal(assets.get('manifest.webmanifest').toString().includes('"standalone"'),true);
+  assert.ok(assets.get('font-license.txt').includes('SIL OPEN FONT LICENSE'));
+  assert.match(index,/catalog-[a-f0-9]{16}\.js/);
+  const first=input.pages[0],html=first.html;
+  first.html=html.replace('<article>','<article> ');
+  const revision=build(input,out);
+  assert.notEqual(revision.version,version);
+  assert.notEqual(revision.pages[0],pages[0]);assert.equal(revision.pages[1],pages[1]);
+  first.html='broken';
+  assert.throws(()=>build(input,out));
+  assert.ok(fs.existsSync(path.join(out,'app',revision.pages[0])));
+});
+test('discovery uses one pinned revision for both papers and follows new directory links',async t=>{
+  const sample=await sources(local);
+  const ref='1'.repeat(40),paths=[];
+  t.mock.method(globalThis,'fetch',async url=>{
+    if(url.endsWith('/commits/main'))return Response.json({sha:ref});
+    assert.ok(url.includes('/'+ref+'/'));
+    const file=url.split('/'+ref+'/')[1];
+    paths.push(file);
+    return new Response(file==='paper2/index.html'?'<a href="test.html">A</a><a href="new.html">B</a>':sample.pages[0].html);
+  });
+  const src=await sources();
+  assert.deepEqual(paths,['theory.html','paper2/index.html','paper2/test.html','paper2/new.html']);
+  assert.equal(src.ref,ref);
 });

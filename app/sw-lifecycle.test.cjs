@@ -1,64 +1,29 @@
-const test = require('node:test');
-const assert = require('node:assert/strict');
-const {readFileSync} = require('node:fs');
-const vm = require('node:vm');
-const code = readFileSync(__dirname+'/sw.js','utf8');
-
-test('activation removes only obsolete shell caches before claiming clients', async () => {
-  const handlers = {}, calls = [];
-  let finishDelete;
-  const deletion = new Promise(resolve => {finishDelete = resolve});
-  const scope = 'https://example.org/repo/app/';
-  vm.runInNewContext(code, {
-    URL, self: {registration: {scope}, addEventListener: (name, fn) => handlers[name] = fn,
-      clients: {claim: async () => {calls.push('claim')}}},
-    caches: {
-      delete: async key => {calls.push(key); await deletion; return true}
-    }
-  });
-  let activation;
-  handlers.activate({waitUntil: promise => {activation = promise}});
-  assert.deepEqual(calls, ['mbbs-shell-v1','mbbs-shell-v2','mbbs-shell-v3','mbbs-shell-v4','mbbs-shell-v5','mbbs-shell-v6','mbbs-shell-v7','mbbs-shell-v8']);
-  finishDelete();
-  await activation;
-  assert.deepEqual(calls, ['mbbs-shell-v1','mbbs-shell-v2','mbbs-shell-v3','mbbs-shell-v4','mbbs-shell-v5','mbbs-shell-v6','mbbs-shell-v7','mbbs-shell-v8','claim']);
+const test=require('node:test'),assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs');
+const scope='https://example.org/app/',handlers={},calls=[];
+const release={version:'0123456789abcdef',shell:['index.html','app-123.js'],pages:['pages/current.json']};
+const cache={addAll:async requests=>calls.push(...requests.map(r=>r.url)),match:async key=>key,
+  keys:async()=>['old','current'].map(k=>new Request(scope+'pages/'+k+'.json')),delete:async req=>calls.push(req.url)};
+const ctx={release,URL,Request,self:{registration:{scope},addEventListener:(name,handler)=>handlers[name]=handler,
+  clients:{claim:async()=>calls.push('claim')}},caches:{
+    keys:async()=>['other-app','mbbs-shell-v9','mbbs-shell-'+release.version,'mbbs-reading-pages-v1'],
+    open:async()=>cache,delete:async key=>calls.push(key)
+  },fetch:()=>{throw Error('offline')}};
+vm.runInNewContext(fs.readFileSync(__dirname+'/sw.js','utf8'),ctx);
+test('install caches the canonical root, activation preserves unrelated data and unchanged offline pages',async()=>{
+  let p;
+  handlers.install({waitUntil:x=>p=x});await p;
+  assert.deepEqual(calls,[scope,scope+'app-123.js']);
+  handlers.activate({waitUntil:x=>p=x});await p;
+  assert.deepEqual(calls.slice(2),['mbbs-shell-v9',scope+'pages/old.json','claim']);
 });
-
-test('offline fallback is limited to exact public shell GET requests', async () => {
-  const handlers = {}, scope = 'https://example.org/repo/app/';
-  const cached = {offline: true};
-  vm.runInNewContext(code, {
-    URL, Response, self: {registration: {scope}, addEventListener: (name, fn) => handlers[name] = fn},
-    fetch: async () => {throw new Error('offline')},
-    caches: {open: async key => {
-      assert.equal(key, 'mbbs-shell-v9');
-      return {match: async req => req.url === scope ? cached : undefined};
-    }}
-  });
-  const dispatch = (url, method = 'GET') => {
-    let response;
-    handlers.fetch({request: {url, method}, respondWith: promise => {response = promise}});
-    return response;
-  };
-  assert.equal(await dispatch(scope), cached);
-  assert.equal((await dispatch(scope+'app.js')).type, 'error');
-  for (const path of ['?token=example','api/private','sandbox/','../theory.html']) {
-    assert.equal(dispatch(new URL(path,scope).href), undefined);
+test('offline app shell only serves exact local public GET URLs',async()=>{
+  function dispatch(path,method='GET'){
+    let result;
+    handlers.fetch({request:new Request(scope+path,{method}),respondWith:p=>result=p});
+    return result;
   }
-  assert.equal(dispatch(scope,'POST'), undefined);
-});
-test('clicking a review notification focuses a study window or opens the review deck',async()=>{
-  const handlers={}, calls=[],scope='https://example.org/app/';
-  const windows=[];
-  vm.runInNewContext(code,{URL,self:{registration:{scope},addEventListener:(k,v)=>handlers[k]=v,
-    clients:{matchAll:async()=>windows,openWindow:async url=>calls.push(url)}}});
-  const click=async()=>{
-    let p;
-    handlers.notificationclick({notification:{tag:'mbbs-review',close(){}},waitUntil:x=>p=x});
-    await p;
-  };
-  await click();
-  windows.push({url:scope+'#home',focus:async()=>calls.push('focus'),postMessage:m=>calls.push(m)});
-  await click();
-  assert.deepEqual(calls,[scope+'#review','focus','review']);
+  assert.equal(await dispatch(''),scope);assert.equal(await dispatch('index.html'),scope);
+  assert.equal(await dispatch('app-123.js'),scope+'app-123.js');
+  for(const url of ['?secret=x','app-123.js?x','sandbox/','pages/missing.json'])assert.equal(dispatch(url),undefined);
+  assert.equal(dispatch('','POST'),undefined);
 });

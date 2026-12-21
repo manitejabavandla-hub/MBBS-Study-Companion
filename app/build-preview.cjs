@@ -1,25 +1,39 @@
-// Build a static, public preview without publishing the sandbox or tests.
-const fs = require('node:fs');
-const path = require('node:path');
-const root = path.resolve(__dirname, '..');
-const output = path.join(__dirname, '.preview-dist');
-const shell = ['index.html','app.css','app.js','study.js','review.js','activity.js','exam.js','sync.js','assistant.js','today.js','study.webp','sw.js','manifest.webmanifest','icon.svg','180.png','192.png','512.png'].map(name => 'app/'+name);
-const notes = ['index','theory','nutrition','misc','wounds','infections','ulcer','arteries','veins','lymph','skin','burns','neoplasms','surgery'].map(name => name+'.html');
-const paper2 = ['index','thyroid','parathyroid','breast','uppergi','intestine','obstruction','appendix','rectum'].map(name => 'paper2/'+name+'.html');
-const files = [...shell,...notes,...paper2];
-if ([process.env.CF_PAGES_BRANCH,process.env.WORKERS_CI_BRANCH].some(branch=>branch && branch!=='web-app')) {
-  throw new Error('Preview deployment is restricted to web-app');
+const fs=require('node:fs'),path=require('node:path');
+const {sources,compile,digest}=require('./content.cjs');
+const root=__dirname;
+function build(input,out=path.join(root,'.preview-dist')){
+  const {catalog,assets}=compile(input);
+  const text=name=>fs.readFileSync(path.join(root,name),'utf8');
+  for(const name of ['manifest.webmanifest','180.png','192.png','512.png','icon.svg'])
+    assets.set(name,fs.readFileSync(path.join(root,name)));
+  let index=text('index.html');
+  for(const [file,body] of [
+    ['app.css',text('app.css').replace('notes.ttf',catalog.font)],
+    ['app.js',text('app.js')],
+    ['catalog.js','globalThis.notesCatalog='+JSON.stringify(catalog)+';']
+  ]){
+    const hashed=file.replace('.', '-'+digest(body)+'.');
+    assets.set(hashed,body);
+    index=index.replace('"'+file+'"','"'+hashed+'"');
+  }
+  assets.set('index.html',index);
+  const shell=[...assets.keys()].filter(k=>!k.startsWith('pages/')&&!k.endsWith('.txt'));
+  const pages=[...assets.keys()].filter(k=>k.startsWith('pages/'));
+  const version=digest(shell.map(k=>digest(assets.get(k))).join('')+text('sw.js'));
+  assets.set('sw.js','const release='+JSON.stringify({version,shell,pages})+';\n'+text('sw.js'));
+  const tmp=out+'-next';
+  fs.rmSync(tmp,{recursive:true,force:true});
+  fs.mkdirSync(path.join(tmp,'app/pages'),{recursive:true});
+  for(const [file,data] of assets)fs.writeFileSync(path.join(tmp,'app',file),data);
+  fs.writeFileSync(path.join(tmp,'index.html'),'<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=./app/"><a href="./app/">MBBS Companion</a>');
+  fs.rmSync(out,{recursive:true,force:true});fs.renameSync(tmp,out);
+  console.log('Reader',version,'from',catalog.ref,'·',catalog.chapters.length,'chapters ·',pages.length,'reading pages');
+  return {catalog,assets,shell,pages,version};
 }
-// Validate every source before replacing the generated output.
-for (const file of files) {
-  if (!fs.lstatSync(path.join(root,file)).isFile()) throw new Error('Not a regular file: '+file);
+async function main(){
+  if([process.env.CF_PAGES_BRANCH,process.env.WORKERS_CI_BRANCH].some(b=>b&&b!=='web-app'))throw Error('Preview deployment is restricted to web-app');
+  const input=await sources(process.env.NOTES_ROOT,process.env.NOTES_REF);
+  build(input);
 }
-const questions=require('./questions.cjs')(root,['theory.html',...paper2.slice(1)]);
-fs.rmSync(output,{recursive:true,force:true});
-for (const file of files) {
-  const target = path.join(output,file);
-  fs.mkdirSync(path.dirname(target),{recursive:true});
-  fs.copyFileSync(path.join(root,file),target);
-}
-fs.writeFileSync(path.join(output,'app/questions-data.js'),'globalThis.examQuestions='+JSON.stringify(questions)+';\n');
-console.log('Public preview: '+(files.length+1)+' files. Open /app/.');
+if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
+module.exports=build;

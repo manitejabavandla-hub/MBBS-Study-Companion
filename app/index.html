@@ -4,198 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f5f5f7">
-<title>MBBS Study Companion</title>
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<title>Subjects · MBBS Companion</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="180.png">
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="app.css">
-<script defer src="questions-data.js"></script>
+<script defer src="catalog.js"></script>
 <script defer src="app.js"></script>
-<script defer src="study.js"></script>
-<script defer src="review.js"></script>
-<script defer src="activity.js"></script>
-<script defer src="exam.js"></script>
-<script defer src="sync.js"></script>
-<script defer src="assistant.js"></script>
-<script defer src="today.js"></script>
 </head>
 <body>
-<p id="warning" role="alert" hidden>Storage is unavailable. Changes may last only until you reload.</p>
-<main id="home">
-<header class="bar">
-<a class="brand" href="#today"><img src="icon.svg" width="36" height="36" alt="">MBBS Companion</a>
-<nav id="dock" aria-label="Main navigation">
-<a href="#today"><svg viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="17" rx="4"/><path d="M3 10h18M8 2v5m8-5v5m-8 8h2v2H8z"/></svg>Today</a>
-<a href="#subjects"><svg viewBox="0 0 24 24"><path d="M3 4h7v7H3zM14 4h7v7h-7zM3 15h7v6H3zM14 15h7v6h-7z"/></svg>Subjects</a>
-
-<a href="#haqs"><svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1 7-6-3.5-6 3.5 1-7-5-5 7-1Z"/></svg>HAQs</a>
-<a href="#review"><svg viewBox="0 0 24 24"><path d="M5 9h14q2 0 2 2v8q0 2-2 2H5q-2 0-2-2v-8q0-2 2-2ZM5 5.5h14M8 2h8"/></svg>Cards<span id="badge" hidden></span></a>
-<a href="#tools"><svg viewBox="0 0 24 24"><path d="M10 5q0 8 8 9-8 1-8 9-1-8-9-9 8-1 9-9ZM19 1v8m-4-4h8"/></svg>Tools</a>
-</nav>
-<button id="theme" aria-label="Dark mode"></button>
+<header id="bar">
+<div class="toolbar">
+<a href="#subjects" id="brand"><img src="icon.svg" alt="" width="34" height="34">MBBS Companion</a>
+<a href="#subjects" hidden id="back"><svg viewBox="0 0 24 24"><path d="M16 4l-8 8 8 8"/></svg><span id="backLabel"></span></a>
+<div id="jumpWrap" hidden><svg viewBox="0 0 24 24"><path d="M3 6h1m4 0h13M3 12h1m4 0h13M3 18h1m4 0h13"/></svg>Index<select id="jump" aria-label="Question index"></select></div>
+<button id="type" aria-label="Switch reading font" hidden>Aa</button>
+<button id="theme" aria-label="Dark mode">
+<svg viewBox="0 0 24 24" class="moon"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z"/></svg>
+<svg viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</button>
+</div>
 </header>
-<section id="today" hidden>
-<div class="dateRow"><div><div id="date"></div><h1 id="greeting">Today</h1></div>
-<div class="streak" title="Consecutive days with a flashcard review"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ff8521" d="M13 1c2 7-4 8-2 13 2-1 4-3 5-6 7 6 5 15-4 15-8 0-11-8-6-14 0 2 1 3 2 3C7 7 12 6 13 1Z"/><path fill="#ffd350" d="M13 13c0 4 4 4 2 8-2 3-8 1-6-3 1-2 3-2 4-5Z"/></svg><span id="streak"></span></div></div>
-<a id="todayExam" href="#haqs" hidden></a>
-<div class="topGrid">
-<section class="feature">
-<img src="study.webp" width="720" height="480" fetchpriority="high" alt="">
-<div class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg><span id="studyLabel">Study notes</span></div>
-<h2 id="focusTitle">General Surgery</h2>
-<p id="focusDetail"></p>
-<a id="continue" class="pill" href="#home"><span id="continueText">View chapters</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
-</section>
-<section class="goal tile">
-<div class="row"><h2>Daily goal</h2><button id="editGoal" aria-label="Edit daily goal and name"><svg viewBox="0 0 24 24"><path d="M15 5l4 4M4 16l-1 5 5-1L21 7c2-2-2-6-4-4Z"/></svg></button></div>
-<div class="goalBody">
-<div class="ring"><svg viewBox="0 0 112 112" aria-hidden="true"><circle cx="56" cy="56" r="50"/><circle id="ringFill" cx="56" cy="56" r="50" pathLength="100" stroke-dasharray="0 100"/></svg>
-<div><strong id="goalPercent">0%</strong></div></div>
-<div><strong id="goalCount"></strong><p id="goalHint"></p><a href="#review" id="reviewNow">Review cards</a></div>
-</div>
-</section>
-</div>
-<dialog id="preferences" aria-labelledby="prefTitle">
-<form id="settings">
-<h2 id="prefTitle">Personalise Today</h2>
-<label>First name (optional)<input type="text" id="firstName" maxlength="22" autocomplete="given-name"></label>
-<label>Daily flashcard reviews<input id="goalInput" type="number" inputmode="numeric" min="1" max="500" required></label>
-<p>Each rating counts as one review. Review at least once a day to keep your streak. Days reset at midnight IST.</p>
-<p>Your name and goal stay on this device.</p>
-<div class="row"><button type="button" id="cancelGoal">Cancel</button><button class="pill" type="submit">Save</button></div>
-</form>
-</dialog>
-<h2 class="sectionTitle">Quick access</h2>
-<div class="quick">
-<a href="#haqs"><svg class="glyph gold" viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 1-5 5 1 7-6-3.5-6 3.5 1-7-5-5 7-1Z"/></svg><span>Exam HAQs<small id="quickHAQ"></small></span></a>
-<a href="#review" id="quickReview"><svg class="glyph violet" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M5 5.5h14M8 2h8"/></svg><span>Flashcards<small id="quickCards"></small></span></a>
-<a href="#home" id="quickSaved"><svg class="glyph pink" viewBox="0 0 24 24"><path d="M5 5q0-2 2-2h10q2 0 2 2v16l-7-5-7 5Z"/></svg><span>Saved<small id="quickSavedCount"></small></span></a>
-<a href="#tools"><svg class="glyph aqua" viewBox="0 0 24 24"><path d="M10 5q0 8 8 9-8 1-8 9-1-8-9-9 8-1 9-9ZM19 1v8m-4-4h8"/></svg><span>Study assistant<small>Ask your notes</small></span></a>
-</div>
-<div class="bottomGrid">
-<section><div class="row sectionTitle"><h2>Subjects</h2><a href="#subjects">See all</a></div><div id="featuredSubjects" class="tile"></div></section>
-<section><div class="row sectionTitle"><h2>Activity</h2><span>Last 7 days</span></div>
-<div class="tile activity"><div><strong id="weeklyTotal"></strong> <span id="weekLabel"></span></div><div id="bars"></div></div></section>
-</div>
-</section>
-<section id="chapters">
-<a class="crumb" href="#subjects">‹ Subjects</a>
-<section class="hero">
-<small>Final year · Theory</small>
-<h1>General Surgery</h1>
-<div id="status" role="status"></div>
-<progress id="meter" aria-label="Revision progress"></progress>
-<a id="resume" hidden></a>
-</section>
-<div class="shortcuts"><a href="#haqs">Exam HAQs <b id="haqCount"></b></a><a href="#review">Flashcards <b id="dueHome">→</b></a></div>
-<h2 class="sectionTitle">Chapters</h2>
-<input type="search" id="search" placeholder="Search chapters across both papers" aria-label="Search chapters">
-<div class="paper-filter">
-<nav aria-label="Study filters"><button>All</button><button>Saved</button><button>Completed</button></nav>
-<label for="paper" class="sr">Paper</label><select id="paper"><option value="all">Both papers</option><option value="1">Paper I</option><option value="2">Paper II</option></select><button id="clear" hidden>Clear filters</button></div>
-<p id="results" role="status"></p>
-<div id="library"></div>
-</section>
-<section id="subjects" hidden>
-<h1>Subjects</h1>
-<p>Choose a subject for notes or your own flashcards.</p>
-<input type="search" id="subjectSearch" aria-label="Find a subject" placeholder="Find a subject, e.g. ENT or OBG">
-<div id="subjectList"></div>
-</section>
-<section id="haqs" hidden>
-<div class="row examHeading"><h1>Exam HAQs</h1><button id="countdown">Set exam date</button></div>
-<dialog id="examDialog" aria-labelledby="examTitle">
-<form id="examForm">
-<h2 id="examTitle">General Surgery exam</h2>
-<label>Exam date<input id="examDate" type="date" required></label>
-<p>The countdown uses India time. The date stays on this device.</p>
-<div class="row"><button type="button" id="removeExam">Remove date</button><button type="button" id="cancelExam">Cancel</button><button class="pill">Save</button></div>
-</form>
-</dialog>
-<div class="examPlan tile">
-<div><h2>General Surgery</h2><p id="examStats"></p></div>
-<button id="sprint">Quick revision</button>
-</div>
-<input type="search" id="findQ" aria-label="Search HAQs" placeholder="Search questions, e.g. thyroid storm">
-<div id="marksBar" role="group" aria-label="Marks">
-<button id="markAll">All marks</button><button id="mark3">3 marks</button><button id="mark6">6–7 marks</button><button id="mark15">15 marks</button>
-</div>
-<div class="picker mainFilters">
-<select id="qState" aria-label="Revision status"><option value="">All statuses</option><option>Pending</option><option>Weak</option><option>Completed</option></select>
-<button id="moreFilters" aria-controls="extraFilters" aria-expanded="false">Filters</button>
-</div>
-<div id="extraFilters" hidden>
-<div class="picker">
-<select id="qPaper" aria-label="HAQ paper"><option value="">Both papers</option><option value="1">Paper I</option><option value="2">Paper II</option></select>
-<select id="qType" aria-label="Answer type"><option value="">All types</option><option>LAQ</option><option>SAQ</option><option>VSAQ</option></select>
-<select id="qSort" aria-label="Order"><option value="top">Top rated</option><option value="stars">Starred only</option><option value="source">Book order</option></select>
-<select id="qChapter" aria-label="HAQ chapter"><option value="">All chapters</option></select>
-</div>
-<p>Mixed-mark questions appear in both groups. Where marks are missing, VSAQ, SAQ and LAQ use 3, 6–7 and 15 respectively. The highest star rating sets priority.</p>
-</div>
-<div class="row"><span id="qCount" role="status"></span><button id="resetQ">Reset filters</button></div>
-<div id="questionList" class="stack"></div>
-<button id="moreQ" hidden>Show more</button>
-</section>
-<section id="review" hidden>
-<div class="row"><h1>Flashcards</h1><button id="addCard">+ New card</button></div>
-<div class="picker"><select id="deck" aria-label="Subject deck"><option value="">All subjects</option></select><select id="topic" aria-label="Flashcard chapter"><option value="">All chapters</option></select></div>
-<form id="editor" hidden class="sheet">
-<label>Subject<select id="cardSubject"></select></label>
-<label>Question<textarea id="front" required maxlength="400" rows="2"></textarea></label>
-<label>Answer<textarea id="reverse" required maxlength="1800" rows="4"></textarea></label>
-<p>Keep patient information out of your cards.</p>
-<div class="row"><button type="button" id="cancelCard">Cancel</button><button class="primary">Save card</button></div>
-</form>
-<div id="session" aria-live="polite"></div>
-<details><summary>My flashcards</summary><div id="myCards"></div></details>
-<details id="reminders"><summary>Review reminders</summary>
-<p>Every rating schedules the next review. Daily intervals use India time. “Again” brings the card back in 10 minutes.</p>
-<label class="row">Review time (IST)<input type="time" id="reviewTime" value="08:00" required></label>
-<label><input type="checkbox" id="alerts" checked> Show in-app reminders</label>
-<p id="nextDue"></p>
-<button id="notify">Enable device alerts</button>
-<p id="notifyInfo" role="status">Device alerts need permission and the app running. For a reminder while closed, import a calendar below.</p>
-<div class="row"><button id="daily">Daily calendar</button><button id="calendar">Scheduled reviews</button></div>
-<p>The daily calendar repeats every day. Scheduled reviews export your current due dates only. Replace the import after rescheduling.</p>
-</details>
-</section>
-<section id="tools" hidden>
-<h1>Study tools</h1>
-<section class="sheet" id="assistant">
-<h2>Study assistant</h2>
-<p>Ask about a Surgery topic to find relevant passages and practise recall. For exams only. Don’t enter patient details.</p>
-<form id="askForm"><input type="search" id="ask" required maxlength="180" aria-label="Study question" placeholder="e.g. Clinical features of appendicitis">
-<button class="primary">Find in my notes</button></form>
-<p id="aiInfo" role="status">Search and recall exercises run on this device.</p>
-<div id="matches" class="stack"></div>
-</section>
-<details id="syncPanel"><summary>Sync progress</summary>
-<p>Pair your own devices on the same Wi-Fi. Keep both apps open to sync bookmarks, completed chapters, HAQ status, flashcards and review history. The latest change to each item wins.</p>
-<p>Pairing text can include local network details. Exchange it privately with your other device only. No account is needed.</p>
-<div class="row"><button id="host">Start pairing</button><button id="join">Join a device</button></div>
-<div id="pairPanel" hidden>
-<p id="instruction"></p>
-<textarea id="pairText" rows="3" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Private pairing text"></textarea>
-<div class="row"><button id="pairStep">Continue</button><button id="disconnect">Disconnect</button></div>
-</div>
-<p id="syncState" role="status">This device only</p>
-<h3>Transfer a progress file</h3>
-<p>The file includes personal flashcards in plain text. Keep it private. Import on your other device to merge changes.</p>
-<div class="row"><button id="exportData">Save progress</button><button id="importData">Import progress</button></div>
-<input id="progressFile" type="file" accept=".json,application/json" hidden>
-<p id="fileState" role="status"></p>
-</details>
-<details><summary>Install on your phone</summary>
-<p>In Safari, choose Share → Add to Home Screen. On Android, use Install app in the Chrome menu.</p></details>
-</section>
-<footer>Student revision notes await faculty review. Full chapters require a connection.</footer>
-<a href="#review" id="reminder" hidden role="status"></a>
-
-</main>
-<section id="reader" hidden aria-label="Chapter reader">
-<header><a href="#home" id="back">‹ Chapters</a><strong id="title"></strong><a id="original" target="_blank" rel="noopener">Original ↗</a></header>
-<div id="page"></div>
-<div class="controls"><a id="prev">‹ Prev</a><button id="bookmark" aria-label="Bookmark chapter"></button><button id="finish"></button><a id="next">Next ›</a></div>
-</section>
-</body></html>
+<main id="view" tabindex="-1"><h1>Subjects</h1><noscript>Enable JavaScript to open the notes.</noscript></main>
+</body>
+</html>

@@ -1,52 +1,116 @@
-const test=require('node:test'), assert=require('node:assert/strict');
-const fs=require('node:fs'), vm=require('node:vm');
-const read=name=>fs.readFileSync(__dirname+'/'+name,'utf8');
-function node(){return {children:[],value:'',append(...items){this.children.push(...items)},
-  replaceChildren(...items){this.children=items},setAttribute(k,v){this[k]=v},
-  removeAttribute(k){delete this[k]},focus(){this.focused=true}}}
-function setup(storage={}){
-  const ids=Object.fromEntries([...read('index.html').matchAll(/id="(.*?)"/g)].map(m=>[m[1],node()]));
-  ids.paper.value='all';
-  const buttons=[node(),node(),node()];
-  const ctx=vm.createContext({document:{createElement:node,getElementById:k=>ids[k],
-    querySelectorAll:()=>buttons,body:{classList:{toggle(){}}}},navigator:{onLine:true},
-    location:{hash:''},addEventListener(){},localStorage:{getItem:k=>storage[k],setItem:(k,v)=>storage[k]=v}});
-  vm.runInContext(read('app.js'),ctx);
-  return {ids,buttons,ctx,storage,render:()=>vm.runInContext('render()',ctx)};
+const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const {sources,compile}=require('./content.cjs');
+const local=process.env.NOTES_ROOT||fs.existsSync(__dirname+'/.sources')&&__dirname+'/.sources'||__dirname+'/..';
+const ready=sources(local).then(compile);
+const turn=()=>new Promise(resolve=>setImmediate(resolve));
+class Node{
+  constructor(tag,text=''){
+    this.tag=tag;this.textContent=text;this.children=[];this.dataset={};this.classList={items:new Set(),toggle(k,on){if(on)this.items.add(k);else this.items.delete(k)},contains(k){return this.items.has(k)}};
+  }
+  append(...args){for(const x of args){x.parent=this;this.children.push(x)}}
+  prepend(x){this.children.unshift(x)}
+  replaceChildren(...args){this.children=[];this.append(...args)}
+  replaceWith(x){this.parent.children[this.parent.children.indexOf(this)]=x}
+  get childElementCount(){return this.children.length}
+  get text(){return this.textContent+this.children.map(n=>n.text).join(' ')}
+  setAttribute(k,v){this[k]=v}
+  insertAdjacentHTML(_,html){this.html=html}
+  querySelectorAll(){return []}
+  focus(){}
+  getBoundingClientRect(){return {top:60,bottom:60,height:1000}}
 }
-test('paper filter, search, saved and completed filters combine and clear',()=>{
-  const {ids,buttons}=setup({'mbbs-saved':'["burns.html","paper2/appendix.html"]','mbbs-done':'["paper2/appendix.html"]'});
-  const count=n=>assert.equal(ids.results.textContent,n+' of 21 sections shown');
-  count(21); assert.equal(ids.clear.hidden,true);
-  ids.paper.value='1';ids.paper.onchange();count(13);
-  buttons[1].onclick();count(1);
-  ids.paper.value='2';ids.paper.onchange();count(1);
-  buttons[2].onclick();count(1);
-  ids.search.value='thyroid';ids.search.oninput();count(0);
-  assert.equal(ids.clear.hidden,false);
-  ids.clear.onclick();count(21);
-  assert.equal(ids.paper.value,'all');assert.equal(ids.search.value,'');
-  assert.equal(buttons[0]['aria-pressed'],true);assert.equal(ids.search.focused,true);
-  assert.equal(ids.meter.value,1);
+async function boot(storage={},disk=new Map(),offline=false,hash=''){
+  const {catalog,assets}=await ready;
+  const file=name=>fs.readFileSync(__dirname+'/'+name,'utf8');
+  const ids=Object.fromEntries([...file('index.html').matchAll(/id="(.*?)"/g)].map(m=>[m[1],new Node(m[1])]));
+  const events={},calls=[];
+  const store={match:async k=>disk.get(k)?.clone(),put:async(k,v)=>disk.set(k,v),delete:async k=>disk.delete(k)};
+  const ctx=vm.createContext({notesCatalog:catalog,location:{hash},history:{},performance,console,
+    localStorage:{getItem:key=>storage[key]??null,setItem:(k,v)=>storage[k]=v},
+    matchMedia:()=>({matches:false}),scrollY:0,scrollTo:(x,y)=>{ctx.scrollY=y},clearTimeout,setTimeout,
+    requestAnimationFrame:()=>{},requestIdleCallback:fn=>{ctx.idle=fn},
+    document:{getElementById:k=>ids[k],querySelector:()=>({}),body:new Node('body'),addEventListener(){},
+      createElementNS:(_,t)=>new Node(t),createElement:t=>new Node(t)},Option:class extends Node{constructor(t,v){super('option',t);this.value=v}},
+    addEventListener:(k,f)=>events[k]=f,caches:{open:async()=>store},navigator:{onLine:!offline},
+    fetch:async url=>{calls.push(url);if(!ctx.navigator.onLine)throw Error('offline');return new Response(assets.get(url))}});
+  const run=s=>vm.runInContext(s,ctx);
+  run(file('app.js'));
+  const goto=async path=>{ctx.location.hash='#'+path;events.hashchange();await turn()};
+  await turn();
+  return {ctx,ids,run,goto,calls,storage,disk,catalog};
+}
+test('home is searchable, year grouped and free of legacy UI, with paper and chapter drilldown',async()=>{
+  const a=await boot(),v=a.ids.view;
+  assert.equal(v.children[0].text,'Subjects');
+  assert.equal(v.children.at(-1).children.length,8);
+  assert.equal(v.text.match(/Notes coming soon/g).length,20);
+  assert.doesNotMatch(v.text,/Today|Flashcards|Progress|Streak|assistant/i);
+  const input=v.children[1];input.value='OBG';input.oninput();assert.match(v.text,/Obstetrics/);
+  await a.goto('surgery');
+  assert.deepEqual(v.children.at(-1).children.map(n=>n.href),['#surgery/1','#surgery/2']);
+  for(const p of [1,2]){
+    await a.goto('surgery/'+p);
+    const chapters=a.catalog.chapters.filter(c=>c.paper===p);
+    assert.equal(v.children.at(-1).children.length,chapters.length);
+    for(const c of chapters){
+      await a.goto('surgery/'+p+'/'+c.id);
+      const links=v.children.at(-1).children;
+      assert.equal(links.length,c.groups.length);
+      assert.ok(links.every((l,i)=>l.text.includes(c.groups[i].count+' question')&&l.text.includes('marks')));
+    }
+  }
+  assert.equal(a.calls.length,0);
+  await a.goto('today');assert.equal(v.children[0].text,'Subjects');
 });
-test('reader bookmarks update the library and persist without changing completion',()=>{
-  const storage={};const {ids,ctx,render,buttons}=setup(storage);
-  ctx.location.hash='#read/paper2/appendix.html';render();
-  assert.equal(ids.bookmark['aria-pressed'],false);
-  ids.bookmark.onclick();assert.equal(ids.bookmark['aria-pressed'],true);
-  assert.deepEqual(JSON.parse(storage['mbbs-saved']),['paper2/appendix.html']);
-  assert.equal(storage['mbbs-done'],undefined);
-  ctx.location.hash='#home';render();buttons[1].onclick();
-  assert.equal(ids.results.textContent,'1 of 21 sections shown');
-  const fresh=setup(storage);fresh.ctx.location.hash='#read/paper2/appendix.html';fresh.render();
-  assert.equal(fresh.ids.bookmark['aria-pressed'],true);
-  fresh.ids.bookmark.onclick();assert.deepEqual(JSON.parse(storage['mbbs-saved']),[]);
-  fresh.ctx.location.hash='#home';fresh.render();fresh.buttons[1].onclick();
-  assert.equal(fresh.ids.results.textContent,'0 of 21 sections shown');
+test('every category renders complete serial answers at once with references, no unrelated questions',async()=>{
+  const a=await boot();
+  for(const c of a.catalog.chapters)for(const g of c.groups){
+    await a.goto('surgery/'+c.paper+'/'+c.id+'/'+g.type);
+    const data=JSON.parse((await ready).assets.get(g.asset)),doc=a.ids.view.children.at(-1);
+    assert.equal(doc.children.length,g.count+1);
+    assert.equal(a.ids.jump.children.length,g.count+1);
+    for(const [i,q] of data.questions.entries()){
+      const n=doc.children[i];
+      assert.equal(n.html,q.answer);assert.equal(n.dataset.id,q.id);
+      assert.equal(n.children[0].textContent,q.label);assert.equal(n.children[1].textContent,q.title);
+    }
+    assert.equal(doc.children.at(-1).html,data.references);
+  }
+  assert.equal(a.calls.length,a.catalog.chapters.reduce((n,c)=>n+c.groups.length,0));
 });
-test('paper selection survives reader navigation in the current session',()=>{
-  const {ids,ctx,render}=setup();ids.paper.value='2';ids.paper.onchange();
-  ctx.location.hash='#read/paper2/thyroid.html';render();
-  assert.equal(ids.prev.href,'#read/surgery.html');
-  ctx.location.hash='#home';render();assert.equal(ids.results.textContent,'8 of 21 sections shown');
+test('prefetch and navigation share a single request, disk cache survives restart and uncached pages can retry',async()=>{
+  const a=await boot();
+  await a.goto('surgery/1/ch1');a.ctx.idle();await a.goto('surgery/1/ch1/LAQ');
+  assert.equal(a.calls.length,1);assert.equal(a.disk.size,1);
+  const b=await boot(a.storage,a.disk,true);
+  await b.goto('surgery/1/ch1/LAQ');
+  assert.equal(b.calls.length,0);assert.match(b.ids.view.text,/Hypovolaemic/);
+  await b.goto('surgery/1/ch1/SAQ');assert.match(b.ids.view.text,/Connect to the internet/);
+  b.ctx.navigator.onLine=true;
+  b.ids.view.children.at(-1).onclick();await turn();
+  assert.equal(b.run('active.group.type'),'SAQ');
+});
+test('Resume keeps question anchor and relative offset after reflow and retains previous user data',async()=>{
+  const a=await boot({'mbbs-reviews':'unchanged','mbbs-theme':'dark'});
+  await a.goto('surgery/1/ch1/LAQ');
+  a.run('active.nodes.forEach((n,i)=>n.getBoundingClientRect=()=>({height:1000,top:60+i*1000-scrollY}))');
+  a.ctx.scrollY=1350;await a.goto('subjects');
+  assert.match(a.ids.view.text,/Continue studying/);
+  assert.equal(JSON.parse(a.storage['mbbs-reading']).offset,350);
+  const b=await boot(a.storage);
+  const resume=b.ids.view.children[1];resume.onclick({});
+  await b.goto(resume.href.slice(1));
+  assert.equal(b.ctx.scrollY,350);
+  b.run('active.nodes[1].getBoundingClientRect=()=>({height:2000,top:60+1000-scrollY});restore({id:active.nodes[1].dataset.id,height:1000,offset:350,ratio:.35})');
+  assert.equal(b.ctx.scrollY,1700);
+  assert.equal(b.storage['mbbs-reviews'],'unchanged');
+  assert.equal(b.ids.theme['aria-label'],'Light mode');
+  b.ids.theme.onclick();assert.equal(b.storage['mbbs-theme'],'light');
+});
+test('a slow request cannot overwrite a newer screen',async()=>{
+  const a=await boot();
+  a.run("navigate('surgery/1/ch1/LAQ');navigate('subjects')");
+  await turn();
+  assert.equal(a.ids.view.children[0].text,'Subjects');
+  assert.equal(a.run('active'),null);
 });
