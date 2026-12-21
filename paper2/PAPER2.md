@@ -299,7 +299,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 - [x] Lower limb injuries · 28 · published, faculty review pending
 - [x] Congenital malformations · 29 · published, faculty review pending
 - [x] Orthopaedic infections · 29 · published, faculty review pending
-- [ ] Bone tumours · 30
+- [x] Bone tumours · 30 · published, faculty review pending
 - [ ] Arthritis and other degenerative disorders · 30
 - [ ] Affections of the soft tissue · 31
 - [ ] Metabolic bone disease · 31
@@ -504,7 +504,7 @@ Both LAQs and nine combined short answers checked, including both 3 and 6 subpar
 
 ### Chapter 22 · Bone tumours · HAQs p. 30
 
-LAQ 1 and combined questions 2–6 checked against HAQs, including eight stars and the mixed marks at S2. Four original diagrams. Verify Pages, Breast S9A-r, index and all 287 links to 284 distinct answers.
+LAQ 1 and combined questions 2–6 checked against HAQs, including eight stars and the mixed marks at S2. Four original diagrams. Pages verified 1db2787d, including Breast S9A-r, index and all 287 links to 284 distinct answers at 360 and 1280 px, both modes.
 
 - [x] [L1 Classification of bone tumours and osteogenic sarcoma](bonetumours.html#L1) · Maheshwari 235–247
 - [x] [S2 Osteoid osteoma](bonetumours.html#S2) · Maheshwari 235–236
@@ -513,4 +513,17 @@ LAQ 1 and combined questions 2–6 checked against HAQs, including eight stars a
 - [x] [S5 Osteochondroma](bonetumours.html#S5) · Maheshwari 247–248
 - [x] [S6 Simple bone cyst](bonetumours.html#S6) · Maheshwari 248–249
 
-Next · Arthritis and other degenerative disorders, HAQs p. 30 S1 rheumatoid arthritis. Breast audit second S9B-r.
+03 Breast · second 9B and 10A reviewed. S9B-r separates T4b and T4d in a tree. S9B-r and S10A-r now place investigations under management. Next S10B-r.
+
+### Chapter 23 · Arthritis and other degenerative disorders · HAQs p. 30
+
+Six combined prompts, including both parts of 4. Two original figures. Verify Pages and breast revisions with 293 links to 290 answers.
+
+- [x] [S1 Rheumatoid arthritis](arthritis.html#S1) · Maheshwari 286–290
+- [x] [S2 Gout](arthritis.html#S2) · Maheshwari 293
+- [x] [S3 Swan neck deformity](arthritis.html#S3) · Maheshwari 288
+- [x] [S4A Haemarthrosis](arthritis.html#S4A) · Maheshwari 147, 149–151, 294
+- [x] [S4B Charcot’s joint](arthritis.html#S4B) · Maheshwari 294
+- [x] [S5 Osteoarthritis of the knee](arthritis.html#S5) · Maheshwari 295–297, 339–341
+
+Next · Affections of the soft tissue, p. 31 S1. Breast audit next second 10B Mondor’s disease.
