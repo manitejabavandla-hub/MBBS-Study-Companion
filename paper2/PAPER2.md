@@ -46,7 +46,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — start Breast, HAQs p. 16, LAQ 1A. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — verify the published breast.html file and all 21 answer links before starting Oesophagus and stomach, HAQs p. 17, LAQ 1A (dysphagia). Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -58,15 +58,18 @@ Next step — start Breast, HAQs p. 16, LAQ 1A. Continue in order without additi
 
 The source repeats 9 and 10 and skips 11. Preserve each occurrence with a distinct link. All short questions belong to the combined list, including those marked 3M.
 
-- [ ] LAQ 1A surgical anatomy, 1B tumour classification, 1C carcinoma (risk factors, aetiopathology, clinical features, TNM, management and prognosis)
-- [ ] 2 acute bacterial mastitis and breast abscess (pathogenesis, presentation, treatment and complications)
-- [ ] 3 ANDI, 4 fibroadenoma, 5A galactocele, 5B abnormal nipple discharge
-- [ ] 6 gynaecomastia (causes, clinical features and treatment), 7 phyllodes tumour (types, clinical features, diagnosis and treatment), 8 Paget disease
-- [ ] First 9A triple assessment and 9B mammography
-- [ ] First 10A modified radical mastectomy, 10B breast conservation and 10C TRAM reconstruction
-- [ ] Second 9A sentinel lymph node biopsy and 9B peau d’orange
-- [ ] Second 10A male breast carcinoma and 10B Mondor disease
-- [ ] 12 antibioma, 13 duct ectasia, 14 benign breast diseases
+- [x] LAQ 1A surgical anatomy, 1B tumour classification, 1C carcinoma (risk factors, aetiopathology, clinical features, TNM, management and prognosis) · [L1](breast.html#L1)
+- [x] 2 acute bacterial mastitis and breast abscess (pathogenesis, presentation, treatment and complications) · [S2](breast.html#S2)
+- [x] 3 ANDI, 4 fibroadenoma, 5A galactocele, 5B abnormal nipple discharge · [S3](breast.html#S3) / [S4](breast.html#S4) / [S5A](breast.html#S5A) / [S5B](breast.html#S5B)
+- [x] 6 gynaecomastia (causes, clinical features and treatment), 7 phyllodes tumour (types, clinical features, diagnosis and treatment), 8 Paget disease · [S6](breast.html#S6) / [S7](breast.html#S7) / [S8](breast.html#S8)
+- [x] First 9A triple assessment and 9B mammography · [S9A](breast.html#S9A) / [S9B](breast.html#S9B)
+- [x] First 10A modified radical mastectomy, 10B breast conservation and 10C TRAM reconstruction · [S10A](breast.html#S10A) / [S10B](breast.html#S10B) / [S10C](breast.html#S10C)
+- [x] Second 9A sentinel lymph node biopsy and 9B peau d’orange · [S9A (second)](breast.html#S9A-r) / [S9B (second)](breast.html#S9B-r)
+- [x] Second 10A male breast carcinoma and 10B Mondor disease · [S10A (second)](breast.html#S10A-r) / [S10B (second)](breast.html#S10B-r)
+- [x] 12 antibioma, 13 duct ectasia, 14 benign breast diseases · [S12](breast.html#S12) / [S13](breast.html#S13) / [S14](breast.html#S14)
+
+
+[Breast surgery](breast.html) · 1 LAQ and 20 combined short answers. All prompts checked against HAQs p. 16. Five original diagrams cover the breast in section, axillary levels, TRAM vascular supply, sentinel nodes and peau d’orange. Local search, answer anchors and both modes tested at 360 and 1280 pixels. Faculty review pending. Pages verification pending.
 
 ## Part A · Systemic surgery · 50 marks
 
