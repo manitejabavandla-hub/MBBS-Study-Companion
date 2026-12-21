@@ -458,4 +458,19 @@ Two 15-mark essays and 14 combined short answers. S1A carries 15/6 in source, re
 - [x] [S5A Bennett’s fracture](upperlimb.html#S5A) · Maheshwari 117–118
 - [x] [S5B Mallet finger](upperlimb.html#S5B) · Maheshwari 118–119
 
-Next · Lower limb injuries LAQ 1 intracapsular fracture neck of femur, HAQ p. 28. Reuse upperlimb.html#S2A for lower limb Q3B.
+### Chapter 19 · Lower limb injuries · HAQs p. 28
+
+Ten HAQ links including S3B shared with Upper Limb S2A, nine distinct new answers. Five original figures. S3D uses the MRC scale and published examination technique because a matching textbook grading table was not located. S4B distinguishes the textbook’s broad base-fracture term from modern zone 2 Jones injury. Verify Pages with 266 links to 263 answers.
+
+- [x] [L1 Intracapsular fracture of the femoral neck](lowerlimb.html#L1) · Maheshwari 5th ed. · pp. 132–137
+- [x] [S1 Pelvic fracture](lowerlimb.html#S1) · Maheshwari 5th ed. · pp. 123–128
+- [x] [S2 Fracture shaft of femur](lowerlimb.html#S2) · Maheshwari 5th ed. · pp. 141–144
+- [x] [S3A Patellar fracture](lowerlimb.html#S3A) · Maheshwari 5th ed. · pp. 147–148
+- [x] [S3B Cubitus varus deformity](lowerlimb.html#S3B) · Maheshwari 5th ed. · pp. 101–103, 105
+- [x] [S3C Genu valgum · causes](lowerlimb.html#S3C) · Maheshwari 5th ed. · pp. 76–77, 153
+- [x] [S3D Testing knee muscle power](lowerlimb.html#S3D) · MRC Muscle Scale · Structured Manual Muscle Testing of the Lower Limbs
+- [x] [S3E Recurrent patellar dislocation](lowerlimb.html#S3E) · Maheshwari 5th ed. · pp. 152–153
+- [x] [S4A Injuries around the ankle](lowerlimb.html#S4A) · Maheshwari 5th ed. · pp. 159–165
+- [x] [S4B Jones fracture](lowerlimb.html#S4B) · Maheshwari 5th ed. · pp. 166
+
+Next · Congenital malformations, HAQ p. 29 S1 CTEV. 03 Breast · first S10A MRM, S10B conservation and S10C TRAM reviewed for scope. Retain focused operative outlines and existing variant trees. Next second S9A (S9A-r).
