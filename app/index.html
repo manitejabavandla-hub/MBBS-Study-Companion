@@ -14,6 +14,7 @@
 <script defer src="study.js"></script>
 <script defer src="review.js"></script>
 <script defer src="sync.js"></script>
+<script defer src="assistant.js"></script>
 </head>
 <body>
 <p id="warning" role="alert" hidden>Storage is unavailable. Changes may last only until you reload.</p>
@@ -97,7 +98,15 @@
 </section>
 <section id="tools" hidden>
 <h1>Study tools</h1>
-<details open><summary>Sync progress</summary>
+<section class="sheet" id="assistant">
+<h2>Study assistant</h2>
+<p>Ask about a Surgery topic to find relevant passages and practise recall. For exams only. Don’t enter patient details.</p>
+<form id="askForm"><input type="search" id="ask" required maxlength="180" aria-label="Study question" placeholder="e.g. Clinical features of appendicitis">
+<button class="primary">Find in my notes</button></form>
+<p id="aiInfo" role="status">Search and recall exercises run on this device.</p>
+<div id="matches" class="stack"></div>
+</section>
+<details id="syncPanel"><summary>Sync progress</summary>
 <p>Pair your own devices on the same Wi-Fi. Keep both apps open to sync bookmarks, completed chapters, personal cards and review dates. The latest change to each item wins.</p>
 <p>Pairing text can include local network details. Exchange it privately with your other device only. No account is needed.</p>
 <div class="row"><button id="host">Start pairing</button><button id="join">Join a device</button></div>

@@ -142,3 +142,34 @@ test('connected channels transmit chunked changes including Unicode and stop at 
   a.run("disconnect();toggle(done,'burns.html')");
   assert.equal(b.run('done.size'),0);
 });
+test('offline passage search keeps sources, unknown queries and recall exercises local',()=>{
+  const a=setup();
+  assert.equal(a.run("findPassages('what is thyroid storm')[0].q.title"),'Thyroid storm');
+  assert.match(a.run("findPassages('clinical features of appendicitis')[0].q.title"),/appendicitis/i);
+  assert.equal(a.run("findPassages('nonexistenttopic').length"),0);
+  a.ids.ask.value='thyroid storm';a.ids.askForm.onsubmit({preventDefault(){}});
+  const sheet=a.ids.matches.children[0];
+  sheet.children[4].children[0].onclick();
+  const exercise=sheet.children[5];
+  assert.match(exercise.children[0].textContent,/_____/);
+  exercise.children[1].value='?';
+  exercise.children[2].onclick();
+  assert.match(exercise.children[3].textContent,/Review the excerpt/);
+  assert.match(sheet.children.at(-1).children[0].href,/^#answer\//);
+});
+test('optional on-device viva uses only published excerpts and releases the model',async()=>{
+  const a=setup();
+  let sent,closed=false;
+  a.ctx.LanguageModel={availability:async()=>'available',create:async()=>({
+    prompt:async text=>{sent=text;return 'Practice question?'},destroy(){closed=true}
+  })};
+  await a.run('checkAI()');
+  assert.equal(a.run('aiReady'),true);
+  await a.run("viva(findPassages('thyroid storm')[0],$('ask'),$('matches'))");
+  assert.match(sent,/Thyroid storm/i);
+  assert.ok(closed);
+  assert.match(a.ids.matches.textContent,/Practice question/);
+  a.ctx.LanguageModel={availability:async()=>'downloadable'};
+  await a.run('checkAI()');
+  assert.equal(a.run('aiReady'),false);
+});

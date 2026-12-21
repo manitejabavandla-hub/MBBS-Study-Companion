@@ -149,3 +149,13 @@ input[type=time]{width:auto}
 #myCards button:first-child{flex:1;overflow-wrap:anywhere;text-align:left}
 #reminder{display:block;position:fixed;left:50%;transform:translateX(-50%);bottom:calc(78px + env(safe-area-inset-bottom));background:#ffdc9c;color:#372217;font-weight:650;padding:12px;font-size:14px;box-shadow:0 6px 15px #102f4010;width:min(94%,460px);border-radius:16px;text-align:center}
 main:has(#reminder:not([hidden])){padding-bottom:calc(146px + env(safe-area-inset-bottom))}
+#assistant>h2{margin:0}
+#askForm button,.exercise button{margin-top:10px}
+#matches{grid-template-columns:minmax(0,1fr)}
+#matches details{box-shadow:none;background:var(--tint);border:none;margin:12px 0 0;padding:12px}
+#matches .row{margin:10px 0;padding:0}
+#matches .row:last-child{margin-bottom:0}
+#matches .sheet{padding:13px}
+#matches .row button{font-size:13px}
+#syncPanel textarea{font-family:monospace}
+#tools,#review{max-width:680px;margin:auto}

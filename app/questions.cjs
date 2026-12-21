@@ -25,7 +25,16 @@ function questions(root, paths){
         if(!points.length||!['LAQ','SAQ','VSAQ'].includes(type)) throw Error('Missing question data in '+path);
         // Stable across insertions, edits to answers and changes to star counts.
         const id=createHash('sha256').update([path,chapter,type,clean(title)].join('|')).digest('hex').slice(0,16);
-        items.push({id,path,position:position++,chapter,type,label,stars,title:clean(title),ask,points:points.slice(0,3)});
+        const sections=[];
+        let heading='';
+        for(const [,tag,value] of body.matchAll(/<(h3|li)>(.*?)<\/\1>/gs)){
+          if(tag==='h3')heading=clean(value);
+          else if(clean(value)){
+            if(sections.at(-1)?.heading!==heading)sections.push({heading,lines:[]});
+            sections.at(-1).lines.push(clean(value));
+          }
+        }
+        items.push({id,path,position:position++,chapter,type,label,stars,title:clean(title),ask,points:points.slice(0,3),sections});
       }
     }
     if(!position || position!==html.split('class="entry"').length-1) throw Error('Incomplete question index in '+path);
