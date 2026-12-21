@@ -46,7 +46,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — verify appendix.html on GitHub Pages and retest all four answers before Chapter 08. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — start Chapter 08, Rectum and anal canal, HAQs p. 20, LAQ 1A surgical anatomy of rectum (SRB pp. 942–943). Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -183,12 +183,25 @@ The heading combines question types. Question 1 is explicitly labelled 15 marks.
 - [x] 3 Ochsner–Sherren regimen
 - [x] 4 post-appendicectomy faecal fistula
 
-[Appendix](appendix.html) · One three-part LAQ and three short answers with four original diagrams. All prompts checked against HAQs p. 19. Local links, search and both reading modes checked at 360 and 1280 pixels. Faculty review pending. Deployment pending.
+[Appendix](appendix.html) · One three-part LAQ and three short answers with four original diagrams. All prompts checked against HAQs p. 19. Local links, search and both reading modes checked at 360 and 1280 pixels. Faculty review pending. [Published chapter](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/appendix.html) verified 21 December 2026 after [successful deployment](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50743314128). HTTP 200, exact match to the commit. All four answer links retested on the published file in both modes at 360 and 1280 pixels.
 
 - [LAQ 1 · Right iliac fossa mass, surgical anatomy and acute appendicitis](appendix.html#L1) · SRB pp. 928–938, 940–941
 - [SAQ 2 · Appendicular mass or lump](appendix.html#S2) · SRB pp. 937–938
 - [SAQ 3 · Ochsner–Sherren regimen](appendix.html#S3) · SRB pp. 937–938
 - [SAQ 4 · Post-appendicectomy faecal fistula](appendix.html#S4) · SRB pp. 935, 937–938, 941
+
+### Chapter 08 checklist · Rectum and anal canal · HAQs p. 20
+
+- [ ] LAQ 1A surgical anatomy of rectum, 1B rectal carcinoma (pathogenesis, risk factors, types, clinical features, investigations, spread, staging and treatment)
+- [ ] 1 colonoscopy, 2 colostomy (types, indications, advantages and complications), 3 rectal prolapse (types, causes and treatment)
+- [ ] 4 haemorrhoids or piles (definition, aetiology, classification, clinical features, complications, investigations and treatment)
+- [ ] 5 anorectal abscess, A perianal and B ischiorectal abscess
+- [ ] 6 fistula in ano including Goodsall’s rule
+- [ ] 7 fissure in ano (aetiopathogenesis, classification, clinical features, diagnosis and treatment) including sentinel pile. Preserve 8 anal fissure (aetiology, clinical features, diagnosis and treatment) as a second link to the same full answer.
+- [ ] 9 pilonidal sinus (clinical features, diagnosis and treatment), 10 pruritus ani (definition, causes and treatment)
+- [ ] 11 hidradenitis suppurativa, 12 solitary rectal ulcer
+- [ ] 13 imperforate anus, reuse [Chapter 06 SAQ 7D](obstruction.html#S7D) after checking the link and content
+- [ ] 14 painless bleeding from the anal orifice (investigations and management), 15 differential diagnosis of lower GI bleeding
 
 ## Part A · Systemic surgery · 50 marks
 
@@ -200,7 +213,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 - [x] Oesophagus and stomach · 17–18 · published, faculty review pending
 - [x] Small intestine and large intestine · 18 · published, faculty review pending
 - [x] Intestinal obstruction · 19 · published, faculty review pending
-- [ ] Appendix · 19
+- [x] Appendix · 19 · published, faculty review pending
 - [ ] Rectum and anal canal · 20
 - [ ] Hernia · 21
 - [ ] Abdominal wall, peritoneum and mesentery · 22
