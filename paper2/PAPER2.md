@@ -46,7 +46,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 ## Resume point and production rules
 
-Next step — start Oesophagus and stomach, HAQs p. 17, LAQ 1A (dysphagia). Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+Next step — continue uppergi.html at SAQ 4 GERD, HAQs p. 17, after the three LAQs. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -75,9 +75,9 @@ The source repeats 9 and 10 and skips 11. Preserve each occurrence with a distin
 
 The gastrointestinal tract heading begins here. Keep questions 15–23 on p. 18 with this chapter. The small and large intestine list restarts at 1.
 
-- [ ] LAQ 1A dysphagia causes and differential diagnosis, 1B lower-third oesophageal cancer (etiopathogenesis, presentation, investigations and treatment)
-- [ ] LAQ 2 perforated duodenal ulcer (cause, mechanism, clinical features, management and complications)
-- [ ] LAQ 3 gastric carcinoma (risk factors, premalignant lesions, pathogenesis, clinical features including Sister Mary Joseph nodule, staging, spread, investigations and treatment)
+- [x] LAQ 1A dysphagia causes and differential diagnosis, 1B lower-third oesophageal cancer (etiopathogenesis, presentation, investigations and treatment)
+- [x] LAQ 2 perforated duodenal ulcer (cause, mechanism, clinical features, management and complications)
+- [x] LAQ 3 gastric carcinoma (risk factors, premalignant lesions, pathogenesis, clinical features including Sister Mary Joseph nodule, staging, spread, investigations and treatment)
 - [ ] 4 GERD (pathogenesis, features, management and complications), 5 hiatus hernia, 6 Barrett oesophagus
 - [ ] 7A Plummer–Vinson syndrome, 7B achalasia, 7C barium swallow
 - [ ] 8A strictures, 8B atresia, 9 Boerhaave syndrome, 10 congenital diaphragmatic hernia, 11 tracheo-oesophageal fistula
@@ -86,6 +86,14 @@ The gastrointestinal tract heading begins here. Keep questions 15–23 on p. 18 
 - [ ] 17 GIST, 18 gastric trichobezoar, 19 idiopathic hypertrophic pyloric stenosis
 - [ ] 20 bariatric surgery (types, indications, contraindications and complications), 21 dumping syndrome
 - [ ] 22A linitis plastica, 22B Troisier sign, 22C Krukenberg tumour, 23 gastric antral vascular ectasia
+
+#### Chapter 04 progress
+
+[Oesophagus and stomach](uppergi.html) · Three LAQs tested locally in both modes. Short answers and final publication verification pending · Student revision notes pending faculty review.
+
+- [LAQ 1 · Dysphagia and lower-third oesophageal cancer](uppergi.html#L1)
+- [LAQ 2 · Perforated duodenal ulcer](uppergi.html#L2)
+- [LAQ 3 · Gastric carcinoma](uppergi.html#L3)
 
 ## Part A · Systemic surgery · 50 marks
 
