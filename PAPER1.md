@@ -18,7 +18,7 @@ Student notes pending faculty review. Checked boxes indicate deployment.
 - [x] Swellings
 - [x] Oral cavity
 - [x] Salivary glands
-- [ ] Neck
+- [x] Neck
 - [ ] Kidneys and ureter (shared)
 - [ ] Bladder and urethra (shared)
 - [ ] Prostate (shared)
@@ -179,6 +179,12 @@ Spacing commit 00baf5091529faf8da6d1e2c8ec679562a5ad06a verified, Pages run 5086
 
 HAQ p. 10 Q1, Q2 (3 marks), Q3A/B, Q4, Q5, Q6A/B and Q7 mapped to nine answers. Q1 diagnostic work-up separate. Q5 airway before imaging. Q6A vascular imaging without biopsy. Five branching charts, two original diagrams. SRB 6e selected printed pp. 417, 419–421, 424–426, 427–434 checked, references linked. Q7 differential synthesised by level, no single enumerated SRB list verified. Preserved existing tree style because thyroid.html could not be located on main. Existing 01–16 index unchanged except count. All 03–16 standalone articles matched the index at a319896. Student notes pending faculty review. Live links, layout, mobile, exam length and final audit pending.
 
+Chapter 17 a0585a2097f625020e2a5856db0a31904ff5ab45 verified, Pages 50867988521 succeeded. Nine live links opened. Both modes at 1363 px showed 36 branch connectors, no inspected horizontal overflow and no overlapping SVG labels. Mobile and final audit pending.
+
+### 18 · Kidneys and ureter · shared I/II
+
+HAQ p. 11 Q1–8. Two long answers covering Q3 A–D including ESWL (3 marks) and PCNL, Q4 A/B including both pyelograms. Six short answers. Q6 ambiguous “d/” covered as diagnosis and differential. Eight branching charts, original hydronephrosis and horseshoe sketches. Selected printed SRB pp. 986–987, 993–994, 998–1000, 1002–1007, 1011–1015 and linked clinical guidance reviewed. Updated adult stone thresholds, infected obstruction, drug-sensitive renal TB duration and protocol-specific Wilms therapy. Student revision notes pending faculty review. Verify live, mobile and handwritten length before final audit.
+
 ### Next checkpoint
 
-Verify Chapter 17 deployment and modes. Resume Urology shared I/II on HAQ p. 11, Chapter 18 Q1 polycystic kidney disease. Present Q3 and Q4 as long answers first. Chapters 18–23 and final verification remain.
+Verify Chapter 18, then shared Chapter 19 HAQ p. 11 Q1 vesical calculus types. Chapters 19–23 and final audit remain.
