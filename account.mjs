@@ -298,7 +298,7 @@ async function start() {
         if (response.status === 401) return status("Please verify your email and sign in again.", true);
         if (!response.ok) throw Error("Reader unavailable");
         const next = new URLSearchParams(location.search).get("next");
-        const path = /^\/(?:paper2\/)?[a-z0-9-]+\.html$/.test(next) ? next : "/study.html";
+        const path = $("notice").dataset.reader==="/app/" ? "/app/" : /^\/(?:paper2\/)?[a-z0-9-]+\.html$/.test(next) ? next : "/study.html";
         location.replace(path + location.hash);
       });
     }

@@ -2,6 +2,13 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Native online reader gateway (development only)
+
+- Added an opt-in NATIVE_READER_ROOT mode that consumes an existing compiled web-app reader on a dedicated HTTPS origin, without rebuilding its design or duplicating medical answers. All category assets and shell files require an active verified server lease, no-store, and category requests/pulses bind to the server-derived profile scope. Legacy content routes are disabled in this mode. The account controller enters /app/ after opening a lease. Existing per-browser annotation and reading keys are namespaced by account in the private edition; no guest records are deleted. The existing portable file import is the migration path across origins.
+- Removed offline downloading, service worker registration, manifest and persistent answer cache from the private edition only. It hides the reader until the first valid pulse and locks on network failure, lease loss or visibility timeout. No new public deployment. This is browser-cookie protection, not DRM, and cannot withdraw prior downloads. A fresh origin without a controlling service worker is mandatory.
+- Actual pinned web-app b13ede4 controller, annotation and HTML transforms plus JS syntax and template-rejection checks passed in connector runtime. Added native HTTP gate and startup fixture tests; Node/HTTP, browser, emulator and real-device tests still require execution. No new Firestore rules published, cloud annotation sync or analytics enabled. No private host or admin credentials available. Do not enable live mode or retire public content until full validation.
+- Preserve main d43af66 and later author edits. Private builds must be generated from a pinned current medical revision outside public artifact hosting. No changes to main or web-app.
+
 ## 22 December 2026 · Repair validation checkout
 
 - GitHub Actions run 50920772869 failed before gateway, browser or Firestore checks because `git show b8972fc500a61a64f51131f96f6b766628bc4628:index.html` could not access the historical baseline in a shallow checkout. Set checkout fetch-depth to 0. No production changes. The rerun must actually pass before any release; later failures may remain.

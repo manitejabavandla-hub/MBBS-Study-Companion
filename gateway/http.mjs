@@ -1,8 +1,9 @@
 import { createServer } from "node:http";
 import { landing, notes, renderPage, scripts } from "./pages.mjs";
 import { lifetime } from "./sessions.mjs";
+import { readerScope } from "./native.mjs";
 
-export function buildServer({ origin, db, verify, stillValid, local = false }) {
+export function buildServer({ origin, db, verify, stillValid, local = false, native = null }) {
   const cookieName = local ? "local_mbbs" : "__Host-mbbs";
   const cookiePattern = new RegExp("(?:^|; *)" + cookieName + "=([a-zA-Z0-9_-]{43})(?:;|$)");
   const cookieHeader = value => cookieName + "=" + value + "; HttpOnly; Path=/; SameSite=Strict; Max-Age="
@@ -32,8 +33,26 @@ export function buildServer({ origin, db, verify, stillValid, local = false }) {
       const path = req.url.split("?")[0];
       const cookie = cookiePattern.exec(req.headers.cookie || "")?.[1] || "";
       if (req.method === "GET") {
-        if (path === "/" || path === "/index.html") return finish(200, landing, "text/html");
+        if (path === "/" || path === "/index.html") return finish(200, native?landing.replace('data-host="private"','data-host="private" data-reader="/app/"'):landing, "text/html");
+        if(native&&(path==="/app"||path==="/app/index.html")){
+          res.setHeader("Location","/app/");return finish(303);
+        }
+        if(native&&path.startsWith("/app/")){
+          if(!native.has(path))return finish(404);
+          const active=db.active(cookie);
+          if(!active){
+            if(path==="/app/"){res.setHeader("Location","/?next=%2Fapp%2F");return finish(303)}
+            return finish(401);
+          }
+          if(path.startsWith("/app/pages/")&&req.headers["x-mbbs-reader-scope"]!==readerScope(active.uid))return finish(403);
+          if(limited("native:"+active.uid,120))return finish(429);
+          if(!await stillValid(active)||!db.active(cookie)){db.logout(cookie);return finish(401);}
+          const asset=native.response(path,active.uid);
+          if(!asset)return finish(404);
+          return finish(200,asset.body,asset.type);
+        }
         if (scripts.has(path)) return finish(200, scripts.get(path), "text/javascript");
+        if(native)return finish(404); // Do not expose the legacy reader in native mode.
         const page = path === "/paper2/" ? "/paper2/index.html" : path;
         if (!notes.has(page)) return finish(404);
         const active = db.active(cookie);
@@ -57,12 +76,14 @@ export function buildServer({ origin, db, verify, stillValid, local = false }) {
         return finish(204);
       }
       if (path === "/session/stop") {
+        if(native&&(!db.active(cookie)||req.headers["x-mbbs-reader-scope"]!==readerScope(db.active(cookie).uid)))return finish(403);
         db.stop(cookie);
         return finish(204);
       }
       if (path === "/session/pulse") {
         const active = db.active(cookie);
         if (!active) return finish(401);
+        if(native&&req.headers["x-mbbs-reader-scope"]!==readerScope(active.uid))return finish(403);
         if (limited("pulse:" + active.uid, 90)) return finish(429);
         if (!await stillValid(active)) {
           db.logout(cookie);

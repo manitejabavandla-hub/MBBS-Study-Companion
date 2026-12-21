@@ -3,6 +3,7 @@ import { getAuth } from "firebase-admin/auth";
 import { buildServer } from "./http.mjs";
 import { sessions } from "./sessions.mjs";
 import { isAbsolute } from "node:path";
+import { loadNative } from "./native.mjs";
 
 process.umask(0o077);
 const local = process.argv.includes("--local-emulator");
@@ -20,8 +21,9 @@ if (!origin || new URL(origin).origin !== origin || (!local && !origin.startsWit
 }
 const auth = getAuth(initializeApp({projectId: local ? "demo-mbbs-local" : "mbbs-study-companion"}));
 const db = sessions(local ? ":memory:" : env.SESSION_DB);
+const native=env.NATIVE_READER_ROOT?loadNative(env.NATIVE_READER_ROOT):null;
 const server = buildServer({
-  origin, db, local,
+  origin, db, local, native,
   async verify(token) {
     try { return await auth.verifyIdToken(token, true); }
     catch (e) {
