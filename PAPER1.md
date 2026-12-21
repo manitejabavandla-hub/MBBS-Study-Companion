@@ -101,6 +101,12 @@ Chapter 06 commit a3680a96cd7203ba12a4208c25b1750826e183c4 verified on main. Pag
 
 HAQ p. 5 Q1A–C including 3-mark classification, Q2 (3 marks) and Q3–5 checked. Five linked entries match across both files. Verified SRB sections and the Amit Jain classification independently from Table 1 of the linked study (dedicated SRB table not located). Refined nested ulcer tree, retained four other trees, added heel offloading sketch. Separate diabetic foot investigations, severe ischaemia referral thresholds and surgical source control reviewed. Deployment, live layout, mobile and handwritten length pending.
 
+Chapter 07 commit 81936ddf4b7f934ca7691988294834d51ef3b73c verified on main. Pages run 50803839812 succeeded.
+
+### Live checks for 06–07
+
+Supersedes earlier pending deployment and desktop checks. All 25 direct links in theory.html opened their answers. In both handwriting and hybrid modes, 15 trees had 75 branches with connector borders, five diagrams rendered, and there was no measured width overflow in articles, lists, branches or SVGs. Search for Amit Jain isolated Q1. Restored handwriting. Offline text-width checks found long hybrid words requiring wrapping at 130 px, with wrapping enabled in CSS. Live phone layout and actual handwritten page count remain pending. Dedicated SRB citations for PIRO and Amit Jain remain unverified. Faculty review pending.
+
 ### Next checkpoint
 
-Verify 06–07 live links and reading modes. Then Chapter 08 Arterial diseases and vascular lesions, HAQ p. 6 Q1 Buerger’s disease, aetiology, clinical features, pathogenesis, investigations and management (15/6). Chapters 08–13 await retrospective review. Chapters 14–23 await new publication.
+Chapter 08 Arterial diseases and vascular lesions, HAQ p. 6 Q1 Buerger’s disease, aetiology, clinical features, pathogenesis, investigations and management (15/6). Page 6 inventory compared with all 11 existing entries. Q1 SRB pp. 172–175 located. Resume with Q1 aetiology, then improve investigation findings and operative planning. Keep both numbering groups. Q5B and Q5C each need three stars. Chapters 08–13 await retrospective revision. Chapters 14–23 await new publication.
