@@ -44,7 +44,7 @@ function subjectIcon(index){
 const $=id=>document.getElementById(id);
 const view=$('view'),catalog=globalThis.notesCatalog;
 const pageCache='mbbs-reading-pages-v1';
-const pages=new Map(),positions=new Map();
+const pages=new Map(),readyPages=new Set(),positions=new Map();
 const paperName=p=>p===1?'Paper I':'Paper II';
 const chapterKey=c=>'surgery/'+c.paper+'/'+c.id;
 const readingKey=(c,g)=>chapterKey(c)+'/'+g.type;
@@ -178,7 +178,7 @@ function menu(r){
       a.onpointerdown=()=>warm(r.c,g);
       grid.append(a);
     }
-    const idle=globalThis.requestIdleCallback||((fn)=>setTimeout(fn,120));
+    const idle=fn=>globalThis.requestIdleCallback?globalThis.requestIdleCallback(fn):setTimeout(fn,120);
     if(!navigator.connection?.saveData)idle(()=>{if(current===r.key)warm(r.c,r.c.groups[0])});
   }
   view.append(grid);
@@ -198,13 +198,14 @@ async function fetchPage(c,g){
   if(!response)response=await fetch(g.asset);
   // Discard broken cached content so Retry can fetch a fresh copy.
   try{
-  if(!response.ok)throw Error('Notes unavailable');
-  const copy=!hit&&cache?response.clone():null;
-  const data=await response.json();
-  if(data.key!==readingKey(c,g)||data.questions.length!==g.count||
-    data.questions.some((q,i)=>q.id!==g.anchors[i]||q.type!==g.type))throw Error('Wrong edition');
-  if(copy)await cache.put(g.asset,copy).catch(()=>{});
-  return data;
+    if(!response.ok)throw Error('Notes unavailable');
+    const copy=!hit&&cache?response.clone():null;
+    const data=await response.json();
+    if(data.key!==readingKey(c,g)||data.questions.length!==g.count||
+      data.questions.some((q,i)=>q.id!==g.anchors[i]||q.type!==g.type))throw Error('Wrong edition');
+    if(copy)await cache.put(g.asset,copy).catch(()=>{});
+    readyPages.add(g.asset);
+    return data;
   }catch(error){
     if(hit)await cache.delete(g.asset).catch(()=>{});
     throw error;
@@ -265,7 +266,7 @@ function localLinks(root,c){
   }
 }
 async function reader(r,where,version){
-  const started=performance.now(),warmPage=pages.has(r.group.asset);
+  const started=performance.now(),warmPage=readyPages.has(r.group.asset);
   const title=el('h1',r.c.title);
   const loading=el('p','Opening notes…');loading.setAttribute('role','status');
   view.append(el('small',paperName(r.paper)+' · '+r.group.type+'s','context'),title,loading);

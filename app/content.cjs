@@ -124,8 +124,10 @@ function compile({pages,ref}){
       const key=route(c)+'/'+type;
       const data=JSON.stringify({key,questions:rows,references});
       const asset='pages/'+c.paper+'-'+c.id+'-'+type+'-'+digest(data)+'.json';
-      const weights=[...new Set(rows.map(q=>q.marks.replace(/\s/g,'')))];
-      groups.push({type,asset,count:rows.length,marks:weights.join(' · '),anchors:rows.map(q=>q.id),ids:rows.map(q=>q.uid),legacy:rows.map(q=>q.legacy)});
+      const weights=[...new Set(rows.flatMap(q=>q.marks.split(/\s*\/\s*/)))];
+      if(weights.includes('6–7')&&weights.includes('6'))weights.splice(weights.indexOf('6'),1);
+      weights.sort((a,b)=>parseInt(a)-parseInt(b));
+      groups.push({type,asset,count:rows.length,marks:weights.join(' or '),anchors:rows.map(q=>q.id),ids:rows.map(q=>q.uid),legacy:rows.map(q=>q.legacy)});
       assets.set(asset,data);
     }
     catalog.chapters.push({...meta,groups});

@@ -114,3 +114,27 @@ test('a slow request cannot overwrite a newer screen',async()=>{
   assert.equal(a.ids.view.children[0].text,'Subjects');
   assert.equal(a.run('active'),null);
 });
+test('index jumps to the selected OR alternative and mixed mark choices remain readable',async()=>{
+  const a=await boot();
+  const group=a.catalog.chapters[0].groups.find(g=>g.type==='SAQ');
+  if(group.marks.includes('3'))assert.equal(group.marks,'3 or 6–7');
+  await a.goto('surgery/1/ch1/LAQ');
+  a.run('active.nodes.forEach((n,i)=>n.getBoundingClientRect=()=>({height:1200,top:60+i*1200-scrollY}))');
+  a.ids.jump.value=a.ids.jump.children[2].value;
+  a.ids.jump.onchange();
+  assert.equal(a.ctx.scrollY,1200);
+  const pos=JSON.parse(a.storage['mbbs-reading']);
+  assert.equal(pos.id,a.ids.jump.children[2].value);
+  assert.ok(pos.uid);
+});
+test('a malformed cached page is removed and reloads from a validated fresh response',async()=>{
+  const a=await boot();
+  const asset=a.catalog.chapters[0].groups[0].asset;
+  a.disk.set(asset,new Response('broken'));
+  await a.goto('surgery/1/ch1/LAQ');
+  assert.equal(a.disk.has(asset),false);
+  assert.match(a.ids.view.text,/Retry/);
+  a.ids.view.children.at(-1).onclick();await turn();
+  assert.equal(a.run('readyPages.size'),1);
+  assert.equal(a.calls.length,1);
+});
