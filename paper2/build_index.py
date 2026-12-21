@@ -22,16 +22,26 @@ for path in sorted(root.glob('*.html')):
     entries = re.findall(r'<details class="entry" id="([\w-]+)"><summary><div><span>(.*?)</span>(.*?)</div></summary>', source)
     if not entries or len(entries) != source.count('class="entry"') or len(set(e[0] for e in entries)) != len(entries):
         raise ValueError(f'Check question IDs in {path}')
+    shared = {}
+    for key, body in re.findall(r'<details class="entry" id="([\w-]+)">(.*?)</article>', source, re.S):
+        link = re.search(r'<a class="reuse" href="([^"]+)">', body)
+        if link:
+            page_name, fragment = link[1].split('#')
+            target = root / (page_name or path.name)
+            if target.parent != root or f'class="entry" id="{fragment}"' not in target.read_text():
+                raise ValueError(f'Invalid shared answer in {path}: {key}')
+            shared[key] = f'{target.name}#{fragment}'
     for anchor, label, question in entries:
         kind = {'L':'LAQs', 'S':'SAQs', 'V':'VSAQs'}[anchor[0]]
         label = label.split(' · ')[0]
         if anchor.endswith('-r'):
             label += ' (ii)'
         title = escape(unescape(re.sub('<[^>]+>', '', question)))
-        groups[kind].append(f'<a class="answer" href="{path.name}#{anchor}"><b>{label}</b> {title}</a>')
+        href = shared.get(anchor, f'{path.name}#{anchor}')
+        groups[kind].append(f'<a class="answer" href="{href}"><b>{label}</b> {title}</a>')
     if int(number) in chapters:
         raise ValueError('Duplicate chapter number')
-    total += len(entries)
+    total += len(entries) - len(shared)
     counts = ' · '.join(f'{len(items)} {kind if len(items)>1 else kind[:-1]}' for kind,items in groups.items())
     body = ''.join(f'<div class="set"><h3>{kind}</h3>{"".join(items)}</div>' for kind,items in groups.items())
     chapters[int(number)] = f'''<details class="chapter"><summary><div><span>{number} · {page} · {counts}</span>{name}</div></summary>
