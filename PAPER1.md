@@ -251,6 +251,10 @@ All 176 direct links opened their articles in live theory.html at desktop width.
 
 Outstanding checks for all chapters: physical handwritten length and narrow-device verification, final clinical subpart and presentation review as specified under Review gates. Actual word counts flag 09 LAQ1 (908 including chart labels) for targeted length review. Retain individual source gaps above, including 04 Q2–4, 06 PIRO, 07 Amit Jain, 08 hamartoma, 09 cutdown, 13 oncogene section and unclear printed page numerals. Do not recreate completed entries.
 
+### Publication retest
+
+Content 7443d6dfb0979f5c7133f093325bbfc44f0652b5, Pages run 50921123194 succeeded. Live corrected Ch03 SAQ5 viewBox confirmed. Reopened 176/176 links (15 LAQ, 115 SAQ, 46 VSAQ IDs). At 1363 px in both modes, 38 SVGs, 177 classification trees, 1001/1001 connector styles, no measured label collisions or horizontal overflow in checked elements. This verifies the Pages reader only. App deployment and mobile checks remain separate.
+
 ### Next checkpoint
 
-Verify adjusted 03 SAQ5 labels in both modes. Resume source reconciliation at 04 Q2 perioperative care and address remaining source gaps, length and mobile checks. All 23 chapters already published. Do not pause until verified.
+Resume source reconciliation at 04 Q2 perioperative care and address remaining source gaps, length and mobile checks. All 23 chapters already published. Do not pause until verified.
