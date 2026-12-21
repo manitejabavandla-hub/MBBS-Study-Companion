@@ -306,7 +306,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 - [x] Amputations and prosthesis · 31 · published, faculty review pending
 - [x] Miscellaneous affections and regional diseases · 32 · published, faculty review pending
 - [x] Miscellaneous · 32 · published, faculty review pending
-- [ ] Anaesthesia · 33
+- [x] Anaesthesia · 33 · published, faculty review pending
 - [ ] Radiation oncology and chemotherapy · 33
 - [ ] Radiology and imageology · 33
 
@@ -613,7 +613,7 @@ Eleven entries checked including Q9A (full clinical topic versus causes alone in
 
 ### Chapter 29 · Anaesthesia · HAQs p. 33
 
-Seven entries including both parts of Q4 and the double-star brachial plexus focus in Q5. SRB 1135–1137 supports postoperative monitoring and regional methods, supplemented with NICE NG180 for analgesia. Verify Pages and Upper GI S4 with 348 links to 344 distinct answers.
+Seven entries including both parts of Q4 and the double-star brachial plexus focus in Q5. SRB 1135–1137 supports postoperative monitoring and regional methods, supplemented with NICE NG180 for analgesia. Verified Pages d43af66c and Upper GI S4 with 348 links to 344 distinct answers in both modes at 360 and 1280 px.
 
 - [x] [S1 Common drugs in general anaesthesia](anaesthesia.html#S1) · SRB 1133–1135
 - [x] [S2 General versus regional anaesthesia](anaesthesia.html#S2) · SRB 1133–1137
@@ -623,4 +623,16 @@ Seven entries including both parts of Q4 and the double-star brachial plexus foc
 - [x] [S5 Nerve blocks · brachial plexus block](anaesthesia.html#S5) · SRB 1136–1137
 - [x] [S6 Postoperative pain management](anaesthesia.html#S6) · SRB 1135–1137
 
-Next · Radiation oncology and chemotherapy p. 33 S1 oxygen effect. Upper GI audit S5 hiatus hernia.
+04 Upper GI · S5 hiatus hernia reviewed with emergency priorities, investigations and operative repair.
+
+### Chapter 30 · Radiation oncology and chemotherapy · HAQs p. 33
+
+Five combined entries checked, including the starred questions and both aspects of Q5. Verify Pages and Upper GI S5 with 353 links to 349 distinct answers.
+
+- [x] [S1 Oxygen effect](oncology.html#S1) · SRB 1126–1128
+- [x] [S2 Brachytherapy](oncology.html#S2) · SRB 1127–1128
+- [x] [S3 Principles of neoadjuvant chemotherapy](oncology.html#S3) · SRB 541, 1128–1130
+- [x] [S4 Complications of radiotherapy](oncology.html#S4) · SRB 1126–1128
+- [x] [S5 Cyclophosphamide and complications](oncology.html#S5) · SRB 1129–1130
+
+Next · Radiology and imageology p. 33 S1 USG and EUS. Upper GI audit S6 Barrett oesophagus.
