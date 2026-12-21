@@ -301,7 +301,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 - [x] Orthopaedic infections · 29 · published, faculty review pending
 - [x] Bone tumours · 30 · published, faculty review pending
 - [x] Arthritis and other degenerative disorders · 30 · published, faculty review pending
-- [ ] Affections of the soft tissue · 31
+- [x] Affections of the soft tissue · 31 · published, faculty review pending
 - [ ] Metabolic bone disease · 31
 - [ ] Amputations and prosthesis · 31
 - [ ] Miscellaneous affections and regional diseases · 32
@@ -530,7 +530,7 @@ Six combined prompts, including both parts of 4. Two original figures. Pages ver
 
 ### Chapter 24 · Affections of the soft tissue · HAQs p. 31
 
-Six combined short answers including the original star counts. Two original diagrams. Verify Pages for S10B-r and all 299 links to 296 answers.
+Six combined short answers including the original star counts. Two original diagrams. Pages verified a63a3e22 including S10B-r and 299 links to 296 answers at phone and desktop widths, both modes.
 
 - [x] [S1 Dupuytren’s contracture](softtissue.html#S1) · Maheshwari 301–302, 305–306
 - [x] [S2 De Quervain’s tenosynovitis](softtissue.html#S2) · Maheshwari 302–303, 305
@@ -539,4 +539,16 @@ Six combined short answers including the original star counts. Two original diag
 - [x] [S5 Trigger finger](softtissue.html#S5) · Maheshwari 303, 306
 - [x] [S6 Bursitis](softtissue.html#S6) · Maheshwari 301–302, 304–305
 
-Next · Metabolic bone disease p. 31 S1 osteoporosis. Breast review S12 antibioma.
+03 Breast · S12, S13 and S14 reviewed. Investigations moved within management and procedure headings clarified. End of initial Breast review. Next 04 Upper GI L1.
+
+### Chapter 25 · Metabolic bone disease · HAQs p. 31
+
+Five entries and four new distinct answers. S4 (four stars) reuses parathyroid.html#S1 (three stars in its own list) with additional skeletal findings. Two original diagrams. Verify Pages with 304 links to 300 answers, including parathyroid S1 and Breast S12–14.
+
+- [x] [S1 Osteoporosis](metabolic.html#S1) · Maheshwari 308–310
+- [x] [S2 Rickets](metabolic.html#S2) · Maheshwari 310–312
+- [x] [S3 Osteomalacia](metabolic.html#S3) · Maheshwari 310–313
+- [x] [S4 Hyperparathyroidism](metabolic.html#S4) · Maheshwari 312–314
+- [x] [S5 Skeletal fluorosis](metabolic.html#S5) · Maheshwari 314–315
+
+Next · Amputations and prosthesis, p. 31 S1A above-knee amputation. Preserve the wording “Types of Ankle Foot” at S5, explain interpretation against S6 and Maheshwari. Audit 04 uppergi.html#L1.
