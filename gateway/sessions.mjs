@@ -14,6 +14,7 @@ export function sessions(path, clock = () => Math.floor(Date.now() / 1000)) {
       activeUntil INTEGER NOT NULL DEFAULT 0, authTime INTEGER NOT NULL
     ) STRICT;
     CREATE INDEX IF NOT EXISTS devices_uid ON devices(uid);
+    CREATE TABLE IF NOT EXISTS personal_profile (uid TEXT PRIMARY KEY, version INTEGER NOT NULL, payload TEXT) STRICT;
   `);
   const run = (sql, ...args) => db.prepare(sql).run(...args);
   const get = (sql, ...args) => db.prepare(sql).get(...args);
@@ -57,6 +58,19 @@ export function sessions(path, clock = () => Math.floor(Date.now() / 1000)) {
     stop(cookie) { run("UPDATE devices SET activeUntil=0 WHERE id=?", hash(cookie)); },
     logout(cookie) { run("DELETE FROM devices WHERE id=?", hash(cookie)); },
     clear(uid) { run("DELETE FROM devices WHERE uid=?", uid); },
+    profile(uid) {
+      const row=get("SELECT version,payload FROM personal_profile WHERE uid=?",uid);
+      return row?{version:row.version,payload:row.payload===null?null:JSON.parse(row.payload)}:{version:0,payload:null};
+    },
+    saveProfile(uid,expected,payload) {
+      return atomic(()=>{
+        const version=get("SELECT version FROM personal_profile WHERE uid=?",uid)?.version||0;
+        if(version!==expected||version>=2147483647)return null;
+        run("INSERT INTO personal_profile(uid,version,payload) VALUES(?,?,?) ON CONFLICT(uid) DO UPDATE SET version=excluded.version,payload=excluded.payload",
+          uid,version+1,payload===null?null:JSON.stringify(payload));
+        return version+1;
+      });
+    },
     close() { db.close(); }
   };
 }

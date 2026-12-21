@@ -28,9 +28,17 @@ test("native gate: no anonymous pages, cross-profile scope or legacy routes",asy
   const note=await req("/app/pages/test.json",a.cookie,{headers});
   assert.equal(note.status,200);assert.match(note.headers.get("cache-control"),/no-store/);
   assert.equal((await post("/session/pulse",a.cookie,headers)).status,204);
+  assert.equal((await req("/session/profile")).status,401);
+  const data={format:"mbbs-profile-v1",settings:{theme:"dark",readingFont:null,textSize:null,reading:null},annotations:{format:"mbbs-annotations-v1",entries:[]}};
+  const update=expected=>req("/session/profile",a.cookie,{method:"POST",headers:{origin,...headers,"Content-Type":"application/json"},body:JSON.stringify({expected,payload:data})});
+  assert.equal((await update(0)).status,200);
+  assert.equal((await update(0)).status,409);
+  assert.deepEqual(await (await req("/session/profile",a.cookie,{headers})).json(),{version:1,payload:data});
   const other=await open("other",a.cookie);
   assert.equal(other.status,204);
   assert.equal((await post("/session/pulse",other.cookie,headers)).status,403);
+  assert.equal((await req("/session/profile",other.cookie,{headers})).status,403);
+  assert.deepEqual(await (await req("/session/profile",other.cookie,{headers:{"X-MBBS-Reader-Scope":readerScope("other")}})).json(),{version:0,payload:null});
   assert.equal((await req("/app/pages/test.json",other.cookie,{headers})).status,403);
   assert.equal((await post("/session/stop",other.cookie,headers)).status,403);
   assert.equal((await post("/session/pulse",other.cookie,{"X-MBBS-Reader-Scope":readerScope("other")})).status,204);

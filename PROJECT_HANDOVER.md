@@ -2,6 +2,12 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Private profile storage API
+
+- Native fixture job in GitHub Actions run 50926848295 passed: pinned reader and medical main built successfully and native access checks passed. Account/backup/generated staging and private gateway unit steps also passed; browser/emulator and privacy validation were still in progress at last check.
+- Added per-account private SQLite profile storage for opt-in native reader sync. The new endpoint is available only in optional native mode with an active verified cookie and matching scope. Server validates bounded personal settings, reading anchor and annotations; compare-and-set revisions reject stale writes. A deleted cloud copy leaves a tombstone, preventing automatic resurrection. No new Firestore write load or service. The host database must remain private and durable; data is not end-to-end encrypted.
+- 10 pure conflict policy/canonicalization checks and five profile codec checks passed in connector runtime. Added SQLite and native HTTP tests. Client UI/sync integration and full tests remain to be completed. No live changes, no publication.
+
 ## 22 December 2026 · CI account checks passed
 
 - Full-history run 50926307671 passed all 15 account checks on Node 24, then stopped because Node no longer supports --experimental-default-type=module. Removed the flag from the backup regression invocation. The ESM file uses an explicit .mjs entry and Node 24 detects the imported module's syntax. Remaining checks have not passed yet.

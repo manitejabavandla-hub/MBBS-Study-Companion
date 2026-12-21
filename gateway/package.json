@@ -5,7 +5,7 @@
   "engines": { "node": ">=24" },
   "scripts": {
     "start": "node server.mjs",
-    "test": "node --test test.mjs capacity.test.mjs native.test.mjs"
+    "test": "node --test test.mjs capacity.test.mjs native.test.mjs profile.test.mjs"
   },
   "dependencies": {
     "firebase-admin": "14.7.0"

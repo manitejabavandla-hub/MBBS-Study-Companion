@@ -2,6 +2,7 @@ import { createServer } from "node:http";
 import { landing, notes, renderPage, scripts } from "./pages.mjs";
 import { lifetime } from "./sessions.mjs";
 import { readerScope } from "./native.mjs";
+import {normalizeProfile,maxProfileBytes} from "./profile-codec.mjs";
 
 export function buildServer({ origin, db, verify, stillValid, local = false, native = null }) {
   const cookieName = local ? "local_mbbs" : "__Host-mbbs";
@@ -32,6 +33,31 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
     try {
       const path = req.url.split("?")[0];
       const cookie = cookiePattern.exec(req.headers.cookie || "")?.[1] || "";
+      if(native&&path==="/session/profile"){
+        if(!["GET","POST"].includes(req.method))return finish(405);
+        if(req.method==="POST"&&(req.headers.origin!==origin||req.headers["content-type"]!=="application/json"))return finish(403);
+        const active=db.active(cookie);
+        if(!active)return finish(401);
+        if(req.headers["x-mbbs-reader-scope"]!==readerScope(active.uid))return finish(403);
+        if(limited("profile:"+active.uid,12))return finish(429);
+        if(!await stillValid(active)||!db.active(cookie)){db.logout(cookie);return finish(401);}
+        if(req.method==="GET")return finish(200,JSON.stringify(db.profile(active.uid)),"application/json");
+        const length=Number(req.headers["content-length"]);
+        if(!Number.isSafeInteger(length)||length<2||length>maxProfileBytes||req.headers["transfer-encoding"])return finish(413);
+        let input,clean;
+        try{
+          const chunks=[];let total=0;
+          for await(const chunk of req){total+=chunk.length;if(total>maxProfileBytes)throw Error("Too large");chunks.push(chunk);}
+          if(total!==length)throw Error("Bad length");
+          input=JSON.parse(Buffer.concat(chunks).toString("utf8"));
+          if(!Number.isSafeInteger(input.expected)||input.expected<0||input.expected>=2147483647||
+            !Object.hasOwn(input,"payload")||Object.keys(input).some(k=>!["expected","payload"].includes(k)))throw Error("Invalid envelope");
+          clean=input.payload===null?null:normalizeProfile(input.payload);
+        }catch{return finish(400,"Invalid profile data");}
+        if(!db.active(cookie)||!await stillValid(active)||!db.active(cookie))return finish(401);
+        const version=db.saveProfile(active.uid,input.expected,clean);
+        return version===null?finish(409,"Profile changed on another browser"):finish(200,JSON.stringify({version}),"application/json");
+      }
       if (req.method === "GET") {
         if (path === "/" || path === "/index.html") return finish(200, native?landing.replace('data-host="private"','data-host="private" data-reader="/app/"'):landing, "text/html");
         if(native&&(path==="/app"||path==="/app/index.html")){
