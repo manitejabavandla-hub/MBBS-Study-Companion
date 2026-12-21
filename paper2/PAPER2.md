@@ -293,7 +293,7 @@ The gastrointestinal tract heading begins on p. 17. Chapter order follows the qu
 
 The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, and AETCOM. On p. 33 the oncology questions precede radiology. The list follows the actual question order.
 
-- [ ] Fracture, including complications · 26
+- [x] Fracture, including complications · 26 · published, faculty review pending
 - [ ] Peripheral nerve injuries · 27
 - [ ] Upper limb injuries · 27–28
 - [ ] Lower limb injuries · 28
@@ -392,7 +392,7 @@ All 14 combined prompts checked, including the breast abscess subpart of Q2. Q5 
 03 Breast · S5A galactocele and S5B nipple discharge reviewed. S5B keeps explicit assessment and references it in management. Next S6 gynaecomastia.
 
 ### Chapter 16 · Orthopaedics · Fractures and complications · HAQs p. 26
-22 combined entries checked. The source skips 9 and repeats 11 and 13B. The second occurrence uses the existing -r suffix. Q13A is printed as “Delayed Non-UNION”, interpreted as delayed union because Q13B asks non-union separately. Nine original figures. Printed pages below refer to Essential Orthopaedics, fifth edition. Verify Pages and the 228 links to 226 answers before closing.
+22 combined entries checked. The source skips 9 and repeats 11 and 13B. The second occurrence uses the existing -r suffix. Q13A is printed as “Delayed Non-UNION”, interpreted as delayed union because Q13B asks non-union separately. Nine original figures. Printed pages below refer to Essential Orthopaedics, fifth edition. Pages 8ca2c124 verified at 360 and 1280 px in both modes, 228 links to 226 distinct answers.
 
 - [x] [S1 Definition and classification of fractures](fractures.html#S1) · Maheshwari 1–3, 57–58
 - [x] [S2A Stress fracture](fractures.html#S2A) · Maheshwari 1, 7, 367
@@ -417,4 +417,22 @@ All 14 combined prompts checked, including the breast abscess subpart of Q2. Q5 
 - [x] [S14 Post-traumatic myositis ossificans](fractures.html#S14) · Maheshwari 52–53
 - [x] [S15 Salter–Harris classification](fractures.html#S15) · Maheshwari 57–60
 
-Next new HAQ · Peripheral nerve injuries S1 Seddon classification, p. 27.
+03 Breast · S6 gynaecomastia, S7 phyllodes and S8 Paget disease reviewed. Next first S9A triple assessment.
+
+### Chapter 17 · Peripheral nerve injuries · HAQs p. 27
+12 combined entries checked, including both parts of 2, 6 and 9. Printed “Foments test” interpreted as Froment’s test per Maheshwari p. 68. Four original figures. Verify Pages with 240 links to 238 answers.
+
+- [x] [S1 Seddon’s classification of nerve injuries](nerves.html#S1) · Maheshwari 61–64, 69–74
+- [x] [S2A Muscles supplied by the ulnar nerve](nerves.html#S2A) · Maheshwari 67–68
+- [x] [S2B Wrist drop](nerves.html#S2B) · Maheshwari 63–65, 69–74, 93
+- [x] [S3 Ulnar claw hand](nerves.html#S3) · Maheshwari 64, 67–68, 71–74
+- [x] [S4 Tardy ulnar nerve palsy](nerves.html#S4) · Maheshwari 67–68, 104
+- [x] [S5 Neurapraxia](nerves.html#S5) · Maheshwari 63, 69–74
+- [x] [S6A Axillary nerve injury](nerves.html#S6A) · Maheshwari 68–74
+- [x] [S6B Sciatic nerve injury](nerves.html#S6B) · Maheshwari 64, 69–74, 131
+- [x] [S7 Foot drop](nerves.html#S7) · Maheshwari 63–64, 69–74
+- [x] [S8 Tinel’s sign](nerves.html#S8) · Maheshwari 69–71, 74
+- [x] [S9A Card test](nerves.html#S9A) · Maheshwari 67–68
+- [x] [S9B Froment’s test](nerves.html#S9B) · Maheshwari 67–68
+
+Next · Upper limb injuries LAQ 1 supracondylar humerus fracture, HAQ p. 27. Preserve the later lower limb Q3B link to upper limb cubitus varus S2A.
