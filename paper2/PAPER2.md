@@ -317,3 +317,6 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 
 ### Retrospective management and length review
 01 Thyroid · reviewed 13 entries for scope. Tightened L1 and L2 individually, clarified management in S1A–C, S3–5 and added the operative decision tree in S4. Retain the focused test, complication, procedure and emergency answers. Verify deployment before counting the revision. Next review 02 Parathyroid, first entry, then subsequent published chapters in order. Check LAQs for repeated points and excessive handwriting burden including figures. No fixed percentage cuts. Chapter 11 has five examples revised, not a full review.
+
+For management questions, put Investigations inside Management as a clearly labelled subsection before conservative and operative treatment. Prioritise urgent stabilisation or intervention when necessary. Give each test’s purpose and decisive finding. If investigations are an explicit separate subpart, preserve that heading and cross-reference it under Management without duplication. Apply to prior and future chapters.
+01 Thyroid · previous revision verified live at 5f05194. Updated heading order for L1, L2, S1A–C, S3–5 and S7. Keep investigations integrated with each complication in S6A. Next review 02 Parathyroid.
