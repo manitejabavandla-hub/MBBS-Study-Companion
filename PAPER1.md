@@ -22,7 +22,7 @@ Student notes pending faculty review. Checked boxes indicate deployment.
 - [x] Kidneys and ureter (shared)
 - [x] Bladder and urethra (shared)
 - [x] Prostate (shared)
-- [ ] Penis, testis and scrotum (shared)
+- [x] Penis, testis and scrotum (shared)
 - [ ] Thoracic surgery
 - [ ] Neurosurgery
 
@@ -203,6 +203,12 @@ Chapter 20 commit 4e2949b15df490bd66dcfbdbd08a54e102bbd253 verified. Pages 50869
 
 HAQ p. 12 Q1, both Q2 entries, Q3, Q4, Q5 A/B, Q6, Q7, Q8 A/B, Q9, Q10, Q11. 13 answers with 13 trees and original nodal and torsion diagrams. Q5A and Q11 are three marks. SRB printed selections in notes. PDF 1060–1061, 1068, 1081 printed numerals unverified. Q3 differential supplemented by CDC. EAU therapy and emergency guidance checked. Student notes pending faculty review. Mobile, length, deployment and final audit pending.
 
+Chapter 21 commit 05ad2e5c797f639b38cc6125f6a3e149de3d501e verified. Pages 50870423398 succeeded. Prior live checks opened thirteen entries in both modes at 1363 px with 71 connectors and no detected overflow or label overlap. Rechecked the public index with 161 entries through 21. At 6d6fc68 all 03–21 standalone articles matched theory.html. Paper II classification connectors checked read-only in paper2/thyroid.html.
+
+### 22 · Thoracic surgery
+
+HAQ p. 13 Q1–7 and separate Q1 stove-in chest. Three SAQs and five 3-mark answers. One original flail diagram, one branching tree. SRB printed pp. 1098–1099, 1101–1105, 1112, 1125 and PDF p. 1112 (printed numeral unclear). Current definition, emergency decompression and pleural drainage checked against linked sources. Student revision notes pending faculty review. Mobile, handwritten length and final audit pending.
+
 ### Next checkpoint
 
-Verify Chapter 21 deployment and both modes. Chapter 22 p. 13 Q1 flail chest including stove-in chest (3 marks), then 23 and final audit.
+Verify 22 live and both modes. Then p. 13 Neurosurgery Q1A extradural haematoma through Q6. Finish audit before pausing.
