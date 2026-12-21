@@ -2,6 +2,11 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Physical account activation confirmed
+
+- Owner's iPad Chrome staging screenshot shows Student account, Email verified and Profile saved, with the editable name field and Sign out control. This confirms verified profile access and name saving on the real Firebase project. No personal identifier or screenshot recorded here. Earlier duplicate-registration error was followed by successful sign-in; its exact backend cause was not captured.
+- Next live Auth check: password reset request, actual inbox delivery, reset link and sign-in with the new password. Then validate Firestore rules and admin role using IPAD_SETUP.md. Profile save in this screenshot is Firebase Auth display name, not proof of Firestore writes. Full updated-controller browser/emulator validation and private reader deployment remain pending. No code, cloud configuration, analytics, production or medical changes. Main observed at 6d6fc68609e9.
+
 ## 22 December 2026 · Physical email delivery confirmed
 
 - Owner supplied a photo of the inbox showing four MBBS Study Companion verification emails (latest displayed at 04:09 IST). This confirms actual delivery for the controlled test mailbox on the existing Spark configuration. It does not establish delivery latency or delivery to other addresses. No SMTP changes needed on this evidence. No action URL, code, address, or private screenshot copied into GitHub.
