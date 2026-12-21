@@ -198,3 +198,26 @@ test('manual viva prompt uses published content only and requires an explicit co
   assert.doesNotMatch(copied,/privatequery/);
   assert.match(a.ids.matches.textContent,/Copied/);
 });
+test('daily activity rolls over at midnight IST and a missed day ends the streak',()=>{
+  const {run,storage}=setup();
+  const before=Date.parse('2026-12-21T18:29:59Z');
+  run('logReview('+before+');logReview('+before+');logReview('+(before+1000)+')');
+  const restored=setup(storage);
+  const stats=restored.run('activitySummary('+(before+1000)+')');
+  assert.equal(stats.streak,2);
+  assert.equal(stats.total,3);
+  assert.equal(stats.count,1);
+  assert.equal(restored.run('activitySummary('+(before+1000)+'+DAY).streak'),2);
+  assert.equal(restored.run('activitySummary('+(before+1000)+'+2*DAY).streak'),0);
+});
+test('weekly activity merges per device without double counting and accepts older backups',()=>{
+  const a=setup(),b=setup();
+  a.run('logReview(Date.now());logReview(Date.now())');
+  b.run('logReview(Date.now())');
+  b.ctx.data=a.run('snapshot()');
+  b.run('mergeProgress(parseProgress(data));mergeProgress(parseProgress(data))');
+  assert.equal(b.run('activitySummary(Date.now()).count'),3);
+  b.run("mergeProgress(parseProgress(JSON.stringify({format:'mbbs-study-1',marks:{},personal:{},reviews:{}})))");
+  assert.equal(b.run('activitySummary(Date.now()).count'),3);
+  assert.throws(()=>b.run("parseProgress(JSON.stringify({...JSON.parse(data),activity:{bad:23}}))"));
+});

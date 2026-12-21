@@ -157,6 +157,7 @@ function studyCard(c){
         if(active!==c)return;
         const result=schedule(reviews[c.id],rating,Date.now());
         reviews[c.id]=result;
+        logReview(result.updated);
         saveStudy();
         const {due,fresh}=queue(allCards().filter(inDeck));
         const next=due[0]||fresh[0];

@@ -8,7 +8,7 @@ const {spawnSync} = require('node:child_process');
 test('preview copies only public assets and rejects other branches', t => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(),'mbbs-preview-'));
   t.after(()=>fs.rmSync(root,{recursive:true,force:true}));
-  const files = ['app/index.html','app/app.css','app/app.js','app/study.js','app/review.js','app/sync.js','app/assistant.js','app/sw.js','app/manifest.webmanifest','app/icon.svg','app/180.png','app/192.png','app/512.png','index.html','theory.html','nutrition.html','misc.html','wounds.html','infections.html','ulcer.html','arteries.html','veins.html','lymph.html','skin.html','burns.html','neoplasms.html','surgery.html','paper2/index.html','paper2/thyroid.html','paper2/parathyroid.html','paper2/breast.html','paper2/uppergi.html','paper2/intestine.html','paper2/obstruction.html','paper2/appendix.html','paper2/rectum.html'];
+  const files = ['app/index.html','app/app.css','app/app.js','app/study.js','app/review.js','app/activity.js','app/sync.js','app/assistant.js','app/sw.js','app/manifest.webmanifest','app/icon.svg','app/180.png','app/192.png','app/512.png','index.html','theory.html','nutrition.html','misc.html','wounds.html','infections.html','ulcer.html','arteries.html','veins.html','lymph.html','skin.html','burns.html','neoplasms.html','surgery.html','paper2/index.html','paper2/thyroid.html','paper2/parathyroid.html','paper2/breast.html','paper2/uppergi.html','paper2/intestine.html','paper2/obstruction.html','paper2/appendix.html','paper2/rectum.html'];
   const excluded = ['app/sandbox/server.mjs','app/sandbox/index.html','app/test.cjs','app/.env','README.md','paper2/build_index.py'];
   for (const name of [...files,...excluded]) {
     const file=path.join(root,name);

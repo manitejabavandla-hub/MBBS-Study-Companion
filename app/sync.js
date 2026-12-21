@@ -10,7 +10,7 @@ function markProgress(name,path,value){
   progressChanged();
 }
 function snapshot(){
-  return JSON.stringify({format:'mbbs-study-1',marks,personal,reviews});
+  return JSON.stringify({format:'mbbs-study-1',marks,personal,reviews,activity});
 }
 function validObject(v){
   return v!==null&&typeof v==='object'&&!Array.isArray(v);
@@ -55,6 +55,9 @@ function parseProgress(str){
       }
     }
   }
+  const days=data.activity??{};
+  requireValid(validObject(days)&&Object.entries(days).every(([k,v])=>validCount(k,v)));
+  clean.activity=days;
   return clean;
 }
 function mergeProgress(incoming){
@@ -70,7 +73,12 @@ function mergeProgress(incoming){
   for(const [id,c] of Object.entries(next.personal)){
     if(c.deleted||c.updated>next.reviews[id]?.updated)delete next.reviews[id];
   }
+  for(const [key,value] of Object.entries(incoming.activity)){
+    next.activity[key]=Math.max(next.activity[key]||0,value);
+  }
   requireValid(JSON.stringify(next).length+40<=progressLimit);
+  combineActivity(next.activity);
+  write('activity',JSON.stringify(activity));
   Object.assign(marks,next.marks);
   Object.assign(personal,next.personal);
   for(const id of Object.keys(reviews))delete reviews[id];
