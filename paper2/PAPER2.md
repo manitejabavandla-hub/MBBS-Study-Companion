@@ -300,7 +300,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 - [x] Congenital malformations · 29 · published, faculty review pending
 - [x] Orthopaedic infections · 29 · published, faculty review pending
 - [x] Bone tumours · 30 · published, faculty review pending
-- [ ] Arthritis and other degenerative disorders · 30
+- [x] Arthritis and other degenerative disorders · 30 · published, faculty review pending
 - [ ] Affections of the soft tissue · 31
 - [ ] Metabolic bone disease · 31
 - [ ] Amputations and prosthesis · 31
@@ -517,7 +517,7 @@ LAQ 1 and combined questions 2–6 checked against HAQs, including eight stars a
 
 ### Chapter 23 · Arthritis and other degenerative disorders · HAQs p. 30
 
-Six combined prompts, including both parts of 4. Two original figures. Verify Pages and breast revisions with 293 links to 290 answers.
+Six combined prompts, including both parts of 4. Two original figures. Pages verified 32023fb5 including breast revisions, 293 links to 290 answers at 360 and 1280 px in both modes.
 
 - [x] [S1 Rheumatoid arthritis](arthritis.html#S1) · Maheshwari 286–290
 - [x] [S2 Gout](arthritis.html#S2) · Maheshwari 293
@@ -526,4 +526,17 @@ Six combined prompts, including both parts of 4. Two original figures. Verify Pa
 - [x] [S4B Charcot’s joint](arthritis.html#S4B) · Maheshwari 294
 - [x] [S5 Osteoarthritis of the knee](arthritis.html#S5) · Maheshwari 295–297, 339–341
 
-Next · Affections of the soft tissue, p. 31 S1. Breast audit next second 10B Mondor’s disease.
+03 Breast · S10B-r Mondor disease reviewed against SRB 506, 517. Assessment and investigations now inside management before conservative care. Next S12.
+
+### Chapter 24 · Affections of the soft tissue · HAQs p. 31
+
+Six combined short answers including the original star counts. Two original diagrams. Verify Pages for S10B-r and all 299 links to 296 answers.
+
+- [x] [S1 Dupuytren’s contracture](softtissue.html#S1) · Maheshwari 301–302, 305–306
+- [x] [S2 De Quervain’s tenosynovitis](softtissue.html#S2) · Maheshwari 302–303, 305
+- [x] [S3 Tennis elbow](softtissue.html#S3) · Maheshwari 302, 305
+- [x] [S4 Carpal tunnel syndrome](softtissue.html#S4) · Maheshwari 303–304
+- [x] [S5 Trigger finger](softtissue.html#S5) · Maheshwari 303, 306
+- [x] [S6 Bursitis](softtissue.html#S6) · Maheshwari 301–302, 304–305
+
+Next · Metabolic bone disease p. 31 S1 osteoporosis. Breast review S12 antibioma.
