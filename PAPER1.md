@@ -9,12 +9,12 @@ Student notes pending faculty review. Checked boxes indicate deployment.
 - [x] Wounds
 - [x] Surgical infections
 - [x] Ulcer
-- [ ] Arterial diseases and vascular lesions
-- [ ] Venous diseases
-- [ ] Lymphatics
-- [ ] Skin tumours
-- [ ] Burns and skin grafting
-- [ ] Neoplasms
+- [x] Arterial diseases and vascular lesions
+- [x] Venous diseases
+- [x] Lymphatics
+- [x] Skin tumours
+- [x] Burns and skin grafting
+- [x] Neoplasms
 - [ ] Swellings
 - [ ] Oral cavity
 - [ ] Salivary glands
