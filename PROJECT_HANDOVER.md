@@ -1,5 +1,11 @@
 # MBBS Study Companion project handover
 
+## 22 December 2026 · Local owner-only private-beta grant lifecycle
+
+- Prior implementation a9e5f32 contains displayed-premium revocation and strict catalog guard, GitHub Actions run 51003023701 in progress (native job completed successfully (including both browser engines), account/backup/staging generation and private reader units successful). Local Firestore/staging rerun has now completed successfully at all four widths; initial full browser/emulator/privacy validation passed locally.
+- Added separate `gateway/beta-grants.mjs` SQLite storage and beta-grants.test.mjs, included in gateway npm test. Manual non-charging grant duration 1–90 days, server-set expiry, stable UID binding, subject/all scope, revision CAS and private application audit. Explicit loopback-only injected testBeta API requires verified exact configured owner with recent sign-in; only fixture-verified targets can be granted access; removed targets still revocable. No HTTP audit export, payment integration, production entrypoint, live Firebase target check or admin UI. Synthetic payment ledger remains independent and unmodifiable by HTTP. All 22 gateway groups passed locally against pinned build, including persistence/reopen, concurrent grants, non-owner denial, stale changes, revoke/direct category/heartbeat, and no production beta route.
+- Exact next action: verify both CI runs; implement and test the matching local-only owner grant dashboard panel, then plan rights-cleared private HTTPS staging, actual Firebase target validation, backup/retention and scaling. No user action needed for this prototype. Main/web-app, medical notes, production, billing and live Firebase untouched. See DEVELOPMENT_HANDOVER.md for current checkpoints and pending blockers.
+
 ## 22 December 2026 · Displayed premium expiry and shared-catalog guard
 
 - Reconnected to GitHub. Previous tip 2f789ac (after f1db986 CSP repair) passed full CI run 50938375005, native and validate jobs. Draft PR #1 still open. Latest inspected main 394612e and web-app b13ede4. No production/reader-branch changes.

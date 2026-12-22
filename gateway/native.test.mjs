@@ -73,6 +73,7 @@ test("owner administration is server-authorized, aggregate only and account-scop
   db.saveProfile("a",0,{private:"not returned"});
   assert.equal((await post("/admin/summary","")).status,401);
   assert.equal((await post("/admin/summary","a")).status,403);
+  assert.equal((await post("/admin/beta/grant","owner","a")).status,404);
   assert.equal((await post("/admin/summary","unverified")).status,401);
   assert.equal((await post("/admin/summary","owner",null,"https://wrong.invalid")).status,403);
   assert.deepEqual(await (await post("/admin/summary","owner")).json(),{accounts:2,browsers:2,active:2,profiles:1});

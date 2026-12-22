@@ -7,17 +7,21 @@ import {readFileSync} from "node:fs";
 import {normalizeProfile,maxProfileBytes} from "./profile-codec.mjs";
 import {createAccessPolicy} from "./chapter-access.mjs";
 
-export function buildServer({ origin, db, verify, stillValid, local = false, native = null, adminUid = "", testMembership = null }) {
+export function buildServer({ origin, db, verify, stillValid, local = false, native = null, adminUid = "", testMembership = null, testBeta = null }) {
   if(adminUid&&!/^[A-Za-z0-9_-]{1,128}$/.test(adminUid))throw Error("Invalid administrator configuration");
-  // Synthetic loopback only; the real server entrypoint never enables this.
-  if(testMembership!==null&&(!local||!native||typeof testMembership.lookup!=="function"||
+  // Separate synthetic payment and private-beta fixtures; neither is enabled by the real entrypoint.
+  if(testBeta!==null&&(testMembership!==null||!adminUid||typeof testBeta.targetExists!=="function"||
+    !["read","lookup","grant","revoke"].every(k=>typeof testBeta.store?.[k]==="function")))throw Error("Invalid beta fixture");
+  const membershipSource=testBeta===null?testMembership:testBeta.store;
+  if(membershipSource!==null&&(!local||!native||typeof membershipSource.lookup!=="function"||
     typeof native.chapterForAsset!=="function"||new URL(origin).protocol!=="http:"||
     new URL(origin).hostname!=="127.0.0.1"))
     throw Error("Membership experiment requires a local native fixture");
-  const membershipPolicy=testMembership===null?null:createAccessPolicy(native.chapterKeys);
+  const membershipPolicy=membershipSource===null?null:createAccessPolicy(native.chapterKeys);
+  const betaScopes=new Set(testBeta===null?[]:["all",...native.chapterKeys.map(k=>k.split("/")[0])]);
   async function membershipSnapshot(uid){
     if(!membershipPolicy)return null;
-    const entitlement=await testMembership.lookup(uid),now=Date.now();
+    const entitlement=await membershipSource.lookup(uid),now=Date.now();
     return Object.fromEntries(native.chapterKeys.map(key=>[key,membershipPolicy.decide(key,{verified:true,activeReader:true,uid,entitlement},now)]));
   }
   const adminEnabled=!!(native&&adminUid);
@@ -100,7 +104,7 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
           if(!await stillValid(active)||!db.active(cookie)){db.logout(cookie);return finish(401);}
           if(membershipPolicy&&path.startsWith("/app/pages/")){
             const key=native.chapterForAsset(path);
-            const entitlement=membershipPolicy.tier(key)==="premium"?await testMembership.lookup(active.uid):null;
+            const entitlement=membershipPolicy.tier(key)==="premium"?await membershipSource.lookup(active.uid):null;
             const current=db.active(cookie);
             if(!current||current.uid!==active.uid)return finish(401);
             const decision=membershipPolicy.decide(key,{verified:true,activeReader:true,uid:active.uid,entitlement});
@@ -165,8 +169,9 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
         if(revision!==null)res.setHeader("X-MBBS-Membership-Revision",revision);
         return finish(204);
       }
-      if(path==="/admin/summary"||path==="/admin/reset"){
-        if(!adminEnabled)return finish(404);
+      const betaAction=(["read","grant","revoke"].find(action=>path==="/admin/beta/"+action));
+      if(path==="/admin/summary"||path==="/admin/reset"||betaAction){
+        if(!adminEnabled||(betaAction&&testBeta===null))return finish(404);
         const match=/^Bearer (\S+)$/.exec(req.headers.authorization||"");
         if(!match)return finish(401);
         const claims=await verify(match[1]);
@@ -178,6 +183,27 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
         if(!Number.isInteger(claims.auth_time)||age>300||age< -60)return finish(401);
         const target=req.headers["x-mbbs-target-uid"];
         if(typeof target!=="string"||!/^[A-Za-z0-9_-]{1,128}$/.test(target))return finish(400);
+        if(betaAction){
+          const store=testBeta.store;
+          // Grant only to a known verified fixture identity. Revocation remains
+          // possible even if that target has subsequently been disabled/deleted.
+          if(betaAction==="grant"&&!await testBeta.targetExists(target))return finish(404);
+          if(betaAction==="read"){
+            const existing=store.read(target);
+            if(!existing.revision&&!await testBeta.targetExists(target))return finish(404);
+            return finish(200,JSON.stringify(existing),"application/json");
+          }
+          const raw=req.headers["x-mbbs-beta-revision"];
+          if(typeof raw!=="string"||!/^(?:0|[1-9][0-9]{0,9})$/.test(raw)||Number(raw)>=2147483647)return finish(400);
+          const input={uid:target,actor:claims.uid,expected:Number(raw)};
+          if(betaAction==="grant"){
+            const scope=req.headers["x-mbbs-beta-scope"],days=req.headers["x-mbbs-beta-days"];
+            if(!betaScopes.has(scope)||typeof days!=="string"||!/^[1-9][0-9]?$/.test(days)||Number(days)>90)return finish(400);
+            Object.assign(input,{scope,days:Number(days)});
+          }
+          const changed=store[betaAction](input);
+          return changed===null?finish(409,"Grant changed or is not active. Review the current state."):finish(200,JSON.stringify(changed),"application/json");
+        }
         db.clear(target);
         return finish(204);
       }
