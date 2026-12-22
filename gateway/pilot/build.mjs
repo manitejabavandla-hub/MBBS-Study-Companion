@@ -18,6 +18,15 @@ const hashes={
 };
 const sha=body=>createHash("sha256").update(body).digest("hex");
 const read=file=>readFileSync(new URL(file,import.meta.url),"utf8");
+// Only Workers Builds may label the bundle as a release. Local CI uses the
+// same assets, but its fixture has a separate loopback-only entry point.
+export function pilotRelease(env){
+  const {WORKERS_CI:ci,WORKERS_CI_BRANCH:branch,WORKERS_CI_COMMIT_SHA:sha,PILOT_RELEASE_SHA:pin}=env;
+  if([ci,branch,sha,pin].every(value=>value===undefined))return null;
+  if(ci!=="1"||branch!=="dev/firebase-auth"||!/^([a-f0-9]{40})$/.test(sha)||sha!==pin)
+    throw Error("Pilot build requires dev/firebase-auth and a matching 40-character release pin");
+  return sha;
+}
 function once(source,from,to){
   if(source.split(from).length!==2)throw Error("Check pilot template");
   return source.replace(from,()=>to);
@@ -48,7 +57,7 @@ const group={type:"LAQ",marks:"1",count:questions.length,sha256:hash,asset:"page
   ids:questions.map(q=>q.uid),anchors:questions.map(q=>q.id),legacy:questions.map(q=>sha(q.uid).slice(0,16))};
 const catalog={subject:"General Surgery",ref:pin,chapters:[{id:"practice",number:"1",paper:1,title:"Practice page",file:"theory.html",groups:[group]}]};
 
-function practiceController(source){
+function practiceController(source,release){
   let s=onlineController(source);
   const start=s.indexOf("function subjectsView(){"),end=s.indexOf("function membershipStatus(c){");
   if(start<0||end<start)throw Error("Check pilot home template");
@@ -75,6 +84,8 @@ function practiceController(source){
     profile.onclick=()=>$('readerAccount').click();
     block.append(profile);
     view.append(block,el('p','Use your test account only. Sync is optional. End reading here before opening the other device.','privacy'));
+    view.append(el('small','Build ${release?.slice(0,12)??"local"}','pilotBuild'));
+    dispatchEvent(new Event('mbbs-pilot-home'));
   }
 `+s.slice(end);
   s=once(s,"$('back').href='#'+(r.group?chapterKey(r.c):r.c?'surgery/'+r.paper:r.paper?'surgery':'subjects');","$('back').href='#subjects';");
@@ -88,7 +99,8 @@ new MutationObserver(()=>{
     if(hint)hint.textContent=document.getElementById('profileStatus').textContent;
   }).observe(document.getElementById('profileStatus'),{childList:true});`;
 }
-export async function makePilot(root){
+export async function makePilot(root,env=process.env){
+  const release=pilotRelease(env);
   const entries=await Promise.all(Object.keys(hashes).map(async file=>[file,await shell(file,root)]));
   const source=Object.fromEntries(entries);
   const files={},revision=membershipRevision(null);
@@ -99,6 +111,7 @@ export async function makePilot(root){
   const apiKey=config?.match(/apiKey: "([\w-]+)"/)?.[1];
   if(!apiKey||!sdk||!config.includes('projectId: "mbbs-study-companion"'))throw Error("Check Firebase web configuration");
   account=once(account,'$("switch").hidden = !!user || !ready;','$("switch").hidden = true;');
+  account=once(account,'location.replace(path + location.hash);','location.replace(path);');
   account=once(account,'if (response.status === 409) return status(', 'if (response.headers.get("X-MBBS-Pilot")==="restricted") return status("This test is limited to invited accounts.", true);\n        if (response.status === 409) return status(');
   const login=adminLanding(landing,false).replace('Open study companion','Open device sync test')
     .replace('<h1>MBBS Study Companion</h1>','<h1>MBBS Companion</h1><p>Device sync test · Invited accounts only</p>')
@@ -116,7 +129,7 @@ export async function makePilot(root){
   html=once(html,'<button id="pickBackup"','<button hidden id="pickBackup"');
   html=once(html,'Back up or restore all annotations','Export test annotations');
   put("/app/",html,"text/html");
-  put("/app/app.js",practiceController(source["app.js"]));
+  put("/app/app.js",practiceController(source["app.js"],release));
   put("/app/notes.js",scopedAnnotations(source["notes.js"]));
   put("/app/catalog.js","globalThis.notesCatalog="+JSON.stringify(catalog)+";");
   put("/app/"+group.asset,practice,"application/json");
@@ -136,10 +149,10 @@ export async function makePilot(root){
   session=once(session,"  pulse();\n})();","})();");
   put("/app/native-session.js",session);
   put("/app/native-sync.js",once(read("../native-sync.js"),'await fetch("/session/profile",','await globalThis.pilotRequest("/session/profile",')
-    .replaceAll("Return to Subjects","Return to the sync test home")
-    .replace('remote=await request();lastPoll=Date.now();','if(!blocked)status("Checking for updates…");remote=await request();lastPoll=Date.now();'));
+    .replaceAll("Return to Subjects","Return to the sync test home")+
+    '\naddEventListener("mbbs-pilot-home",()=>{if(available()&&meta().enabled&&!blocked)sync()});');
   for(const file of ["profile-plan.mjs","freehand-codec.mjs"])put("/app/"+file,read("../"+file));
-  return {files,revision,apiKey};
+  return {files,revision,apiKey,release};
 }
 if(process.argv[1]&&resolve(process.argv[1])===fileURLToPath(import.meta.url)){
   const out=new URL("generated.mjs",import.meta.url);

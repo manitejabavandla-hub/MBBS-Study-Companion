@@ -1,4 +1,5 @@
 """Local Wrangler/workerd only. Intercept web SDK imports and Google account lookup."""
+import os
 import base64
 import json
 import time
@@ -41,6 +42,7 @@ def device(browser,width,height):
 def home(page):
     expect(page.locator("html")).to_have_attribute("data-reading","")
     expect(page.locator("h1")).to_have_text("Device sync test")
+    expect(page.locator(".pilotBuild")).to_have_text("Build local")
     assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
     assert page.evaluate("async()=>!navigator.serviceWorker.controller&&(await caches.keys()).length===0")
 
@@ -124,6 +126,20 @@ def run(browser):
     a.locator("#profileEnable").click()
     expect(a.locator("#profileStatus")).to_have_text("Synced.")
     first=check_transfer(a,1)
+    # An unavailable cloud copy must not result in a silent handoff.
+    # The same browser should be able to retry without surrendering its lease.
+    def outage(route):
+        route.fulfill(status=503,body="Unavailable")
+    a.route("**/session/profile",outage)
+    a.locator("#readerEnd").click()
+    expect(a.locator("#handoffWarning")).to_be_visible()
+    expect(a.locator("#readerEnd")).to_contain_text("Retry")
+    expect(a.locator("#leaveLocal")).to_be_enabled()
+    expect(a.locator("#profileStatus")).to_contain_text("Sync not completed")
+    b.locator("#account-open").click()
+    expect(b.locator("#account-status")).to_contain_text("Another device")
+    a.unroute("**/session/profile",outage)
+    assert check_transfer(a,1)==first
     stop(a)
     enter(b)
     b.locator("#readerAccount").click()
@@ -158,15 +174,30 @@ def run(browser):
     a.locator(".question [data-margin=true]").click()
     expect(a.locator("#margin")).to_have_value("from the phone")
     a.locator("#cancelMark").click()
+    # Simulate a mobile interruption and a fresh opening from the account.
+    # No stale hash may create a reading position ahead of the first pull.
     a.evaluate("dispatchEvent(new Event('offline'))")
     expect(a.locator("#account-open")).to_be_visible()
     expect(a.locator(".question")).to_have_count(0)
+    enter(a)
+    expect(a.locator("#pilotSyncHint")).to_have_text("Synced.")
+    expect(a.locator(".pilotStatus strong")).to_have_text("1 text mark · 2 strokes")
+    a.locator("#readerAccount").click()
+    expect(a.locator("#profileStatus")).to_have_text("Synced.")
+    a.route("**/session/profile",outage)
+    a.locator("#readerEnd").click()
+    expect(a.locator("#handoffWarning")).to_be_visible()
+    a.locator("#leaveLocal").click()
+    expect(a.locator("#account-open")).to_be_visible()
+    enter(b)
+    wait_for_home_copy(b,"1 text mark · 2 strokes")
+    assert check_transfer(b,2)>=second
     # Each browser engine uses a disposable, separate Wrangler store.
-    print("PASS pilot single-reader limit, tablet to phone to tablet sync, layout guard, offline lock")
+    print("PASS pilot single-reader limit, tablet to phone to tablet sync, layout guard, offline lock, safe retry, reconnect and explicit local-only exit")
 
 if __name__=="__main__":
     import sys
     with sync_playwright() as pw:
-        browser=getattr(pw,sys.argv[1]).launch()
+        browser=getattr(pw,sys.argv[1]).launch(**({"executable_path":os.environ["CHROMIUM_PATH"]} if sys.argv[1]=="chromium" and os.environ.get("CHROMIUM_PATH") else {}))
         try:run(browser)
         finally:browser.close()

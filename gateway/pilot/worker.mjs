@@ -10,4 +10,8 @@ export class PilotAccount extends DurableObject {
   }
   perform(action,input){return this.store(action,input);}
 }
-export default {fetch(request,env){return serve(request,env,bundle);}};
+export default {fetch(request,env){
+  if(!/^[a-f0-9]{40}$/.test(bundle.release))
+    return new Response("Pilot build unavailable.",{status:503,headers:{"Cache-Control":"no-store"}});
+  return serve(request,env,bundle);
+}};

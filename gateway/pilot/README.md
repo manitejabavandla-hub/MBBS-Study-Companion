@@ -50,6 +50,8 @@ Keep IDs and credentials out of GitHub, chat, screenshots and support tickets. T
 
 Use regular Safari on both devices, at the new Worker URL. A Home Screen app, private window or another browser can count as another registration. Test those separately after the Safari run.
 
+On each test home, compare **Build** with the first 12 characters of the GitHub revision you pinned. Stop if the values differ or either device says **Build local**. The build checks the branch and commit against the pin. You still need to check all three GitHub jobs before setting that pin.
+
 | Step | Action | Expected result |
 | --- | --- | --- |
 | 1. iPad | Sign in, tap **Open device sync test**, open the practice page, highlight “blue notebook”, add a short test note and draw one circle. Go back. | One text mark and one stroke appear on the test home. Check stylus-only input with a finger and your Pencil if available. |
@@ -59,7 +61,13 @@ Use regular Safari on both devices, at the new Worker URL. A Home Screen app, pr
 | 5. Return | On iPhone edit that note, draw one more stroke, go back and tap **Sync now**. Wait for **Synced.** End reading. Reopen on iPad and wait for **Synced.** | Two strokes should be counted and the new text should be present. The iPad should show only the stroke matching its layout. |
 | 6. Disconnect | On the practice page, temporarily turn off Wi-Fi and mobile data. Reconnect and sign in again if needed. | The reader locks on an offline event or when the live check times out. Return online before continuing. |
 
-Record the build ID, OS versions, browser mode, pass/fail for each step and the counts. Never record the UID, email, cookies, token, annotation content or patient information. If a copy conflicts, export both test copies before choosing. If a session was interrupted, allow about a minute for the lease to expire. Two registered **browsers** can persist for seven days. To free a slot, sign out on that browser or use **Remove all registered browsers** after a recent sign-in.
+Record the build ID, OS versions, browser mode, pass/fail for each step and the counts. Never record the UID, email, cookies, token, annotation content or patient information.
+
+### If the transfer is interrupted
+
+- Keep Safari open on the first device during **Checking final save**. If the final save fails, restore the connection and tap **Retry save and end reading**. If the copies conflict, export both test copies and review them before choosing one. You can return to the test home to pull updates.
+- **End without syncing** lets you leave despite the warning. The next device may receive an older copy. Keep the original browser's data intact until you have checked the result. Closing Safari, losing connectivity or a failed authorization check can still interrupt a save.
+- After an interruption allow about a minute for the lease to expire. Reopen the test at its home screen, check the sync status and counts, then resume. Two registered **browsers** can persist for seven days. To free a slot, sign out on that browser or use **Remove all registered browsers** after a recent sign-in.
 
 ## Close the test
 

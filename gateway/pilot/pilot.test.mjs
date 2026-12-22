@@ -6,7 +6,7 @@ import {spawnSync} from "node:child_process";
 import {accountStore,lifetime} from "./store.mjs";
 import {serve} from "./service.mjs";
 import {firebaseIdentity} from "./identity.mjs";
-import {makePilot} from "./build.mjs";
+import {makePilot,pilotRelease} from "./build.mjs";
 
 const origin="https://pilot.invalid";
 const now=()=>Math.floor(Date.now()/1000);
@@ -163,9 +163,24 @@ test("SQLite lease expiry, old login rejection and browser cleanup",t=>{
   time+=lifetime;
   assert.equal(perform("asset",{device:b}).status,401);
 });
+const buildSHA="abcd1234".repeat(5);
+const buildEnv={WORKERS_CI:"1",WORKERS_CI_BRANCH:"dev/firebase-auth",WORKERS_CI_COMMIT_SHA:buildSHA,PILOT_RELEASE_SHA:buildSHA};
+test("hosted pilot builds require the exact approved commit on the development branch",()=>{
+  assert.equal(pilotRelease({}),null);
+  assert.equal(pilotRelease(buildEnv),buildSHA);
+  for(const changed of [
+    {WORKERS_CI:undefined},{WORKERS_CI_BRANCH:"main"},{WORKERS_CI_BRANCH:"web-app"},
+    {PILOT_RELEASE_SHA:undefined},{WORKERS_CI_COMMIT_SHA:undefined},{PILOT_RELEASE_SHA:"a".repeat(40)},
+    {PILOT_RELEASE_SHA:"",WORKERS_CI_COMMIT_SHA:""},{PILOT_RELEASE_SHA:"abcd123",WORKERS_CI_COMMIT_SHA:"abcd123"},
+    {PILOT_RELEASE_SHA:"x".repeat(40),WORKERS_CI_COMMIT_SHA:"x".repeat(40)}
+  ])assert.throws(()=>pilotRelease({...buildEnv,...changed}),/release pin/);
+});
+
 test("pinned device test package includes one practice page and no offline, medical or operator routes",
   {skip:!process.env.PILOT_SHELL_ROOT},async()=>{
-    const {files}=await makePilot(process.env.PILOT_SHELL_ROOT);
+    const {files,release}=await makePilot(process.env.PILOT_SHELL_ROOT,buildEnv);
+    assert.equal(release,buildSHA);
+    assert.ok(files["/app/app.js"].body.includes("Build "+buildSHA.slice(0,12)));
     assert.equal(Object.keys(files).length,15);
     assert.equal(Object.keys(files).filter(k=>k.startsWith("/app/pages/")).length,1);
     assert.match(files["/app/app.js"].body,/Device sync test/);

@@ -5,7 +5,14 @@ const $=id=>document.getElementById(id),keys=["theme","readingFont","textSize","
 let busy=null,remote=null,lastPoll=0,blocked=false,initialized=false,retryAt=0;
 const validScope=typeof scope==="string"&&/^[a-f0-9]{64}$/.test(scope);
 const available=()=>validScope&&!Object.hasOwn(root.dataset,"ended")&&root.hasAttribute("data-reading")&&navigator.onLine;
-function meta(){try{const m=JSON.parse(localStorage.getItem(metaKey));return m&&typeof m==="object"?m:{enabled:false}}catch{return {enabled:false}}}
+function readMeta(){
+  const raw=localStorage.getItem(metaKey);
+  if(raw===null)return {enabled:false};
+  const m=JSON.parse(raw);
+  if(typeof m?.enabled!=="boolean")throw Error("Unreadable sync preferences");
+  return m;
+}
+function meta(){try{return readMeta()}catch{return {enabled:false}}}
 function setMeta(value){localStorage.setItem(metaKey,JSON.stringify(value))}
 const managesDrawings=value=>Object.hasOwn(value?.annotations||{},"freehand");
 function snapshot(includeDrawings=meta().freehand===true){
@@ -31,10 +38,14 @@ function snapshot(includeDrawings=meta().freehand===true){
 }
 const empty=s=>Object.values(s.settings).every(v=>v===null)&&s.annotations.entries.length===0&&!(s.annotations.freehand?.length);
 async function hash(s){return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(canonical(s)))),v=>v.toString(16).padStart(2,"0")).join("")}
-function status(message,conflict=false){
+function status(message,conflict=false,confirmed=false){
   if(Object.hasOwn(root.dataset,"ended"))return;
   const enabled=meta().enabled===true;
   $("profileStatus").textContent=message;
+  if(confirmed||!enabled){
+    $("handoffWarning").hidden=true;
+    $("readerEnd").textContent="End reading and open account";
+  }
   $("profileEnable").hidden=enabled;
   $("profileSync").hidden=$("profileOff").hidden=!enabled;
   $("profileConflict").hidden=!conflict;
@@ -47,7 +58,10 @@ async function request(payload){
   if(r.status===429){retryAt=Date.now()+Math.max(1,Math.min(60,Number(r.headers.get("Retry-After"))||60))*1000;throw Error("throttled")}
   if(r.status===409)throw Error("conflict");
   if(!r.ok)throw Error("unavailable");
-  return r.json();
+  const data=await r.json();
+  if(!Number.isSafeInteger(data?.version)||data.version<0||
+     (payload===undefined?!Object.hasOwn(data,"payload"):data.version!==payload.expected+1))throw Error("invalid-confirmation");
+  return data;
 }
 function apply(value){
   if(value?.format!=="mbbs-profile-v1"||value.annotations?.format!=="mbbs-annotations-v1")throw Error("Invalid cloud copy");
@@ -82,11 +96,22 @@ function download(value){
   const a=document.createElement("a");a.href=url;a.download="MBBS-annotations.json";document.body.append(a);a.click();a.remove();
   setTimeout(()=>URL.revokeObjectURL(url),60000);
 }
+function confirmSnapshot(version,hashValue,localString,local){
+  setMeta({enabled:true,version,hash:hashValue,freehand:managesDrawings(local)});
+  blocked=false;
+  if(canonical(snapshot())!==localString){
+    status("New edits are waiting to sync. Save again before switching devices.");
+    return "changed";
+  }
+  status("Synced.",false,true);
+  return "confirmed";
+}
 function home(){return !location.hash||location.hash==="#subjects"}
 async function run(force="",ending=false,reviewedVersion=null){
   if(!available())return;
   const m=meta();
   if(!m.enabled&&force!=="erase")return;
+  if(!blocked)status("Checking for updates…");
   let local=snapshot(),localString=canonical(local),localHash=await hash(local);
   remote=await request();lastPoll=Date.now();
   if(!available()||(force!=="erase"&&!meta().enabled))return;
@@ -112,7 +137,8 @@ async function run(force="",ending=false,reviewedVersion=null){
     blocked=true;status(remote.payload?"Both copies may contain changes. Choose explicitly.":"Cloud copy was removed or is missing. Choose explicitly before uploading.",true);return;
   }
   if(action==="record"){
-    setMeta({enabled:true,version:remote.version,hash:localHash,freehand:managesDrawings(local)});blocked=false;status("Synced.");return;
+    if(localHash!==remoteHash){blocked=true;status("Cloud and device copies differ. Review them before switching.",true);return}
+    return confirmSnapshot(remote.version,localHash,localString,local);
   }
   if(action==="push"){
     if(managesDrawings(remote.payload)&&!managesDrawings(local)){
@@ -123,8 +149,7 @@ async function run(force="",ending=false,reviewedVersion=null){
     }
     const result=await request({expected:remote.version,payload:local});
     if(!available()||!meta().enabled)return;
-    setMeta({enabled:true,version:result.version,hash:localHash,freehand:managesDrawings(local)});blocked=false;
-    status(canonical(snapshot())===localString?"Synced.":"More local changes remain; they will sync next time.");return;
+    return confirmSnapshot(result.version,localHash,localString,local);
   }
   if(action==="pull"){
     if(!remote.payload)throw Error("No cloud copy");
@@ -154,7 +179,10 @@ $("profileEnable").onclick=()=>{
   if(!confirm("Enable private account cloud sync of annotations, drawings and reading settings? Do not upload patient information."))return;
   try{setMeta({...meta(),enabled:true});blocked=false;status("Cloud sync enabled.");sync()}catch{status("Storage is unavailable.")}
 };
-$("profileSync").onclick=()=>sync();
+$("profileSync").onclick=async()=>{
+  const result=await sync();
+  if(result==="changed"&&available()&&!blocked)await sync();
+};
 $("profileOff").onclick=()=>{
   if(busy){status("A sync is in progress. Try again after it finishes.");return}
   try{setMeta({...meta(),enabled:false});blocked=false;status("Cloud sync paused on this browser. Cloud copy remains.")}catch{status("Storage is unavailable.")}
@@ -167,7 +195,21 @@ $("profileExportLocal").onclick=()=>{try{download(snapshot())}catch{status("Coul
 $("profileExportCloud").onclick=()=>{if(remote?.payload)download(remote.payload)};
 $("profilePull").onclick=()=>{if(remote&&confirm("Replace this device's private annotations, drawings and reading settings with the cloud copy? Export first if unsure."))sync("pull",false,remote.version)};
 $("profilePush").onclick=()=>{if(remote&&confirm("Replace the cloud copy with this device's private annotations and reading settings? Export the cloud copy first if unsure."))sync("push",false,remote.version)};
-globalThis.finishProfileSync=()=>meta().enabled&&!blocked?sync("",true):Promise.resolve();
+// An in-flight request may describe an earlier edit. Only a matching
+// server acknowledgement is safe to use as the final device handoff.
+globalThis.finishProfileSync=async()=>{
+  if(!available())return false;
+  if(!readMeta().enabled&&!busy)return true;
+  if(blocked)return false;
+  const prior=busy;
+  let outcome=await (prior||sync("",true));
+  if(!available())return false;
+  if(!readMeta().enabled)return true;
+  if(blocked)return false;
+  if(outcome==="changed"||prior&&outcome==="confirmed"&&await hash(snapshot())!==meta().hash)
+    outcome=await sync("",true);
+  return outcome==="confirmed"&&available()&&!blocked;
+};
 async function auto(){
   if(!available()||document.hidden||!meta().enabled||busy||blocked||Date.now()<retryAt)return;
   try{const m=meta(),h=await hash(snapshot());if(h!==m.hash||Date.now()-lastPoll>90000)await sync()}catch{status("Local data could not be read. Export a backup.")}

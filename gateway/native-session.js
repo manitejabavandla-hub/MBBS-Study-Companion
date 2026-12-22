@@ -36,15 +36,44 @@
   }
   document.getElementById("readerAccount").onclick=()=>document.getElementById("profileSheet").showModal();
   document.getElementById("profileClose").onclick=()=>document.getElementById("profileSheet").close();
-  document.getElementById("readerEnd").onclick=async()=>{
-    if(stopping||ended)return;
+  const end=document.getElementById("readerEnd"),leave=document.getElementById("leaveLocal");
+  const warning=document.getElementById("handoffWarning"),sheet=document.getElementById("profileSheet");
+  let finishing=false;
+  async function finish(localOnly){
+    if(finishing||ended||stopping||localOnly&&warning.hidden)return;
+    finishing=true;
+    // Keep heartbeats running during a slow save. The lease still expires
+    // normally on a failed check, revocation, offline or a backgrounded tab.
+    // Sync may change which conflict actions are available while we wait.
+    // Block interaction separately so we never overwrite that decision.
+    const controls=sheet.querySelectorAll("button:not(#readerEnd),a");
+    controls.forEach(b=>b.inert=true);
+    end.disabled=true;
+    end.textContent=localOnly?"Ending reading…":"Checking final save…";
+    let complete=localOnly;
+    try{
+      if(!localOnly)complete=await globalThis.finishProfileSync?.()===true;
+    }catch{complete=false}
+    if(ended||Object.hasOwn(root.dataset,"ended"))return;
+    if(!complete){
+      finishing=false;
+      controls.forEach(b=>b.inert=false);
+      end.disabled=false;
+      end.textContent="Retry save and end reading";
+      warning.hidden=false;
+      if(!sheet.open&&!document.hidden)sheet.showModal();
+      leave.scrollIntoView({block:"nearest"});
+      return;
+    }
     stopping=true;
-    document.getElementById("readerEnd").disabled=true;
-    try{await globalThis.finishProfileSync?.()}catch{}
     hide();
     try{await fetch("/session/stop",{method:"POST",cache:"no-store",headers:{"X-MBBS-Reader-Scope":scope},signal:AbortSignal.timeout(5000)})}catch{}
     channel?.postMessage("lock");lock();
-  };
+  }
+  end.onclick=()=>finish(false);
+  leave.onclick=()=>finish(true);
+  sheet.oncancel=e=>{if(finishing)e.preventDefault()};
+  sheet.onclose=()=>{if(!finishing){warning.hidden=true;end.textContent="End reading and open account"}};
   if(channel)channel.onmessage=e=>{if(e.data==="lock")lock()};
   addEventListener("offline",lock);addEventListener("pagehide",hide);
   addEventListener("pageshow",()=>{hide();pulse()});

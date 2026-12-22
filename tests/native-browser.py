@@ -93,8 +93,45 @@ def run(browser):
         assert first["payload"]["annotations"]["entries"][0]["marks"][0]["body"]=="fixture ink"
         assert first["payload"]["settings"]["reading"]["uid"]==uid
         assert first["payload"]["annotations"]["freehand"]==[{"uid":uid,"records":json.loads(drawing)}]
-        end(pa)
+        # A stale HTTP 200 receipt is not a committed write. Keep the lease.
+        pa.evaluate("(key)=>localStorage.setItem(key,'light')",prefix+"theme")
+        def stale_receipt(route):
+            if route.request.method=="POST":
+                route.fulfill(status=200,json={"version":first["version"]})
+            else:
+                route.continue_()
+        pa.route("**/session/profile",stale_receipt)
+        pa.locator("#readerEnd").click()
+        expect(pa.locator("#handoffWarning")).to_be_visible()
+        assert snapshot(a,sid)==first
+        opened(b,"test-student",409)
+        pa.unroute("**/session/profile",stale_receipt)
+        # Hold a real response after the first write. A last edit during this
+        # save must reach the gateway before the browser gives up its lease.
+        pa.evaluate("""() => {
+          const original=window.fetch;
+          window.fetch=async (url,options)=>{
+            const res=await original(url,options);
+            if(url==='/session/profile'&&options.method==='POST'){
+              window.fetch=original;
+              await new Promise(resolve=>{window.releaseWrite=resolve});
+            }
+            return res;
+          };
+        }""")
+        pa.locator("#profileSync").click()
+        pa.wait_for_function("()=>typeof window.releaseWrite==='function'")
+        assert snapshot(a,sid)["payload"]["settings"]["theme"]=="light"
+        pa.evaluate("(key)=>localStorage.setItem(key,'dark')",prefix+"theme")
+        pa.locator("#readerEnd").click()
+        expect(pa.locator("#readerEnd")).to_be_disabled()
+        opened(b,"test-student",409)
+        pa.evaluate("window.releaseWrite()")
+        pa.wait_for_url(lambda url:url.startswith(ORIGIN+"/?next="),timeout=30000)
         opened(b,"test-student",204)
+        final=snapshot(b,sid)
+        assert final["version"]==first["version"]+2
+        assert final["payload"]==first["payload"]
         enter(pb)
         assert scope(pb)==sid
         profile(pb)
@@ -152,6 +189,12 @@ def run(browser):
             print("Conflict fixture cloud version:",snapshot(a,sid)["version"])
             raise
         assert pa.evaluate("(key)=>localStorage.getItem(key)",prefix+"textSize")=="125"
+        pa.locator("#readerEnd").click()
+        expect(pa.locator("#handoffWarning")).to_be_visible()
+        expect(pa.locator("#profilePull")).to_be_enabled()
+        expect(pa.locator("#profileExportCloud")).to_be_enabled()
+        assert snapshot(a,sid)["version"]==cloud_version
+        opened(b,"test-student",409)
         pa.locator("#profilePull").click()
         pa.wait_for_function("(key)=>localStorage.getItem(key)==='light'",arg=prefix+"theme",timeout=20000)
         expect(pa.locator("html")).to_have_attribute("data-reading","",timeout=20000)
