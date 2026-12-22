@@ -260,6 +260,7 @@ function focusReading(on){
 $('focusMode').onclick=()=>{
   $('readingSettings').close();
   showMarking(false);
+  pageInk.close();
   focusReading(true);
   view.focus({preventScroll:true});
 };
@@ -274,11 +275,15 @@ function readingTop(){return focused?0:$('bar').getBoundingClientRect().bottom}
 function position(){
   if(!active)return;
   const top=readingTop();
-  let node=active.nodes[0];
-  for(const n of active.nodes){
-    if(n.getBoundingClientRect().top<=top+2)node=n;
-    else break;
+  // Questions are in normal document order: locate the visible question
+  // in logarithmic time without reading every preceding bounding box.
+  let lo=0,hi=active.nodes.length-1;
+  while(lo<hi){
+    const mid=Math.ceil((lo+hi)/2);
+    if(active.nodes[mid].getBoundingClientRect().top<=top+2)lo=mid;
+    else hi=mid-1;
   }
+  const node=active.nodes[lo];
   const box=node.getBoundingClientRect(),offset=top-box.top;
   return {key:active.key,subject:surgery,paper:active.paper,chapter:active.c.id,category:active.group.type,
     id:node.dataset.id,uid:node.dataset.uid,offset,ratio:offset/box.height,height:box.height};

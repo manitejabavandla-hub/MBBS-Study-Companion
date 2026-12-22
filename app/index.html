@@ -23,6 +23,7 @@
 <a href="#subjects" hidden id="back"><svg viewBox="0 0 24 24"><path d="M16 4l-8 8 8 8"/></svg><span id="backLabel"></span></a>
 <div id="jumpWrap" hidden><svg viewBox="0 0 24 24"><path d="M3 6h1m4 0h13M3 12h1m4 0h13M3 18h1m4 0h13"/></svg>Index<select id="jump" aria-label="Question index"></select></div>
 <button id="pen" hidden aria-label="Annotate" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 16 17 3a2.8 2.8 0 0 1 4 4L8 20l-6 2 2-6Zm10-10 4 4M4 16l4 4"/></svg></button>
+<button id="draw" hidden aria-label="Draw directly on answers" title="Draw directly on answers" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m15 4 5 5-10 10-5 1 1-5L15 4Zm-5 15-5-5M4 23h17"/></svg></button>
 <button id="type" aria-label="Reading settings" aria-haspopup="dialog" hidden>Aa</button>
 <button id="theme" aria-label="Dark mode">
 <svg viewBox="0 0 24 24" class="moon"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z"/></svg>
@@ -34,6 +35,18 @@
 <span id="markHelp" role="status">Tap a line or select text.</span>
 <button id="useText" hidden>Mark text</button><button id="myNotes">My notes</button>
 <button id="stopMarking">Done</button>
+</div>
+<div id="drawBar" hidden role="group" aria-label="Page drawing tools">
+<div class="drawTools">
+<button id="drawPen" aria-pressed="true">Pen</button>
+<button id="drawHighlight" aria-pressed="false">Highlighter</button>
+<button id="drawErase" aria-pressed="false">Eraser</button>
+<button id="drawScroll" aria-pressed="false">Scroll</button>
+<select id="drawColor" aria-label="Ink color"><option value="blue">Blue</option><option value="red">Red</option><option value="green">Green</option><option value="graphite">Graphite</option><option value="gold">Gold</option></select>
+<select id="drawWidth" aria-label="Stroke thickness"><option value="thin">Thin</option><option value="medium" selected>Medium</option><option value="thick">Thick</option></select>
+<button id="drawUndo" disabled>Undo</button><button id="drawDone">Done</button>
+</div>
+<p id="drawStatus" role="status"></p>
 </div>
 </header>
 <main id="view" tabindex="-1"><h1>Subjects</h1><noscript>Enable JavaScript to open the notes.</noscript></main>
@@ -71,7 +84,7 @@
 </dialog>
 <dialog id="backupSheet" aria-labelledby="backupTitle">
 <div class="sheetHead"><h2 id="backupTitle">All annotations</h2><button id="closeBackup">Done</button></div>
-<p>Save highlights, underlines, notes and handwriting from every chapter to a file.</p>
+<p>Save highlights, underlines, notes, handwriting and direct page drawings from every chapter to a file.</p>
 <p class="privacy">Anyone with the file can read your notes. Store it somewhere private.</p>
 <button id="exportNotes">Save backup</button>
 <input id="backupFile" type="file" accept=".json,application/json" hidden>

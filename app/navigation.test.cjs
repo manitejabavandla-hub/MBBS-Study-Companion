@@ -401,3 +401,64 @@ test('a new student with no reading history never resolves empty legacy alias sl
   assert.equal(a.run('legacy(undefined).key'),'subjects');
   assert.equal(a.run('lastReading()'),null);
 });
+
+test('reading location uses logarithmic layout lookups and preserves the exact question offset',async()=>{
+  const a=await boot();
+  await a.goto('surgery/1/ch1/LAQ');
+  const result=a.run(`(()=>{
+    let probes=0;
+    const original=active.nodes,n=128;
+    active.nodes=Array.from({length:n},(_,i)=>({dataset:{uid:'uid'+i,id:'id'+i},getBoundingClientRect(){probes++;return {top:60+i*1000-scrollY,height:1000}}}));
+    scrollY=123456;const where=position();
+    active.nodes=original;return JSON.stringify({probes,where});
+  })()`);
+  const {probes,where}=JSON.parse(result);
+  assert.ok(probes<=9,'at most nine question bounds for 128 questions');
+  assert.equal(where.id,'id123');
+  assert.equal(where.offset,456);
+});
+
+test('page drawings back up and merge without touching existing annotations or another account',async()=>{
+  const a=await boot();
+  const g=a.catalog.chapters[0].groups[0],uid=g.ids[0];
+  const layout=g.asset+'|794|1000|26|hand|2166136261';
+  const stroke={id:'d631a213-35fb-4ac1-8cc6-2d23a650b3a0',tool:'pen',color:'blue',width:4,points:[12,34,90,36]};
+  const records=[{layout,strokes:[stroke]}];
+  const guest='mbbs-page-ink-v1-'+uid,scope='a'.repeat(64),account='mbbs-account-'+scope+'-page-ink-v1-'+uid;
+  a.storage[guest]=JSON.stringify(records);
+  a.storage['mbbs-ink-v1-'+uid]='[]';
+  const data=JSON.parse(a.run('JSON.stringify(backupData())'));
+  assert.deepEqual(data.freehand,[{uid,records}]);
+  a.ctx.data=data;
+  assert.equal(a.run('restorePlan(data).added'),0);
+  a.run("globalThis.readerScope='"+scope+"';document.querySelector=()=>({content:readerScope})");
+  assert.equal(a.run('backupData().freehand'),undefined);
+  assert.equal(a.run('applyRestore(restorePlan(data))'),1);
+  assert.deepEqual(JSON.parse(a.storage[account]),records);
+  assert.deepEqual(JSON.parse(a.storage[guest]),records);
+  assert.equal(a.storage['mbbs-ink-v1-'+uid],'[]');
+  assert.equal(a.run('restorePlan(data).added'),0);
+  a.ctx.bad=structuredClone(data);
+  a.ctx.bad.freehand[0].records[0].strokes[0].color='<svg>';
+  assert.throws(()=>a.run('restorePlan(bad)'));
+  a.run("document.querySelector=()=>({content:'invalid'})");
+  assert.throws(()=>a.run('backupData()'));
+});
+
+test('malformed direct ink backups and stale restore previews do not overwrite saved drawings',async()=>{
+  const a=await boot(),g=a.catalog.chapters[0].groups[0],uid=g.ids[0];
+  const layout=g.asset+'|794|1000|26|hand|2166136261';
+  const stroke={id:'d631a213-35fb-4ac1-8cc6-2d23a650b3a0',tool:'pen',color:'blue',width:4,points:[12,34,90,36]};
+  const backup={format:'mbbs-annotations-v1',entries:[],freehand:[{uid,records:[{layout,strokes:[stroke]}]}]};
+  a.ctx.data=backup;
+  const key='mbbs-page-ink-v1-'+uid;
+  a.run('var inkPlan=restorePlan(data)');
+  a.storage[key]='[]';
+  assert.equal(a.run('applyRestore(inkPlan)'),0);
+  assert.equal(a.storage[key],'[]');
+  assert.equal(a.run('applyRestore(restorePlan(data))'),1);
+  const saved=a.storage[key];
+  a.ctx.data.freehand[0].records[0].strokes[0].points=[0,Infinity];
+  assert.throws(()=>a.run('restorePlan(data)'));
+  assert.equal(a.storage[key],saved);
+});

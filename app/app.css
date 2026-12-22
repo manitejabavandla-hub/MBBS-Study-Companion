@@ -215,3 +215,23 @@ body:has(#viewer[open]){overflow:hidden}
  #viewer{height:100dvh;border-radius:0}
  #viewer .sizeLine button{width:60px}
 }
+
+/* Direct page ink: independent vector overlays, no document text is changed. */
+.question{position:relative}
+.question>.pageInk{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;pointer-events:none;z-index:1}
+.pageInk>*{pointer-events:none}
+#draw[data-hidden-ink=true]::after{content:'';position:absolute;top:6px;right:6px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+#draw{position:relative}
+.drawingPage .question>.pageInk{pointer-events:auto;touch-action:none;cursor:crosshair}
+.drawingPage .question{user-select:none;-webkit-user-select:none}
+#draw{display:grid;place-items:center}
+#draw[aria-pressed=true],#drawBar button[aria-pressed=true]{background:var(--blue);color:var(--paper)}
+#drawBar{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 16px);border:1px solid var(--rule);border-radius:18px;background:var(--paper);box-shadow:0 4px 24px #0003;padding:7px 9px;font-size:14px}
+.drawTools{display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap}
+.drawTools button,.drawTools select{min-height:44px;padding:0 9px;border-radius:12px;background:var(--tint);font-size:13px}
+.drawTools select{border:1px solid var(--rule);color:var(--ink);max-width:130px;font-size:16px}
+.drawTools button:disabled,.drawTools select:disabled{opacity:.45;cursor:default}
+#drawDone{color:var(--paper);background:var(--blue)}
+#drawStatus{margin:5px 4px 0;text-align:center;font-size:12px;line-height:1.3}
+body:has(#drawBar:not([hidden])) .reading{padding-bottom:calc(170px + env(safe-area-inset-bottom))}
+@media(max-width:440px){.toolbar{padding-inline:8px}.toolbar #back{min-width:22px}.toolbar #back svg{width:18px}.drawTools button,.drawTools select{padding-inline:6px}}
