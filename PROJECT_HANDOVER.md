@@ -1,5 +1,10 @@
 # MBBS Study Companion project handover
 
+## 22 December 2026 · Complete Paper II release to web-app
+
+- Owner requested the published completed Paper II answers in the app. Published tested content-only reader update on web-app `7150c63d6f6816dc54c63fc8838dd6cd46679448` against medical main `b6414863a1a08b169566fee60f779b74e55f6622`. [Cloudflare build 157472697008](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/runs/157472697008) succeeded; direct live reader URL and physical iPad test remain unverified (dashboard requires sign-in). Current medical inventory Paper I 23/176, Paper II 32/367, total 55 chapters/543 native entries/101 category pages. All 367 Paper II links resolve to 363 distinct anchors, AETCOM 4 SAQ+4 VSAQ included. Prior 524 question UIDs retained. No changes to medical main, no auth/development-to-public merge, no paid services.
+- New `app/notes-release.json` pins the tested published source; `app/notes-release.cjs` checks exact inventories, chapter order/index destinations; hosted command output `ceae214a483e2238` matched local build byte-for-byte. 36 Node test groups passed, actual Chromium/WebKit Paper II menus and all 47 categories passed, including small/tablet/desktop AETCOM checks. Existing public reader layout and annotations unchanged. Gateway tests with this build all 22 passed locally. Latest prior dev commit dc95f5d CI 51004975551 fully passed. Updated development native CI pins and added source fidelity tests to verify the same current content; new CI pending. Next: account-scoped bookmarks, preserve all stored reading/annotation data. Close/reopen old reader tabs online; never clear student storage.
+
 ## 22 December 2026 · Local private-beta owner dashboard and release-readiness check
 
 - Heartbeat/catalog checkpoint a9e5f32 passed complete GitHub run 51003023701 (both jobs). Beta-store/API checkpoint 3e8de87 run 51003851220 passed native job, validate still in progress at inspection. No production or medical change.

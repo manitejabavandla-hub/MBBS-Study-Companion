@@ -87,9 +87,10 @@ jobs:
         run: |
           set -euo pipefail
           umask 077
-          git worktree add --detach "$RUNNER_TEMP/mbbs-reader" b13ede4b61609c2c81aafb1b5968722d11bb87e7
-          git worktree add --detach "$RUNNER_TEMP/mbbs-notes" d43af66cf2f5eef157643085a2c41ba24184630f
-          NOTES_ROOT="$RUNNER_TEMP/mbbs-notes" node "$RUNNER_TEMP/mbbs-reader/app/build-preview.cjs"
+          git worktree add --detach "$RUNNER_TEMP/mbbs-reader" 7150c63d6f6816dc54c63fc8838dd6cd46679448
+          git worktree add --detach "$RUNNER_TEMP/mbbs-notes" b6414863a1a08b169566fee60f779b74e55f6622
+          NOTES_ROOT="$RUNNER_TEMP/mbbs-notes" NOTES_REF=b6414863a1a08b169566fee60f779b74e55f6622 node "$RUNNER_TEMP/mbbs-reader/app/build-preview.cjs"
+          NOTES_ROOT="$RUNNER_TEMP/mbbs-notes" NOTES_REF=b6414863a1a08b169566fee60f779b74e55f6622 node --test "$RUNNER_TEMP/mbbs-reader/app/notes-release.test.cjs" "$RUNNER_TEMP/mbbs-reader/app/content.test.cjs"
           NATIVE_READER_ROOT="$RUNNER_TEMP/mbbs-reader/app/.preview-dist/app" node --test gateway/native.test.mjs
 
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
