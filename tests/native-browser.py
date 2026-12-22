@@ -231,12 +231,134 @@ def run(browser):
     finally:
         for ctx in (a,b,c,other):ctx.close()
 
+def study_run(browser):
+    a,pa=page_for(browser)
+    errors=[]
+    pa.on("pageerror",lambda e:errors.append(str(e)))
+    try:
+        opened(a,"test-student",204)
+        enter(pa)
+        panel=pa.locator(".studyPanel")
+        sheet=pa.locator("#studySheet")
+        def library(name):
+            panel.get_by_role("button",name=name,exact=True).click()
+            expect(sheet).to_be_visible()
+        def close():
+            sheet.get_by_role("button",name="Close").click()
+        def fits():
+            assert pa.evaluate("document.documentElement.scrollWidth<=innerWidth+1 && [...document.querySelectorAll('dialog[open]')].every(d=>d.scrollWidth<=d.clientWidth+1)")
+        for width in (320,390,820,1280):
+            pa.set_viewport_size({"width":width,"height":810})
+            fits()
+            library("Search")
+            fits()
+            expect(sheet.get_by_role("status")).to_have_text("543 questions")
+            close()
+        pa.set_viewport_size({"width":320,"height":750})
+        library("Get started")
+        sheet.get_by_label("Nickname on this browser").fill("A <test>")
+        goal=sheet.get_by_label("Daily goal in questions")
+        goal.fill("0")
+        sheet.get_by_text("Save preferences").click()
+        expect(sheet).to_be_visible()
+        goal.fill("4")
+        sheet.get_by_text("Save preferences").click()
+        expect(panel).to_contain_text("Today, A <test>")
+        expect(panel.locator("test")).to_have_count(0)
+        library("Important")
+        expect(sheet.get_by_role("status")).to_have_text("277 questions")
+        close()
+        library("Search")
+        sheet.get_by_label("Paper",exact=True).select_option("2")
+        expect(sheet.get_by_role("status")).to_have_text("367 questions")
+        sheet.get_by_text("Show more",exact=True).click()
+        expect(sheet.locator("a")).to_have_count(40)
+        sheet.get_by_role("searchbox").fill("congenital malformations")
+        matches=sheet.locator("a[href^='#surgery/2/congenital/SAQ/']")
+        expect(matches).to_have_count(4)
+        target=matches.nth(1).get_attribute("href")
+        matches.nth(1).click()
+        expect(sheet).not_to_be_visible()
+        expect(pa.locator(".studyActions")).to_have_count(4)
+        assert pa.url.endswith(target)
+        fits()
+        actions=pa.locator(".studyActions")
+        actions.nth(1).get_by_text("Bookmark").click()
+        expect(actions.nth(1).get_by_text("Saved")).to_be_visible()
+        for bar in actions.all():
+            bar.get_by_text("Mark reviewed").click()
+        actions.first.get_by_text("Reviewed").click()
+        actions.first.get_by_text("Mark reviewed").click()
+        for _ in range(4):
+            pa.locator("#back").click()
+        expect(panel).to_contain_text("4 / 4 questions")
+        expect(panel).to_contain_text("1 / 55 chapters")
+        expect(pa.locator(".resume")).to_be_visible()
+        pa.reload()
+        expect(panel).to_contain_text("Today, A <test>")
+        panel.locator(".studyMetrics button").last.click()
+        expect(sheet.locator("a")).to_have_count(54)
+        sheet.get_by_text("Completed",exact=True).click()
+        expect(sheet.locator("a")).to_have_count(1)
+        close()
+        # A local day change resets daily work without undoing the chapter.
+        pa.evaluate("""() => {
+          const k='mbbs-account-'+readerScope+'-study-v1',v=JSON.parse(localStorage.getItem(k));
+          for(const id in v.reviewed)v.reviewed[id]='2000-1-1';
+          localStorage.setItem(k,JSON.stringify(v));
+        }""")
+        pa.reload()
+        expect(panel).to_contain_text("0 / 4 questions")
+        expect(panel).to_contain_text("1 / 55 chapters")
+        library("Recent")
+        expect(sheet.locator("a").first).to_contain_text("Congenital malformations")
+        close()
+        library("Bookmarks")
+        expect(sheet.locator("a")).to_have_count(1)
+        assert sheet.locator("a").first.get_attribute("href")==target
+        sheet.get_by_label("Progress",exact=True).select_option("pending")
+        expect(sheet.locator("a")).to_have_count(0)
+        sheet.get_by_label("Progress",exact=True).select_option("done")
+        sheet.locator("a").first.click()
+        expect(actions.nth(1).get_by_text("Saved")).to_be_visible()
+        expect(actions.nth(1).get_by_text("Reviewed")).to_be_visible()
+        pa.goto(ORIGIN+"/app/")
+        profile(pa)
+        expect(pa.locator(".studyProfile")).to_contain_text("A <test>")
+        pa.locator(".studyProfile summary").click()
+        expect(pa.locator(".studyProfile")).to_contain_text("Safari")
+        fits()
+        end(pa)
+        opened(a,"test-other",204)
+        enter(pa)
+        expect(panel).to_contain_text("0 / 5 questions")
+        expect(panel).not_to_contain_text("A <test>")
+        library("Bookmarks")
+        expect(sheet.locator("a")).to_have_count(0)
+        close()
+        # Corrupt storage must never be overwritten by an automatic visit.
+        key="mbbs-account-"+scope(pa)+"-study-v1"
+        pa.evaluate("k=>localStorage.setItem(k,'bad')",key)
+        pa.goto(ORIGIN+"/app/#surgery/1/ch1/LAQ")
+        pa.locator(".studyActions").first.get_by_text("Bookmark").click()
+        expect(pa.locator(".studyNotice")).to_contain_text("Check browser storage")
+        assert pa.evaluate("k=>localStorage.getItem(k)",key)=="bad"
+        assert not errors,errors
+        print("PASS dashboard, filters, bookmark links, recents, daily goal, chapter progress, preferences, account isolation and storage guard")
+    finally:
+        a.close()
+
 def membership_run(browser,server):
     a,pa=page_for(browser)
     b,pb=page_for(browser)
     try:
         opened(a,"test-student",204)
         enter(pa)
+        assert pa.evaluate("!decodeURIComponent(document.querySelector('meta[name=study-titles]').content).includes(notesCatalog.chapters[5].groups[0].ids[0])")
+        pa.locator(".studyNav button").first.click()
+        pa.locator("#studySheet select").first.select_option("2")
+        expect(pa.locator("#studySheet a")).to_have_count(0)
+        pa.locator("#studySheet .sheetHead button").click()
         pa.goto(ORIGIN+"/app/#surgery/1")
         expect(pa.locator('a[href="#surgery/1/ch1"]')).to_contain_text("Free chapter")
         expect(pa.locator('a[href="#surgery/1/ch6"]')).to_contain_text("Premium · locked")
@@ -364,7 +486,7 @@ def beta_run(browser):
 if __name__=="__main__":
     assert os.environ.get("NATIVE_READER_ROOT")
     with sync_playwright() as p:
-        for engine,mode in ((p.chromium,"normal"),(p.webkit,"normal"),(p.chromium,"paid"),(p.webkit,"paid"),(p.chromium,"beta"),(p.webkit,"beta")):
+        for engine,mode in ((p.chromium,"study"),(p.webkit,"study"),(p.chromium,"normal"),(p.webkit,"normal"),(p.chromium,"paid"),(p.webkit,"paid"),(p.chromium,"beta"),(p.webkit,"beta")):
             env={**os.environ,"MBBS_NATIVE_FIXTURE":"1","MBBS_MEMBERSHIP_FIXTURE":"1" if mode=="paid" else "0","MBBS_BETA_FIXTURE":"1" if mode=="beta" else "0"}
             server=subprocess.Popen(["node",str(ROOT/"tests/native-fixture.mjs")],cwd=ROOT,env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE)
             try:
@@ -378,6 +500,7 @@ if __name__=="__main__":
                 try:
                     if mode=="paid":membership_run(browser,server)
                     elif mode=="beta":beta_run(browser)
+                    elif mode=="study":study_run(browser)
                     else:run(browser)
                 finally:browser.close()
             finally:

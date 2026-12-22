@@ -212,3 +212,21 @@ test("shared catalog contains only reviewed navigation metadata, never answer fi
   const migrated=structuredClone(catalog);Object.assign(migrated.chapters[0].groups[0],{previousAnchors:["old"],previousLegacy:[null]});
   assert.doesNotThrow(()=>validateCatalog(migrated,catalog.font));
 });
+
+test("study search exposes only question titles and star flags for permitted chapters",async()=>{
+  const {questionTitles,studyMeta}=await import("./study.mjs");
+  const group={count:1,ids:["uid-one"],anchors:["a"],type:"SAQ"};
+  const question={uid:"uid-one",id:"a",title:"A & B",type:"SAQ",stars:[4],answer:"private answer",references:"private references"};
+  const index=q=>questionTitles(JSON.stringify({questions:[q]}),group);
+  const entries=index(question);
+  assert.deepEqual(entries,[["uid-one","A & B",true]]);
+  for(const change of [{uid:"other"},{id:"b"},{type:"LAQ"},{title:"<img>"},{title:null}]){
+    assert.throws(()=>index({...question,...change}),/metadata/);
+  }
+  const map=new Map([["one",entries],["two",[["uid-two","Private title",false]]]]);
+  const read=grants=>JSON.parse(decodeURIComponent(studyMeta(map,grants).match(/content="([^"]+)"/)[1]));
+  assert.deepEqual(read({}),[]);
+  assert.deepEqual(read({one:"free",two:"locked"}),entries);
+  assert.deepEqual(read({one:"premium",two:"unknown"}),entries);
+  assert.equal(read(null).length,2);
+});

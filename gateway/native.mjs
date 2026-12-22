@@ -1,3 +1,4 @@
+import {questionTitles,studyMeta,studyController,studyStyle} from "./study.mjs";
 import {createHash} from "node:crypto";
 import {readFileSync, readdirSync} from "node:fs";
 import {isAbsolute, join} from "node:path";
@@ -134,16 +135,17 @@ export function loadNative(root) {
   validateCatalog(data,font.file);
   const assets=new Map(),chapterByAsset=new Map();
   const chapterKeys=data.chapters.map(c=>"surgery/"+c.paper+"/"+c.id);
-  const chapterFingerprints=[];
+  const chapterFingerprints=[],titles=new Map();
   const put=(path,type,body)=>assets.set("/app/"+path,{type,body});
   for(const chapter of data.chapters){
     const key="surgery/"+chapter.paper+"/"+chapter.id;
-    const fingerprints=[];
+    const fingerprints=[],items=[];titles.set(key,items);
     for(const group of chapter.groups) {
       const path=group.asset;
       if(!/^pages\/[a-zA-Z0-9-]+-[a-f0-9]{16}\.json$/.test(path)||assets.has("/app/"+path))throw Error("Unexpected category path");
       const body=read(path),hash=sha(body);
       if(!path.endsWith("-"+hash.slice(0,16)+".json")||(group.sha256&&group.sha256!==hash))throw Error("Invalid category fingerprint");
+      items.push(...questionTitles(body,group));
       put(path,"application/json",body);
       chapterByAsset.set("/app/"+path,key);
       fingerprints.push([group.type,hash]);
@@ -151,10 +153,10 @@ export function loadNative(root) {
     chapterFingerprints.push(Object.freeze({key,fingerprint:sha(JSON.stringify([chapter.title,chapter.number,fingerprints]))}));
   }
   const releaseInventory=Object.freeze({sourceRef:data.ref,chapters:Object.freeze(chapterFingerprints)});
-  put(controller.file,"text/javascript",onlineController(controller.body.toString("utf8")));
+  put(controller.file,"text/javascript",studyController(onlineController(controller.body.toString("utf8")),once));
   put(notes.file,"text/javascript",scopedAnnotations(notes.body.toString("utf8")));
   put(catalog.file,"text/javascript",catalog.body);
-  put(style.file,"text/css",style.body);
+  put(style.file,"text/css",style.body.toString("utf8")+"\n"+studyStyle());
   put(font.file,"font/ttf",font.body);
   const fontLicense=read("font-license.txt");
   if(!fontLicense.toString("utf8").includes("SIL OPEN FONT LICENSE"))throw Error("Missing font notice");
@@ -171,7 +173,7 @@ export function loadNative(root) {
     response(path,uid,membership=null){
       if(path==="/app/"){
         const encoded=encodeURIComponent(JSON.stringify(membership));
-        return {type:"text/html",body:html.replace("__READER_SCOPE__",readerScope(uid)).replace("<title>",'<meta name="membership-preview" content="'+encoded+'"><meta name="membership-revision" content="'+membershipRevision(membership)+'"><title>')};
+        return {type:"text/html",body:html.replace("__READER_SCOPE__",readerScope(uid)).replace("<title>",()=>studyMeta(titles,membership)+'<meta name="membership-preview" content="'+encoded+'"><meta name="membership-revision" content="'+membershipRevision(membership)+'"><title>')};
       }
       return assets.get(path);
     }

@@ -1,0 +1,63 @@
+/* The dashboard inherits both reader palettes. Keep answer geometry intact. */
+#readerAccount{padding:0 12px;font-size:15px}
+#brand{line-height:1.1}
+.studyPanel{margin-bottom:18px}
+.studyTop,.studyMetrics,.studyNav,.studyActions,.studyFilters,.studyRows>div{display:flex;align-items:center;gap:10px}
+.studyTop{justify-content:space-between;margin:-4px 0 8px}
+.studyTop h2{margin:0;font-size:21px}
+.studyTop button{flex:none;background:none;padding:0 5px}
+.studyMetrics{align-items:stretch}
+.studyMetrics button{flex:1;display:flex;flex-direction:column;align-items:stretch;text-align:left;padding:16px 18px;gap:5px;border-radius:19px;color:var(--ink);background:linear-gradient(115deg,var(--tint),var(--paper))}
+.studyMetrics button+button{background:var(--paper)}
+.studyMetrics span{font-size:14px;color:var(--muted)}
+.studyMetrics strong{font-size:clamp(17px,2.8vw,21px);line-height:1.25;letter-spacing:-.025em;padding-bottom:8px}
+.studyMetrics progress{display:block;appearance:none;border:0;width:100%;height:6px;overflow:hidden;border-radius:5px;margin-top:auto;background:var(--rule);accent-color:var(--blue)}
+.studyMetrics progress::-webkit-progress-bar{background:var(--rule)}
+.studyMetrics progress::-webkit-progress-value{background:var(--blue);border-radius:5px}
+.studyMetrics progress::-moz-progress-bar{background:var(--blue)}
+.studyNav{margin-top:10px;background:var(--paper);border-radius:18px;padding:7px;gap:4px}
+.studyNav button,.studyActions button,.studyRows button{display:flex;align-items:center;justify-content:center;gap:7px;border-radius:13px;font-size:15px}
+.studyNav button{flex:1}
+.studyNav svg,.studyActions svg,.studyRows svg{width:20px;height:20px;flex:none;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.studyNav button:last-child svg{color:var(--gold)}
+.studyPanel p,#studySheet p,.studyProfile p{font-size:14px;margin:10px 0;color:var(--muted)}
+.studyActions{justify-content:flex-end;padding:0 12px 12px;gap:6px}
+.studyActions button{padding:0 12px;background:none;font-size:14px}
+.studyActions button[aria-pressed=true],.studyFilters button[aria-pressed=true],.studyRows button[aria-pressed=true]{background:var(--tint)}
+.studyActions button:first-child[aria-pressed=true] svg,.studyRows button[aria-pressed=true] svg{fill:currentColor}
+.studyActions+.question{border-top:7px solid var(--bg)}
+.focused .studyActions,.drawingPage .studyActions{visibility:hidden}
+.studyNotice:not(:empty){position:fixed;bottom:16px;left:5%;width:90%;z-index:6;padding:12px;background:var(--paper);color:var(--red);border:1px solid var(--red);border-radius:12px;pointer-events:none}
+#studySheet{width:min(610px,calc(100% - 24px));max-height:86dvh}
+#studySheet button,#profileSheet button{padding-inline:12px}
+#studySheet .sheetHead{position:sticky;top:-20px;z-index:1;background:var(--paper);padding:8px 0}
+#studySheet label{display:block;margin:12px 0;font-weight:600}
+#studySheet label input,.studyFilters select{display:block;width:100%;background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:10px;color:var(--ink);min-height:44px;font-size:16px}
+#studySheet label input{margin-top:6px;font-weight:400}
+.studyFilters{margin-top:12px}
+.studyFilters>*{flex:1}
+.studyRows>div{border-top:1px solid var(--rule)}
+.studyRows a{padding:14px 0;flex:1;min-width:0;color:var(--ink);overflow-wrap:anywhere}
+.studyRows small{display:block;color:var(--muted);margin-top:4px}
+.studyRows button[aria-pressed]{font-size:0;gap:0}
+.studyRows>button{margin:8px auto}
+.studyPrimary{background:var(--blue);color:var(--paper);width:100%}
+.studyProfile{background:var(--bg);padding:14px;border-radius:16px;overflow-wrap:anywhere}
+#studySheet summary,.studyProfile summary{cursor:pointer;color:var(--blue);font-weight:600;padding:12px 0;min-height:44px}
+@media(hover:hover){.studyNav button:hover,.studyRows a:hover,.studyActions button:hover{background:var(--tint)}}
+@media(max-width:620px){
+ .studyNav button{flex-direction:column;font-size:13px;gap:4px;min-height:56px}
+ .studyMetrics button{padding:13px}
+ .studyMetrics span{font-size:13px}
+ .studyActions{justify-content:center;padding-inline:2px}
+ .studyActions button{padding-inline:7px}
+ #studySheet .sheetHead{top:-16px}
+}
+@media(max-width:370px){
+ .studyNav{display:grid;grid-template-columns:1fr 1fr}
+ .studyNav button{flex-direction:row;min-height:44px}
+ .studyMetrics{gap:6px}
+ .studyMetrics button{padding:12px 9px}
+ .studyMetrics strong{font-size:16px}
+ #brand{font-size:15px;gap:4px}
+}
