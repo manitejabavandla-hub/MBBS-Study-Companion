@@ -656,4 +656,8 @@ Verified e9f15e94 · Pages index and Upper GI matched main. All 30 Upper GI link
 
 04 Upper GI · S15–23 (12 entries) reviewed against HAQs p. 18 and SRB printed pages in each answer. Emergency priorities, investigations within management, treatment decisions, teapot stomach drawing, GIST histology, bariatric complications and GAVE patterns updated. S19 retains the 6/3 annotation. S22B remains sign-focused. Index rebuilt, unchanged.
 
-Next · Verify Upper GI S15–23 and index on Pages, then 05 Small intestine and large intestine S1 abdominal TB, p. 18. AETCOM has no separate HAQs. Shared urology reuse awaits coordination with Paper I. Student revision notes pending faculty review.
+04 Upper GI · Verified 8358e86d on Pages. Index and chapter matched main, 30 targets visible and connected branches checked in both modes at 360 and 1280 px. Chapter review through S23 complete.
+
+05 Small intestine and large intestine · Reviewed all 11 entries S1–S10 against p. 18, including S2A and S2B. Preserved explicit investigation subparts in S1 and S6. Restored the original S3 scope, clarified urgent priorities and right hemicolectomy, and added a connected adjuvant treatment tree. Focused S7 and S8 retained. Rebuilt index unchanged.
+
+Next · Verify Chapter 05 and index on Pages, then 06 Intestinal obstruction L1A/B on p. 19. AETCOM has no separate HAQs. Shared urology reuse awaits coordination with Paper I. Student revision notes pending faculty review.
