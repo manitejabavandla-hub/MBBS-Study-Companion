@@ -1,5 +1,10 @@
 # MBBS Study Companion project handover
 
+## 22 December 2026 · Membership CSP repair
+
+- Implementation commit f1db986e1581c28415036c367d1dea2768763168 replaces inline membership JavaScript with URI-encoded inert HTML metadata, parsed by the existing external reader controller. Pinned web-app index explicitly requires script-src 'self', explaining the missing labels. CSP and server-side category authorization remain unchanged.
+- Adapter source syntax checked in connector runtime. Full browser and emulator CI not yet verified; existing assertions unchanged. Next: inspect validation run for f1db986 and later documentation commits; confirm both Chromium and WebKit membership tests, then implement displayed-premium revocation checks. No production, reader branch, billing or deployment changes.
+
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
 ## 22 December 2026 · Synthetic subscription ledger
