@@ -42,7 +42,7 @@ async function sources(local,ref){
       return {file,paper:2,html:await read(file)};
     })));
   }
-  return {pages,ref:ref||'local'};
+  return {pages,ref:ref||'local',directory};
 }
 
 // Exact author HTML is allowed only for the vocabulary used by the notes.

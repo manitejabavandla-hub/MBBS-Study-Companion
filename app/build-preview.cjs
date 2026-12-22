@@ -1,8 +1,10 @@
 const fs=require('node:fs'),path=require('node:path');
 const {sources,compile,digest}=require('./content.cjs');
+const {release,selectSource,verifyRelease}=require('./notes-release.cjs');
 const root=__dirname;
 function build(input,out=path.join(root,'.preview-dist')){
   const {catalog,assets}=compile(input);
+  if(input.ref===release.ref)verifyRelease(input,catalog);
   const text=name=>fs.readFileSync(path.join(root,name),'utf8');
   for(const name of ['manifest.webmanifest','180.png','192.png','512.png','icon.svg'])
     assets.set(name,fs.readFileSync(path.join(root,name)));
@@ -34,7 +36,8 @@ function build(input,out=path.join(root,'.preview-dist')){
 }
 async function main(){
   if([process.env.CF_PAGES_BRANCH,process.env.WORKERS_CI_BRANCH].some(b=>b&&b!=='web-app'))throw Error('Preview deployment is restricted to web-app');
-  const input=await sources(process.env.NOTES_ROOT,process.env.NOTES_REF);
+  const {local,ref}=selectSource(process.env);
+  const input=await sources(local,ref);
   build(input);
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
