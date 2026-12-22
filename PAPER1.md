@@ -279,6 +279,10 @@ Prior 09 revision d6ec900ccea27340fe4e86da97c7a3ff2b23c457 deployed successfully
 
 01 · Rechecked HAQ p. 2 Q1 A/B both options, SAQs 1–6 including A/B labels. SRB 104–115 selected sections with current NICE NG39, European trauma guideline and SSC 2026. Eight entries revised. Retained Q4 CVP and existing diagrams and trees. Traumatic bleeding uses early control and adult tranexamic acid regimen. Distinguish parallel investigations and operative haemostasis. Updated septic shock fluid guidance with reassessment and made source control timing explicit. Separated support, intervention and review in short answers. No change in question order. Length on actual handwritten pages and mobile layout still pending. Source gaps in prior chapters remain recorded above.
 
+### 02 Q1 and Q3 · 22 December 2026
+
+01 committed 2b8f02f73485b5812104a813dfe16a176060d395. 02 Q1 A–C and Q3 matched to HAQ p. 2. Retained Q1's two articles, all categories, both subpart star groups and three-mark acute reaction label. Reviewed printed SRB 116–119, NICE NG24 and Lifeblood suspected reactions. Clarified circulatory overload versus acute lung injury, blood bank tests, emergency treatment and metabolic monitoring. Reused original tree and flow. Q2, Q5 and Q6 retained pending individual final review. No faculty approval or physical page count inferred.
+
 ### Next checkpoint
 
-Check live 01 and outstanding 04, 06, 08, 09, 16, 19, 20 and 22 changes in both modes. Then continue 02 Q1 A principles, B indications and C complications (acute reactions 3 marks). Keep mobile, physical answer lengths and unresolved source gates open.
+Verify live 01, 02, 04, 06, 08, 09, 16, 19, 20 and 22 changes. Resume 02 Q2 fresh frozen plasma and cryoprecipitate, then Q5, Q6 and 03. Prior mobile and source flags remain open.
