@@ -131,3 +131,25 @@ test("local membership fixture authorizes each category using server grants",asy
   assert.equal((await get("premium-laq",paid)).status,401);
   assert.equal((await get("preview",free)).status,200);
 });
+
+test("sync read budget does not consume write budget; throttling retains snapshot",async t=>{
+  const now=Math.floor(Date.now()/1000),db=sessions(":memory:",()=>now);
+  const origin="https://reader.example.invalid",native={has:()=>false,response:()=>null};
+  const server=buildServer({origin,db,native,verify:async()=>null,stillValid:async()=>true});
+  await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
+  t.after(()=>{server.close();db.close()});
+  const a=db.open("",{uid:"first",auth_time:now});
+  const url="http://127.0.0.1:"+server.address().port+"/session/profile";
+  const headers={cookie:"__Host-mbbs="+a.token,"X-MBBS-Reader-Scope":readerScope("first")};
+  const data={format:"mbbs-profile-v1",settings:{theme:null,readingFont:null,textSize:null,reading:null},annotations:{format:"mbbs-annotations-v1",entries:[]}};
+  for(let i=0;i<20;i++){const r=await fetch(url,{headers});assert.equal(r.status,200);await r.json();}
+  const write=expected=>fetch(url,{method:"POST",headers:{...headers,origin,"Content-Type":"application/json"},body:JSON.stringify({expected,payload:data})});
+  for(let i=0;i<12;i++){const r=await write(i);assert.equal(r.status,200);await r.json();}
+  const r=await write(12);
+  // At a minute boundary the budget resets; the snapshot must still be valid.
+  assert.ok([200,429].includes(r.status));
+  if(r.status===429)assert.ok(Number(r.headers.get("Retry-After"))>=1);
+  await r.text();
+  const last=await fetch(url,{headers});assert.equal(last.status,200);
+  assert.deepEqual((await last.json()).payload,data);
+});

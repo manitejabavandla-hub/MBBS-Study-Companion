@@ -2,6 +2,11 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Sync throttle repair
+
+- CI 50935020561 native browser conflict test reported a generic request failure and the subsequent diagnostic profile read also failed. Shared 12/minute read/write budget is a plausible cause during the fast two-browser fixture, not yet confirmed by HTTP status. Split profile budgets into 40 reads and 12 writes per account per minute; return Retry-After and preserve local notes with explicit throttling feedback. Automatic sync respects backoff; conflict CAS/tombstone behavior unchanged.
+- Added a native HTTP regression for independent budgets and preservation of profile snapshots. New browser run required; not claiming conflict fixed until verified. Latest main 8358e86d and web-app b13ede4 unchanged. Draft PR #1 remains open. No production settings, data or billing changes.
+
 ## 22 December 2026 · Independent PYQs and membership boundary
 
 - Owner wants neutral exam-question branding and an affordable commercial platform. Their account of the HAQ PDF as a compilation of past exams is not independent proof of rights or verified 15-year coverage. Added PYQ_WORKFLOW.md to establish lawful source collection, independent frequency analysis, retained attribution and stable IDs. No medical files or source citations removed.

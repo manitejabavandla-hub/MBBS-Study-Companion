@@ -53,7 +53,13 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
         const active=db.active(cookie);
         if(!active)return finish(401);
         if(req.headers["x-mbbs-reader-scope"]!==readerScope(active.uid))return finish(403);
-        if(limited("profile:"+active.uid,12))return finish(429);
+        // Profile reads and writes have separate budgets. A sync checks the
+        // remote version before a write, and a browser handover adds reads.
+        const reading=req.method==="GET";
+        if(limited("profile:"+(reading?"read:":"write:")+active.uid,reading?40:12)){
+          res.setHeader("Retry-After",String(60-Math.floor(Date.now()/1000)%60));
+          return finish(429,"Too many sync requests. Try again shortly.");
+        }
         if(!await stillValid(active)||!db.active(cookie)){db.logout(cookie);return finish(401);}
         if(req.method==="GET")return finish(200,JSON.stringify(db.profile(active.uid)),"application/json");
         const length=Number(req.headers["content-length"]);

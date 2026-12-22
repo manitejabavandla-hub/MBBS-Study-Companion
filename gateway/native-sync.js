@@ -1,7 +1,7 @@
 import {canonical,chooseSync} from "./profile-plan.mjs";
 const scope=globalThis.readerScope,prefix="mbbs-account-"+scope+"-",metaKey=prefix+"cloud-sync";
 const $=id=>document.getElementById(id),keys=["theme","readingFont","textSize","reading"],root=document.documentElement;
-let busy=null,remote=null,lastPoll=0,blocked=false,initialized=false;
+let busy=null,remote=null,lastPoll=0,blocked=false,initialized=false,retryAt=0;
 const validScope=typeof scope==="string"&&/^[a-f0-9]{64}$/.test(scope);
 const available=()=>validScope&&!Object.hasOwn(root.dataset,"ended")&&root.hasAttribute("data-reading")&&navigator.onLine;
 function meta(){try{const m=JSON.parse(localStorage.getItem(metaKey));return m&&typeof m==="object"?m:{enabled:false}}catch{return {enabled:false}}}
@@ -35,6 +35,7 @@ async function request(payload){
   const options={cache:"no-store",headers:{"X-MBBS-Reader-Scope":scope},signal:AbortSignal.timeout(8000)};
   if(payload!==undefined){options.method="POST";options.headers["Content-Type"]="application/json";options.body=JSON.stringify(payload);}
   const r=await fetch("/session/profile",options);
+  if(r.status===429){retryAt=Date.now()+Math.max(1,Math.min(60,Number(r.headers.get("Retry-After"))||60))*1000;throw Error("throttled")}
   if(r.status===409)throw Error("conflict");
   if(!r.ok)throw Error("unavailable");
   return r.json();
@@ -113,8 +114,10 @@ async function run(force="",ending=false,reviewedVersion=null){
 }
 function sync(force="",ending=false,reviewedVersion=null){
   if(busy)return busy;
+  if(Date.now()<retryAt){status("Sync temporarily limited. Local notes are safe. Try again shortly.",blocked&&!!remote);return Promise.resolve()}
   busy=run(force,ending,reviewedVersion).catch(e=>{
-    if(e.message==="conflict"){blocked=true;status("Another browser updated the cloud copy. Tap Sync now to review.")}
+    if(e.message==="throttled"){status("Sync temporarily limited. Local notes are safe. Try again shortly.",blocked&&!!remote)}
+    else if(e.message==="conflict"){blocked=true;status("Another browser updated the cloud copy. Tap Sync now to review.")}
     else status("Sync not completed. Local notes remain on this browser. Check connection or storage, or export a backup.");
   }).finally(()=>{busy=null});
   return busy;
@@ -138,7 +141,7 @@ $("profilePull").onclick=()=>{if(remote&&confirm("Replace this device's private 
 $("profilePush").onclick=()=>{if(remote&&confirm("Replace the cloud copy with this device's private annotations and reading settings? Export the cloud copy first if unsure."))sync("push",false,remote.version)};
 globalThis.finishProfileSync=()=>meta().enabled&&!blocked?sync("",true):Promise.resolve();
 async function auto(){
-  if(!available()||document.hidden||!meta().enabled||busy||blocked)return;
+  if(!available()||document.hidden||!meta().enabled||busy||blocked||Date.now()<retryAt)return;
   try{const m=meta(),h=await hash(snapshot());if(h!==m.hash||Date.now()-lastPoll>90000)await sync()}catch{status("Local data could not be read. Export a backup.")}
 }
 $("readerAccount").addEventListener("click",()=>{if(meta().enabled&&!blocked)sync()});
