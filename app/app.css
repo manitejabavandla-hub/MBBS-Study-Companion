@@ -226,12 +226,32 @@ body:has(#viewer[open]){overflow:hidden}
 .drawingPage .question{user-select:none;-webkit-user-select:none}
 #draw{display:grid;place-items:center}
 #draw[aria-pressed=true],#drawBar button[aria-pressed=true]{background:var(--blue);color:var(--paper)}
-#drawBar{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100% - 16px);border:1px solid var(--rule);border-radius:18px;background:var(--paper);box-shadow:0 4px 24px #0003;padding:7px 9px;font-size:14px}
+#drawBar{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(390px,calc(100% - 16px));border:1px solid var(--rule);border-radius:20px;background:var(--paper);box-shadow:0 8px 32px #0003;padding:8px 10px;font-size:14px;max-height:calc(100dvh - 90px);overflow-y:auto}
+.drawSettingHead{display:flex;align-items:center;justify-content:space-between;gap:10px;color:var(--ink)}
+#drawSettings{padding:4px 4px 10px;margin-bottom:8px;border-bottom:1px solid var(--rule)}
+#drawSettingsDone{min-height:32px;min-width:40px;background:var(--tint);font-weight:700}
+.drawSampleBox{height:64px;margin:3px 0 8px;background:var(--page);border:1px solid var(--rule);border-radius:12px;display:flex;justify-content:center}
+.drawSampleBox svg{height:64px;width:170px;max-width:100%}
+.drawSize{display:flex;align-items:center;gap:8px;min-height:44px}
+#drawWidth{width:100%;min-width:0;accent-color:var(--blue);height:40px;touch-action:pan-y}
+.sizeDot{display:block;flex:none;background:var(--ink);border-radius:50%}
+.sizeDot.small{width:5px;height:5px}.sizeDot.large{width:15px;height:15px}
+#drawSizeValue{font-variant-numeric:tabular-nums;min-width:45px;text-align:right;color:var(--muted)}
+#drawSwatches{display:flex;justify-content:center;gap:8px}
+#drawSwatches button{width:42px;min-width:42px;height:42px;border-radius:50%;position:relative;background:transparent!important;border:2px solid transparent;padding:5px}
+#drawSwatches button::before{content:'';display:block;width:100%;height:100%;border-radius:50%;background:var(--swatch)}
+#drawSwatches button[aria-pressed=true]{border-color:var(--blue)}
+[data-ink-color=blue]{--swatch:#2367c7}[data-ink-color=red]{--swatch:#d03e52}[data-ink-color=green]{--swatch:#148668}[data-ink-color=graphite]{--swatch:var(--pen)}[data-ink-color=gold]{--swatch:#e6b800}
+#eraseHint{font-size:12px;text-align:center;color:var(--muted)}
+.drawInputLine{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:6px;font-size:12px;color:var(--muted)}
+#drawInput{min-height:36px;max-width:100%;padding:4px 9px;font-size:14px;border:1px solid var(--rule);border-radius:10px;background:var(--paper);color:var(--ink)}
+
 .drawTools{display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap}
-.drawTools button,.drawTools select{min-height:44px;padding:0 9px;border-radius:12px;background:var(--tint);font-size:13px}
-.drawTools select{border:1px solid var(--rule);color:var(--ink);max-width:130px;font-size:16px}
-.drawTools button:disabled,.drawTools select:disabled{opacity:.45;cursor:default}
+.drawTools button{display:grid;place-items:center;min-height:44px;min-width:44px;padding:0 9px;border-radius:12px;background:var(--tint);font-size:13px}
+.drawTools button svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.drawTools button:disabled{opacity:.45;cursor:default}
 #drawDone{color:var(--paper);background:var(--blue)}
 #drawStatus{margin:5px 4px 0;text-align:center;font-size:12px;line-height:1.3}
-body:has(#drawBar:not([hidden])) .reading{padding-bottom:calc(170px + env(safe-area-inset-bottom))}
+body:has(#drawBar:not([hidden])) .reading{padding-bottom:calc(200px + env(safe-area-inset-bottom))}
 @media(max-width:440px){.toolbar{padding-inline:8px}.toolbar #back{min-width:22px}.toolbar #back svg{width:18px}.drawTools button,.drawTools select{padding-inline:6px}}
+@media(max-width:440px){.drawTools{gap:3px}.drawTools button{flex:0 0 44px}}

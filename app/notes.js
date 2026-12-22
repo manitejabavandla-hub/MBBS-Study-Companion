@@ -405,7 +405,7 @@ const pageInk=(()=>{
   const uuid=v=>typeof v==='string'&&/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i.test(v);
   const validLayout=v=>typeof v==='string'&&v.length<=400&&/^pages\/[a-zA-Z0-9-]+-[a-f0-9]{16}\.json\|[1-9]\d{0,5}\|[1-9]\d{0,5}\|\d+(?:\.\d+)?\|(?:standard|hand|fallback)\|\d{1,10}$/.test(v);
   const validStroke=s=>s&&uuid(s.id)&&['pen','highlight'].includes(s.tool)&&colors.includes(s.color)&&
-    [2,4,7,15,24,34].includes(s.width)&&Array.isArray(s.points)&&s.points.length>=2&&
+    Number.isInteger(s.width)&&(s.tool==='pen'?s.width>=1&&s.width<=12:s.width>=8&&s.width<=40)&&Array.isArray(s.points)&&s.points.length>=2&&
     s.points.length<=maxPoints*2&&s.points.length%2===0&&s.points.every(p=>Number.isFinite(p)&&p>=0&&p<=200000);
   function validRecords(records){
     if(!Array.isArray(records)||records.length>30)return false;
@@ -431,7 +431,47 @@ const pageInk=(()=>{
   function read(uid){return decode(localStorage.getItem(key(uid)))}
   const svg=tag=>document.createElementNS('http://www.w3.org/2000/svg',tag);
   let opened=false,tool='pen',gesture=null,frame=0,layoutFrame=0,observer=null;
-  const brushes={pen:{color:'blue',size:'medium'},highlight:{color:'gold',size:'medium'}};
+  const ranges={pen:[1,12],highlight:[8,40],erase:[4,52]};
+  const brushes={pen:{color:'blue',width:4},highlight:{color:'gold',width:24},erase:{width:22}};
+  let input='all';
+  const preferenceKey=()=>prefix().replace(/page-ink-v1-$/,'draw-preferences-v1');
+  function readPreferences(){
+    try{
+      const p=JSON.parse(localStorage.getItem(preferenceKey())||'null');
+      if(!p)return;
+      if(['all','pen','touch'].includes(p.input))input=p.input;
+      for(const t of Object.keys(brushes)){
+        const b=p.brushes?.[t],r=ranges[t];
+        if(Number.isInteger(b?.width)&&b.width>=r[0]&&b.width<=r[1])brushes[t].width=b.width;
+        if(t!=='erase'&&colors.includes(b?.color))brushes[t].color=b.color;
+      }
+    }catch{}
+  }
+  function savePreferences(){try{localStorage.setItem(preferenceKey(),JSON.stringify({input,brushes}))}catch{}}
+  function acceptsPointer(type,mode){
+    return mode==='pen'?type==='pen':mode==='touch'?type==='touch'||type==='mouse':type==='pen'||type==='touch'||type==='mouse';
+  }
+  function settings(open){
+    $('drawSettings').hidden=!open||tool==='scroll';
+    for(const t of ['pen','highlight','erase'])$('draw'+t[0].toUpperCase()+t.slice(1)).setAttribute('aria-expanded',open&&t===tool);
+  }
+  function updatePreview(){
+    if(!brushes[tool])return;
+    const b=brushes[tool],r=ranges[tool],erasing=tool==='erase';
+    $('drawWidth').min=r[0];$('drawWidth').max=r[1];$('drawWidth').value=b.width;
+    $('drawWidth').setAttribute('aria-label',erasing?'Eraser diameter':tool==='pen'?'Pen width':'Highlighter width');
+    $('drawWidth').setAttribute('aria-valuetext',b.width+' pixels');
+    $('drawSizeValue').textContent=b.width+' px';
+    $('drawToolName').textContent=tool==='pen'?'Pen':erasing?'Eraser':'Highlighter';
+    $('drawSample').setAttribute('stroke',palette[b.color]||'none');
+    $('drawSample').setAttribute('stroke-width',b.width);
+    $('drawSample').setAttribute('opacity',tool==='highlight'?'.32':erasing?'0':'1');
+    $('drawPoint').setAttribute('r',b.width/2);
+    $('drawPoint').setAttribute('fill','none');$('drawPoint').setAttribute('stroke','currentColor');
+    $('drawPoint').setAttribute('stroke-width','1.5');$('drawPoint').setAttribute('opacity',erasing?'1':'0');
+    $('drawSwatches').hidden=erasing;$('eraseHint').hidden=!erasing;
+    for(const swatch of $('drawSwatches').querySelectorAll('[data-ink-color]'))swatch.setAttribute('aria-pressed',swatch.dataset.inkColor===b.color);
+  }
   const layers=new Map(),undo=[];
   let message='';
   const ui=()=>Boolean($('drawBar'));
@@ -457,7 +497,7 @@ const pageInk=(()=>{
     let elsewhere=0;
     for(const entry of layers.values())elsewhere+=entry.other||0;
     const hint=message||(elsewhere?elsewhere+' stroke(s) saved at another page size or edition. Return to that layout to see them.':
-      tool==='scroll'?'Scroll and use links normally. Ink remains visible.':'Draw with Pencil, finger or mouse. Tap Scroll to move around. Saved on this device.');
+      tool==='scroll'?'Scroll and use links normally. Ink remains visible.':input==='pen'?'Stylus only: touch and palm ignored. Use Scroll to move around.':input==='touch'?'Finger or mouse drawing. Use Scroll to move around.':'Pencil, finger or mouse. Use Scroll to move around.');
     if($('drawStatus').textContent!==hint)$('drawStatus').textContent=hint;
     $('drawUndo').disabled=!undo.length;
     $('draw').setAttribute('aria-pressed',opened);
@@ -535,24 +575,21 @@ const pageInk=(()=>{
     if(g.entry.surface.hasPointerCapture?.(g.pointer))g.entry.surface.releasePointerCapture(g.pointer);
     refresh(g.entry,true);
   }
-  function setTool(next){
+  function setTool(next,showSettings=false){
     cancel();tool=next;message='';
     view.classList.toggle('drawingPage',opened&&tool!=='scroll');
     for(const t of ['pen','highlight','erase','scroll'])$('draw'+t[0].toUpperCase()+t.slice(1)).setAttribute('aria-pressed',t===tool);
-    $('drawColor').disabled=tool==='erase'||tool==='scroll';
-    $('drawWidth').disabled=$('drawColor').disabled;
-    if(brushes[tool]){$('drawColor').value=brushes[tool].color;$('drawWidth').value=brushes[tool].size}
-    status();
+    settings(showSettings);updatePreview();status();
   }
   function close(){
-    cancel();opened=false;view.classList.toggle('drawingPage',false);
+    cancel();opened=false;settings(false);view.classList.toggle('drawingPage',false);
     $('drawBar').hidden=true;status();
   }
   function open(){
     if(!active||ended())return;
     if(opened){close();return}
     showMarking(false);document.getSelection?.()?.removeAllRanges();
-    opened=true;$('drawBar').hidden=false;
+    readPreferences();$('drawInput').value=input;opened=true;$('drawBar').hidden=false;
     for(const node of active.nodes)if(!layers.has(node))refresh(createLayer(node));
     setTool('pen');
   }
@@ -614,10 +651,10 @@ const pageInk=(()=>{
       const last=g.last||[x,y],steps=Math.max(1,Math.min(100,Math.ceil(Math.hypot(x-last[0],y-last[1])/6)));
       for(let i=0;i<current.length;i++){
         const s=current[i];if(g.erased.has(s.id))continue;
-        const b=g.bounds[i],r=11+s.width/2;
+        const b=g.bounds[i],r=g.eraserRadius+s.width/2;
         if(Math.max(x,last[0])+r<b.left||Math.min(x,last[0])-r>b.right||
            Math.max(y,last[1])+r<b.top||Math.min(y,last[1])-r>b.bottom)continue;
-        for(let j=1;j<=steps;j++)if(hit(s.points,last[0]+(x-last[0])*j/steps,last[1]+(y-last[1])*j/steps,11+s.width/2)){
+        for(let j=1;j<=steps;j++)if(hit(s.points,last[0]+(x-last[0])*j/steps,last[1]+(y-last[1])*j/steps,r)){
           g.erased.add(s.id);g.erasePreview.add(i);break;
         }
       }
@@ -625,18 +662,18 @@ const pageInk=(()=>{
     }
   }
   function down(e){
-    if(!opened||tool==='scroll'||gesture||ended()||e.button!==0||e.isPrimary===false)return;
+    if(!opened||tool==='scroll'||gesture||ended()||e.button!==0||e.isPrimary===false||!acceptsPointer(e.pointerType,input))return;
     const node=e.target.closest('.question'),entry=layers.get(node);
     if(!entry||e.target!==entry.surface)return;
-    e.preventDefault();e.stopPropagation();refresh(entry);
+    e.preventDefault();e.stopPropagation();settings(false);refresh(entry);
     if(!entry.layout)return;
     try{entry.surface.setPointerCapture(e.pointerId)}catch{return}
     const g={entry,pointer:e.pointerId,box:entry.surface.getBoundingClientRect(),erased:new Set(),erasePreview:new Set(),layout:entry.layout};
     if(tool!=='erase'){
-      const widths=tool==='highlight'?{thin:15,medium:24,thick:34}:{thin:2,medium:4,thick:7};
-      g.stroke={id:crypto.randomUUID(),tool,color:brushes[tool].color,width:widths[brushes[tool].size],points:[]};
+      g.stroke={id:crypto.randomUUID(),tool,color:brushes[tool].color,width:brushes[tool].width,points:[]};
       g.stroke.points.push(...point(g,e));g.preview=path(g.stroke);entry.surface.append(g.preview);
     }else{
+      g.eraserRadius=brushes.erase.width/2;
       g.bounds=(entry.records.find(r=>r.layout===entry.layout)?.strokes||[]).map(bounds);
       sample(g,e);
     }
@@ -670,9 +707,12 @@ const pageInk=(()=>{
       scheduleLayout();
     });
     $('draw').onclick=open;$('drawDone').onclick=close;$('drawUndo').onclick=undoLast;
-    for(const t of ['pen','highlight','erase','scroll'])$('draw'+t[0].toUpperCase()+t.slice(1)).onclick=()=>setTool(t);
-    $('drawColor').onchange=()=>{if(brushes[tool]&&colors.includes($('drawColor').value))brushes[tool].color=$('drawColor').value};
-    $('drawWidth').onchange=()=>{if(brushes[tool]&&['thin','medium','thick'].includes($('drawWidth').value))brushes[tool].size=$('drawWidth').value};
+    for(const t of ['pen','highlight','erase','scroll'])$('draw'+t[0].toUpperCase()+t.slice(1)).onclick=()=>setTool(t,t!=='scroll'&&(t!==tool||$('drawSettings').hidden));
+    $('drawSettingsDone').onclick=()=>settings(false);
+    $('drawInput').onchange=()=>{if(['all','pen','touch'].includes($('drawInput').value)){cancel();input=$('drawInput').value;savePreferences();message='';status()}};
+    $('drawWidth').oninput=()=>{if(!brushes[tool])return;const n=Number($('drawWidth').value),r=ranges[tool];if(Number.isInteger(n)&&n>=r[0]&&n<=r[1]){brushes[tool].width=n;updatePreview()}};
+    $('drawWidth').onchange=()=>savePreferences();
+    for(const swatch of $('drawSwatches').querySelectorAll('[data-ink-color]'))swatch.onclick=()=>{if(brushes[tool]&&tool!=='erase'&&colors.includes(swatch.dataset.inkColor)){brushes[tool].color=swatch.dataset.inkColor;updatePreview();savePreferences()}};
     view.addEventListener('pointerdown',down);view.addEventListener('pointermove',move);
     view.addEventListener('pointerup',up);
     for(const type of ['pointercancel','lostpointercapture'])view.addEventListener(type,e=>{if(gesture?.pointer===e.pointerId)cancel()});
@@ -731,5 +771,5 @@ const pageInk=(()=>{
       if(layers.has(node)||read(node.dataset.uid).length)refresh(layers.get(node)||createLayer(node),true);
     }catch{}
   }
-  return {init,attach,reset,close,reload,backup,plan,get opened(){return opened}};
+  return {init,attach,reset,close,reload,backup,plan,acceptsPointer,get opened(){return opened}};
 })();

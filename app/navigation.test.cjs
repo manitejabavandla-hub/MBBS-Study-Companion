@@ -462,3 +462,12 @@ test('malformed direct ink backups and stale restore previews do not overwrite s
   assert.throws(()=>a.run('restorePlan(data)'));
   assert.equal(a.storage[key],saved);
 });
+
+test('drawing input distinguishes stylus, touch and mouse without guessing the pencil brand',async()=>{
+  const a=await boot();
+  assert.equal(a.run("pageInk.acceptsPointer('pen','pen')"),true);
+  for(const type of ['touch','mouse',''])assert.equal(a.run(`pageInk.acceptsPointer(${JSON.stringify(type)},'pen')`),false);
+  assert.equal(a.run("pageInk.acceptsPointer('touch','touch')"),true);
+  assert.equal(a.run("pageInk.acceptsPointer('pen','touch')"),false);
+  assert.equal(a.run("pageInk.acceptsPointer('mouse','all')"),true);
+});

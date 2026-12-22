@@ -40,8 +40,16 @@ def check(engine, base):
             expect(layer.locator('path')).to_have_count(n)
         def saved():
             return page.evaluate("JSON.parse(localStorage.getItem('mbbs-page-ink-v1-'+document.querySelector('.question').dataset.uid)||'[]')")
-        page.locator('#drawColor').select_option('red')
-        page.locator('#drawWidth').select_option('thin')
+        page.locator('#drawPen').click()
+        expect(page.locator('#drawSettings')).to_be_visible()
+        page.locator('[data-ink-color="red"]').click()
+        page.locator('#drawWidth').fill('2')
+        expect(page.locator('#drawSizeValue')).to_have_text('2 px')
+        expect(page.locator('#drawSample')).to_have_attribute('stroke-width','2')
+        page.locator('#drawWidth').press('End')
+        expect(page.locator('#drawSample')).to_have_attribute('stroke-width','12')
+        page.locator('#drawWidth').fill('2')
+        page.locator('#drawSettingsDone').click()
         line(x,y)
         count(1)
         assert saved()[0]['strokes'][0]['tool']=='pen'
@@ -49,6 +57,10 @@ def check(engine, base):
         assert saved()[0]['strokes'][0]['width']==2
         assert q.text_content()==original
         page.locator('#drawHighlight').click()
+        expect(page.locator('#drawSettings')).to_be_visible()
+        expect(page.locator('#drawWidth')).to_have_attribute('max','40')
+        expect(page.locator('#drawSample')).to_have_attribute('stroke-width','24')
+        page.locator('#drawSettingsDone').click()
         line(x,y+55)
         count(2)
         assert saved()[0]['strokes'][1]['tool']=='highlight'
@@ -56,14 +68,30 @@ def check(engine, base):
         assert saved()[0]['strokes'][1]['width']==24
         assert layer.locator('path').nth(1).get_attribute('opacity')=='0.32'
         page.locator('#drawErase').click()
-        line(x+35,y+5,10,0)
+        expect(page.locator('#drawWidth')).to_have_attribute('max','52')
+        page.locator('#drawWidth').fill('4')
+        expect(page.locator('#drawPoint')).to_have_attribute('r','2')
+        page.locator('#drawSettingsDone').click()
+        line(x+35,y+20,10,0)
+        count(2)  # small eraser misses at this distance
+        page.locator('#drawErase').click()
+        page.locator('#drawWidth').fill('42')
+        expect(page.locator('#drawPoint')).to_have_attribute('r','21')
+        page.locator('#drawSettingsDone').click()
+        line(x+35,y+20,10,0)
         count(1)
         page.locator('#drawUndo').click()
         count(2)
         # Real browser touch input (a tap creates a dot). Pen input is simulated
         # by Chromium's DevTools when supported; not a physical Apple Pencil.
         page.locator('#drawPen').click()
+        page.locator('#drawSettingsDone').click()
         page.touchscreen.tap(x+140,y+95)
+        count(3)
+        page.locator('#drawInput').select_option('pen')
+        expect(page.locator('#drawStatus')).to_contain_text('touch and palm ignored')
+        page.touchscreen.tap(x+155,y+95)
+        line(x+160,y+95,20,3)
         count(3)
         if engine.name=='chromium':
             cdp=ctx.new_cdp_session(page)
@@ -72,6 +100,12 @@ def check(engine, base):
             count(4)
             page.locator('#drawUndo').click()
             count(3)
+        page.locator('#drawInput').select_option('touch')
+        page.touchscreen.tap(x+155,y+95)
+        count(4)
+        page.locator('#drawUndo').click()
+        count(3)
+        page.locator('#drawInput').select_option('all')
         # Scroll mode leaves drawings visible and does not add ink.
         page.locator('#drawScroll').click()
         assert layer.evaluate("(e)=>getComputedStyle(e).pointerEvents")=='none'
@@ -132,13 +166,16 @@ def check(engine, base):
         # A 320px phone still fits the toolbar; navigation resets drawing mode.
         page.set_viewport_size({'width':320,'height':740})
         page.locator('#draw').click()
+        page.locator('#drawErase').click()
+        expect(page.locator('#drawSettings')).to_be_visible()
         assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
         assert page.locator('#drawDone').bounding_box()['x']>=0
+        assert abs(page.locator('#drawDone').bounding_box()['y']-page.locator('#drawPen').bounding_box()['y'])<2
         page.locator('#back').click()
         expect(page.locator('#drawBar')).to_be_hidden()
         expect(page.locator('#draw')).to_be_hidden()
         assert not errors, errors
-        print(f'{engine.name}: direct pen, highlighter, eraser, undo, touch, reload, reflow guard, backup, cancellation, quota, text marking, navigation and 320px tools PASS', flush=True)
+        print(f'{engine.name}: direct pen, highlighter, eraser, undo, stylus-only filter, size preview, touch, reload, reflow guard, backup, cancellation, quota, text marking, navigation and 320px tools PASS', flush=True)
     finally:
         browser.close()
 
