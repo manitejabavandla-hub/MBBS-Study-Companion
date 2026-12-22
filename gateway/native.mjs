@@ -18,6 +18,7 @@ export function onlineController(s) {
   s=s.slice(0,from)+`async function fetchPage(c,g){
     if(!navigator.onLine)throw Error('Online reading required');
     const response=await fetch(g.asset,{cache:'no-store',headers:{'X-MBBS-Reader-Scope':globalThis.readerScope}});
+    if(response.status===402)throw Error('membership-locked');
     if(!response.ok)throw Error('Notes unavailable');
     const bytes=await response.arrayBuffer();
     const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),x=>x.toString(16).padStart(2,'0')).join('');
@@ -29,6 +30,27 @@ export function onlineController(s) {
   }
 `+s.slice(to);
   s=once(s,"if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});","");
+  // The snapshot only supplies display labels. The gateway still authorizes bytes.
+  s=once(s,"function menu(r){",`function membershipStatus(c){
+    const map=globalThis.membershipPreview;
+    return map?map[chapterKey(c)]||'locked':null;
+  }
+  function membershipLabel(c){
+    return ({free:'Free chapter',premium:'Premium · unlocked',locked:'Premium · locked'})[membershipStatus(c)]||'';
+  }
+  function showMembershipLock(r){
+    view.append(el('h1',r.c.title),el('p','Premium chapter'));
+    view.append(el('p','Read the first five Surgery chapters for free. Full access requires a membership. Payments are not available in this test edition.'));
+    const refresh=el('button','Refresh membership');refresh.onclick=()=>location.reload();
+    view.append(refresh);
+  }
+  function menu(r){`);
+  s=once(s,"grid.append(row(chapterKey(c),c.title,'',c.number))","grid.append(row(chapterKey(c),c.title,membershipLabel(c),c.number))");
+  s=once(s,"else if(r.group)reader(r,where,version);","else if(r.c&&membershipStatus(r.c)==='locked')showMembershipLock(r);\n  else if(r.group)reader(r,where,version);");
+  s=once(s,"function loadPage(c,g){","function loadPage(c,g){\n  if(globalThis.membershipPreview)return fetchPage(c,g);");
+  s=once(s,"function warm(c,g){fontReady();loadPage(c,g).catch(()=>{})}","function warm(c,g){if(globalThis.membershipPreview)return;fontReady();loadPage(c,g).catch(()=>{})}");
+  s=once(s,"}catch{\n    if(version!==revision)return;","}catch(error){\n    if(version!==revision)return;");
+  s=once(s,"if(version!==revision)return;\n    loading.textContent=navigator.onLine","if(version!==revision)return;\n    if(error?.message==='membership-locked'){view.replaceChildren();showMembershipLock(r);return;}\n    loading.textContent=navigator.onLine");
   s=once(s,"function remember(){","function remember(){\n  if(Object.hasOwn(document.documentElement.dataset,'ended'))return;");
   s=once(s,"const home=r.key==='subjects';","const home=r.key==='subjects';\n  $('readerAccount').hidden=!home;");
   s=once(s,"These notes aren’t stored on this device yet. Connect to the internet and retry.","Connect to the internet to read.");
@@ -94,8 +116,11 @@ export function loadNative(root) {
     has:path=>path==="/app/"||assets.has(path),
     chapterKeys:Object.freeze(chapterKeys),
     chapterForAsset:path=>chapterByAsset.get(path),
-    response(path,uid){
-      if(path==="/app/")return {type:"text/html",body:html.replace("__READER_SCOPE__",readerScope(uid))};
+    response(path,uid,membership=null){
+      if(path==="/app/"){
+        const encoded=JSON.stringify(membership).replaceAll("<","\\u003c");
+        return {type:"text/html",body:html.replace("__READER_SCOPE__",readerScope(uid)).replace("<title>","<script>globalThis.membershipPreview="+encoded+"</script><title>")};
+      }
       return assets.get(path);
     }
   };

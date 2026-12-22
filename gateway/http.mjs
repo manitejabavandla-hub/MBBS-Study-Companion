@@ -102,7 +102,14 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
             if(decision!=="free"&&decision!=="premium")return finish(decision==="locked"?402:404,
               decision==="locked"?"Premium chapter. Subscription access required.":"Chapter unavailable.");
           }
-          const asset=native.response(path,active.uid);
+          let membership=null;
+          if(membershipPolicy&&path==="/app/"){
+            const entitlement=await testMembership.lookup(active.uid);
+            const current=db.active(cookie);
+            if(!current||current.uid!==active.uid)return finish(401);
+            membership=Object.fromEntries(native.chapterKeys.map(key=>[key,membershipPolicy.decide(key,{verified:true,activeReader:true,uid:active.uid,entitlement})]));
+          }
+          const asset=native.response(path,active.uid,membership);
           if(!asset)return finish(404);
           return finish(200,asset.body,asset.type);
         }

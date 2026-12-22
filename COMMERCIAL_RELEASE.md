@@ -28,3 +28,5 @@ See [CONTENT_RIGHTS_AUDIT.md](CONTENT_RIGHTS_AUDIT.md). Run private preflight be
 ## Independent question-bank transition
 
 Use neutral product labels such as University Exam Questions and Important Topics. Follow [PYQ_WORKFLOW.md](PYQ_WORKFLOW.md). Keep accurate source acknowledgements until reviewed replacements are prepared. Removing a name is not rights clearance. The membership policy is now connected to a strictly local synthetic lookup at the category HTTP boundary; the production server does not supply it. No actual payment grants, public paywall or checkout. Browser UI, revocation of already displayed content, paid metadata review and durable trusted entitlement storage remain release requirements.
+
+Local membership UI now labels chapters and shows a premium screen with no live payment offer. Server-supplied hints are not authorization. Commercial mode still requires trusted persistent grants, rights clearance, revocation handling and complete browser validation.

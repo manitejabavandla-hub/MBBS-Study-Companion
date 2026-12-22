@@ -2,6 +2,11 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Local membership interface
+
+- Added free, locked and unlocked chapter labels and a minimal premium screen to the continuous reader adapter in local membership experiment only. Server derives display hints, category requests remain independently authorized. Deep links to locked chapters display the membership screen; direct HTTP 402 receives the same UI. No price, checkout or live paywall. Disabled answer memory cache and prefetch in membership experiment. Already displayed premium pages still require entitlement revocation handling before commercial use.
+- Actual pinned reader transformation and JS syntax checks passed in connector runtime. Browser and Node integration tests pending. Main and web-app unchanged.
+
 ## 22 December 2026 · Sync throttle repair
 
 - CI 50935020561 native browser conflict test reported a generic request failure and the subsequent diagnostic profile read also failed. Shared 12/minute read/write budget is a plausible cause during the fast two-browser fixture, not yet confirmed by HTTP status. Split profile budgets into 40 reads and 12 writes per account per minute; return Retry-After and preserve local notes with explicit throttling feedback. Automatic sync respects backoff; conflict CAS/tombstone behavior unchanged.
