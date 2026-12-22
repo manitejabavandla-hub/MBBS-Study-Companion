@@ -676,4 +676,8 @@ Verified e9f15e94 · Pages index and Upper GI matched main. All 30 Upper GI link
 
 08 continued · S5A–S15 reviewed against p. 20. Clarified abscess and fistula priorities, Goodsall and sentinel pile mark annotations, investigations, operative choices and bleeding assessment. Retained the shared fissure and imperforate anus links. S15 remains a differential diagnosis. Rebuilt index unchanged.
 
-Next · Verify 08 S5A–S15 and shared targets, then 09 Hernia L1A/B p. 21. No HAQ 6 between 5B and 7 on p. 21. Shared urology reuse awaits Paper I coordination. AETCOM lacks separate HAQs. Student revision notes pending faculty review.
+08 · Verified 859029ea on Pages. All 17 links including both shared destinations, continuous reading and classification branches passed both widths and modes. Chapter review complete.
+
+09 Hernia · Reviewed 21 entries p. 21. Condensed L1, preserving both diagrams and repair tree. Put acute irreducibility and suspected strangulation first. Restored the 3M labels for S8A–E at combined-list depth. The rare unlettered Spigelian question retains its existing S8F anchor. HAQs skip Q6. Focused anatomy and operative notes retained. Index rebuilt unchanged.
+
+Next · Verify 09 and index, then 10 Abdominal wall, peritoneum and mesentery S1 p. 22. Shared urology reuse awaits Paper I coordination. AETCOM lacks separate HAQs. Student revision notes pending faculty review.
