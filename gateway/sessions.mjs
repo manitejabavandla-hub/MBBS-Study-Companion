@@ -68,8 +68,14 @@ export function sessions(path, clock = () => Math.floor(Date.now() / 1000)) {
     },
     saveProfile(uid,expected,payload) {
       return atomic(()=>{
-        const version=get("SELECT version FROM personal_profile WHERE uid=?",uid)?.version||0;
+        const row=get("SELECT version,payload FROM personal_profile WHERE uid=?",uid);
+        const version=row?.version||0;
         if(version!==expected||version>=2147483647)return null;
+        // A stale reader with the original profile schema cannot accidentally
+        // erase synced drawings merely by omitting the optional extension.
+        // An explicit null cloud deletion and an explicit empty array are valid.
+        if(payload!==null&&row?.payload&&Object.hasOwn(JSON.parse(row.payload)?.annotations||{},"freehand")&&
+          !Object.hasOwn(payload.annotations||{},"freehand"))return null;
         run("INSERT INTO personal_profile(uid,version,payload) VALUES(?,?,?) ON CONFLICT(uid) DO UPDATE SET version=excluded.version,payload=excluded.payload",
           uid,version+1,payload===null?null:JSON.stringify(payload));
         return version+1;

@@ -1,4 +1,5 @@
 import {canonical,chooseSync} from "./profile-plan.mjs";
+import {normalizeFreehand} from "./freehand-codec.mjs";
 const scope=globalThis.readerScope,prefix="mbbs-account-"+scope+"-",metaKey=prefix+"cloud-sync";
 const $=id=>document.getElementById(id),keys=["theme","readingFont","textSize","reading"],root=document.documentElement;
 let busy=null,remote=null,lastPoll=0,blocked=false,initialized=false,retryAt=0;
@@ -6,21 +7,29 @@ const validScope=typeof scope==="string"&&/^[a-f0-9]{64}$/.test(scope);
 const available=()=>validScope&&!Object.hasOwn(root.dataset,"ended")&&root.hasAttribute("data-reading")&&navigator.onLine;
 function meta(){try{const m=JSON.parse(localStorage.getItem(metaKey));return m&&typeof m==="object"?m:{enabled:false}}catch{return {enabled:false}}}
 function setMeta(value){localStorage.setItem(metaKey,JSON.stringify(value))}
-function snapshot(){
+const managesDrawings=value=>Object.hasOwn(value?.annotations||{},"freehand");
+function snapshot(includeDrawings=meta().freehand===true){
   const settings=Object.fromEntries(keys.map(k=>[k,localStorage.getItem(prefix+k)]));
   settings.reading=settings.reading===null?null:JSON.parse(settings.reading);
-  const entries=[];
+  const entries=[],drawings=[];
   for(let i=0;i<localStorage.length;i++){
     const key=localStorage.key(i);
+    if(key?.startsWith(prefix+"page-ink-v1-")){
+      drawings.push({uid:key.slice((prefix+"page-ink-v1-").length),records:JSON.parse(localStorage.getItem(key))});
+      continue;
+    }
     if(!key?.startsWith(prefix+"ink-v1-"))continue;
     const marks=JSON.parse(localStorage.getItem(key));
     if(!Array.isArray(marks))throw Error("Unreadable local annotations");
     if(marks.length)entries.push({uid:key.slice((prefix+"ink-v1-").length),marks});
   }
   entries.sort((a,b)=>a.uid.localeCompare(b.uid));
-  return {format:"mbbs-profile-v1",settings,annotations:{format:"mbbs-annotations-v1",entries}};
+  const freehand=normalizeFreehand(drawings);
+  const annotations={format:"mbbs-annotations-v1",entries};
+  if(includeDrawings||freehand.length)annotations.freehand=freehand;
+  return {format:"mbbs-profile-v1",settings,annotations};
 }
-const empty=s=>Object.values(s.settings).every(v=>v===null)&&s.annotations.entries.length===0;
+const empty=s=>Object.values(s.settings).every(v=>v===null)&&s.annotations.entries.length===0&&!(s.annotations.freehand?.length);
 async function hash(s){return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(canonical(s)))),v=>v.toString(16).padStart(2,"0")).join("")}
 function status(message,conflict=false){
   if(Object.hasOwn(root.dataset,"ended"))return;
@@ -33,7 +42,7 @@ function status(message,conflict=false){
 }
 async function request(payload){
   const options={cache:"no-store",headers:{"X-MBBS-Reader-Scope":scope},signal:AbortSignal.timeout(8000)};
-  if(payload!==undefined){options.method="POST";options.headers["Content-Type"]="application/json";options.body=JSON.stringify(payload);}
+  if(payload!==undefined){options.method="POST";options.headers["Content-Type"]="application/json";options.body=JSON.stringify(payload);if(new TextEncoder().encode(options.body).length>219000)throw Error("large-profile");}
   const r=await fetch("/session/profile",options);
   if(r.status===429){retryAt=Date.now()+Math.max(1,Math.min(60,Number(r.headers.get("Retry-After"))||60))*1000;throw Error("throttled")}
   if(r.status===409)throw Error("conflict");
@@ -48,11 +57,15 @@ function apply(value){
     if(!/^[-\w]{1,240}$/.test(entry.uid)||!Array.isArray(entry.marks))throw Error("Invalid cloud copy");
     desired.set(prefix+"ink-v1-"+entry.uid,JSON.stringify(entry.marks));
   }
+  // Legacy profile snapshots do not manage page ink; leave it intact until
+  // a newer profile explicitly supplies a validated drawing array.
+  const manage=managesDrawings(value);
+  if(manage)for(const entry of normalizeFreehand(value.annotations.freehand))desired.set(prefix+"page-ink-v1-"+entry.uid,JSON.stringify(entry.records));
   const before=new Map();
   for(const k of keys){const key=prefix+k;before.set(key,localStorage.getItem(key))}
   for(let i=0;i<localStorage.length;i++){
     const key=localStorage.key(i);
-    if(key?.startsWith(prefix+"ink-v1-"))before.set(key,localStorage.getItem(key));
+    if(key?.startsWith(prefix+"ink-v1-")||(manage&&key?.startsWith(prefix+"page-ink-v1-")))before.set(key,localStorage.getItem(key));
   }
   for(const key of desired.keys())if(!before.has(key))before.set(key,null);
   try{
@@ -74,7 +87,7 @@ async function run(force="",ending=false,reviewedVersion=null){
   if(!available())return;
   const m=meta();
   if(!m.enabled&&force!=="erase")return;
-  const local=snapshot(),localString=canonical(local),localHash=await hash(local);
+  let local=snapshot(),localString=canonical(local),localHash=await hash(local);
   remote=await request();lastPoll=Date.now();
   if(!available()||(force!=="erase"&&!meta().enabled))return;
   const remoteHash=remote.payload===null?null:await hash(remote.payload);
@@ -87,17 +100,30 @@ async function run(force="",ending=false,reviewedVersion=null){
   if(reviewedVersion!==null&&reviewedVersion!==remote.version){
     blocked=true;status("The cloud copy changed. Export and review it before choosing again.",true);return;
   }
-  const action=force||chooseSync(m,localHash,empty(local),remote,remoteHash);
+  let action=force||chooseSync(m,localHash,empty(local),remote,remoteHash);
+  // On upgrade, an old device with no drawing extension must never treat
+  // absence as deletion of a newer cloud drawing collection. If unchanged,
+  // download it; otherwise ask for the existing explicit conflict choice.
+  if(!force&&managesDrawings(remote.payload)&&!managesDrawings(local)){
+    const textOnly={...remote.payload,annotations:{...remote.payload.annotations}};delete textOnly.annotations.freehand;
+    action=empty(local)||m.hash===localHash||canonical(textOnly)===localString?"pull":"conflict";
+  }
   if(action==="conflict"){
     blocked=true;status(remote.payload?"Both copies may contain changes. Choose explicitly.":"Cloud copy was removed or is missing. Choose explicitly before uploading.",true);return;
   }
   if(action==="record"){
-    setMeta({enabled:true,version:remote.version,hash:localHash});blocked=false;status("Synced.");return;
+    setMeta({enabled:true,version:remote.version,hash:localHash,freehand:managesDrawings(local)});blocked=false;status("Synced.");return;
   }
   if(action==="push"){
+    if(managesDrawings(remote.payload)&&!managesDrawings(local)){
+      if(force!=="push"){blocked=true;status("Review the cloud drawings before replacing them.",true);return}
+      // Only the confirmed "Use this device's copy" action may intentionally
+      // replace a cloud drawing collection with an empty one.
+      local.annotations.freehand=[];localString=canonical(local);localHash=await hash(local);
+    }
     const result=await request({expected:remote.version,payload:local});
     if(!available()||!meta().enabled)return;
-    setMeta({enabled:true,version:result.version,hash:localHash});blocked=false;
+    setMeta({enabled:true,version:result.version,hash:localHash,freehand:managesDrawings(local)});blocked=false;
     status(canonical(snapshot())===localString?"Synced.":"More local changes remain; they will sync next time.");return;
   }
   if(action==="pull"){
@@ -106,8 +132,9 @@ async function run(force="",ending=false,reviewedVersion=null){
     if(canonical(snapshot())!==localString){blocked=true;status("Local changes occurred during sync. Choose explicitly.",true);return}
     if(!meta().enabled)return;
     apply(remote.payload);
-    const restored=snapshot(),restoredHash=await hash(restored);
-    setMeta({enabled:true,version:remote.version,hash:restoredHash});blocked=false;
+    // For a legacy cloud copy, local drawings are retained; record the cloud
+    // hash, so the retained local extension is uploaded on the next sync.
+    setMeta({enabled:true,version:remote.version,hash:remoteHash,freehand:managesDrawings(remote.payload)||m.freehand===true});blocked=false;
     // Re-read local settings and Resume on a clean home screen.
     root.dataset.ended="true";location.reload();
   }
@@ -116,14 +143,15 @@ function sync(force="",ending=false,reviewedVersion=null){
   if(busy)return busy;
   if(Date.now()<retryAt){status("Sync temporarily limited. Local notes are safe. Try again shortly.",blocked&&!!remote);return Promise.resolve()}
   busy=run(force,ending,reviewedVersion).catch(e=>{
-    if(e.message==="throttled"){status("Sync temporarily limited. Local notes are safe. Try again shortly.",blocked&&!!remote)}
+    if(e.message==="large-profile"){status("Sync copy exceeds the 220 KB limit. Local notes are safe; export a backup.")}
+    else if(e.message==="throttled"){status("Sync temporarily limited. Local notes are safe. Try again shortly.",blocked&&!!remote)}
     else if(e.message==="conflict"){blocked=true;status("Another browser updated the cloud copy. Tap Sync now to review.")}
     else status("Sync not completed. Local notes remain on this browser. Check connection or storage, or export a backup.");
   }).finally(()=>{busy=null});
   return busy;
 }
 $("profileEnable").onclick=()=>{
-  if(!confirm("Enable private account cloud sync of annotations and reading settings? Do not upload patient information."))return;
+  if(!confirm("Enable private account cloud sync of annotations, drawings and reading settings? Do not upload patient information."))return;
   try{setMeta({...meta(),enabled:true});blocked=false;status("Cloud sync enabled.");sync()}catch{status("Storage is unavailable.")}
 };
 $("profileSync").onclick=()=>sync();
@@ -137,7 +165,7 @@ $("profileErase").onclick=()=>{
 };
 $("profileExportLocal").onclick=()=>{try{download(snapshot())}catch{status("Could not export local notes.",true)}};
 $("profileExportCloud").onclick=()=>{if(remote?.payload)download(remote.payload)};
-$("profilePull").onclick=()=>{if(remote&&confirm("Replace this device's private annotations and reading settings with the cloud copy? Export first if unsure."))sync("pull",false,remote.version)};
+$("profilePull").onclick=()=>{if(remote&&confirm("Replace this device's private annotations, drawings and reading settings with the cloud copy? Export first if unsure."))sync("pull",false,remote.version)};
 $("profilePush").onclick=()=>{if(remote&&confirm("Replace the cloud copy with this device's private annotations and reading settings? Export the cloud copy first if unsure."))sync("push",false,remote.version)};
 globalThis.finishProfileSync=()=>meta().enabled&&!blocked?sync("",true):Promise.resolve();
 async function auto(){

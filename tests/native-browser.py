@@ -1,5 +1,6 @@
 """Native reader browser integration with synthetic loopback identities only."""
 import os
+import json
 from pathlib import Path
 import subprocess
 import time
@@ -64,8 +65,8 @@ def run(browser):
           if(storeMark(uid,mark))throw Error("Fixture mark not saved");
           return uid;
         }""")
-        # Freehand page ink is scoped to this account, locally backed up and
-        # deliberately excluded from the current text-annotation cloud schema.
+        # Freehand page ink is scoped to the account and joins the existing
+        # versioned profile. A second browser must restore the exact vectors.
         pa.locator("#draw").click()
         layer=pa.locator(".question .pageInk").first
         expect(layer).to_be_visible()
@@ -91,7 +92,7 @@ def run(browser):
         assert first["payload"]["settings"]["theme"]=="dark"
         assert first["payload"]["annotations"]["entries"][0]["marks"][0]["body"]=="fixture ink"
         assert first["payload"]["settings"]["reading"]["uid"]==uid
-        assert "freehand" not in first["payload"]["annotations"]
+        assert first["payload"]["annotations"]["freehand"]==[{"uid":uid,"records":json.loads(drawing)}]
         end(pa)
         opened(b,"test-student",204)
         enter(pb)
@@ -102,7 +103,27 @@ def run(browser):
         expect(pb.locator("html")).to_have_attribute("data-reading","",timeout=20000)
         expect(pb.locator(".resume")).to_be_visible()
         assert pb.evaluate("(key)=>JSON.parse(localStorage.getItem(key))[0].body",prefix+"ink-v1-"+uid)=="fixture ink"
-        assert pb.evaluate("(key)=>localStorage.getItem(key)",drawing_key) is None
+        assert pb.evaluate("(key)=>localStorage.getItem(key)",drawing_key)==drawing
+        pb.goto(ORIGIN+"/app/#surgery/1/ch1/LAQ")
+        expect(pb.locator(".question .pageInk path").first).to_be_visible()
+        pb.set_viewport_size({"width":820,"height":1024})
+        expect(pb.locator(".question .pageInk path")).to_have_count(0)
+        assert pb.evaluate("(key)=>localStorage.getItem(key)",drawing_key)==drawing
+        pb.set_viewport_size({"width":390,"height":844})
+        expect(pb.locator(".question .pageInk path").first).to_be_visible()
+        pb.locator("#draw").click()
+        layer_b=pb.locator(".question .pageInk").first
+        box_b=layer_b.bounding_box()
+        pb.mouse.move(box_b["x"]+30,box_b["y"]+110)
+        pb.mouse.down()
+        pb.mouse.move(box_b["x"]+95,box_b["y"]+117,steps=7)
+        pb.mouse.up()
+        expect(layer_b.locator("path")).to_have_count(2)
+        drawing_b=pb.evaluate("(key)=>localStorage.getItem(key)",drawing_key)
+        assert drawing_b!=drawing
+        pb.locator("#drawDone").click()
+        pb.goto(ORIGIN+"/app/#subjects")
+        expect(pb.locator("h1")).to_have_text("Subjects")
         profile(pb)
         pb.evaluate("(key)=>localStorage.setItem(key,'light')",prefix+"theme")
         with pb.expect_response(lambda r:r.url==ORIGIN+"/session/profile" and r.request.method=="POST",timeout=20000) as pending:
@@ -110,6 +131,7 @@ def run(browser):
         assert pending.value.status==200
         expect(pb.locator("#profileStatus")).to_contain_text("Synced",timeout=20000)
         assert snapshot(b,sid)["payload"]["settings"]["theme"]=="light"
+        assert snapshot(b,sid)["payload"]["annotations"]["freehand"][0]["records"]==json.loads(drawing_b)
         # A changed its local copy while B edited the cloud copy.
         pa.evaluate("(key)=>localStorage.setItem(key,'125')",prefix+"textSize")
         # Confirm the fixture actually produced divergent versions.
@@ -134,6 +156,7 @@ def run(browser):
         pa.wait_for_function("(key)=>localStorage.getItem(key)==='light'",arg=prefix+"theme",timeout=20000)
         expect(pa.locator("html")).to_have_attribute("data-reading","",timeout=20000)
         assert pa.evaluate("(key)=>localStorage.getItem(key)",prefix+"textSize") is None
+        assert pa.evaluate("(key)=>localStorage.getItem(key)",drawing_key)==drawing_b
         opened(other,"test-other",204)
         enter(po)
         other_scope=scope(po)
@@ -152,7 +175,7 @@ def run(browser):
         expect(pa.locator("#profileStatus")).to_contain_text("Cloud copy deleted",timeout=20000)
         assert snapshot(a,sid)["payload"] is None
         assert pa.evaluate("(key)=>JSON.parse(localStorage.getItem(key))[0].body",prefix+"ink-v1-"+uid)=="fixture ink"
-        assert pa.evaluate("(key)=>localStorage.getItem(key)",drawing_key)==drawing
+        assert pa.evaluate("(key)=>localStorage.getItem(key)",drawing_key)==drawing_b
         end(pa)
         opened(b,"test-student",204)
         enter(pb)
@@ -161,7 +184,7 @@ def run(browser):
         assert snapshot(b,sid)["payload"] is None
         pb.evaluate("dispatchEvent(new Event('offline'))")
         pb.wait_for_url(lambda url:url.startswith(ORIGIN+"/?next="),timeout=15000)
-        print("PASS native reader, two-browser limit, scoped annotations, sync, conflict, deletion and offline lock")
+        print("PASS native reader, two-browser limit, bidirectional drawings, layout guard, scoped annotations, sync, conflict, deletion and offline lock")
     finally:
         for ctx in (a,b,c,other):ctx.close()
 

@@ -87,7 +87,7 @@ jobs:
         run: |
           set -euo pipefail
           umask 077
-          git worktree add --detach "$RUNNER_TEMP/mbbs-reader" 14b56a539bf5615f2811450c74add743e74a1bd2
+          git worktree add --detach "$RUNNER_TEMP/mbbs-reader" 6656e19efd3a36c9133f067afbefce558fa7d0d6
           git worktree add --detach "$RUNNER_TEMP/mbbs-notes" b6414863a1a08b169566fee60f779b74e55f6622
           NOTES_ROOT="$RUNNER_TEMP/mbbs-notes" NOTES_REF=b6414863a1a08b169566fee60f779b74e55f6622 node "$RUNNER_TEMP/mbbs-reader/app/build-preview.cjs"
           NOTES_ROOT="$RUNNER_TEMP/mbbs-notes" NOTES_REF=b6414863a1a08b169566fee60f779b74e55f6622 node --test "$RUNNER_TEMP/mbbs-reader/app/"*.test.cjs "$RUNNER_TEMP/mbbs-reader/app/sandbox/test.mjs"

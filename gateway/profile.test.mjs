@@ -32,3 +32,35 @@ test("sync decisions protect both edited copies and do not resurrect deleted clo
   assert.equal(chooseSync({version:1,hash:"base"},"base",false,{version:2,payload:null},null),"conflict");
   assert.equal(canonical({b:1,a:2}),canonical({a:2,b:1}));
 });
+
+const drawing={uid:"question123",records:[{layout:"pages/example-1234567890abcdef.json|390|1000|24|hand|1",
+  strokes:[{id:"d631a213-35fb-4ac1-8cc6-2d23a650b3a0",tool:"pen",color:"red",width:9,points:[1,2,3,4]}]}]};
+test("optional direct ink is validated and old profiles remain compatible",()=>{
+  const profile=structuredClone(clean);
+  profile.annotations.freehand=[drawing];
+  assert.deepEqual(normalizeProfile(profile),profile);
+  const bad=structuredClone(profile);bad.annotations.freehand[0].records[0].strokes[0].color="<script>";
+  assert.throws(()=>normalizeProfile(bad));
+  bad.annotations.freehand[0].records[0].strokes[0].color="red";
+  bad.annotations.freehand[0].records[0].strokes[0].width=999;
+  assert.throws(()=>normalizeProfile(bad));
+  assert.equal(Object.hasOwn(normalizeProfile(clean).annotations,"freehand"),false);
+  const tooLarge=structuredClone(profile);
+  tooLarge.annotations.freehand[0].records[0].strokes=Array.from({length:500},(_,i)=>({...drawing.records[0].strokes[0],id:i.toString(16).padStart(8,"0")+"-35fb-4ac1-8cc6-2d23a650b3a0",points:Array(160).fill(12345)}));
+  assert.throws(()=>normalizeProfile(tooLarge));
+});
+test("old client cannot silently erase new drawings; explicit deletion and stale version remain safe",()=>{
+  const db=sessions(":memory:");
+  try{
+    const profile=structuredClone(clean);profile.annotations.freehand=[drawing];
+    assert.equal(db.saveProfile("a",0,profile),1);
+    assert.equal(db.saveProfile("a",1,clean),null);
+    assert.deepEqual(db.profile("a"),{version:1,payload:profile});
+    assert.deepEqual(db.profile("b"),{version:0,payload:null});
+    const removed=structuredClone(profile);removed.annotations.freehand=[];
+    assert.equal(db.saveProfile("a",0,removed),null);
+    assert.equal(db.saveProfile("a",1,removed),2);
+    assert.equal(db.saveProfile("a",2,null),3);
+    assert.deepEqual(db.profile("a"),{version:3,payload:null});
+  }finally{db.close()}
+});

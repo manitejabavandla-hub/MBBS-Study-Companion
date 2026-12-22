@@ -1,4 +1,5 @@
 import {normalizeBackup} from "../staging/backup.js";
+import {normalizeFreehand} from "./freehand-codec.mjs";
 export const maxProfileBytes=220000;
 export function normalizeProfile(value){
   const check=ok=>{if(!ok)throw Error("Invalid profile data")};
@@ -20,6 +21,7 @@ export function normalizeProfile(value){
   }
   const annotations=JSON.parse(normalizeBackup(value.annotations).payload);
   annotations.entries=annotations.entries.filter(e=>e.marks.length).sort((a,b)=>a.uid.localeCompare(b.uid));
+  if(Object.hasOwn(value.annotations,"freehand"))annotations.freehand=normalizeFreehand(value.annotations.freehand);
   const clean={format:"mbbs-profile-v1",settings:{theme,readingFont,textSize,reading:position},annotations};
   check(new TextEncoder().encode(JSON.stringify(clean)).length<=maxProfileBytes-1000);
   return clean;
