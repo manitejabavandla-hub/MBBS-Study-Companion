@@ -45,6 +45,7 @@ export function productionConfig(env,sourceRoot) {
      [dbPath,reviewPath].some(path=>inside(checkout,path)||inside(nativeRoot,path))||
      dbPath===reviewPath||["-journal","-wal","-shm"].some(s=>dbPath+s===reviewPath))
     throw Error("Separate private build, review and database paths required outside the checkout");
+  if(["-journal","-wal","-shm"].some(suffix=>dbPath.endsWith(suffix)))throw Error("Database path cannot be a SQLite sidecar");
   privateFile(dbPath,{optional:true});
   for(const suffix of ["-journal","-wal","-shm"])privateFile(dbPath+suffix,{optional:true});
   privateFile(reviewPath);

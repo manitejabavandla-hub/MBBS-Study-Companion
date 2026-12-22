@@ -25,6 +25,7 @@ test("live launch requires native reader, dedicated TLS origin, private absolute
     {FIREBASE_AUTH_EMULATOR_HOST:"127.0.0.1:9099"},{NATIVE_READER_ROOT:""},{SESSION_DB:":memory:"},
     {RELEASE_REVIEW_FILE:"review.json"},{RELEASE_REVIEW_FILE:join(source,"missing.json")},
     {SESSION_DB:join(source,"sessions.sqlite")},{SESSION_DB:join(build,"sessions.sqlite")},
+    {SESSION_DB:env.SESSION_DB+"-wal"},{SESSION_DB:env.SESSION_DB+"-shm"},{SESSION_DB:env.SESSION_DB+"-journal"},
     {NATIVE_READER_ROOT:source},{NATIVE_READER_ROOT:join(source,"build")},
     {SESSION_DB:env.RELEASE_REVIEW_FILE}
   ])assert.throws(()=>productionConfig({...env,...patch},source));

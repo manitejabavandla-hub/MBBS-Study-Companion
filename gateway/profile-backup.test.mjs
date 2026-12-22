@@ -57,6 +57,14 @@ test("backup refuses existing destination, insecure files/directories and symlin
   const alias=join(dir,"alias.sqlite");linkSync(source,alias);
   await assert.rejects(backupProfiles(source,target),/Private/);rmSync(alias);
   await assert.rejects(backupProfiles(source,source),/already exists/);
+  for(const suffix of ["-wal","-shm","-journal"]){
+    await assert.rejects(backupProfiles(source,source+suffix),/sidecar/);
+    assert.throws(()=>lstatSync(source+suffix),{code:"ENOENT"});
+    writeFileSync(target+suffix,"orphan",{mode:0o600});
+    await assert.rejects(backupProfiles(source,target),/already exists/);
+    assert.equal(readFileSync(target+suffix,"utf8"),"orphan");
+    rmSync(target+suffix);
+  }
   await assert.rejects(backupProfiles(source,fileURLToPath(new URL("./never-create-backup.sqlite",import.meta.url))));
   assert.ok(!readdirSync(dir).some(x=>x.startsWith(".mbbs-profile-backup-")));
 });

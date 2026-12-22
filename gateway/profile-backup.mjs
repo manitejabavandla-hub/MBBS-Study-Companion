@@ -33,9 +33,14 @@ export async function backupProfiles(sourceArg,targetArg){
     const rel=relative(checkout,path);
     if(rel===""||(!isAbsolute(rel)&&rel!==".."&&!rel.startsWith(".."+sep)))throw Error("Backup paths must be outside source checkout");
   }
+  // Never publish into a SQLite sidecar name, including an absent sidecar
+  // belonging to the live source, or alongside abandoned destination sidecars.
+  const sidecars=["-journal","-wal","-shm"];
+  if(sidecars.some(suffix=>target.endsWith(suffix)))throw Error("Backup target cannot be a SQLite sidecar");
   privateFile(source);
-  for(const suffix of ["-journal","-wal","-shm"])privateFile(source+suffix,{optional:true});
+  for(const suffix of sidecars)privateFile(source+suffix,{optional:true});
   requireAbsent(target);
+  for(const suffix of sidecars)requireAbsent(target+suffix);
   // Stage in the destination directory so the final hard link is atomic and
   // refuses an existing destination even if a second process races us.
   const dir=mkdtempSync(join(dirname(target),".mbbs-profile-backup-"));
