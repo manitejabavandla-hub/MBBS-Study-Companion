@@ -1,5 +1,7 @@
 # Surgery Paper II · Progress tracker
 
+**22 December 2026 · [Publication and remaining scope](#publication-and-remaining-scope)**. Earlier resume notes below are historical.
+
 ## Classification and diagram standard
 
 Use the connected .classification trees from thyroid.html for types, subtypes, grades and stages. Keep separate labelled anatomical and operative drawings where useful. Chapters 01–07 passed local checks for 48 trees in both modes at 360 and 1280 px. Added fibroadenoma, phyllodes, achalasia and oesophageal atresia drawings. [Pages run](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50750825597) verified against all eight published HTML files and 97 links in both modes.
@@ -54,9 +56,7 @@ Student revision notes pending faculty review. Based on Surgery HAQs, first edit
 
 For new and existing Paper II answers, apply management headings only where relevant to the HAQ and marks. Show investigations with purpose and decisive findings, initial stabilisation and conservative or medical care when appropriate, then emphasise definitive surgical or procedural treatment with indications, timing, operation of choice, alternatives and key steps. Put emergency intervention first when required. Include relevant disease and postoperative complications and follow-up without padding focused signs, anatomy or definitions. Use decision flowcharts, connected classification trees and separate labelled diagrams. Audit published chapters 01–11 progressively alongside new work, record per-chapter review in PAPER2.md and verify live revisions before pausing.
 
-Management review started with Chapter 11 questions 4A, 6, 9, 10 and 13. Review other applicable answers in chapters 01–11 alongside new chapters.
-
-Next step — begin Chapter 12 Liver at HAQs p. 23, question 1A surgical anatomy. Continue in order without additional author approval per the approved Thyroid Surgery example. Check for later commits before resuming.
+See the final publication checkpoint for current scope. Follow these production rules for corrections and any newly supplied HAQs.
 
 - Edit only paper2/. Keep Paper I, shared styles, homepage and shared navigation untouched. Use the approved notebook design in thyroid.html and the same answer markup in both modes.
 - Read Surgery HAQs (2025) for every prompt, lettered part, alternative and star count. Check SRB sixth edition for systemic surgery, anaesthesia, radiology, oncology and AETCOM. Use Maheshwari Essential Orthopaedics fifth edition for orthopaedics. Verify current clinical guidance separately and flag any source gap.
@@ -313,7 +313,7 @@ The outline on p. 14 lists orthopaedics, anaesthesia and radiology, oncology, an
 ## Scope to reconcile
 
 - AETCOM appears in the outline but has no separate question section before the PDF ends on p. 33.
-- Urology on pp. 11–12 explicitly applies to both papers. The Paper I tracker already lists kidneys and ureter, bladder and urethra, prostate and seminal vesicle, and penis, testis and scrotum. Coordinate reuse before linking or duplicating these sections.
+- Urology on pp. 11–12 explicitly applies to both papers. The Paper I tracker already lists kidneys and ureter, bladder and urethra, prostate and seminal vesicle, and penis, testis and scrotum. See the verified answer map below. Preserve the canonical Paper I destinations.
 
 ### Retrospective management and length review
 01 Thyroid · reviewed 13 entries for scope. Tightened L1 and L2 individually, clarified management in S1A–C, S3–5 and added the operative decision tree in S4. Retain the focused test, complication, procedure and emergency answers. Verify deployment before counting the revision. Next review 02 Parathyroid, first entry, then subsequent published chapters in order. Check LAQs for repeated points and excessive handwriting burden including figures. No fixed percentage cuts. Chapter 11 has five examples revised, not a full review.
@@ -690,4 +690,21 @@ Verified e9f15e94 · Pages index and Upper GI matched main. All 30 Upper GI link
 
 11 · Verified c2ccaa1f. Chapter and index matched main. All 21 links passed in both modes at 360 and 1280 px. Full 31-chapter check passed at this revision.
 
-01 · Follow-up to the management audit. S6A now groups targeted investigations under management after emergency airway care (SRB printed pp. 483–484, PDF 495–496). Verify thyroid S6A and index, then record the shared urology map and close the review.
+01 · Follow-up to the management audit. S6A now groups targeted investigations under management after emergency airway care (SRB printed pp. 483–484, PDF 495–496).
+
+## Publication and remaining scope
+
+22 December 2026 · Published through ddb677f3. Student revision notes pending faculty review.
+
+- 31 dedicated chapters. Management and essay review for 01–11 recorded above. The generated index has 359 question links to 355 distinct answer destinations. Four reused answers account for the difference (Metabolic to Parathyroid, Lower Limb to Upper Limb, Rectum S8 to S7 and S13 to Obstruction S7D).
+- GitHub Pages copies of the index and chapters matched the repository. Chromium checks at 360 and 1280 px in handwritten and hybrid modes covered continuous reading within categories, unique IDs, link targets, article widths and classification connectors. Rechecked the changed Thyroid chapter and index at ddb677f3 including [SAQ 6A](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/thyroid.html?v=ddb677f3#S6A).
+- No outstanding deployment or dedicated question identified in the supplied list. AETCOM appears in the outline on p. 14 without a separate question list through p. 33. Resume with the first verified prompt if an AETCOM supplement arrives, or with specific faculty corrections. Navigation remains with the app owner.
+
+### Shared urology · HAQs pp. 11–12
+
+33 canonical entries checked against the live Paper I files. These are outside the dedicated Paper II count. Keep renal stone procedures with Q3, preserve both Q4 alternatives, retain both genital Q2 entries and keep classification with seminoma in Q8. No duplication or change to shared routing.
+
+- Kidneys and ureter · [laq3](../kidneys.html#p1-18-laq3) · [laq4](../kidneys.html#p1-18-laq4) · [saq1](../kidneys.html#p1-18-saq1) · [saq2](../kidneys.html#p1-18-saq2) · [saq5](../kidneys.html#p1-18-saq5) · [saq6](../kidneys.html#p1-18-saq6) · [saq7](../kidneys.html#p1-18-saq7) · [saq8](../kidneys.html#p1-18-saq8)
+- Bladder and urethra · [saq1](../bladder.html#p1-19-saq1) · [saq2](../bladder.html#p1-19-saq2) · [saq3b](../bladder.html#p1-19-saq3b) · [saq4a](../bladder.html#p1-19-saq4a) · [saq4b](../bladder.html#p1-19-saq4b) · [saq5](../bladder.html#p1-19-saq5) · [vsaq3a](../bladder.html#p1-19-vsaq3a) · [vsaq6](../bladder.html#p1-19-vsaq6)
+- Prostate and seminal vesicle · [saq1a](../prostate.html#p1-20-saq1a) · [saq1b](../prostate.html#p1-20-saq1b) · [saq2](../prostate.html#p1-20-saq2) · [vsaq3](../prostate.html#p1-20-vsaq3)
+- Penis, testis and scrotum · [laq8](../genitalia.html#p1-21-laq8) · [saq1](../genitalia.html#p1-21-saq1) · [saq2a](../genitalia.html#p1-21-saq2a) · [saq2b](../genitalia.html#p1-21-saq2b) · [saq3](../genitalia.html#p1-21-saq3) · [saq4](../genitalia.html#p1-21-saq4) · [saq5b](../genitalia.html#p1-21-saq5b) · [saq6](../genitalia.html#p1-21-saq6) · [saq7](../genitalia.html#p1-21-saq7) · [saq9](../genitalia.html#p1-21-saq9) · [saq10](../genitalia.html#p1-21-saq10) · [vsaq5a](../genitalia.html#p1-21-vsaq5a) · [vsaq11](../genitalia.html#p1-21-vsaq11)
