@@ -668,4 +668,8 @@ Verified e9f15e94 · Pages index and Upper GI matched main. All 30 Upper GI link
 
 07 Appendix · Reviewed HAQs p. 19 L1A–C and S2–4. Condensed the essay around the two original anatomical sketches and connected trees, including acute pain mimics. L1 and S2 cross-reference the explicit tests. S3 and S4 group investigations inside management. Rebuilt index unchanged.
 
-Next · Verify Chapter 07 and index on Pages, then 08 Rectum and anal canal L1 p. 20. Shared urology reuse awaits Paper I coordination. AETCOM lacks separate HAQs. Student revision notes pending faculty review.
+07 · Verified 2d4017b9 on Pages. Index and chapter matched main, all four links, open answers and connected trees passed at 360 and 1280 px in both modes.
+
+08 Rectum and anal canal · Reviewed L1A/B and S1–4 against HAQs p. 20. Streamlined rectal carcinoma, retained both figures and staging tree, restored colonoscopy 3M label, clarified stoma complications, prolapse and haemorrhoid management. Index rebuilt unchanged. 17 entries → 16 destinations including two reuse links (S8 → S7, S13 → obstruction S7D).
+
+Next · Verify 08 L1 and S1–4 on Pages, then 08 S5A anorectal abscess p. 20. Shared urology reuse awaits Paper I coordination. AETCOM lacks separate HAQs. Student revision notes pending faculty review.
