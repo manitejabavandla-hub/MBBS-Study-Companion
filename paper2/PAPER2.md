@@ -684,4 +684,8 @@ Verified e9f15e94 · Pages index and Upper GI matched main. All 30 Upper GI link
 
 10 Abdominal wall, peritoneum and mesentery · Reviewed all nine entries against HAQs p. 22. Preserved the separate 3-mark Hippocratic facies and burst abdomen entries. Clarified resuscitation, investigations and source control. Restored raspberry tumour in the prompt. Index rebuilt unchanged.
 
-Next · Verify 10 and index, then 11 Gallbladder and pancreas L1A–C pp. 22–23. Shared urology reuse awaits Paper I coordination. AETCOM lacks separate HAQs. Student revision notes pending faculty review.
+10 · Verified a25646d0. Index and chapter matched main. Both widths and modes passed for 9 links, open answers and connected trees.
+
+11 Gallbladder and pancreas · Reviewed 21 entries with pp. 22–23. L1 retains A–C, Saint’s triad and operative safety. L2 retains diagnostic thresholds, Revised Atlanta, treatment timing and step-up care. Seven V-prefixed anchors retain original category and 3M note. Their answer depth is 6–7 per combined list. Index rebuilt unchanged. Tests separate for explicit questions and cross-referenced under management.
+
+Next · Verify 11 and whole live Paper II index. Verify the four shared urology chapters from HAQ pp. 11–12 in place, without editing Paper I or navigation. AETCOM is in the outline only. Student revision notes pending faculty review.
