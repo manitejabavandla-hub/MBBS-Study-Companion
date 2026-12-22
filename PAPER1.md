@@ -273,6 +273,12 @@ Previous content c329a6d541df0a16bfb5bca7a29935f203513b30 read back. Pages run 5
 
 09 LAQ1 A–F · Reviewed HAQ p. 7, SRB venous anatomy and bedside tests, NICE CG168 and linked venous society guidance. Removed repetition in the examination and treatment sections. Preserved all seven answer trees, diagram and alternatives. Kept investigations separate under E, cross-referenced for intervention. Tightened catheter steps and postoperative surveillance. Counting whitespace tokens after stripping tags (including prompt, symbols and labels) gives 922 → 788. This is not a physical handwriting estimate.
 
+### Chapter 01 · final review pass · 22 December 2026
+
+Prior 09 revision d6ec900ccea27340fe4e86da97c7a3ff2b23c457 deployed successfully, Pages run 50930671583. Confirmed 176 ordered anchors and 162 identical standalone entry bodies for chapters 03–23 against main 4a9c32f. No change to these copies.
+
+01 · Rechecked HAQ p. 2 Q1 A/B both options, SAQs 1–6 including A/B labels. SRB 104–115 selected sections with current NICE NG39, European trauma guideline and SSC 2026. Eight entries revised. Retained Q4 CVP and existing diagrams and trees. Traumatic bleeding uses early control and adult tranexamic acid regimen. Distinguish parallel investigations and operative haemostasis. Updated septic shock fluid guidance with reassessment and made source control timing explicit. Separated support, intervention and review in short answers. No change in question order. Length on actual handwritten pages and mobile layout still pending. Source gaps in prior chapters remain recorded above.
+
 ### Next checkpoint
 
-Verify live 04 Q2–3, 06 Q7, 08 Q8, 09 LAQ1 and 19 Q3A, plus 16, 20, 22 citation changes. Next review 01 LAQ1A definition/classification and 1B haemorrhagic management for remaining final gates. Retain prior verified work and every outstanding source, narrow-screen and length flag.
+Check live 01 and outstanding 04, 06, 08, 09, 16, 19, 20 and 22 changes in both modes. Then continue 02 Q1 A principles, B indications and C complications (acute reactions 3 marks). Keep mobile, physical answer lengths and unresolved source gates open.
