@@ -267,6 +267,12 @@ Compared all 176 IDs with the inventory in order and all 162 standalone entry bo
 
 No new diagrams or classification trees. Keep prior gates open for final clinical and subpart review, mobile and desktop retest, handwriting length and faculty review. No dedicated SRB passages confirmed for 04 Q4, 06 PIRO, 07 Amit Jain, 08 pulmonary treatment, 09 cutdown or 13 oncogene activation. External sources retained.
 
+### Venous diseases and external evidence · 22 December 2026
+
+Previous content c329a6d541df0a16bfb5bca7a29935f203513b30 read back. Pages run 50930453045 succeeded. Checked 07 Q1C against linked Table 1, 09 Q5 against NBK532880 and 13 Q5 concept against the NCI dictionary. Preserve external attribution where a dedicated SRB page is unverified.
+
+09 LAQ1 A–F · Reviewed HAQ p. 7, SRB venous anatomy and bedside tests, NICE CG168 and linked venous society guidance. Removed repetition in the examination and treatment sections. Preserved all seven answer trees, diagram and alternatives. Kept investigations separate under E, cross-referenced for intervention. Tightened catheter steps and postoperative surveillance. Counting whitespace tokens after stripping tags (including prompt, symbols and labels) gives 922 → 788. This is not a physical handwriting estimate.
+
 ### Next checkpoint
 
-Verify deployment and changed answers 04 Q2–3, 06 Q7, 08 Q8, 19 Q3A and citation updates. Then 07 Q1C Amit Jain source review, followed by 09 Q1 A–F length including diagrams, Q5 cutdown and 13 Q5. Keep all unverified gates pending.
+Verify live 04 Q2–3, 06 Q7, 08 Q8, 09 LAQ1 and 19 Q3A, plus 16, 20, 22 citation changes. Next review 01 LAQ1A definition/classification and 1B haemorrhagic management for remaining final gates. Retain prior verified work and every outstanding source, narrow-screen and length flag.
