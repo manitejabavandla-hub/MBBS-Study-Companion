@@ -56,3 +56,16 @@ Do not publish the expanded rules until the emulator and browser checks in tests
 ## Private native reader owner setup (after protected host validation)
 
 In Authentication → Users, copy the exact verified owner UID privately into the approved private host environment variable MBBS_ADMIN_UID; never paste it into a public commit. Do not configure a student UID. Without this setting administration is disabled. Sign in with a separate test student to confirm no dashboard appears, then as the owner to confirm aggregate counts. Use a disposable student's UID to test browser reset after a recent sign-in. Verify that another account and cloud notes remain unaffected. Account disabling remains in Authentication → Users. Keep the existing Firestore directory role separate; no live rules are changed by this setting.
+
+
+## Private reader beta check on iPad and phone
+
+Wait for the approved private staging URL and a disposable invited account. The public Pages app and the Cloudflare practice page do not include these changes. No desktop plugin is needed.
+
+1. Open the private URL in Safari, check **Privacy and account help**, and sign in with a verified test account. Leave your own study records alone.
+2. Open a sample question. Tap **Bookmark** and **Mark reviewed**. Add a harmless test note and a short pencil stroke. Return to Subjects and change the daily goal.
+3. In **Profile → Study progress backup**, tap **Save progress file**. Keep the JSON in Files. Use **My notes** for a separate annotation backup.
+4. In Profile, enable cloud sync and wait for **Synced**. With the iPad still reading, try opening the same account on a phone. It should wait. On iPad tap **End reading and open account**.
+5. Open the reader on your phone and enable sync. Check Continue studying, goal, bookmark, review and note. The nickname stays on iPad. Check ink using a matching layout. End reading on the phone, then reopen on iPad.
+6. On the disposable account, pause sync and remove the test bookmark. Return to Subjects and choose **Profile → Study progress backup → Restore progress**. Select the file and check the merge counts. Confirm that the bookmark returns. A different account should reject the file.
+7. Check rotation, keyboard, larger text and Apple Pencil with the palm resting on the screen. Switch off Wi-Fi and cellular briefly. Reading should close. Reconnect and ensure a fresh sign-in can reopen it. Report only device, browser, step and a redacted error message. Keep passwords, backups, verification links and patient data private.

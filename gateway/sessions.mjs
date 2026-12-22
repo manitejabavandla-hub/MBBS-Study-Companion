@@ -74,8 +74,11 @@ export function sessions(path, clock = () => Math.floor(Date.now() / 1000)) {
         // A stale reader with the original profile schema cannot accidentally
         // erase synced drawings merely by omitting the optional extension.
         // An explicit null cloud deletion and an explicit empty array are valid.
-        if(payload!==null&&row?.payload&&Object.hasOwn(JSON.parse(row.payload)?.annotations||{},"freehand")&&
-          !Object.hasOwn(payload.annotations||{},"freehand"))return null;
+        if(payload!==null&&row?.payload){
+          const prior=JSON.parse(row.payload);
+          if(Object.hasOwn(prior.annotations||{},"freehand")&&!Object.hasOwn(payload.annotations||{},"freehand"))return null;
+          if(Object.hasOwn(prior,"study")&&!Object.hasOwn(payload,"study"))return null;
+        }
         run("INSERT INTO personal_profile(uid,version,payload) VALUES(?,?,?) ON CONFLICT(uid) DO UPDATE SET version=excluded.version,payload=excluded.payload",
           uid,version+1,payload===null?null:JSON.stringify(payload));
         return version+1;

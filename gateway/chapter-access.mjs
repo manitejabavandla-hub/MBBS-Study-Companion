@@ -1,4 +1,4 @@
-// Development-only access policy. Not wired into the public or private reader yet.
+// The private beta requires explicit preview keys. These defaults are for local fixtures.
 // Explicit stable chapter keys avoid changing the preview set when authors reorder chapters.
 // First five per subject is a provisional product interpretation, not a live offer.
 export const previewChapters = Object.freeze({

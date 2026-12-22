@@ -64,3 +64,41 @@ test("startup review checks the exact loaded inventory and never discloses priva
   assert.throws(()=>ensureReviewedRelease(native,env.RELEASE_REVIEW_FILE),e=>
     /review is invalid/.test(e.message)&&!e.message.includes(approved.evidence));
 });
+
+test("beta plan validation, expiry, staged limits and private file revocation",async t=>{
+  const {betaAccess}=await import("./launch.mjs");
+  const {reviewedBeta}=await import("./production-config.mjs");
+  const path=setup(t).env.RELEASE_REVIEW_FILE;
+  const now=Date.now(),keys=["ent/1/ch1","ent/1/ch2"];
+  const fixtures=names=>Object.fromEntries(names.map(k=>[k,{status:"approved",reviewer:"fixture",evidence:"test"}]));
+  const plan={format:"mbbs-beta-v1",contact:"help@example.invalid",preview:{ent:[keys[0]]},stage:"pilot",
+    checks:fixtures(["privacy","support","restoreDrill","privateHosting"]),
+    invites:[{uid:"tester",scope:"ent",validUntil:now+300000}]};
+  const item=plan.invites[0];
+  const many=Array.from({length:11},(_,i)=>({...item,uid:"student"+i}));
+  for(const patch of [{stage:"public"},{checks:{}},{contact:"<script>"},{preview:null},{preview:{ent:["ent/1/ch9"]}},
+    {invites:[]},{invites:many},{invites:[item,item]},{invites:[{...item,validUntil:now}]},
+    {invites:[{...item,scope:"medicine"}]},{stage:"expanded",invites:many}]){
+    assert.throws(()=>betaAccess(keys,{...plan,...patch}));
+  }
+  const expanded={...plan,invites:many,stage:"expanded",checks:{...plan.checks,...fixtures(["pilotResults"])}};
+  assert.equal(betaAccess(keys,expanded).invited("student10"),true);
+  let clock=now;
+  const planAccess=betaAccess(keys,plan,()=>true,()=>clock);
+  assert.equal(planAccess.lookup("tester").scope,"ent");
+  clock=item.validUntil;
+  assert.equal(planAccess.invited("tester"),false);
+  assert.equal(planAccess.lookup("tester"),null);
+  const releaseInventory={sourceRef:"a".repeat(40),chapters:keys.map(key=>({key,fingerprint:"b".repeat(64)}))};
+  const native={chapterKeys:keys,releaseInventory};
+  const record={...releaseInventory,chapters:releaseInventory.chapters.map(c=>({...c,
+    checks:fixtures(["answers","illustrations","questionBank","otherAssets","clinicalReview"])}))};
+  writeFileSync(path,JSON.stringify(record));
+  assert.throws(()=>reviewedBeta(native,path));
+  writeFileSync(path,JSON.stringify({...record,beta:plan}));
+  const access=reviewedBeta(native,path);
+  assert.equal(access.invited("tester"),true);
+  writeFileSync(path,"{}");
+  assert.equal(access.invited("tester"),false);
+  assert.equal(access.lookup("tester"),null);
+});

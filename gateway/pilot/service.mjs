@@ -40,6 +40,7 @@ async function parseWrite(request){
     const input=JSON.parse(new TextDecoder("utf8",{fatal:true}).decode(bytes));
     if(!Number.isSafeInteger(input.expected)||input.expected<0||input.expected>=2147483647||
        !Object.hasOwn(input,"payload")||Object.keys(input).length!==2)return {error:400};
+    if(input.payload&&Object.hasOwn(input.payload,"study"))return {error:400};
     return {expected:input.expected,payload:input.payload===null?null:normalizeProfile(input.payload)};
   }catch{return {error:400};}
 }

@@ -13,7 +13,7 @@
 
 ## Development policy prototype
 
-`gateway/chapter-access.mjs` is a pure server policy helper; `gateway/chapter-access.test.mjs` validates the preview set, verified active session, scoped and all-subject grants, expiry, revoked/refunded grants, account isolation, stable ordering and configuration rejection. It deliberately has no HTTP integration or payment/entitlement storage. Only integrate in the protected gateway when a trusted entitlement source and the full asset boundary are ready. The current free preview list refers to the actual published Paper I chapter anchors ch1–ch5. Future subjects require explicitly configured preview IDs. No live reading restriction was enabled.
+`gateway/chapter-access.mjs` is a pure server policy helper; `gateway/chapter-access.test.mjs` validates the preview set, verified active session, scoped and all-subject grants, expiry, revoked/refunded grants, account isolation, stable ordering and configuration rejection. The private Node gateway now applies this policy to expiring, operator-managed beta invitations. The localhost simulation uses Paper I chapter anchors ch1–ch5. The private plan requires explicit preview keys. Future subjects require explicitly configured preview IDs. No live reading restriction was enabled.
 
 Sources to review before launch:
 - https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
@@ -42,4 +42,4 @@ A non-charging private-beta grant prototype is separate from the synthetic payme
 
 ## Protected release startup gate — 22 December 2026
 
-Real gateway startup now requires the native continuous reader, dedicated HTTPS origin, private service-owned filesystem paths and a matching content-review record. The local emulator and synthetic memberships remain separate. See [PROTECTED_RELEASE.md](PROTECTED_RELEASE.md). This is an operational gate, not a clearance, pricing decision, or deployment; the current public notes remain public.
+Real gateway startup now requires the native continuous reader, dedicated HTTPS origin, private service-owned filesystem paths and a matching content-review record including the beta plan. The local emulator and synthetic memberships remain separate. See [PROTECTED_RELEASE.md](PROTECTED_RELEASE.md). This is an operational gate, not a clearance, pricing decision, or deployment; the current public notes remain public.

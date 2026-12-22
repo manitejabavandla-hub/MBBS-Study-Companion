@@ -1,3 +1,4 @@
+import {privacyNotice} from "./launch.mjs";
 import { createServer } from "node:http";
 import { landing, notes, renderPage, scripts, loadLegacy } from "./pages.mjs";
 import { lifetime } from "./sessions.mjs";
@@ -7,18 +8,25 @@ import {readFileSync} from "node:fs";
 import {normalizeProfile,maxProfileBytes} from "./profile-codec.mjs";
 import {createAccessPolicy} from "./chapter-access.mjs";
 
-export function buildServer({ origin, db, verify, stillValid, local = false, native = null, adminUid = "", testMembership = null, testBeta = null }) {
+export function buildServer({ origin, db, verify, stillValid, local = false, native = null, adminUid = "", testMembership = null, testBeta = null, releaseAccess = null }) {
   if(!native)loadLegacy();
   if(adminUid&&!/^[A-Za-z0-9_-]{1,128}$/.test(adminUid))throw Error("Invalid administrator configuration");
   // Separate synthetic payment and private-beta fixtures; neither is enabled by the real entrypoint.
   if(testBeta!==null&&(testMembership!==null||!adminUid||typeof testBeta.targetExists!=="function"||
     !["read","lookup","grant","revoke"].every(k=>typeof testBeta.store?.[k]==="function")))throw Error("Invalid beta fixture");
-  const membershipSource=testBeta===null?testMembership:testBeta.store;
-  if(membershipSource!==null&&(!local||!native||typeof membershipSource.lookup!=="function"||
+  const fixture=testBeta===null?testMembership:testBeta.store;
+  if(!local&&native?.releaseInventory&&!releaseAccess)throw Error("Reviewed beta plan required");
+  if(releaseAccess&&(local||!native||fixture!==null||new URL(origin).protocol!=="https:"||
+    typeof releaseAccess.invited!=="function"||typeof releaseAccess.lookup!=="function"||
+    typeof releaseAccess.policy?.decide!=="function"))throw Error("Invalid release policy");
+  const membershipSource=releaseAccess??fixture;
+  if(fixture!==null&&(!local||!native||typeof membershipSource.lookup!=="function"||
     typeof native.chapterForAsset!=="function"||new URL(origin).protocol!=="http:"||
     new URL(origin).hostname!=="127.0.0.1"))
     throw Error("Membership experiment requires a local native fixture");
-  const membershipPolicy=membershipSource===null?null:createAccessPolicy(native.chapterKeys);
+  const membershipPolicy=releaseAccess?.policy??(fixture===null?null:createAccessPolicy(native.chapterKeys));
+  const invited=uid=>!releaseAccess||releaseAccess.invited(uid);
+  const valid=async active=>await stillValid(active)&&invited(active.uid);
   const betaScopes=new Set(testBeta===null?[]:["all",...native.chapterKeys.map(k=>k.split("/")[0])]);
   async function membershipSnapshot(uid){
     if(!membershipPolicy)return null;
@@ -26,8 +34,15 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
     return Object.fromEntries(native.chapterKeys.map(key=>[key,membershipPolicy.decide(key,{verified:true,activeReader:true,uid,entitlement},now)]));
   }
   const adminEnabled=!!(native&&adminUid);
-  const accountPage=native?adminLanding(landing,adminEnabled,testBeta!==null):landing;
-  const accountSource=adminEnabled?adminAccount(scripts.get("/account.mjs")):"";
+  let accountPage=native?adminLanding(landing,adminEnabled,testBeta!==null):landing;
+  let accountSource=adminEnabled?adminAccount(scripts.get("/account.mjs")):scripts.get("/account.mjs");
+  if(releaseAccess){
+    accountPage=accountPage.replace('</section>', '<p>Private beta · Invitation required. <a href="/privacy">Privacy and account help</a></p></section>');
+    const marker="if (response.status === 403) {";
+    if(accountSource.split(marker).length!==2)throw Error("Check private account template");
+    accountSource=accountSource.replace(marker,marker+`
+          if (response.headers.get("X-MBBS-Invitation")==="required") return status("Reader access requires a current beta invitation. See Privacy and account help.",true);`);
+  }
   const adminSource=adminEnabled?readFileSync(new URL("./native-admin.js",import.meta.url),"utf8"):"";
   const cookieName = local ? "local_mbbs" : "__Host-mbbs";
   const cookiePattern = new RegExp("(?:^|; *)" + cookieName + "=([a-zA-Z0-9_-]{43})(?:;|$)");
@@ -70,7 +85,7 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
           res.setHeader("Retry-After",String(60-Math.floor(Date.now()/1000)%60));
           return finish(429,"Too many sync requests. Try again shortly.");
         }
-        if(!await stillValid(active)||!db.active(cookie)){db.logout(cookie);return finish(401);}
+        if(!await valid(active)||!db.active(cookie)){db.logout(cookie);return finish(401);}
         if(req.method==="GET")return finish(200,JSON.stringify(db.profile(active.uid)),"application/json");
         const length=Number(req.headers["content-length"]);
         if(!Number.isSafeInteger(length)||length<2||length>maxProfileBytes||req.headers["transfer-encoding"])return finish(413);
@@ -84,11 +99,13 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
             !Object.hasOwn(input,"payload")||Object.keys(input).some(k=>!["expected","payload"].includes(k)))throw Error("Invalid envelope");
           clean=input.payload===null?null:normalizeProfile(input.payload);
         }catch{return finish(400,"Invalid profile data");}
-        if(!db.active(cookie)||!await stillValid(active)||!db.active(cookie))return finish(401);
+        if(!db.active(cookie)||!await valid(active)||!db.active(cookie))return finish(401);
         const version=db.saveProfile(active.uid,input.expected,clean);
         return version===null?finish(409,"Profile changed on another browser"):finish(200,JSON.stringify({version}),"application/json");
       }
       if (req.method === "GET") {
+        if(releaseAccess&&path==="/privacy")return finish(200,privacyNotice(releaseAccess.contact));
+        if(releaseAccess&&path==="/account.mjs")return finish(200,adminEnabled?scripts.get(path):accountSource,"text/javascript");
         if (path === "/" || path === "/index.html") return finish(200, accountPage, "text/html");
         if(native&&(path==="/app"||path==="/app/index.html")){
           res.setHeader("Location","/app/");return finish(303);
@@ -102,12 +119,12 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
           }
           if(path.startsWith("/app/pages/")&&req.headers["x-mbbs-reader-scope"]!==readerScope(active.uid))return finish(403);
           if(limited("native:"+active.uid,120))return finish(429);
-          if(!await stillValid(active)||!db.active(cookie)){db.logout(cookie);return finish(401);}
+          if(!await valid(active)||!db.active(cookie)){db.logout(cookie);return finish(401);}
           if(membershipPolicy&&path.startsWith("/app/pages/")){
             const key=native.chapterForAsset(path);
             const entitlement=membershipPolicy.tier(key)==="premium"?await membershipSource.lookup(active.uid):null;
             const current=db.active(cookie);
-            if(!current||current.uid!==active.uid)return finish(401);
+            if(!current||current.uid!==active.uid||!invited(active.uid))return finish(401);
             const decision=membershipPolicy.decide(key,{verified:true,activeReader:true,uid:active.uid,entitlement});
             if(decision!=="free"&&decision!=="premium")return finish(decision==="locked"?402:404,
               decision==="locked"?"Premium chapter. Subscription access required.":"Chapter unavailable.");
@@ -116,7 +133,7 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
           if(membershipPolicy&&path==="/app/"){
             membership=await membershipSnapshot(active.uid);
             const current=db.active(cookie);
-            if(!current||current.uid!==active.uid)return finish(401);
+            if(!current||current.uid!==active.uid||!invited(active.uid))return finish(401);
           }
           const asset=native.response(path,active.uid,membership);
           if(!asset)return finish(404);
@@ -134,7 +151,7 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
           return finish(303);
         }
         if (limited("pages:" + active.uid, 40)) return finish(429, "Too many pages. Try again in a minute.");
-        if (!await stillValid(active) || !db.active(cookie)) {
+        if (!await valid(active) || !db.active(cookie)) {
           db.logout(cookie);
           return finish(401, "Your session has ended. Sign in again.");
         }
@@ -158,7 +175,7 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
         if (!active) return finish(401);
         if(native&&req.headers["x-mbbs-reader-scope"]!==readerScope(active.uid))return finish(403);
         if (limited("pulse:" + active.uid, 90)) return finish(429);
-        if (!await stillValid(active)) {
+        if (!await valid(active)) {
           db.logout(cookie);
           return finish(401);
         }
@@ -166,7 +183,7 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
         // stays on an already delivered answer. A changed revision causes the
         // stock reader to discard its DOM and request a fresh authorized shell.
         const revision=native?membershipRevision(await membershipSnapshot(active.uid)):null;
-        if(!db.renew(cookie))return finish(401);
+        if(!invited(active.uid)||!db.renew(cookie))return finish(401);
         if(revision!==null)res.setHeader("X-MBBS-Membership-Revision",revision);
         return finish(204);
       }
@@ -221,6 +238,10 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
         db.clear(claims.uid);
         res.setHeader("Set-Cookie", cookieHeader(""));
         return finish(204);
+      }
+      if(!invited(claims.uid)){
+        res.setHeader("X-MBBS-Invitation","required");
+        return finish(403);
       }
       const result = db.open(cookie, claims);
       if (result.token) res.setHeader("Set-Cookie", cookieHeader(result.token));

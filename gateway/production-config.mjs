@@ -1,3 +1,4 @@
+import {betaAccess} from "./launch.mjs";
 // Fail-closed production config. Local emulator setup is deliberately separate.
 import {lstatSync,readFileSync,realpathSync} from "node:fs";
 import {dirname,isAbsolute,join,relative,sep} from "node:path";
@@ -53,10 +54,25 @@ export function productionConfig(env,sourceRoot) {
 }
 export function ensureReviewedRelease(native,reviewPath) {
   // No evidence, reviewer identifiers, study materials or file paths in errors.
-  let outcome;
+  let outcome,record;
   try {
-    const record=JSON.parse(readFileSync(reviewPath,"utf8"));
+    record=JSON.parse(readFileSync(reviewPath,"utf8"));
     outcome=reviewRelease(native.releaseInventory,record);
   }catch{throw Error("Protected release review is invalid. Run private release preflight.");}
   if(!outcome.ready)throw Error("Protected release review is incomplete or stale. Run private release preflight.");
+  return record;
+}
+// A changed, missing or insecure plan suspends the whole cohort until a
+// reviewed restart. Do not silently keep serving an old invitation list.
+export function reviewedBeta(native,path){
+  const revision=()=>{
+    privateFile(path);
+    const {dev,ino,ctimeNs,size}=lstatSync(path,{bigint:true});
+    return [dev,ino,ctimeNs,size].join("/");
+  };
+  const stamp=revision();
+  const record=ensureReviewedRelease(native,path);
+  const current=()=>{try{return revision()===stamp}catch{return false}};
+  if(!current())throw Error("Private release changed during startup");
+  return betaAccess(native.chapterKeys,record.beta,current);
 }

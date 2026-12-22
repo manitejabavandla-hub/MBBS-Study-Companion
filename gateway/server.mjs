@@ -3,7 +3,7 @@ import { getAuth } from "firebase-admin/auth";
 import { buildServer } from "./http.mjs";
 import { sessions } from "./sessions.mjs";
 import {fileURLToPath} from "node:url";
-import {productionConfig,ensureReviewedRelease} from "./production-config.mjs";
+import {productionConfig,reviewedBeta} from "./production-config.mjs";
 import { loadNative } from "./native.mjs";
 
 process.umask(0o077);
@@ -16,12 +16,12 @@ const config=local?null:productionConfig(env,fileURLToPath(new URL("../",import.
 const port=local?8812:8810;
 const origin=local?"http://127.0.0.1:8812":config.origin;
 const native=local?(env.NATIVE_READER_ROOT?loadNative(env.NATIVE_READER_ROOT):null):loadNative(config.nativeRoot);
-if(!local)ensureReviewedRelease(native,config.reviewPath);
+const releaseAccess=local?null:reviewedBeta(native,config.reviewPath);
 // Initialize identity and personal-data storage only after release review succeeds.
 const auth = getAuth(initializeApp({projectId: local ? "demo-mbbs-local" : "mbbs-study-companion"}));
 const db = sessions(local ? ":memory:" : config.dbPath);
 const server = buildServer({
-  origin, db, local, native, adminUid:env.MBBS_ADMIN_UID||"",
+  origin, db, local, native, releaseAccess, adminUid:env.MBBS_ADMIN_UID||"",
   async verify(token) {
     try { return await auth.verifyIdToken(token, true); }
     catch (e) {

@@ -1,4 +1,4 @@
-# Protected reader release checklist — 22 December 2026 IST
+# Protected reader release checklist — 23 December 2026 IST
 
 Status: **development only; do not deploy yet**. The existing public reader stays unchanged. No payment provider, billable service, cloud account, production credentials or real student data are involved in this checkpoint.
 
@@ -11,7 +11,7 @@ Use the [iPad and iPhone practice pilot](gateway/pilot/README.md) to test the pr
 - Use an approved trusted Linux host with Node 24, persistent local disk, a dedicated HTTPS origin and a dedicated unprivileged service user. Run one gateway process against one local SQLite database. The current public Cloudflare static deployment cannot run this Node/SQLite gateway as-is.
 - No new spending, billing-plan change, or account creation without owner authorization. If no suitable existing host is available, stop at local validation and evaluate free alternatives against their actual limits, persistent-storage guarantees and security policies.
 - Establish Application Default Credentials with least-privilege Firebase Auth read access in the existing project. Avoid exported service-account keys; never send credentials, tokens, cookies or UID lists through chat, GitHub, logs or test artifacts. Keep actual Firebase sign-in providers and authorized domains under owner control.
-- Restrict staging access to controlled testers at the trusted HTTPS boundary; the current application allows any verified Google/password account to open a reader lease. Do not invite the full student group before proxy, account, privacy and capacity checks pass. Do not treat the loopback-only beta or synthetic subscription fixture as a live entitlement system.
+- Restrict staging at the trusted HTTPS boundary. The Node reader additionally checks the beta plan below. Students can still register their own Firebase accounts. Do not invite the full student group before proxy, account, privacy and capacity checks pass. Do not treat the loopback-only beta or synthetic subscription fixture as a live entitlement system.
 
 ## 2. Prepare one immutable, private release
 
@@ -25,7 +25,23 @@ umask 077
 node gateway/release-preflight.mjs /private/mbbs-build/app /private/mbbs-data/review.json
 ```
 
-  Review blockers on the trusted host. A nonzero exit prohibits startup; do not work around it. The gateway now checks the exact loaded content inventory against the same review record before Firebase initialization or opening the profile database. Old review records matching the existing chapter fingerprint format remain compatible. Re-run preflight whenever notes change.
+  Review blockers on the trusted host. A nonzero exit prohibits startup; do not work around it. The gateway now checks the exact loaded content inventory against the same review record before Firebase initialization or opening the profile database. The original chapter fingerprint format is unchanged. Earlier records now also need a private beta plan. Re-run preflight whenever notes or access change.
+
+### Preparing the private plan
+
+The host operator can create a blank worksheet in a private directory outside the repository. The command refuses to replace existing evidence. Never attach this file to an issue or commit it.
+
+```sh
+umask 077
+node gateway/release-preflight.mjs /private/mbbs-build/app /private/mbbs-data/pending.json --prepare
+```
+
+1. Each chapter needs documented review of answers, illustrations, question bank, other assets and clinical accuracy. Only a real approval can change a check to `approved`. Include reviewer and private evidence references. Keep unresolved checks pending.
+2. Under `beta`, retain `format` as `mbbs-beta-v1`. Set `contact` to a monitored public support mailbox. Review the generated `/privacy` text, backup retention and deletion procedure before use. Record genuine approvals under `checks` for `privacy`, `privateHosting`, `restoreDrill` and `support`. The review worksheet never grants rights by itself.
+3. Start with `stage` set to `pilot` for a maximum of ten invited accounts. Restrict the first session to operator-controlled test identities. Expand to up to fifty only with `stage` set to `expanded` and an additional `pilotResults` approval. These conservative test limits can be revisited after measurement. They do not determine pricing or commercial limits.
+4. `preview` maps subject keys to at most five explicit chapter routes each. An empty object grants no previews. The operator chooses the test set independently of the eventual free chapter business rule. For `invites`, supply an array of distinct records with exactly `uid` from verified Firebase users, `scope` as `preview`, one loaded subject key or `all`, and `validUntil` as Unix milliseconds in the future, at most 90 days ahead. A subject grant adds the named subject to the common previews. No purchases are involved.
+5. Run the preflight command above on the candidate in its private directory. Keep the last reviewed record separately for audit. Stop the process, replace the record atomically, and restart against the reviewed version. A changed or missing file suspends current invitations on subsequent protected requests. Restart with a reviewed file to resume. Remove expired entries before restarting. For an urgent withdrawal, stop access at the proxy first and clear affected browser sessions. No change can retract previously received bytes.
+6. When testing, confirm an uninvited verified account cannot open the reader. Confirm an invited preview user can only open the chosen previews, even with a saved premium URL. Verify separate subject grants. Check expired invitations, loss of connectivity and account removal. The simulation-only admin controls cannot manage this file.
 
 ## 3. Start only after verified CI, infrastructure and review
 

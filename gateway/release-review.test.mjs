@@ -19,3 +19,15 @@ export function runReviewChecks(assert,reviewRelease){
   return checks;
 }
 test("commercial release review record",()=>runReviewChecks(assert,reviewRelease));
+
+test("new review worksheets cannot authorize anything or reuse evidence",async()=>{
+  const {pendingReview}=await import("./release-review.mjs");
+  const inventory={sourceRef:"a".repeat(40),chapters:["ent/1/ch1","ent/1/ch2"].map(key=>({key,fingerprint:"b".repeat(64)}))};
+  const sheet=pendingReview(inventory);
+  assert.deepEqual(sheet.beta.invites,[]);
+  assert.deepEqual(sheet.beta.preview,{});
+  assert.equal(sheet.beta.checks.privacy.status,"pending");
+  sheet.chapters[0].checks.answers.status="approved";
+  assert.equal(sheet.chapters[1].checks.answers.status,"pending");
+  assert.equal(reviewRelease(inventory,sheet).blockers.length,10);
+});

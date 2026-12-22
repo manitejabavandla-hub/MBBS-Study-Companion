@@ -26,3 +26,11 @@ export function reviewRelease(inventory,record){
   }
   return {ready:blockers.length===0,blockers};
 }
+
+// This deliberately incomplete worksheet is only for private operator use.
+export function pendingReview(inventory){
+  const pending=keys=>Object.fromEntries(keys.map(k=>[k,{status:"pending",reviewer:"",evidence:""}]));
+  return {sourceRef:inventory.sourceRef,chapters:inventory.chapters.map(c=>({...c,checks:pending(required)})),
+    beta:{format:"mbbs-beta-v1",stage:"pilot",contact:"",preview:{},invites:[],
+      checks:pending(["privacy","privateHosting","restoreDrill","support","pilotResults"])}};
+}

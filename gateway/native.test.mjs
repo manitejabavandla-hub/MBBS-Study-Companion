@@ -217,7 +217,8 @@ test("study search exposes only question titles and star flags for permitted cha
   const {questionTitles,studyMeta}=await import("./study.mjs");
   const group={count:1,ids:["uid-one"],anchors:["a"],type:"SAQ"};
   const question={uid:"uid-one",id:"a",title:"A & B",type:"SAQ",stars:[4],answer:"private answer",references:"private references"};
-  const index=q=>questionTitles(JSON.stringify({questions:[q]}),group);
+  const index=q=>questionTitles(JSON.stringify({key:"ent/1/ch1/SAQ",questions:[q]}),group,"ent/1/ch1");
+  assert.throws(()=>questionTitles(JSON.stringify({key:"ent/1/ch1/SAQ",questions:[question]}),group,"surgery/1/ch1"),/mismatch/);
   const entries=index(question);
   assert.deepEqual(entries,[["uid-one","A & B",true]]);
   for(const change of [{uid:"other"},{id:"b"},{type:"LAQ"},{title:"<img>"},{title:null}]){
@@ -229,4 +230,76 @@ test("study search exposes only question titles and star flags for permitted cha
   assert.deepEqual(read({one:"free",two:"locked"}),entries);
   assert.deepEqual(read({one:"premium",two:"unknown"}),entries);
   assert.equal(read(null).length,2);
+});
+
+test("private beta entry and per-request authorization including direct links and withdrawn access",async t=>{
+  const {betaAccess}=await import("./launch.mjs");
+  const keys=["surgery/1/ch1","surgery/1/ch2","ent/1/ch1"];
+  const paths=new Map(keys.map((key,i)=>["/app/pages/"+i+".json",key]));
+  const native={chapterKeys:keys,releaseInventory:{},chapterForAsset:p=>paths.get(p),
+    has:p=>paths.has(p)||p==="/app/",response:(p,uid,map)=>({type:"application/json",body:JSON.stringify(p==="/app/"?map:{answer:"fixture"})})};
+  const now=Date.now(),origin="https://private.example.invalid",db=sessions(":memory:");
+  let current=true;
+  const releaseAccess=betaAccess(keys,{format:"mbbs-beta-v1",stage:"pilot",contact:"support@example.invalid",
+    preview:{surgery:[keys[0]]},checks:Object.fromEntries(["privacy","privateHosting","restoreDrill","support"].map(k=>[k,{status:"approved",reviewer:"test",evidence:"test"}])),
+    invites:["preview","ent","all"].map(scope=>({uid:"guest-"+scope,scope,validUntil:now+60000}))},()=>current);
+  const config={origin,db,native,verify:async uid=>({uid,email_verified:true,auth_time:Math.floor(now/1000),firebase:{sign_in_provider:"password"}}),stillValid:async()=>true};
+  assert.throws(()=>buildServer(config),/plan required/);
+  assert.throws(()=>buildServer({...config,releaseAccess,local:true}));
+  const server=buildServer({...config,releaseAccess});
+  await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
+  t.after(()=>{server.close();db.close()});
+  const request=(p,headers={},method="GET")=>fetch("http://127.0.0.1:"+server.address().port+p,{method,headers:{origin,...headers}});
+  const open=uid=>request("/session/open",{authorization:"Bearer "+uid},"POST");
+  const denied=await open("guest-stranger");
+  assert.equal(denied.status,403);
+  assert.equal(denied.headers.get("set-cookie"),null);
+  assert.equal(denied.headers.get("x-mbbs-invitation"),"required");
+  assert.equal(db.summary().browsers,0);
+  assert.match(await (await request("/")).text(),/href="\/privacy"/);
+  const privacy=await request("/privacy");
+  assert.match(privacy.headers.get("cache-control"),/no-store/);
+  const notice=await privacy.text();
+  assert.match(notice,/support@example.invalid/);
+  assert.doesNotMatch(notice,/guest-ent/);
+  assert.match(await (await request("/account.mjs")).text(),/current beta invitation/);
+  const users=[];
+  for(const [scope,expected] of [["preview",[200,402,402]],["ent",[200,402,200]],["all",[200,200,200]]]){
+    const uid="guest-"+scope,resp=await open(uid);
+    assert.equal(resp.status,204);
+    const headers={cookie:resp.headers.get("set-cookie").split(";")[0],"X-MBBS-Reader-Scope":readerScope(uid),"X-Premium":"true"};
+    users.push(headers);
+    const shell=await (await request("/app/",headers)).json();
+    for(const [i,path] of [...paths.keys()].entries()){
+      const r=await request(path,headers);
+      assert.equal(r.status,expected[i]);
+      assert.equal(shell[keys[i]],i===0?"free":expected[i]===200?"premium":"locked");
+      if(r.status===402)assert.doesNotMatch(await r.text(),/fixture/);
+    }
+  }
+  current=false;
+  assert.equal((await request("/session/profile",users[0])).status,401);
+  assert.equal((await request("/session/pulse",users[1],"POST")).status,401);
+  assert.equal((await request("/app/pages/1.json",users[2])).status,401);
+});
+
+test("additional subjects share one edition and have independent chapter, UID and file namespaces",async()=>{
+  const {appendSubjects,subjects}=await import("./subjects.mjs");
+  assert.equal(Object.keys(subjects).length,21);
+  const font="notes-0123456789abcdef.ttf";
+  const group={type:"SAQ",asset:"pages/ent-0123456789abcdef.json",count:1,marks:"5",anchors:["S1"],ids:["ent-q1"],legacy:["0123456789abcdef"]};
+  const chapter={id:"ch1",paper:1,number:"1",title:"Test",groups:[group],subjectId:"ent",file:"subjects/ent/demo.html"};
+  const base={subject:"General Surgery",ref:"local",font,chapters:[{...chapter,subjectId:"surgery",file:"theory.html",groups:[{...group,ids:["p1-q1"]}]}]};
+  const supplement={format:"mbbs-subjects-v1",ref:base.ref,chapters:[chapter]};
+  const load=extra=>{
+    const data=structuredClone(base);
+    appendSubjects(data,extra);
+    validateCatalog(data,font);
+  };
+  assert.doesNotThrow(()=>load(supplement));
+  assert.throws(()=>load({...supplement,ref:"a".repeat(40)}));
+  assert.throws(()=>load({...supplement,unreviewed:true}));
+  for(const patch of [{subjectId:"surgery"},{subjectId:"constructor"},{subjectId:"future"},
+    {file:"subjects/ophthalmology/demo.html"},{file:"subjects/ent/../demo.html"},{groups:[{...group,ids:["p1-q2"]}]}])
+    assert.throws(()=>load({...supplement,chapters:[{...chapter,...patch}]}));
 });

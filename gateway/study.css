@@ -61,3 +61,7 @@
  .studyMetrics strong{font-size:16px}
  #brand{font-size:15px;gap:4px}
 }
+.studyFilters{flex-wrap:wrap}
+.studyFilters select{min-width:0;flex-basis:9rem}
+#studyBackup summary{cursor:pointer;font-weight:600;color:var(--blue);padding:12px 0;min-height:44px}
+#studyResult:empty{display:none}

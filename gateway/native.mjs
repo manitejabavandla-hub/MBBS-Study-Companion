@@ -1,3 +1,4 @@
+import {subjects,chapterKey,appendSubjects} from "./subjects.mjs";
 import {questionTitles,studyMeta,studyController,studyStyle} from "./study.mjs";
 import {createHash} from "node:crypto";
 import {readFileSync, readdirSync} from "node:fs";
@@ -90,12 +91,14 @@ export function validateCatalog(data,fontFile){
     (data.ref==="local"||matches(data.ref,/^[a-f0-9]{40}$/))&&data.font===fontFile&&
     Array.isArray(data.chapters)&&data.chapters.length);
   for(const c of data.chapters){
-    check(record(c,["id","paper","file","number","title","groups"])&&identifier(c.id)&&
+    const slug=c?.subjectId===undefined?"surgery":c.subjectId;
+    check(typeof slug==="string"&&Object.hasOwn(subjects,slug));
+    check(record(c,["id","paper","file","number","title","groups"],["subjectId"])&&matches(c.id,/^[a-zA-Z0-9-]{1,240}$/)&&
       [1,2].includes(c.paper)&&matches(c.number,/^[0-9]{1,4}$/)&&
       matches(c.title,/^[^<>\x00-\x1f\x7f]{1,160}$/u)&&
-      (c.paper===1?c.file==="theory.html":matches(c.file,/^paper2\/[a-zA-Z0-9_-]+\.html$/))&&
+      (slug!=="surgery"?matches(c.file,new RegExp("^subjects/"+slug+"/[a-zA-Z0-9_-]+[.]html$")):c.paper===1?c.file==="theory.html":matches(c.file,/^paper2\/[a-zA-Z0-9_-]+\.html$/))&&
       Array.isArray(c.groups)&&c.groups.length);
-    const key=c.paper+"/"+c.id;
+    const key=chapterKey(c);
     check(!chapterKeys.has(key));chapterKeys.add(key);
     const categories=new Set(),anchors=new Set();
     for(const g of c.groups){
@@ -110,7 +113,7 @@ export function validateCatalog(data,fontFile){
       check(Object.hasOwn(g,"previousAnchors")===Object.hasOwn(g,"previousLegacy"));
       if(Object.hasOwn(g,"previousAnchors"))check(list(g.previousAnchors,v=>v===null||identifier(v))&&list(g.previousLegacy,v=>v===null||digest(v)));
       for(const a of g.anchors){check(!anchors.has(a));anchors.add(a)}
-      for(const id of g.ids){check(!questionIds.has(id));questionIds.add(id)}
+      for(const id of g.ids){check(!questionIds.has(id)&&(slug==="surgery"||id.startsWith(slug+"-")));questionIds.add(id)}
     }
   }
 }
@@ -132,20 +135,21 @@ export function loadNative(root) {
   const c=catalog.body.toString("utf8");
   if(!c.startsWith("globalThis.notesCatalog=")||!c.endsWith(";"))throw Error("Unexpected catalog");
   const data=JSON.parse(c.slice("globalThis.notesCatalog=".length,-1));
+  if(files.includes("subjects.json"))appendSubjects(data,JSON.parse(read("subjects.json").toString("utf8")));
   validateCatalog(data,font.file);
   const assets=new Map(),chapterByAsset=new Map();
-  const chapterKeys=data.chapters.map(c=>"surgery/"+c.paper+"/"+c.id);
+  const chapterKeys=data.chapters.map(chapterKey);
   const chapterFingerprints=[],titles=new Map();
   const put=(path,type,body)=>assets.set("/app/"+path,{type,body});
   for(const chapter of data.chapters){
-    const key="surgery/"+chapter.paper+"/"+chapter.id;
+    const key=chapterKey(chapter);
     const fingerprints=[],items=[];titles.set(key,items);
     for(const group of chapter.groups) {
       const path=group.asset;
       if(!/^pages\/[a-zA-Z0-9-]+-[a-f0-9]{16}\.json$/.test(path)||assets.has("/app/"+path))throw Error("Unexpected category path");
       const body=read(path),hash=sha(body);
       if(!path.endsWith("-"+hash.slice(0,16)+".json")||(group.sha256&&group.sha256!==hash))throw Error("Invalid category fingerprint");
-      items.push(...questionTitles(body,group));
+      items.push(...questionTitles(body,group,key));
       put(path,"application/json",body);
       chapterByAsset.set("/app/"+path,key);
       fingerprints.push([group.type,hash]);
@@ -155,7 +159,7 @@ export function loadNative(root) {
   const releaseInventory=Object.freeze({sourceRef:data.ref,chapters:Object.freeze(chapterFingerprints)});
   put(controller.file,"text/javascript",studyController(onlineController(controller.body.toString("utf8")),once));
   put(notes.file,"text/javascript",scopedAnnotations(notes.body.toString("utf8")));
-  put(catalog.file,"text/javascript",catalog.body);
+  put(catalog.file,"text/javascript","globalThis.notesCatalog="+JSON.stringify(data)+";");
   put(style.file,"text/css",style.body.toString("utf8")+"\n"+studyStyle());
   put(font.file,"font/ttf",font.body);
   const fontLicense=read("font-license.txt");
@@ -164,7 +168,16 @@ export function loadNative(root) {
   put("software-license.txt","text/plain",readFileSync(new URL("../LICENSE",import.meta.url)));
   for(const file of ["native-session.js","native-sync.js","profile-plan.mjs","freehand-codec.mjs"])put(file,"text/javascript",readFileSync(new URL("./"+file,import.meta.url)));
   for(const [file,type] of [["icon.svg","image/svg+xml"],["180.png","image/png"]])put(file,type,read(file));
-  const html=onlineIndex(index,offline.file);
+  const html=onlineIndex(index,offline.file)
+    .replace("reading location, preferences and annotations","reading location, preferences, drawings, annotations, bookmarks, recent questions, review dates and goal")
+    .replace('<p id="profileStatus"',`<details id="studyBackup"><summary>Study progress backup</summary>
+      <p>Save bookmarks, reviews, goal and up to 20 recent questions for this account. Keep the file private. Export handwriting and annotations separately in My notes.</p>
+      <button id="studyExport">Save progress file</button> <button id="studyImport">Restore progress</button>
+      <input id="studyFile" type="file" accept=".json,application/json" hidden>
+      <p id="studyResult" role="status"></p></details><p id="profileStatus"`)
+    .replace("Export annotations first to avoid losing edits.","Back up annotations and study progress from both copies before replacing one.")
+    .replace('id="profileExportLocal">Export this device','id="profileExportLocal">Export local annotations')
+    .replace('<button id="profilePull">','<button id="studyCloud">Export cloud progress</button><button id="profilePull">');
   return {
     has:path=>path==="/app/"||assets.has(path),
     chapterKeys:Object.freeze(chapterKeys),

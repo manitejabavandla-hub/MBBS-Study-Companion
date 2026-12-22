@@ -7,7 +7,10 @@ import {createInterface} from "node:readline";
 import {testSubscriptions} from "../gateway/test-subscriptions.mjs";
 if(process.env.MBBS_NATIVE_FIXTURE!=="1"||!process.env.NATIVE_READER_ROOT)throw Error("Explicit local fixture required");
 const origin="http://127.0.0.1:8814";
-const db=sessions(":memory:"),native=loadNative(process.env.NATIVE_READER_ROOT);
+const db=sessions(":memory:");
+const native=process.env.MBBS_SUBJECT_FIXTURE==="1"?
+  (await import("./subject-fixture.mjs")).fixture(process.env.NATIVE_READER_ROOT):
+  loadNative(process.env.NATIVE_READER_ROOT);
 const membership=process.env.MBBS_MEMBERSHIP_FIXTURE==="1"?testSubscriptions(":memory:"):null;
 if(membership){
   membership.bind("synthetic-contract","test-other","all");

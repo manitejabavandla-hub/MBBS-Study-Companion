@@ -64,3 +64,32 @@ test("old client cannot silently erase new drawings; explicit deletion and stale
     assert.deepEqual(db.profile("a"),{version:3,payload:null});
   }finally{db.close()}
 });
+
+test("study progress accepts only bounded IDs, real calendar days and goals",async()=>{
+  const {mergeStudy}=await import("./profile-plan.mjs");
+  const study={saved:["a"],recent:["a"],reviewed:{a:"2024-2-29"},goal:7};
+  assert.deepEqual(normalizeProfile({...clean,study}).study,study);
+  for(const patch of [{saved:["a","a"]},{saved:["<b>"]},{goal:0},{goal:101},{name:"local"},
+    {reviewed:{a:"2023-2-29"}},{reviewed:{a:"2026-13-1"}},{recent:["constructor"]},
+    {recent:Array.from({length:21},(_,i)=>String(i))},{reviewed:JSON.parse('{"__proto__":"2024-1-1"}')}]){
+    assert.throws(()=>normalizeProfile({...clean,study:{...study,...patch}}));
+  }
+  const other={saved:["a","b"],recent:["b"],reviewed:{a:"2024-1-1",b:"2024-2-1"},goal:5};
+  assert.deepEqual(mergeStudy(study,other),{saved:["a","b"],recent:["a","b"],reviewed:{a:"2024-2-29",b:"2024-2-1"},goal:7});
+  assert.deepEqual(mergeStudy(null,other),other);
+  const db=sessions(":memory:");
+  try{
+    assert.equal(db.saveProfile("a",0,{...clean,study}),1);
+    assert.equal(db.saveProfile("a",1,clean),null);
+    assert.deepEqual(db.profile("a").payload.study,study);
+    assert.equal(db.saveProfile("a",1,null),2);
+  }finally{db.close()}
+});
+test("reading route must match its registered subject and paper",()=>{
+  const reading={subject:"Otorhinolaryngology",key:"ent/1/ch1/LAQ",paper:1,chapter:"ch1",category:"LAQ",
+    id:"L1",uid:"ent-L1",offset:0,ratio:0,height:10};
+  const profile=r=>normalizeProfile({...clean,settings:{...clean.settings,reading:r}});
+  assert.deepEqual(profile(reading).settings.reading,reading);
+  for(const patch of [{key:"surgery/1/ch1/LAQ"},{subject:"Unknown"},{paper:2},{key:"constructor/1/ch1/LAQ"}])
+    assert.throws(()=>profile({...reading,...patch}));
+});

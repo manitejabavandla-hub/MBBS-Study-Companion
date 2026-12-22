@@ -1,19 +1,36 @@
-import {canonical,chooseSync} from "./profile-plan.mjs";
+import {canonical,chooseSync,normalizeStudy,mergeStudy} from "./profile-plan.mjs";
 import {normalizeFreehand} from "./freehand-codec.mjs";
 const scope=globalThis.readerScope,prefix="mbbs-account-"+scope+"-",metaKey=prefix+"cloud-sync";
 const $=id=>document.getElementById(id),keys=["theme","readingFont","textSize","reading"],root=document.documentElement;
 let busy=null,remote=null,lastPoll=0,blocked=false,initialized=false,retryAt=0;
 const validScope=typeof scope==="string"&&/^[a-f0-9]{64}$/.test(scope);
 const available=()=>validScope&&!Object.hasOwn(root.dataset,"ended")&&root.hasAttribute("data-reading")&&navigator.onLine;
+const hasStudy=!!document.querySelector('meta[name="study-titles"]'),studyKey=prefix+"study-v1";
+function studyState(){
+  const raw=localStorage.getItem(studyKey);
+  if(raw===null)return null;
+  const {saved,recent,reviewed,goal,name,setup}=JSON.parse(raw);
+  if(typeof name!=="string"||typeof setup!=="boolean")throw Error("Invalid study state");
+  return {study:normalizeStudy({saved,recent,reviewed,goal}),name,setup};
+}
+function studyJSON(study,local){
+  return JSON.stringify({...normalizeStudy(study),name:local?.name??"",setup:local?.setup??true});
+}
 function readMeta(){
   const raw=localStorage.getItem(metaKey);
   if(raw===null)return {enabled:false};
   const m=JSON.parse(raw);
   if(typeof m?.enabled!=="boolean")throw Error("Unreadable sync preferences");
+  // Previously enabled sync had narrower consent. Keep the base version for
+  // conflict detection, but pause automatic requests until explicit opt-in.
+  if(hasStudy&&m.enabled&&m.studySync!==true)return {...m,enabled:false,renew:true};
   return m;
 }
 function meta(){try{return readMeta()}catch{return {enabled:false}}}
-function setMeta(value){localStorage.setItem(metaKey,JSON.stringify(value))}
+function setMeta(value){
+  if(hasStudy&&value.enabled)value={...value,renew:false,studySync:true};
+  localStorage.setItem(metaKey,JSON.stringify(value));
+}
 const managesDrawings=value=>Object.hasOwn(value?.annotations||{},"freehand");
 function snapshot(includeDrawings=meta().freehand===true){
   const settings=Object.fromEntries(keys.map(k=>[k,localStorage.getItem(prefix+k)]));
@@ -34,9 +51,10 @@ function snapshot(includeDrawings=meta().freehand===true){
   const freehand=normalizeFreehand(drawings);
   const annotations={format:"mbbs-annotations-v1",entries};
   if(includeDrawings||freehand.length)annotations.freehand=freehand;
-  return {format:"mbbs-profile-v1",settings,annotations};
+  const study=hasStudy?studyState()?.study:null;
+  return {format:"mbbs-profile-v1",settings,annotations,...(study?{study}:{})};
 }
-const empty=s=>Object.values(s.settings).every(v=>v===null)&&s.annotations.entries.length===0&&!(s.annotations.freehand?.length);
+const empty=s=>!s.study&&Object.values(s.settings).every(v=>v===null)&&s.annotations.entries.length===0&&!(s.annotations.freehand?.length);
 async function hash(s){return Array.from(new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(canonical(s)))),v=>v.toString(16).padStart(2,"0")).join("")}
 function status(message,conflict=false,confirmed=false){
   if(Object.hasOwn(root.dataset,"ended"))return;
@@ -49,6 +67,7 @@ function status(message,conflict=false,confirmed=false){
   $("profileEnable").hidden=enabled;
   $("profileSync").hidden=$("profileOff").hidden=!enabled;
   $("profileConflict").hidden=!conflict;
+  if(hasStudy)$("studyCloud").disabled=!remote?.payload?.study;
   $("profilePull").disabled=$("profileExportCloud").disabled=!remote?.payload;
 }
 async function request(payload){
@@ -81,6 +100,10 @@ function apply(value){
     const key=localStorage.key(i);
     if(key?.startsWith(prefix+"ink-v1-")||(manage&&key?.startsWith(prefix+"page-ink-v1-")))before.set(key,localStorage.getItem(key));
   }
+  if(hasStudy&&value.study){
+    before.set(studyKey,localStorage.getItem(studyKey));
+    desired.set(studyKey,studyJSON(value.study,studyState()));
+  }
   for(const key of desired.keys())if(!before.has(key))before.set(key,null);
   try{
     for(const [key,value] of desired)localStorage.setItem(key,value);
@@ -91,10 +114,46 @@ function apply(value){
     throw e;
   }
 }
-function download(value){
-  const url=URL.createObjectURL(new Blob([JSON.stringify(value.annotations)],{type:"application/json"}));
-  const a=document.createElement("a");a.href=url;a.download="MBBS-annotations.json";document.body.append(a);a.click();a.remove();
+function download(value){saveFile(value.annotations,"MBBS-annotations.json")}
+function saveFile(data,filename){
+  const url=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:"application/json"}));
+  const a=document.createElement("a");a.href=url;a.download=filename;document.body.append(a);a.click();a.remove();
   setTimeout(()=>URL.revokeObjectURL(url),60000);
+}
+if(hasStudy){
+  const result=text=>{$("studyResult").textContent=text;$("studyBackup").open=true};
+  function exportProgress(get){
+    try{
+      if(!available())return;
+      const data=get();
+      if(!data)return result("No study progress to save yet.");
+      saveFile({format:"mbbs-study-v1",scope,study:normalizeStudy(data)},"MBBS-study.json");
+      result("Progress file prepared. Keep it private.");
+    }catch{result("Could not export progress. Check browser storage.")}
+  }
+  $("studyExport").onclick=()=>exportProgress(()=>studyState()?.study);
+  $("studyCloud").onclick=()=>exportProgress(()=>remote?.payload?.study);
+  $("studyImport").onclick=()=>$("studyFile").click();
+  $("studyFile").onchange=async event=>{
+    const file=event.target.files[0];event.target.value="";
+    if(!file)return;
+    try{
+      if(file.size>12000000)throw Error();
+      const input=JSON.parse(await file.text());
+      if(input?.format!=="mbbs-study-v1"||input.scope!==scope||Object.keys(input).length!==3)throw Error();
+      if(!available()||busy||blocked||!home()||$("readerEnd").disabled)
+        return result("Return to Subjects and finish any pending sync or conflict before restoring.");
+      const local=studyState(),combined=mergeStudy(local?.study,input.study);
+      const known=new Set(globalThis.notesCatalog.chapters.flatMap(c=>c.groups.flatMap(g=>g.ids)));
+      if([...combined.saved,...combined.recent,...Object.keys(combined.reviewed)].some(id=>!known.has(id)))throw Error();
+      if(!confirm("Merge this progress file? You’ll have "+combined.saved.length+" bookmarks and "+
+        Object.keys(combined.reviewed).length+" reviewed questions. Existing review dates and goal take priority. "+
+        "Only 20 recent questions are kept. Enabled sync will include the result."))return;
+      if(!available()||canonical(studyState())!==canonical(local))throw Error();
+      localStorage.setItem(studyKey,studyJSON(combined,local));
+      location.reload();
+    }catch{result("Restore failed. Use an intact progress file for this account and edition. Existing progress is unchanged.")}
+  };
 }
 function confirmSnapshot(version,hashValue,localString,local){
   setMeta({enabled:true,version,hash:hashValue,freehand:managesDrawings(local)});
@@ -133,6 +192,9 @@ async function run(force="",ending=false,reviewedVersion=null){
     const textOnly={...remote.payload,annotations:{...remote.payload.annotations}};delete textOnly.annotations.freehand;
     action=empty(local)||m.hash===localHash||canonical(textOnly)===localString?"pull":"conflict";
   }
+  if(hasStudy&&!force&&remote.payload?.study&&!local.study){
+    action=empty(local)||m.hash===localHash?"pull":"conflict";
+  }
   if(action==="conflict"){
     blocked=true;status(remote.payload?"Both copies may contain changes. Choose explicitly.":"Cloud copy was removed or is missing. Choose explicitly before uploading.",true);return;
   }
@@ -141,11 +203,20 @@ async function run(force="",ending=false,reviewedVersion=null){
     return confirmSnapshot(remote.version,localHash,localString,local);
   }
   if(action==="push"){
+    if(force==="push"&&canonical(snapshot())!==localString){
+      blocked=true;status("Local data changed. Review both copies before replacing the cloud copy.",true);return;
+    }
     if(managesDrawings(remote.payload)&&!managesDrawings(local)){
       if(force!=="push"){blocked=true;status("Review the cloud drawings before replacing them.",true);return}
       // Only the confirmed "Use this device's copy" action may intentionally
       // replace a cloud drawing collection with an empty one.
       local.annotations.freehand=[];localString=canonical(local);localHash=await hash(local);
+    }
+    if(hasStudy&&remote.payload?.study&&!local.study){
+      if(force!=="push"){blocked=true;status("Review cloud progress before replacing it.",true);return}
+      local.study={saved:[],recent:[],reviewed:{},goal:5};
+      localStorage.setItem(studyKey,studyJSON(local.study,null));
+      localString=canonical(local);localHash=await hash(local);
     }
     const result=await request({expected:remote.version,payload:local});
     if(!available()||!meta().enabled)return;
@@ -176,7 +247,8 @@ function sync(force="",ending=false,reviewedVersion=null){
   return busy;
 }
 $("profileEnable").onclick=()=>{
-  if(!confirm("Enable private account cloud sync of annotations, drawings and reading settings? Do not upload patient information."))return;
+  const extra=hasStudy?", bookmarks, recent questions, review dates and daily goal":"";
+  if(!confirm("Enable private account sync of annotations, drawings, reading settings"+extra+"? Do not upload patient information."))return;
   try{setMeta({...meta(),enabled:true});blocked=false;status("Cloud sync enabled.");sync()}catch{status("Storage is unavailable.")}
 };
 $("profileSync").onclick=async()=>{
@@ -193,8 +265,8 @@ $("profileErase").onclick=()=>{
 };
 $("profileExportLocal").onclick=()=>{try{download(snapshot())}catch{status("Could not export local notes.",true)}};
 $("profileExportCloud").onclick=()=>{if(remote?.payload)download(remote.payload)};
-$("profilePull").onclick=()=>{if(remote&&confirm("Replace this device's private annotations, drawings and reading settings with the cloud copy? Export first if unsure."))sync("pull",false,remote.version)};
-$("profilePush").onclick=()=>{if(remote&&confirm("Replace the cloud copy with this device's private annotations and reading settings? Export the cloud copy first if unsure."))sync("push",false,remote.version)};
+$("profilePull").onclick=()=>{if(remote&&confirm("Replace this device's annotations, drawings, reading settings"+(hasStudy?" and any synced progress":"")+" with the cloud copy? Export first if unsure."))sync("pull",false,remote.version)};
+$("profilePush").onclick=()=>{if(remote&&confirm("Replace the cloud copy with this device's annotations, drawings, reading settings"+(hasStudy?" and study progress":"")+"? Export the cloud copy first if unsure."))sync("push",false,remote.version)};
 // An in-flight request may describe an earlier edit. Only a matching
 // server acknowledgement is safe to use as the final device handoff.
 globalThis.finishProfileSync=async()=>{
@@ -218,5 +290,5 @@ $("readerAccount").addEventListener("click",()=>{if(meta().enabled&&!blocked)syn
 addEventListener("hashchange",()=>{if(home())auto()});
 addEventListener("mbbs-reader-ready",()=>{if(!initialized){initialized=true;auto()}});
 setInterval(auto,45000);
-status(meta().enabled?"Cloud sync enabled.":"Cloud sync is off.");
+status(meta().enabled?"Cloud sync enabled.":meta().renew?"Sync paused. Enable it again to include your study progress.":"Cloud sync is off.");
 if(available()){initialized=true;auto()}

@@ -81,6 +81,9 @@ def run(browser):
         assert drawing and pa.evaluate("backupData().freehand.length")==1
         assert not pa.evaluate("(key)=>localStorage.getItem(key)","mbbs-page-ink-v1-"+uid)
         pa.locator("#drawDone").click()
+        pa.locator(".studyActions").first.get_by_text("Bookmark").click()
+        pa.locator(".studyActions").first.get_by_text("Mark reviewed").click()
+        pa.evaluate("scrollTo(0,0)")
         pa.goto(ORIGIN+"/app/#subjects")
         expect(pa.locator("h1")).to_have_text("Subjects")
         pa.evaluate("(key)=>localStorage.setItem(key,'dark')",prefix+"theme")
@@ -89,6 +92,9 @@ def run(browser):
         pa.locator("#profileEnable").click()
         expect(pa.locator("#profileStatus")).to_contain_text("Synced",timeout=20000)
         first=snapshot(a,sid)
+        progress=first["payload"]["study"]
+        assert set(progress)=={"saved","reviewed","recent","goal"}
+        assert progress["saved"]==[uid] and uid in progress["reviewed"] and uid in progress["recent"]
         assert first["payload"]["settings"]["theme"]=="dark"
         assert first["payload"]["annotations"]["entries"][0]["marks"][0]["body"]=="fixture ink"
         assert first["payload"]["settings"]["reading"]["uid"]==uid
@@ -141,6 +147,8 @@ def run(browser):
         expect(pb.locator(".resume")).to_be_visible()
         assert pb.evaluate("(key)=>JSON.parse(localStorage.getItem(key))[0].body",prefix+"ink-v1-"+uid)=="fixture ink"
         assert pb.evaluate("(key)=>localStorage.getItem(key)",drawing_key)==drawing
+        restored=pb.evaluate("(key)=>JSON.parse(localStorage.getItem(key))",prefix+"study-v1")
+        assert {k:restored[k] for k in progress}==progress and restored["name"]==""
         pb.goto(ORIGIN+"/app/#surgery/1/ch1/LAQ")
         expect(pb.locator(".question .pageInk path").first).to_be_visible()
         pb.set_viewport_size({"width":820,"height":1024})
@@ -325,6 +333,22 @@ def study_run(browser):
         pa.goto(ORIGIN+"/app/")
         profile(pa)
         expect(pa.locator(".studyProfile")).to_contain_text("A <test>")
+        pa.locator("#studyBackup summary").click()
+        with pa.expect_download() as download:
+            pa.locator("#studyExport").click()
+        path=download.value.path()
+        backup=json.loads(path.read_text())
+        assert set(backup)=={"format","scope","study"} and backup["format"]=="mbbs-study-v1"
+        assert set(backup["study"])=={"saved","recent","reviewed","goal"}
+        key="mbbs-account-"+scope(pa)+"-study-v1"
+        pa.evaluate("""k=>{const v=JSON.parse(localStorage.getItem(k));v.saved=[];v.goal=6;
+          localStorage.setItem(k,JSON.stringify(v))}""",key)
+        with pa.expect_navigation():
+            pa.locator("#studyFile").set_input_files(path)
+        expect(panel).to_contain_text("0 / 6 questions")
+        expect(panel).to_contain_text("A <test>")
+        profile(pa)
+        expect(pa.locator(".studyProfile")).to_contain_text("1 bookmark")
         pa.locator(".studyProfile summary").click()
         expect(pa.locator(".studyProfile")).to_contain_text("Safari")
         fits()
@@ -336,6 +360,11 @@ def study_run(browser):
         library("Bookmarks")
         expect(sheet.locator("a")).to_have_count(0)
         close()
+        profile(pa)
+        pa.locator("#studyFile").set_input_files(path)
+        expect(pa.locator("#studyResult")).to_contain_text("Restore failed")
+        assert snapshot(a,scope(pa))=={"version":0,"payload":None}
+        pa.locator("#profileClose").click()
         # Corrupt storage must never be overwritten by an automatic visit.
         key="mbbs-account-"+scope(pa)+"-study-v1"
         pa.evaluate("k=>localStorage.setItem(k,'bad')",key)
@@ -483,11 +512,56 @@ def beta_run(browser):
     finally:
         admin.close();student.close()
 
+def subject_run(browser):
+    ctx,page=page_for(browser)
+    errors=[]
+    page.on("pageerror",lambda e:errors.append(str(e)))
+    try:
+        opened(ctx,"test-student",204)
+        enter(page)
+        page.set_viewport_size({"width":320,"height":780})
+        for slug,name,paper in [("ent","Otorhinolaryngology","1"),("ophthalmology","Ophthalmology","2")]:
+            page.locator('a.row[href="#'+slug+'"]').click()
+            expect(page.locator("h1")).to_have_text(name)
+            expect(page.locator("#view a.row")).to_have_count(1)
+            for path in [slug+"/"+paper,slug+"/"+paper+"/ch1",slug+"/"+paper+"/ch1/LAQ"]:
+                page.locator('a.row[href="#'+path+'"]').click()
+            expect(page.locator(".question")).to_contain_text("Practice only")
+            page.locator(".studyActions").get_by_text("Bookmark").click()
+            page.locator(".studyActions").get_by_text("Mark reviewed").click()
+            for _ in range(4):
+                page.locator("#back").click()
+            expect(page.locator(".resume")).to_contain_text(name)
+            page.locator(".studyNav").get_by_text("Bookmarks").click()
+            sheet=page.locator("#studySheet")
+            sheet.get_by_label("Subject",exact=True).select_option(slug)
+            expect(sheet.locator("a")).to_have_count(1)
+            expect(sheet.locator("a")).to_contain_text(slug+" example")
+            assert sheet.evaluate("d=>d.scrollWidth<=d.clientWidth+1")
+            sheet.get_by_role("button",name="Close").click()
+        expect(page.locator(".studyMetrics")).to_contain_text("2 / 57 chapters")
+        # Earlier consent covered annotations and settings only.
+        page.evaluate("localStorage.setItem('mbbs-account-'+readerScope+'-cloud-sync',JSON.stringify({enabled:true}))")
+        page.reload()
+        expect(page.locator("html")).to_have_attribute("data-reading","")
+        profile(page)
+        expect(page.locator("#profileStatus")).to_contain_text("Sync paused")
+        assert snapshot(ctx,scope(page))=={"version":0,"payload":None}
+        page.locator("#profileEnable").click()
+        expect(page.locator("#profileStatus")).to_contain_text("Synced")
+        payload=snapshot(ctx,scope(page))["payload"]
+        assert payload["study"]["saved"]==["ophthalmology-demo-1","ent-demo-1"]
+        assert payload["settings"]["reading"]["subject"]=="Ophthalmology"
+        assert not errors,errors
+        print("PASS synthetic ENT and Ophthalmology navigation, single-paper routing, bookmarks, reviews and sync")
+    finally:
+        ctx.close()
+
 if __name__=="__main__":
     assert os.environ.get("NATIVE_READER_ROOT")
     with sync_playwright() as p:
-        for engine,mode in ((p.chromium,"study"),(p.webkit,"study"),(p.chromium,"normal"),(p.webkit,"normal"),(p.chromium,"paid"),(p.webkit,"paid"),(p.chromium,"beta"),(p.webkit,"beta")):
-            env={**os.environ,"MBBS_NATIVE_FIXTURE":"1","MBBS_MEMBERSHIP_FIXTURE":"1" if mode=="paid" else "0","MBBS_BETA_FIXTURE":"1" if mode=="beta" else "0"}
+        for engine,mode in ((p.chromium,"subjects"),(p.webkit,"subjects"),(p.chromium,"study"),(p.webkit,"study"),(p.chromium,"normal"),(p.webkit,"normal"),(p.chromium,"paid"),(p.webkit,"paid"),(p.chromium,"beta"),(p.webkit,"beta")):
+            env={**os.environ,"MBBS_NATIVE_FIXTURE":"1","MBBS_SUBJECT_FIXTURE":"1" if mode=="subjects" else "0","MBBS_MEMBERSHIP_FIXTURE":"1" if mode=="paid" else "0","MBBS_BETA_FIXTURE":"1" if mode=="beta" else "0"}
             server=subprocess.Popen(["node",str(ROOT/"tests/native-fixture.mjs")],cwd=ROOT,env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE)
             try:
                 for _ in range(100):
@@ -498,7 +572,8 @@ if __name__=="__main__":
                 else:raise RuntimeError("Loopback native fixture unavailable")
                 browser=engine.launch(**({"executable_path":os.environ["CHROMIUM_PATH"]} if engine==p.chromium and os.environ.get("CHROMIUM_PATH") else {}))
                 try:
-                    if mode=="paid":membership_run(browser,server)
+                    if mode=="subjects":subject_run(browser)
+                    elif mode=="paid":membership_run(browser,server)
                     elif mode=="beta":beta_run(browser)
                     elif mode=="study":study_run(browser)
                     else:run(browser)

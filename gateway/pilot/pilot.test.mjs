@@ -113,6 +113,7 @@ test("two slots, single reader, atomic handoff, scoped sync, legacy guard and to
   assert.equal(page.status,200);assert.match(page.headers.get("Cache-Control"),/no-store/);
   assert.equal((await read({...a,uid:"b"})).status,403);
   assert.equal((await read({...a,scope:"wrong"})).status,403);
+  assert.equal((await write(a,0,{...profile,study:{saved:[],recent:[],reviewed:{},goal:5}})).status,400);
   assert.equal((await write(a,0,profile)).status,200);
   assert.equal((await write(a,0,null)).status,409);
   assert.equal((await f.call("/session/stop",a)).status,204);

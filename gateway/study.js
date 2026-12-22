@@ -10,11 +10,12 @@ const study=(()=>{
     for(const g of c.groups)g.ids.forEach((uid,i)=>{
       if(!titles.has(uid))return;
       const {title,starred}=titles.get(uid);
-      const label=paperName(c.paper)+' · '+c.title+' · '+g.type;
+      const label=labelsBySubject[subjectId(c)]+' · '+paperName(c.paper)+' · '+c.title+' · '+g.type;
       items.set(uid,{uid,c,title,starred,label,path:readingKey(c,g)+'/'+g.anchors[i],
         terms:(title+' '+label+' '+groupNames[g.type]).toLowerCase()});
     });
   }
+  const availableSubjects=[...new Set(catalog.chapters.map(subjectId))];
   const blank=()=>({saved:[],recent:[],reviewed:{},name:"",goal:5,setup:false});
   const today=()=>{
     const d=new Date();
@@ -116,6 +117,7 @@ const study=(()=>{
       for(const [value,text] of choices)s.add(new Option(text,value));
       s.onchange=()=>list();filters.append(s);return s;
     }
+    const subject=availableSubjects.length>1?select("Subject",[["","All subjects"],...availableSubjects.map(k=>[k,labelsBySubject[k]])]):null;
     const paper=select("Paper",[["","Both papers"],["1","Paper I"],["2","Paper II"]]);
     const status=select("Progress",[["","All questions"],["pending","Pending"],["done","Reviewed"]]);
     const summary=el("p"),rows=el("div","","studyRows");
@@ -123,7 +125,7 @@ const study=(()=>{
     sheet.append(input,filters);
     if(kind==="important")sheet.append(el("p","Questions with stars in the original notes. No new rankings have been added."));
     if(kind==="recent")sheet.append(button("Clear recent list",()=>{
-      if(confirm("Clear recent questions on this browser? Your reading position and bookmarks will stay.")&&change(v=>{v.recent=[]})){
+      if(confirm("Clear recent questions, including on the next sync? Your reading position and bookmarks will stay.")&&change(v=>{v.recent=[]})){
         lastSeen="";list();display();
       }
     }));
@@ -131,7 +133,7 @@ const study=(()=>{
     function list(){
       const words=input.value.trim().toLowerCase().split(/\s+/);
       const source=kind==="recent"||kind==="saved"?data[kind].map(id=>items.get(id)).filter(Boolean):[...items.values()];
-      const matches=source.filter(q=>(kind!=="important"||q.starred)&&(!paper.value||q.c.paper===Number(paper.value))&&
+      const matches=source.filter(q=>(!subject?.value||subjectId(q.c)===subject.value)&&(kind!=="important"||q.starred)&&(!paper.value||q.c.paper===Number(paper.value))&&
         (!status.value||done(q.uid)===(status.value==="done"))&&words.every(w=>q.terms.includes(w)));
       summary.textContent=matches.length?matches.length+(matches.length===1?" question":" questions"):
         !source.length&&kind==="saved"?"Tap Bookmark below an answer to save it here.":
@@ -164,7 +166,7 @@ const study=(()=>{
     if(kind==="search")input.focus();
   }
   function chapterList(){
-    open("General Surgery");
+    open(availableSubjects.length>1?"All subjects":labelsBySubject[availableSubjects[0]]);
     const filters=el("div","","studyFilters"),rows=el("div","","studyRows");
     const pending=button("Pending",()=>draw(false)),completed=button("Completed",()=>draw(true));
     filters.append(pending,completed);sheet.append(filters,rows);
@@ -174,7 +176,7 @@ const study=(()=>{
       for(const [c,ids] of chapters){
         if(complete(c)!==finished)continue;
         const a=link(chapterKey(c),"");
-        a.append(el("strong",c.title),el("small",[paperName(c.paper),count(ids)+" / "+ids.length+" reviewed",membershipLabel(c)].filter(Boolean).join(" · ")));
+        a.append(el("strong",c.title),el("small",[availableSubjects.length>1?labelsBySubject[subjectId(c)]:"",paperName(c.paper),count(ids)+" / "+ids.length+" reviewed",membershipLabel(c)].filter(Boolean).join(" · ")));
         a.onclick=close;
         const wrap=el("div");wrap.append(a);rows.append(wrap);
       }
@@ -193,7 +195,7 @@ const study=(()=>{
       const label=el("label",text);label.append(input);sheet.append(label);
     }
     sheet.append(el("p","Tap Bookmark below any answer to save it. Each newly reviewed question counts once toward today’s goal. Finish every question to complete a chapter."),
-      el("p","Bookmarks, recent questions, reviews and these preferences stay in this browser for your account. Clearing site data removes them."),
+      el("p","Your nickname stays on this browser. Optional account sync includes bookmarks, recent questions, reviews and daily goal. Clearing site data removes local copies."),
       error,button("Save preferences",()=>{
         if(!goal.reportValidity())return;
         if(!change(v=>{v.name=name.value.trim();v.goal=goal.valueAsNumber;v.setup=true})){
@@ -218,7 +220,7 @@ const study=(()=>{
     top.append(title,edit);
     const metrics=el("div","","studyMetrics");
     const dailyGoal=button("",settings),progress=button("",chapterList);
-    for(const [b,label,value,max,unit] of [[dailyGoal,"Daily goal",n,data.goal,"questions"],[progress,surgery,completed,total,"chapters"]]){
+    for(const [b,label,value,max,unit] of [[dailyGoal,"Daily goal",n,data.goal,"questions"],[progress,availableSubjects.length>1?"All subjects":labelsBySubject[availableSubjects[0]],completed,total,"chapters"]]){
       const meter=el("progress");meter.max=max;meter.value=Math.min(value,max);meter.setAttribute("aria-label",label);
       b.append(el("span",label),el("strong",value+" / "+max+" "+unit),meter);metrics.append(b);
     }
@@ -228,7 +230,8 @@ const study=(()=>{
     }
     panel.replaceChildren(top,metrics,nav);
     if(!data.setup)panel.append(el("p","Save questions with Bookmark. Tap Mark reviewed to track your progress."));
-    profile.replaceChildren(el("strong",data.name||"My study plan"),el("p",n+" of "+data.goal+" questions today · "+data.saved.filter(x=>items.has(x)).length+" bookmarks"),
+    const savedCount=data.saved.filter(x=>items.has(x)).length;
+    profile.replaceChildren(el("strong",data.name||"My study plan"),el("p",n+" of "+data.goal+" questions today · "+savedCount+(savedCount===1?" bookmark":" bookmarks")),
       button("Study preferences",settings));
     shortcut(profile);
   }
@@ -245,12 +248,12 @@ const study=(()=>{
   rollover();
   function home(){refresh();display();view.append(panel)}
   function progress(r,grid){
-    const list=r.c?[r.c]:catalog.chapters.filter(c=>!r.paper||c.paper===r.paper);
+    const list=r.c?[r.c]:catalog.chapters.filter(c=>subjectId(c)===routeSubject(r)&&(!r.paper||c.paper===r.paper));
     if(r.c){
       const ids=chapters.get(r.c);
       view.append(el("p",count(ids)+" of "+ids.length+" questions reviewed"+(complete(r.c)?" · Completed":"")));
     }else Array.from(grid.children).forEach((row,i)=>{
-      const group=r.paper?[list[i]]:list.filter(c=>c.paper===i+1);
+      const group=r.paper?[list[i]]:list.filter(c=>c.paper===papersFor(routeSubject(r))[i]);
       const ids=group.flatMap(c=>chapters.get(c));
       row.querySelector("div").append(el("small",count(ids)+" / "+ids.length+" reviewed"+(group.every(complete)?" · Completed":"")));
     });
