@@ -688,4 +688,6 @@ Verified e9f15e94 · Pages index and Upper GI matched main. All 30 Upper GI link
 
 11 Gallbladder and pancreas · Reviewed 21 entries with pp. 22–23. L1 retains A–C, Saint’s triad and operative safety. L2 retains diagnostic thresholds, Revised Atlanta, treatment timing and step-up care. Seven V-prefixed anchors retain original category and 3M note. Their answer depth is 6–7 per combined list. Index rebuilt unchanged. Tests separate for explicit questions and cross-referenced under management.
 
-Next · Verify 11 and whole live Paper II index. Verify the four shared urology chapters from HAQ pp. 11–12 in place, without editing Paper I or navigation. AETCOM is in the outline only. Student revision notes pending faculty review.
+11 · Verified c2ccaa1f. Chapter and index matched main. All 21 links passed in both modes at 360 and 1280 px. Full 31-chapter check passed at this revision.
+
+01 · Follow-up to the management audit. S6A now groups targeted investigations under management after emergency airway care (SRB printed pp. 483–484, PDF 495–496). Verify thyroid S6A and index, then record the shared urology map and close the review.
