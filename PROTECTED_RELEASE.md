@@ -2,6 +2,10 @@
 
 Status: **development only; do not deploy yet**. The existing public reader stays unchanged. No payment provider, billable service, cloud account, production credentials or real student data are involved in this checkpoint.
 
+## Device testing without a home server
+
+Use the [iPad and iPhone practice pilot](gateway/pilot/README.md) to test the protected reading controls on a separate Cloudflare Worker with a disposable account. This optional pilot is limited to a nonmedical practice page. Its test results do not approve medical content, validate production capacity or replace the full release checks below. The Node hosting requirements apply to the complete medical gateway.
+
 ## 1. Decide on the staging host
 
 - Use an approved trusted Linux host with Node 24, persistent local disk, a dedicated HTTPS origin and a dedicated unprivileged service user. Run one gateway process against one local SQLite database. The current public Cloudflare static deployment cannot run this Node/SQLite gateway as-is.
