@@ -57,3 +57,5 @@ Optional MBBS_ADMIN_UID is one verified owner UID supplied in the private host e
 ## Future commercial access
 
 See [COMMERCIAL_RELEASE.md](../COMMERCIAL_RELEASE.md). The pure chapter-access policy helper is deliberately not connected to the gateway yet. Do not use client assertions as paid entitlements or publish premium answers through static assets. Preserve prior license rights and existing data.
+
+The testMembership injection is local-only and unavailable from the real server entrypoint. It exercises category authorization against synthetic grants, not paid production content.

@@ -2,6 +2,12 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Independent PYQs and membership boundary
+
+- Owner wants neutral exam-question branding and an affordable commercial platform. Their account of the HAQ PDF as a compilation of past exams is not independent proof of rights or verified 15-year coverage. Added PYQ_WORKFLOW.md to establish lawful source collection, independent frequency analysis, retained attribution and stable IDs. No medical files or source citations removed.
+- Connected stable chapter policy to the native category HTTP boundary using an injected synthetic entitlement lookup permitted only in local loopback mode. Real server entrypoint does not enable this experiment. Added HTTP regression for free samples, multiple premium categories, fake client premium header, valid/expired/refunded/revoked/wrong-user grants, cross-account scope and ended session. New HTTP tests await CI. No actual payment or subscription activation.
+- Latest main 8358e86d910d and web-app b13ede4 preserved. CI 50933557984 native browser again failed awaiting conflict panel; added synthetic-fixture diagnostics, not a claimed fix. No live settings, billing, source or public access changes.
+
 ## 22 December 2026 · Preliminary content rights audit
 
 - Inspected pinned medical main d6ec900ccea2, all 32 canonical answer files: 54 chapters (23+31), 535 entries, 169 inline SVG elements; no embedded media tags in article bodies. 54 reference sections; 41 mention SRB, others cite Maheshwari. HAQ question wording, arrangement and stars require separate rights review. Caveat OFL notice exists. No textbook comparison, visual similarity review, author prompt audit or legal clearance. See CONTENT_RIGHTS_AUDIT.md.

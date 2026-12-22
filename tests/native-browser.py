@@ -94,11 +94,23 @@ def run(browser):
         assert snapshot(b,sid)["payload"]["settings"]["theme"]=="light"
         # A changed its local copy while B edited the cloud copy.
         pa.evaluate("(key)=>localStorage.setItem(key,'125')",prefix+"textSize")
+        # Confirm the fixture actually produced divergent versions.
+        assert pa.evaluate("(key)=>localStorage.getItem(key)",prefix+"textSize")=="125"
+        local_meta=pa.evaluate("(key)=>JSON.parse(localStorage.getItem(key))",prefix+"cloud-sync")
+        assert local_meta["enabled"] is True
+        cloud_version=snapshot(b,sid)["version"]
+        assert local_meta["version"]<cloud_version, "Fixture did not produce a stale local version"
         end(pb)
         opened(a,"test-student",204)
         enter(pa)
         profile(pa)
-        expect(pa.locator("#profileConflict")).to_be_visible(timeout=20000)
+        try:
+            expect(pa.locator("#profileConflict")).to_be_visible(timeout=20000)
+        except AssertionError:
+            print("Conflict fixture status:",pa.locator("#profileStatus").inner_text())
+            print("Conflict fixture local version:",pa.evaluate("(key)=>JSON.parse(localStorage.getItem(key)).version",prefix+"cloud-sync"))
+            print("Conflict fixture cloud version:",snapshot(a,sid)["version"])
+            raise
         assert pa.evaluate("(key)=>localStorage.getItem(key)",prefix+"textSize")=="125"
         pa.locator("#profilePull").click()
         pa.wait_for_function("(key)=>localStorage.getItem(key)==='light'",arg=prefix+"theme",timeout=20000)

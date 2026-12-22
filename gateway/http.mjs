@@ -5,9 +5,16 @@ import { readerScope } from "./native.mjs";
 import {adminLanding,adminAccount} from "./admin.mjs";
 import {readFileSync} from "node:fs";
 import {normalizeProfile,maxProfileBytes} from "./profile-codec.mjs";
+import {createAccessPolicy} from "./chapter-access.mjs";
 
-export function buildServer({ origin, db, verify, stillValid, local = false, native = null, adminUid = "" }) {
+export function buildServer({ origin, db, verify, stillValid, local = false, native = null, adminUid = "", testMembership = null }) {
   if(adminUid&&!/^[A-Za-z0-9_-]{1,128}$/.test(adminUid))throw Error("Invalid administrator configuration");
+  // Synthetic loopback only; the real server entrypoint never enables this.
+  if(testMembership!==null&&(!local||!native||typeof testMembership.lookup!=="function"||
+    typeof native.chapterForAsset!=="function"||new URL(origin).protocol!=="http:"||
+    new URL(origin).hostname!=="127.0.0.1"))
+    throw Error("Membership experiment requires a local native fixture");
+  const membershipPolicy=testMembership===null?null:createAccessPolicy(native.chapterKeys);
   const adminEnabled=!!(native&&adminUid);
   const accountPage=native?adminLanding(landing,adminEnabled):landing;
   const accountSource=adminEnabled?adminAccount(scripts.get("/account.mjs")):"";
@@ -80,6 +87,15 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
           if(path.startsWith("/app/pages/")&&req.headers["x-mbbs-reader-scope"]!==readerScope(active.uid))return finish(403);
           if(limited("native:"+active.uid,120))return finish(429);
           if(!await stillValid(active)||!db.active(cookie)){db.logout(cookie);return finish(401);}
+          if(membershipPolicy&&path.startsWith("/app/pages/")){
+            const key=native.chapterForAsset(path);
+            const entitlement=membershipPolicy.tier(key)==="premium"?await testMembership.lookup(active.uid):null;
+            const current=db.active(cookie);
+            if(!current||current.uid!==active.uid)return finish(401);
+            const decision=membershipPolicy.decide(key,{verified:true,activeReader:true,uid:active.uid,entitlement});
+            if(decision!=="free"&&decision!=="premium")return finish(decision==="locked"?402:404,
+              decision==="locked"?"Premium chapter. Subscription access required.":"Chapter unavailable.");
+          }
           const asset=native.response(path,active.uid);
           if(!asset)return finish(404);
           return finish(200,asset.body,asset.type);

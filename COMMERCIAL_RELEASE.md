@@ -24,3 +24,7 @@ Sources to review before launch:
 ## Rights review
 
 See [CONTENT_RIGHTS_AUDIT.md](CONTENT_RIGHTS_AUDIT.md). Run private preflight before commercial deployment; it does not replace legal or medical review. Neither AI authorship nor inline SVG nor prior public access proves clearance. Preserve notices and review HAQ rights specifically. No payment connection yet.
+
+## Independent question-bank transition
+
+Use neutral product labels such as University Exam Questions and Important Topics. Follow [PYQ_WORKFLOW.md](PYQ_WORKFLOW.md). Keep accurate source acknowledgements until reviewed replacements are prepared. Removing a name is not rights clearance. The membership policy is now connected to a strictly local synthetic lookup at the category HTTP boundary; the production server does not supply it. No actual payment grants, public paywall or checkout. Browser UI, revocation of already displayed content, paid metadata review and durable trusted entitlement storage remain release requirements.

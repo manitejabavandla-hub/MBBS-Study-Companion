@@ -83,3 +83,51 @@ test("owner administration is server-authorized, aggregate only and account-scop
   const html=await (await fetch(base+"/")).text();
   assert.ok(html.includes('id="native-admin"')&&html.includes("/native-account.mjs")&&!html.includes("not returned"));
 });
+
+test("local membership fixture authorizes each category using server grants",async t=>{
+  const now=Math.floor(Date.now()/1000),db=sessions(":memory:",()=>now);
+  const origin="http://127.0.0.1:8814";
+  const keys=["surgery/1/ch1","surgery/1/ch2","surgery/1/ch3","surgery/1/ch4","surgery/1/ch5","surgery/1/ch6","surgery/2/thyroid"];
+  const mapping=new Map([
+    ["/app/pages/preview.json","surgery/1/ch1"],
+    ["/app/pages/premium-laq.json","surgery/1/ch6"],
+    ["/app/pages/premium-saq.json","surgery/1/ch6"],
+    ["/app/pages/premium-paper2.json","surgery/2/thyroid"]
+  ]);
+  const native={chapterKeys:keys,chapterForAsset:p=>mapping.get(p),has:p=>mapping.has(p)||p==="/app/pages/unmapped.json",
+    response:()=>({type:"application/json",body:JSON.stringify({answer:"synthetic answer"})})};
+  const grants=new Map();
+  const options={origin,db,native,verify:async token=>({uid:token,email_verified:true,auth_time:now,firebase:{sign_in_provider:"password"}}),
+    stillValid:async()=>true,testMembership:{lookup:async uid=>grants.get(uid)}};
+  assert.throws(()=>buildServer(options),/local native fixture/);
+  assert.throws(()=>buildServer({...options,local:true,origin:"https://example.invalid"}),/local native fixture/);
+  const server=buildServer({...options,local:true});
+  await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
+  t.after(()=>{server.close();db.close()});
+  const base="http://127.0.0.1:"+server.address().port;
+  const open=async uid=>{
+    const r=await fetch(base+"/session/open",{method:"POST",headers:{origin,authorization:"Bearer "+uid}});
+    assert.equal(r.status,204);return {cookie:r.headers.get("set-cookie").split(";")[0],"X-MBBS-Reader-Scope":readerScope(uid)};
+  };
+  const get=(name,headers={})=>fetch(base+"/app/pages/"+name+".json",{headers});
+  assert.equal((await get("preview")).status,401);
+  const free=await open("free"),paid=await open("paid");
+  assert.equal((await get("preview",free)).status,200);
+  for(const name of ["premium-laq","premium-saq","premium-paper2"]){
+    const denied=await get(name,{...free,"X-Premium":"true"});
+    assert.equal(denied.status,402);assert.doesNotMatch(await denied.text(),/synthetic answer/);
+  }
+  const valid={uid:"paid",status:"active",scope:"all",validUntil:Date.now()+60000};
+  grants.set("paid",valid);
+  for(const name of ["premium-laq","premium-saq","premium-paper2"])assert.equal((await get(name,paid)).status,200);
+  assert.equal((await get("unmapped",paid)).status,404);
+  assert.equal((await get("premium-laq",free)).status,402);
+  for(const patch of [{status:"refunded"},{status:"revoked"},{validUntil:Date.now()-1},{uid:"free"},{scope:"ent"}]){
+    grants.set("paid",{...valid,...patch});assert.equal((await get("premium-laq",paid)).status,402);
+  }
+  grants.set("paid",valid);
+  assert.equal((await get("premium-laq",{...paid,"X-MBBS-Reader-Scope":readerScope("free")})).status,403);
+  await fetch(base+"/session/stop",{method:"POST",headers:{...paid,origin}});
+  assert.equal((await get("premium-laq",paid)).status,401);
+  assert.equal((await get("preview",free)).status,200);
+});

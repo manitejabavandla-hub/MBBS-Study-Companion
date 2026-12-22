@@ -67,7 +67,8 @@ export function loadNative(root) {
   if(!c.startsWith("globalThis.notesCatalog=")||!c.endsWith(";"))throw Error("Unexpected catalog");
   const data=JSON.parse(c.slice("globalThis.notesCatalog=".length,-1));
   if(data.font!==font.file||!Array.isArray(data.chapters)||!data.chapters.length)throw Error("Incomplete release");
-  const assets=new Map();
+  const assets=new Map(),chapterByAsset=new Map();
+  const chapterKeys=data.chapters.map(c=>"surgery/"+c.paper+"/"+c.id);
   const put=(path,type,body)=>assets.set("/app/"+path,{type,body});
   for(const chapter of data.chapters)for(const group of chapter.groups) {
     const path=group.asset;
@@ -75,6 +76,7 @@ export function loadNative(root) {
     const body=read(path),hash=sha(body);
     if(!path.endsWith("-"+hash.slice(0,16)+".json")||(group.sha256&&group.sha256!==hash))throw Error("Invalid category fingerprint");
     put(path,"application/json",body);
+    chapterByAsset.set("/app/"+path,"surgery/"+chapter.paper+"/"+chapter.id);
   }
   put(controller.file,"text/javascript",onlineController(controller.body.toString("utf8")));
   put(notes.file,"text/javascript",scopedAnnotations(notes.body.toString("utf8")));
@@ -90,6 +92,8 @@ export function loadNative(root) {
   const html=onlineIndex(index,offline.file);
   return {
     has:path=>path==="/app/"||assets.has(path),
+    chapterKeys:Object.freeze(chapterKeys),
+    chapterForAsset:path=>chapterByAsset.get(path),
     response(path,uid){
       if(path==="/app/")return {type:"text/html",body:html.replace("__READER_SCOPE__",readerScope(uid))};
       return assets.get(path);
