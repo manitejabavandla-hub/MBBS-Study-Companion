@@ -680,4 +680,8 @@ Verified e9f15e94 · Pages index and Upper GI matched main. All 30 Upper GI link
 
 09 Hernia · Reviewed 21 entries p. 21. Condensed L1, preserving both diagrams and repair tree. Put acute irreducibility and suspected strangulation first. Restored the 3M labels for S8A–E at combined-list depth. The rare unlettered Spigelian question retains its existing S8F anchor. HAQs skip Q6. Focused anatomy and operative notes retained. Index rebuilt unchanged.
 
-Next · Verify 09 and index, then 10 Abdominal wall, peritoneum and mesentery S1 p. 22. Shared urology reuse awaits Paper I coordination. AETCOM lacks separate HAQs. Student revision notes pending faculty review.
+09 · Verified 3f37358c. All 21 live links, continuous reading and branches passed both widths and modes. Index and chapter matched main.
+
+10 Abdominal wall, peritoneum and mesentery · Reviewed all nine entries against HAQs p. 22. Preserved the separate 3-mark Hippocratic facies and burst abdomen entries. Clarified resuscitation, investigations and source control. Restored raspberry tumour in the prompt. Index rebuilt unchanged.
+
+Next · Verify 10 and index, then 11 Gallbladder and pancreas L1A–C pp. 22–23. Shared urology reuse awaits Paper I coordination. AETCOM lacks separate HAQs. Student revision notes pending faculty review.
