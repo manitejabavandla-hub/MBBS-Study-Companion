@@ -2,7 +2,8 @@ import { initializeApp } from "firebase-admin/app";
 import { getAuth } from "firebase-admin/auth";
 import { buildServer } from "./http.mjs";
 import { sessions } from "./sessions.mjs";
-import { isAbsolute } from "node:path";
+import {fileURLToPath} from "node:url";
+import {productionConfig,ensureReviewedRelease} from "./production-config.mjs";
 import { loadNative } from "./native.mjs";
 
 process.umask(0o077);
@@ -11,17 +12,14 @@ const env = process.env;
 if (local && env.FIREBASE_AUTH_EMULATOR_HOST !== "127.0.0.1:9099") {
   throw Error("Local mode requires the loopback Auth emulator.");
 }
-if (!local && (env.FIREBASE_AUTH_EMULATOR_HOST || !isAbsolute(env.SESSION_DB || ""))) {
-  throw Error("Production requires an absolute SESSION_DB path and no emulator.");
-}
-const port = local ? 8812 : 8810;
-const origin = local ? "http://127.0.0.1:8812" : env.PUBLIC_ORIGIN;
-if (!origin || new URL(origin).origin !== origin || (!local && !origin.startsWith("https://"))) {
-  throw Error("Set PUBLIC_ORIGIN to the dedicated HTTPS origin without a trailing slash.");
-}
+const config=local?null:productionConfig(env,fileURLToPath(new URL("../",import.meta.url)));
+const port=local?8812:8810;
+const origin=local?"http://127.0.0.1:8812":config.origin;
+const native=local?(env.NATIVE_READER_ROOT?loadNative(env.NATIVE_READER_ROOT):null):loadNative(config.nativeRoot);
+if(!local)ensureReviewedRelease(native,config.reviewPath);
+// Initialize identity and personal-data storage only after release review succeeds.
 const auth = getAuth(initializeApp({projectId: local ? "demo-mbbs-local" : "mbbs-study-companion"}));
-const db = sessions(local ? ":memory:" : env.SESSION_DB);
-const native=env.NATIVE_READER_ROOT?loadNative(env.NATIVE_READER_ROOT):null;
+const db = sessions(local ? ":memory:" : config.dbPath);
 const server = buildServer({
   origin, db, local, native, adminUid:env.MBBS_ADMIN_UID||"",
   async verify(token) {

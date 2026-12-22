@@ -3,7 +3,10 @@ import assert from "node:assert/strict";
 import {buildServer} from "./http.mjs";
 import {sessions} from "./sessions.mjs";
 import {readerScope,membershipRevision,validateCatalog,onlineController,scopedAnnotations,onlineIndex,loadNative} from "./native.mjs";
-import {readFileSync} from "node:fs";
+import {readFileSync,readdirSync} from "node:fs";
+import {createHash} from "node:crypto";
+import {join} from "node:path";
+import {notes} from "./pages.mjs";
 
 test("native gate: no anonymous pages, cross-profile scope or legacy routes",async t=>{
   const now=Math.floor(Date.now()/1000),db=sessions(":memory:",()=>now);
@@ -15,6 +18,7 @@ test("native gate: no anonymous pages, cross-profile scope or legacy routes",asy
   const req=(path,cookie="",options={})=>fetch("http://127.0.0.1:"+server.address().port+path,{redirect:"manual",...options,headers:{cookie,...options.headers}});
   const post=(path,cookie,headers={})=>req(path,cookie,{method:"POST",headers:{origin,...headers}});
   const open=async(uid,cookie="")=>{const r=await post("/session/open",cookie,{authorization:"Bearer "+uid});return {status:r.status,cookie:(r.headers.get("set-cookie")||"").split(";")[0]}};
+  assert.equal(notes.size,0,"Native gateway must not load legacy answers");
   assert.equal((await req("/app/")).status,303);
   assert.equal((await req("/app/pages/test.json")).status,401);
   assert.equal((await req("/app/sw.js")).status,404);
@@ -51,6 +55,18 @@ test("native source transform preserves code and rejects changed template",()=>{
   if(!process.env.NATIVE_READER_ROOT)return;
   const native=loadNative(process.env.NATIVE_READER_ROOT);
   const html=native.response("/app/","first").body;
+  // Check the review inventory against independent full SHA-256 digests of
+  // the exact category response bytes of the pinned build.
+  const root=process.env.NATIVE_READER_ROOT;
+  const catalogName=readdirSync(root).find(name=>/^catalog-[a-f0-9]{16}\.js$/.test(name));
+  const catalog=JSON.parse(readFileSync(join(root,catalogName),"utf8").slice("globalThis.notesCatalog=".length,-1));
+  const hash=value=>createHash("sha256").update(value).digest("hex");
+  assert.deepEqual(native.releaseInventory,{sourceRef:catalog.ref,chapters:catalog.chapters.map(c=>({
+    key:"surgery/"+c.paper+"/"+c.id,
+    fingerprint:hash(JSON.stringify([c.title,c.number,c.groups.map(g=>[
+      g.type,hash(native.response("/app/"+g.asset,"first").body)])]))
+  }))});
+  assert.ok(Object.isFrozen(native.releaseInventory)&&Object.isFrozen(native.releaseInventory.chapters));
   assert.ok(html.includes(readerScope("first")));
   assert.ok(html.includes('name="membership-revision" content="'+membershipRevision(null)+'"'));
   assert.ok(!html.includes('rel="manifest"')&&!html.includes("offline-"));

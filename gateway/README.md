@@ -1,6 +1,6 @@
 # Private online reader
 
-This is an optional origin server for the existing Pages interface. It is **not live**. Never deploy a static copy of this directory or give the reverse proxy a document root containing the notes. Anyone can still obtain the current answers from public sources.
+This is the protected origin server in development. It is **not live**. The legacy Pages adapter is retained only for local emulator regression; a non-emulator entrypoint requires the continuous native reader and its private review record. Never deploy a static copy of this directory or give the reverse proxy a document root containing the notes. Anyone can still obtain the current answers from public sources.
 
 ## Trust boundary
 
@@ -20,10 +20,10 @@ For a real staging deployment use a dedicated HTTPS origin with no existing serv
 
 ```sh
 npm ci --prefix gateway --ignore-scripts --omit=optional
-PUBLIC_ORIGIN=https://reader.example.invalid SESSION_DB=/var/lib/mbbs/sessions.sqlite node gateway/server.mjs
+PUBLIC_ORIGIN=https://reader.example.invalid NATIVE_READER_ROOT=/private/mbbs-build/app SESSION_DB=/private/mbbs-data/sessions.sqlite RELEASE_REVIEW_FILE=/private/mbbs-data/review.json node gateway/server.mjs
 ```
 
-Replace the example origin with the approved TLS endpoint. Bind the proxy only to the correct host and forward all requests to 127.0.0.1 port 8810. Disable proxy caching and redact authorization headers, cookies and URL parameters from logs. Register the new domain in Firebase Auth. Never run with emulator variables or the local test flag in production. Validate strict headers, Google popup, mail links and session expiration through the real reverse proxy. Add monitoring, per-IP edge rate limits with campus NAT in mind and resource limits. The included process counters are basic throttles. Validate Firebase quotas and simulate the expected peak load before inviting 250 students. Active browser pulses alone could mean around ten Firebase user lookups per second with 250 simultaneous readers.
+Complete [the protected release checklist](../PROTECTED_RELEASE.md) before starting. The real entrypoint fails closed without a dedicated HTTPS origin, native build outside the checkout, private service-owned build/data directories, secure regular database/review files and a matching review record. It validates loaded category bytes, not a second copy of the source. Local emulator operation is unchanged. Replace the example origin with the approved TLS endpoint. Bind the proxy only to the correct host and forward all requests to 127.0.0.1 port 8810. Disable proxy caching and redact authorization headers, cookies and URL parameters from logs. Register the new domain in Firebase Auth. Never run with emulator variables or the local test flag in production. Validate strict headers, Google popup, mail links and session expiration through the real reverse proxy. Add monitoring, per-IP edge rate limits with campus NAT in mind and resource limits. The included process counters are basic throttles. Validate Firebase quotas and simulate the expected peak load before inviting 250 students. Active browser pulses alone could mean around ten Firebase user lookups per second with 250 simultaneous readers.
 
 ## Migration before protected release
 
@@ -44,9 +44,9 @@ The optional absolute `NOTES_ROOT` points to a private pinned content checkout. 
 
 The separate capacity.test.mjs checks 250 simulated accounts and persistent SQLite restart. It does not establish Firebase lookup throughput or peak network capacity.
 
-## Native continuous reader (optional development mode)
+## Native continuous reader (required for a live entrypoint)
 
-Set absolute NATIVE_READER_ROOT to the app/ directory within a verified, privately generated web-app build. Use a fresh HTTPS origin without any preexisting service worker. The gateway verifies content-addressed assets, serves only allowlisted files and scopes annotations and reading positions by account. It disables legacy HTML routes and offline downloads. The account panel directs active readers to /app/. Do not host the underlying build directory directly. Retain public and guest local data, transfer annotations explicitly through backup files. The new native gate tests run with npm test; set NATIVE_READER_ROOT to test startup against a real build. Browser/physical validation and live hosting are not complete. Never deploy before testing identity switches, logout, waiting browser, network loss, all category routes and storage migration.
+Set absolute NATIVE_READER_ROOT to the app/ directory within a verified, privately generated web-app build. Native mode no longer loads legacy medical HTML at startup. Use a fresh HTTPS origin without any preexisting service worker. The gateway verifies content-addressed assets, serves only allowlisted files and scopes annotations and reading positions by account. It disables legacy HTML routes and offline downloads. The account panel directs active readers to /app/. Do not host the underlying build directory directly. Retain public and guest local data, transfer annotations explicitly through backup files. The new native gate tests run with npm test; set NATIVE_READER_ROOT to test startup against a real build. Browser/physical validation and live hosting are not complete. Never deploy before testing identity switches, logout, waiting browser, network loss, all category routes and storage migration.
 
 The optional native-mode /session/profile endpoint is owner-only, active-lease gated and version checked. It stores bounded personal snapshots in the same private SQLite database. Never expose this DB or log snapshot bodies. Client integration is implemented and loopback-tested; production hosting, real accounts and device tests remain required. No private cloud sync is live.
 

@@ -1,5 +1,5 @@
 import { createServer } from "node:http";
-import { landing, notes, renderPage, scripts } from "./pages.mjs";
+import { landing, notes, renderPage, scripts, loadLegacy } from "./pages.mjs";
 import { lifetime } from "./sessions.mjs";
 import { readerScope, membershipRevision } from "./native.mjs";
 import {adminLanding,adminAccount} from "./admin.mjs";
@@ -8,6 +8,7 @@ import {normalizeProfile,maxProfileBytes} from "./profile-codec.mjs";
 import {createAccessPolicy} from "./chapter-access.mjs";
 
 export function buildServer({ origin, db, verify, stillValid, local = false, native = null, adminUid = "", testMembership = null, testBeta = null }) {
+  if(!native)loadLegacy();
   if(adminUid&&!/^[A-Za-z0-9_-]{1,128}$/.test(adminUid))throw Error("Invalid administrator configuration");
   // Separate synthetic payment and private-beta fixtures; neither is enabled by the real entrypoint.
   if(testBeta!==null&&(testMembership!==null||!adminUid||typeof testBeta.targetExists!=="function"||

@@ -134,15 +134,23 @@ export function loadNative(root) {
   validateCatalog(data,font.file);
   const assets=new Map(),chapterByAsset=new Map();
   const chapterKeys=data.chapters.map(c=>"surgery/"+c.paper+"/"+c.id);
+  const chapterFingerprints=[];
   const put=(path,type,body)=>assets.set("/app/"+path,{type,body});
-  for(const chapter of data.chapters)for(const group of chapter.groups) {
-    const path=group.asset;
-    if(!/^pages\/[a-zA-Z0-9-]+-[a-f0-9]{16}\.json$/.test(path)||assets.has("/app/"+path))throw Error("Unexpected category path");
-    const body=read(path),hash=sha(body);
-    if(!path.endsWith("-"+hash.slice(0,16)+".json")||(group.sha256&&group.sha256!==hash))throw Error("Invalid category fingerprint");
-    put(path,"application/json",body);
-    chapterByAsset.set("/app/"+path,"surgery/"+chapter.paper+"/"+chapter.id);
+  for(const chapter of data.chapters){
+    const key="surgery/"+chapter.paper+"/"+chapter.id;
+    const fingerprints=[];
+    for(const group of chapter.groups) {
+      const path=group.asset;
+      if(!/^pages\/[a-zA-Z0-9-]+-[a-f0-9]{16}\.json$/.test(path)||assets.has("/app/"+path))throw Error("Unexpected category path");
+      const body=read(path),hash=sha(body);
+      if(!path.endsWith("-"+hash.slice(0,16)+".json")||(group.sha256&&group.sha256!==hash))throw Error("Invalid category fingerprint");
+      put(path,"application/json",body);
+      chapterByAsset.set("/app/"+path,key);
+      fingerprints.push([group.type,hash]);
+    }
+    chapterFingerprints.push(Object.freeze({key,fingerprint:sha(JSON.stringify([chapter.title,chapter.number,fingerprints]))}));
   }
+  const releaseInventory=Object.freeze({sourceRef:data.ref,chapters:Object.freeze(chapterFingerprints)});
   put(controller.file,"text/javascript",onlineController(controller.body.toString("utf8")));
   put(notes.file,"text/javascript",scopedAnnotations(notes.body.toString("utf8")));
   put(catalog.file,"text/javascript",catalog.body);
@@ -158,6 +166,7 @@ export function loadNative(root) {
   return {
     has:path=>path==="/app/"||assets.has(path),
     chapterKeys:Object.freeze(chapterKeys),
+    releaseInventory,
     chapterForAsset:path=>chapterByAsset.get(path),
     response(path,uid,membership=null){
       if(path==="/app/"){

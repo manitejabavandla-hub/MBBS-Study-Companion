@@ -1,0 +1,71 @@
+# Protected reader release checklist — 22 December 2026 IST
+
+Status: **development only; do not deploy yet**. The existing public reader stays unchanged. No payment provider, billable service, cloud account, production credentials or real student data are involved in this checkpoint.
+
+## 1. Decide on the staging host
+
+- Use an approved trusted Linux host with Node 24, persistent local disk, a dedicated HTTPS origin and a dedicated unprivileged service user. Run one gateway process against one local SQLite database. The current public Cloudflare static deployment cannot run this Node/SQLite gateway as-is.
+- No new spending, billing-plan change, or account creation without owner authorization. If no suitable existing host is available, stop at local validation and evaluate free alternatives against their actual limits, persistent-storage guarantees and security policies.
+- Establish Application Default Credentials with least-privilege Firebase Auth read access in the existing project. Avoid exported service-account keys; never send credentials, tokens, cookies or UID lists through chat, GitHub, logs or test artifacts. Keep actual Firebase sign-in providers and authorized domains under owner control.
+- Restrict staging access to controlled testers at the trusted HTTPS boundary; the current application allows any verified Google/password account to open a reader lease. Do not invite the full student group before proxy, account, privacy and capacity checks pass. Do not treat the loopback-only beta or synthetic subscription fixture as a live entitlement system.
+
+## 2. Prepare one immutable, private release
+
+- Build from the tested web-app source and pinned content source using the existing build workflow. Verify clinical/source inventory, complete GitHub CI and build digest. No unreviewed answers, generated medical bundles, or private review records go into a public repo or public artifact.
+- Review answers, figures, question-bank rights, assets and clinical accuracy with the authors and qualified reviewers. See CONTENT_RIGHTS_AUDIT.md. Current public Surgery material and earlier downloads cannot be recalled. Do not make up approval/evidence IDs or remove attribution. A chapter-level review record is an operator checklist, not independent proof of rights or accuracy.
+- Put the compiled app directory, data folder and review record outside source checkout and any static document root. Service-owned build and data directories must be inaccessible to group/other users (0700); the review JSON and existing SQLite database/sidecars must be private regular files (0600), not symlinks or hard links. Do not share them through a proxy or serve them as static files.
+- Run preflight with the real record. Example (paths are placeholders; no approval record is supplied here):
+
+```sh
+umask 077
+node gateway/release-preflight.mjs /private/mbbs-build/app /private/mbbs-data/review.json
+```
+
+  Review blockers on the trusted host. A nonzero exit prohibits startup; do not work around it. The gateway now checks the exact loaded content inventory against the same review record before Firebase initialization or opening the profile database. Old review records matching the existing chapter fingerprint format remain compatible. Re-run preflight whenever notes change.
+
+## 3. Start only after verified CI, infrastructure and review
+
+```sh
+npm ci --prefix gateway --ignore-scripts --omit=optional
+PUBLIC_ORIGIN=https://reader.example.invalid \
+NATIVE_READER_ROOT=/private/mbbs-build/app \
+SESSION_DB=/private/mbbs-data/sessions.sqlite \
+RELEASE_REVIEW_FILE=/private/mbbs-data/review.json \
+node gateway/server.mjs
+```
+
+Use the approved real origin, never a placeholder. Port 8810 is loopback only. Proxy to that origin service without a document root, caching, range export or directory listings. Use TLS, host validation, redacted access logs, request size/time limits and abuse controls appropriate for campus NAT. Never expose port 8810 directly. Do not set the local emulator flag or Auth emulator environment in a live service. Verify no legacy HTML path, offline service worker, secret file, SQLite file or private build directory is served.
+
+Before onboarding, agree privacy disclosures, retention, account-deletion/support procedures and accessible exports. Back up the separate private profile database with a consistent SQLite snapshot; for an initial rehearsal stop the disposable service, make a private copy, run integrity_check and restore it to a separate disposable database. Verify annotations, revisions and tombstones, and invalidate copied reader sessions before restoration. Do not replace a real database or restore deleted profiles without authorization and reconciliation. Encrypt host disks and backups through approved host controls. Test restoration and retention before real data is accepted. No backup or restore of real data has been attempted.
+
+## 4. Physical-device sync acceptance (owner action once staging exists)
+
+Use two real devices, a dedicated test Firebase identity, a separate test identity, and a third browser profile. Record device/browser, stage, result, date and safe error text only. Do not share actual addresses, credentials, action links, UIDs, profile content or patient details.
+
+| Check | Expected outcome | Current status |
+|---|---|---|
+| A: iPad Safari, verified Google or email/password sign-in | Subjects opens after verified auth | Not run against private host |
+| A: mark text, add a note, draw with stylus; enable cloud sync, Sync now | Saved confirmation; export personal backup before testing conflicts | Not run physically |
+| B: iPhone Safari or Android Chrome, same account while A reads | Waiting/blocked; direct answer request denied | Not run physically |
+| A: End reading, B: enter and sync | B receives prior reading position, preferences and annotations; review any conflict explicitly | Not run physically |
+| B: same edition and geometry | Ink appears when layout matches; different geometry hides ink without discarding drawing | Not run physically |
+| B: modify text and ink, sync, end; reopen A | A receives B's edits; prior edits preserved | Not run physically |
+| C: third registered browser for same account | Registration refused until a legitimate slot is removed | Not run physically |
+| Independent verified test account on a browser | Cannot access A/B's profile or reading lease; no annotations copied | Not run physically |
+| Offline switch, background/resume, logout, disposable account disable | Stock reader hides/clears answers after existing checks; no private answer cache, copied responses cannot be recalled | Not run physically |
+| Pencil/finger, palm contact, rotation and Scroll mode | Stylus-only rejects touch drawing; Scroll allows navigation; backup and existing marks retained | Not run physically |
+
+Never clear browser storage to troubleshoot. Preserve guest data separately and use explicit backup/import; cloud sync is opt-in. Check physical Safari standalone mode where appropriate; the protected reader does not advertise offline downloads. A real device is different from Playwright WebKit simulation. Do not claim physical synchronization until owner observes all required flows.
+
+## 5. Go/no-go checklist
+
+- [ ] Full latest CI, exact build and dependency review.
+- [ ] Rights/clinical review matching the actual release and medical authors' approval of private migration.
+- [ ] Approved no-cost host, TLS, reverse proxy, Firebase domain and least-privilege identity checks.
+- [ ] Real account verification/reset and physical-device matrix above.
+- [ ] Actual proxy load and Firebase quota measurements, including expected peak readers and account registration bursts.
+- [ ] Database backup/restore, privacy, deletion and support procedures.
+- [ ] Review public copies/history and coordinate any migration; don't alter main or the public reader independently.
+- [ ] Noncharging controlled pilot (5–10 users) only after above checks, then expand deliberately.
+
+A device lease limits registered browser profiles and active reader access, not physical hardware or copying. Firebase may accept more sign-ins than the reader. Never promise DRM or instantaneous removal of delivered content. No billing or commercial access is authorized.

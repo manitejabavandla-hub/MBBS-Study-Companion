@@ -38,3 +38,8 @@ Synthetic SQLite subscription ledger added for loopback only. It is not a provid
 The development loopback experiment now refreshes its server-derived display revision at every native session heartbeat, drops the displayed answer when effective access changes and reloads the reader shell. Category requests remain independently checked, without trusting revision headers sent by a client. Expired students retain free access and personal data. The structural catalog allowlist rejects unexpected answer/reference fields and duplicate IDs before the private server starts. These checks do not approve published content, create a real payment integration, or recall prior downloads. A real entitlement source, infrastructure, legal/clinical review and staging remain required.
 
 A non-charging private-beta grant prototype is separate from the synthetic payment ledger. It uses a durable scoped, expiring, versioned SQLite record plus a private change audit, and an explicitly injected loopback-only owner API. This is not a live grant system or a purchase. A matching owner UI has been implemented under the explicit local-only gate; real target lookup, retention, hosting, source rights and deployment boundaries need review; payment reconciliation remains separately required.
+
+
+## Protected release startup gate — 22 December 2026
+
+Real gateway startup now requires the native continuous reader, dedicated HTTPS origin, private service-owned filesystem paths and a matching content-review record. The local emulator and synthetic memberships remain separate. See [PROTECTED_RELEASE.md](PROTECTED_RELEASE.md). This is an operational gate, not a clearance, pricing decision, or deployment; the current public notes remain public.
