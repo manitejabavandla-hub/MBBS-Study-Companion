@@ -46,8 +46,12 @@ def home(page):
     assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
     assert page.evaluate("async()=>!navigator.serviceWorker.controller&&(await caches.keys()).length===0")
 
-def enter(page):
+def enter(page, *, returning=False):
     page.locator("#account-open").click()
+    if returning:
+        # Pulling a newer copy deliberately reloads the reader. Wait for
+        # acknowledgement on the settled document before evaluating its DOM.
+        expect(page.locator("#pilotSyncHint")).to_have_text("Synced.",timeout=20000)
     home(page)
 
 def stop(page):
@@ -164,7 +168,7 @@ def run(browser):
     second=check_transfer(b,2)
     assert second>first
     stop(b)
-    enter(a)
+    enter(a,returning=True)
     wait_for_home_copy(a,"1 text mark · 2 strokes")
     home(a)
     assert check_transfer(a,2)==second
@@ -179,8 +183,7 @@ def run(browser):
     a.evaluate("dispatchEvent(new Event('offline'))")
     expect(a.locator("#account-open")).to_be_visible()
     expect(a.locator(".question")).to_have_count(0)
-    enter(a)
-    expect(a.locator("#pilotSyncHint")).to_have_text("Synced.")
+    enter(a,returning=True)
     expect(a.locator(".pilotStatus strong")).to_have_text("1 text mark · 2 strokes")
     a.locator("#readerAccount").click()
     expect(a.locator("#profileStatus")).to_have_text("Synced.")
@@ -189,7 +192,7 @@ def run(browser):
     expect(a.locator("#handoffWarning")).to_be_visible()
     a.locator("#leaveLocal").click()
     expect(a.locator("#account-open")).to_be_visible()
-    enter(b)
+    enter(b,returning=True)
     wait_for_home_copy(b,"1 text mark · 2 strokes")
     assert check_transfer(b,2)>=second
     # Each browser engine uses a disposable, separate Wrangler store.
