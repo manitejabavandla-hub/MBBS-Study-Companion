@@ -1,0 +1,22 @@
+# Commercial release plan — decision record
+
+22 December 2026. The owner intends to offer university theory notes across MBBS years, initially Surgery, followed by ENT and Ophthalmology. Preserve the existing continuous reader, profiles, private annotations and account protections. First five chapters free; remaining chapters require paid access. **Provisional interpretation:** five per subject in canonical order, not five per paper. This is not a live product offer. Price, billing period, cancellation/refund rules, exact coverage, future plans and student access during beta remain undecided.
+
+## Release sequence
+
+1. Finish native-reader, emulator and device validation; select a permitted private host with durable storage. Preserve current public reader and medical authors' work during development.
+2. Resolve content rights and private source workflow. The current public repository contains an MIT LICENSE and describes itself as open source. Preserve existing notices and previously granted rights for material covered by that license. Review applicability to notes, author contributions, textbook excerpts, figures and font assets before monetizing. Do not remove a license or alter visibility/history unilaterally. Future restricted material must originate in an approved private repository/storage; never commit it to public main, public build artifacts or a public static site. Coordinate a separate private canonical source with both medical-content authors before changing the existing main-source contract. Existing downloads/forks cannot be recalled.
+3. Build server-authorized chapter tiers using stable subject/paper/chapter IDs. The preview is an explicit list (not the first five items in any arbitrary sorted view). Free users can create a profile and read full preview answers. Every category JSON, answer export, search index, diagram, direct URL, alternate route and offline cache must obey the same entitlement boundary. Catalog may expose safe chapter metadata only. Do not put paid answer bodies in public assets. Retain student data if subscription expires; allow personal export without premium reading access.
+4. Separate authentication from subscription entitlement. Trust only server verified account/lease and server-managed entitlement records; grant after a verified provider webhook or reconciled transaction, never client success callback or screenshot. Idempotency, replay checks, account binding, expiry, cancellation, refunds and revocation need tests. Keep access scope flexible (all subjects or subject-specific). No payment provider is selected and no live checkout, charges, keys or merchant account is created.
+5. Prototype payment lifecycle with synthetic events only. Once price/terms are approved and private hosting is tested, compare appropriate Indian payment providers including Razorpay, confirm current subscription fees and merchant eligibility/KYC, prepare consumer terms, cancellation, privacy, tax and grievance/support procedures. Obtain professional review as appropriate. Never store card/UPI credentials. The existing Firebase Spark development constraint remains. Zero-cost development is the goal, but a real payments business may incur transaction fees, taxes and hosting costs. GitHub Pages must not host the commercial transaction site (see terms).
+6. Pilot with 5–10 students under non-charging test access; expand to 25–50 after security and payment sandbox tests; launch paid access only after live payment reconciliation, refunds and account/reader tests pass.
+
+## Development policy prototype
+
+`gateway/chapter-access.mjs` is a pure server policy helper; `gateway/chapter-access.test.mjs` validates the preview set, verified active session, scoped and all-subject grants, expiry, revoked/refunded grants, account isolation, stable ordering and configuration rejection. It deliberately has no HTTP integration or payment/entitlement storage. Only integrate in the protected gateway when a trusted entitlement source and the full asset boundary are ready. The current free preview list refers to the actual published Paper I chapter anchors ch1–ch5. Future subjects require explicitly configured preview IDs. No live reading restriction was enabled.
+
+Sources to review before launch:
+- https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+- https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository
+- https://razorpay.com/pricing/
+- https://razorpay.com/subscriptions/

@@ -53,3 +53,7 @@ The optional native-mode /session/profile endpoint is owner-only, active-lease g
 Profile sync UI is opt-in on each browser. Polls every 45 seconds while visible, checks on home and attempts final sync before releasing the lease. It is not background sync when the app is closed. Explicit conflict choices recheck the reviewed version. Cloud deletion leaves a revision tombstone, local annotations remain. Test with two independent browser profiles and account switching before release. Keep backups; local storage rollback after quota errors is best effort. The app server operator can read profile payloads and must provide retention and account-deletion procedures. Never store clinical patient data.
 
 Optional MBBS_ADMIN_UID is one verified owner UID supplied in the private host environment. The admin panel shows aggregate current reader registrations and cloud profile counts only. Recent login is required to clear one student's browser slots; no notes or account records are deleted. Manage disabled users in Firebase Console. No third-party tracking is enabled. Do not log authorization or target UID headers. The server-side owner allowlist is independent of the Firestore test-directory role.
+
+## Future commercial access
+
+See [COMMERCIAL_RELEASE.md](../COMMERCIAL_RELEASE.md). The pure chapter-access policy helper is deliberately not connected to the gateway yet. Do not use client assertions as paid entitlements or publish premium answers through static assets. Preserve prior license rights and existing data.

@@ -2,6 +2,13 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Freemium product direction
+
+- Owner intends to cover all MBBS subjects, adding ENT and Ophthalmology, first five chapters free and remaining content unlocked by subscription. See [commercial release plan](COMMERCIAL_RELEASE.md). Five per subject rather than per paper is a provisional interpretation; pricing, coverage and billing cadence are not approved. No charges, provider setup, new paid service, billing changes or public paywall.
+- Inspected medical main d6ec900ccea2, web-app b13ede4 and dev/firebase-auth 10037d5. Source Paper I has 23 chapters; verified the actual stable IDs ch1–ch5 for the proposed preview. Public repository LICENSE is MIT and README describes open source. Preserve existing licensed rights, coordinate future restricted content privately, do not alter medical files, source contract, visibility or history without owner/author coordination.
+- Added a pure chapter access-policy helper and regression tests on the development branch. 8/8 policy groups passed in connector JS runtime. Tests cover free/locked, verified active session, valid/expired/refunded/wrong-account grants, subject scope, unknown routes, reordering and configuration errors. No live HTTP integration, payment processor or trusted entitlement persistence yet. The existing native gateway remains the foundation. All user data and production remain unchanged.
+- Existing CI 50929293314: account/backup, gateway unit and native compile/gateway checks passed; Firebase/browser integration still running at inspection. Do not claim a protected beta or public commercial release is ready.
+
 ## 22 December 2026 · Native browser validation fixture
 
 - Added a loopback-only fixture with synthetic identities and in-memory SQLite, and Chromium/WebKit browser tests of the compiled native reader. Tests exercise two registered browser slots, third-browser refusal, account-scoped annotations, consented snapshot upload, second-browser restore of reading location and annotations, competing edits, explicit cloud choice, account isolation, cloud deletion and offline lock. No real Firebase accounts or production traffic. Fixture must never be deployed. Full browser tests still need actual successful CI results.
