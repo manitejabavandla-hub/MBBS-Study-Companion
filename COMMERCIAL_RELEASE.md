@@ -20,3 +20,7 @@ Sources to review before launch:
 - https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository
 - https://razorpay.com/pricing/
 - https://razorpay.com/subscriptions/
+
+## Rights review
+
+See [CONTENT_RIGHTS_AUDIT.md](CONTENT_RIGHTS_AUDIT.md). Run private preflight before commercial deployment; it does not replace legal or medical review. Neither AI authorship nor inline SVG nor prior public access proves clearance. Preserve notices and review HAQ rights specifically. No payment connection yet.

@@ -54,6 +54,8 @@ test("native source transform preserves code and rejects changed template",()=>{
   assert.ok(html.includes(readerScope("first")));
   assert.ok(!html.includes('rel="manifest"')&&!html.includes("offline-"));
   assert.equal(native.has("/app/sw.js"),false);
+  assert.match(native.response("/app/font-license.txt","first").body.toString(),/SIL OPEN FONT LICENSE/);
+  assert.match(native.response("/app/software-license.txt","first").body.toString(),/MIT License/);
   assert.equal(native.has("/app/../theory.html"),false);
 });
 

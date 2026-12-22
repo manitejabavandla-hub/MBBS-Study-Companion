@@ -2,6 +2,12 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Preliminary content rights audit
+
+- Inspected pinned medical main d6ec900ccea2, all 32 canonical answer files: 54 chapters (23+31), 535 entries, 169 inline SVG elements; no embedded media tags in article bodies. 54 reference sections; 41 mention SRB, others cite Maheshwari. HAQ question wording, arrangement and stars require separate rights review. Caveat OFL notice exists. No textbook comparison, visual similarity review, author prompt audit or legal clearance. See CONTENT_RIGHTS_AUDIT.md.
+- Added private commercial review preflight and tests. 8 pure policy test groups passed in connector runtime; CLI and native license-route tests require CI execution. Preserved original MIT and OFL notices in optional native reader. No license changes, live payments or deployment.
+- Last observed CI 50929293314: validation job passed including Auth/Firestore emulators and privacy test; native job failed awaiting profile conflict panel. Still a release blocker. No medical main, public reader, billing or live settings modified.
+
 ## 22 December 2026 · Freemium product direction
 
 - Owner intends to cover all MBBS subjects, adding ENT and Ophthalmology, first five chapters free and remaining content unlocked by subscription. See [commercial release plan](COMMERCIAL_RELEASE.md). Five per subject rather than per paper is a provisional interpretation; pricing, coverage and billing cadence are not approved. No charges, provider setup, new paid service, billing changes or public paywall.
