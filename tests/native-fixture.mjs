@@ -2,10 +2,17 @@
 import {buildServer} from "../gateway/http.mjs";
 import {sessions} from "../gateway/sessions.mjs";
 import {loadNative} from "../gateway/native.mjs";
+import {testSubscriptions} from "../gateway/test-subscriptions.mjs";
 if(process.env.MBBS_NATIVE_FIXTURE!=="1"||!process.env.NATIVE_READER_ROOT)throw Error("Explicit local fixture required");
 const origin="http://127.0.0.1:8814";
 const db=sessions(":memory:"),native=loadNative(process.env.NATIVE_READER_ROOT);
+const membership=process.env.MBBS_MEMBERSHIP_FIXTURE==="1"?testSubscriptions(":memory:"):null;
+if(membership){
+  membership.bind("synthetic-contract","test-other","all");
+  membership.apply({eventId:"synthetic-event",contract:"synthetic-contract",seq:1,status:"active",validUntil:Date.now()+3600000});
+}
 const server=buildServer({origin,local:true,db,native,adminUid:"test-owner",
+  testMembership:membership?{lookup:uid=>membership.lookup(uid)}:null,
   verify:async token=>["test-student","test-other","test-owner"].includes(token)?{
     uid:token,email_verified:true,auth_time:Math.floor(Date.now()/1000),firebase:{sign_in_provider:"password"}}:null,
   stillValid:async()=>true});

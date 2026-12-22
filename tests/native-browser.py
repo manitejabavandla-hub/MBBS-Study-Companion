@@ -139,11 +139,37 @@ def run(browser):
     finally:
         for ctx in (a,b,c,other):ctx.close()
 
+def membership_run(browser):
+    a,pa=page_for(browser)
+    b,pb=page_for(browser)
+    try:
+        opened(a,"test-student",204)
+        enter(pa)
+        pa.goto(ORIGIN+"/app/#surgery/1")
+        expect(pa.locator('a[href="#surgery/1/ch1"]')).to_contain_text("Free chapter")
+        expect(pa.locator('a[href="#surgery/1/ch6"]')).to_contain_text("Premium · locked")
+        pa.locator('a[href="#surgery/1/ch6"]').click()
+        expect(pa.get_by_text("Payments are not available",exact=False)).to_be_visible()
+        pa.goto(ORIGIN+"/app/#surgery/1/ch6/SAQ")
+        expect(pa.get_by_text("Premium chapter",exact=True)).to_be_visible()
+        pa.goto(ORIGIN+"/app/#surgery/1/ch1/LAQ")
+        expect(pa.locator(".question").first).to_be_visible()
+        opened(b,"test-other",204)
+        enter(pb)
+        pb.goto(ORIGIN+"/app/#surgery/1")
+        expect(pb.locator('a[href="#surgery/1/ch6"]')).to_contain_text("Premium · unlocked")
+        pb.goto(ORIGIN+"/app/#surgery/1/ch6")
+        pb.locator('a[href^="#surgery/1/ch6/"]').first.click()
+        expect(pb.locator(".question").first).to_be_visible()
+        print("PASS free/premium labels, deep links and synthetic paid account")
+    finally:
+        a.close();b.close()
+
 if __name__=="__main__":
     assert os.environ.get("NATIVE_READER_ROOT")
     with sync_playwright() as p:
-        for engine in (p.chromium,p.webkit):
-            env={**os.environ,"MBBS_NATIVE_FIXTURE":"1"}
+        for engine,paid in ((p.chromium,False),(p.webkit,False),(p.chromium,True),(p.webkit,True)):
+            env={**os.environ,"MBBS_NATIVE_FIXTURE":"1","MBBS_MEMBERSHIP_FIXTURE":"1" if paid else "0"}
             server=subprocess.Popen(["node",str(ROOT/"tests/native-fixture.mjs")],cwd=ROOT,env=env)
             try:
                 for _ in range(100):
@@ -153,7 +179,7 @@ if __name__=="__main__":
                     except OSError:time.sleep(.1)
                 else:raise RuntimeError("Loopback native fixture unavailable")
                 browser=engine.launch()
-                try:run(browser)
+                try:(membership_run if paid else run)(browser)
                 finally:browser.close()
             finally:
                 server.terminate();server.wait(timeout=10)

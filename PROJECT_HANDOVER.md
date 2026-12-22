@@ -2,6 +2,11 @@
 
 Updated 22 December 2026 IST. GitHub is authoritative. Start every session by reading this file on the active branch, fetching the latest commits for main and the development branch, and reviewing [draft PR #1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/pull/1). Check the separate reader branch before touching its files. Never write credentials, personal data or action links here.
 
+## 22 December 2026 · Synthetic subscription ledger
+
+- Added private SQLite test ledger with immutable contract/account binding, event ID replay checks, monotonic synthetic event revisions, expiry/refund/revocation and denial of older state after a refund. No HTTP mutation route or live payment verifier. Real provider event ordering must be reconciled from authenticated provider state, not assumed to match synthetic sequence numbers. Only loopback fixture consumes this ledger.
+- Added Node regression and membership-mode Chromium/WebKit cases for free chapters, locked deep links, and synthetic paid account. JS syntax checked, actual test suite pending. No payment provider, purchase button, real money, live settings, main or web-app changes.
+
 ## 22 December 2026 · Local membership interface
 
 - Added free, locked and unlocked chapter labels and a minimal premium screen to the continuous reader adapter in local membership experiment only. Server derives display hints, category requests remain independently authorized. Deep links to locked chapters display the membership screen; direct HTTP 402 receives the same UI. No price, checkout or live paywall. Disabled answer memory cache and prefetch in membership experiment. Already displayed premium pages still require entitlement revocation handling before commercial use.
