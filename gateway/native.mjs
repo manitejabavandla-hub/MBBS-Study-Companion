@@ -30,6 +30,8 @@ export function onlineController(s) {
   }
 `+s.slice(to);
   s=once(s,"if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});","");
+  // Inert metadata works under the pinned reader's script-src 'self' policy.
+  s="globalThis.membershipPreview=JSON.parse(decodeURIComponent(document.querySelector('meta[name=\\\"membership-preview\\\"]').content));\n"+s;
   // The snapshot only supplies display labels. The gateway still authorizes bytes.
   s=once(s,"function menu(r){",`function membershipStatus(c){
     const map=globalThis.membershipPreview;
@@ -118,8 +120,8 @@ export function loadNative(root) {
     chapterForAsset:path=>chapterByAsset.get(path),
     response(path,uid,membership=null){
       if(path==="/app/"){
-        const encoded=JSON.stringify(membership).replaceAll("<","\\u003c");
-        return {type:"text/html",body:html.replace("__READER_SCOPE__",readerScope(uid)).replace("<title>","<script>globalThis.membershipPreview="+encoded+"</script><title>")};
+        const encoded=encodeURIComponent(JSON.stringify(membership));
+        return {type:"text/html",body:html.replace("__READER_SCOPE__",readerScope(uid)).replace("<title>",'<meta name="membership-preview" content="'+encoded+'"><title>')};
       }
       return assets.get(path);
     }
