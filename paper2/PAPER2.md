@@ -654,4 +654,6 @@ Six entries. Both starred USG prompts are under Q1 including the 3-mark EUS focu
 
 Verified e9f15e94 · Pages index and Upper GI matched main. All 30 Upper GI links, open entries and tree connectors passed both modes at 360 and 1280 px.
 
-Next · Continue 04 Upper GI S15 Mallory–Weiss syndrome on p. 18 and remaining audits through 11. AETCOM lacks a separate question list. Shared urology reuse awaits coordination with Paper I. Student revision notes pending faculty review.
+04 Upper GI · S15–23 (12 entries) reviewed against HAQs p. 18 and SRB printed pages in each answer. Emergency priorities, investigations within management, treatment decisions, teapot stomach drawing, GIST histology, bariatric complications and GAVE patterns updated. S19 retains the 6/3 annotation. S22B remains sign-focused. Index rebuilt, unchanged.
+
+Next · Verify Upper GI S15–23 and index on Pages, then 05 Small intestine and large intestine S1 abdominal TB, p. 18. AETCOM has no separate HAQs. Shared urology reuse awaits coordination with Paper I. Student revision notes pending faculty review.
