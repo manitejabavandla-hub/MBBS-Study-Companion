@@ -664,4 +664,8 @@ Verified e9f15e94 · Pages index and Upper GI matched main. All 30 Upper GI link
 
 06 Intestinal obstruction · Reviewed p. 19 L1A/B and S2–9 including S7A–D. Trimmed repetitive LAQ text, retaining both trees, diagram, urgent decisions, contrast timings and operative steps. Preserved named diagnostic subparts. S4 and S9 stay focused on causes. 13 index links to 12 distinct answers, 6 figures, 9 trees. Rebuilt index unchanged.
 
-Next · Verify Chapter 06 and index on Pages, then 07 Appendix L1A–C p. 19. Shared urology reuse awaits Paper I coordination. AETCOM lacks separate HAQs. Student revision notes pending faculty review.
+06 · Verified e03ea0dc on Pages. Index and chapter matched main. All 13 links, 12 distinct targets, continuous reading and connected trees passed at 360 and 1280 px in both modes.
+
+07 Appendix · Reviewed HAQs p. 19 L1A–C and S2–4. Condensed the essay around the two original anatomical sketches and connected trees, including acute pain mimics. L1 and S2 cross-reference the explicit tests. S3 and S4 group investigations inside management. Rebuilt index unchanged.
+
+Next · Verify Chapter 07 and index on Pages, then 08 Rectum and anal canal L1 p. 20. Shared urology reuse awaits Paper I coordination. AETCOM lacks separate HAQs. Student revision notes pending faculty review.
