@@ -64,6 +64,22 @@ def run(browser):
           if(storeMark(uid,mark))throw Error("Fixture mark not saved");
           return uid;
         }""")
+        # Freehand page ink is scoped to this account, locally backed up and
+        # deliberately excluded from the current text-annotation cloud schema.
+        pa.locator("#draw").click()
+        layer=pa.locator(".question .pageInk").first
+        expect(layer).to_be_visible()
+        box=layer.bounding_box()
+        pa.mouse.move(box["x"]+30,box["y"]+65)
+        pa.mouse.down()
+        pa.mouse.move(box["x"]+90,box["y"]+71,steps=7)
+        pa.mouse.up()
+        expect(layer.locator("path")).to_have_count(1)
+        drawing_key=prefix+"page-ink-v1-"+uid
+        drawing=pa.evaluate("(key)=>localStorage.getItem(key)",drawing_key)
+        assert drawing and pa.evaluate("backupData().freehand.length")==1
+        assert not pa.evaluate("(key)=>localStorage.getItem(key)","mbbs-page-ink-v1-"+uid)
+        pa.locator("#drawDone").click()
         pa.goto(ORIGIN+"/app/#subjects")
         expect(pa.locator("h1")).to_have_text("Subjects")
         pa.evaluate("(key)=>localStorage.setItem(key,'dark')",prefix+"theme")
@@ -75,6 +91,7 @@ def run(browser):
         assert first["payload"]["settings"]["theme"]=="dark"
         assert first["payload"]["annotations"]["entries"][0]["marks"][0]["body"]=="fixture ink"
         assert first["payload"]["settings"]["reading"]["uid"]==uid
+        assert "freehand" not in first["payload"]["annotations"]
         end(pa)
         opened(b,"test-student",204)
         enter(pb)
@@ -85,6 +102,7 @@ def run(browser):
         expect(pb.locator("html")).to_have_attribute("data-reading","",timeout=20000)
         expect(pb.locator(".resume")).to_be_visible()
         assert pb.evaluate("(key)=>JSON.parse(localStorage.getItem(key))[0].body",prefix+"ink-v1-"+uid)=="fixture ink"
+        assert pb.evaluate("(key)=>localStorage.getItem(key)",drawing_key) is None
         profile(pb)
         pb.evaluate("(key)=>localStorage.setItem(key,'light')",prefix+"theme")
         with pb.expect_response(lambda r:r.url==ORIGIN+"/session/profile" and r.request.method=="POST",timeout=20000) as pending:
@@ -122,11 +140,19 @@ def run(browser):
         assert other_scope!=sid
         assert snapshot(other,other_scope)=={"version":0,"payload":None}
         assert other.request.get(ORIGIN+"/session/profile",headers={"X-MBBS-Reader-Scope":sid}).status==403
+        # Same browser storage can contain old account keys; another signed-in
+        # account must not read, render or export those drawings.
+        po.evaluate("([key,value])=>localStorage.setItem(key,value)",[drawing_key,drawing])
+        po.goto(ORIGIN+"/app/#surgery/1/ch1/LAQ")
+        expect(po.locator(".question").first).to_be_visible()
+        expect(po.locator(".question .pageInk path")).to_have_count(0)
+        assert po.evaluate("backupData().freehand===undefined")
         profile(pa)
         pa.locator("#profileErase").click()
         expect(pa.locator("#profileStatus")).to_contain_text("Cloud copy deleted",timeout=20000)
         assert snapshot(a,sid)["payload"] is None
         assert pa.evaluate("(key)=>JSON.parse(localStorage.getItem(key))[0].body",prefix+"ink-v1-"+uid)=="fixture ink"
+        assert pa.evaluate("(key)=>localStorage.getItem(key)",drawing_key)==drawing
         end(pa)
         opened(b,"test-student",204)
         enter(pb)
