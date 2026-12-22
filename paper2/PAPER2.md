@@ -2,6 +2,8 @@
 
 **22 December 2026 · [Publication and remaining scope](#publication-and-remaining-scope)**. Earlier resume notes below are historical.
 
+[Chapter 32 · AETCOM practice supplement](#chapter-32--aetcom-practice) adds eight original practice answers to the historical totals below.
+
 ## Classification and diagram standard
 
 Use the connected .classification trees from thyroid.html for types, subtypes, grades and stages. Keep separate labelled anatomical and operative drawings where useful. Chapters 01–07 passed local checks for 48 trees in both modes at 360 and 1280 px. Added fibroadenoma, phyllodes, achalasia and oesophageal atresia drawings. [Pages run](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/actions/runs/50750825597) verified against all eight published HTML files and 97 links in both modes.
@@ -708,3 +710,18 @@ Verified e9f15e94 · Pages index and Upper GI matched main. All 30 Upper GI link
 - Bladder and urethra · [saq1](../bladder.html#p1-19-saq1) · [saq2](../bladder.html#p1-19-saq2) · [saq3b](../bladder.html#p1-19-saq3b) · [saq4a](../bladder.html#p1-19-saq4a) · [saq4b](../bladder.html#p1-19-saq4b) · [saq5](../bladder.html#p1-19-saq5) · [vsaq3a](../bladder.html#p1-19-vsaq3a) · [vsaq6](../bladder.html#p1-19-vsaq6)
 - Prostate and seminal vesicle · [saq1a](../prostate.html#p1-20-saq1a) · [saq1b](../prostate.html#p1-20-saq1b) · [saq2](../prostate.html#p1-20-saq2) · [vsaq3](../prostate.html#p1-20-vsaq3)
 - Penis, testis and scrotum · [laq8](../genitalia.html#p1-21-laq8) · [saq1](../genitalia.html#p1-21-saq1) · [saq2a](../genitalia.html#p1-21-saq2a) · [saq2b](../genitalia.html#p1-21-saq2b) · [saq3](../genitalia.html#p1-21-saq3) · [saq4](../genitalia.html#p1-21-saq4) · [saq5b](../genitalia.html#p1-21-saq5b) · [saq6](../genitalia.html#p1-21-saq6) · [saq7](../genitalia.html#p1-21-saq7) · [saq9](../genitalia.html#p1-21-saq9) · [saq10](../genitalia.html#p1-21-saq10) · [vsaq5a](../genitalia.html#p1-21-vsaq5a) · [vsaq11](../genitalia.html#p1-21-vsaq11)
+
+## Chapter 32 · AETCOM practice
+
+Owner-requested original supplement. HAQs p. 14 lists the subject only. No HAQ numbers, stars or official mark allocations are inferred. NMC CBME 2024 printed p. 48 maps Surgery Paper II to 4.5 and 4.6. The AETCOM book pp. 64–67 specifies short questions. Suggested study depth is 6–7 marks or 3 marks. See [references](aetcom.html#sources) for the ethics provisions and SRB p. 1167 for surgical audit and records.
+
+- [S1 · Industry gifts and sponsored travel](aetcom.html#S1) · 6–7 marks · module 4.5
+- [S2 · Fee splitting and diagnostic referrals](aetcom.html#S2) · 6–7 marks · module 4.6
+- [S3 · Surgeon ownership and conflicts of interest](aetcom.html#S3) · 6–7 marks · module 4.6
+- [S4 · Critical appraisal of a promoted surgical device](aetcom.html#S4) · 6–7 marks · module 4.5
+- [V1 · Can a doctor accept a company gift?](aetcom.html#V1) · 3 marks · module 4.5
+- [V2 · Referral commission versus professional fee](aetcom.html#V2) · 3 marks · module 4.6
+- [V3 · Disclosure and recusal](aetcom.html#V3) · 3 marks · module 4.6
+- [V4 · Industry sponsorship and patient choice](aetcom.html#V4) · 3 marks · module 4.5
+
+Rebuilt index · 32 chapters, 367 question links, 363 distinct answers including eight practice answers. Original HAQ totals unchanged. All eight passed local checks at 360 and 1280 px in both modes. Verify published index and chapter before closing. Student revision notes pending faculty review.
