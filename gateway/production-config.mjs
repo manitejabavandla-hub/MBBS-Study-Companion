@@ -18,7 +18,7 @@ function privateDirectory(path) {
   if(!stat.isDirectory()||!ownedPrivate(stat))throw Error("Private service-owned directory required (0700)");
   return resolved;
 }
-function privateFile(path,{optional=false}={}) {
+export function privateFile(path,{optional=false}={}) {
   try {
     const stat=lstatSync(path);
     if(!stat.isFile()||stat.nlink!==1||!ownedPrivate(stat))
@@ -28,7 +28,7 @@ function privateFile(path,{optional=false}={}) {
     throw error;
   }
 }
-function pathInPrivateDirectory(path) {
+export function pathInPrivateDirectory(path) {
   absolute(path);
   return join(privateDirectory(dirname(path)),path.split(sep).at(-1));
 }

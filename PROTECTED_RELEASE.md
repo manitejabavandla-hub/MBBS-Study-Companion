@@ -36,7 +36,13 @@ node gateway/server.mjs
 
 Use the approved real origin, never a placeholder. Port 8810 is loopback only. Proxy to that origin service without a document root, caching, range export or directory listings. Use TLS, host validation, redacted access logs, request size/time limits and abuse controls appropriate for campus NAT. Never expose port 8810 directly. Do not set the local emulator flag or Auth emulator environment in a live service. Verify no legacy HTML path, offline service worker, secret file, SQLite file or private build directory is served.
 
-Before onboarding, agree privacy disclosures, retention, account-deletion/support procedures and accessible exports. Back up the separate private profile database with a consistent SQLite snapshot; for an initial rehearsal stop the disposable service, make a private copy, run integrity_check and restore it to a separate disposable database. Verify annotations, revisions and tombstones, and invalidate copied reader sessions before restoration. Do not replace a real database or restore deleted profiles without authorization and reconciliation. Encrypt host disks and backups through approved host controls. Test restoration and retention before real data is accepted. No backup or restore of real data has been attempted.
+Before onboarding, agree privacy disclosures, retention, account-deletion/support procedures and accessible exports. Use the new operator-only SQLite snapshot command (first rehearse with a disposable service and test data):
+ 
+```sh
+node gateway/profile-backup.mjs /private/mbbs-data/sessions.sqlite /private/mbbs-archive/new-snapshot.sqlite
+```
+
+Both directories must be private, service-owned and outside the checkout; target must not exist. The helper verifies schema/integrity, preserves current profile versions and deletion tombstones, removes copied reader sessions, compacts the copy, publishes without overwriting, and never logs profiles. The source remains untouched. Unit-tested with synthetic profiles and a reopened snapshot. Real backup and recovery are not yet tested. Restoring requires a separate verified copy, a stopped gateway and an explicit owner-reviewed recovery plan. Never blindly replace a real database: restoring an older snapshot can roll revisions back or resurrect profiles deleted since backup. Reconcile deletions before recovery and require new reader sign-ins. Protect and encrypt host/backup storage and apply an approved retention policy; compaction is not a forensic erasure guarantee. Test restoration and retention before accepting real data.
 
 ## 4. Physical-device sync acceptance (owner action once staging exists)
 
