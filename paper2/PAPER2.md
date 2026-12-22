@@ -672,4 +672,8 @@ Verified e9f15e94 · Pages index and Upper GI matched main. All 30 Upper GI link
 
 08 Rectum and anal canal · Reviewed L1A/B and S1–4 against HAQs p. 20. Streamlined rectal carcinoma, retained both figures and staging tree, restored colonoscopy 3M label, clarified stoma complications, prolapse and haemorrhoid management. Index rebuilt unchanged. 17 entries → 16 destinations including two reuse links (S8 → S7, S13 → obstruction S7D).
 
-Next · Verify 08 L1 and S1–4 on Pages, then 08 S5A anorectal abscess p. 20. Shared urology reuse awaits Paper I coordination. AETCOM lacks separate HAQs. Student revision notes pending faculty review.
+08 · Verified db7d9e16 including shared targets. Chapter, obstruction and index matched the committed snapshot. All 17 links and both display modes passed at both widths.
+
+08 continued · S5A–S15 reviewed against p. 20. Clarified abscess and fistula priorities, Goodsall and sentinel pile mark annotations, investigations, operative choices and bleeding assessment. Retained the shared fissure and imperforate anus links. S15 remains a differential diagnosis. Rebuilt index unchanged.
+
+Next · Verify 08 S5A–S15 and shared targets, then 09 Hernia L1A/B p. 21. No HAQ 6 between 5B and 7 on p. 21. Shared urology reuse awaits Paper I coordination. AETCOM lacks separate HAQs. Student revision notes pending faculty review.
