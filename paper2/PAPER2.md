@@ -724,4 +724,4 @@ Owner-requested original supplement. HAQs p. 14 lists the subject only. No HAQ n
 - [V3 · Disclosure and recusal](aetcom.html#V3) · 3 marks · module 4.6
 - [V4 · Industry sponsorship and patient choice](aetcom.html#V4) · 3 marks · module 4.5
 
-Rebuilt index · 32 chapters, 367 question links, 363 distinct answers including eight practice answers. Original HAQ totals unchanged. All eight passed local checks at 360 and 1280 px in both modes. Verify published index and chapter before closing. Student revision notes pending faculty review.
+Rebuilt index · 32 chapters, 367 question links, 363 distinct answers including eight practice answers. Original HAQ totals unchanged. All eight passed local checks at 360 and 1280 px in both modes. Published and verified at 2904c3d8. Live index and chapter matched the commit byte for byte. All eight links, open answers, IDs and classification connectors passed both widths and modes on the downloaded Pages files. Student revision notes pending faculty review.
