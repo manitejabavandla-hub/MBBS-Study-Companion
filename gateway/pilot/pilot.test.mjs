@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import {DatabaseSync} from "node:sqlite";
+import {runInNewContext} from "node:vm";
 import {spawnSync} from "node:child_process";
 import {accountStore,lifetime} from "./store.mjs";
 import {serve} from "./service.mjs";
@@ -169,7 +170,27 @@ test("pinned device test package includes one practice page and no offline, medi
     assert.equal(Object.keys(files).filter(k=>k.startsWith("/app/pages/")).length,1);
     assert.match(files["/app/app.js"].body,/Device sync test/);
     assert.doesNotMatch(files["/app/app.js"].body,/serviceWorker\.register|caches\.open/);
-    assert.match(files["/app/native-session.js"].body,/pilotRequest/);
+    const session=files["/app/native-session.js"].body;
+    assert.match(session,/pilotRequest/);
+    // No early pulse while deferred scripts and the initial home are loading.
+    // A pageshow grants one reader-ready event, then a restored tab rechecks.
+    const events={},attrs=new Set(),element={dataset:{},removeAttribute:k=>attrs.delete(k),setAttribute:k=>attrs.add(k)};
+    let pulses=0,ready=0,tick;
+    runInNewContext(session,{
+      document:{documentElement:element,querySelector:()=>({content:"a".repeat(64)}),getElementById:()=>({}),
+        hidden:false,addEventListener:(name,fn)=>{events[name]=fn}},
+      navigator:{onLine:true},AbortSignal,Event,
+      addEventListener:(name,fn)=>{events[name]=fn},
+      dispatchEvent:e=>{if(e.type==="mbbs-reader-ready")ready++},
+      setInterval:fn=>{tick=fn},
+      pilotRequest:async()=>{pulses++;return new Response(null,{status:204,headers:{"X-MBBS-Membership-Revision":"a".repeat(64)}})}
+    });
+    tick();events.visibilitychange();assert.equal(pulses,0);
+    events.pageshow();await new Promise(resolve=>setImmediate(resolve));
+    assert.equal(pulses,1);assert.equal(ready,1);assert.ok(attrs.has("data-reading"));
+    events.pagehide();assert.ok(!attrs.has("data-reading"));
+    events.pageshow();await new Promise(resolve=>setImmediate(resolve));
+    assert.equal(pulses,2);assert.equal(ready,2);
     assert.match(files["/app/native-sync.js"].body,/pilotRequest/);
     assert.doesNotMatch(files["/"].body,/const seed|theory\.html/);
     for(const {type,body} of Object.values(files))if(type==="text/javascript")

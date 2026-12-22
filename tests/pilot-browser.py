@@ -101,12 +101,21 @@ def run(browser):
     expect(c.locator("#account-status")).to_contain_text("Two browsers")
     a.locator("a.row").click()
     expect(a.locator(".question")).to_have_count(4)
-    a.evaluate("""() => {
-      const node=active.nodes[0], start=node.textContent.indexOf("blue notebook");
-      const mark=makeMark(node.textContent,start,start+13);
-      mark.style="yellow";mark.body="trial text";
-      if(storeMark(node.dataset.uid,mark))throw Error("Failed to write mark");
+    # Go through the reader's editor. Saving directly to storage skips
+    # the margin decoration that is part of the ink layout fingerprint.
+    a.locator(".question article strong").first.evaluate("""node => {
+        const range=document.createRange();
+        range.selectNodeContents(node);
+        const selection=getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
     }""")
+    a.locator("#useText").click()
+    expect(a.locator("#quote")).to_have_text("blue notebook")
+    a.locator("#yellow").click()
+    a.locator("#margin").fill("trial text")
+    a.locator("#saveMark").click()
+    expect(a.locator(".question [data-margin=true]")).to_have_text("blue notebook")
     draw(a)
     a.locator("#back").click()
     home(a)
@@ -124,7 +133,11 @@ def run(browser):
     b.locator("a.row").click()
     expect(b.locator(".question")).to_have_count(4)
     expect(b.locator(".question .pageInk path")).to_have_count(0)
-    assert b.evaluate('backupData().entries[0].marks[0].body==="trial text"')
+    b.locator(".question [data-margin=true]").click()
+    expect(b.locator("#margin")).to_have_value("trial text")
+    b.locator("#margin").fill("from the phone")
+    b.locator("#saveMark").click()
+    expect(b.locator("#noteSheet")).not_to_be_visible()
     draw(b)
     b.locator("#back").click()
     home(b)
@@ -140,12 +153,15 @@ def run(browser):
     home(a)
     assert check_transfer(a,2)==second
     a.locator("a.row").click()
+    expect(a.locator(".question")).to_have_count(4)
     expect(a.locator(".question .pageInk path")).to_have_count(1)
+    a.locator(".question [data-margin=true]").click()
+    expect(a.locator("#margin")).to_have_value("from the phone")
+    a.locator("#cancelMark").click()
     a.evaluate("dispatchEvent(new Event('offline'))")
     expect(a.locator("#account-open")).to_be_visible()
     expect(a.locator(".question")).to_have_count(0)
-    # Remove current registrations and clear only the synthetic test profile
-    # by using a unique ephemeral Wrangler store for every browser engine.
+    # Each browser engine uses a disposable, separate Wrangler store.
     print("PASS pilot single-reader limit, tablet to phone to tablet sync, layout guard, offline lock")
 
 if __name__=="__main__":

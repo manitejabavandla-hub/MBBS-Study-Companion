@@ -68,6 +68,9 @@ function practiceController(source){
       block.append(el('strong',marks+' text '+(marks===1?'mark':'marks')+' · '+strokes+' '+(strokes===1?'stroke':'strokes')));
     }catch{block.append(el('p','Could not read local annotations. Keep your backup.'))}
     block.append(el('p','Drawings stay hidden on different page layouts. Check the stroke count on both devices.'));
+    const hint=el('p',$('profileStatus').textContent);
+    hint.id='pilotSyncHint';hint.setAttribute('role','status');
+    block.append(hint);
     const profile=el('button','Open sync settings');
     profile.onclick=()=>$('readerAccount').click();
     block.append(profile);
@@ -79,7 +82,11 @@ function practiceController(source){
   s=once(s,"view.append(el('small',paperName(r.paper)+' · '+r.group.type+'s','context'),title,loading);","view.append(el('small','Device sync test','context'),title,loading);");
   s=once(s,"el('h2','References')","el('h2','After testing')");
   s=once(s,"else if(r.group)reader(r,where,version);\n  else menu(r);","else if(r.group)reader(r,where,version);\n  else subjectsView();");
-  return s;
+  return s+`
+new MutationObserver(()=>{
+    const hint=document.getElementById('pilotSyncHint');
+    if(hint)hint.textContent=document.getElementById('profileStatus').textContent;
+  }).observe(document.getElementById('profileStatus'),{childList:true});`;
 }
 export async function makePilot(root){
   const entries=await Promise.all(Object.keys(hashes).map(async file=>[file,await shell(file,root)]));
@@ -119,9 +126,18 @@ export async function makePilot(root){
     "\n.pilotStatus{margin-top:24px;padding:18px;background:var(--paper);border-radius:18px}.pilotStatus h2{margin:0 0 10px}.pilotStatus p{color:var(--muted)}.pilotStatus button{border-radius:13px;background:var(--tint);padding:12px 16px}#readerAccount{font-size:15px;min-width:56px}#profileSheet button{padding:8px 10px;min-height:44px}#profileStatus{font-weight:600;color:var(--blue)}.answers{--hand:500 clamp(18px,3vw,22px)/1.55 system-ui,sans-serif}","text/css");
   put("/app/reader-auth.js",once(read("reader-auth.js"),"WEB_CONFIG",config));
   files["/app/reader-auth.js"].body=files["/app/reader-auth.js"].body.replaceAll("SDK_BASE",sdk);
-  put("/app/native-session.js",once(read("../native-session.js"),'await fetch("/session/pulse",','await globalThis.pilotRequest("/session/pulse",'));
+  // The deferred session script can finish before pageshow. Use a single
+  // initial check so pageshow cannot hide the reader mid-way through a pull.
+  let session=once(read("../native-session.js"),'await fetch("/session/pulse",','await globalThis.pilotRequest("/session/pulse",');
+  session=once(session,"let checking=false","let shown=false,checking=false");
+  session=once(session,"if(checking||ended||stopping||document.hidden)","if(!shown||checking||ended||stopping||document.hidden)");
+  session=once(session,'addEventListener("pagehide",hide);','addEventListener("pagehide",()=>{shown=false;hide()});');
+  session=once(session,'addEventListener("pageshow",()=>{hide();pulse()});','addEventListener("pageshow",()=>{shown=true;hide();pulse()});');
+  session=once(session,"  pulse();\n})();","})();");
+  put("/app/native-session.js",session);
   put("/app/native-sync.js",once(read("../native-sync.js"),'await fetch("/session/profile",','await globalThis.pilotRequest("/session/profile",')
-    .replaceAll("Return to Subjects","Return to the sync test home"));
+    .replaceAll("Return to Subjects","Return to the sync test home")
+    .replace('remote=await request();lastPoll=Date.now();','if(!blocked)status("Checking for updates…");remote=await request();lastPoll=Date.now();'));
   for(const file of ["profile-plan.mjs","freehand-codec.mjs"])put("/app/"+file,read("../"+file));
   return {files,revision,apiKey};
 }
