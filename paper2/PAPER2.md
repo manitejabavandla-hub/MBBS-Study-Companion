@@ -660,4 +660,8 @@ Verified e9f15e94 · Pages index and Upper GI matched main. All 30 Upper GI link
 
 05 Small intestine and large intestine · Reviewed all 11 entries S1–S10 against p. 18, including S2A and S2B. Preserved explicit investigation subparts in S1 and S6. Restored the original S3 scope, clarified urgent priorities and right hemicolectomy, and added a connected adjuvant treatment tree. Focused S7 and S8 retained. Rebuilt index unchanged.
 
-Next · Verify Chapter 05 and index on Pages, then 06 Intestinal obstruction L1A/B on p. 19. AETCOM has no separate HAQs. Shared urology reuse awaits coordination with Paper I. Student revision notes pending faculty review.
+05 · Verified dd4963eb on Pages. Chapter and index matched main. All 11 targets, tree connectors and continuous reading passed at 360 and 1280 px in both modes.
+
+06 Intestinal obstruction · Reviewed p. 19 L1A/B and S2–9 including S7A–D. Trimmed repetitive LAQ text, retaining both trees, diagram, urgent decisions, contrast timings and operative steps. Preserved named diagnostic subparts. S4 and S9 stay focused on causes. 13 index links to 12 distinct answers, 6 figures, 9 trees. Rebuilt index unchanged.
+
+Next · Verify Chapter 06 and index on Pages, then 07 Appendix L1A–C p. 19. Shared urology reuse awaits Paper I coordination. AETCOM lacks separate HAQs. Student revision notes pending faculty review.
