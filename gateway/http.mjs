@@ -25,7 +25,7 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
     return Object.fromEntries(native.chapterKeys.map(key=>[key,membershipPolicy.decide(key,{verified:true,activeReader:true,uid,entitlement},now)]));
   }
   const adminEnabled=!!(native&&adminUid);
-  const accountPage=native?adminLanding(landing,adminEnabled):landing;
+  const accountPage=native?adminLanding(landing,adminEnabled,testBeta!==null):landing;
   const accountSource=adminEnabled?adminAccount(scripts.get("/account.mjs")):"";
   const adminSource=adminEnabled?readFileSync(new URL("./native-admin.js",import.meta.url),"utf8"):"";
   const cookieName = local ? "local_mbbs" : "__Host-mbbs";

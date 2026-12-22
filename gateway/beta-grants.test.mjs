@@ -48,6 +48,8 @@ test("beta management is local-only, exact-owner recent-login authorized and rev
   assert.throws(()=>buildServer({...opts,local:true,testMembership:{lookup:()=>null}}),/Invalid beta fixture/);
   const server=buildServer({...opts,local:true});await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));t.after(()=>{server.close();db.close();store.close()});
   const base="http://127.0.0.1:"+server.address().port;
+  const shellHtml=await (await fetch(base+"/")).text();
+  assert.match(shellHtml,/id="native-admin" hidden/);assert.match(shellHtml,/id="native-admin-beta"/);
   const post=(path,headers={})=>fetch(base+path,{method:"POST",headers:{origin,...headers}});
   const owner={authorization:"Bearer owner","X-MBBS-Target-UID":"student"},grantHeaders={"X-MBBS-Beta-Scope":"all","X-MBBS-Beta-Days":"3","X-MBBS-Beta-Revision":"0"};
   const admin=(action,headers={})=>post("/admin/beta/"+action,{...owner,...headers});

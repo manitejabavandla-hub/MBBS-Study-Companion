@@ -197,11 +197,83 @@ def membership_run(browser,server):
     finally:
         a.close();b.close()
 
+
+def beta_run(browser):
+    admin,pa=page_for(browser)
+    student,ps=page_for(browser)
+    try:
+        # Use real dashboard HTML and JS + real loopback HTTP authorization.
+        # Replace only the external Firebase initialization with a synthetic user.
+        pa.route(ORIGIN+"/native-account.mjs",lambda route:route.fulfill(status=200,content_type="text/javascript",body=""))
+        pa.goto(ORIGIN+"/")
+        selector=lambda name:pa.locator("#native-admin"+("-"+name if name else ""))
+        def identity(token):
+            pa.evaluate("""async token=>{
+                const {renderAdmin,observeAdmin}=await import('/native-admin.js');
+                const user={emailVerified:true};
+                if(!window.fixtureAuth){
+                  window.fixtureAuth={currentUser:user,token};
+                  window.fixtureSDK={getIdToken:async()=>window.fixtureAuth.token};
+                  observeAdmin(window.fixtureAuth,window.fixtureSDK);
+                }
+                window.fixtureAuth.currentUser=user;window.fixtureAuth.token=token;
+                renderAdmin(user,window.fixtureAuth,window.fixtureSDK);
+            }""",token)
+        with pa.expect_response(lambda r:r.url==ORIGIN+"/admin/summary") as denied:
+            identity("test-student")
+        assert denied.value.status==403
+        expect(selector("")).to_be_hidden()
+        identity("test-owner")
+        expect(selector("")).to_be_visible(timeout=15000)
+        expect(selector("beta")).to_be_visible()
+        assert pa.evaluate("document.documentElement.scrollWidth<=innerWidth")
+        target=selector("beta-target");target.fill("test-student")
+        expect(selector("beta-grant")).to_be_disabled()
+        selector("beta-read").click()
+        expect(selector("beta-state")).to_have_text("No beta access granted.")
+        selector("beta-days").fill("14")
+        selector("beta-grant").click()
+        expect(selector("beta-result")).to_have_text("Beta access granted.")
+        expect(selector("beta-state")).to_contain_text("revision 1")
+        opened(student,"test-student",204)
+        enter(ps)
+        ps.goto(ORIGIN+"/app/#surgery/1")
+        expect(ps.locator('a[href="#surgery/1/ch6"]')).to_contain_text("Premium · unlocked")
+        # An independent owner change makes the reviewed revision stale.
+        r=admin.request.post(ORIGIN+"/admin/beta/grant",headers={"Origin":ORIGIN,"Authorization":"Bearer test-owner","X-MBBS-Target-UID":"test-student","X-MBBS-Beta-Revision":"1","X-MBBS-Beta-Days":"10","X-MBBS-Beta-Scope":"all"})
+        assert r.status==200
+        selector("beta-revoke").click()
+        expect(selector("beta-result")).to_contain_text("Access changed")
+        expect(selector("beta-revoke")).to_be_disabled()
+        selector("beta-read").click()
+        expect(selector("beta-state")).to_contain_text("revision 2")
+        selector("beta-revoke").click()
+        expect(selector("beta-result")).to_have_text("Beta access revoked.")
+        expect(selector("beta-state")).to_contain_text("revoked")
+        # Student sees updated labels without logging out or changing URL.
+        expect(ps.locator('a[href="#surgery/1/ch6"]')).to_contain_text("Premium · locked",timeout=45000)
+        target.fill("test-other")
+        expect(selector("beta-grant")).to_be_disabled()
+        selector("beta-read").click()
+        expect(selector("beta-state")).to_have_text("No beta access granted.")
+        identity("old-owner")
+        expect(selector("")).to_be_visible()
+        target.fill("test-student")
+        selector("beta-read").click()
+        expect(selector("beta-result")).to_contain_text("Sign out and sign in again")
+        pa.evaluate("dispatchEvent(new Event('offline'))")
+        expect(selector("")).to_be_hidden()
+        expect(target).to_have_value("")
+        expect(selector("beta-state")).to_have_text("")
+        print("PASS local private-beta dashboard review, grant, stale conflict, revoke and safe clearing")
+    finally:
+        admin.close();student.close()
+
 if __name__=="__main__":
     assert os.environ.get("NATIVE_READER_ROOT")
     with sync_playwright() as p:
-        for engine,paid in ((p.chromium,False),(p.webkit,False),(p.chromium,True),(p.webkit,True)):
-            env={**os.environ,"MBBS_NATIVE_FIXTURE":"1","MBBS_MEMBERSHIP_FIXTURE":"1" if paid else "0"}
+        for engine,mode in ((p.chromium,"normal"),(p.webkit,"normal"),(p.chromium,"paid"),(p.webkit,"paid"),(p.chromium,"beta"),(p.webkit,"beta")):
+            env={**os.environ,"MBBS_NATIVE_FIXTURE":"1","MBBS_MEMBERSHIP_FIXTURE":"1" if mode=="paid" else "0","MBBS_BETA_FIXTURE":"1" if mode=="beta" else "0"}
             server=subprocess.Popen(["node",str(ROOT/"tests/native-fixture.mjs")],cwd=ROOT,env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE)
             try:
                 for _ in range(100):
@@ -212,7 +284,8 @@ if __name__=="__main__":
                 else:raise RuntimeError("Loopback native fixture unavailable")
                 browser=engine.launch(**({"executable_path":os.environ["CHROMIUM_PATH"]} if engine==p.chromium and os.environ.get("CHROMIUM_PATH") else {}))
                 try:
-                    if paid:membership_run(browser,server)
+                    if mode=="paid":membership_run(browser,server)
+                    elif mode=="beta":beta_run(browser)
                     else:run(browser)
                 finally:browser.close()
             finally:

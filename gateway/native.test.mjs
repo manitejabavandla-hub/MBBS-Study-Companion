@@ -84,6 +84,7 @@ test("owner administration is server-authorized, aggregate only and account-scop
   assert.deepEqual(db.profile("a"),{version:1,payload:{private:"not returned"}});
   const html=await (await fetch(base+"/")).text();
   assert.ok(html.includes('id="native-admin"')&&html.includes("/native-account.mjs")&&!html.includes("not returned"));
+  assert.ok(!html.includes('id="native-admin-beta"'));
 });
 
 test("local membership fixture authorizes each category using server grants",async t=>{

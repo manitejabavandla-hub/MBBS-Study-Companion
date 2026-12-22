@@ -1,5 +1,12 @@
 # MBBS Study Companion project handover
 
+## 22 December 2026 · Local private-beta owner dashboard and release-readiness check
+
+- Heartbeat/catalog checkpoint a9e5f32 passed complete GitHub run 51003023701 (both jobs). Beta-store/API checkpoint 3e8de87 run 51003851220 passed native job, validate still in progress at inspection. No production or medical change.
+- Matching owner panel added only when explicit loopback testBeta is injected: reviewed exact UID and current revision, scope and 1–90 day grant, explicit UID/duration confirmation, revoke, stale-409 re-review, recent-login feedback, target switch/hidden/logout/offline/details clearing. No real server beta controls or routes, no paid grant or Firebase credential use. Updated gateway/admin.mjs, gateway/native-admin.js, gateway/http.mjs, related tests/fixture and both handovers. Full local 22 gateway test groups pass; current main native/beta Node groups (8) also pass. Final complete six-run native-browser regression exited 0 (normal reader, membership, beta dashboard on Chromium and WebKit), including student denial, owner stale revision, recent-login, safe clearing and a mobile-width no-overflow check. Firebase identity initialization was synthetic; no new physical tests.
+- Current medical main 394612e compiled unchanged (54 chapters, 535 entries, 99 category pages). Running private rights preflight with a deliberately empty review record rejected all 54 unreviewed chapters as expected; no content or legal clearance claimed. Public copies/history and trusted private hosting remain blockers.
+- Next: check all CI results, then implement a dedicated account-scoped bookmarks list and sync migration (currently Continue Studying/annotations exist, distinct bookmarks do not). Keep the current personal-data schema backwards compatible, use stable IDs and test across two browsers. No need for desktop plugin or payment approval to proceed locally.
+
 ## 22 December 2026 · Local owner-only private-beta grant lifecycle
 
 - Prior implementation a9e5f32 contains displayed-premium revocation and strict catalog guard, GitHub Actions run 51003023701 in progress (native job completed successfully (including both browser engines), account/backup/staging generation and private reader units successful). Local Firestore/staging rerun has now completed successfully at all four widths; initial full browser/emulator/privacy validation passed locally.
