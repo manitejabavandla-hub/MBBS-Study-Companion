@@ -1,5 +1,10 @@
 # Development handover — 22 December 2026 IST
 
+## 22 December 2026 · Membership CSP repair
+
+- Implementation commit f1db986e1581c28415036c367d1dea2768763168 replaces inline membership JavaScript with URI-encoded inert HTML metadata, parsed by the existing external reader controller. Pinned web-app index explicitly requires script-src 'self', explaining the missing labels. CSP and server-side category authorization remain unchanged.
+- Adapter source syntax checked in connector runtime. Full browser and emulator CI not yet verified; existing assertions unchanged. Next: inspect validation run for f1db986 and later documentation commits; confirm both Chromium and WebKit membership tests, then implement displayed-premium revocation checks. No production, reader branch, billing or deployment changes.
+
 Read this file and [PROJECT_HANDOVER.md](PROJECT_HANDOVER.md) before continuing. GitHub is authoritative; fetch current branch tips rather than reverting to a recorded checkpoint. This is a documentation-only transfer; all implementation work was already committed. No source changes were made in the takeover session.
 
 ## Checkpoints
