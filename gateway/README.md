@@ -56,6 +56,10 @@ Optional MBBS_ADMIN_UID is one verified owner UID supplied in the private host e
 
 ## Future commercial access
 
-See [COMMERCIAL_RELEASE.md](../COMMERCIAL_RELEASE.md). The pure chapter-access policy helper is deliberately not connected to the gateway yet. Do not use client assertions as paid entitlements or publish premium answers through static assets. Preserve prior license rights and existing data.
+See [COMMERCIAL_RELEASE.md](../COMMERCIAL_RELEASE.md). The chapter-access policy is connected to a loopback-only synthetic membership experiment, not the live server. Do not use client assertions as paid entitlements or publish premium answers through static assets. Preserve prior license rights and existing data.
 
 The testMembership injection is local-only and unavailable from the real server entrypoint. It exercises category authorization against synthetic grants, not paid production content.
+
+The native-mode shell includes a server-derived membership display revision. Every successful native `/session/pulse` returns the current revision; in the membership experiment it is recalculated from the trusted synthetic grant and effective chapter decisions. If the revision changes, the stock reader hides and discards the current DOM (including dialogs) and reloads the same route under a fresh shell. The existing 25-second visible heartbeat, 40-second UI timeout, immediate category denial and hidden-tab checks remain. The heartbeat is not DRM or an instantaneous revocation guarantee; in-flight responses, altered clients and previously viewed or copied material cannot be recalled. Personal storage and the active lease remain intact. No HTTP grant-mutation endpoint exists. The real server still has no subscription source.
+
+Native startup now validates the shared catalog against the pinned Surgery compiler's explicit navigation-only schema. Extra fields, nested answer data, invalid IDs, duplicate chapters/questions, and inconsistent category arrays block startup. This preserves current anchor aliases and marks. A new subject or compiler schema requires a reviewed extension; approved title metadata is not automatically rights-cleared. Keep full answer bodies in private category files only.

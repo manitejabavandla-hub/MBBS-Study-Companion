@@ -1,7 +1,7 @@
 import { createServer } from "node:http";
 import { landing, notes, renderPage, scripts } from "./pages.mjs";
 import { lifetime } from "./sessions.mjs";
-import { readerScope } from "./native.mjs";
+import { readerScope, membershipRevision } from "./native.mjs";
 import {adminLanding,adminAccount} from "./admin.mjs";
 import {readFileSync} from "node:fs";
 import {normalizeProfile,maxProfileBytes} from "./profile-codec.mjs";
@@ -15,6 +15,11 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
     new URL(origin).hostname!=="127.0.0.1"))
     throw Error("Membership experiment requires a local native fixture");
   const membershipPolicy=testMembership===null?null:createAccessPolicy(native.chapterKeys);
+  async function membershipSnapshot(uid){
+    if(!membershipPolicy)return null;
+    const entitlement=await testMembership.lookup(uid),now=Date.now();
+    return Object.fromEntries(native.chapterKeys.map(key=>[key,membershipPolicy.decide(key,{verified:true,activeReader:true,uid,entitlement},now)]));
+  }
   const adminEnabled=!!(native&&adminUid);
   const accountPage=native?adminLanding(landing,adminEnabled):landing;
   const accountSource=adminEnabled?adminAccount(scripts.get("/account.mjs")):"";
@@ -104,10 +109,9 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
           }
           let membership=null;
           if(membershipPolicy&&path==="/app/"){
-            const entitlement=await testMembership.lookup(active.uid);
+            membership=await membershipSnapshot(active.uid);
             const current=db.active(cookie);
             if(!current||current.uid!==active.uid)return finish(401);
-            membership=Object.fromEntries(native.chapterKeys.map(key=>[key,membershipPolicy.decide(key,{verified:true,activeReader:true,uid:active.uid,entitlement})]));
           }
           const asset=native.response(path,active.uid,membership);
           if(!asset)return finish(404);
@@ -153,7 +157,13 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
           db.logout(cookie);
           return finish(401);
         }
-        return finish(db.renew(cookie) ? 204 : 401);
+        // Re-evaluate the server-derived display snapshot even when the student
+        // stays on an already delivered answer. A changed revision causes the
+        // stock reader to discard its DOM and request a fresh authorized shell.
+        const revision=native?membershipRevision(await membershipSnapshot(active.uid)):null;
+        if(!db.renew(cookie))return finish(401);
+        if(revision!==null)res.setHeader("X-MBBS-Membership-Revision",revision);
+        return finish(204);
       }
       if(path==="/admin/summary"||path==="/admin/reset"){
         if(!adminEnabled)return finish(404);

@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import {buildServer} from "./http.mjs";
 import {sessions} from "./sessions.mjs";
-import {readerScope,onlineController,scopedAnnotations,onlineIndex,loadNative} from "./native.mjs";
+import {readerScope,membershipRevision,validateCatalog,onlineController,scopedAnnotations,onlineIndex,loadNative} from "./native.mjs";
 import {readFileSync} from "node:fs";
 
 test("native gate: no anonymous pages, cross-profile scope or legacy routes",async t=>{
@@ -52,6 +52,7 @@ test("native source transform preserves code and rejects changed template",()=>{
   const native=loadNative(process.env.NATIVE_READER_ROOT);
   const html=native.response("/app/","first").body;
   assert.ok(html.includes(readerScope("first")));
+  assert.ok(html.includes('name="membership-revision" content="'+membershipRevision(null)+'"'));
   assert.ok(!html.includes('rel="manifest"')&&!html.includes("offline-"));
   assert.equal(native.has("/app/sw.js"),false);
   assert.match(native.response("/app/font-license.txt","first").body.toString(),/SIL OPEN FONT LICENSE/);
@@ -94,11 +95,11 @@ test("local membership fixture authorizes each category using server grants",asy
     ["/app/pages/premium-saq.json","surgery/1/ch6"],
     ["/app/pages/premium-paper2.json","surgery/2/thyroid"]
   ]);
-  const native={chapterKeys:keys,chapterForAsset:p=>mapping.get(p),has:p=>mapping.has(p)||p==="/app/pages/unmapped.json",
-    response:()=>({type:"application/json",body:JSON.stringify({answer:"synthetic answer"})})};
-  const grants=new Map();
+  const native={chapterKeys:keys,chapterForAsset:p=>mapping.get(p),has:p=>mapping.has(p)||p==="/app/pages/unmapped.json"||p==="/app/",
+    response:(p,uid,snapshot)=>({type:"application/json",body:JSON.stringify(p==="/app/"?snapshot:{answer:"synthetic answer"})})};
+  const grants=new Map();let unavailable=false;
   const options={origin,db,native,verify:async token=>({uid:token,email_verified:true,auth_time:now,firebase:{sign_in_provider:"password"}}),
-    stillValid:async()=>true,testMembership:{lookup:async uid=>grants.get(uid)}};
+    stillValid:async()=>true,testMembership:{lookup:async uid=>{if(unavailable)throw Error("Unavailable");return grants.get(uid)}}};
   assert.throws(()=>buildServer(options),/local native fixture/);
   assert.throws(()=>buildServer({...options,local:true,origin:"https://example.invalid"}),/local native fixture/);
   const server=buildServer({...options,local:true});
@@ -117,15 +118,34 @@ test("local membership fixture authorizes each category using server grants",asy
     const denied=await get(name,{...free,"X-Premium":"true"});
     assert.equal(denied.status,402);assert.doesNotMatch(await denied.text(),/synthetic answer/);
   }
+  const pulse=headers=>fetch(base+"/session/pulse",{method:"POST",headers:{...headers,origin}});
+  const shell=headers=>fetch(base+"/app/",{headers}).then(r=>r.json());
+  const freeSnapshot=await shell(free);
+  const freeVersion=membershipRevision(freeSnapshot);
+  const firstPulse=await pulse(free);
+  assert.equal(firstPulse.status,204);
+  assert.equal(firstPulse.headers.get("X-MBBS-Membership-Revision"),freeVersion);
   const valid={uid:"paid",status:"active",scope:"all",validUntil:Date.now()+60000};
   grants.set("paid",valid);
   for(const name of ["premium-laq","premium-saq","premium-paper2"])assert.equal((await get(name,paid)).status,200);
+  const paidSnapshot=await shell(paid);
+  const paidVersion=membershipRevision(paidSnapshot);
+  assert.notEqual(paidVersion,freeVersion);
+  assert.equal((await pulse(paid)).headers.get("X-MBBS-Membership-Revision"),paidVersion);
   assert.equal((await get("unmapped",paid)).status,404);
   assert.equal((await get("premium-laq",free)).status,402);
   for(const patch of [{status:"refunded"},{status:"revoked"},{validUntil:Date.now()-1},{uid:"free"},{scope:"ent"}]){
     grants.set("paid",{...valid,...patch});assert.equal((await get("premium-laq",paid)).status,402);
+    const r=await pulse({...paid,"X-MBBS-Membership-Revision":paidVersion});
+    assert.equal(r.status,204);assert.equal(r.headers.get("X-MBBS-Membership-Revision"),freeVersion);
+    assert.deepEqual(await shell(paid),freeSnapshot);
   }
   grants.set("paid",valid);
+  assert.equal((await pulse(paid)).headers.get("X-MBBS-Membership-Revision"),paidVersion);
+  unavailable=true;
+  assert.equal((await pulse(paid)).status,503);
+  assert.equal((await get("premium-laq",paid)).status,503);
+  unavailable=false;
   assert.equal((await get("premium-laq",{...paid,"X-MBBS-Reader-Scope":readerScope("free")})).status,403);
   await fetch(base+"/session/stop",{method:"POST",headers:{...paid,origin}});
   assert.equal((await get("premium-laq",paid)).status,401);
@@ -152,4 +172,25 @@ test("sync read budget does not consume write budget; throttling retains snapsho
   await r.text();
   const last=await fetch(url,{headers});assert.equal(last.status,200);
   assert.deepEqual((await last.json()).payload,data);
+});
+
+
+test("shared catalog contains only reviewed navigation metadata, never answer fields",()=>{
+  const group={type:"LAQ",asset:"pages/1-ch1-LAQ-0123456789abcdef.json",count:1,marks:"15",anchors:["L1"],ids:["p1-ch1-L1"],legacy:["0123456789abcdef"]};
+  const catalog={subject:"General Surgery",ref:"local",font:"notes-0123456789abcdef.ttf",chapters:[{id:"ch1",paper:1,file:"theory.html",number:"01",title:"Chapter",groups:[group]}]};
+  assert.doesNotThrow(()=>validateCatalog(catalog,catalog.font));
+  const reject=mutate=>{const input=structuredClone(catalog);mutate(input,input.chapters[0],input.chapters[0].groups[0]);assert.throws(()=>validateCatalog(input,catalog.font),/catalog metadata/)};
+  reject(d=>d.answers=["secret"]);
+  reject((d,c)=>c.references="secret");
+  reject((d,c,g)=>g.questions=[{answer:"secret"}]);
+  reject((d,c,g)=>g.answer="secret");
+  reject((d,c)=>c.title="X".repeat(161));
+  reject((d,c,g)=>g.ids=[{answer:"secret"}]);
+  reject((d,c,g)=>g.anchors.push("L2"));
+  reject((d,c,g)=>g.previousAnchors=["old"]);
+  reject((d,c)=>c.groups.push({...group}));
+  reject((d,c)=>d.chapters.push({...c}));
+  reject((d,c,g)=>g.asset="pages/../secret.json");
+  const migrated=structuredClone(catalog);Object.assign(migrated.chapters[0].groups[0],{previousAnchors:["old"],previousLegacy:[null]});
+  assert.doesNotThrow(()=>validateCatalog(migrated,catalog.font));
 });

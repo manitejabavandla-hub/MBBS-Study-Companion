@@ -44,3 +44,5 @@ Run `node --test gateway/capacity.test.mjs` for the local 250-account SQLite reg
 ## Native reader end-to-end
 
 With NATIVE_READER_ROOT set to an absolute built app directory, run `python tests/native-browser.py` after installing Playwright Chromium and WebKit. It starts a loopback-only synthetic-auth fixture and closes it for each engine. Never use the fixture for staging or production. The real Firebase emulator suite is separate. No real accounts or private source copies are uploaded.
+
+The membership browser fixture uses a private parent-process stdin pipe to apply synthetic expiry and renewal events; there is no HTTP endpoint to mutate grants. It tests automatic removal of already displayed premium answers on an actual heartbeat, immediate HTTP denial, preservation of local reading data, continued preview access, and renewed access on both engines. The unit suite also covers refunded, revoked, expired, scoped and wrong-account grants, stale client revision hints, failed entitlement lookups, and catalog metadata rejection. CHROMIUM_PATH is optional for the native browser test as well.

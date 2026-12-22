@@ -32,3 +32,7 @@ Use neutral product labels such as University Exam Questions and Important Topic
 Local membership UI now labels chapters and shows a premium screen with no live payment offer. Server-supplied hints are not authorization. Commercial mode still requires trusted persistent grants, rights clearance, revocation handling and complete browser validation.
 
 Synthetic SQLite subscription ledger added for loopback only. It is not a provider verifier. Real provider reconciliation, trusted ordering, cancellation/refund semantics, commercial hosting and rights clearance remain required. No live payments.
+
+## Membership revocation and catalog boundary — 22 December 2026
+
+The development loopback experiment now refreshes its server-derived display revision at every native session heartbeat, drops the displayed answer when effective access changes and reloads the reader shell. Category requests remain independently checked, without trusting revision headers sent by a client. Expired students retain free access and personal data. The structural catalog allowlist rejects unexpected answer/reference fields and duplicate IDs before the private server starts. These checks do not approve published content, create a real payment integration, or recall prior downloads. A real entitlement source, infrastructure, legal/clinical review and staging remain required.

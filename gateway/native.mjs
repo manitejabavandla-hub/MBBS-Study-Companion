@@ -4,6 +4,8 @@ import {isAbsolute, join} from "node:path";
 
 export const readerScope=uid=>createHash("sha256").update("mbbs-native-profile:"+uid).digest("hex");
 const sha=value=>createHash("sha256").update(value).digest("hex");
+// A display-version hint, not an entitlement credential. Stable catalog order.
+export const membershipRevision=snapshot=>sha(JSON.stringify(snapshot));
 function once(s, before, after) {
   if (s.split(before).length!==2) throw Error("Native reader template changed");
   return s.replace(before,after);
@@ -72,6 +74,45 @@ export function onlineIndex(s,offlineFile) {
   s=once(s,"</body>","<dialog id=\"profileSheet\" aria-labelledby=\"profileTitle\"><div class=\"sheetHead\"><h2 id=\"profileTitle\">Profile</h2><button id=\"profileClose\">Done</button></div>\n<p>Optional cloud sync keeps your reading location, preferences and annotations on your account. The server stores this data; it is not end-to-end encrypted. Do not include patient details. Your guest notes on the old app remain separate. Annotations up to 200 KB can sync; export larger collections.</p><p><a href=\"font-license.txt\" target=\"_blank\" rel=\"noopener\">Font license</a> · <a href=\"software-license.txt\" target=\"_blank\" rel=\"noopener\">Software license</a></p>\n<p id=\"profileStatus\" role=\"status\">Cloud sync is off.</p>\n<button id=\"profileEnable\">Enable cloud sync</button> <button id=\"profileSync\" hidden>Sync now</button> <button id=\"profileOff\" hidden>Pause sync on this browser</button>\n<div id=\"profileConflict\" hidden><p>Choose which copy to keep. Export annotations first to avoid losing edits.</p><button id=\"profileExportLocal\">Export this device</button> <button id=\"profileExportCloud\">Export cloud annotations</button><button id=\"profilePull\">Use cloud copy</button> <button id=\"profilePush\">Use this device's copy</button></div>\n<p><button id=\"profileErase\">Delete cloud copy</button></p><button id=\"readerEnd\">End reading and open account</button></dialog><script type=\"module\" src=\"native-sync.js\"></script></body>");
   return s;
 }
+// The catalog is shared with every active reader, including free accounts.
+// Reject new fields rather than accidentally serving answer text or references
+// introduced by a future compiler. This is a structural guard, not a rights review.
+export function validateCatalog(data,fontFile){
+  const check=value=>{if(!value)throw Error("Unexpected reader catalog metadata")};
+  const record=(v,required,optional=[])=>v&&typeof v==="object"&&!Array.isArray(v)&&
+    required.every(k=>Object.hasOwn(v,k))&&Object.keys(v).every(k=>required.includes(k)||optional.includes(k));
+  const matches=(v,re)=>typeof v==="string"&&re.test(v);
+  const identifier=v=>matches(v,/^[a-zA-Z0-9_-]{1,240}$/);
+  const digest=v=>matches(v,/^[a-f0-9]{16}$/);
+  const chapterKeys=new Set(),questionIds=new Set();
+  check(record(data,["subject","ref","font","chapters"])&&data.subject==="General Surgery"&&
+    (data.ref==="local"||matches(data.ref,/^[a-f0-9]{40}$/))&&data.font===fontFile&&
+    Array.isArray(data.chapters)&&data.chapters.length);
+  for(const c of data.chapters){
+    check(record(c,["id","paper","file","number","title","groups"])&&identifier(c.id)&&
+      [1,2].includes(c.paper)&&matches(c.number,/^[0-9]{1,4}$/)&&
+      matches(c.title,/^[^<>\x00-\x1f\x7f]{1,160}$/u)&&
+      (c.paper===1?c.file==="theory.html":matches(c.file,/^paper2\/[a-zA-Z0-9_-]+\.html$/))&&
+      Array.isArray(c.groups)&&c.groups.length);
+    const key=c.paper+"/"+c.id;
+    check(!chapterKeys.has(key));chapterKeys.add(key);
+    const categories=new Set(),anchors=new Set();
+    for(const g of c.groups){
+      check(record(g,["type","asset","count","marks","anchors","ids","legacy"],["previousAnchors","previousLegacy","sha256"])&&
+        ["LAQ","SAQ","VSAQ"].includes(g.type)&&!categories.has(g.type)&&
+        matches(g.asset,/^pages\/[a-zA-Z0-9-]+-[a-f0-9]{16}\.json$/)&&
+        Number.isSafeInteger(g.count)&&g.count>0&&matches(g.marks,/^\d+(?:[–-]\d+)?(?: or \d+(?:[–-]\d+)?)*$/)&&
+        (!Object.hasOwn(g,"sha256")||matches(g.sha256,/^[a-f0-9]{64}$/)));
+      categories.add(g.type);
+      const list=(v,valid)=>Array.isArray(v)&&v.length===g.count&&v.every(valid);
+      check(list(g.anchors,identifier)&&list(g.ids,identifier)&&list(g.legacy,digest));
+      check(Object.hasOwn(g,"previousAnchors")===Object.hasOwn(g,"previousLegacy"));
+      if(Object.hasOwn(g,"previousAnchors"))check(list(g.previousAnchors,v=>v===null||identifier(v))&&list(g.previousLegacy,v=>v===null||digest(v)));
+      for(const a of g.anchors){check(!anchors.has(a));anchors.add(a)}
+      for(const id of g.ids){check(!questionIds.has(id));questionIds.add(id)}
+    }
+  }
+}
 const safeFile=/^(?:app|catalog|offline|notes)-[a-f0-9]{16}\.(?:css|js)$/;
 export function loadNative(root) {
   if(!isAbsolute(root))throw Error("NATIVE_READER_ROOT must be absolute");
@@ -90,7 +131,7 @@ export function loadNative(root) {
   const c=catalog.body.toString("utf8");
   if(!c.startsWith("globalThis.notesCatalog=")||!c.endsWith(";"))throw Error("Unexpected catalog");
   const data=JSON.parse(c.slice("globalThis.notesCatalog=".length,-1));
-  if(data.font!==font.file||!Array.isArray(data.chapters)||!data.chapters.length)throw Error("Incomplete release");
+  validateCatalog(data,font.file);
   const assets=new Map(),chapterByAsset=new Map();
   const chapterKeys=data.chapters.map(c=>"surgery/"+c.paper+"/"+c.id);
   const put=(path,type,body)=>assets.set("/app/"+path,{type,body});
@@ -121,7 +162,7 @@ export function loadNative(root) {
     response(path,uid,membership=null){
       if(path==="/app/"){
         const encoded=encodeURIComponent(JSON.stringify(membership));
-        return {type:"text/html",body:html.replace("__READER_SCOPE__",readerScope(uid)).replace("<title>",'<meta name="membership-preview" content="'+encoded+'"><title>')};
+        return {type:"text/html",body:html.replace("__READER_SCOPE__",readerScope(uid)).replace("<title>",'<meta name="membership-preview" content="'+encoded+'"><meta name="membership-revision" content="'+membershipRevision(membership)+'"><title>')};
       }
       return assets.get(path);
     }

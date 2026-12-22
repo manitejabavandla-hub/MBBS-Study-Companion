@@ -139,7 +139,7 @@ def run(browser):
     finally:
         for ctx in (a,b,c,other):ctx.close()
 
-def membership_run(browser):
+def membership_run(browser,server):
     a,pa=page_for(browser)
     b,pb=page_for(browser)
     try:
@@ -161,7 +161,39 @@ def membership_run(browser):
         pb.goto(ORIGIN+"/app/#surgery/1/ch6")
         pb.locator('a[href^="#surgery/1/ch6/"]').first.click()
         expect(pb.locator(".question").first).to_be_visible()
-        print("PASS free/premium labels, deep links and synthetic paid account")
+        # Expire an active grant while the premium answer is visible. No click,
+        # navigation, simulated timer, or client-controlled entitlement involved.
+        sid=scope(pb)
+        asset=pb.evaluate("new URL(active.group.asset,location.href).href")
+        headers={"X-MBBS-Reader-Scope":sid}
+        assert b.request.get(asset,headers=headers).status==200
+        old_revision=pb.locator('meta[name="membership-revision"]').get_attribute("content")
+        reading_key="mbbs-account-"+sid+"-reading"
+        previous=pb.evaluate("key=>localStorage.getItem(key)",reading_key)
+        assert previous
+        server.stdin.write(b"expire\n");server.stdin.flush()
+        assert server.stdout.readline()==b"applied\n"
+        assert b.request.get(asset,headers=headers).status==402
+        expect(pb.get_by_text("Premium chapter",exact=True)).to_be_visible(timeout=45000)
+        expect(pb.locator(".question")).to_have_count(0)
+        expect(pb.locator('meta[name="membership-revision"]')).not_to_have_attribute("content",old_revision)
+        assert pb.evaluate("key=>localStorage.getItem(key)",reading_key)==previous
+        assert b.request.get(asset,headers=headers).status==402
+        # Expiry must not delete the personal profile or lock the free chapters.
+        assert snapshot(b,sid)=={"version":0,"payload":None}
+        pb.goto(ORIGIN+"/app/#surgery/1/ch1/LAQ")
+        expect(pb.locator(".question").first).to_be_visible()
+        expect(pa.locator(".question").first).to_be_visible()
+        # A renewed synthetic grant restores access without signing out or paying.
+        server.stdin.write(b"active\n");server.stdin.flush()
+        assert server.stdout.readline()==b"applied\n"
+        assert b.request.get(asset,headers=headers).status==200
+        pb.goto(ORIGIN+"/app/#surgery/1")
+        expect(pb.locator('a[href="#surgery/1/ch6"]')).to_contain_text("Premium · unlocked",timeout=45000)
+        pb.goto(ORIGIN+"/app/#surgery/1/ch6")
+        pb.locator('a[href^="#surgery/1/ch6/"]').first.click()
+        expect(pb.locator(".question").first).to_be_visible()
+        print("PASS free/premium labels, deep links, displayed-answer expiry and renewed synthetic grant")
     finally:
         a.close();b.close()
 
@@ -170,7 +202,7 @@ if __name__=="__main__":
     with sync_playwright() as p:
         for engine,paid in ((p.chromium,False),(p.webkit,False),(p.chromium,True),(p.webkit,True)):
             env={**os.environ,"MBBS_NATIVE_FIXTURE":"1","MBBS_MEMBERSHIP_FIXTURE":"1" if paid else "0"}
-            server=subprocess.Popen(["node",str(ROOT/"tests/native-fixture.mjs")],cwd=ROOT,env=env)
+            server=subprocess.Popen(["node",str(ROOT/"tests/native-fixture.mjs")],cwd=ROOT,env=env,stdin=subprocess.PIPE,stdout=subprocess.PIPE)
             try:
                 for _ in range(100):
                     try:
@@ -178,8 +210,10 @@ if __name__=="__main__":
                             if r.status==200:break
                     except OSError:time.sleep(.1)
                 else:raise RuntimeError("Loopback native fixture unavailable")
-                browser=engine.launch()
-                try:(membership_run if paid else run)(browser)
+                browser=engine.launch(**({"executable_path":os.environ["CHROMIUM_PATH"]} if engine==p.chromium and os.environ.get("CHROMIUM_PATH") else {}))
+                try:
+                    if paid:membership_run(browser,server)
+                    else:run(browser)
                 finally:browser.close()
             finally:
                 server.terminate();server.wait(timeout=10)

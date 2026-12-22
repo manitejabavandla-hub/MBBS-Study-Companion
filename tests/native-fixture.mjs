@@ -2,6 +2,7 @@
 import {buildServer} from "../gateway/http.mjs";
 import {sessions} from "../gateway/sessions.mjs";
 import {loadNative} from "../gateway/native.mjs";
+import {createInterface} from "node:readline";
 import {testSubscriptions} from "../gateway/test-subscriptions.mjs";
 if(process.env.MBBS_NATIVE_FIXTURE!=="1"||!process.env.NATIVE_READER_ROOT)throw Error("Explicit local fixture required");
 const origin="http://127.0.0.1:8814";
@@ -9,7 +10,19 @@ const db=sessions(":memory:"),native=loadNative(process.env.NATIVE_READER_ROOT);
 const membership=process.env.MBBS_MEMBERSHIP_FIXTURE==="1"?testSubscriptions(":memory:"):null;
 if(membership){
   membership.bind("synthetic-contract","test-other","all");
-  membership.apply({eventId:"synthetic-event",contract:"synthetic-contract",seq:1,status:"active",validUntil:Date.now()+3600000});
+  let seq=0;
+  const change=command=>{
+    const status=command==="expire"?"active":command;
+    membership.apply({eventId:"synthetic-event-"+(++seq),contract:"synthetic-contract",seq,status,validUntil:command==="expire"?Date.now()-1:Date.now()+3600000});
+  };
+  change("active");
+  // Only the parent test process can send events over its private stdin pipe.
+  // No HTTP route (including loopback) can create or mutate a grant.
+  createInterface({input:process.stdin}).on("line",command=>{
+    if(!["expire","revoked","refunded","active"].includes(command))throw Error("Unknown synthetic event");
+    change(command);
+    process.stdout.write("applied\n");
+  });
 }
 const server=buildServer({origin,local:true,db,native,adminUid:"test-owner",
   testMembership:membership?{lookup:uid=>membership.lookup(uid)}:null,

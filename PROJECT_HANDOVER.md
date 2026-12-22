@@ -1,5 +1,13 @@
 # MBBS Study Companion project handover
 
+## 22 December 2026 · Displayed premium expiry and shared-catalog guard
+
+- Reconnected to GitHub. Previous tip 2f789ac (after f1db986 CSP repair) passed full CI run 50938375005, native and validate jobs. Draft PR #1 still open. Latest inspected main 394612e and web-app b13ede4. No production/reader-branch changes.
+- Added server-derived revision to native HTML metadata and pulse response. The reader drops previously displayed answer DOM and reloads same hash if access changes; category permission continues to be checked for each request. Failed lookup or missing revision locks. Existing lease and local annotations/progress retained. This is at heartbeat granularity, not instantaneous DRM; any delivered/copied public content remains accessible.
+- Added strict metadata-only Surgery catalog allowlist, blocking unexpected fields, duplicate IDs, wrong array shapes and invalid paths at startup. Existing compiled content remains unchanged. Added private stdin-only synthetic expiry/renewal fixture and browser regression, no entitlement mutation route or live checkout.
+- Local actual tests: 20 gateway groups passed using pinned build, six native groups passed using current main build; four normal/membership native browser scenarios passed Chromium and WebKit; 15 account and seven backup/route checks passed, regeneration unchanged; four-width Auth emulator checks and intercepted analytics on both engines passed. Firestore/staging rerun pending at time of commit, previous full CI passed. Current main counts Paper I 23/176, Paper II 31/359, 535 entries, 99 category pages compiled. No medical files touched. The final implementation branch CI will be checked on completion. Physical email verification and password-reset success was recorded later in the previous owner report; no new physical test performed.
+- Files changed and exact next action listed in DEVELOPMENT_HANDOVER.md. Next: confirm complete CI, then develop a trusted private-beta entitlement admin design/test lifecycle under local-only synthetic gating; no real payment/billing, live Firebase, production deployment or user credentials. Keep exclusive reader lease and public-source/rights limitations explicit.
+
 ## 22 December 2026 · Membership CSP repair
 
 - Implementation commit f1db986e1581c28415036c367d1dea2768763168 replaces inline membership JavaScript with URI-encoded inert HTML metadata, parsed by the existing external reader controller. Pinned web-app index explicitly requires script-src 'self', explaining the missing labels. CSP and server-side category authorization remain unchanged.
