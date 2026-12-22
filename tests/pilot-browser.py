@@ -64,6 +64,32 @@ def draw(page):
     expect(layer.locator("path")).to_have_count(1)
     page.locator("#drawDone").click()
 
+def check_transfer(page, strokes):
+    # Confirm the server's committed state separately from the local counter.
+    state=page.evaluate("""async () => {
+      const r=await pilotRequest('/session/profile',{cache:'no-store',signal:AbortSignal.timeout(8000),
+          headers:{'X-MBBS-Reader-Scope':readerScope}});
+      if(!r.ok)return {status:r.status};
+      const {version,payload}=await r.json();
+      return {version,marks:payload?.annotations?.entries[0]?.marks.length,
+         strokes:payload?.annotations?.freehand?.[0]?.records.reduce((n,r)=>n+r.strokes.length,0)};
+    }""")
+    assert state.get("marks")==1 and state.get("strokes")==strokes, state
+    return state["version"]
+
+def wait_for_home_copy(page, label):
+    try:
+        expect(page.locator(".pilotStatus strong")).to_have_text(label,timeout=15000)
+    except AssertionError:
+        print("Pilot sync state",page.evaluate("""() => {
+          const m=JSON.parse(localStorage.getItem('mbbs-account-'+readerScope+'-cloud-sync'));
+          return {version:m?.version,enabled:m?.enabled,hidden:document.hidden,
+             atHome:!location.hash||location.hash==='#subjects',
+             status:document.getElementById('profileStatus')?.textContent,
+             layoutCount:backupData().freehand?.[0]?.records.length};
+        }"""))
+        raise
+
 def run(browser):
     a=device(browser,820,1180)
     b=device(browser,390,844)
@@ -88,11 +114,12 @@ def run(browser):
     a.locator("#readerAccount").click()
     a.locator("#profileEnable").click()
     expect(a.locator("#profileStatus")).to_have_text("Synced.")
+    first=check_transfer(a,1)
     stop(a)
     enter(b)
     b.locator("#readerAccount").click()
     b.locator("#profileEnable").click()
-    expect(b.locator(".pilotStatus strong")).to_have_text("1 text mark · 1 stroke")
+    wait_for_home_copy(b,"1 text mark · 1 stroke")
     home(b)
     b.locator("a.row").click()
     expect(b.locator(".question")).to_have_count(4)
@@ -105,9 +132,13 @@ def run(browser):
     b.locator("#readerAccount").click()
     b.locator("#profileSync").click()
     expect(b.locator("#profileStatus")).to_have_text("Synced.")
+    second=check_transfer(b,2)
+    assert second>first
     stop(b)
     enter(a)
-    expect(a.locator(".pilotStatus strong")).to_have_text("1 text mark · 2 strokes")
+    wait_for_home_copy(a,"1 text mark · 2 strokes")
+    home(a)
+    assert check_transfer(a,2)==second
     a.locator("a.row").click()
     expect(a.locator(".question .pageInk path")).to_have_count(1)
     a.evaluate("dispatchEvent(new Event('offline'))")
