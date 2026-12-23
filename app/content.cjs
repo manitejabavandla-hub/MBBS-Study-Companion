@@ -196,7 +196,7 @@ function compile({pages,ref}){
       const weights=[...new Set(rows.flatMap(q=>q.marks.split(/\s*\/\s*/)))];
       if(weights.includes('6–7')&&weights.includes('6'))weights.splice(weights.indexOf('6'),1);
       weights.sort((a,b)=>parseInt(a)-parseInt(b));
-      groups.push({type,asset,count:rows.length,marks:weights.join(' or '),anchors:rows.map(q=>q.id),ids:rows.map(q=>q.uid),legacy:rows.map(q=>q.legacy)});
+      groups.push({type,asset,sha256:createHash('sha256').update(data).digest('hex'),count:rows.length,marks:weights.join(' or '),anchors:rows.map(q=>q.id),ids:rows.map(q=>q.uid),legacy:rows.map(q=>q.legacy)});
       if(rows.some(q=>q.previousAnchor)){
         groups.at(-1).previousAnchors=rows.map(q=>q.previousAnchor||null);
         groups.at(-1).previousLegacy=rows.map(q=>q.previousLegacy||null);

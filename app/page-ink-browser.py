@@ -1,4 +1,5 @@
 """Browser regression: direct ink on the compiled reader; no remote accounts."""
+from auth_fixture import install,register,enter,PACK
 import functools
 import http.server
 import os
@@ -16,11 +17,14 @@ def check(engine, base):
     launch = {'executable_path': os.environ['CHROMIUM_PATH']} if engine.name == 'chromium' and os.environ.get('CHROMIUM_PATH') else {}
     browser = engine.launch(**launch)
     try:
-        ctx = browser.new_context(viewport={'width': 820, 'height': 1024}, has_touch=True)
+        ctx = browser.new_context(service_workers='block' if engine.name=='webkit' else 'allow',viewport={'width': 820, 'height': 1024}, has_touch=True)
+        install(ctx,base)
         page = ctx.new_page()
         errors = []
         page.on('pageerror', lambda error: errors.append(str(error)))
         page.goto(base + '#surgery/1/ch1/LAQ')
+        register(page)
+        enter(page)
         q = page.locator('.question').first
         expect(q).to_be_visible()
         original = q.text_content()
@@ -39,7 +43,7 @@ def check(engine, base):
         def count(n):
             expect(layer.locator('path')).to_have_count(n)
         def saved():
-            return page.evaluate("JSON.parse(localStorage.getItem('mbbs-page-ink-v1-'+document.querySelector('.question').dataset.uid)||'[]')")
+            return page.evaluate("JSON.parse(localStorage.getItem(readerPrefix+'page-ink-v1-'+document.querySelector('.question').dataset.uid)||'[]')")
         page.locator('#drawPen').click()
         expect(page.locator('#drawSettings')).to_be_visible()
         page.locator('[data-ink-color="red"]').click()
@@ -117,6 +121,7 @@ def check(engine, base):
         expect(page.locator('#drawBar')).to_be_hidden()
         # Reload, rotate / resize, then return to the original geometry.
         page.reload()
+        enter(page)
         expect(q.locator('.pageInk path')).to_have_count(3)
         page.set_viewport_size({'width':390,'height':844})
         expect(q.locator('.pageInk path')).to_have_count(0)
@@ -128,9 +133,10 @@ def check(engine, base):
         backup=page.evaluate("backupData()")
         assert len(backup['freehand'])==1 and backup['freehand'][0]['records']==before
         assert page.evaluate("(data)=>restorePlan(data).added", backup)==0
-        page.evaluate("localStorage.removeItem('mbbs-page-ink-v1-'+document.querySelector('.question').dataset.uid)")
+        page.evaluate("localStorage.removeItem(readerPrefix+'page-ink-v1-'+document.querySelector('.question').dataset.uid)")
         assert page.evaluate("(data)=>applyRestore(restorePlan(data))", backup)==3
         page.reload()
+        enter(page)
         expect(q.locator('.pageInk path')).to_have_count(3)
         assert q.text_content()==original
         # Interrupted strokes do not become permanent; quota failure never
@@ -148,7 +154,7 @@ def check(engine, base):
         page.mouse.up()
         count(3)
         assert saved()==before
-        page.evaluate("()=>{window.realSetItem=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){if(typeof k==='string'&&k.startsWith('mbbs-page-ink-v1-'))throw new DOMException('test','QuotaExceededError');return window.realSetItem.call(this,k,v)}}")
+        page.evaluate("()=>{window.realSetItem=Storage.prototype.setItem;Storage.prototype.setItem=function(k,v){if(typeof k==='string'&&k.startsWith(readerPrefix+'page-ink-v1-'))throw new DOMException('test','QuotaExceededError');return window.realSetItem.call(this,k,v)}}")
         line(x,y+105)
         count(3)
         expect(page.locator('#drawStatus')).to_contain_text('Ink not saved')

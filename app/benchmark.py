@@ -7,7 +7,8 @@ from lxml import html
 root = Path(__file__).parent
 legacy = (root.parent/'theory.html').read_bytes()
 current = (Path(os.getenv('NOTES_ROOT',root.parent))/'theory.html').read_bytes()
-asset = next((root/'.preview-dist/app/pages').glob('1-ch1-LAQ-*.json')).read_bytes()
+pages = json.loads((root/'.private/reader.json').read_text())['pages']
+asset = next(body.encode() for key,body in pages.items() if key.startswith('pages/1-ch1-LAQ-'))
 def page():
     parsed = json.loads(asset)
     return html.fromstring('<div>'+''.join(q['answer'] for q in parsed['questions'])+parsed['references']+'</div>')

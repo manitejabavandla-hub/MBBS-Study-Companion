@@ -43,13 +43,13 @@ function subjectIcon(index){
 
 const $=id=>document.getElementById(id);
 const view=$('view'),catalog=globalThis.notesCatalog;
-const pageCache='mbbs-reading-pages-v1';
+const readerPrefix=globalThis.readerPrefix;
 const pages=new Map(),readyPages=new Set(),positions=new Map();
 const paperName=p=>p===1?'Paper I':'Paper II';
 const chapterKey=c=>'surgery/'+c.paper+'/'+c.id;
 const readingKey=(c,g)=>chapterKey(c)+'/'+g.type;
-const read=key=>{try{return localStorage.getItem('mbbs-'+key)}catch{return null}};
-function write(key,value){try{localStorage.setItem('mbbs-'+key,value)}catch{}}
+const read=key=>{try{return localStorage.getItem(readerPrefix+key)}catch{return null}};
+function write(key,value){try{localStorage.setItem(readerPrefix+key,value)}catch{}}
 function el(tag,text='',cls=''){
   const n=document.createElement(tag);
   if(cls)n.className=cls;
@@ -205,17 +205,15 @@ function menu(r){
     view.append(el('h1',surgery));
     for(const p of [1,2])grid.append(row('surgery/'+p,paperName(p),'',p===1?'I':'II'));
   }else if(!r.c){
-    view.append(el('small',surgery,'context'),el('h1',paperName(r.paper)),paperControl(r.paper));
+    view.append(el('small',surgery,'context'),el('h1',paperName(r.paper)));
     for(const c of catalog.chapters.filter(ch=>ch.paper===r.paper))grid.append(row(chapterKey(c),c.title,'',c.number));
   }else{
     view.append(el('small',surgery+' · '+paperName(r.paper),'context'),el('h1',r.c.title));
     for(const g of r.c.groups){
       const a=row(readingKey(r.c,g),g.type+'s · '+g.marks+' marks',groupNames[g.type]+' · '+g.count+(g.count===1?' question':' questions'));
-      a.onpointerdown=()=>warm(r.c,g);
+      a.onpointerdown=()=>fontReady();
       grid.append(a);
     }
-    const idle=fn=>globalThis.requestIdleCallback?globalThis.requestIdleCallback(fn):setTimeout(fn,120);
-    if(!navigator.connection?.saveData)idle(()=>{if(current===r.key)warm(r.c,r.c.groups[0])});
   }
   view.append(grid);
 }
@@ -223,32 +221,16 @@ function fontReady(){
   if(document.body.classList.contains('standard')||!document.fonts)return Promise.resolve();
   return document.fonts.load('700 24px Notes').catch(()=>{});
 }
-function warm(c,g){fontReady();loadPage(c,g).catch(()=>{})}
 async function fetchPage(c,g){
-  let cache,response;
-  try{
-    cache=await caches.open(pageCache);
-    response=await cache.match(g.asset);
-  }catch{}
-  const hit=!!response;
-  if(!response)response=await fetch(g.asset);
-  // Discard broken cached content so Retry can fetch a fresh copy.
-  try{
-    if(!response.ok)throw Error('Notes unavailable');
-    const copy=!hit&&cache?response.clone():null;
-    const data=await response.json();
-    if(data.key!==readingKey(c,g)||data.questions.length!==g.count||
-      data.questions.some((q,i)=>q.id!==g.anchors[i]||q.type!==g.type))throw Error('Wrong edition');
-    if(copy)await cache.put(g.asset,copy).catch(()=>{});
-    readyPages.add(g.asset);
-    return data;
-  }catch(error){
-    if(hit)await cache.delete(g.asset).catch(()=>{});
-    throw error;
-  }
+  const data=await verifiedCategory(await globalThis.readCategory(g.asset),g);
+  if(data.key!==readingKey(c,g)||data.questions.length!==g.count||
+    data.questions.some((q,i)=>q.id!==g.anchors[i]||q.uid!==g.ids[i]||q.type!==g.type))throw Error('Wrong edition');
+  readyPages.add(g.asset);
+  return data;
 }
 function loadPage(c,g){
-  if(!pages.has(g.asset))pages.set(g.asset,fetchPage(c,g).catch(e=>{pages.delete(g.asset);throw e}));
+  // Coalesce concurrent reads, but do not keep answer bytes after navigation.
+  if(!pages.has(g.asset))pages.set(g.asset,fetchPage(c,g).finally(()=>pages.delete(g.asset)));
   return pages.get(g.asset);
 }
 let focused=false;
@@ -289,6 +271,7 @@ function position(){
     id:node.dataset.id,uid:node.dataset.uid,offset,ratio:offset/box.height,height:box.height};
 }
 function remember(){
+  if(document.documentElement?.dataset?.ended!==undefined)return;
   clearTimeout(timer);
   const where=position();
   if(where){
@@ -388,7 +371,7 @@ async function reader(r,where,version){
     [data]=await Promise.all([loadPage(r.c,r.group),fontReady()]);
   }catch{
     if(version!==revision)return;
-    loading.textContent=navigator.onLine?'Couldn’t load this edition. Retry or reopen the app for updates.':'These notes aren’t stored on this device yet. Connect to the internet and retry.';
+    loading.textContent=navigator.onLine?'Couldn’t load this edition. Retry or reopen the app for updates.':'Connect to the internet to read.';
     const retry=el('button','Retry');retry.onclick=()=>render(r,where);
     view.append(retry);return;
   }
@@ -433,6 +416,7 @@ function render(r,where){
   resetNotes();
   active=null;current=r.key;
   const home=r.key==='subjects';
+  $('profile').hidden=!home;
   $('brand').hidden=!home;$('back').hidden=home;
   $('type').hidden=!r.group;$('jumpWrap').hidden=true;
   $('back').href='#'+(r.group?chapterKey(r.c):r.c?'surgery/'+r.paper:r.paper?'surgery':'subjects');
@@ -468,4 +452,3 @@ document.addEventListener('click',e=>{
 addEventListener('hashchange',()=>navigate(location.hash.slice(1),true));
 const initial=resolveKey(location.hash.slice(1)),recent=lastReading();
 render(initial,initial.anchor?{id:initial.anchor,offset:0}:initial.key===recent?.key?recent:null);
-if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js').catch(()=>{});

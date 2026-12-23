@@ -139,12 +139,6 @@ figcaption,.references,.answers small{font-size:calc(14px * max(1,var(--scale,1)
  .classification,.classTree,.flow{font-size:calc(15px * var(--scale,1))}
 }
 
-.download{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:-4px 0 16px;min-height:44px}
-.download span{font-size:14px;color:var(--muted)}
-.download button{padding:8px 15px;font-size:14px;background:var(--tint);flex:none}
-.download[data-state=ready] span{color:var(--blue);font-weight:600}
-.download[data-state=ready] span::before{content:'✓ ';font-weight:700}
-.download[data-state=ready] button{background:transparent}
 
 /* Passage controls are only shown on selection or in pen mode. */
 #pen{display:grid;place-items:center}
@@ -255,3 +249,27 @@ body:has(#viewer[open]){overflow:hidden}
 body:has(#drawBar:not([hidden])) .reading{padding-bottom:calc(200px + env(safe-area-inset-bottom))}
 @media(max-width:440px){.toolbar{padding-inline:8px}.toolbar #back{min-width:22px}.toolbar #back svg{width:18px}.drawTools button,.drawTools select{padding-inline:6px}}
 @media(max-width:440px){.drawTools{gap:3px}.drawTools button{flex:0 0 44px}}
+html[data-locked] body,html[data-locked] dialog{visibility:hidden!important}
+#profile{font-size:15px;padding:0 10px}
+#entry{max-width:490px;margin:auto;padding:clamp(14px,4vw,32px);padding-top:max(5vh,env(safe-area-inset-top))}
+.identity{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:700;margin:0 0 24px 2px}
+#mbbs-account{background:var(--paper);padding:clamp(16px,4vw,26px);border-radius:22px;box-shadow:0 4px 24px #1024490a;overflow-wrap:anywhere}
+#mbbs-account h2{font-size:26px;margin:0}
+.account-heading,.account-actions,.account-password-row,.account-person{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.account-heading,.account-actions{flex-wrap:wrap}
+.account-person{justify-content:flex-start;margin:16px 0}
+.account-person img{border-radius:50%}
+.account-person div{min-width:0}
+.account-person p{margin:0}
+#mbbs-account label{display:block;font-weight:600;font-size:14px;margin:16px 0 6px}
+#mbbs-account input{width:100%;border:1px solid var(--rule);background:var(--bg);padding:12px;border-radius:12px;font-size:16px}
+#mbbs-account button{padding:10px 12px;border-radius:12px;font-size:15px}
+#mbbs-account button:disabled{opacity:.56}
+#account-status,.account-note,#mbbs-account small{font-size:14px;color:var(--muted)}
+#account-status[data-error=true]{color:var(--red)}
+#mbbs-account #account-google,#mbbs-account #account-open,#mbbs-account #account-submit{width:100%;background:var(--blue);color:white;padding:13px}
+#mbbs-account #account-google{background:var(--tint);color:var(--blue)}
+.account-actions,#account-open{margin-top:18px}
+#account-logout{color:var(--red)}
+.account-note{margin:12px 0 0;border-top:1px solid var(--rule);padding-top:14px}
+@media print{body{display:none!important}html::before{content:"Open MBBS Study Companion to read online."}}

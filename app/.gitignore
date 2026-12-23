@@ -1,3 +1,6 @@
 .preview-dist/
 .sources/
 .preview-dist-next/
+
+.private/
+__pycache__/

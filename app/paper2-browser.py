@@ -1,6 +1,7 @@
 """Validate the built public Paper II reader with local browser engines only.
 Run after building the tested source pin. No real accounts or public site needed.
 """
+from auth_fixture import install,register,enter,PACK
 import functools
 import http.server
 import json
@@ -11,8 +12,7 @@ import threading
 from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parent / '.preview-dist'
-source = next((ROOT / 'app').glob('catalog-*.js')).read_text()
-catalog = json.loads(source.removeprefix('globalThis.notesCatalog=').removesuffix(';'))
+catalog = PACK['catalog']
 release = json.loads((Path(__file__).resolve().parent / 'notes-release.json').read_text())
 assert catalog['ref'] == release['ref'], 'Build the pinned release first'
 chapters = [c for c in catalog['chapters'] if c['paper'] == 2]
@@ -27,16 +27,19 @@ def check(engine, base):
     launch = {'executable_path': os.environ['CHROMIUM_PATH']} if engine.name == 'chromium' and os.environ.get('CHROMIUM_PATH') else {}
     browser = engine.launch(**launch)
     try:
-        ctx = browser.new_context(viewport={'width': 390, 'height': 844}, has_touch=True)
+        ctx = browser.new_context(service_workers='block' if engine.name=='webkit' else 'allow',viewport={'width': 390, 'height': 844}, has_touch=True)
         # Never fetch external references or services during local validation.
         origin = base.split('/app/')[0]
         ctx.route(re.compile(r'^https?://(?!' + re.escape(origin.split('://')[1]) + r'/)'), lambda route: route.abort())
+        install(ctx,base)
         page = ctx.new_page()
         errors = []
         page.on('pageerror', lambda err: errors.append(str(err)))
         page.goto(base)
+        register(page)
+        enter(page)
         # Avoid Playwright's string-polling eval under the existing strict CSP.
-        page.evaluate("""async () => {
+        if engine.name=="chromium":page.evaluate("""async () => {
           await Promise.race([navigator.serviceWorker.ready,new Promise((_,reject)=>setTimeout(()=>reject(Error('Worker not ready')),12000))]);
           if(!navigator.serviceWorker.controller)await new Promise((resolve,reject)=>{
             const t=setTimeout(()=>reject(Error('Worker not controlling reader')),12000);
@@ -69,6 +72,8 @@ def check(engine, base):
         # Make sure new content also opens directly at the correct anchor at
         # phone/tablet/desktop sizes, with the original typographic controls.
         page.goto(base+'#surgery/2/aetcom/VSAQ/V4')
+        page.reload()
+        enter(page)
         for width in (320, 820, 1280):
             page.set_viewport_size({'width': width, 'height': 844})
             expect(page.locator('.question')).to_have_count(4)

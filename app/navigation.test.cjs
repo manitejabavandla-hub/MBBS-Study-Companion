@@ -30,7 +30,7 @@ async function boot(storage={},disk=new Map(),offline=false,hash=''){
   const ids=Object.fromEntries([...file('index.html').matchAll(/id="(.*?)"/g)].map(m=>[m[1],new Node(m[1])]));
   const events={},calls=[];
   const store={match:async k=>disk.get(k)?.clone(),put:async(k,v)=>disk.set(k,v),delete:async k=>disk.delete(k)};
-  const ctx=vm.createContext({notesCatalog:catalog,location:{hash},history:{},performance,console,MessageChannel,crypto:globalThis.crypto,
+  const ctx=vm.createContext({readerPrefix:"mbbs-",TextDecoder,TextEncoder,notesCatalog:catalog,location:{hash},history:{},performance,console,MessageChannel,crypto:globalThis.crypto,
     localStorage:{get length(){return Object.keys(storage).length},key:i=>Object.keys(storage)[i],getItem:key=>storage[key]??null,setItem:(k,v)=>storage[k]=v},
     matchMedia:()=>({matches:false}),scrollY:0,scrollTo:(x,y)=>{ctx.scrollY=y},clearTimeout,setTimeout,
     requestAnimationFrame:()=>{},requestIdleCallback:fn=>{ctx.idle=fn},
@@ -38,13 +38,15 @@ async function boot(storage={},disk=new Map(),offline=false,hash=''){
       createElementNS:(_,t)=>new Node(t),createElement:t=>new Node(t)},Option:class extends Node{constructor(t,v){super('option',t);this.value=v}},
     addEventListener:(k,f)=>events[k]=f,caches:{open:async()=>store},navigator:{onLine:!offline},
     fetch:async url=>{calls.push(url);if(!ctx.navigator.onLine)throw Error('offline');return new Response(assets.get(url))}});
+  ctx.readCategory=ctx.fetch;
   const run=s=>vm.runInContext(s,ctx);
   run(file('offline.js'));
   run(file('notes.js'));
   run(file('app.js'));
-  const goto=async path=>{ctx.location.hash='#'+path;events.hashchange();await turn()};
-  await turn();
-  return {ctx,ids,run,goto,calls,storage,disk,catalog};
+  const settle=async()=>{await Promise.allSettled([...run("pages.values()")]);await turn()};
+  const goto=async path=>{ctx.location.hash='#'+path;events.hashchange();await settle()};
+  await settle();
+  return {settle,ctx,ids,run,goto,calls,storage,disk,catalog};
 }
 test('home is searchable, year grouped and free of legacy UI, with paper and chapter drilldown',async()=>{
   const a=await boot(),v=a.ids.view;
@@ -85,17 +87,22 @@ test('every category renders complete serial answers at once with references, no
   }
   assert.equal(a.calls.length,a.catalog.chapters.reduce((n,c)=>n+c.groups.length,0));
 });
-test('prefetch and navigation share a single request, disk cache survives restart and uncached pages can retry',async()=>{
+test('a chapter never downloads answers and a cold offline reader cannot access an old cached paper',async()=>{
   const a=await boot();
-  await a.goto('surgery/1/ch1');a.ctx.idle();await a.goto('surgery/1/ch1/LAQ');
-  assert.equal(a.calls.length,1);assert.equal(a.disk.size,1);
+  await a.goto('surgery/1/ch1');
+  assert.equal(a.calls.length,0);
+  assert.doesNotMatch(a.ids.view.text,/download|offline/i);
+  await a.goto('surgery/1/ch1/LAQ');
+  assert.equal(a.calls.length,1);assert.equal(a.disk.size,0);
+  const asset=a.catalog.chapters[0].groups[0].asset;
+  a.disk.set(asset,await a.ctx.fetch(asset));
   const b=await boot(a.storage,a.disk,true);
   await b.goto('surgery/1/ch1/LAQ');
-  assert.equal(b.calls.length,0);assert.match(b.ids.view.text,/Hypovolaemic/);
-  await b.goto('surgery/1/ch1/SAQ');assert.match(b.ids.view.text,/Connect to the internet/);
+  assert.match(b.ids.view.text,/Connect to the internet/);
+  assert.doesNotMatch(b.ids.view.text,/Hypovolaemic/);
   b.ctx.navigator.onLine=true;
-  b.ids.view.children.at(-1).onclick();await turn();
-  assert.equal(b.run('active.group.type'),'SAQ');
+  b.ids.view.children.at(-1).onclick();await b.settle();
+  assert.equal(b.run('active.group.type'),'LAQ');
 });
 test('Resume keeps question anchor and relative offset after reflow and retains previous user data',async()=>{
   const a=await boot({'mbbs-reviews':'unchanged','mbbs-theme':'dark'});
@@ -134,16 +141,16 @@ test('index jumps to the selected OR alternative and mixed mark choices remain r
   assert.equal(pos.id,a.ids.jump.children[2].value);
   assert.ok(pos.uid);
 });
-test('a malformed cached page is removed and reloads from a validated fresh response',async()=>{
+test('even a well-formed changed response fails integrity validation and can be retried',async()=>{
   const a=await boot();
-  const asset=a.catalog.chapters[0].groups[0].asset;
-  a.disk.set(asset,new Response('broken'));
+  a.ctx.readCategory=async path=>new Response((await (await a.ctx.fetch(path)).text())+' ');
   await a.goto('surgery/1/ch1/LAQ');
-  assert.equal(a.disk.has(asset),false);
   assert.match(a.ids.view.text,/Retry/);
-  a.ids.view.children.at(-1).onclick();await turn();
+  assert.equal(a.run('active'),null);
+  a.ctx.readCategory=a.ctx.fetch;
+  a.ids.view.children.at(-1).onclick();await a.settle();
   assert.equal(a.run('readyPages.size'),1);
-  assert.equal(a.calls.length,1);
+  assert.equal(a.calls.length,2);
 });
 test('seven text sizes persist independently from font and keep the reader anchored',async()=>{
   const a=await boot({'mbbs-textSize':'900'});
@@ -164,60 +171,20 @@ test('seven text sizes persist independently from font and keep the reader ancho
   await b.ids.resetSize.onclick();
   assert.equal(b.ids.fontScale.textContent,'100%');
 });
-function mockRegistration(a){
-  const registration={active:{postMessage({checkPaper},[port]){
-    port.postMessage(checkPaper.length>0&&checkPaper.every(path=>a.disk.has(path)));
-    port.close();
-  }}};
-  a.ctx.navigator.serviceWorker={ready:Promise.resolve(registration)};
-  return registration;
-}
-test('a waiting update requires reopening the app before confirming offline access',async()=>{
+test('every category needs a fresh request on re-entry and never writes a paper to disk',async()=>{
   const a=await boot();
-  const registration=mockRegistration(a);
-  registration.waiting={};
-  assert.equal(await a.run('downloadPaper(1,{display(){}})'),'update');
-  const requests=a.calls.length;
-  registration.waiting=null;
-  assert.equal(await a.run('downloadPaper(1,{display(){}})'),'ready');
-  assert.equal(a.calls.length,requests);
-});
-test('both full papers survive a simulated offline cold restart, with deduplication and integrity checks',async()=>{
-  const a=await boot();
-  mockRegistration(a);
-  a.run("var job={display(){}}");
-  await a.goto('surgery/1/ch1/LAQ');
-  for(const p of [1,2]){
-    assert.equal(await a.run('downloadPaper('+p+',job)'),'ready');
-    assert.equal(await a.run('downloadPaper('+p+',job)'),'ready');
+  for(const chapter of a.catalog.chapters)for(const g of chapter.groups){
+    const path='surgery/'+chapter.paper+'/'+chapter.id+'/'+g.type;
+    const start=a.calls.length;
+    for(let i=0;i<2;i++){
+      await a.goto(path);
+      assert.equal(a.run('active.group.asset'),g.asset);
+      await a.goto('subjects');
+      assert.equal(a.run('pages.size'),0);
+    }
+    assert.equal(a.calls.length,start+2);
+    assert.equal(a.disk.size,0);
   }
-  assert.equal(a.calls.length,a.disk.size);
-  const b=await boot({},a.disk,true);
-  for(const c of b.catalog.chapters)for(const g of c.groups){
-    await b.goto('surgery/'+c.paper+'/'+c.id+'/'+g.type);
-    assert.equal(b.run('active.group.type'),g.type);
-  }
-  assert.equal(b.calls.length,0);
-  const first=a.calls[0];
-  a.disk.set(first,new Response('corrupt data'));
-  assert.equal(await a.run('downloadPaper(1,job)'),'ready');
-  assert.equal(a.calls.length,a.disk.size+1);
-  assert.equal(a.calls.at(-1),first);
-});
-test('pausing, connection loss, missing shell and quota errors never produce false offline readiness',async()=>{
-  const a=await boot();
-  a.run("var job={display(){this.cancelled=true}}");
-  assert.equal(await a.run('downloadPaper(2,job)'),'paused');
-  assert.equal(a.calls.length,0);
-  a.ctx.navigator.onLine=false;
-  assert.equal(await a.run('downloadPaper(2,{display(){}})'),'partial');
-  a.ctx.navigator.onLine=true;
-  assert.equal(await a.run('downloadPaper(2,{display(){}})'),'shell');
-  mockRegistration(a);
-  assert.equal(await a.run('downloadPaper(2,{display(){}})'),'ready');
-  const cache=await a.ctx.caches.open();
-  cache.put=async()=>{throw Error('quota')};
-  assert.equal(await a.run('downloadPaper(1,{display(){}})'),'partial');
 });
 test('annotation storage is per question and persists literal text and strokes across restarts',async()=>{
   const a=await boot();

@@ -1,6 +1,6 @@
 // Personal ink is a separate browser record per stable question. Only the
 // displayed DOM is decorated. The cached category and author HTML stay intact.
-const inkKey=uid=>'mbbs-ink-v1-'+uid;
+const inkKey=uid=>globalThis.readerPrefix+'ink-v1-'+uid;
 const styles=['under','yellow','noteOnly'];
 let marking=false,selectionBeforeTap=null,editor=null,strokeId=null;
 function annotations(uid){
@@ -271,11 +271,11 @@ function initNotes(){
   pad.onlostpointercapture=pad.onpointerup=pad.onpointercancel=e=>{if(strokeId===e.pointerId)strokeId=null};
   $('undoStroke').onclick=()=>{strokeId=null;editor.mark.lines.pop();paintPad()};
   addEventListener('storage',e=>{
-    if(active&&e.key?.startsWith('mbbs-ink-v1-'))for(const n of active.nodes)if(inkKey(n.dataset.uid)===e.key){decorate(n);pageInk.reload()}
+    if(active&&e.key?.startsWith(globalThis.readerPrefix+'ink-v1-'))for(const n of active.nodes)if(inkKey(n.dataset.uid)===e.key){decorate(n);pageInk.reload()}
   });
 }
 
-// The portable file only contains ink records. Never import arbitrary storage
+// Local snapshots and older imports only contain ink records. Never import arbitrary storage
 // keys or markup. Existing IDs win even when versions differ across devices.
 const backupFormat='mbbs-annotations-v1',maxBackup=12*1024*1024;
 function validInk(n){
@@ -341,23 +341,49 @@ function initBackup(){
   function clear(){
     plan=null;sequence++;file.value='';status.textContent='';restore.hidden=true;
   }
-  $('backups').onclick=()=>{clear();sheet.showModal()};
+  const copyKey=globalThis.readerPrefix+'annotation-recovery-v1';
+  function refresh(){
+    try{
+      const exists=localStorage.getItem(copyKey)!==null;
+      $('loadLocal').hidden=$('removeLocal').hidden=!exists;
+      $('saveLocal').textContent=exists?'Update saved copy':'Save in this app';
+    }catch{status.textContent='Browser storage is unavailable.'}
+  }
+  function review(text){
+    plan=restorePlan(JSON.parse(text));
+    status.textContent=plan.added+' new · '+plan.kept+' already here · '+plan.unavailable+
+      ' for unavailable questions. Existing notes stay unchanged.';
+    restore.hidden=!plan.added;
+  }
+  $('backups').onclick=()=>{clear();refresh();sheet.showModal()};
   $('closeBackup').onclick=()=>sheet.close();
   sheet.onclose=clear;
-  $('exportNotes').onclick=()=>{
+  $('saveLocal').onclick=()=>{
     clear();
     try{
       const data=backupData();
       if(!data.entries.length&&!data.freehand?.length){status.textContent='No annotations to back up yet.';return}
-      const blob=new Blob([JSON.stringify(data)],{type:'application/json'});
-      if(blob.size>maxBackup){status.textContent='Backup exceeds the 12 MB file limit.';return}
-      const a=el('a');
-      a.download='MBBS-annotations-'+new Date().toISOString().slice(0,10)+'.json';
-      a.href=URL.createObjectURL(blob);
-      sheet.append(a);a.click();a.remove();
-      setTimeout(()=>URL.revokeObjectURL(a.href),60000);
-      status.textContent='Check your downloads or save the file to Files.';
-    }catch{status.textContent='Could not create a backup. Check browser storage access.'}
+      const text=JSON.stringify(data);
+      if(new TextEncoder().encode(text).length>maxBackup)throw Error();
+      if(localStorage.getItem(copyKey)!==null&&!confirm('Replace your recovery copy with the annotations currently in this browser?'))return;
+      localStorage.setItem(copyKey,text);
+      status.textContent='Recovery copy saved in this browser.';
+      refresh();
+    }catch{status.textContent='Could not save a recovery copy. Check storage space. Your annotations are unchanged.'}
+  };
+  $('loadLocal').onclick=()=>{
+    clear();
+    try{review(localStorage.getItem(copyKey))}
+    catch{status.textContent='Could not read the recovery copy. Nothing changed.'}
+  };
+  $('removeLocal').onclick=()=>{
+    clear();
+    if(!confirm('Delete only the recovery copy? Your current annotations will stay.'))return;
+    try{
+      localStorage.removeItem(copyKey);
+      status.textContent='Recovery copy deleted. Current annotations kept.';
+      refresh();
+    }catch{status.textContent='Could not delete the recovery copy.'}
   };
   $('pickBackup').onclick=()=>{clear();file.click()};
   file.onchange=async()=>{
@@ -367,10 +393,7 @@ function initBackup(){
     try{
       const text=await selected.text();
       if(ticket!==sequence)return;
-      plan=restorePlan(JSON.parse(text));
-      status.textContent=plan.added+' new · '+plan.kept+' already here · '+plan.unavailable+
-        ' for unavailable questions. Existing notes stay unchanged.';
-      restore.hidden=!plan.added;
+      review(text);
     }catch{
       if(ticket===sequence)status.textContent='Cannot read this backup or your local notes. Nothing changed.';
     }
@@ -379,7 +402,7 @@ function initBackup(){
     if(!plan)return;
     const saved=applyRestore(plan);
     status.textContent=saved===plan.added?'Restored '+saved+' annotations.':
-      'Restored '+saved+' of '+plan.added+'. Check available space or changes in other tabs, then choose the file again.';
+      'Restored '+saved+' of '+plan.added+'. Check available space or changes in other tabs, then review the copy again.';
     plan=null;restore.hidden=true;
     for(const node of active.nodes)decorate(node);
     pageInk.reload();
@@ -397,7 +420,7 @@ const pageInk=(()=>{
   const palette={blue:'#2367c7',red:'#d03e52',green:'#148668',graphite:'var(--pen)',gold:'#e6b800'};
   const prefix=()=>{
     const scope=document.querySelector('meta[name="reader-scope"]')?.content;
-    if(scope===undefined)return format+'-';
+    if(scope===undefined&&!globalThis.readerScope)return format+'-';
     if(!/^[a-f0-9]{64}$/.test(scope)||scope!==globalThis.readerScope)throw Error('Invalid reading account');
     return 'mbbs-account-'+scope+'-page-ink-v1-';
   };

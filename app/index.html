@@ -4,19 +4,48 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f5f5f7">
+<meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; object-src 'none'; form-action 'none'">
-<title>Subjects · MBBS Companion</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://mbbs-study-companion.firebaseapp.com; manifest-src 'self'; worker-src 'self'; img-src 'self' data: https://*.googleusercontent.com; frame-src https://mbbs-study-companion.firebaseapp.com https://accounts.google.com; script-src 'self' https://www.gstatic.com/firebasejs/13.5.1/ https://apis.google.com; style-src 'self' 'unsafe-inline'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<title>Sign in · MBBS Companion</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="180.png">
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="app.css">
-<script defer src="catalog.js"></script>
+<script type="module" src="account.js"></script>
+</head>
+<body>
+<div id="entry"><div class="identity"><img width="46" height="46" src="icon.svg" alt="">MBBS Study Companion</div>
+<section id="mbbs-account" aria-labelledby="account-title">
+<div class="account-heading"><h2 id="account-title">Student account</h2><button type="button" id="account-switch" hidden>Create an account</button></div>
+<p id="account-status" role="status" aria-live="polite">Connecting to sign-in…</p>
+<button id="account-retry" type="button" hidden>Reload sign-in</button>
+<noscript>Enable JavaScript to use your student account.</noscript>
+<div id="account-guest" hidden>
+<button type="button" id="account-google">Continue with Google</button>
+<form id="account-form">
+<div id="account-name-wrap" hidden><label for="account-name">Full name</label><input id="account-name" autocomplete="name" maxlength="100"></div>
+<label for="account-email">Email address</label><input id="account-email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" required>
+<label for="account-password">Password</label><div class="account-password-row"><input id="account-password" aria-describedby="account-hint" type="password" autocomplete="current-password" required><button type="button" id="account-show" aria-controls="account-password">Show</button></div>
+<small id="account-hint" hidden>Use at least 8 characters.</small>
+<div class="account-actions"><button type="submit" id="account-submit">Sign in</button>
+<button type="button" id="account-reset">Forgot password?</button></div>
+</form>
+</div>
+<div id="account-user" hidden>
+<div class="account-person"><img id="account-photo" alt="" referrerpolicy="no-referrer" hidden width="48" height="48"><div><strong id="account-display"></strong><p id="account-address"></p><small id="account-verification"></small></div></div>
+<div id="account-verify-actions" hidden><button type="button" id="account-resend">Resend verification email</button> <button type="button" id="account-refresh">I've verified my email</button></div>
+<form id="account-edit" hidden><label for="account-edit-name">Profile name</label><input id="account-edit-name" autocomplete="name" maxlength="100" required><button type="submit">Save name</button></form>
+<button id="account-open" type="button" hidden>Open reader</button>
+<button type="button" id="account-logout">Sign out</button>
+</div>
+<p class="account-note"><small id="account-notice">Your annotations stay in this browser under your account. Sign out on shared devices. Avoid entering patient details.</small></p>
+</section>
+</div>
+<template id="reader">
 <script defer src="offline.js"></script>
 <script defer src="notes.js"></script>
 <script defer src="app.js"></script>
-</head>
-<body>
 <header id="bar">
 <div class="toolbar">
 <a href="#subjects" id="brand"><img src="icon.svg" alt="" width="34" height="34">MBBS Companion</a>
@@ -25,6 +54,7 @@
 <button id="pen" hidden aria-label="Annotate" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 16 17 3a2.8 2.8 0 0 1 4 4L8 20l-6 2 2-6Zm10-10 4 4M4 16l4 4"/></svg></button>
 <button id="draw" hidden aria-label="Draw directly on answers" title="Draw directly on answers" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m15 4 5 5-10 10-5 1 1-5L15 4Zm-5 15-5-5M4 23h17"/></svg></button>
 <button id="type" aria-label="Reading settings" aria-haspopup="dialog" hidden>Aa</button>
+<button id="profile" aria-label="Student account">Account</button>
 <button id="theme" aria-label="Dark mode">
 <svg viewBox="0 0 24 24" class="moon"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.5a9 9 0 1 0 11 11Z"/></svg>
 <svg viewBox="0 0 24 24" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
@@ -80,7 +110,7 @@
 <button id="under">Underline</button><button id="yellow">Highlight</button><button id="noteOnly">Note only</button>
 </div>
 <label for="margin">Margin note</label>
-<textarea id="margin" maxlength="2400" rows="3" placeholder="Add your own explanation…" autocomplete="off"></textarea>
+<textarea id="margin" maxlength="2400" rows="3" placeholder="Add your own explanation…" autocomplete="off" spellcheck="false" autocorrect="off"></textarea>
 <button id="handwriting" aria-controls="inkBox" aria-expanded="false">Add handwriting</button>
 <div id="inkBox" hidden>
 <canvas id="ink" width="1080" height="570" aria-label="Write with a stylus or finger"></canvas>
@@ -92,16 +122,18 @@
 </dialog>
 <dialog id="markList" aria-labelledby="listTitle">
 <div class="sheetHead"><h2 id="listTitle">My notes</h2><button id="closeList">Close</button></div>
-<button id="backups" aria-haspopup="dialog">Back up or restore all annotations</button>
+<button id="backups" aria-haspopup="dialog">Manage in-app backups</button>
 <p id="scope"></p><div id="marks"></div>
 </dialog>
 <dialog id="backupSheet" aria-labelledby="backupTitle">
 <div class="sheetHead"><h2 id="backupTitle">All annotations</h2><button id="closeBackup">Done</button></div>
-<p>Save highlights, underlines, notes, handwriting and direct page drawings from every chapter to a file.</p>
-<p class="privacy">Anyone with the file can read your notes. Store it somewhere private.</p>
-<button id="exportNotes">Save backup</button>
+<p>Keep one recovery copy of your annotations and drawings in this browser. Restoring only adds missing marks.</p>
+<p class="privacy">Anyone using this browser profile can see your notes. Clearing site data also removes the recovery copy. Avoid patient details.</p>
+<button id="saveLocal">Save in this app</button>
+<button id="loadLocal" hidden>Review saved copy</button>
+<button id="removeLocal" hidden>Delete recovery copy</button>
 <input id="backupFile" type="file" accept=".json,application/json" hidden>
-<button id="pickBackup">Choose a backup to restore</button>
+<button id="pickBackup">Import an older backup</button>
 <p role="status" id="backupStatus"></p>
 <button id="restoreNotes" hidden>Restore new annotations</button>
 </dialog>
@@ -115,5 +147,6 @@
 <button id="fitView">Reset</button>
 </div>
 </dialog>
+</template>
 </body>
 </html>

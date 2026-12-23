@@ -10,13 +10,21 @@ test('only web-app deploys and only hashed reader assets and install files are p
   const input=await sources(local);
   const {assets,shell,pages,version}=build(input,out);
   const index=assets.get('index.html');
-  assert.doesNotMatch(index,/iframe|details|Today|dock|review|dashboard|flashcard|assistant|sync\.js/i);
+  assert.doesNotMatch(index,/<iframe|<details|Today|dock|dashboard|flashcard|assistant|sync\.js/i);
   for(const [,href] of index.matchAll(/(?:src|href)="([^"#]+)"/g))assert.ok(shell.includes(href),href);
   for(const name of assets.keys())assert.ok(!/sandbox|recall|study.webp|\.test\.|\.md|\.cjs|theory.html|questions-data/.test(name));
   assert.equal(pages.length,new Set(pages).size);
   assert.equal(assets.get('manifest.webmanifest').toString().includes('"standalone"'),true);
   assert.ok(assets.get('font-license.txt').includes('SIL OPEN FONT LICENSE'));
-  assert.match(index,/catalog-[a-f0-9]{16}\.js/);
+  assert.match(index,/account-[a-f0-9]{16}\.js" integrity="sha384-/);
+  assert.match(index,/id="account-google"/);
+  assert.match(index,/id="account-password"/);
+  assert.doesNotMatch(index,/catalog-|download|exportNotes/i);
+  for(const [file,body] of assets){
+    assert.doesNotMatch(file,/pages\/|catalog-|reader\.json/);
+    if(file.endsWith('.js'))assert.doesNotMatch(body,/downloadPaper|\.download\s*=|createObjectURL|exportNotes|showSaveFilePicker/);
+  }
+  for(const page of pages)assert.ok(!fs.existsSync(path.join(out,'app',page)));
   const first=input.pages[0],html=first.html;
   first.html=html.replace('<article>','<article> ');
   const revision=build(input,out);
@@ -24,7 +32,7 @@ test('only web-app deploys and only hashed reader assets and install files are p
   assert.notEqual(revision.pages[0],pages[0]);assert.equal(revision.pages[1],pages[1]);
   first.html='broken';
   assert.throws(()=>build(input,out));
-  assert.ok(fs.existsSync(path.join(out,'app',revision.pages[0])));
+  assert.ok(!fs.existsSync(path.join(out,'app',revision.pages[0])));
 });
 test('discovery uses one pinned revision for both papers and follows new directory links',async t=>{
   const sample=await sources(local);
