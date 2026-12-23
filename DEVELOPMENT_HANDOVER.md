@@ -1,5 +1,13 @@
 # Development handover — 23 December 2026 IST
 
+## 23 December 2026 · Manual question completion
+
+[Reader commit 9ddc3b7](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/9ddc3b76ca2bf9d4e2c19fd8fb1bdf1f0225ad93) on `dev/reader-login` follows c736f13. Updated app/app.js, app/app.css, app/navigation.test.cjs and app/login-browser.py. All 543 entries across both papers have reversible completion controls outside the ink area. Category, chapter and paper totals use stable question IDs. Completion stays local to the browser under the account prefix, separate from reading position and annotation backups. Clearing site data loses it. No cloud sync, production release, billing or payment collection.
+
+Local build cf574936908d23bf passed 40/40 Node checks including storage errors and category rollups. Login with emulator, handwriting and Paper II passed in Chromium and WebKit, including completion persistence, undo and isolation between accounts. No real device or payment testing.
+
+Owner screenshots show production hostname authorized in Firebase and web-app at repository root in Cloudflare. Build and deployment command endings were clipped. Next verify full commands and test a separate Worker staging build with its own authorized hostname before production. Include real iPad auth, ink, completion after relaunch and denial checks. Keep free beta until content rights, medical review, private hosting and entitlement enforcement are ready. Pricing remains undecided.
+
 ## 23 December 2026 · Reader login and download removal
 
 **Latest reader implementation** [c736f13a6619f494abd68086ddc142d16d39ee0d](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/c736f13a6619f494abd68086ddc142d16d39ee0d) on `dev/reader-login` is one commit beyond `web-app` f1911649. The latter already pins main ee22459f, including the CEAP correction. No changes to medical files or the pin. This checkpoint updates documentation on `dev/firebase-auth` from efb82e4. Keep the reader candidate separate from the private pilot. No publication, billing, Firebase settings or production branch changes. The current public reader still lacks this login and still offers downloads.
