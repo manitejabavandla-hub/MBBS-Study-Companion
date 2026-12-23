@@ -31,6 +31,9 @@ def check(engine, base):
                 assert p.evaluate('document.documentElement.scrollWidth<=innerWidth'),width
         expect(p.locator('#account-google')).to_be_visible()
         fit()
+        p.click('#privacyLink')
+        expect(p.locator('#privacy')).to_be_visible()
+        p.click('#closePrivacy')
         email,pw=register(p)
         enter(p)
         expect(p.locator('.question')).to_have_count(2)
@@ -146,10 +149,19 @@ def check(engine, base):
         expect(flag).to_have_attribute('aria-pressed','false')
         assert p.evaluate('backupData().entries.length')==0
         expect(p.locator('.yellow[data-margin]')).to_have_count(0)
+        toggle.click()
+        prefix=p.evaluate('readerPrefix')
         p.evaluate('window.dispatchEvent(new Event("offline"))')
         expect(p.locator('#account-open')).to_be_visible()
         expect(p.locator('.question')).to_have_count(0)
-        p.click('#account-logout')
+        p.click('#account-delete')
+        p.click('#account-cancel')
+        expect(p.locator('#account-open')).to_be_visible()
+        p.click('#account-delete')
+        p.click('#account-erase')
+        expect(p.locator('#account-status')).to_contain_text('Account deleted',timeout=12000)
+        assert p.evaluate('(prefix)=>!Object.keys(localStorage).some(k=>k.startsWith(prefix))',prefix)
+        assert p.evaluate('Object.keys(localStorage).some(k=>k.endsWith("annotation-recovery-v1"))')
         with ctx.expect_page(timeout=15000) as new:
             p.click('#account-google')
         popup=new.value

@@ -288,3 +288,7 @@ html[data-locked] body,html[data-locked] dialog{visibility:hidden!important}
 .completion .revisionFlag{order:1}
 .completion span{order:2}
 .completion .revisionFlag[aria-pressed=true]{background:#ffe8ad;color:#633900}
+.policyLink{display:block;text-align:center;padding:16px;color:var(--blue)}
+#privacy,#account-confirm{box-sizing:border-box;width:min(92vw,520px);max-height:82vh;overflow:auto;padding:20px;color:var(--ink);background:var(--paper);overflow-wrap:anywhere}
+#privacy button,#account-confirm button{padding:12px;min-height:44px;border-radius:12px;background:var(--tint)}
+#account-delete,#account-erase{color:var(--red)}

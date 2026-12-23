@@ -38,9 +38,27 @@
 <form id="account-edit" hidden><label for="account-edit-name">Profile name</label><input id="account-edit-name" autocomplete="name" maxlength="100" required><button type="submit">Save name</button></form>
 <button id="account-open" type="button" hidden>Open reader</button>
 <button type="button" id="account-logout">Sign out</button>
+<button id="account-delete" type="button">Delete my account</button>
+<dialog id="account-confirm" aria-labelledby="account-confirm-title">
+<h2 id="account-confirm-title">Permanently delete account?</h2>
+<p id="account-delete-address"></p>
+<p>This deletes your Firebase sign-in across the project and this account’s reader data in this browser, including drawings and recovery copies. It cannot be undone.</p>
+<p>Other browsers, older guest notes and separate study pilots are not erased here. If you used a cloud pilot, contact your organiser to remove that data first.</p>
+<button type="button" id="account-cancel">Cancel</button>
+<button type="button" id="account-erase">Delete permanently</button>
+</dialog>
 </div>
 <p class="account-note"><small id="account-notice">Your annotations stay in this browser under your account. Sign out on shared devices. Avoid entering patient details.</small></p>
 </section>
+<a class="policyLink" href="#privacy" id="privacyLink">Privacy and terms</a>
+<dialog id="privacy" aria-labelledby="privacyTitle">
+<h2 id="privacyTitle">Privacy and terms</h2>
+<p>Test reader · 23 December 2026. For adult students practising for exams. Do not use this for patient care, share accounts or redistribute materials. Never enter identifiable patient information.</p>
+<p>Google Firebase handles sign-in and email verification. Your account includes an identifier, email, name and an optional Google profile photo. Your browser remembers your session until sign-out or expiry. Cloudflare serves the reader and processes network addresses and requests to verify access and limit abuse. This reader does not run advertising or analytics.</p>
+<p>Reading history, progress, notes, settings and recovery copies stay in this browser. They are not encrypted by the app. Signing out leaves them on the device. Avoid shared browser profiles. Clearing site data permanently removes local work for all accounts on that device.</p>
+<p>Use Account to change your name, sign out or delete your sign-in and current local reader data. Accounts persist until deleted. Older pilot data and service providers’ operational records have separate retention. Contact your pilot organiser privately about corrections, cloud deletion or complaints. Do not post personal information on GitHub.</p>
+<button type="button" id="closePrivacy" autofocus>Close</button>
+</dialog>
 </div>
 <template id="reader">
 <script defer src="offline.js"></script>

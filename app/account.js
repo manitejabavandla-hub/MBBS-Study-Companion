@@ -175,7 +175,28 @@ async function act(message, task) {
   catch (error) { if(!document.getElementById("entry"))return lock(); $("password").value = ""; status(friendly(error), true); }
   finally { busy = false; control(); }
 }
+async function accountScope(uid){
+  const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('mbbs-native-profile:'+uid));
+  return Array.from(new Uint8Array(bytes),v=>v.toString(16).padStart(2,'0')).join('');
+}
+function removeLocalScope(prefix){
+  const keys=[];
+  for(let i=0;i<localStorage.length;i++){
+    const key=localStorage.key(i);
+    if(key?.startsWith(prefix))keys.push(key);
+  }
+  for(const key of keys)localStorage.removeItem(key);
+}
+let pendingDelete=null;
+function cancelDelete(){
+  pendingDelete=null;
+  $("delete-address").textContent="";
+  if($("confirm").open)$("confirm").close();
+}
 async function start() {
+  const privacy=document.getElementById("privacy");
+  document.getElementById("privacyLink").onclick=e=>{e.preventDefault();privacy.showModal()};
+  document.getElementById("closePrivacy").onclick=()=>privacy.close();
   $("retry").onclick = () => location.reload();
   const unavailable = message => {
     status(message, true);
@@ -271,11 +292,38 @@ async function start() {
       if (document.hidden) hidePassword();
       else if (ready && !busy && auth.currentUser && !auth.currentUser.emailVerified) $("refresh").onclick();
     });
+    $("delete").onclick=()=>{
+      pendingDelete=auth.currentUser;
+      if(!pendingDelete)return;
+      $("delete-address").textContent=pendingDelete.email||"Current account";
+      $("confirm").showModal();
+    };
+    $("cancel").onclick=cancelDelete;
+    $("confirm").oncancel=cancelDelete;
+    $("erase").onclick=()=>{
+      const user=pendingDelete;
+      cancelDelete();
+      if(!user||auth.currentUser!==user)return;
+      act("Checking recent sign-in…",async()=>{
+        const result=await A.getIdTokenResult(user,true);
+        const age=Date.now()/1000-result.claims.auth_time;
+        if(!Number.isFinite(age)||age< -60||age>300){
+          status("Sign out and sign in again before deleting your account.",true);return;
+        }
+        const prefix="mbbs-account-"+await accountScope(user.uid)+"-";
+        if(auth.currentUser!==user)return;
+        await A.deleteUser(user);
+        try{removeLocalScope(prefix)}
+        catch{status("Sign-in deleted. Could not clear all local data. Check this browser’s site data.",true);return}
+        status("Account deleted. Other devices and separate pilots may still hold data.");
+      });
+    };
     $("logout").onclick = () => act("Signing out…", async () => {
       await A.signOut(auth);
       if(!auth.currentUser){render(null);status("Signed out.")}
     });
     A.onAuthStateChanged(auth, user => {
+      if(pendingDelete&&pendingDelete!==user)cancelDelete();
       if(owner&&user?.uid!==owner)return lock();
       if(!document.getElementById("entry"))return;
       clearTimeout(watchdog); $("retry").hidden = true;
@@ -335,9 +383,8 @@ async function openReader(){
     status('Could not verify access. Check your connection and email verification, then try again.',true);
     return;
   }
-  const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('mbbs-native-profile:'+owner));
+  const scope=await accountScope(owner);
   if(ended||auth.currentUser!==user)return lock();
-  const scope=Array.from(new Uint8Array(bytes),v=>v.toString(16).padStart(2,'0')).join('');
   globalThis.notesCatalog=catalog;
   globalThis.readerScope=scope;
   globalThis.readerPrefix='mbbs-account-'+scope+'-';

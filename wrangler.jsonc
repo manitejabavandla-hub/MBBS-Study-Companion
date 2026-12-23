@@ -4,6 +4,33 @@
   "compatibility_date": "2026-01-15",
   "workers_dev": true,
   "preview_urls": false,
-  "observability": { "enabled": false },
-  "assets": { "directory": "./app/.preview-dist", "binding": "ASSETS", "run_worker_first": true }
+  "observability": {
+    "enabled": false
+  },
+  "assets": {
+    "directory": "./app/.preview-dist",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "vars": {
+    "READER_ORIGIN": "https://mbbs-study-companion.manitejabavandla.workers.dev"
+  },
+  "ratelimits": [
+    {
+      "name": "LOOKUP_LIMIT",
+      "namespace_id": "8726410",
+      "simple": {
+        "limit": 360,
+        "period": 60
+      }
+    },
+    {
+      "name": "STUDENT_LIMIT",
+      "namespace_id": "8726411",
+      "simple": {
+        "limit": 60,
+        "period": 60
+      }
+    }
+  ]
 }

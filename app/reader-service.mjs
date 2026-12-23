@@ -1,25 +1,47 @@
 import {firebaseIdentity} from './identity.mjs';
 
-const reply=(status,body=null)=>new Response(body,{status,headers:{
-  'Content-Type':'application/json; charset=utf-8','Cache-Control':'private, no-store',
+const policy={
+  'Strict-Transport-Security':'max-age=31536000',
+  'Permissions-Policy':'camera=(), microphone=(), geolocation=(), payment=(), usb=()',
   'Referrer-Policy':'no-referrer','X-Content-Type-Options':'nosniff','X-Frame-Options':'DENY',
-  'Cross-Origin-Resource-Policy':'same-origin','X-Robots-Tag':'noindex, noarchive',
+  'Cross-Origin-Resource-Policy':'same-origin','Cache-Control':'private, no-store'
+};
+const reply=(status,body=null)=>new Response(body,{status,headers:{
+  ...policy,'Content-Type':'application/json; charset=utf-8',
+  ...(status===429?{'Retry-After':'60'}:{}),
+  'X-Robots-Tag':'noindex, noarchive',
   'Content-Security-Policy':"default-src 'none'; frame-ancestors 'none'; sandbox"
 }});
-export async function serve(request,assets,pack,transport=fetch){
+export async function serve(request,env,pack,transport=fetch){
   try{
     const url=new URL(request.url),path=url.pathname;
+    if(url.protocol!=='https:'||url.origin!==env.READER_ORIGIN)return reply(403);
     if(!path.startsWith('/reader/')){
       if(!['GET','HEAD'].includes(request.method))return reply(405);
       // The public build contains only the login document and UI assets.
-      return assets.fetch(request);
+      const publicRequest=new Request(url.href,{method:request.method});
+      const asset=await env.ASSETS.fetch(publicRequest);
+      const out=new Response(asset.body,asset);
+      for(const [k,v] of Object.entries(policy))out.headers.set(k,v);
+      out.headers.delete('Access-Control-Allow-Origin');
+      out.headers.delete('Set-Cookie');
+      out.headers.append('Content-Security-Policy',"frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'none'");
+      return out;
     }
     if(request.method!=='POST')return reply(405);
     if(request.headers.get('origin')!==url.origin||url.search||request.headers.has('transfer-encoding')||Number(request.headers.get('content-length')||0)!==0)return reply(403);
     const key=path.slice('/reader/'.length);
     if(key!=='open'&&key!=='pulse'&&!Object.hasOwn(pack.pages,key))return reply(404);
-    const identity=await firebaseIdentity(request.headers.get('authorization'),pack.apiKey,transport);
+    const header=request.headers.get('authorization');
+    if(!header||header.length>8192)return reply(401);
+    // Use only the platform's client address, never forwarded headers supplied by clients.
+    const ip=request.headers.get('cf-connecting-ip');
+    if(!ip||!env.LOOKUP_LIMIT||!env.STUDENT_LIMIT)return reply(503);
+    const address=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('reader:'+ip));
+    if(!(await env.LOOKUP_LIMIT.limit({key:Array.from(new Uint8Array(address)).join('-')})).success)return reply(429);
+    const identity=await firebaseIdentity(header,pack.apiKey,transport);
     if(!identity)return reply(401);
+    if(!(await env.STUDENT_LIMIT.limit({key:identity.uid})).success)return reply(429);
     if(key==='pulse')return reply(204);
     if(key==='open')return reply(200,JSON.stringify(pack.catalog));
     return reply(200,pack.pages[key]);
