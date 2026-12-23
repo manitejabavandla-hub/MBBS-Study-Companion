@@ -1,5 +1,13 @@
 # Commercial release plan — decision record
 
+## 23 December 2026 · Third-party answers disclosed
+
+The owner confirmed the existing answers are by others. No written permission was supplied this session. Hold the earlier sample and paid chapter proposal, including free previews. Do not assume that login, attribution, removing downloads, changing wording or charging for features clears third-party material. Review existing public hosts, source and old releases with the owner promptly. Keep provenance records. No permission to delete source or alter production was inferred.
+
+Recommended independent pilot: an empty personal study planner populated by students with their own topic names and private notes, or using medically reviewed original material with documented rights. Exclude uncleared text, question titles, compilations, diagrams, tables and links to unauthorised copies from the pilot build and server. First test free completion and revision lists. Evaluate a paid exam calendar, reminders and multi-device sync only once implemented. Use a willingness-to-pay survey before activating billing. The current revision implementation still depends on the reader catalog and does not constitute this separate product.
+
+For licensed content, identify the actual rights holder. Record the permitted works and editions, digital hosting, free previews, paid access, adaptations, territories, duration, attribution, fees or revenue share and takedown terms. Include separate third-party assets and question compilations in review. Have Indian IP counsel review the agreement and public distribution, and obtain independent clinical review before publication.
+
 22 December 2026. The owner intends to offer university theory notes across MBBS years, initially Surgery, followed by ENT and Ophthalmology. Preserve the existing continuous reader, profiles, private annotations and account protections. First five chapters free; remaining chapters require paid access. **Provisional interpretation:** five per subject in canonical order, not five per paper. This is not a live product offer. Price, billing period, cancellation/refund rules, exact coverage, future plans and student access during beta remain undecided.
 
 ## Release sequence

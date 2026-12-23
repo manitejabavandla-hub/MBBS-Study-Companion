@@ -1,5 +1,13 @@
 # Development handover — 23 December 2026 IST
 
+## 23 December 2026 · Revision mode and distribution hold
+
+Reader [8d20085](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/8d200850cdd94cb2c412d898254fbd08ec599ef5) on `dev/reader-login` updates app/app.js, app/app.css, app/content.cjs, app/login-browser.py and app/navigation.test.cjs. General Surgery → Revision mode lists marked, unfinished and completed questions by paper and type. Flags are independent of completion and stored only in this account's browser. The authenticated catalog now includes question titles. No medical answers modified.
+
+Local build 4e7160baa8fc14ce passed 41/41 Node checks and the login, handwriting and Paper II suites on Chromium and WebKit with emulator and mocked reader routes. Fixed WebKit resume by capturing position before in-app back navigation. No physical device test, deployment or payments. Existing public copies remain online.
+
+Owner confirmed third-party answers. See COMMERCIAL_RELEASE.md. Pause promotion of current content. Next identify rights holders and licences, review public access with the owner, and build an isolated planner pilot with original or student-created items only, excluding the existing medical catalog and pack. Cross-device sync and staging remain pending.
+
 ## 23 December 2026 · Manual question completion
 
 [Reader commit 9ddc3b7](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/9ddc3b76ca2bf9d4e2c19fd8fb1bdf1f0225ad93) on `dev/reader-login` follows c736f13. Updated app/app.js, app/app.css, app/navigation.test.cjs and app/login-browser.py. All 543 entries across both papers have reversible completion controls outside the ink area. Category, chapter and paper totals use stable question IDs. Completion stays local to the browser under the account prefix, separate from reading position and annotation backups. Clearing site data loses it. No cloud sync, production release, billing or payment collection.
