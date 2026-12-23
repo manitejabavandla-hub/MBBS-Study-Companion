@@ -31,7 +31,7 @@ async function boot(storage={},disk=new Map(),offline=false,hash=''){
   const events={},calls=[];
   const store={match:async k=>disk.get(k)?.clone(),put:async(k,v)=>disk.set(k,v),delete:async k=>disk.delete(k)};
   const ctx=vm.createContext({readerPrefix:"mbbs-",TextDecoder,TextEncoder,notesCatalog:catalog,location:{hash},history:{},performance,console,MessageChannel,crypto:globalThis.crypto,
-    localStorage:{get length(){return Object.keys(storage).length},key:i=>Object.keys(storage)[i],getItem:key=>storage[key]??null,setItem:(k,v)=>storage[k]=v},
+    localStorage:{get length(){return Object.keys(storage).length},key:i=>Object.keys(storage)[i],getItem:key=>storage[key]??null,removeItem:k=>delete storage[k],setItem:(k,v)=>storage[k]=v},
     matchMedia:()=>({matches:false}),scrollY:0,scrollTo:(x,y)=>{ctx.scrollY=y},clearTimeout,setTimeout,
     requestAnimationFrame:()=>{},requestIdleCallback:fn=>{ctx.idle=fn},
     document:{getElementById:k=>ids[k],querySelector:()=>({}),body:new Node('body'),addEventListener(){},
@@ -76,10 +76,11 @@ test('every category renders complete serial answers at once with references, no
   for(const c of a.catalog.chapters)for(const g of c.groups){
     await a.goto('surgery/'+c.paper+'/'+c.id+'/'+g.type);
     const data=JSON.parse((await ready).assets.get(g.asset)),doc=a.ids.view.children.at(-1);
-    assert.equal(doc.children.length,g.count+1);
+    assert.equal(doc.children.length,2*g.count+1);
     assert.equal(a.ids.jump.children.length,g.count+1);
     for(const [i,q] of data.questions.entries()){
-      const n=doc.children[i];
+      const n=doc.children[2*i];
+      assert.equal(doc.children[2*i+1].children[0].textContent,'Mark complete');
       assert.equal(n.html,q.answer);assert.equal(n.dataset.id,q.id);
       assert.equal(n.children[0].textContent,q.label);assert.equal(n.children[1].textContent,q.title);
     }
@@ -437,4 +438,45 @@ test('drawing input distinguishes stylus, touch and mouse without guessing the p
   assert.equal(a.run("pageInk.acceptsPointer('touch','touch')"),true);
   assert.equal(a.run("pageInk.acceptsPointer('pen','touch')"),false);
   assert.equal(a.run("pageInk.acceptsPointer('mouse','all')"),true);
+});
+
+test('manual completion persists by stable ID, rolls up across categories and can be undone',async()=>{
+  const a=await boot(),groups=a.catalog.chapters.flatMap(c=>c.groups.map(g=>({c,g})));
+  const tracked=[];
+  for(const type of ['LAQ','SAQ','VSAQ']){
+    const {c,g}=groups.find(x=>x.g.type===type);
+    const route='surgery/'+c.paper+'/'+c.id;
+    await a.goto(route+'/'+type);
+    const footer=a.ids.view.children.at(-1).children[1];
+    assert.equal(footer.children[0]['aria-pressed'],'false');
+    footer.children[0].onclick();
+    tracked.push({c,g});
+    assert.equal(footer.children[0]['aria-pressed'],'true');
+    assert.equal(footer.children[1].text,'1 of '+g.count+' complete');
+    await a.goto(route);
+    assert.match(a.ids.view.children.at(-1).children[c.groups.indexOf(g)].text,/1 of \d+ complete/);
+    await a.goto('surgery/'+c.paper);
+    const index=a.catalog.chapters.filter(ch=>ch.paper===c.paper).indexOf(c);
+    assert.ok(a.ids.view.children.at(-1).children[index].text.includes(tracked.filter(x=>x.c===c).length+' of '));
+  }
+  const b=await boot(a.storage);
+  await b.goto('surgery');
+  for(const p of [1,2])assert.ok(b.ids.view.children.at(-1).children[p-1].text.includes(tracked.filter(x=>x.c.paper===p).length+' of '));
+  for(const {c,g} of tracked){
+    await b.goto('surgery/'+c.paper+'/'+c.id+'/'+g.type);
+    const button=b.ids.view.children.at(-1).children[1].children[0];
+    assert.equal(button['aria-pressed'],'true');
+    button.onclick();
+    assert.equal(button['aria-pressed'],'false');
+  }
+  assert.equal(b.run('completed.size'),0);
+});
+test('storage failure never claims a question is complete',async()=>{
+  const a=await boot();
+  await a.goto('surgery/1/ch1/LAQ');
+  a.ctx.localStorage.setItem=()=>{throw Error('quota')};
+  const footer=a.ids.view.children.at(-1).children[1];
+  footer.children[0].onclick();
+  assert.equal(footer.children[0]['aria-pressed'],'false');
+  assert.match(footer.children[1].text,/Could not save/);
 });

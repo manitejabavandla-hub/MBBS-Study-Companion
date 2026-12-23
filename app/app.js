@@ -199,20 +199,81 @@ function subjectsView(){
   input.oninput=filter;
   view.append(input,list);filter();
 }
+// Store only a completion bit per stable question, independent of reading position and ink.
+const completionPrefix=readerPrefix+'complete-v1-';
+const completed=new Set();
+const progressViews=[];
+let progressAvailable=true;
+function loadProgress(){
+  completed.clear();
+  try{
+    for(const c of catalog.chapters)for(const g of c.groups)for(const id of g.ids){
+      if(localStorage.getItem(completionPrefix+id)==='1')completed.add(id);
+    }
+    progressAvailable=true;
+  }catch{completed.clear();progressAvailable=false}
+}
+loadProgress();
+function summary(groups){
+  if(!progressAvailable)return 'Progress unavailable';
+  const ids=new Set(groups.flatMap(g=>g.ids));
+  let count=0;
+  for(const id of ids)if(completed.has(id))count++;
+  return count+' of '+ids.size+' complete';
+}
+function progressRow(a,groups){
+  const count=el('small','','progressCount');
+  a.children[a.children.length-1].append(count);
+  const update=()=>count.textContent=summary(groups);
+  progressViews.push(update);update();
+  return a;
+}
+function completion(q,group){
+  // Keep the control outside .question so offsets and ink geometry remain stable.
+  const footer=el('div','','completion'),button=el('button'),count=el('span');
+  button.type='button';
+  count.setAttribute('role','status');
+  const update=()=>{
+    const done=completed.has(q.uid);
+    button.textContent=done?'✓ Completed':'Mark complete';
+    button.setAttribute('aria-pressed',String(done));
+    button.setAttribute('aria-label',button.textContent+' · '+q.label+(done?' · Tap to undo':''));
+    button.disabled=!progressAvailable;
+    count.textContent=summary([group]);
+  };
+  button.onclick=()=>{
+    if(!progressAvailable||document.documentElement?.dataset?.ended!==undefined)return;
+    const next=!completed.has(q.uid);
+    try{
+      if(next)localStorage.setItem(completionPrefix+q.uid,'1');
+      else localStorage.removeItem(completionPrefix+q.uid);
+    }catch{count.textContent='Could not save. Check browser storage.';return}
+    if(next)completed.add(q.uid);else completed.delete(q.uid);
+    for(const refresh of progressViews)refresh();
+  };
+  progressViews.push(update);update();
+  footer.append(button,count);
+  return footer;
+}
+addEventListener('storage',e=>{
+  if(e.key!==null&&!e.key.startsWith(completionPrefix))return;
+  loadProgress();
+  for(const refresh of progressViews)refresh();
+});
 function menu(r){
   const grid=el('div','','grid');
   if(!r.paper){
     view.append(el('h1',surgery));
-    for(const p of [1,2])grid.append(row('surgery/'+p,paperName(p),'',p===1?'I':'II'));
+    for(const p of [1,2])grid.append(progressRow(row('surgery/'+p,paperName(p),'',p===1?'I':'II'),catalog.chapters.filter(c=>c.paper===p).flatMap(c=>c.groups)));
   }else if(!r.c){
     view.append(el('small',surgery,'context'),el('h1',paperName(r.paper)));
-    for(const c of catalog.chapters.filter(ch=>ch.paper===r.paper))grid.append(row(chapterKey(c),c.title,'',c.number));
+    for(const c of catalog.chapters.filter(ch=>ch.paper===r.paper))grid.append(progressRow(row(chapterKey(c),c.title,'',c.number),c.groups));
   }else{
     view.append(el('small',surgery+' · '+paperName(r.paper),'context'),el('h1',r.c.title));
     for(const g of r.c.groups){
       const a=row(readingKey(r.c,g),g.type+'s · '+g.marks+' marks',groupNames[g.type]+' · '+g.count+(g.count===1?' question':' questions'));
       a.onpointerdown=()=>fontReady();
-      grid.append(a);
+      grid.append(progressRow(a,[g]));
     }
   }
   view.append(grid);
@@ -385,7 +446,7 @@ async function reader(r,where,version){
     section.append(el('small',q.label,'serial'),el('h2',q.title));
     // Only allowlisted, build-validated author fragments enter the document.
     section.insertAdjacentHTML('beforeend',q.answer);
-    doc.append(section);nodes.push(section);
+    doc.append(section,completion(q,r.group));nodes.push(section);
     $('jump').append(new Option(q.label+' · '+q.title,q.id));
   }
   const refs=el('section','','references');
@@ -413,6 +474,7 @@ function render(r,where){
   if($('readingSettings').open)$('readingSettings').close();
   focusReading(false);
   if($('viewer').open)$('viewer').close();
+  progressViews.length=0;
   resetNotes();
   active=null;current=r.key;
   const home=r.key==='subjects';

@@ -38,6 +38,11 @@ def check(engine, base):
         p.evaluate('document.fonts.ready')
         assert p.evaluate("document.fonts.check('700 24px Notes')")
         fit()
+        toggle=p.locator('.completion button').first
+        toggle.click()
+        expect(toggle).to_have_attribute('aria-pressed','true')
+        expect(p.locator('.completion span').last).to_have_text('1 of 2 complete')
+        fit()
         p.click('#pen')
         p.locator('.question article li').first.click()
         p.click('#yellow')
@@ -57,6 +62,10 @@ def check(engine, base):
         expect(p.locator('#backupStatus')).to_contain_text('1 already here')
         p.reload()
         enter(p)
+        expect(toggle).to_have_attribute('aria-pressed','true')
+        toggle.click()
+        expect(toggle).to_have_attribute('aria-pressed','false')
+        toggle.click()
         p.locator('.yellow[data-margin]').click()
         assert p.input_value('#margin')=='Local note'
         expect(p.locator('#undoStroke')).to_be_enabled()
@@ -108,6 +117,7 @@ def check(engine, base):
         register(p)
         enter(p)
         q.wait_for()
+        expect(toggle).to_have_attribute('aria-pressed','false')
         assert p.evaluate('backupData().entries.length')==0
         expect(p.locator('.yellow[data-margin]')).to_have_count(0)
         p.evaluate('window.dispatchEvent(new Event("offline"))')
