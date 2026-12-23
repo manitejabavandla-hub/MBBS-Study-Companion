@@ -278,3 +278,13 @@ html[data-locked] body,html[data-locked] dialog{visibility:hidden!important}
 .completion button{border-radius:24px;background:var(--tint);color:var(--blue);min-height:44px;padding:10px 16px;font:600 15px/1.3 system-ui,sans-serif}
 .completion button[aria-pressed=true]{background:var(--blue);color:white}
 .completion button:disabled{opacity:.55}
+.revisionLink,.revisionTabs a,.revisionFilters select{display:inline-flex;align-items:center;min-height:44px;padding:10px 14px;border-radius:14px;font:600 15px/1.35 system-ui,sans-serif;color:var(--blue);background:var(--tint);text-decoration:none}
+.revisionLink{margin-bottom:16px}
+.revisionTabs,.revisionFilters{display:flex;gap:8px;flex-wrap:wrap}
+.revisionFilters{margin-bottom:14px}
+.revisionFilters select{flex:1;min-width:120px;background:var(--paper);color:var(--ink);font-size:16px}
+.revisionTabs a[aria-current=page]{background:var(--blue);color:white}
+.revisionStatus{font-size:14px;color:var(--muted)}
+.completion .revisionFlag{order:1}
+.completion span{order:2}
+.completion .revisionFlag[aria-pressed=true]{background:#ffe8ad;color:#633900}

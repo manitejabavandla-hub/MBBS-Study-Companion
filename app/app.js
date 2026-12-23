@@ -102,6 +102,7 @@ $('larger').onclick=()=>changeFont(scales[scales.indexOf(scale)+1]);
 $('resetSize').onclick=()=>changeFont(100);
 function resolveKey(path){
   const [name,p,id,type,anchor,...more]=path.split('/');
+  if(name==='revision'&&['marked','todo','done'].includes(p)&&id===undefined)return {key:path,filter:p};
   if(name==='answer')return legacy(p);
   if(name!=='surgery'||more.length)return {key:'subjects'};
   if(!p)return {key:'surgery'};
@@ -201,17 +202,19 @@ function subjectsView(){
 }
 // Store only a completion bit per stable question, independent of reading position and ink.
 const completionPrefix=readerPrefix+'complete-v1-';
-const completed=new Set();
+const revisionPrefix=readerPrefix+'revision-v1-';
+const marked=new Set(),completed=new Set();
 const progressViews=[];
 let progressAvailable=true;
 function loadProgress(){
-  completed.clear();
+  completed.clear();marked.clear();
   try{
     for(const c of catalog.chapters)for(const g of c.groups)for(const id of g.ids){
+      if(localStorage.getItem(revisionPrefix+id)==='1')marked.add(id);
       if(localStorage.getItem(completionPrefix+id)==='1')completed.add(id);
     }
     progressAvailable=true;
-  }catch{completed.clear();progressAvailable=false}
+  }catch{completed.clear();marked.clear();progressAvailable=false}
 }
 loadProgress();
 function summary(groups){
@@ -232,8 +235,15 @@ function completion(q,group){
   // Keep the control outside .question so offsets and ink geometry remain stable.
   const footer=el('div','','completion'),button=el('button'),count=el('span');
   button.type='button';
+  const flag=el('button','','revisionFlag');
+  flag.type='button';
   count.setAttribute('role','status');
   const update=()=>{
+    const saved=marked.has(q.uid);
+    flag.textContent=saved?'✓ Marked for revision':'Mark for revision';
+    flag.setAttribute('aria-label',flag.textContent+' · '+q.label+(saved?' · Tap to remove':''));
+    flag.setAttribute('aria-pressed',String(saved));
+    flag.disabled=!progressAvailable;
     const done=completed.has(q.uid);
     button.textContent=done?'✓ Completed':'Mark complete';
     button.setAttribute('aria-pressed',String(done));
@@ -241,29 +251,82 @@ function completion(q,group){
     button.disabled=!progressAvailable;
     count.textContent=summary([group]);
   };
-  button.onclick=()=>{
+  function toggle(set,prefix){
     if(!progressAvailable||document.documentElement?.dataset?.ended!==undefined)return;
-    const next=!completed.has(q.uid);
+    const next=!set.has(q.uid);
     try{
-      if(next)localStorage.setItem(completionPrefix+q.uid,'1');
-      else localStorage.removeItem(completionPrefix+q.uid);
+      if(next)localStorage.setItem(prefix+q.uid,'1');
+      else localStorage.removeItem(prefix+q.uid);
     }catch{count.textContent='Could not save. Check browser storage.';return}
-    if(next)completed.add(q.uid);else completed.delete(q.uid);
+    if(next)set.add(q.uid);else set.delete(q.uid);
     for(const refresh of progressViews)refresh();
-  };
+  }
+  button.onclick=()=>toggle(completed,completionPrefix);
+  flag.onclick=()=>toggle(marked,revisionPrefix);
   progressViews.push(update);update();
-  footer.append(button,count);
+  footer.append(button,count,flag);
   return footer;
 }
 addEventListener('storage',e=>{
-  if(e.key!==null&&!e.key.startsWith(completionPrefix))return;
+  if(e.key!==null&&!e.key.startsWith(completionPrefix)&&!e.key.startsWith(revisionPrefix))return;
   loadProgress();
   for(const refresh of progressViews)refresh();
 });
+let revisionPaper='',revisionType='';
+function revisionView(r){
+  view.append(el('small',surgery,'context'),el('h1','Revision mode'));
+  const filters=el('div','','revisionFilters'),tabs=el('nav','','revisionTabs');
+  tabs.setAttribute('aria-label','Revision lists');
+  const list=el('div','','grid'),status=el('p','','revisionStatus');
+  status.setAttribute('role','status');
+  const options=[['marked','Marked for revision'],['todo','Not completed'],['done','Completed']];
+  const links=options.map(([key])=>{
+    const a=link('revision/'+key,'');
+    if(key===r.filter)a.setAttribute('aria-current','page');
+    tabs.append(a);return a;
+  });
+  function select(label,choices,value,change){
+    const field=el('select');
+    field.setAttribute('aria-label',label);
+    for(const [key,title] of choices)field.append(new Option(title,key));
+    field.value=value;field.onchange=()=>{change(field.value);refresh()};
+    filters.append(field);
+  }
+  select('Paper',[['','Both papers'],['1','Paper I'],['2','Paper II']],revisionPaper,v=>revisionPaper=v);
+  select('Question type',[['','All types'],['LAQ','LAQs'],['SAQ','SAQs'],['VSAQ','VSAQs']],revisionType,v=>revisionType=v);
+  function refresh(){
+    const matches={marked:[],todo:[],done:[]};
+    for(const c of catalog.chapters){
+      if(revisionPaper&&String(c.paper)!==revisionPaper)continue;
+      for(const g of c.groups){
+        if(revisionType&&g.type!==revisionType)continue;
+        g.ids.forEach((id,i)=>{
+          const item={c,g,i,id};
+          if(marked.has(id))matches.marked.push(item);
+          matches[completed.has(id)?'done':'todo'].push(item);
+        });
+      }
+    }
+    options.forEach(([key,label],i)=>links[i].textContent=label+(progressAvailable?' · '+matches[key].length:''));
+    list.replaceChildren();
+    if(!progressAvailable){status.textContent='Progress unavailable. Check your browser storage.';return}
+    const items=matches[r.filter];
+    status.textContent=items.length?items.length+(items.length===1?' question':' questions')+' · Saved in this browser':
+      r.filter==='marked'?'No matches. Tap “Mark for revision” below an answer to add it here.':'No questions match these filters.';
+    for(const {c,g,i,id} of items){
+      const detail=paperName(c.paper)+' · '+c.title+' · '+g.type+' '+(i+1);
+      list.append(row(readingKey(c,g)+'/'+g.anchors[i],g.titles[i],detail+
+        (r.filter==='marked'&&completed.has(id)?' · Completed':'')+
+        (r.filter!=='marked'&&marked.has(id)?' · Marked for revision':'')));
+    }
+  }
+  view.append(filters,tabs,status,list);
+  progressViews.push(refresh);refresh();
+}
 function menu(r){
   const grid=el('div','','grid');
   if(!r.paper){
-    view.append(el('h1',surgery));
+    view.append(el('h1',surgery),link('revision/marked','Revision mode ›','revisionLink'));
     for(const p of [1,2])grid.append(progressRow(row('surgery/'+p,paperName(p),'',p===1?'I':'II'),catalog.chapters.filter(c=>c.paper===p).flatMap(c=>c.groups)));
   }else if(!r.c){
     view.append(el('small',surgery,'context'),el('h1',paperName(r.paper)));
@@ -481,11 +544,13 @@ function render(r,where){
   $('profile').hidden=!home;
   $('brand').hidden=!home;$('back').hidden=home;
   $('type').hidden=!r.group;$('jumpWrap').hidden=true;
-  $('back').href='#'+(r.group?chapterKey(r.c):r.c?'surgery/'+r.paper:r.paper?'surgery':'subjects');
-  $('backLabel').textContent=r.group?r.c.title:r.c?paperName(r.paper):r.paper?surgery:'Subjects';
+  const fromRevision=r.group&&/^revision\/(marked|done|todo)$/.test(history.state?.from);
+  $('back').href='#'+(fromRevision?history.state.from:r.filter?'surgery':r.group?chapterKey(r.c):r.c?'surgery/'+r.paper:r.paper?'surgery':'subjects');
+  $('backLabel').textContent=fromRevision?'Revision mode':r.filter?surgery:r.group?r.c.title:r.c?paperName(r.paper):r.paper?surgery:'Subjects';
   view.className=r.group?'reading':'';
   view.replaceChildren();
   if(home)subjectsView();
+  else if(r.filter)revisionView(r);
   else if(r.group)reader(r,where,version);
   else menu(r);
   document.title=(r.c?r.c.title:r.paper?paperName(r.paper):home?'Subjects':surgery)+' · MBBS Companion';
@@ -507,7 +572,11 @@ document.addEventListener('click',e=>{
   const a=e.target.closest('a[href^="#"]');
   if(!a||e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;
   e.preventDefault();
-  if(a===$('back')&&history.state?.from===a.hash.slice(1)){history.back();return}
+  if(a===$('back')&&history.state?.from===a.hash.slice(1)){
+    // WebKit may reset scroll before hashchange. Capture the anchor while the answer is still visible.
+    if(active){remember();active=null}
+    history.back();return;
+  }
   if(location.hash!==a.hash)history.pushState({from:current},'',a.hash);
   navigate(a.hash.slice(1));
 });
