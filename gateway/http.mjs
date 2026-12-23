@@ -58,6 +58,9 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
     return n > max;
   }
   return createServer(async (req, res) => {
+    if(!local)res.setHeader("Strict-Transport-Security","max-age=31536000");
+    res.setHeader("Permissions-Policy","camera=(), microphone=(), geolocation=(), payment=(), usb=()");
+    res.setHeader("Cross-Origin-Resource-Policy","same-origin");
     res.setHeader("Cache-Control", "private, no-store, max-age=0");
     res.setHeader("Pragma", "no-cache");
     res.setHeader("Referrer-Policy", "no-referrer");
@@ -190,15 +193,26 @@ export function buildServer({ origin, db, verify, stillValid, local = false, nat
       const betaAction=(["read","grant","revoke"].find(action=>path==="/admin/beta/"+action));
       if(path==="/admin/summary"||path==="/admin/reset"||betaAction){
         if(!adminEnabled||(betaAction&&testBeta===null))return finish(404);
+        if(!local){
+          // Never log the token, student UID, query, request body or cookies.
+          res.once("finish",()=>console.info(JSON.stringify({event:"reader_admin",at:new Date().toISOString(),
+            operation:betaAction|| (path==="/admin/reset"?"reset":"summary"),status:res.statusCode})));
+        }
+        if(limited("admin-lookup",60))return finish(429);
         const match=/^Bearer (\S+)$/.exec(req.headers.authorization||"");
         if(!match)return finish(401);
         const claims=await verify(match[1]);
         if(!claims?.uid||claims.email_verified!==true||!["password","google.com"].includes(claims.firebase?.sign_in_provider))return finish(401);
         if(claims.uid!==adminUid)return finish(403);
+        // Emulator-only fixtures exercise the existing beta dashboard. Real
+        // deployments require a privileged claim AND an MFA-authenticated token.
+        if(!local&&(claims.mbbsAdmin!==true||claims.firebase.tenant||
+           !["totp","phone"].includes(claims.firebase.sign_in_second_factor)))return finish(403);
         if(limited("admin:"+claims.uid,20))return finish(429);
-        if(path==="/admin/summary")return finish(200,JSON.stringify(db.summary()),"application/json");
+
         const age=Math.floor(Date.now()/1000)-claims.auth_time;
         if(!Number.isInteger(claims.auth_time)||age>300||age< -60)return finish(401);
+        if(path==="/admin/summary")return finish(200,JSON.stringify(db.summary()),"application/json");
         const target=req.headers["x-mbbs-target-uid"];
         if(typeof target!=="string"||!/^[A-Za-z0-9_-]{1,128}$/.test(target))return finish(400);
         if(betaAction){

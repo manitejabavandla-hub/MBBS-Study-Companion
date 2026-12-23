@@ -30,6 +30,7 @@ jobs:
           java-version: '25'
       - name: Account, backup and generated staging
         run: |
+          python tests/scan-secrets.py
           node tests/account.test.mjs
           node tests/backup-routes.mjs
           python tests/build-staging.py
@@ -37,6 +38,7 @@ jobs:
       - name: Private reader unit tests
         run: |
           npm ci --prefix gateway --ignore-scripts --omit=optional
+          npm audit --prefix gateway --omit=dev --audit-level=high
           npm test --prefix gateway
       - name: Browser dependencies
         run: |
@@ -54,7 +56,7 @@ jobs:
             exit 1
           fi
           echo "PASS loopback auth and gateway browser validation"
-          if ! npx --yes firebase-tools@16.0.1 emulators:exec --config firebase.json --only auth,firestore --project demo-mbbs-local "node tests/firestore-access.mjs && python tests/browser.py --stage" > "$RUNNER_TEMP/mbbs-firestore.log" 2>&1; then
+          if ! npx --yes firebase-tools@16.0.1 emulators:exec --config firebase.json --only auth,firestore,storage --project demo-mbbs-local "node tests/firestore-access.mjs && node tests/security-emulators.mjs && python tests/browser.py --stage" > "$RUNNER_TEMP/mbbs-firestore.log" 2>&1; then
             echo "::error::Firestore/staging validation failed. Reproduce locally using tests/README.md."
             exit 1
           fi

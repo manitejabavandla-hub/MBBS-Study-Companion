@@ -126,6 +126,13 @@ def test_database(page, el):
         with build_opener(ProxyHandler({})).open(req,timeout=5) as response:
             assert response.status == 200
     role(True)
+    # Both the local Auth claim AND the revocable directory grant are required.
+    req = Request(AUTH+"/identitytoolkit.googleapis.com/v1/projects/demo-mbbs-local/accounts:update",
+        data=json.dumps({"localId":uid,"customAttributes":json.dumps({"mbbsDirectoryAdmin":True})}).encode(),
+        headers={"Authorization":"Bearer owner","Content-Type":"application/json"})
+    with build_opener(ProxyHandler({})).open(req,timeout=5) as response:
+        assert response.status == 200
+    page.evaluate("async()=>{await testAuth.currentUser.getIdToken(true)}")
     page.click("#list")
     expect(page.locator("#profiles")).to_contain_text("Updated student")
     # Verify an admin can list opted-in profiles but not read any other backup.

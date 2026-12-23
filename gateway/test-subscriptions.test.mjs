@@ -31,3 +31,27 @@ test("synthetic subscription binding, replay, ordering and expiry",()=>{
     assert.equal(decide("student"),"premium");
   }finally{db.close()}
 });
+
+import {receiveFixture} from './sandbox-payment.mjs';
+import {createHmac,randomBytes} from 'node:crypto';
+test('sandbox checks exact bytes, fresh event, independent order and capture, replay and refund',async t=>{
+  const ledger=testSubscriptions(':memory:'),secret=randomBytes(32),now=1800000000000;
+  t.after(()=>ledger.close());
+  ledger.bind('test_order','student','surgery');
+  const order={mode:'sandbox',id:'test_order',currency:'INR',amount:100,until:now+86400000};
+  const paid={mode:'sandbox',id:'test_pay',order:order.id,currency:'INR',amount:100,state:'captured',refunded:0};
+  const event={mode:'sandbox',kind:'capture',order:order.id,payment:paid.id,at:now};
+  const raw=Buffer.from(JSON.stringify(event));
+  const sign=body=>createHmac('sha256',secret).update(body).digest('hex');
+  const args={ledger,secret,now,orderFor:async()=>order,paymentFor:async()=>paid};
+  const deliver=(changes={})=>receiveFixture(raw,sign(raw),{...args,...changes});
+  await assert.rejects(receiveFixture(Buffer.concat([raw,Buffer.from(' ')]),sign(raw),args));
+  await assert.rejects(deliver({now:now+300001}));
+  for(const change of [{mode:'live'},{state:'authorized'},{amount:1},{refunded:1},{currency:'USD'},{order:'test_else'}])
+    await assert.rejects(deliver({paymentFor:async()=>({...paid,...change})}));
+  assert.equal(await deliver(),'applied');
+  assert.equal(await deliver(),'duplicate');
+  ledger.apply({eventId:'test_refund',contract:order.id,seq:2,status:'refunded',validUntil:0});
+  assert.equal(await deliver(),'duplicate');
+  assert.equal(ledger.lookup('student').status,'refunded');
+});

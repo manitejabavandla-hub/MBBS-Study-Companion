@@ -80,13 +80,21 @@ test("owner administration is server-authorized, aggregate only and account-scop
   const now=Math.floor(Date.now()/1000),db=sessions(":memory:",()=>now);
   const origin="https://reader.example.invalid",native={has:()=>false,response:()=>null};
   const server=buildServer({origin,db,native,adminUid:"owner",
-    verify:async token=>({uid:token==="old"?"owner":token,email_verified:token!=="unverified",auth_time:token==="old"?now-400:now,firebase:{sign_in_provider:"password"}}),stillValid:async()=>true});
+    verify:async token=>({uid:["old","noRole","noMFA","tenant"].includes(token)?"owner":token,
+      mbbsAdmin:token!=="noRole",email_verified:token!=="unverified",auth_time:token==="old"?now-400:now,
+      firebase:{sign_in_provider:"password",sign_in_second_factor:token==="noMFA"?undefined:"totp",tenant:token==="tenant"?"other":undefined}}),stillValid:async()=>true});
   await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
   t.after(()=>{server.close();db.close()});
   const base="http://127.0.0.1:"+server.address().port;
   const post=(path,token,target,from=origin)=>fetch(base+path,{method:"POST",headers:{origin:from,...(token?{authorization:"Bearer "+token}:{}),...(target?{"X-MBBS-Target-UID":target}:{})}});
   const a=db.open("",{uid:"a",auth_time:now}),b=db.open("",{uid:"b",auth_time:now});
   db.saveProfile("a",0,{private:"not returned"});
+  for(const denied of ["noRole","noMFA","tenant"]){
+    assert.equal((await post("/admin/summary",denied)).status,403);
+    assert.equal((await post("/admin/reset",denied,"a")).status,403);
+    assert.ok(db.active(a.token));
+  }
+  assert.equal((await post("/admin/summary","old")).status,401);
   assert.equal((await post("/admin/summary","")).status,401);
   assert.equal((await post("/admin/summary","a")).status,403);
   assert.equal((await post("/admin/beta/grant","owner","a")).status,404);

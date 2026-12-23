@@ -11,6 +11,7 @@ const csp="default-src 'self'; script-src 'self' https://www.gstatic.com https:/
 function reply(status,body=null,type="text/plain",extra={}){
   return new Response(body,{status,headers:{
     "Content-Type":type+"; charset=utf-8","Cache-Control":"private, no-store, max-age=0",
+    "Strict-Transport-Security":"max-age=31536000","Permissions-Policy":"camera=(), microphone=(), geolocation=(), payment=(), usb=()",
     "Referrer-Policy":"no-referrer","X-Content-Type-Options":"nosniff","X-Frame-Options":"DENY",
     "Content-Security-Policy":csp,"X-Robots-Tag":"noindex, noarchive",...extra
   }});

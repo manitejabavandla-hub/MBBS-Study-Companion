@@ -77,3 +77,30 @@ test("unknown database schema fails without publishing a partial snapshot",async
   assert.throws(()=>lstatSync(target),{code:"ENOENT"});
   assert.ok(!readdirSync(dir).some(x=>x.startsWith(".mbbs-profile-backup-")));
 });
+
+import {encryptedSnapshot} from './encrypted-backup.mjs';
+import {randomBytes} from 'node:crypto';
+test('encrypted archive restores an isolated profile, rejects wrong secret and never overwrites',async t=>{
+  const {source,target,db,dir}=fixture(t);
+  const archive=join(dir,'profiles.enc'),secret=Buffer.from(randomBytes(32).toString('hex'));
+  const value={note:'synthetic private phrase'};
+  db.saveProfile('demo',0,value);
+  const device=db.open('',{uid:'demo',auth_time:1800000000});
+  await encryptedSnapshot('backup',source,archive,secret);
+  assert.ok(!readFileSync(archive).includes(value.note));
+  assert.equal(lstatSync(archive).mode&0o077,0);
+  await assert.rejects(encryptedSnapshot('restore',archive,target,Buffer.alloc(32,55)));
+  const damaged=readFileSync(archive);
+  damaged[48]^=1;
+  const altered=join(dir,'changed.enc');
+  writeFileSync(altered,damaged,{mode:0o600});
+  await assert.rejects(encryptedSnapshot('restore',altered,target,secret));
+  assert.ok(!readdirSync(dir).includes('snapshot.sqlite'));
+  await encryptedSnapshot('restore',archive,target,secret);
+  await assert.rejects(encryptedSnapshot('restore',archive,target,secret));
+  const restored=sessions(target,()=>1800000001);
+  try{
+    assert.deepEqual(restored.profile('demo').payload,value);
+    assert.equal(restored.active(device.token),undefined);
+  }finally{restored.close()}
+});
