@@ -101,6 +101,7 @@ $('smaller').onclick=()=>changeFont(scales[scales.indexOf(scale)-1]);
 $('larger').onclick=()=>changeFont(scales[scales.indexOf(scale)+1]);
 $('resetSize').onclick=()=>changeFont(100);
 function resolveKey(path){
+  if(globalThis.study && Object.hasOwn(study.names,path))return {key:path,workspace:true};
   const [name,p,id,type,anchor,...more]=path.split('/');
   if(name==='revision'&&['marked','todo','done'].includes(p)&&id===undefined)return {key:path,filter:p};
   if(name==='answer')return legacy(p);
@@ -258,13 +259,14 @@ function completion(q,group){
       if(next)localStorage.setItem(prefix+q.uid,'1');
       else localStorage.removeItem(prefix+q.uid);
     }catch{count.textContent='Could not save. Check browser storage.';return}
+    if(set===completed)globalThis.study?.record(q.uid,next);
     if(next)set.add(q.uid);else set.delete(q.uid);
     for(const refresh of progressViews)refresh();
   }
   button.onclick=()=>toggle(completed,completionPrefix);
   flag.onclick=()=>toggle(marked,revisionPrefix);
   progressViews.push(update);update();
-  footer.append(button,count,flag);
+  footer.append(button,count,flag);globalThis.study?.rate(footer,q.uid);
   return footer;
 }
 addEventListener('storage',e=>{
@@ -320,6 +322,7 @@ function revisionView(r){
         (r.filter!=='marked'&&marked.has(id)?' · Marked for revision':'')));
     }
   }
+  if(globalThis.study)view.append(link('due','Scheduled reviews ›','studyBtn'));
   view.append(filters,tabs,status,list);
   progressViews.push(refresh);refresh();
 }
@@ -540,16 +543,18 @@ function render(r,where){
   progressViews.length=0;
   resetNotes();
   active=null;current=r.key;
-  const home=r.key==='subjects';
+  const home=r.key==='subjects'||r.key==='home';
+  globalThis.study?.nav(r);
   $('profile').hidden=!home;
   $('brand').hidden=!home;$('back').hidden=home;
   $('type').hidden=!r.group;$('jumpWrap').hidden=true;
-  const fromRevision=r.group&&/^revision\/(marked|done|todo)$/.test(history.state?.from);
+  const fromRevision=r.group&&(globalThis.study?.names[history.state?.from]||/^revision\/(marked|done|todo)$/.test(history.state?.from));
   $('back').href='#'+(fromRevision?history.state.from:r.filter?'surgery':r.group?chapterKey(r.c):r.c?'surgery/'+r.paper:r.paper?'surgery':'subjects');
-  $('backLabel').textContent=fromRevision?'Revision mode':r.filter?surgery:r.group?r.c.title:r.c?paperName(r.paper):r.paper?surgery:'Subjects';
+  $('backLabel').textContent=fromRevision?(globalThis.study?.names[history.state.from]||'Revision mode'):r.filter?surgery:r.group?r.c.title:r.c?paperName(r.paper):r.paper?surgery:'Subjects';
   view.className=r.group?'reading':'';
   view.replaceChildren();
-  if(home)subjectsView();
+  if(r.workspace)study.show(r.key);
+  else if(home)subjectsView();
   else if(r.filter)revisionView(r);
   else if(r.group)reader(r,where,version);
   else menu(r);
@@ -580,6 +585,6 @@ document.addEventListener('click',e=>{
   if(location.hash!==a.hash)history.pushState({from:current},'',a.hash);
   navigate(a.hash.slice(1));
 });
-addEventListener('hashchange',()=>navigate(location.hash.slice(1),true));
-const initial=resolveKey(location.hash.slice(1)),recent=lastReading();
+addEventListener('hashchange',()=>navigate(location.hash.slice(1)||(globalThis.study?'home':'subjects'),true));
+const initial=resolveKey(location.hash.slice(1)||(globalThis.study?'home':'subjects')),recent=lastReading();
 render(initial,initial.anchor?{id:initial.anchor,offset:0}:initial.key===recent?.key?recent:null);

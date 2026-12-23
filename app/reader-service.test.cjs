@@ -7,10 +7,11 @@ const page='pages/category.json',pack={catalog:{chapters:['one']},pages:{[page]:
 async function read(key,options={}){
   const {serve}=await import('./reader-service.mjs');
   const token='test.'+Buffer.from(JSON.stringify({...claims,...options.claim})).toString('base64url')+'.fixture';
-  const req=new Request(origin+'/reader/'+key,{method:options.method||'POST',headers:{
+  const body=options.body?JSON.stringify(options.body):undefined;
+  const req=new Request(origin+'/reader/'+key,{method:options.method||'POST',body,headers:{...(body?{'content-type':'application/json','content-length':String(Buffer.byteLength(body))}:{}),
     'cf-connecting-ip':'192.0.2.1',origin:options.origin||origin,authorization:options.anonymous?'':'Bearer '+token}});
   const limits={READER_ORIGIN:origin,LOOKUP_LIMIT:{limit:async()=>({success:true})},STUDENT_LIMIT:{limit:async()=>({success:true})}};
-  const result=await serve(req,{...limits,...options.env},pack,async(url,init)=>{
+  const result=await serve(req,{...limits,...options.env},options.pack||pack,async(url,init)=>{
     options.onLookup?.();
     assert.equal(url,'https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=fixture');
     assert.equal(JSON.parse(init.body).idToken,token);
@@ -67,4 +68,39 @@ test('static assets receive no student headers and enforce privacy even without 
   for(const header of ['strict-transport-security','permissions-policy','referrer-policy','x-frame-options','x-content-type-options'])assert.ok(result.headers.has(header));
   assert.match(result.headers.get('content-security-policy'),/frame-ancestors 'none'/);
   assert.match(result.headers.get('cache-control'),/no-store/);
+});
+
+test('pilot progress isolation, concurrency, role rejection, aggregate gates and deletion',async()=>{
+  const {DatabaseSync}=require('node:sqlite');
+  const db=new DatabaseSync(':memory:');
+  db.exec(require('node:fs').readFileSync(__dirname+'/study.sql','utf8'));
+  const env={STUDY_PILOT:'enabled',FOUNDER_UID:'founder',STUDY_DB:{prepare(sql){
+    const s=db.prepare(sql);
+    return {first:()=>s.get(),bind:(...args)=>({first:()=>s.get(...args),run:()=>({meta:s.run(...args)})})};
+  }}};
+  const send=(path,opts={})=>read(path,{env,pack:{...pack,catalog:{chapters:[{groups:[{ids:['q']}]}]}},...opts});
+  const body={version:0,data:{'complete-v1-q':'1','review-q':'1:20815'}};
+  assert.equal((await send('progress',{anonymous:true})).status,401);
+  for(const k of ['admin','premium','__proto__','review-z','complete-v1-other']){
+    assert.equal((await send('save-progress',{body:{version:0,data:{[k]:'1'}}})).status,400);
+  }
+  assert.equal((await send('save-progress',{body})).status,200);
+  assert.equal((await send('save-progress',{body})).status,409);
+  const other={user:{localId:'founder'},claim:{sub:'founder'}};
+  assert.deepEqual(await (await send('progress',other)).json(),{version:0,data:{}});
+  assert.equal((await send('save-progress',{...other,body:{...body,version:1}})).status,409);
+  assert.equal((await send('overview')).status,403);
+  assert.equal((await send('overview',other)).status,403);
+  other.claim.firebase={sign_in_provider:'password',sign_in_second_factor:'totp'};
+  assert.deepEqual(await (await send('overview',other)).json(),{limited:true});
+  for(let i=1;i<=4;i++){
+    const sub='other'+i;
+    assert.equal((await send('save-progress',{user:{localId:sub},claim:{sub},body})).status,200);
+  }
+  assert.deepEqual(await (await send('overview',other)).json(),{profiles:5,finished:5,weekly:5});
+  assert.equal((await send('overview',{user:{...other.user,validSince:String(now-600)},claim:{...other.claim,auth_time:now-400}})).status,403);
+  assert.deepEqual((await (await send('progress')).json()).data,body.data);
+  assert.equal((await send('erase-progress')).status,204);
+  assert.deepEqual((await (await send('progress')).json()).data,{});
+  db.close();
 });

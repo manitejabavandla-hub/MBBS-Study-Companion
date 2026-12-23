@@ -495,7 +495,7 @@ const pageInk=(()=>{
     $('drawSwatches').hidden=erasing;$('eraseHint').hidden=!erasing;
     for(const swatch of $('drawSwatches').querySelectorAll('[data-ink-color]'))swatch.setAttribute('aria-pressed',swatch.dataset.inkColor===b.color);
   }
-  const layers=new Map(),undo=[];
+  const layers=new Map(),undo=[],redo=[];
   let message='';
   const ui=()=>Boolean($('drawBar'));
   const ended=()=>document.documentElement?.dataset?.ended!==undefined;
@@ -522,6 +522,7 @@ const pageInk=(()=>{
     const hint=message||(elsewhere?elsewhere+' stroke(s) saved at another page size or edition. Return to that layout to see them.':
       tool==='scroll'?'Scroll and use links normally. Ink remains visible.':input==='pen'?'Stylus only: touch and palm ignored. Use Scroll to move around.':input==='touch'?'Finger or mouse drawing. Use Scroll to move around.':'Pencil, finger or mouse. Use Scroll to move around.');
     if($('drawStatus').textContent!==hint)$('drawStatus').textContent=hint;
+    $('drawRedo').disabled=!redo.length;
     $('drawUndo').disabled=!undo.length;
     $('draw').setAttribute('aria-pressed',opened);
     $('draw').dataset.hiddenInk=elsewhere?'true':'false';
@@ -618,7 +619,7 @@ const pageInk=(()=>{
   }
   function reset(){
     if(!ui())return;
-    close();observer?.disconnect();layers.clear();undo.length=0;message='';
+    close();observer?.disconnect();layers.clear();redo.length=undo.length=0;message='';
     $('draw').hidden=true;
   }
   function commit(entry,records){
@@ -628,19 +629,20 @@ const pageInk=(()=>{
       if(!validRecords(records)||raw.length>maxRecord)throw Error('Ink storage limit');
       if(ended()||localStorage.getItem(key(uid))!==old)throw Error('Ink changed in another tab');
       if(raw==='[]')localStorage.removeItem(key(uid));else localStorage.setItem(key(uid),raw);
-      undo.push({entry,before:old,after:raw==='[]'?null:raw});if(undo.length>20)undo.shift();
+      redo.length=0;undo.push({entry,before:old,after:raw==='[]'?null:raw});if(undo.length>20)undo.shift();
       message='';refresh(entry,true);
     }catch{message='Ink not saved. Storage may be full or another tab changed it. Your earlier strokes are unchanged.';refresh(entry,true);status()}
   }
-  function undoLast(){
+  function replay(source,target){
     cancel();
-    const action=undo.pop();if(!action)return;
+    const action=source.pop();if(!action)return;
     try{
       const k=key(action.entry.node.dataset.uid);
       if(ended()||localStorage.getItem(k)!==action.after)throw Error('Changed');
       if(action.before===null)localStorage.removeItem(k);else localStorage.setItem(k,action.before);
+      target.push({entry:action.entry,before:action.after,after:action.before});
       message='';refresh(action.entry,true);
-    }catch{message='Cannot undo: ink changed in another tab or storage is unavailable.';refresh(action.entry,true)}
+    }catch{message='Cannot restore: ink changed in another tab or storage is unavailable.';refresh(action.entry,true)}
     status();
   }
   const clamp=(n,max)=>Math.round(Math.max(0,Math.min(max,n))*2)/2;
@@ -729,7 +731,8 @@ const pageInk=(()=>{
       if(gesture&&layout(gesture.entry,gesture.entry.surface.getBoundingClientRect())!==gesture.layout)cancel();
       scheduleLayout();
     });
-    $('draw').onclick=open;$('drawDone').onclick=close;$('drawUndo').onclick=undoLast;
+    $('draw').onclick=open;$('drawDone').onclick=close;$('drawUndo').onclick=()=>replay(undo,redo);
+    $('drawRedo').onclick=()=>replay(redo,undo);
     for(const t of ['pen','highlight','erase','scroll'])$('draw'+t[0].toUpperCase()+t.slice(1)).onclick=()=>setTool(t,t!=='scroll'&&(t!==tool||$('drawSettings').hidden));
     $('drawSettingsDone').onclick=()=>settings(false);
     $('drawInput').onchange=()=>{if(['all','pen','touch'].includes($('drawInput').value)){cancel();input=$('drawInput').value;savePreferences();message='';status()}};

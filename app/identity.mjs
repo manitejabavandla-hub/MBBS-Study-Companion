@@ -28,5 +28,7 @@ export async function firebaseIdentity(header,key,transport=fetch,now=Math.floor
     !Number.isSafeInteger(claim.iat)||claim.iat>now+30||claim.iat>=claim.exp||
     !Number.isSafeInteger(claim.auth_time)||claim.auth_time>claim.iat||
     claim.auth_time<Number(user.validSince))return null;
-  return {uid:user.localId,authTime:claim.auth_time};
+  const identity={uid:user.localId,authTime:claim.auth_time};
+  if(['phone','totp'].includes(claim.firebase.sign_in_second_factor))identity.mfa=true;
+  return identity;
 }

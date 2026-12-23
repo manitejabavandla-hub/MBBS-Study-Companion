@@ -292,3 +292,22 @@ html[data-locked] body,html[data-locked] dialog{visibility:hidden!important}
 #privacy,#account-confirm{box-sizing:border-box;width:min(92vw,520px);max-height:82vh;overflow:auto;padding:20px;color:var(--ink);background:var(--paper);overflow-wrap:anywhere}
 #privacy button,#account-confirm button{padding:12px;min-height:44px;border-radius:12px;background:var(--tint)}
 #account-delete,#account-erase{color:var(--red)}
+
+/* Student workspace */
+#studentNav{position:fixed;z-index:12;inset:auto 0 0;display:flex;justify-content:center;background:var(--paper);border-top:1px solid var(--rule);padding:6px 0 calc(6px + env(safe-area-inset-bottom))}
+#studentNav a{display:grid;justify-items:center;gap:3px;width:min(20%,136px);padding:5px 0;color:var(--muted);font:600 12px system-ui;text-decoration:none}
+#studentNav a[aria-current]{color:var(--blue);background:var(--tint);border-radius:15px}
+#studentNav svg{height:22px;width:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.withNav main{padding-bottom:calc(106px + env(safe-area-inset-bottom))}
+.warm:not(.dark) .reading{--paper:#fff6df;--page:#fff6df;background:var(--paper)}
+.studyPanel{display:grid;grid-template-columns:minmax(0,1fr);gap:13px;margin:18px 0;padding:clamp(12px,3vw,26px);background:var(--paper);border:1px solid var(--rule);border-radius:22px}
+.studyPanel progress{width:100%;accent-color:var(--blue)}
+.studyPanel small{color:var(--muted)}
+.studyPanel label{display:grid;gap:6px}
+.studyChoices{display:flex;gap:6px;flex-wrap:wrap}
+.studyPanel input,.studyPanel select,.rating,.studyBtn{min-width:0;max-width:100%;border-radius:13px;border:1px solid var(--rule);color:var(--ink);background:var(--bg);padding:10px;min-height:44px;font:500 16px system-ui}
+.studyBtn{display:inline-block;background:var(--tint);color:var(--blue);text-decoration:none}
+@media(max-width:365px){
+  #drawBar{width:100%;padding-inline:4px}
+  .drawTools{gap:0}
+}

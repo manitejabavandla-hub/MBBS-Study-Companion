@@ -69,9 +69,10 @@ def load_sdk():
 
 
 
-def install(ctx,base):
+def install(ctx,base,profiles=None):
     origin=base.split("/app/")[0]
     sdk=load_sdk()
+    if profiles is None:profiles={}
     def route(r):
         url=r.request.url
         if url.startswith(origin+"/reader/"):
@@ -84,7 +85,16 @@ def install(ctx,base):
             info=local("/identitytoolkit.googleapis.com/v1/accounts:lookup?key=fake-key",{"idToken":token})
             if not info["users"][0].get("emailVerified"):
                 return r.fulfill(status=401)
-            if key=="pulse":return r.fulfill(status=204)
+            uid=info["users"][0]["localId"]
+            if key=="erase-progress":profiles.pop(uid,None)
+            if key in ("pulse","erase-progress"):return r.fulfill(status=204)
+            if key=="open":return r.fulfill(headers={"x-study":"student"},json=PACK["catalog"])
+            if key=="progress":return r.fulfill(json=profiles.get(uid,{"version":0,"data":{}}))
+            if key=="save-progress":
+                body=r.request.post_data_json
+                assert set(body)=={"version","data"}
+                profiles[uid]={"version":body["version"]+1,"data":body["data"]}
+                return r.fulfill(json={"version":profiles[uid]["version"]})
             return r.fulfill(content_type="application/json",body=json.dumps(PACK["catalog"]) if key=="open" else PACK["pages"][key])
         if url==base or url==base.rstrip('/'):
             # Only the loopback test document may contact the local Auth emulator.

@@ -42,7 +42,7 @@
 <dialog id="account-confirm" aria-labelledby="account-confirm-title">
 <h2 id="account-confirm-title">Permanently delete account?</h2>
 <p id="account-delete-address"></p>
-<p>This deletes your Firebase sign-in across the project and this account’s reader data in this browser, including drawings and recovery copies. It cannot be undone.</p>
+<p>This deletes synced study progress first, then your Firebase sign-in across the project and this account’s reader data in this browser, including drawings and recovery copies. It cannot be undone.</p>
 <p>Other browsers, older guest notes and separate study pilots are not erased here. If you used a cloud pilot, contact your organiser to remove that data first.</p>
 <button type="button" id="account-cancel">Cancel</button>
 <button type="button" id="account-erase">Delete permanently</button>
@@ -55,7 +55,7 @@
 <h2 id="privacyTitle">Privacy and terms</h2>
 <p>Test reader · 23 December 2026. For adult students practising for exams. Do not use this for patient care, share accounts or redistribute materials. Never enter identifiable patient information.</p>
 <p>Google Firebase handles sign-in and email verification. Your account includes an identifier, email, name and an optional Google profile photo. Your browser remembers your session until sign-out or expiry. Cloudflare serves the reader and processes network addresses and requests to verify access and limit abuse. This reader does not run advertising or analytics.</p>
-<p>Reading history, progress, notes, settings and recovery copies stay in this browser. They are not encrypted by the app. Signing out leaves them on the device. Avoid shared browser profiles. Clearing site data permanently removes local work for all accounts on that device.</p>
+<p>Reading history, notes, settings and recovery copies stay in this browser. Optional manual sync stores question completion, revision marks and review dates with your account on Cloudflare until account deletion. The founder can view aggregate counts. They are not encrypted by the app. Signing out leaves them on the device. Avoid shared browser profiles. Clearing site data permanently removes local work for all accounts on that device.</p>
 <p>Use Account to change your name, sign out or delete your sign-in and current local reader data. Accounts persist until deleted. Older pilot data and service providers’ operational records have separate retention. Contact your pilot organiser privately about corrections, cloud deletion or complaints. Do not post personal information on GitHub.</p>
 <button type="button" id="closePrivacy" autofocus>Close</button>
 </dialog>
@@ -63,6 +63,7 @@
 <template id="reader">
 <script defer src="offline.js"></script>
 <script defer src="notes.js"></script>
+<script defer src="workspace.js"></script>
 <script defer src="app.js"></script>
 <header id="bar">
 <div class="toolbar">
@@ -104,6 +105,7 @@
   <button id="drawErase" aria-label="Eraser" title="Eraser settings" aria-pressed="false" aria-controls="drawSettings" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 13 10-10 8 8-10 10H8l-5-5v-3Zm5-5 9 9M11 21h10"/></svg></button>
   <button id="drawScroll" aria-label="Scroll" title="Scroll without drawing" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 13V5a1.5 1.5 0 0 1 3 0v6-8a1.5 1.5 0 0 1 3 0v8-6a1.5 1.5 0 0 1 3 0v7-4a1.5 1.5 0 0 1 3 0v7c0 5-3 7-7 7h-1c-3 0-5-2-7-5l-2-3c-1-2 1-3 2-2l3 3"/></svg></button>
   <button id="drawUndo" aria-label="Undo drawing" title="Undo" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4-6 6 6 6M3 10h11a6 6 0 1 1 0 12"/></svg></button>
+  <button id="drawRedo" aria-label="Redo drawing" title="Redo" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path transform="translate(24 0) scale(-1 1)" d="m9 4-6 6 6 6M3 10h11a6 6 0 1 1 0 12"/></svg></button>
   <button id="drawDone" aria-label="Done drawing" title="Done"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></button>
 </div>
 <div class="drawInputLine"><label for="drawInput">Input</label><select id="drawInput" aria-label="Drawing input"><option value="all">Pencil + touch</option><option value="pen">Stylus only · palm guard</option><option value="touch">Finger / mouse only</option></select></div>

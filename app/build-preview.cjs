@@ -14,6 +14,7 @@ function build(input,out=path.join(root,'.preview-dist')){
     ['app.css',text('app.css').replace('notes.ttf',catalog.font)],
     ['offline.js',text('offline.js')],
     ['notes.js',text('notes.js')],
+    ['workspace.js',text('workspace.js')],
     ['app.js',text('app.js')],
     ['account.js',text('account.js')]
   ]){

@@ -312,6 +312,11 @@ async function start() {
         }
         const prefix="mbbs-account-"+await accountScope(user.uid)+"-";
         if(auth.currentUser!==user)return;
+        if(user.emailVerified){
+          const response=await fetch('/reader/erase-progress',{method:'POST',headers:{Authorization:'Bearer '+result.token},
+            cache:'no-store',credentials:'omit',mode:'same-origin',referrerPolicy:'origin',redirect:'error',signal:AbortSignal.timeout(10000)});
+          if(response.status!==204||auth.currentUser!==user){status('Could not clear cloud progress. Sign in again and retry.',true);return}
+        }
         await A.deleteUser(user);
         try{removeLocalScope(prefix)}
         catch{status("Sign-in deleted. Could not clear all local data. Check this browser’s site data.",true);return}
@@ -344,13 +349,13 @@ function lock(){
   document.body.replaceChildren();
   location.reload();
 }
-async function request(key){
+async function request(key,payload){
   const user=auth.currentUser;
   if(!user?.emailVerified||user.uid!==owner||ended)throw Error('Sign in again');
   const token=await A.getIdToken(user);
   if(auth.currentUser!==user||ended)throw Error('Account changed');
   const response=await fetch('/reader/'+key,{
-    method:'POST',headers:{Authorization:'Bearer '+token},cache:'no-store',
+    method:'POST',body:payload?JSON.stringify(payload):undefined,headers:{Authorization:'Bearer '+token,...(payload?{'Content-Type':'application/json'}:{})},cache:'no-store',
     credentials:'omit',mode:'same-origin',referrerPolicy:'origin',redirect:'error',
     signal:AbortSignal.timeout(10000)
   });
@@ -375,7 +380,10 @@ async function openReader(){
     await A.reload(user);
     if(!user.emailVerified||auth.currentUser!==user)throw Error();
     await A.getIdToken(user,true);
-    catalog=await (await request('open')).json();
+    const response=await request('open');
+    catalog=await response.json();
+    const mode=response.headers.get('X-Study');
+    if(mode)globalThis.studyApi={founder:mode==='founder',call:async(key,payload)=>(await request(key,payload)).json()};
     if(!catalog?.chapters?.length)throw Error();
   }catch{
     owner=null;
@@ -386,6 +394,7 @@ async function openReader(){
   const scope=await accountScope(owner);
   if(ended||auth.currentUser!==user)return lock();
   globalThis.notesCatalog=catalog;
+  globalThis.studentName=user.displayName||"Student";
   globalThis.readerScope=scope;
   globalThis.readerPrefix='mbbs-account-'+scope+'-';
   globalThis.readCategory=async key=>{

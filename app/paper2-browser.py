@@ -38,6 +38,7 @@ def check(engine, base):
         page.goto(base)
         register(page)
         enter(page)
+        page.locator('#studentNav a[href="#subjects"]').click()
         # Avoid Playwright's string-polling eval under the existing strict CSP.
         if engine.name=="chromium":page.evaluate("""async () => {
           await Promise.race([navigator.serviceWorker.ready,new Promise((_,reject)=>setTimeout(()=>reject(Error('Worker not ready')),12000))]);

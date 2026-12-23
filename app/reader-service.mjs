@@ -1,3 +1,4 @@
+import {founder,studyRequest} from './study-service.mjs';
 import {firebaseIdentity} from './identity.mjs';
 
 const policy={
@@ -29,9 +30,13 @@ export async function serve(request,env,pack,transport=fetch){
       return out;
     }
     if(request.method!=='POST')return reply(405);
-    if(request.headers.get('origin')!==url.origin||url.search||request.headers.has('transfer-encoding')||Number(request.headers.get('content-length')||0)!==0)return reply(403);
-    const key=path.slice('/reader/'.length);
-    if(key!=='open'&&key!=='pulse'&&!Object.hasOwn(pack.pages,key))return reply(404);
+    const key=path.slice('/reader/'.length),length=Number(request.headers.get('content-length')||0);
+    if(request.headers.get('origin')!==url.origin||url.search||request.headers.has('transfer-encoding'))return reply(403);
+    if(key==='save-progress'){
+      if(!Number.isInteger(length)||length<1||length>98304||request.headers.get('content-type')!=='application/json')return reply(400);
+    }else if(length!==0)return reply(403);
+    const study=['progress','save-progress','erase-progress','overview'].includes(key);
+    if(!study&&key!=='open'&&key!=='pulse'&&!Object.hasOwn(pack.pages,key))return reply(404);
     const header=request.headers.get('authorization');
     if(!header||header.length>8192)return reply(401);
     // Use only the platform's client address, never forwarded headers supplied by clients.
@@ -42,8 +47,13 @@ export async function serve(request,env,pack,transport=fetch){
     const identity=await firebaseIdentity(header,pack.apiKey,transport);
     if(!identity)return reply(401);
     if(!(await env.STUDENT_LIMIT.limit({key:identity.uid})).success)return reply(429);
+    if(study)return studyRequest(key,request,env,identity,pack,reply).catch(()=>reply(503));
     if(key==='pulse')return reply(204);
-    if(key==='open')return reply(200,JSON.stringify(pack.catalog));
+    if(key==='open'){
+      const response=reply(200,JSON.stringify(pack.catalog));
+      if(env.STUDY_DB&&env.STUDY_PILOT==='enabled')response.headers.set('X-Study',founder(env,identity)?'founder':'student');
+      return response;
+    }
     return reply(200,pack.pages[key]);
   }catch{return reply(503)}
 }

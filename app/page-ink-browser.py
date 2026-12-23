@@ -86,6 +86,10 @@ def check(engine, base):
         count(1)
         page.locator('#drawUndo').click()
         count(2)
+        page.locator('#drawRedo').click()
+        count(1)
+        page.locator('#drawUndo').click()
+        count(2)
         # Real browser touch input (a tap creates a dot). Pen input is simulated
         # by Chromium's DevTools when supported; not a physical Apple Pencil.
         page.locator('#drawPen').click()
