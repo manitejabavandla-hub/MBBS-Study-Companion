@@ -499,8 +499,17 @@ def beta_run(browser):
         expect(selector("beta-grant")).to_be_disabled()
         selector("beta-read").click()
         expect(selector("beta-state")).to_have_text("No beta access granted.")
-        identity("old-owner")
+        # A stale identity may not load even the aggregate dashboard.
+        with pa.expect_response(lambda r:r.url==ORIGIN+"/admin/summary") as stale:
+            identity("old-owner")
+        assert stale.value.status==401
+        expect(selector("")).to_be_hidden()
+        expect(target).to_have_value("")
+        expect(selector("accounts")).to_have_text("")
+        # Also cover expiry after the dashboard opened with a recent login.
+        identity("test-owner")
         expect(selector("")).to_be_visible()
+        pa.evaluate("window.fixtureAuth.token='old-owner'")
         target.fill("test-student")
         selector("beta-read").click()
         expect(selector("beta-result")).to_contain_text("Sign out and sign in again")

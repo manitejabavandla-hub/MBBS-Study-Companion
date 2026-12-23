@@ -6,6 +6,8 @@
 
 Local passes: 43 reader checks, 46 gateway tests, 15 account checks, backup routes, three Chromium/WebKit reader suites, Auth/Firestore/Storage emulators, staging browser flows and encrypted recovery. npm audit returned zero reported gateway advisories. Local pattern scan of 248 commits, 981 blobs and 168 additional files had no matches after excluding autocomplete labels. Prior CI 51307142005 passed before this work. Check the latest CI before merging.
 
+Validation follow-up to 372a4bc: tests/native-browser.py now checks 401 before displaying the dashboard and expiry during use. Both local beta browser runs passed. See SECURITY.md for Worker schema, offline replay of anonymous denials, rebuild drill and analytics tests. Check the newest dev/firebase-auth workflow for the final CI verdict. The reader implementation remains b2598a4.
+
 No production change, live payment, real user deletion, billing action or medical edit. Live web-app remains public. Next review public exposure and content permissions with the owner, confirm rules and provider controls, and build isolated synthetic staging. Verify production-like Worker headers, limits, revocation, deletion coordination and device upgrade on an iPad before any release. No private or premium material in Git. Keep privileged interfaces disabled until end-to-end MFA and auditing are ready.
 
 ## 23 December 2026 · Revision mode and distribution hold
