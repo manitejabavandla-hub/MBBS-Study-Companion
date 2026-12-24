@@ -1,5 +1,11 @@
 # MBBS Study Companion project handover
 
+## Resume here · 24 December 2026 · Confirmed staging [lookup]
+
+User retested on physical iPad Brave after deployment 955b1e94 (dev/reader-login 0dcab68). Google login and verified email visible. Open reader fails with [lookup]. This supersedes the request for a diagnostic code below. No further screenshot needed yet. Documentation-only checkpoint after e27a8b1. No new tests, code changes or deployment.
+
+On “Let's resume”, check branch heads and start in app/identity.mjs at the Worker Firebase accounts:lookup call. The failure precedes UID comparison, D1 and browser leases. Cause unknown. Distinguish timeout/transport, upstream status (including 403, 429 and 5xx), invalid JSON and unexpected user count with safe staging-only codes and mocked tests. Check deployed Worker runtime support for AbortSignal.timeout and the configured Firebase API restrictions. Never log tokens, keys, user records or raw responses. Keep verification and access checks intact. Retest locally before updating both staging build pins. Production remains on hold.
+
 ## Staging access diagnostics · 24 December 2026
 
 User confirmed domain added. iPad Brave screenshot shows verified Google account but Open reader failed with a generic message. Cause unresolved. Reader dev/reader-login 0dcab6848362d195772e854bfd4775b477bf8e7c follows 2bc86c5. This documentation follows fa42eb5. Updated app/account.js, identity.mjs, reader-service.mjs, reader-service.test.cjs and staging-browser.py to distinguish failures with coarse staging-only response labels. No UID, credentials or raw exceptions shown. Original authorization checks preserved.
