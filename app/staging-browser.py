@@ -41,6 +41,7 @@ with http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,dir
             expect(page.locator('.question').first).to_contain_text('synthetic page')
             page.click('#back')
             page.click('#studentNav a[href="#student"]')
+            expect(page.locator(".developerCredit a")).to_have_attribute("href","https://www.instagram.com/manitejaa.b/")
             expect(page.locator('.studyPanel')).to_be_visible()
             page.evaluate("""async()=>{
               const panel=document.querySelector('.studyPanel'),bank=[{id:'demo1-LAQ1',title:'fixture'}];

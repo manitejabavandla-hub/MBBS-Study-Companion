@@ -168,6 +168,12 @@ globalThis.study=(()=>{
     }
     if(key==='student'){
       identityPanel(panel);
+      const credit=el("div","Developed by Mani Teja Bavandla","developerCredit");
+      const instagram=el("a","@manitejaa.b");
+      instagram.href="https://www.instagram.com/manitejaa.b/";
+      instagram.target="_blank";instagram.rel="noopener noreferrer";
+      instagram.setAttribute("aria-label","@manitejaa.b on Instagram (opens in a new tab)");
+      credit.append(" · ",instagram);view.append(credit);
       for(const [k,label,type,v] of [['goal','Daily question goal','number',goal],['examDate','Exam date','date',date]]){
         const l=el('label',label),input=el('input');input.type=type;input.value=v||'';
         if(k==='goal'){input.min=1;input.max=500;input.required=true}
