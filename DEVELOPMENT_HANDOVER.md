@@ -1,5 +1,12 @@
 # Development handover — 24 December 2026 IST
 
+## 24 December 2026 · Faster reader startup and Profile on staging
+
+- dev/reader-login commits 5802e5e (preload static scripts, use SDK token with one session retry, keep Worker checks), 3f9089d (conditional invitations) and ad5869d9f3b016e587d708e4940b3e1d52187832 (Profile and tests). Both mbbs-reader-staging pins updated. Build 9e616672 deployed version 7de54de2-ba22-40c9-8ff9-940b82496580. Synthetic warning and Google button confirmed. Production, billing and medical notes unchanged. Documentation follows 4010ec7.
+- Node 12/12 tests, synthetic build, Wrangler staging dry run and Chromium mock passed. Four-run median click to visible navigation 819 ms baseline vs 217.5 ms final using 120 ms simulated account/reader waits. No physical timing or WebKit rerun. Profile supports private local square photos and removal, separate per account and browser. No cloud photo sharing. Mock invitation UI, two browser contexts transferring bookmarks both ways and a text mark one way passed. This does not establish real D1 sync.
+- Friends hidden by default. Before a two-account synthetic trial review and apply friendship table/indexes from app/study.sql on staging D1 only, privately enroll a consenting second tester via STAGING_FRIEND_UID, then enable FRIENDS_PILOT=enabled on staging only. No enrollment or schema changes yet. One-use invitation, nickname, approval and removal. No shared notes. Test real requests and deletion before any expansion.
+- Next test the same Google account in iPad and iPhone browsers on [staging](https://mbbs-reader-staging.manitejabavandla.workers.dev/app/). Enable automatic sync in Profile, check progress and notebook confirmations, release slot and repeat on second device. Test return trip, timing and simultaneous reader rejection. Owner requests full notes launch. Still verify source/clinical approvals, production readiness, capacity and protected full-pack tests. Never put real notes in the synthetic build.
+
 ## 24 December 2026 · Physical iPad staging access confirmed
 
 Owner confirmed verified Google login and private Home on iPad Brave after build 74bdff55 (reader 98d5fbd). The 12 synthetic questions are expected. Opening reportedly took about two seconds. No instrumented timing yet. No new runtime changes or deployment.
