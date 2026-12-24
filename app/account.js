@@ -457,6 +457,7 @@ async function openReader(){
     return;
   }
   const scope=await accountScope(owner);
+  const stamp="MBBS · "+(await accountScope("watermark-v1:"+scope)).slice(0,10).toUpperCase();
   if(ended||auth.currentUser!==user)return lock();
   globalThis.notesCatalog=catalog;
   globalThis.studentName=user.displayName||"Student";
@@ -472,6 +473,7 @@ async function openReader(){
   const scripts=[...fragment.querySelectorAll('script')];
   for(const tag of scripts)tag.remove();
   document.body.replaceChildren(fragment);
+  for(const id of ["view","viewer"])document.getElementById(id).dataset.stamp=stamp;
   document.getElementById('profile').onclick=()=>location.reload();
   const hide=()=>document.documentElement.dataset.locked='';
   addEventListener('offline',lock);

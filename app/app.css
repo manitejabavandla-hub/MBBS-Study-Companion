@@ -331,3 +331,12 @@ html[data-locked] body,html[data-locked] dialog{visibility:hidden!important}
 .studentFace img{display:block;width:100%;height:100%;object-fit:cover}
 .studyPanel details summary{cursor:pointer;font-weight:600;padding:12px 0}
 .studyPanel details .studyChoices{margin:12px 0;align-items:center;overflow-wrap:anywhere}
+
+/* Fixed attribution stays outside the annotation and selection layers. */
+#view.reading[data-stamp]::after,#viewer[open][data-stamp]::after{
+  content:attr(data-stamp);position:fixed;inset:48% auto auto 50%;
+  transform:translate(-50%,-50%) rotate(-22deg);z-index:4;
+  pointer-events:none;-webkit-user-select:none;user-select:none;
+  font:600 clamp(16px,4vw,24px)/1.3 system-ui;letter-spacing:.08em;
+  white-space:nowrap;color:currentColor;opacity:.105
+}

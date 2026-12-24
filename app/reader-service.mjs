@@ -4,7 +4,7 @@ import {firebaseIdentity} from './identity.mjs';
 
 const policy={
   'Strict-Transport-Security':'max-age=31536000',
-  'Permissions-Policy':'camera=(), microphone=(), geolocation=(), payment=(), usb=()',
+  'Permissions-Policy':'camera=(), microphone=(), geolocation=(), payment=(), usb=(), display-capture=()',
   'Referrer-Policy':'no-referrer','X-Content-Type-Options':'nosniff','X-Frame-Options':'DENY',
   'Cross-Origin-Resource-Policy':'same-origin','Cache-Control':'private, no-store'
 };
