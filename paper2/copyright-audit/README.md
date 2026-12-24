@@ -8,15 +8,15 @@ Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](htt
 
 | Metric | Inventory | Manually reviewed against cited sources |
 |---|---:|---:|
-| Dedicated chapters | 32 | 9 current-body reviews |
-| Question links | 367 | 133 distinct bodies |
-| Distinct canonical answers | 363 | 133 |
+| Dedicated chapters | 32 | 10 current-body reviews |
+| Question links | 367 | 142 distinct bodies |
+| Distinct canonical answers | 363 | 142 |
 | LAQ links | 18 | 10 |
-| SAQ links | 336 | 123 |
-| VSAQ links | 13 | 0 |
-| SVG figures | 132 | 57 |
-| Sequential flows | 214 | 97 |
-| Branching classifications | 240 | 81 |
+| SAQ links | 336 | 130 |
+| VSAQ links | 13 | 2 |
+| SVG figures | 132 | 59 |
+| Sequential flows | 214 | 104 |
+| Branching classifications | 240 | 83 |
 | HTML tables in answer articles | 0 | 0 |
 | Raster images or other embeds in answer articles | 0 | 0 |
 
@@ -35,8 +35,9 @@ Category denotes stored question category; answer depth is tracked separately in
 - [07 Appendix](07-appendix.md) — four bodies, four figures, eight charts; one exact anatomical candidate factual. Limited factual arrangement in S3/S4; [independent grouping proposals](07-appendix-proposals.md) staged only. **Requires further review**.
 - [08 Rectum and anal canal](08-rectum.md) — 15 bodies, nine figures, 29 charts; two internal reuse links verified without duplicate counting. AJCC major stage-group rights and ASCO clinical decision framing [proposal](08-rectum-proposals.md). **Requires further review**.
 - [09 Hernia](09-hernia.md) — 21 bodies, nine SVGs and 20 charts; two exact candidates anatomical, 22 near locators conventional. Restrictive guideline terms identified and [clarification/attribution proposals](09-hernia-proposals.md) staged only. **Requires further review**.
-- **Next: Chapter 10 Peritoneum, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
-- Current manual review: no substantial copied SRB passages or traced figures located in 133 reviewed bodies/57 figures/178 charts. Limited close factual arrangements in Upper GI and Appendix, and the earlier external guideline eligibility arrangement in Breast flagged; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. No live medical content changed. Remaining 230 canonical dedicated bodies, 75 SVGs and 276 charts require manual review; shared urology separate.
+- [10 Abdominal wall, peritoneum and mesentery](10-peritoneum.md) — nine bodies, two SVGs and nine charts; limited factual arrangement and BSG/BASL noncommercial licence concern; [proposals](10-peritoneum-proposals.md) staged only. **Requires further review**.
+- **Next: Chapter 11 Gallbladder and pancreas, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
+- Current manual review: no substantial copied SRB passages or traced figures located in 142 reviewed bodies/59 figures/187 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. No live medical content changed. Remaining 221 canonical dedicated bodies, 73 SVGs and 267 charts require manual review; shared urology separate.
 
 ## Method and automated screening
 
