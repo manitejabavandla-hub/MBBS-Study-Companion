@@ -14,6 +14,8 @@ const status = (message, error = false) => {
   $("status").dataset.error = String(error);
 };
 const errorMessages = {
+  "auth/invalid-verification-code": "Incorrect authenticator code. Sign in again with a fresh code.",
+  "auth/multi-factor-auth-required": "An enrolled authenticator app is required for this sign-in.",
   "auth/invalid-email": "Enter a valid email address.",
   "auth/invalid-credential": "Email or password is incorrect. Use your MBBS app password or choose Continue with Google if you joined with Google.",
   "auth/wrong-password": "Email or password is incorrect. Use your MBBS app password or choose Continue with Google if you joined with Google.",
@@ -45,6 +47,8 @@ const verificationErrors = {
   "auth/too-many-requests": "Firebase is limiting requests. Wait before trying again.",
   "auth/quota-exceeded": "The project's sending quota may be exhausted. Contact the administrator.",
   "auth/network-request-failed": "Connection interrupted. Check your inbox before requesting another message.",
+  "auth/invalid-verification-code": "Incorrect authenticator code. Sign in again with a fresh code.",
+  "auth/multi-factor-auth-required": "An enrolled authenticator app is required for this sign-in.",
   "auth/invalid-email": "Check the email address shown in your profile.",
   "auth/invalid-recipient-email": "Check the email address shown in your profile.",
   "auth/missing-email": "This account has no email address. Sign out and use your correct address.",
@@ -201,6 +205,27 @@ function manageAccount(){
   history.replaceState(null,'','#manage/'+location.hash);
   location.reload();
 }
+async function completeFactor(error){
+  if(error.code!=='auth/multi-factor-auth-required')throw error;
+  const resolver=A.getMultiFactorResolver(auth,error);
+  const factors=resolver.hints.filter(h=>h.factorId===A.TotpMultiFactorGenerator.FACTOR_ID);
+  if(!factors.length)throw error;
+  const dialog=$('factor'),input=$('otp'),select=$('factor-choice');
+  select.replaceChildren(...factors.map((factor,i)=>new Option(factor.displayName||'Authenticator '+(i+1),String(i))));
+  select.hidden=factors.length===1;
+  $('password').value='';
+  dialog.returnValue='';
+  await new Promise(resolve=>{
+    dialog.addEventListener('close',resolve,{once:true});
+    dialog.showModal();
+    input.focus();
+  });
+  const code=input.value;
+  input.value='';
+  if(dialog.returnValue!=='verify')return null;
+  const assertion=A.TotpMultiFactorGenerator.assertionForSignIn(factors[select.selectedIndex].uid,code);
+  return resolver.resolveSignIn(assertion);
+}
 async function resumeReader(){
   $('user').hidden=true;
   status('Opening your library…');
@@ -236,7 +261,7 @@ async function start() {
       if(!user?.emailVerified||!confirm("Release both browser slots and end reader access on all devices? Synced work will be kept. You will need to sign in again."))return;
       const token=await A.getIdToken(user,true);
       if(user!==auth.currentUser)return;
-      const r=await fetch('/reader/reset-browsers',{method:'POST',headers:{Authorization:'Bearer '+token},
+      const r=await fetch('/reader/reset-browsers',{method:'POST',headers:{...(sample?{'X-Reading':sample}:{}),Authorization:'Bearer '+token},
         cache:'no-store',credentials:'omit',mode:'same-origin',referrerPolicy:'origin',redirect:'error',signal:AbortSignal.timeout(10000)});
       if(user!==auth.currentUser)return;
       if(r.status!==204){status('Sign out, sign back in and retry the reset within five minutes.',true);return}
@@ -248,7 +273,8 @@ async function start() {
     $("switch").onclick = () => { mode(!registering); status(registering ? "Create your student account." : "Use Google or your email address."); };
     $("google").onclick = () => act("Opening Google sign-in…", async () => {
       // Call popup directly from a user gesture. Do not use cross-site redirect on GitHub Pages.
-      const credential = await A.signInWithPopup(auth, new A.GoogleAuthProvider());
+      const credential = await A.signInWithPopup(auth, new A.GoogleAuthProvider()).catch(completeFactor);
+      if(!credential)return status("Sign-in cancelled.");
       if (auth.currentUser?.uid !== credential.user.uid) return;
       render(credential.user); status("Signed in with Google.");
       if(credential.user.emailVerified)await resumeReader();
@@ -260,7 +286,8 @@ async function start() {
       if (isRegistration && !name) { status("Enter your full name.", true); return; }
       act(isRegistration ? "Creating account…" : "Signing in…", async () => {
         if (!isRegistration) {
-          const result = await A.signInWithEmailAndPassword(auth,email,password);
+          const result = await A.signInWithEmailAndPassword(auth,email,password).catch(completeFactor);
+          if(!result)return status("Sign-in cancelled.");
           if (auth.currentUser?.uid !== result.user.uid) return;
           render(result.user);
           status(result.user.emailVerified ? "Signed in." : pendingVerification(result.user));
@@ -407,8 +434,9 @@ async function request(key,payload){
     installation=localStorage.getItem('mbbs-installation');
     if(!installation){installation=crypto.randomUUID();localStorage.setItem('mbbs-installation',installation)}
   }catch{}
+  const sample=key==='pulse'&&globalThis.studyApi?.insights&&globalThis.readingSample?.();
   const response=await fetch('/reader/'+key,{
-    method:'POST',body:payload?JSON.stringify(payload):undefined,headers:{Authorization:'Bearer '+token,'X-Installation':installation||'',...(payload?{'Content-Type':'application/json'}:{})},cache:'no-store',
+    method:'POST',body:payload?JSON.stringify(payload):undefined,headers:{...(sample?{'X-Reading':sample}:{}),Authorization:'Bearer '+token,'X-Installation':installation||'',...(payload?{'Content-Type':'application/json'}:{})},cache:'no-store',
     credentials:'omit',mode:'same-origin',referrerPolicy:'origin',redirect:'error',
     signal:AbortSignal.timeout(10000)
   });
@@ -466,7 +494,7 @@ async function openReader(){
       globalThis.releaseBrowser=async()=>{await request('release-browser');lock()};
     }
     const mode=response.headers.get('X-Study');
-    if(mode)globalThis.studyApi={friends:response.headers.get('X-Friends')==='enabled',founder:mode==='founder',call:async(key,payload)=>(await request(key,payload)).json()};
+    if(mode)globalThis.studyApi={insights:response.headers.get('X-Insights')==='optional',friends:response.headers.get('X-Friends')==='enabled',founder:mode==='founder',call:async(key,payload)=>(await request(key,payload)).json()};
     if(!catalog?.chapters?.length&&!(catalog?.planner===true&&catalog.ref==='planner-only-v1'&&Array.isArray(catalog.chapters)))throw Error();
   }catch(err){
     owner=null;

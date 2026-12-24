@@ -25,6 +25,7 @@ export async function studyRequest(key,request,env,id,pack,reply){
       if(env.TEST_ONLY||env.FULL_READER===true||env.PRIVATE_BETA===true)await db.prepare(overlapSchema).run();
       const tables=reset?['browsers']:['progress','journals','browsers'];
       if(env.TEST_ONLY||env.FULL_READER===true||env.PRIVATE_BETA===true)tables.push('reader_overlap');
+      if(!reset&&env.READER_INSIGHTS==='enabled')tables.push('reader_samples');
       await db.batch([
         db.prepare('INSERT INTO reader_resets VALUES (?,unixepoch()) ON CONFLICT(owner) DO UPDATE SET cutoff=unixepoch()').bind(id.uid),
         ...(!reset&&env.TEST_ONLY&&env.FRIENDS_PILOT==='enabled'?[db.prepare('DELETE FROM friendships WHERE sender=? OR recipient=?').bind(id.uid,id.uid)]:[]),
@@ -38,12 +39,18 @@ export async function studyRequest(key,request,env,id,pack,reply){
   if(key==='journal'||key==='save-journal')return journal(db,id.uid,key,request,pack.catalog,reply,id.authTime);
   if(key==='overview'){
     if(!founder(env,id))return reply(403);
-    const stats=await db.prepare('SELECT count(*) AS profiles,sum(finished) AS finished,count(CASE WHEN updated>=unixepoch()-604800 THEN 1 END) AS weekly FROM progress').first();
     console.info('study.aggregate.read');
-    if(stats.profiles<5)return reply(200,JSON.stringify({limited:true}));
+    const stats=await db.prepare(`SELECT count(*) AS profiles,sum(finished) AS finished,
+      count(CASE WHEN updated>=unixepoch()-604800 THEN 1 END) AS weekly FROM progress`).first();
+    const sessions=await db.prepare(`SELECT count(DISTINCT owner) AS linked,
+      count(DISTINCT CASE WHEN expires>unixepoch() THEN owner END) AS active FROM browsers`).first();
+    if(stats.profiles<5&&sessions.linked<5)return reply(200,JSON.stringify({limited:true}));
     const usage=await db.prepare('SELECT count(*) AS notebooks FROM journals').first();
-    const sessions=await db.prepare('SELECT count(DISTINCT owner) AS active FROM browsers WHERE expires>unixepoch()').first();
-    return reply(200,JSON.stringify({...stats,notebooks:usage.notebooks>=5?usage.notebooks:null,active:sessions.active>=5?sessions.active:null}));
+    const safe=n=>n>=5?n:null;
+    const result={profiles:safe(stats.profiles),weekly:safe(stats.weekly),finished:stats.profiles>=5?stats.finished:null,
+      notebooks:safe(usage.notebooks),active:safe(sessions.active),linked:safe(sessions.linked)};
+    if(env.READER_INSIGHTS==='enabled')result.reading=await readingStats(db,pack.catalog,safe);
+    return reply(200,JSON.stringify(result));
   }
   if(key==='progress'){
     const row=await db.prepare('SELECT version,payload FROM progress WHERE owner=?').bind(id.uid).first();
@@ -69,4 +76,38 @@ export async function studyRequest(key,request,env,id,pack,reply){
     await db.prepare('INSERT OR IGNORE INTO progress SELECT ?,1,?,?,unixepoch() WHERE NOT EXISTS (SELECT 1 FROM reader_resets WHERE owner=? AND cutoff>=?)').bind(id.uid,payload,finished,id.uid,id.authTime).run():
     await db.prepare('UPDATE progress SET version=version+1,payload=?,finished=?,updated=unixepoch() WHERE owner=? AND version=? AND NOT EXISTS (SELECT 1 FROM reader_resets WHERE owner=? AND cutoff>=?)').bind(payload,finished,id.uid,version,id.uid,id.authTime).run();
   return result.meta.changes===1?reply(200,JSON.stringify({version:version+1})):reply(409);
+}
+
+// Only the authenticated pulse may supply a sample. No free text, dates or user IDs from the UI.
+export async function sampleReading(db,owner,catalog,header){
+  if(!header||header.length>160)return;
+  const [width,key,...extra]=header.split('|');
+  if(extra.length||!['small','medium','large'].includes(width)||
+    !catalog.chapters.some(c=>'surgery/'+c.paper+'/'+c.id===key))return;
+  await db.batch([
+    db.prepare('DELETE FROM reader_samples WHERE minute<=unixepoch()/60-43200'),
+    db.prepare('INSERT OR IGNORE INTO reader_samples VALUES (?,unixepoch()/60,?,?)').bind(owner,key,width)
+  ]);
+}
+async function readingStats(db,catalog,safe){
+  const window=' FROM reader_samples WHERE minute>unixepoch()/60-43200';
+  const totals=await db.prepare(`WITH readers AS (SELECT owner,count(*) AS minutes,
+    max(minute)>unixepoch()/60-1440 AS daily,max(minute)>unixepoch()/60-10080 AS weekly,
+    min(minute)<=unixepoch()/60-10080 AS earlier${window} GROUP BY owner)
+    SELECT count(*) AS monthly,sum(daily) AS daily,sum(weekly) AS weekly,
+      sum(weekly AND earlier) AS repeat_count,round(avg(minutes),1) AS average FROM readers`).first();
+  const output={daily:safe(totals.daily),weekly:safe(totals.weekly),monthly:safe(totals.monthly),
+    returning:safe(totals.repeat_count),average:totals.monthly>=5?totals.average:null,chapters:[],screens:[]};
+  if(!output.monthly)return output;
+  for(const field of ['chapter','viewport']){
+    const {results}=await db.prepare('SELECT '+field+' AS category,count(DISTINCT owner) AS readers'+window+
+      ' GROUP BY '+field+' HAVING count(DISTINCT owner)>=5 ORDER BY readers DESC,category LIMIT 5').all();
+    for(const {category,readers} of results){
+      if(field==='chapter'){
+        const c=catalog.chapters.find(c=>'surgery/'+c.paper+'/'+c.id===category);
+        if(c)output.chapters.push([c.title,readers]);
+      }else if(['small','medium','large'].includes(category))output.screens.push([category,readers]);
+    }
+  }
+  return output;
 }

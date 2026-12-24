@@ -584,3 +584,9 @@ document.addEventListener('click',e=>{
 addEventListener('hashchange',()=>navigate(location.hash.slice(1)||(globalThis.study?'home':'subjects'),true));
 const initial=resolveKey(location.hash.slice(1)||(globalThis.study?'home':'subjects')),recent=lastReading();
 render(initial,initial.anchor?{id:initial.anchor,offset:0}:initial.key===recent?.key?recent:null);
+
+// Reuse the existing authenticated heartbeat, only while an answer is visible.
+globalThis.readingSample=()=>{
+  if(!active?.c||document.hidden||document.documentElement.hasAttribute('data-locked')||read('share-reading')!=='1')return;
+  return (innerWidth<600?'small':innerWidth<1024?'medium':'large')+'|'+chapterKey(active.c);
+};

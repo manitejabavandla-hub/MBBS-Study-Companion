@@ -23,3 +23,10 @@ CREATE TABLE IF NOT EXISTS friendships (
 );
 CREATE INDEX IF NOT EXISTS friend_sender ON friendships(sender);
 CREATE INDEX IF NOT EXISTS friend_recipient ON friendships(recipient);
+
+-- Apply before setting READER_INSIGHTS=enabled. One sample/account/minute.
+CREATE TABLE IF NOT EXISTS reader_samples (
+  owner TEXT NOT NULL, minute INTEGER NOT NULL, chapter TEXT NOT NULL,
+  viewport TEXT NOT NULL, PRIMARY KEY(owner,minute)
+);
+CREATE INDEX IF NOT EXISTS sample_time ON reader_samples(minute);

@@ -63,6 +63,7 @@ with sync_playwright() as pw:
         go('notebook','.studyChoices')
         expect(v.locator('.grid a')).to_have_count(1)
         go('student','.developerCredit')
+        expect(p.get_by_text('Founder dashboard',exact=True)).to_have_count(0)
         expect(v).to_contain_text('Maniteja Bavandla')
         assert 'Your week' not in v.inner_text()
         p.get_by_label('Exam date').fill('2027-03-01')
@@ -97,4 +98,58 @@ with sync_playwright() as pw:
         assert not errors,errors
         print('PASS',width)
         p.close()
+    b.close()
+
+with sync_playwright() as pw:
+    b=pw.chromium.launch(executable_path=os.getenv('CHROMIUM_PATH'))
+    for width in (320,390,820):
+        p=b.new_page(viewport={'width':width,'height':844},color_scheme='dark' if width==390 else 'light',service_workers='block')
+        p.set_default_timeout(3000)
+        def dashboard(r):
+            if r.request.url.endswith('/reader/open'):
+                return r.fulfill(json=pack['catalog'],headers={'X-Study':'founder','X-Insights':'optional'})
+            if r.request.url.endswith('/reader/overview'):
+                return r.fulfill(json=dict(active=10,linked=40,profiles=37,weekly=12,finished=84,notebooks=None,reading=dict(daily=6,weekly=10,monthly=18,returning=5,average=12.5,chapters=[['Demo',10]],screens=[['small',5]])))
+            return route(r)
+        p.route('**/*',dashboard)
+        p.goto('https://test.invalid/app/#student')
+        p.get_by_text('Founder dashboard',exact=True).click()
+        expect(p.locator('.founder')).to_contain_text('Online now')
+        assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
+        p.get_by_text('Refresh',exact=True).click()
+        expect(p.locator('.founder')).to_contain_text('12.5')
+        p.get_by_text('Close dashboard').click()
+        expect(p.locator('.founder')).to_be_empty()
+        p.get_by_text('Share reading statistics · Off').click()
+        p.evaluate("location.hash='surgery/1/demo1/LAQ'")
+        p.locator('.question').first.wait_for()
+        assert p.evaluate('readingSample()').endswith('|surgery/1/demo1')
+        print('Founder PASS',width)
+        p.close()
+    b.close()
+
+with sync_playwright() as pw:
+    b=pw.chromium.launch(executable_path=os.getenv('CHROMIUM_PATH'))
+    p=b.new_page(service_workers='block')
+    p.set_default_timeout(3000)
+    def mfa(r):
+        if 'gstatic.com/' in r.request.url:
+            return r.fulfill(content_type='text/javascript',headers={'Access-Control-Allow-Origin':'*'},body="""
+            export const initializeApp=()=>({}),getAuth=()=>({currentUser:null}),onAuthStateChanged=(a,f)=>f(null),
+            getIdToken=async()=>'demo',GoogleAuthProvider=class{},signInWithPopup=async()=>{throw {code:'auth/multi-factor-auth-required'}},
+            TotpMultiFactorGenerator={FACTOR_ID:'totp',assertionForSignIn:(uid,code)=>code},
+            getMultiFactorResolver=a=>({hints:[{factorId:'totp',uid:'demo'}],resolveSignIn:async code=>{
+              if(code!=='123456')throw Error();
+              a.currentUser={emailVerified:true,uid:'demo'};return {user:a.currentUser}
+            }})""")
+        return dashboard(r)
+    p.route('**/*',mfa)
+    p.goto('https://test.invalid/app/#student')
+    p.click('#account-google')
+    p.click('#account-factor button[value=cancel]')
+    p.click('#account-google')
+    p.fill('#account-otp','123456')
+    p.click('#account-factor button[value=verify]')
+    expect(p.get_by_text('Founder dashboard',exact=True)).to_be_visible()
+    print('PASS mock authenticator')
     b.close()

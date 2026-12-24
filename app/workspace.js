@@ -279,7 +279,21 @@ globalThis.study=(()=>{
         l.append(input);panel.append(l);
       }
       panel.append(button('Toggle warm reading paper',()=>{if(save('warm',read('warm')==='1'?0:1))document.body.classList.toggle('warm')}),button('Manage account & sign out',()=>globalThis.manageAccount()));
+      if(globalThis.studyApi?.founder)founderDashboard(panel,globalThis.studyApi);
       panel.append(el('h2','Cloud & privacy'));
+      if(globalThis.studyApi?.insights){
+        const opt=button('',()=>{
+          if(save('share-reading',read('share-reading')==='1'?'0':'1'))paint();
+          else opt.textContent='Storage unavailable';
+        });
+        function paint(){
+          const on=read('share-reading')==='1';
+          opt.textContent='Share reading statistics · '+(on?'On':'Off');
+          opt.setAttribute('aria-pressed',String(on));
+        }
+        paint();
+        panel.append(opt,el('small','Optional on this browser. Share account ID, reading minute, chapter and screen size group for 30-day aggregate reports. No annotations. Turning off stops future samples.'));
+      }
       if(globalThis.dualReading)panel.append(el('small','Two browsers can read together for 30 minutes. The browser that started reading first then signs out. Sync before switching.'));
       if(globalThis.releaseBrowser){
         const status=el('small');
@@ -445,22 +459,7 @@ function studyCloud(panel,bank,auto=false,refresh=()=>{}){
     if(!auto)sync.click();
     syncJournal(panel,bank,api);
   }
-  if(api.founder&&!auto){
-    const b=el('button','Founder overview','studyBtn'),out=el('section');
-    b.onclick=async()=>{
-      try{
-        const s=await api.call('overview');
-        out.replaceChildren();
-        if(s.limited){out.textContent='Counts hidden until five profiles sync.';return}
-        for(const [label,value] of [['Synced profiles',s.profiles],['Updated in 7 days',s.weekly],['Total completions',s.finished],['Cloud notebooks',s.notebooks],['Recently active accounts',s.active]]){
-          out.append(el('div',label+' · '+(value??'Below reporting threshold')));
-        }
-        out.append(el('small','Aggregate pilot figures only · '+new Date().toLocaleTimeString()));
-        setTimeout(()=>out.replaceChildren(),60000);
-      }catch{out.textContent='Unavailable. A recent multi-factor login is required.'}
-    };
-    panel.append(b,out);
-  }
+
 }
 
 // Sync only at a safe menu boundary. Never repaint an active editor or upload
@@ -532,4 +531,54 @@ async function syncJournal(panel,bank,api){
     info.textContent='Notebook synced · '+new Date().toLocaleTimeString();
   }catch{info.textContent='Notebook sync incomplete. Check storage and connection, then retry.'}
   finally{syncingJournal=false}
+}
+
+function founderDashboard(panel,api){
+  const open=el('button','Founder dashboard','studyBtn'),out=el('section','','founder');
+  open.setAttribute('aria-expanded','false');
+  out.hidden=true;out.setAttribute('aria-live','polite');
+  panel.append(open,out);
+  let timer,sequence=0;
+  function close(){
+    sequence++;clearTimeout(timer);out.replaceChildren();out.hidden=true;
+    open.textContent='Founder dashboard';open.setAttribute('aria-expanded','false');
+    document.removeEventListener('visibilitychange',close);
+    window.removeEventListener('pagehide',close);
+  }
+  function group(title,items){
+    const grid=el('div','','founderGrid');
+    for(const [label,value] of items){
+      const card=el('div');
+      card.append(el('small',label),el('strong',value==null?'—':value.toLocaleString('en-IN')));
+      grid.append(card);
+    }
+    out.append(el('h3',title),grid);
+  }
+  async function refresh(){
+    const token=++sequence;
+    clearTimeout(timer);timer=setTimeout(close,60000);
+    out.hidden=false;out.textContent='Loading totals…';
+    open.textContent='Close dashboard';open.setAttribute('aria-expanded','true');
+    document.addEventListener('visibilitychange',close);
+    window.addEventListener('pagehide',close);
+    try{
+      const s=await api.call('overview');
+      if(token!==sequence||!out.isConnected)return;
+      const again=el('button','Refresh','studyBtn');again.onclick=refresh;
+      out.replaceChildren(el('h2','Founder dashboard'),el('small','Updated '+new Date().toLocaleTimeString()+' · Hides after 1 minute'),again);
+      if(s.limited){out.append(el('p','Counts hidden until five accounts link browsers or sync.'));return}
+      group('Reader access',[['Online now',s.active],['Linked accounts',s.linked]]);
+      out.append(el('small','Distinct accounts with a current 90-second lease or a linked browser. Registration totals are in Firebase. A dash hides groups under five.'));
+      group('Cloud sync',[['Synced profiles',s.profiles],['Synced in 7 days',s.weekly],['Questions completed',s.finished],['Cloud notebooks',s.notebooks]]);
+      const r=s.reading;
+      if(!r){out.append(el('small','Optional reading statistics are disabled.'));return}
+      group('Opted-in readers',[['Last 24 hours',r.daily],['Last 7 days',r.weekly],['Last 30 days',r.monthly],['Returning this week',r.returning],['Mean minutes per reader',r.average]]);
+      out.append(el('small','Estimated from visible reading samples over 30 days. Returning readers also read in the preceding 23 days.'));
+      if(r.chapters.length)group('Top chapters · 30 days',r.chapters);
+      if(r.screens.length)group('Readers by screen width · 30 days',r.screens);
+    }catch{
+      if(token===sequence)out.textContent='Dashboard unavailable. Check your connection and sign in again with a second factor.';
+    }
+  }
+  open.onclick=()=>out.hidden?refresh():close();
 }

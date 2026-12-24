@@ -1,5 +1,5 @@
 import {lease,dualLease,overlapSchema} from './journal.mjs';
-import {founder,studyRequest} from './study-service.mjs';
+import {founder,studyRequest,sampleReading} from './study-service.mjs';
 import {firebaseIdentity} from './identity.mjs';
 
 const policy={
@@ -112,9 +112,14 @@ export async function serve(request,env,pack,transport=fetch){
       return blocked;
     }
     if(study)return studyRequest(key,request,env,identity,pack,reply).catch(()=>reply(503));
-    if(key==='pulse')return reply(204);
+    const insights=env.READER_INSIGHTS==='enabled'&&env.STUDY_PILOT==='enabled'&&!!env.STUDY_DB;
+    if(key==='pulse'){
+      if(insights)await sampleReading(env.STUDY_DB,identity.uid,pack.catalog,request.headers.get('X-Reading')).catch(()=>{});
+      return reply(204);
+    }
     if(key==='open'){
       const response=reply(200,JSON.stringify(pack.catalog));
+      if(insights)response.headers.set('X-Insights','optional');
       if(paired&&env.READER_LEASES==='enabled')response.headers.set('X-Overlap','1800');
       if(env.READER_LEASES==='enabled')response.headers.set('X-Leases','enabled');
       if(env.TEST_ONLY&&env.FRIENDS_PILOT==='enabled'&&env.READER_LEASES==='enabled')response.headers.set('X-Friends','enabled');

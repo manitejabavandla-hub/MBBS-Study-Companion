@@ -108,7 +108,7 @@ test('pilot progress isolation, concurrency, role rejection, aggregate gates and
     const sub='other'+i;
     assert.equal((await send('save-progress',{user:{localId:sub},claim:{sub},body})).status,200);
   }
-  assert.deepEqual(await (await send('overview',other)).json(),{profiles:5,finished:5,weekly:5,notebooks:null,active:null});
+  assert.deepEqual(await (await send('overview',other)).json(),{profiles:5,finished:5,weekly:5,notebooks:null,active:null,linked:null});
   assert.equal((await send('overview',{user:{...other.user,validSince:String(now-600)},claim:{...other.claim,auth_time:now-400}})).status,403);
   assert.deepEqual((await (await send('progress')).json()).data,body.data);
   const a=crypto.randomUUID(),b=crypto.randomUUID(),c=crypto.randomUUID();
@@ -332,4 +332,28 @@ test('personal medical edition requires an exact verified owner on every request
   }
   assert.equal((await read(page,{env,user:{email:'owner@example.org',emailVerified:false}})).status,401);
   assert.equal(await (await read(page,owner)).text(),'private answer');
+});
+
+test('founder reports shield small groups, deduplicate readings and restrict categories',async()=>{
+  const {DatabaseSync}=require('node:sqlite'),db=new DatabaseSync(':memory:');
+  db.exec(require('node:fs').readFileSync(__dirname+'/study.sql','utf8'));
+  const {sampleReading,studyRequest}=await import('./study-service.mjs');
+  const binding={prepare(sql){const s=db.prepare(sql);return {first:()=>s.get(),all:()=>({results:s.all()}),run:()=>s.run(),bind:(...a)=>({run:()=>s.run(...a)})}},
+    batch:q=>q.forEach(x=>x.run())};
+  const env={STUDY_DB:binding,READER_INSIGHTS:'enabled',STUDY_PILOT:'enabled',FOUNDER_UID:'boss'};
+  const catalog={chapters:[{paper:1,id:'demo',title:'Demo'}]};
+  const report=()=>studyRequest('overview',{},env,{uid:'boss',authTime:now,mfa:true},{catalog},(_,s)=>JSON.parse(s));
+  for(let i=0;i<5;i++){
+    for(const device of ['one','two'])db.prepare('INSERT INTO browsers VALUES (?,?,unixepoch()+90)').run('private'+i,device);
+    for(const h of ['invalid|surgery/1/demo','small|secret','small|surgery/1/demo','medium|surgery/1/demo'])
+      await sampleReading(binding,'private'+i,catalog,h);
+    if(i===3)assert.deepEqual(await report(),{limited:true});
+  }
+  db.exec("INSERT INTO reader_samples SELECT owner,minute-12000,chapter,'large' FROM reader_samples");
+  const stats=await report();
+  assert.equal(stats.active,5);assert.equal(stats.linked,5);
+  assert.deepEqual(stats.reading,{daily:5,weekly:5,monthly:5,returning:5,average:2,chapters:[['Demo',5]],screens:[['large',5],['small',5]]});
+  assert.doesNotMatch(JSON.stringify(stats),/private|secret/);
+  db.exec("DELETE FROM reader_samples WHERE owner='private0'");
+  assert.equal((await report()).reading.monthly,null);
 });
