@@ -6,13 +6,15 @@ function config(env){
   if(!/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/i.test(id||'')||
      env.BETA_DATABASE_ID||env.STAGING_DATABASE_ID||env.NOTES_ROOT||env.NOTES_REF||env.CF_PAGES_BRANCH)
     throw Error('Dedicated reader D1 and pinned sources required');
+  const draft=env.STUDENT_EDITION===release.ref;
+  if(draft&&(env.PLANNER_ONLY||env.REVIEWED_READER_REF||env.PERSONAL_READER))throw Error('Conflicting edition');
   const personal=env.PERSONAL_READER==='1';
   if(personal&&(env.PLANNER_ONLY||env.REVIEWED_READER_REF))throw Error('Choose one release mode');
-  if(!personal&&env.PLANNER_ONLY!=='1'&&env.REVIEWED_READER_REF!==release.ref)throw Error('Review of this release is pending');
+  if(!draft&&!personal&&env.PLANNER_ONLY!=='1'&&env.REVIEWED_READER_REF!==release.ref)throw Error('Review of this release is pending');
   const name='mbbs-reader';
   return {name,main:'production.mjs',compatibility_date:'2026-01-15',workers_dev:true,preview_urls:false,
     observability:{enabled:false},assets:{directory:'./.preview-dist',binding:'ASSETS',run_worker_first:true},
-    vars:{READER_ORIGIN:'https://mbbs-reader.manitejabavandla.workers.dev',...(personal?{PERSONAL_READER:'1'}:env.PLANNER_ONLY==='1'?{PLANNER_ONLY:'1'}:{REVIEWED_READER_REF:release.ref})},
+    vars:{READER_ORIGIN:'https://mbbs-reader.manitejabavandla.workers.dev',...(draft?{STUDENT_EDITION:release.ref}:personal?{PERSONAL_READER:'1'}:env.PLANNER_ONLY==='1'?{PLANNER_ONLY:'1'}:{REVIEWED_READER_REF:release.ref})},
     d1_databases:[{binding:'READER_DB',database_name:name,database_id:id}],
     ratelimits:[{name:'LOOKUP_LIMIT',namespace_id:'9126730',simple:{limit:360,period:60}},
       {name:'STUDENT_LIMIT',namespace_id:'9126731',simple:{limit:60,period:60}}]};

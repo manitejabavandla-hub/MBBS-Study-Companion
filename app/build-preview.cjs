@@ -6,6 +6,7 @@ const root=__dirname;
 function build(input,out=path.join(root,'.preview-dist')){
   const {catalog,assets}=compile(input);
   if(input.ref===release.ref)verifyRelease(input,catalog);
+  if(process.env.STUDENT_EDITION===release.ref&&catalog.ref===release.ref)catalog.studentEdition=true;
   return emit(catalog,assets,out);
 }
 function emit(catalog,assets,out){
@@ -13,6 +14,11 @@ function emit(catalog,assets,out){
   for(const name of ['manifest.webmanifest','180.png','192.png','512.png','icon.svg'])
     assets.set(name,fs.readFileSync(path.join(root,name)));
   let index=text('index.html');
+  if(catalog.studentEdition){
+    index=index.replace('Test reader · 23 December 2026','MBBS Companion')
+      .replace('<section id="mbbs-account"','<p>General Surgery · Paper I &amp; Paper II</p><p>Student notes awaiting medical review. For exam study only.</p><section id="mbbs-account"')
+      .replace('your pilot organiser','the developer via @manitejaa.b');
+  }
   if(process.env.PERSONAL_READER==='1'){
     index=index.replace('Test reader · 23 December 2026','MBBS Companion').replace('Open reader','Open app')
       .replace('<section id="mbbs-account"','<p>Plan your study week and track revision. Medical papers are under review.</p><section id="mbbs-account"')

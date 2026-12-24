@@ -62,3 +62,10 @@ test('personal review never declares medical content cleared for distribution',(
  assert.throws(()=>config({...e,PLANNER_ONLY:'1'}));
  assert.throws(()=>config({...e,REVIEWED_READER_REF:env.REVIEWED_READER_REF}));
 });
+test('student edition pins both papers without claiming faculty review',()=>{
+ const e={STUDENT_EDITION:env.REVIEWED_READER_REF,READER_DATABASE_ID:crypto.randomUUID()};
+ assert.equal(config(e).vars.STUDENT_EDITION,e.STUDENT_EDITION);
+ assert.ok(!config(e).vars.REVIEWED_READER_REF);
+ assert.throws(()=>config({...e,STUDENT_EDITION:'wrong'}));
+ assert.throws(()=>config({...e,PLANNER_ONLY:'1'}));
+});
