@@ -1,5 +1,9 @@
 # Development handover — 24 December 2026 IST
 
+## 24 December 2026 · Weekly Home and opt-in revision
+
+Private reader dev/reader-login 790956a715e7de33ac7fab236b4d98f93ccd1dde deployed to synthetic staging only. Both pins updated. Cloudflare build 49cf19ab version ea8326e4-ab22-4a9f-b608-81e596ff0aad. Weekly Monday–Sunday chart uses existing device-local completion dates. Overall completion and review dates retain existing sync. Mark complete alone creates no review. Hard/Medium/Easy schedule 1/3/7 days from rating with Stop revising. History defaults to completed and retains notes and drawings filters. Final year six major subjects incl ENT and Ophthalmology. Profile retains exam date, cloud, privacy and Maniteja Bavandla credit near top. Local week-browser.py passed mocked Chromium 320/390/820 including old overdue reviews. Physical device testing and protected production gates remain. No medical changes.
+
 ## 24 December 2026 · Developer credit
 
 Private Profile footer only links to @manitejaa.b. Reader dev/reader-login e210f692fd26011b7fb75657bc5a4a1525f22e44 deployed to synthetic staging, build cb8f7103 version 9eee6550-ae66-42fa-94fe-e580903d2c74. Both pins updated. Local mock Chromium checked link at 320, 390 and 820 px and absence in notes. 13 service tests passed. Cloudflare confirmed deployment. Production unchanged, prior release blockers remain.
