@@ -40,10 +40,13 @@ export async function serve(request,env,pack,transport=fetch){
     const key=path.slice('/reader/'.length),length=Number(request.headers.get('content-length')||0);
     if(request.headers.get('origin')!==url.origin||url.search)return reject(403,'origin');
     if(request.headers.has('transfer-encoding'))return reject(403,'encoding');
-    if(key==='save-progress'||key==='save-journal'){
+    if(key==='friends'){
+      if(!env.TEST_ONLY||env.FRIENDS_PILOT!=='enabled'||env.READER_LEASES!=='enabled')return reply(404);
+      if(!Number.isInteger(length)||length<2||length>512||request.headers.get('content-type')!=='application/json')return reply(400);
+    }else if(key==='save-progress'||key==='save-journal'){
       if(!Number.isInteger(length)||length<1||length>(key==='save-journal'?1600000:98304)||request.headers.get('content-type')!=='application/json')return reply(400);
     }else if(length!==0)return reject(403,'body');
-    const study=['reset-browsers','release-browser','journal','save-journal','progress','save-progress','erase-progress','overview'].includes(key);
+    const study=['friends','reset-browsers','release-browser','journal','save-journal','progress','save-progress','erase-progress','overview'].includes(key);
     if(!study&&key!=='open'&&key!=='pulse'&&!Object.hasOwn(pack.pages,key))return reply(404);
     const header=request.headers.get('authorization');
     if(!header||header.length>8192)return reject(401,'session');
@@ -56,7 +59,7 @@ export async function serve(request,env,pack,transport=fetch){
     step='lookup';
     const identity=await firebaseIdentity(header,pack.apiKey,transport,undefined,code=>{step=code});
     if(!identity)return reject(401,step);
-    if(env.TEST_ONLY&&(!env.STAGING_UID||identity.uid!==env.STAGING_UID))return reject(403,'account');
+    if(env.TEST_ONLY&&(!env.STAGING_UID||identity.uid!==env.STAGING_UID&&!(env.FRIENDS_PILOT==="enabled"&&identity.uid===env.STAGING_FRIEND_UID)))return reject(403,'account');
     step='limits';
     if(!(await env.STUDENT_LIMIT.limit({key:identity.uid})).success)return reply(429);
     step='database';
@@ -78,6 +81,7 @@ export async function serve(request,env,pack,transport=fetch){
     if(key==='open'){
       const response=reply(200,JSON.stringify(pack.catalog));
       if(env.READER_LEASES==='enabled')response.headers.set('X-Leases','enabled');
+      if(env.TEST_ONLY&&env.FRIENDS_PILOT==='enabled'&&env.READER_LEASES==='enabled')response.headers.set('X-Friends','enabled');
       if(env.STUDY_DB&&env.STUDY_PILOT==='enabled')response.headers.set('X-Study',founder(env,identity)?'founder':'student');
       return response;
     }

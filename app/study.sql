@@ -14,3 +14,12 @@ CREATE TABLE IF NOT EXISTS browsers (
 CREATE TABLE IF NOT EXISTS reader_resets (
   owner TEXT PRIMARY KEY, cutoff INTEGER NOT NULL
 );
+
+-- Apply to the dedicated test database before enabling FRIENDS_PILOT.
+CREATE TABLE IF NOT EXISTS friendships (
+ id TEXT PRIMARY KEY, sender TEXT NOT NULL, sender_alias TEXT NOT NULL,
+ recipient TEXT, recipient_alias TEXT, expires INTEGER NOT NULL,
+ accepted INTEGER NOT NULL DEFAULT 0, CHECK(sender<>recipient)
+);
+CREATE INDEX IF NOT EXISTS friend_sender ON friendships(sender);
+CREATE INDEX IF NOT EXISTS friend_recipient ON friendships(recipient);

@@ -1,3 +1,4 @@
+import {friends} from './friends.mjs';
 import {journal} from './journal.mjs';
 // No browser-provided owner, administrative role, content, or entitlements.
 export function founder(env,id){
@@ -22,12 +23,14 @@ export async function studyRequest(key,request,env,id,pack,reply){
       const tables=reset?['browsers']:['progress','journals','browsers'];
       await db.batch([
         db.prepare('INSERT INTO reader_resets VALUES (?,unixepoch()) ON CONFLICT(owner) DO UPDATE SET cutoff=unixepoch()').bind(id.uid),
+        ...(!reset&&env.TEST_ONLY&&env.FRIENDS_PILOT==='enabled'?[db.prepare('DELETE FROM friendships WHERE sender=? OR recipient=?').bind(id.uid,id.uid)]:[]),
         ...tables.map(table=>db.prepare('DELETE FROM '+table+' WHERE owner=?').bind(id.uid))
       ]);
     }
     return reply(204);
   }
   if(!db||env.STUDY_PILOT!=='enabled')return reply(404);
+  if(key==='friends')return friends(request,db,id.uid,reply);
   if(key==='journal'||key==='save-journal')return journal(db,id.uid,key,request,pack.catalog,reply,id.authTime);
   if(key==='overview'){
     if(!founder(env,id))return reply(403);
