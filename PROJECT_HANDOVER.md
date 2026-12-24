@@ -1,5 +1,13 @@
 # MBBS Study Companion project handover
 
+## 24 December 2026 · Personal reader release candidate
+
+dev/reader-login 311b3e677b3f77d0424531bbc16206c7d17485e4 updates app/account.js, build-preview.cjs, workspace.js, owner-browser.py and build-preview/navigation tests. Improved login guidance and direct Surgery links. Owner reports authorizing mbbs-reader.manitejabavandla.workers.dev in Firebase after the domain error. Actual Google and password sign-in on that host still need confirmation. Email error unknown.
+
+64 Node tests passed after aligning checks with the two explicit preconnect links and 14 subjects. Firebase Auth emulator and mocked reader passed Chromium and WebKit registration, verification, wrong password, login, logout, Google and both paper links. Chromium at 390/820 verified 543 questions across 101 pages. Personal build Wrangler dry run passed. No medical edits.
+
+Next verify the current mbbs-reader build and runtime secret READER_OWNER_UID for the verified Google owner. If still planner-only, pin the above SHA with PERSONAL_READER=1 and retest the owner and a separate planner account. Do not enable student distribution pending rights and clinical review. No deployment verified at this checkpoint. Keep main and web-app unchanged.
+
 ## 24 December 2026 · Production app launched without medical content
 
 Live https://mbbs-reader.manitejabavandla.workers.dev/app/ (Cloudflare mbbs-reader, build a346305d, dev/reader-login a46a62f66502a8ccd0eab1ad09f89808b354d550). Verified live Google/email UI, no live account sign-in performed. Confirm Firebase authorized domain and actual login on devices. D1 mbbs-reader initialized four tables, Asia Pacific hint and 7-day Time Travel shown, no restore performed. Encrypted READER_DATABASE_ID and pinned command PLANNER_ONLY=1 node app/prepare-production.cjs. No review flag, no notes, no beta. Existing public site unaffected. 22 tests passed, Chromium planner mock 320/390/820 passed and Wrangler dry run passed. Topics and revision dates are device local. Preserve access to personal-topics in future full-content UI. Before adding papers complete source and clinical review, update source pin and test, then switch production build deliberately. Never auto-publish from main.
