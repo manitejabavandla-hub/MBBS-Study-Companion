@@ -24,6 +24,9 @@ async function read(key,options={}){
   return result;
 }
 test('verified readers get only the requested resource',async()=>{
+  assert.equal((await read('open',{env:{TEST_ONLY:true}})).status,403);
+  assert.equal((await read(page,{env:{TEST_ONLY:true,STAGING_UID:'someone-else'}})).status,403);
+  assert.equal((await read('open',{env:{TEST_ONLY:true,STAGING_UID:'student'}})).status,200);
   assert.deepEqual(await (await read('open')).json(),pack.catalog);
   assert.equal(await (await read(page,{claim:{firebase:{sign_in_provider:'google.com'}}})).text(),'private answer');
   assert.equal((await read('pulse')).status,204);
@@ -123,7 +126,18 @@ test('pilot progress isolation, concurrency, role rejection, aggregate gates and
   assert.equal((await send('release-browser',{installation:b})).status,204);
   assert.equal((await send(page,{installation:b})).status,403);
   assert.equal((await open(c)).status,200);
+  assert.equal((await send('reset-browsers',{claim:{auth_time:now-400},user:{validSince:String(now-500)}})).status,403);
+  assert.equal((await send('reset-browsers')).status,204);
+  assert.equal((await open(c)).status,401);
+  assert.equal((await send('save-progress',{body})).status,401);
+  assert.equal((await send('open',{...other,installation:a})).status,200);
+  // Advance only the fixture's reset clock to simulate fresh authentication.
+  db.exec('UPDATE reader_resets SET cutoff='+(now-1));
+  assert.equal((await open(a)).status,200);
+  assert.deepEqual((await (await send('journal',{installation:a})).json()).data,data);
   assert.equal((await send('erase-progress')).status,204);
+  assert.equal((await open(a)).status,401);
+  db.exec('UPDATE reader_resets SET cutoff='+(now-1));
   delete env.READER_LEASES;
   assert.deepEqual((await (await send('journal')).json()).data,{});
   assert.deepEqual((await (await send('progress')).json()).data,{});

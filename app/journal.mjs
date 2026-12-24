@@ -40,7 +40,7 @@ function valid(data,catalog){
   }
   return true;
 }
-export async function journal(db,uid,key,request,catalog,reply){
+export async function journal(db,uid,key,request,catalog,reply,authTime){
   if(key==='journal'){
     const r=await db.prepare('SELECT version,payload FROM journals WHERE owner=?').bind(uid).first();
     return reply(200,JSON.stringify(r?{version:r.version,data:JSON.parse(r.payload)}:{version:0,data:{}}));
@@ -52,8 +52,8 @@ export async function journal(db,uid,key,request,catalog,reply){
     if(!only(body,'data version')||!Number.isSafeInteger(version)||version<0||!data||typeof data!=='object'||Array.isArray(data)||!valid(data,catalog))return reply(400);
   }catch{return reply(400)}
   const raw=JSON.stringify(data);
-  const r=version===0?await db.prepare('INSERT OR IGNORE INTO journals VALUES (?,1,?)').bind(uid,raw).run():
-    await db.prepare('UPDATE journals SET version=version+1,payload=? WHERE owner=? AND version=?').bind(raw,uid,version).run();
+  const r=version===0?await db.prepare('INSERT OR IGNORE INTO journals SELECT ?,1,? WHERE NOT EXISTS (SELECT 1 FROM reader_resets WHERE owner=? AND cutoff>=?)').bind(uid,raw,uid,authTime).run():
+    await db.prepare('UPDATE journals SET version=version+1,payload=? WHERE owner=? AND version=? AND NOT EXISTS (SELECT 1 FROM reader_resets WHERE owner=? AND cutoff>=?)').bind(raw,uid,version,uid,authTime).run();
   return r.meta.changes===1?reply(200,JSON.stringify({version:version+1})):reply(409);
 }
 

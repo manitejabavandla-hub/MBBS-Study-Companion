@@ -69,7 +69,9 @@ def load_sdk():
 
 
 
-def install(ctx,base,profiles=None):
+def install(ctx,base,profiles=None,synthetic=False):
+    root=Path(__file__).resolve().parent
+    pack=json.loads((root/".synthetic/fixture.json").read_text()) if synthetic else PACK
     origin=base.split("/app/")[0]
     sdk=load_sdk()
     if profiles is None:profiles={}
@@ -91,17 +93,22 @@ def install(ctx,base,profiles=None):
                 profiles.pop(("journal",uid),None)
             if key in ("journal","save-journal"):uid=("journal",uid)
             if key in ("pulse","erase-progress"):return r.fulfill(status=204)
-            if key=="open":return r.fulfill(headers={"x-study":"student"},json=PACK["catalog"])
+            if synthetic and profiles.get("blocked"):
+                if key=="reset-browsers":
+                    profiles["blocked"]=False
+                    return r.fulfill(status=204)
+                if key=="open":return r.fulfill(status=403,headers={"X-Reader-Recovery":"available"})
+            if key=="open":return r.fulfill(headers={"x-study":"student"},json=pack["catalog"])
             if key in ("progress","journal"):return r.fulfill(json=profiles.get(uid,{"version":0,"data":{}}))
             if key in ("save-progress","save-journal"):
                 body=r.request.post_data_json
                 assert set(body)=={"version","data"}
                 profiles[uid]={"version":body["version"]+1,"data":body["data"]}
                 return r.fulfill(json={"version":profiles[uid]["version"]})
-            return r.fulfill(content_type="application/json",body=json.dumps(PACK["catalog"]) if key=="open" else PACK["pages"][key])
+            return r.fulfill(content_type="application/json",body=json.dumps(pack["catalog"]) if key=="open" else pack["pages"][key])
         if url==base or url==base.rstrip('/'):
             # Only the loopback test document may contact the local Auth emulator.
-            html=(Path(__file__).resolve().parent/'.preview-dist/app/index.html').read_text()
+            html=(root/('.synthetic/public' if synthetic else '.preview-dist')/'app/index.html').read_text()
             html=html.replace("connect-src 'self'", "connect-src 'self' "+AUTH).replace("frame-src ", "frame-src "+AUTH+" ")
             return r.fulfill(body=html,content_type="text/html; charset=utf-8")
         if url.startswith(AUTH+"/"):

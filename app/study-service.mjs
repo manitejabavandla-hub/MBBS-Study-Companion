@@ -12,14 +12,23 @@ export async function studyRequest(key,request,env,id,pack,reply){
     await db.prepare('DELETE FROM browsers WHERE owner=? AND installation=?').bind(id.uid,request.headers.get('x-installation')).run();
     return reply(204);
   }
-  if(key==='erase-progress'){
+  if(key==='erase-progress'||key==='reset-browsers'){
+    const reset=key==='reset-browsers';
+    if(reset&&env.READER_LEASES!=='enabled')return reply(404);
+    if(!db&&env.READER_LEASES==='enabled')return reply(503);
     if(!db&&env.STUDY_PILOT==='enabled')return reply(503);
     if(age<0||age>300)return reply(403);
-    if(db)await db.batch(['progress','journals','browsers'].map(table=>db.prepare('DELETE FROM '+table+' WHERE owner=?').bind(id.uid)));
+    if(db){
+      const tables=reset?['browsers']:['progress','journals','browsers'];
+      await db.batch([
+        db.prepare('INSERT INTO reader_resets VALUES (?,unixepoch()) ON CONFLICT(owner) DO UPDATE SET cutoff=unixepoch()').bind(id.uid),
+        ...tables.map(table=>db.prepare('DELETE FROM '+table+' WHERE owner=?').bind(id.uid))
+      ]);
+    }
     return reply(204);
   }
   if(!db||env.STUDY_PILOT!=='enabled')return reply(404);
-  if(key==='journal'||key==='save-journal')return journal(db,id.uid,key,request,pack.catalog,reply);
+  if(key==='journal'||key==='save-journal')return journal(db,id.uid,key,request,pack.catalog,reply,id.authTime);
   if(key==='overview'){
     if(!founder(env,id))return reply(403);
     const stats=await db.prepare('SELECT count(*) AS profiles,sum(finished) AS finished,count(CASE WHEN updated>=unixepoch()-604800 THEN 1 END) AS weekly FROM progress').first();
@@ -47,7 +56,7 @@ export async function studyRequest(key,request,env,id,pack,reply){
   }
   const payload=JSON.stringify(data);
   const result=version===0?
-    await db.prepare('INSERT OR IGNORE INTO progress VALUES (?,1,?,?,unixepoch())').bind(id.uid,payload,finished).run():
-    await db.prepare('UPDATE progress SET version=version+1,payload=?,finished=?,updated=unixepoch() WHERE owner=? AND version=?').bind(payload,finished,id.uid,version).run();
+    await db.prepare('INSERT OR IGNORE INTO progress SELECT ?,1,?,?,unixepoch() WHERE NOT EXISTS (SELECT 1 FROM reader_resets WHERE owner=? AND cutoff>=?)').bind(id.uid,payload,finished,id.uid,id.authTime).run():
+    await db.prepare('UPDATE progress SET version=version+1,payload=?,finished=?,updated=unixepoch() WHERE owner=? AND version=? AND NOT EXISTS (SELECT 1 FROM reader_resets WHERE owner=? AND cutoff>=?)').bind(payload,finished,id.uid,version,id.uid,id.authTime).run();
   return result.meta.changes===1?reply(200,JSON.stringify({version:version+1})):reply(409);
 }

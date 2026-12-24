@@ -19,13 +19,14 @@ async function run(){
   const mf=new Miniflare(convertV4MiniflareOptions({host:'127.0.0.1',port:0,workers:[{name:'pilot',compatibilityDate:'2025-04-01',
     modulesRoot:__dirname,modules:[{type:'ESModule',path:__dirname+'/fixture.mjs',contents:content},
       ...['reader-service','identity','study-service','journal'].map(name=>({type:'ESModule',path:__dirname+'/'+name+'.mjs'}))],
-    d1Databases:['STUDY_DB']}]}));
+    d1Databases:['STUDY_DB','RESTORE_DB']}]}));
   try{
     const db=await mf.getD1Database('STUDY_DB');
     const schema=fs.readFileSync(__dirname+'/study.sql','utf8').replace(/^--.*$/gm,'').replace(/\s+/g,' ');
     for(const stmt of schema.split(';'))if(stmt.trim())await db.prepare(stmt).run();
+    let signedIn=Math.floor(Date.now()/1000);
     async function call(uid,slot,key,payload){
-      const auth_time=Math.floor(Date.now()/1000);
+      const auth_time=signedIn;
       const claims={aud:'mbbs-study-companion',iss:'https://securetoken.google.com/mbbs-study-companion',sub:uid,
         auth_time,iat:auth_time,exp:auth_time+600,email_verified:true,firebase:{sign_in_provider:'password'}};
       const headers={origin,'x-installation':slot,'cf-connecting-ip':'192.0.2.1',
@@ -51,7 +52,31 @@ async function run(){
     await status(call('one',b,'open'),200);
     await status(call('one',a,'pages/test.json'),403);
     assert.deepEqual((await (await call('one',b,'journal')).json()).data,journal.data);
+    // Copy synthetic progress and notebook to a different empty emulator database.
+    // No installation slots, credentials or production data are exported.
+    const restore=await mf.getD1Database('RESTORE_DB');
+    for(const stmt of schema.split(';'))if(stmt.trim())await restore.prepare(stmt).run();
+    const snapshot=await db.batch(['progress','journals'].map(t=>db.prepare('SELECT * FROM '+t+' WHERE owner=?').bind('one')));
+    const [p,j]=snapshot.map(r=>r.results[0]);
+    await restore.batch([
+      restore.prepare('INSERT INTO progress VALUES (?,?,?,?,?)').bind(p.owner,p.version,p.payload,p.finished,p.updated),
+      restore.prepare('INSERT INTO journals VALUES (?,?,?)').bind(j.owner,j.version,j.payload)
+    ]);
+    assert.deepEqual(JSON.parse((await restore.prepare('SELECT payload FROM progress').first()).payload),payload.data);
+    assert.deepEqual(JSON.parse((await restore.prepare('SELECT payload FROM journals').first()).payload),journal.data);
+    assert.equal(await restore.prepare('SELECT * FROM browsers').first(),null);
+    console.log('PASS isolated synthetic D1 profile restore');
+    await status(call('one',b,'reset-browsers'),204);
+    await status(call('one',a,'open'),401);
+    await status(call('two',c,'pulse'),204);
+    await new Promise(r=>setTimeout(r,1100));
+    signedIn=Math.floor(Date.now()/1000);
+    await status(call('one',b,'open'),200);
+    assert.deepEqual((await (await call('one',b,'journal')).json()).data,journal.data);
     await status(call('one',b,'erase-progress'),204);
+    await status(call('one',b,'open'),401);
+    await new Promise(r=>setTimeout(r,1100));
+    signedIn=Math.floor(Date.now()/1000);
     await status(call('one',b,'open'),200);
     assert.deepEqual((await (await call('one',b,'journal')).json()).data,{});
     console.log('PASS local Worker + D1: identity fixture, isolation, stale writes, lease transfer, deletion');

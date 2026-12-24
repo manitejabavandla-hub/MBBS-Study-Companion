@@ -11,3 +11,6 @@ CREATE TABLE IF NOT EXISTS browsers (
   owner TEXT NOT NULL, installation TEXT NOT NULL, expires INTEGER NOT NULL DEFAULT 0,
   PRIMARY KEY(owner,installation)
 );
+CREATE TABLE IF NOT EXISTS reader_resets (
+  owner TEXT PRIMARY KEY, cutoff INTEGER NOT NULL
+);

@@ -36,7 +36,7 @@ export async function serve(request,env,pack,transport=fetch){
     if(key==='save-progress'||key==='save-journal'){
       if(!Number.isInteger(length)||length<1||length>(key==='save-journal'?1600000:98304)||request.headers.get('content-type')!=='application/json')return reply(400);
     }else if(length!==0)return reply(403);
-    const study=['release-browser','journal','save-journal','progress','save-progress','erase-progress','overview'].includes(key);
+    const study=['reset-browsers','release-browser','journal','save-journal','progress','save-progress','erase-progress','overview'].includes(key);
     if(!study&&key!=='open'&&key!=='pulse'&&!Object.hasOwn(pack.pages,key))return reply(404);
     const header=request.headers.get('authorization');
     if(!header||header.length>8192)return reply(401);
@@ -47,9 +47,19 @@ export async function serve(request,env,pack,transport=fetch){
     if(!(await env.LOOKUP_LIMIT.limit({key:Array.from(new Uint8Array(address)).join('-')})).success)return reply(429);
     const identity=await firebaseIdentity(header,pack.apiKey,transport);
     if(!identity)return reply(401);
+    if(env.TEST_ONLY&&(!env.STAGING_UID||identity.uid!==env.STAGING_UID))return reply(403);
     if(!(await env.STUDENT_LIMIT.limit({key:identity.uid})).success)return reply(429);
-    if(env.READER_LEASES==='enabled'&&key!=='erase-progress'&&
-       !await lease(env.STUDY_DB,identity.uid,request.headers.get('x-installation'),key==='open'))return reply(403);
+    if(env.STUDY_DB && (env.READER_LEASES==='enabled'||env.STUDY_PILOT==='enabled')){
+      const reset=await env.STUDY_DB.prepare('SELECT cutoff FROM reader_resets WHERE owner=?').bind(identity.uid).first();
+      if(reset&&identity.authTime<=reset.cutoff)return reply(401);
+    }
+    if(env.READER_LEASES==='enabled'&&!['erase-progress','reset-browsers'].includes(key)&&
+       !await lease(env.STUDY_DB,identity.uid,request.headers.get('x-installation'),key==='open')){
+      if(key!=='open')return reply(403);
+      const blocked=reply(403);
+      blocked.headers.set('X-Reader-Recovery','available');
+      return blocked;
+    }
     if(study)return studyRequest(key,request,env,identity,pack,reply).catch(()=>reply(503));
     if(key==='pulse')return reply(204);
     if(key==='open'){

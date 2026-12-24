@@ -133,6 +133,7 @@ function render(user) {
   if (verificationOutcome?.user !== user || user?.emailVerified) verificationOutcome = null;
   hidePassword();
   $("switch").hidden = !!user || !ready;
+  $("recover").hidden=true;
   $("open").hidden = !user?.emailVerified;
   $("guest").hidden = !!user;
   $("user").hidden = !user;
@@ -218,6 +219,18 @@ async function start() {
       $("password").type = "text";
       $("show").textContent = "Hide";
     };
+    $("recover").onclick=()=>act("Checking recent sign-in…",async()=>{
+      const user=auth.currentUser;
+      if(!user?.emailVerified||!confirm("Release both browser slots and end reader access on all devices? Synced work will be kept. You will need to sign in again."))return;
+      const token=await A.getIdToken(user,true);
+      if(user!==auth.currentUser)return;
+      const r=await fetch('/reader/reset-browsers',{method:'POST',headers:{Authorization:'Bearer '+token},
+        cache:'no-store',credentials:'omit',mode:'same-origin',referrerPolicy:'origin',redirect:'error',signal:AbortSignal.timeout(10000)});
+      if(user!==auth.currentUser)return;
+      if(r.status!==204){status('Sign out, sign back in and retry the reset within five minutes.',true);return}
+      await A.signOut(auth);
+      status('Browser slots released. Sign in again to read.');
+    });
     $("open").onclick=()=>act("Checking your account…",openReader);
     $("switch").onclick = () => { mode(!registering); status(registering ? "Create your student account." : "Use Google or your email address."); };
     $("google").onclick = () => act("Opening Google sign-in…", async () => {
@@ -364,6 +377,7 @@ async function request(key,payload){
     credentials:'omit',mode:'same-origin',referrerPolicy:'origin',redirect:'error',
     signal:AbortSignal.timeout(10000)
   });
+  if(key==='open'&&response.status===403&&response.headers.get('X-Reader-Recovery')==='available')throw Error('reader-slots');
   if(ended||user!==auth.currentUser||!response.ok)throw Error('Reader unavailable');
   return response;
 }
@@ -393,9 +407,10 @@ async function openReader(){
     const mode=response.headers.get('X-Study');
     if(mode)globalThis.studyApi={founder:mode==='founder',call:async(key,payload)=>(await request(key,payload)).json()};
     if(!catalog?.chapters?.length)throw Error();
-  }catch{
+  }catch(err){
     owner=null;
     render(auth.currentUser);
+    if(err.message==='reader-slots'&&auth.currentUser===user)$('recover').hidden=false;
     status('Could not open reader. Check your connection and verification. If another device is reading, release it from Profile or wait 90 seconds after closing it.',true);
     return;
   }

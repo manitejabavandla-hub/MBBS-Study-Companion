@@ -37,6 +37,7 @@
 <div id="account-verify-actions" hidden><button type="button" id="account-resend">Resend verification email</button> <button type="button" id="account-refresh">I've verified my email</button></div>
 <form id="account-edit" hidden><label for="account-edit-name">Profile name</label><input id="account-edit-name" autocomplete="name" maxlength="100" required><button type="submit">Save name</button></form>
 <button id="account-open" type="button" hidden>Open reader</button>
+<button type="button" id="account-recover" hidden>Lost a device? Reset reader access</button>
 <button type="button" id="account-logout">Sign out</button>
 <button id="account-delete" type="button">Delete my account</button>
 <dialog id="account-confirm" aria-labelledby="account-confirm-title">
@@ -48,14 +49,14 @@
 <button type="button" id="account-erase">Delete permanently</button>
 </dialog>
 </div>
-<p class="account-note"><small id="account-notice">Your annotations stay in this browser under your account. Sign out on shared devices. Avoid entering patient details.</small></p>
+<p class="account-note"><small id="account-notice">Annotations remain on this device after sign-out. Optional sync is in Profile. Avoid shared devices. Avoid entering patient details.</small></p>
 </section>
 <a class="policyLink" href="#privacy" id="privacyLink">Privacy and terms</a>
 <dialog id="privacy" aria-labelledby="privacyTitle">
 <h2 id="privacyTitle">Privacy and terms</h2>
 <p>Test reader · 23 December 2026. For adult students practising for exams. Do not use this for patient care, share accounts or redistribute materials. Never enter identifiable patient information.</p>
 <p>Google Firebase handles sign-in and email verification. Your account includes an identifier, email, name and an optional Google profile photo. Your browser remembers your session until sign-out or expiry. Cloudflare serves the reader and processes network addresses and requests to verify access and limit abuse. This reader does not run advertising or analytics.</p>
-<p>Settings and recovery copies stay in this browser. Automatic sync is optional and stores your position, notes, highlights and drawings in Cloudflare until account deletion. Pausing does not delete existing copies. Optional manual sync stores question completion, bookmarks, revision marks and review dates with your account on Cloudflare until account deletion. The founder can view aggregate counts. They are not encrypted by the app. Signing out leaves them on the device. Avoid shared browser profiles. Clearing site data permanently removes local work for all accounts on that device.</p>
+<p>Settings and recovery copies stay in this browser. Automatic sync is optional and stores your position, notes, highlights and drawings in Cloudflare until account deletion. Pausing does not delete existing copies. A security record of your account ID and reset time blocks old sessions after browser reset or account deletion. Optional manual sync stores question completion, bookmarks, revision marks and review dates with your account on Cloudflare until account deletion. The founder can view aggregate counts. They are not encrypted by the app. Signing out leaves them on the device. Avoid shared browser profiles. Clearing site data permanently removes local work for all accounts on that device.</p>
 <p>Use Account to change your name, sign out or delete your sign-in and current local reader data. Accounts persist until deleted. Older pilot data and service providers’ operational records have separate retention. Contact your pilot organiser privately about corrections, cloud deletion or complaints. Do not post personal information on GitHub.</p>
 <button type="button" id="closePrivacy" autofocus>Close</button>
 </dialog>
