@@ -47,6 +47,9 @@ def check(engine, base):
         page.locator('#drawPen').click()
         expect(page.locator('#drawSettings')).to_be_visible()
         page.locator('[data-ink-color="red"]').click()
+        page.locator('#straightInk').check()
+        page.locator('#inkOpacity').fill('76')
+        expect(page.locator('#opacityValue')).to_have_text('76%')
         page.locator('#drawWidth').fill('2')
         expect(page.locator('#drawSizeValue')).to_have_text('2 px')
         expect(page.locator('#drawSample')).to_have_attribute('stroke-width','2')
@@ -56,12 +59,16 @@ def check(engine, base):
         page.locator('#drawSettingsDone').click()
         line(x,y)
         count(1)
+        assert len(saved()[0]['strokes'][0]['points'])==4
+        assert saved()[0]['strokes'][0]['opacity']==76
+        expect(layer.locator('path').first).to_have_attribute('opacity','0.76')
         assert saved()[0]['strokes'][0]['tool']=='pen'
         assert saved()[0]['strokes'][0]['color']=='red'
         assert saved()[0]['strokes'][0]['width']==2
         assert q.text_content()==original
         page.locator('#drawHighlight').click()
         expect(page.locator('#drawSettings')).to_be_visible()
+        page.locator('#straightInk').uncheck()
         expect(page.locator('#drawWidth')).to_have_attribute('max','40')
         expect(page.locator('#drawSample')).to_have_attribute('stroke-width','24')
         page.locator('#drawSettingsDone').click()

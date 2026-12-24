@@ -311,3 +311,15 @@ html[data-locked] body,html[data-locked] dialog{visibility:hidden!important}
   #drawBar{width:100%;padding-inline:4px}
   .drawTools{gap:0}
 }
+.activityWeek{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}
+.activityWeek small{font-size:11px}
+.activityWeek progress{display:block;margin:5px 0}
+#lineOption{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px}
+#straightInk{width:20px;height:20px;accent-color:var(--blue)}
+@media(prefers-reduced-motion:no-preference){
+  .studyPanel{animation:studyEnter .16s ease-out}
+  @keyframes studyEnter{from{opacity:.55;transform:translateY(3px)}}
+}
+#opacityOption{display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px}
+#inkOpacity{min-width:0;max-width:50%;accent-color:var(--blue)}
+#opacityValue{font-variant-numeric:tabular-nums}

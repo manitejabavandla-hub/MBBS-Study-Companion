@@ -427,7 +427,8 @@ const pageInk=(()=>{
   const key=uid=>prefix()+uid;
   const uuid=v=>typeof v==='string'&&/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i.test(v);
   const validLayout=v=>typeof v==='string'&&v.length<=400&&/^pages\/[a-zA-Z0-9-]+-[a-f0-9]{16}\.json\|[1-9]\d{0,5}\|[1-9]\d{0,5}\|\d+(?:\.\d+)?\|(?:standard|hand|fallback)\|\d{1,10}$/.test(v);
-  const validStroke=s=>s&&uuid(s.id)&&['pen','highlight'].includes(s.tool)&&colors.includes(s.color)&&
+  const validOpacity=v=>Number.isInteger(v)&&v>=10&&v<=100;
+  const validStroke=s=>s&&(s.opacity===undefined||validOpacity(s.opacity))&&uuid(s.id)&&['pen','highlight'].includes(s.tool)&&colors.includes(s.color)&&
     Number.isInteger(s.width)&&(s.tool==='pen'?s.width>=1&&s.width<=12:s.width>=8&&s.width<=40)&&Array.isArray(s.points)&&s.points.length>=2&&
     s.points.length<=maxPoints*2&&s.points.length%2===0&&s.points.every(p=>Number.isFinite(p)&&p>=0&&p<=200000);
   function validRecords(records){
@@ -455,7 +456,7 @@ const pageInk=(()=>{
   const svg=tag=>document.createElementNS('http://www.w3.org/2000/svg',tag);
   let opened=false,tool='pen',gesture=null,frame=0,layoutFrame=0,observer=null;
   const ranges={pen:[1,12],highlight:[8,40],erase:[4,52]};
-  const brushes={pen:{color:'blue',width:4},highlight:{color:'gold',width:24},erase:{width:22}};
+  const brushes={pen:{color:'blue',width:4,opacity:100},highlight:{color:'gold',width:24,opacity:32},erase:{width:22}};
   let input='all';
   const preferenceKey=()=>prefix().replace(/page-ink-v1-$/,'draw-preferences-v1');
   function readPreferences(){
@@ -466,6 +467,7 @@ const pageInk=(()=>{
       for(const t of Object.keys(brushes)){
         const b=p.brushes?.[t],r=ranges[t];
         if(Number.isInteger(b?.width)&&b.width>=r[0]&&b.width<=r[1])brushes[t].width=b.width;
+        if(t!=='erase'&&validOpacity(b?.opacity))brushes[t].opacity=b.opacity;
         if(t!=='erase'&&colors.includes(b?.color))brushes[t].color=b.color;
       }
     }catch{}
@@ -481,6 +483,8 @@ const pageInk=(()=>{
   function updatePreview(){
     if(!brushes[tool])return;
     const b=brushes[tool],r=ranges[tool],erasing=tool==='erase';
+    $('lineOption').hidden=$('opacityOption').hidden=erasing;
+    if(!erasing){$('inkOpacity').value=b.opacity;$('opacityValue').textContent=b.opacity+'%'}
     $('drawWidth').min=r[0];$('drawWidth').max=r[1];$('drawWidth').value=b.width;
     $('drawWidth').setAttribute('aria-label',erasing?'Eraser diameter':tool==='pen'?'Pen width':'Highlighter width');
     $('drawWidth').setAttribute('aria-valuetext',b.width+' pixels');
@@ -488,7 +492,7 @@ const pageInk=(()=>{
     $('drawToolName').textContent=tool==='pen'?'Pen':erasing?'Eraser':'Highlighter';
     $('drawSample').setAttribute('stroke',palette[b.color]||'none');
     $('drawSample').setAttribute('stroke-width',b.width);
-    $('drawSample').setAttribute('opacity',tool==='highlight'?'.32':erasing?'0':'1');
+    $('drawSample').setAttribute('opacity',erasing?'0':String(b.opacity/100));
     $('drawPoint').setAttribute('r',b.width/2);
     $('drawPoint').setAttribute('fill','none');$('drawPoint').setAttribute('stroke','currentColor');
     $('drawPoint').setAttribute('stroke-width','1.5');$('drawPoint').setAttribute('opacity',erasing?'1':'0');
@@ -512,7 +516,7 @@ const pageInk=(()=>{
     p.setAttribute('d',pathData(stroke.points));
     p.setAttribute('fill','none');p.setAttribute('stroke',palette[stroke.color]);
     p.setAttribute('stroke-width',stroke.width);p.setAttribute('stroke-linecap','round');p.setAttribute('stroke-linejoin','round');
-    p.setAttribute('opacity',stroke.tool==='highlight'?'0.32':'1');
+    p.setAttribute('opacity',String((stroke.opacity??(stroke.tool==='highlight'?32:100))/100));
     return p;
   }
   function status(){
@@ -670,6 +674,7 @@ const pageInk=(()=>{
     const [x,y]=point(g,e);
     if(g.stroke){
       const p=g.stroke.points;
+      if(g.straight){p.splice(2,2,x,y);return}
       if(p.length<maxPoints*2&&(!p.length||Math.hypot(x-p.at(-2),y-p.at(-1))>=.7))p.push(x,y);
     }else{
       const current=g.entry.records.find(r=>r.layout===g.entry.layout)?.strokes||[];
@@ -695,7 +700,8 @@ const pageInk=(()=>{
     try{entry.surface.setPointerCapture(e.pointerId)}catch{return}
     const g={entry,pointer:e.pointerId,box:entry.surface.getBoundingClientRect(),erased:new Set(),erasePreview:new Set(),layout:entry.layout};
     if(tool!=='erase'){
-      g.stroke={id:crypto.randomUUID(),tool,color:brushes[tool].color,width:brushes[tool].width,points:[]};
+      g.straight=$('straightInk').checked;
+      g.stroke={id:crypto.randomUUID(),tool,opacity:brushes[tool].opacity,color:brushes[tool].color,width:brushes[tool].width,points:[]};
       g.stroke.points.push(...point(g,e));g.preview=path(g.stroke);entry.surface.append(g.preview);
     }else{
       g.eraserRadius=brushes.erase.width/2;
@@ -737,6 +743,11 @@ const pageInk=(()=>{
     $('drawSettingsDone').onclick=()=>settings(false);
     $('drawInput').onchange=()=>{if(['all','pen','touch'].includes($('drawInput').value)){cancel();input=$('drawInput').value;savePreferences();message='';status()}};
     $('drawWidth').oninput=()=>{if(!brushes[tool])return;const n=Number($('drawWidth').value),r=ranges[tool];if(Number.isInteger(n)&&n>=r[0]&&n<=r[1]){brushes[tool].width=n;updatePreview()}};
+    $('inkOpacity').oninput=()=>{
+      const value=Number($('inkOpacity').value);
+      if(brushes[tool]&&tool!=='erase'&&validOpacity(value)){brushes[tool].opacity=value;updatePreview()}
+    };
+    $('inkOpacity').onchange=()=>savePreferences();
     $('drawWidth').onchange=()=>savePreferences();
     for(const swatch of $('drawSwatches').querySelectorAll('[data-ink-color]'))swatch.onclick=()=>{if(brushes[tool]&&tool!=='erase'&&colors.includes(swatch.dataset.inkColor)){brushes[tool].color=swatch.dataset.inkColor;updatePreview();savePreferences()}};
     view.addEventListener('pointerdown',down);view.addEventListener('pointermove',move);
@@ -782,7 +793,7 @@ const pageInk=(()=>{
           if(ids.has(s.id)){kept++;continue}
           // Copy only the supported fields, never markup or storage keys.
           const {id,tool,color,width,points}=s;
-          r.strokes.push({id,tool,color,width,points});ids.add(id);inserted++;
+          r.strokes.push({id,tool,color,width,points,...(s.opacity===undefined?{}:{opacity:s.opacity})});ids.add(id);inserted++;
         }
       }
       const value=JSON.stringify(local);

@@ -354,8 +354,13 @@ async function request(key,payload){
   if(!user?.emailVerified||user.uid!==owner||ended)throw Error('Sign in again');
   const token=await A.getIdToken(user);
   if(auth.currentUser!==user||ended)throw Error('Account changed');
+  let installation;
+  try{
+    installation=localStorage.getItem('mbbs-installation');
+    if(!installation){installation=crypto.randomUUID();localStorage.setItem('mbbs-installation',installation)}
+  }catch{}
   const response=await fetch('/reader/'+key,{
-    method:'POST',body:payload?JSON.stringify(payload):undefined,headers:{Authorization:'Bearer '+token,...(payload?{'Content-Type':'application/json'}:{})},cache:'no-store',
+    method:'POST',body:payload?JSON.stringify(payload):undefined,headers:{Authorization:'Bearer '+token,'X-Installation':installation||'',...(payload?{'Content-Type':'application/json'}:{})},cache:'no-store',
     credentials:'omit',mode:'same-origin',referrerPolicy:'origin',redirect:'error',
     signal:AbortSignal.timeout(10000)
   });
@@ -382,13 +387,16 @@ async function openReader(){
     await A.getIdToken(user,true);
     const response=await request('open');
     catalog=await response.json();
+    if(response.headers.get('X-Leases')==='enabled'){
+      globalThis.releaseBrowser=async()=>{await request('release-browser');lock()};
+    }
     const mode=response.headers.get('X-Study');
     if(mode)globalThis.studyApi={founder:mode==='founder',call:async(key,payload)=>(await request(key,payload)).json()};
     if(!catalog?.chapters?.length)throw Error();
   }catch{
     owner=null;
     render(auth.currentUser);
-    status('Could not verify access. Check your connection and email verification, then try again.',true);
+    status('Could not open reader. Check your connection and verification. If another device is reading, release it from Profile or wait 90 seconds after closing it.',true);
     return;
   }
   const scope=await accountScope(owner);

@@ -55,7 +55,19 @@ globalThis.study=(()=>{
       status.textContent=save('review-'+id,i+':'+next)?'Due '+new Date(next*86400000).toLocaleDateString(undefined,{timeZone:'UTC'}):'Unable to save';
       select.options[0].textContent=grades[i]+' · Rate again';select.value='';
     };
-    footer.append(select,status);
+    const pin=button('',()=>{
+      const k='bookmark-'+id;
+      try{
+        if(read(k)==='1')localStorage.removeItem(readerPrefix+k);
+        else localStorage.setItem(readerPrefix+k,'1');
+        update();
+      }catch{status.textContent='Bookmark could not be saved'}
+    });
+    function update(){
+      const set=read('bookmark-'+id)==='1';
+      pin.setAttribute('aria-pressed',String(set));pin.textContent=set?'★ Bookmarked':'☆ Bookmark';
+    }
+    update();footer.append(pin,select,status);
   }
   function show(key){
     const today=day(),goal=+read('goal')||5,date=read('examDate'),days=date?Date.parse(date)/86400000-today:null;
@@ -78,6 +90,7 @@ globalThis.study=(()=>{
       card('find','Search all questions','Titles, chapters and personal notes · ⌘ / Ctrl K');
       card('due',due.length+' reviews due',scheduled.length+' scheduled');
       card('exam','Exam practice',countdown);
+      if(read('journal-opt')==='1')studyCloud(panel,bank,true);
       return;
     }
     if(key==='student'){
@@ -89,6 +102,32 @@ globalThis.study=(()=>{
         l.append(input);panel.append(l);
       }
       panel.append(button('Toggle warm reading paper',()=>{if(save('warm',read('warm')==='1'?0:1))document.body.classList.toggle('warm')}),button('Manage account & sign out',()=>location.reload()));
+      panel.append(el('h2','Your week'));
+      const week=Array(7).fill(0);
+      for(const id of completed){
+        const ago=today-Number(read('day-'+id));
+        if(Number.isInteger(ago)&&ago>=0&&ago<7)week[6-ago]++;
+      }
+      const graph=el('div','','activityWeek');
+      week.forEach((n,i)=>{
+        const date=new Date();date.setDate(date.getDate()+i-6);
+        const cell=el('div'),meter=el('progress');meter.max=Math.max(goal,...week);meter.value=n;
+        const label=date.toLocaleDateString(undefined,{weekday:'short'});
+        meter.setAttribute('aria-label',label+' · '+n+' completions');
+        cell.append(el('strong',String(n)),meter,el('small',label));graph.append(cell);
+      });
+      panel.append(graph,el('small','Local completions by day · last seven days'));
+      for(const type of ['LAQ','SAQ','VSAQ']){
+        const group=bank.filter(q=>q.type===type);
+        panel.append(el('strong',type+' · '+group.filter(q=>completed.has(q.id)).length+' / '+group.length));
+      }
+      panel.append(el('h2','Cloud & privacy'));
+      if(globalThis.releaseBrowser){
+        const status=el('small');
+        panel.append(button('Release this browser slot',async()=>{
+          try{await releaseBrowser()}catch{status.textContent='Could not release. Check connection and retry.'}
+        }),status);
+      }
       studyCloud(panel,bank);
       return;
     }
@@ -110,17 +149,18 @@ globalThis.study=(()=>{
       s.onchange=()=>{state[k]=s.value;refresh()};choices.append(s);
     }
     choose('paper',['Both papers','Paper I','Paper II']);choose('type',['All types','LAQ','SAQ','VSAQ']);
-    choose('list',['All items','Marked','Incomplete','Completed','Difficult','Notes',...(key==='exam'?['Last day']:['Drawings'])]);
+    choose('list',['All items','Bookmarked','Marked','Incomplete','Completed','Difficult','Notes',...(key==='exam'?['Last day']:['Drawings'])]);
     const index=reviews.map(q=>{
       const notes=(annotations(q.id)||[]).map(n=>[n.quote,n.body].filter(Boolean).join(' — ')).join(' · ');
       const drawing=key!=='exam'&&!!read('page-ink-v1-'+q.id);
       const tags=[completed.has(q.id)?'Completed':'Incomplete'];
       if(marked.has(q.id))tags.push('Marked');
+      if(read('bookmark-'+q.id)==='1')tags.push('Bookmarked');
       if(q.review)tags.push(grades[q.review[0]]);
       if(notes)tags.push('Notes');if(drawing)tags.push('Drawings');
       if(key==='exam'&&(marked.has(q.id)||tags.includes('Difficult')||Number(q.review?.[1])<=today))tags.push('Last day');
       return {...q,tags,notes,text:[q.title,q.detail,notes].join(' ').toLowerCase()};
-    }).filter(q=>key!=='notebook'||q.notes||q.tags.includes('Marked')||q.tags.includes('Drawings'));
+    }).filter(q=>key!=='notebook'||q.notes||q.tags.includes('Bookmarked')||q.tags.includes('Marked')||q.tags.includes('Drawings'));
     let matches,frame;
     function refresh(){
       const parts=state.query.trim().toLowerCase().split(/\s+/);
@@ -155,11 +195,11 @@ globalThis.study=(()=>{
 
 // Three-way merge against the last successful sync on this browser.
 // Stop on concurrent changes to the same schedule, never guess which wins.
-function studyCloud(panel,bank){
+function studyCloud(panel,bank,auto=false){
   const api=globalThis.studyApi;
   if(!api){panel.append(el('small','Saved on this device · Cloud sync unavailable'));return}
   const info=el('small');info.setAttribute('role','status');
-  const keys=bank.flatMap(q=>['complete-v1-','revision-v1-','review-'].map(k=>k+q.id));
+  const keys=bank.flatMap(q=>['complete-v1-','revision-v1-','review-','bookmark-'].map(k=>k+q.id));
   const snapshot=()=>{
     const data={};
     for(const k of keys){
@@ -206,15 +246,120 @@ function studyCloud(panel,bank){
     }catch{loadProgress();info.textContent='Sync incomplete. Check storage and connection, then retry.'}
     finally{sync.disabled=false}
   };
-  panel.append(el('small','Optional · Sync completion, marks and review dates with Cloudflare. Tap on each device. Notes and ink stay local.'),sync,info);
-  if(api.founder){
-    const b=el('button','Founder overview','studyBtn'),out=el('p');
+  panel.append(el('small','Optional · Sync completion, bookmarks, marks and review dates with Cloudflare. Tap on each device for manual progress sync.'),sync,info);
+  if(auto){
+    sync.remove();
+    info.previousElementSibling.remove();
+    sync.click();
+  }else{
+    const opt=el('button','','studyBtn');
+    const update=()=>{opt.textContent=read('journal-opt')==='1'?'Pause automatic sync':'Enable automatic sync'};
+    update();
+    opt.onclick=()=>{
+      const enable=read('journal-opt')!=='1';
+      try{localStorage.setItem(readerPrefix+'journal-opt',enable?'1':'0')}catch{info.textContent='Storage unavailable';return}
+      update();
+      if(enable){sync.click();syncJournal(panel,bank,api)}
+      else info.textContent='Paused. Existing cloud copies retained.';
+    };
+    panel.append(el('small','Automatic sync on Home and Profile includes notes, highlighted passages, handwriting and your last position on Cloudflare. No patient information. Pause on each device to stop future uploads.'),opt);
+  }
+  if(read('journal-opt')==='1'){
+    if(!auto)sync.click();
+    syncJournal(panel,bank,api);
+  }
+  if(api.founder&&!auto){
+    const b=el('button','Founder overview','studyBtn'),out=el('section');
     b.onclick=async()=>{
       try{
         const s=await api.call('overview');
-        out.textContent=s.limited?'Counts hidden until five profiles sync.':s.profiles+' synced profiles · '+s.weekly+' updated in 7 days · '+s.finished+' total completions';
+        out.replaceChildren();
+        if(s.limited){out.textContent='Counts hidden until five profiles sync.';return}
+        for(const [label,value] of [['Synced profiles',s.profiles],['Updated in 7 days',s.weekly],['Total completions',s.finished],['Cloud notebooks',s.notebooks],['Active browser leases',s.active]]){
+          out.append(el('div',label+' · '+(value??'Below reporting threshold')));
+        }
+        out.append(el('small','Aggregate pilot figures only · '+new Date().toLocaleTimeString()));
+        setTimeout(()=>out.replaceChildren(),60000);
       }catch{out.textContent='Unavailable. A recent multi-factor login is required.'}
     };
     panel.append(b,out);
   }
+}
+
+// Sync only at a safe menu boundary. Never repaint an active editor or upload
+// an account's notebook without separate permission on this installation.
+let syncingJournal=false;
+async function syncJournal(panel,bank,api){
+  if(syncingJournal)return;
+  syncingJournal=true;
+  const info=el('small','Checking notebook…');info.setAttribute('role','status');panel.append(info);
+  const keys=new Set(['reading',...bank.flatMap(q=>['ink-v1-'+q.id,'page-ink-v1-'+q.id])]);
+  function snapshot(){
+    const data={};
+    for(const k of keys){
+      const v=localStorage.getItem(readerPrefix+k);
+      if(v!==null)data[k]=v;
+    }
+    return data;
+  }
+  const allowed=()=>panel.isConnected&&!active&&read('journal-opt')==='1'&&document.documentElement.dataset.ended===undefined;
+  async function hashes(data){
+    const result={};
+    await Promise.all(Object.entries(data).map(async([k,v])=>{
+      const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(v));
+      result[k]=btoa(String.fromCharCode(...new Uint8Array(bytes)));
+    }));
+    return result;
+  }
+  try{
+    const base=JSON.parse(localStorage.getItem(readerPrefix+'journal-base')||'{}');
+    const {version,data}=await api.call('journal');
+    if(!allowed())return;
+    if(Object.keys(data).some(k=>!keys.has(k)))throw Error();
+    const local=snapshot(),merged={...data},a=await hashes(local),b=await hashes(data);
+    function unchanged(){return allowed()&&JSON.stringify(snapshot())===JSON.stringify(local)}
+    for(const k of keys){
+      if(a[k]===base[k])continue;
+      if(b[k]!==base[k]&&a[k]!==b[k]){
+        const q=bank.find(q=>k==='ink-v1-'+q.id||k==='page-ink-v1-'+q.id);
+        info.textContent='Two edits · '+(q?.title||'Reading position')+'. Choose which copy to keep. ';
+        for(const remote of [false,true]){
+          const btn=el('button',remote?'Keep cloud copy':'Keep this device','studyBtn');
+          btn.onclick=()=>{
+            if(!unchanged()){info.textContent='Data changed. Reopen Profile.';return}
+            // Record only the chosen merge base. A changed server version will conflict again.
+            base[k]=remote?a[k]:b[k];
+            localStorage.setItem(readerPrefix+'journal-base',JSON.stringify(base));
+            info.remove();syncJournal(panel,bank,api);
+          };
+          info.append(btn);
+        }
+        return;
+      }
+      if(local[k]===undefined)delete merged[k];else merged[k]=local[k];
+    }
+    const payload={version,data:merged};
+    if(new TextEncoder().encode(JSON.stringify(payload)).length>1600000){
+      info.textContent='Notebook exceeds the 1.6 MB pilot limit. Local work retained.';return;
+    }
+    const next=await hashes(merged);
+    if(!unchanged())throw Error();
+    if(JSON.stringify(merged)!==JSON.stringify(data))await api.call('save-journal',payload);
+    if(!unchanged())throw Error();
+    for(const k of keys){
+      if(merged[k]===local[k])continue;
+      if(merged[k]===undefined)localStorage.removeItem(readerPrefix+k);
+      else localStorage.setItem(readerPrefix+k,merged[k]);
+    }
+    localStorage.setItem(readerPrefix+'journal-base',JSON.stringify(next));
+    info.textContent='Notebook synced · '+new Date().toLocaleTimeString();
+    if(current==='home'&&local.reading!==merged.reading){
+      const recent=lastReading();
+      if(recent){
+        const resume=link(recent.key,'Resume synced position','studyBtn');
+        resume.onclick=()=>{resumeTarget=recent};info.append(resume);
+      }
+    }
+  }catch{info.textContent='Notebook sync incomplete. Check storage and connection, then retry.'}
+  finally{syncingJournal=false}
 }

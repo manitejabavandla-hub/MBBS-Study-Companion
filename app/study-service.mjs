@@ -1,3 +1,4 @@
+import {journal} from './journal.mjs';
 // No browser-provided owner, administrative role, content, or entitlements.
 export function founder(env,id){
   const age=Math.floor(Date.now()/1000)-id.authTime;
@@ -6,18 +7,27 @@ export function founder(env,id){
 export async function studyRequest(key,request,env,id,pack,reply){
   const db=env.STUDY_DB;
   const age=Math.floor(Date.now()/1000)-id.authTime;
+  if(key==='release-browser'){
+    if(!db||env.READER_LEASES!=='enabled')return reply(404);
+    await db.prepare('DELETE FROM browsers WHERE owner=? AND installation=?').bind(id.uid,request.headers.get('x-installation')).run();
+    return reply(204);
+  }
   if(key==='erase-progress'){
     if(!db&&env.STUDY_PILOT==='enabled')return reply(503);
     if(age<0||age>300)return reply(403);
-    if(db)await db.prepare('DELETE FROM progress WHERE owner=?').bind(id.uid).run();
+    if(db)await db.batch(['progress','journals','browsers'].map(table=>db.prepare('DELETE FROM '+table+' WHERE owner=?').bind(id.uid)));
     return reply(204);
   }
   if(!db||env.STUDY_PILOT!=='enabled')return reply(404);
+  if(key==='journal'||key==='save-journal')return journal(db,id.uid,key,request,pack.catalog,reply);
   if(key==='overview'){
     if(!founder(env,id))return reply(403);
     const stats=await db.prepare('SELECT count(*) AS profiles,sum(finished) AS finished,count(CASE WHEN updated>=unixepoch()-604800 THEN 1 END) AS weekly FROM progress').first();
     console.info('study.aggregate.read');
-    return reply(200,JSON.stringify(stats.profiles<5?{limited:true}:stats));
+    if(stats.profiles<5)return reply(200,JSON.stringify({limited:true}));
+    const usage=await db.prepare('SELECT count(*) AS notebooks FROM journals').first();
+    const sessions=await db.prepare('SELECT count(*) AS active FROM browsers WHERE expires>unixepoch()').first();
+    return reply(200,JSON.stringify({...stats,notebooks:usage.notebooks>=5?usage.notebooks:null,active:sessions.active>=5?sessions.active:null}));
   }
   if(key==='progress'){
     const row=await db.prepare('SELECT version,payload FROM progress WHERE owner=?').bind(id.uid).first();
@@ -31,7 +41,7 @@ export async function studyRequest(key,request,env,id,pack,reply){
   const ids=new Set(pack.catalog.chapters.flatMap(c=>c.groups.flatMap(g=>g.ids)));
   let finished=0;
   for(const [k,v] of Object.entries(data)){
-    const match=/^(complete-v1-|revision-v1-|review-)(.+)$/.exec(k);
+    const match=/^(complete-v1-|revision-v1-|review-|bookmark-)(.+)$/.exec(k);
     if(!match||!ids.has(match[2])||typeof v!=='string'||(match[1]==='review-'?!/^[0-3]:[1-9]\d{4}$/.test(v):v!=='1'))return reply(400);
     if(match[1]==='complete-v1-')finished++;
   }

@@ -86,11 +86,14 @@ def install(ctx,base,profiles=None):
             if not info["users"][0].get("emailVerified"):
                 return r.fulfill(status=401)
             uid=info["users"][0]["localId"]
-            if key=="erase-progress":profiles.pop(uid,None)
+            if key=="erase-progress":
+                profiles.pop(uid,None)
+                profiles.pop(("journal",uid),None)
+            if key in ("journal","save-journal"):uid=("journal",uid)
             if key in ("pulse","erase-progress"):return r.fulfill(status=204)
             if key=="open":return r.fulfill(headers={"x-study":"student"},json=PACK["catalog"])
-            if key=="progress":return r.fulfill(json=profiles.get(uid,{"version":0,"data":{}}))
-            if key=="save-progress":
+            if key in ("progress","journal"):return r.fulfill(json=profiles.get(uid,{"version":0,"data":{}}))
+            if key in ("save-progress","save-journal"):
                 body=r.request.post_data_json
                 assert set(body)=={"version","data"}
                 profiles[uid]={"version":body["version"]+1,"data":body["data"]}

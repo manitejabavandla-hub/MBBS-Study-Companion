@@ -9,7 +9,7 @@ async function read(key,options={}){
   const token='test.'+Buffer.from(JSON.stringify({...claims,...options.claim})).toString('base64url')+'.fixture';
   const body=options.body?JSON.stringify(options.body):undefined;
   const req=new Request(origin+'/reader/'+key,{method:options.method||'POST',body,headers:{...(body?{'content-type':'application/json','content-length':String(Buffer.byteLength(body))}:{}),
-    'cf-connecting-ip':'192.0.2.1',origin:options.origin||origin,authorization:options.anonymous?'':'Bearer '+token}});
+    'x-installation':options.installation||'','cf-connecting-ip':'192.0.2.1',origin:options.origin||origin,authorization:options.anonymous?'':'Bearer '+token}});
   const limits={READER_ORIGIN:origin,LOOKUP_LIMIT:{limit:async()=>({success:true})},STUDENT_LIMIT:{limit:async()=>({success:true})}};
   const result=await serve(req,{...limits,...options.env},options.pack||pack,async(url,init)=>{
     options.onLookup?.();
@@ -74,7 +74,7 @@ test('pilot progress isolation, concurrency, role rejection, aggregate gates and
   const {DatabaseSync}=require('node:sqlite');
   const db=new DatabaseSync(':memory:');
   db.exec(require('node:fs').readFileSync(__dirname+'/study.sql','utf8'));
-  const env={STUDY_PILOT:'enabled',FOUNDER_UID:'founder',STUDY_DB:{prepare(sql){
+  const env={STUDY_PILOT:'enabled',FOUNDER_UID:'founder',STUDY_DB:{batch:queries=>Promise.all(queries.map(q=>q.run())),prepare(sql){
     const s=db.prepare(sql);
     return {first:()=>s.get(),bind:(...args)=>({first:()=>s.get(...args),run:()=>({meta:s.run(...args)})})};
   }}};
@@ -97,10 +97,53 @@ test('pilot progress isolation, concurrency, role rejection, aggregate gates and
     const sub='other'+i;
     assert.equal((await send('save-progress',{user:{localId:sub},claim:{sub},body})).status,200);
   }
-  assert.deepEqual(await (await send('overview',other)).json(),{profiles:5,finished:5,weekly:5});
+  assert.deepEqual(await (await send('overview',other)).json(),{profiles:5,finished:5,weekly:5,notebooks:null,active:null});
   assert.equal((await send('overview',{user:{...other.user,validSince:String(now-600)},claim:{...other.claim,auth_time:now-400}})).status,403);
   assert.deepEqual((await (await send('progress')).json()).data,body.data);
+  const a=crypto.randomUUID(),b=crypto.randomUUID(),c=crypto.randomUUID();
+  const note={id:a,version:b,style:'under',quote:'sample',start:1,left:'',right:'',body:'test',lines:[]};
+  const ink=[{layout:'pages/test-1234567812345678.json|100|100|1|hand|1',strokes:[{id:a,tool:'pen',color:'blue',width:2,points:[2,3,4,5]}]}];
+  const data={'ink-v1-q':JSON.stringify([note]),'page-ink-v1-q':JSON.stringify(ink)};
+  const save=data=>send('save-journal',{body:{version:0,data}});
+  assert.equal((await save({'ink-v1-q':JSON.stringify([{...note,role:'admin'}])})).status,400);
+  assert.equal((await save(data)).status,200);
+  assert.equal((await save(data)).status,409);
+  assert.deepEqual((await (await send('journal')).json()).data,data);
+  assert.deepEqual((await (await send('journal',other)).json()).data,{});
+  env.READER_LEASES='enabled';
+  const open=installation=>send('open',{installation});
+  assert.equal((await open(a)).status,200);
+  assert.equal((await open(b)).status,403);
+  assert.equal((await send('pulse',{installation:b})).status,403);
+  db.exec('UPDATE browsers SET expires=0');
+  assert.equal((await open(c)).status,403);
+  assert.equal((await open(b)).status,200);
+  assert.equal((await send(page,{installation:a})).status,403);
+  assert.equal((await send(page,{installation:b})).status,200);
+  assert.equal((await send('release-browser',{installation:b})).status,204);
+  assert.equal((await send(page,{installation:b})).status,403);
+  assert.equal((await open(c)).status,200);
   assert.equal((await send('erase-progress')).status,204);
+  delete env.READER_LEASES;
+  assert.deepEqual((await (await send('journal')).json()).data,{});
   assert.deepEqual((await (await send('progress')).json()).data,{});
   db.close();
+});
+
+test('reader lease rehearsal: 250 synthetic owners, two slots each, one holder',async()=>{
+  const {DatabaseSync}=require('node:sqlite'),{lease}=await import('./journal.mjs');
+  const db=new DatabaseSync(':memory:');
+  try{
+    db.exec(require('node:fs').readFileSync(__dirname+'/study.sql','utf8'));
+    const local={prepare(sql){const q=db.prepare(sql);return {bind:(...args)=>({run:()=>({meta:q.run(...args)})})}}};
+    for(let i=0;i<250;i++){
+      const uid='synthetic'+i,a=crypto.randomUUID(),b=crypto.randomUUID();
+      assert.equal(await lease(local,uid,a,true),true);
+      assert.equal(await lease(local,uid,b,true),false);
+      assert.equal(await lease(local,uid,crypto.randomUUID(),true),false);
+      assert.equal(await lease(local,uid,a,false),true);
+    }
+    assert.equal(db.prepare('SELECT count(*) n FROM browsers').get().n,500);
+    assert.equal(db.prepare('SELECT count(*) n FROM browsers WHERE expires>unixepoch()').get().n,250);
+  }finally{db.close()}
 });

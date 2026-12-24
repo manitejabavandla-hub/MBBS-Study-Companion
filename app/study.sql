@@ -4,3 +4,10 @@ CREATE TABLE IF NOT EXISTS progress (
   finished INTEGER NOT NULL, updated INTEGER NOT NULL
 );
 CREATE INDEX IF NOT EXISTS progress_updated ON progress(updated);
+CREATE TABLE IF NOT EXISTS journals (
+  owner TEXT PRIMARY KEY, version INTEGER NOT NULL, payload TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS browsers (
+  owner TEXT NOT NULL, installation TEXT NOT NULL, expires INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY(owner,installation)
+);

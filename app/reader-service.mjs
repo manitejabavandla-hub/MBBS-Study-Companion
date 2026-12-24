@@ -1,3 +1,4 @@
+import {lease} from './journal.mjs';
 import {founder,studyRequest} from './study-service.mjs';
 import {firebaseIdentity} from './identity.mjs';
 
@@ -32,10 +33,10 @@ export async function serve(request,env,pack,transport=fetch){
     if(request.method!=='POST')return reply(405);
     const key=path.slice('/reader/'.length),length=Number(request.headers.get('content-length')||0);
     if(request.headers.get('origin')!==url.origin||url.search||request.headers.has('transfer-encoding'))return reply(403);
-    if(key==='save-progress'){
-      if(!Number.isInteger(length)||length<1||length>98304||request.headers.get('content-type')!=='application/json')return reply(400);
+    if(key==='save-progress'||key==='save-journal'){
+      if(!Number.isInteger(length)||length<1||length>(key==='save-journal'?1600000:98304)||request.headers.get('content-type')!=='application/json')return reply(400);
     }else if(length!==0)return reply(403);
-    const study=['progress','save-progress','erase-progress','overview'].includes(key);
+    const study=['release-browser','journal','save-journal','progress','save-progress','erase-progress','overview'].includes(key);
     if(!study&&key!=='open'&&key!=='pulse'&&!Object.hasOwn(pack.pages,key))return reply(404);
     const header=request.headers.get('authorization');
     if(!header||header.length>8192)return reply(401);
@@ -47,10 +48,13 @@ export async function serve(request,env,pack,transport=fetch){
     const identity=await firebaseIdentity(header,pack.apiKey,transport);
     if(!identity)return reply(401);
     if(!(await env.STUDENT_LIMIT.limit({key:identity.uid})).success)return reply(429);
+    if(env.READER_LEASES==='enabled'&&key!=='erase-progress'&&
+       !await lease(env.STUDY_DB,identity.uid,request.headers.get('x-installation'),key==='open'))return reply(403);
     if(study)return studyRequest(key,request,env,identity,pack,reply).catch(()=>reply(503));
     if(key==='pulse')return reply(204);
     if(key==='open'){
       const response=reply(200,JSON.stringify(pack.catalog));
+      if(env.READER_LEASES==='enabled')response.headers.set('X-Leases','enabled');
       if(env.STUDY_DB&&env.STUDY_PILOT==='enabled')response.headers.set('X-Study',founder(env,identity)?'founder':'student');
       return response;
     }

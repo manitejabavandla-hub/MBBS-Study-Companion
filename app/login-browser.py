@@ -50,6 +50,8 @@ def check(engine, base):
         flag.click()
         expect(flag).to_have_attribute('aria-pressed','true')
         p.locator('.rating').first.select_option('0')
+        p.get_by_text('☆ Bookmark',exact=True).first.click()
+        expect(p.get_by_text('★ Bookmarked',exact=True)).to_have_count(1)
         p.evaluate('location.hash="home"')
         expect(p.locator('.studyPanel strong').first).to_contain_text('1 / 5')
         fit()
@@ -60,8 +62,20 @@ def check(engine, base):
         p.click('#studentNav a[href="#student"]')
         p.get_by_text('Sync progress now').click()
         expect(p.get_by_text('Synced at',exact=False)).to_be_visible()
-        assert p.evaluate("Object.keys(JSON.parse(read('sync-base'))).length")==3
+        assert p.evaluate("Object.keys(JSON.parse(read('sync-base'))).length")==4
         expect(p.get_by_text('Founder overview')).to_have_count(0)
+        expect(p.locator('.activityWeek progress')).to_have_count(7)
+        p.evaluate("""()=>{
+          const uid=JSON.parse(read('reading')).uid;
+          const mark={...makeMark('practice',0,8),version:crypto.randomUUID(),body:'synthetic note'};
+          write('ink-v1-'+uid,JSON.stringify([mark]));
+          write('page-ink-v1-'+uid,JSON.stringify([{layout:'pages/test-1234567812345678.json|100|100|1|hand|1',strokes:[
+            {id:crypto.randomUUID(),tool:'pen',color:'blue',width:2,points:[2,3,4,5]}]}]));
+        }""")
+        p.get_by_text('Enable automatic sync').click()
+        expect(p.get_by_text('Notebook synced',exact=False)).to_be_visible()
+        position=p.evaluate("JSON.parse(read('reading'))")
+        p.get_by_text('Pause automatic sync').click()
         second=browser.new_context(service_workers='block')
         install(second,base,profiles)
         other_device=second.new_page()
@@ -76,9 +90,19 @@ def check(engine, base):
         other_device.get_by_text('Sync progress now').click()
         expect(other_device.get_by_text('Synced at',exact=False)).to_be_visible()
         assert other_device.evaluate('completed.size===1 && marked.size===1')
+        other_device.get_by_text('Enable automatic sync').click()
+        expect(other_device.get_by_text('Notebook synced',exact=False)).to_be_visible()
+        assert other_device.evaluate("JSON.parse(read('reading'))")==position and position['uid']
         other_device.evaluate('location.hash="due"')
         expect(other_device.locator('.studyPanel .row')).to_have_count(1)
+        assert other_device.evaluate("read('bookmark-'+JSON.parse(read('reading')).uid)")== '1'
+        assert other_device.evaluate("backupData().entries[0].marks[0].body")=='synthetic note'
+        assert other_device.evaluate("backupData().freehand[0].records[0].strokes[0].points")==[2,3,4,5]
         second.close()
+        p.evaluate("""()=>{
+          const id=JSON.parse(read('reading')).uid;
+          for(const k of ['ink-v1-','page-ink-v1-'])localStorage.removeItem(readerPrefix+k+id);
+        }""")
         p.fill('input[type=number]','8')
         p.locator('input[type=number]').blur()
         p.click('#studentNav a[href="#home"]')
