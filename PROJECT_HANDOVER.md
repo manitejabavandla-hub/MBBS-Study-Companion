@@ -1,5 +1,9 @@
 # MBBS Study Companion project handover
 
+## 24 December 2026 · Sync completion dates and parallelize Firebase startup
+
+Reader dev/reader-login 2add0754e1ebf6bab71ac87b71bf7a7bef87654b. Mock Chromium 320/390/820 passed including cross-context week sync and undo. 13 service tests passed. Simulated 120 ms delay per SDK module, 5 cold runs per build median navigation to account-open 357 to 262 ms, not Google OAuth. No staging change yet. Do not deploy to production.
+
 ## 24 December 2026 · Verify both Surgery papers in the private reader
 
 Reader dev/reader-login cdc41bf3e2cbc54c9e6c7ada5be0d250ee9ee9ad. Local pinned private build ee22459f, all 34 input blob IDs checked. Mocked Chromium 390 and 820 each passed 101 pages and 543 entries including order, SVG and tables, references section and viewport width. No real content deployed. No clinical or rights approval implied. Staging remains 790956a.
