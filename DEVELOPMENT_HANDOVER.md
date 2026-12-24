@@ -1,5 +1,9 @@
 # Development handover — 24 December 2026 IST
 
+## 24 December 2026 · Production app launched without medical content
+
+Live https://mbbs-reader.manitejabavandla.workers.dev/app/ (Cloudflare mbbs-reader, build a346305d, dev/reader-login a46a62f66502a8ccd0eab1ad09f89808b354d550). Verified live Google/email UI, no live account sign-in performed. Confirm Firebase authorized domain and actual login on devices. D1 mbbs-reader initialized four tables, Asia Pacific hint and 7-day Time Travel shown, no restore performed. Encrypted READER_DATABASE_ID and pinned command PLANNER_ONLY=1 node app/prepare-production.cjs. No review flag, no notes, no beta. Existing public site unaffected. 22 tests passed, Chromium planner mock 320/390/820 passed and Wrangler dry run passed. Topics and revision dates are device local. Preserve access to personal-topics in future full-content UI. Before adding papers complete source and clinical review, update source pin and test, then switch production build deliberately. Never auto-publish from main.
+
 ## 24 December 2026 · Production security checks
 
 Reader da42b35a08e556610dcf68ee954e777a0de3a07d on dev/reader-login. Production build and Worker restrict unauthenticated assets to known UI paths. Local node --test suite of 21 passed including actual production entry with synthetic pack, missing controls and anonymous reads. No live audit or deployment. Review pending for release ee22459f. Public source and earlier public distribution remain separate, so login cannot make those copies private. Do not remove medical files. Production database, domain, bindings, backup, Firebase provider configuration and end-to-end device checks still need verification. Beta cancelled.
