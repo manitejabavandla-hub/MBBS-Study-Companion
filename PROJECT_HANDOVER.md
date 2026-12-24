@@ -1,5 +1,9 @@
 # MBBS Study Companion project handover
 
+## 25 December 2026 · Returning readers
+
+Reader a0f191c0c911a9c6818ba54cb62689f27ef04494 on dev/reader-login includes the previous undeployed watermark change. Verified Firebase restoration and verified Google/email login auto-open through the gateway. Explicit account management and locks stay on account controls. Only hashed UI scripts/styles are reusable. Chapter menus warm the font, schema setup is reused per DB binding, and founder active counts deduplicate owners. No time tracking added. 16 Node tests and synthetic Chromium week-browser.py passed at 320/390/820 including reload and manual account access. Mocked navigation to studentNav median 113.5 → 63.5 ms (10 each, automatic Playwright click on baseline). No live speed claim. Pending release scope for watermark and production pin, real iOS reopen, logout, sync and slot checks. No medical edits.
+
 ## 24 December 2026 · Watermark removal
 
 dev/reader-login 88fa362a62cee98ed7cf2f024c82e08c9315c96e removes the generated account stamp from app/account.js and app/app.css. Updated app/release-browser.py and app/staging-browser.py. 64 Node tests passed. Local Chromium release check passed for 543 questions on 101 pages at 390 and 820 px with mocked access. Synthetic staging test not run. Print styling and permissions unchanged. OS screenshots cannot be reliably blocked by this website. No production rollout yet. Next confirm target site and release scope before updating the pinned build. Prior live configuration below.
