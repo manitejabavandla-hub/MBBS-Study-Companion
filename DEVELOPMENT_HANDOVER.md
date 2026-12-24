@@ -1,5 +1,9 @@
 # Development handover — 24 December 2026 IST
 
+## 24 December 2026 · Live check supersedes the deployment assumption below
+
+Cloudflare mbbs-reader already showed STUDENT_EDITION for ee22459f613809544fcd1c1b967fc8fe381895a0 and build commands pinned to ac15680. The live /app/ showed both paper titles and review notice. Continue with Google reached accounts.google.com after domain authorization. No credentials entered. The existing audience includes verified students. No runtime, audience or build changes made here. Do not promote or monetize pending rights and medical review. Candidate 311b3e6 remains on dev/reader-login only. Next confirm real Google and email sign-in and opening both papers on iPad. Record any exact error without identifiers. Review distribution scope before changing the build pin.
+
 ## 24 December 2026 · Personal reader release candidate
 
 dev/reader-login 311b3e677b3f77d0424531bbc16206c7d17485e4 updates app/account.js, build-preview.cjs, workspace.js, owner-browser.py and build-preview/navigation tests. Improved login guidance and direct Surgery links. Owner reports authorizing mbbs-reader.manitejabavandla.workers.dev in Firebase after the domain error. Actual Google and password sign-in on that host still need confirmation. Email error unknown.
