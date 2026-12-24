@@ -1,5 +1,11 @@
 # Private staging and recovery rehearsal
 
+## Hosted staging database · 24 December 2026
+
+[Reader 2bc86c5](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/2bc86c528b31723f08fac99adc8a0b9a99e79d8f) follows c1b5ce6. Documentation follows a182b18. Cloudflare dashboard sign-in succeeded and the separate mbbs-reader-staging D1 database was created with Asia Pacific placement hint. Verified progress, journals, browsers, reader_resets and progress_updated in sqlite_master. No student records, billing changes, production edits or Worker deployment.
+
+The new app/prepare-staging.cjs takes STAGING_DATABASE_ID from the build environment. It generates an ignored .staging.private.json and synthetic assets only. Missing-ID guard, Git exclusion, Wrangler dry run with actual staging binding and 45 reader checks passed. This does not test hosted requests. Next confirm a dedicated verified Firebase test UID with the owner. Configure STAGING_UID privately on a separate staging Worker, never in source. Test hosted isolation and device recovery before any release. See STAGING_RECOVERY.md.
+
 24 December 2026. Hold production. Use the synthetic reader from dev/reader-login only. Keep the original Worker and its web-app build settings unchanged.
 
 ## Operator setup
