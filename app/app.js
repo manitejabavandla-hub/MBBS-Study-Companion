@@ -1,28 +1,21 @@
 const subjects=[
-  ['Final year',['General Surgery','General Medicine','Obstetrics & Gynaecology','Paediatrics','Orthopaedics','Dermatology, Venereology & Leprosy','Psychiatry','Anaesthesiology','Radiodiagnosis','Respiratory Medicine','Dentistry']],
-  ['Third year',['Community Medicine','Forensic Medicine & Toxicology','Ophthalmology','Otorhinolaryngology']],
+  ['Final year',['General Surgery','General Medicine','Obstetrics & Gynaecology','Paediatrics','Ophthalmology','Otorhinolaryngology (ENT)']],
+  ['Third year',['Community Medicine','Forensic Medicine & Toxicology']],
   ['Second year',['Pathology','Pharmacology','Microbiology']],
   ['First year',['Anatomy','Physiology','Biochemistry']]
 ];
 const subjectNames=subjects.flatMap(([,names])=>names);
 const surgery=subjectNames[0];
-const aliases={'Otorhinolaryngology':'ent ear nose throat','Obstetrics & Gynaecology':'obg obgyn obstetrics gynecology','Community Medicine':'psm spm','Forensic Medicine & Toxicology':'fmt','Radiodiagnosis':'radiology','Paediatrics':'pediatrics','Dermatology, Venereology & Leprosy':'skin dvl','Anaesthesiology':'anaesthesia anesthesia'};
+const aliases={'Otorhinolaryngology (ENT)':'ear nose throat','Obstetrics & Gynaecology':'obg obgyn obstetrics gynecology','Community Medicine':'psm spm','Forensic Medicine & Toxicology':'fmt','Paediatrics':'pediatrics'};
 const subjectSymbols=[
   'M3 20q4 1 7-2L21 6a2 2 0 0 0-3-3L7 15Z M9 13l4 3',
   'M4 3H2v5a5 5 0 0 0 10 0V3h-2M7 13v3a6 6 0 0 0 12 0v-3m0 0a3 3 0 1 0 0-6 3 3 0 1 0 0 6',
   'M12 2a7 7 0 1 0 0 14 7 7 0 1 0 0-14M12 16v6m-3-2h6',
   'M12 4a9 9 0 1 0 .1 0M12 4c-3 0-3 4 0 4m-4 4h.2m7.6 0h.2M9 16q3 3 6 0',
-  'M8 5a3 3 0 1 0-5 3q-1 4 4 3l6 6q-1 5 3 4a3 3 0 1 0 3-5q2-4-3-4L11 7q0-5-3-2Z',
-  'M2 7q5-5 10 0t10 0M2 12q5-5 10 0t10 0M2 17q5-5 10 0t10 0',
-  'M8 22v-5c-9-11 7-21 11-9l3 5h-3v5h-5v4M8 8h5m-2-2v5',
-  'M6 16l-3 4m2-6 5 5m-3-3 9-10 3 3-9 9M14 4l7 7M18 7l3-4',
-  'M3 7V3h5m8 0h5v4m0 10v4h-5m-8 0H3v-4M7 12h10m-5-5v10',
-  'M12 2v9m0 0-4 4m4-4 4 4M9 9C8 2 2 12 2 19q0 4 7 0Zm6 0c1-7 7 3 7 10q0 4-7 0Z',
-  'M12 5C6 0 1 5 5 13l2 7q2 5 4-4 1-4 2 0 2 9 4 4l2-7c4-8-1-13-7-8Z',
-  'M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8M2 21v-2a7 6 0 0 1 14 0v2m0-17a4 4 0 0 1 0 7m3 3q4 1 3 7',
-  'M12 3v18M6 21h12M3 6h18M6 6l-4 9q4 4 8 0L6 6m12 0-4 9q4 4 8 0l-4-9',
   'M1 12Q12-4 23 12 12 28 1 12Zm11-4a4 4 0 1 0 0 8 4 4 0 1 0 0-8',
   'M5 9a7 7 0 1 1 12 5l-4 6a4 4 0 0 1-7-2m3-9q2-6 6-1c2 4-4 3-4 7',
+  'M9 3a4 4 0 1 0 0 8 4 4 0 1 0 0-8M2 21v-2a7 6 0 0 1 14 0v2m0-17a4 4 0 0 1 0 7m3 3q4 1 3 7',
+  'M12 3v18M6 21h12M3 6h18M6 6l-4 9q4 4 8 0L6 6m12 0-4 9q4 4 8 0l-4-9',
   'M8 3h5v9H8zM4 16h11M3 21h18M14 7c9 1 9 13 0 14M10 12v4',
   'M5 11 11 5a6 6 0 0 1 8 8l-6 6a6 6 0 0 1-8-8ZM8 8l8 8',
   'M12 5a7 7 0 1 0 .1 0M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2M9 11h.2m5 3h.2',
@@ -101,6 +94,7 @@ $('smaller').onclick=()=>changeFont(scales[scales.indexOf(scale)-1]);
 $('larger').onclick=()=>changeFont(scales[scales.indexOf(scale)+1]);
 $('resetSize').onclick=()=>changeFont(100);
 function resolveKey(path){
+  if(globalThis.study&&path==='revision/marked')path='due';
   if(globalThis.study && Object.hasOwn(study.names,path))return {key:path,workspace:true};
   const [name,p,id,type,anchor,...more]=path.split('/');
   if(name==='revision'&&['marked','todo','done'].includes(p)&&id===undefined)return {key:path,filter:p};
@@ -245,6 +239,7 @@ function completion(q,group){
     flag.setAttribute('aria-label',flag.textContent+' · '+q.label+(saved?' · Tap to remove':''));
     flag.setAttribute('aria-pressed',String(saved));
     flag.disabled=!progressAvailable;
+    flag.hidden=!!globalThis.study&&!saved;
     const done=completed.has(q.uid);
     button.textContent=done?'✓ Completed':'Mark complete';
     button.setAttribute('aria-pressed',String(done));
@@ -266,7 +261,7 @@ function completion(q,group){
   button.onclick=()=>toggle(completed,completionPrefix);
   flag.onclick=()=>toggle(marked,revisionPrefix);
   progressViews.push(update);update();
-  footer.append(button,count,flag);globalThis.study?.rate(footer,q.uid);
+  footer.append(button,count);footer.append(flag);globalThis.study?.rate(footer,q.uid);
   return footer;
 }
 addEventListener('storage',e=>{
@@ -329,7 +324,7 @@ function revisionView(r){
 function menu(r){
   const grid=el('div','','grid');
   if(!r.paper){
-    view.append(el('h1',surgery),link('revision/marked','Revision mode ›','revisionLink'));
+    view.append(el('h1',surgery),link(globalThis.study?'due':'revision/marked',globalThis.study?'Revision ›':'Revision mode ›','revisionLink'));
     for(const p of [1,2])grid.append(progressRow(row('surgery/'+p,paperName(p),'',p===1?'I':'II'),catalog.chapters.filter(c=>c.paper===p).flatMap(c=>c.groups)));
   }else if(!r.c){
     view.append(el('small',surgery,'context'),el('h1',paperName(r.paper)));
