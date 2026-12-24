@@ -1,5 +1,9 @@
 # MBBS Study Companion project handover
 
+## 24 December 2026 · Closed beta storage prepared, enrollment closed
+
+Owner confirmed review pending. No medical content deployment, billing or invites. Dedicated Cloudflare D1 mbbs-reader-beta created with Asia Pacific hint. Verified progress, journals, browsers and reader_resets tables. Friends disabled. Staging remains 0ad2596. Reader branch dev/reader-login c372a15 adds separate beta builder, 0432f90bc5d335a10698be52067781490ae49ec9 supports verified email enrollment via BETA_EMAILS runtime secret. UID entry unnecessary. Google or verified email/password. 17 local tests passed with mocked authentication. See app/BETA_RELEASE.md. Await content clearance and initial consenting tester addresses. Beta Worker, Firebase domain, hosted recovery and device checks still pending. Staging build checks HEAD equality, so repin to a tested revision before any future staging rebuild.
+
 ## 24 December 2026 · Deployment confirmed
 
 Cloudflare synthetic staging build 40eb473f version ee823b46-50b9-4aa0-b308-37bcc8157c14 deployed dev/reader-login 0ad2596ac8928fda6678a3a7e98063f5bef64bda. Both pins updated. Test completion date and ink sync on phone and tablet with dedicated test login next. No production changes, real-content release or invites. See prior beta checklist.
