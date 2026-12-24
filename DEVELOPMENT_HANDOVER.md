@@ -1,5 +1,9 @@
 # Development handover — 24 December 2026 IST
 
+## 24 December 2026 · Developer credit
+
+Private Profile footer only links to @manitejaa.b. Reader dev/reader-login e210f692fd26011b7fb75657bc5a4a1525f22e44 deployed to synthetic staging, build cb8f7103 version 9eee6550-ae66-42fa-94fe-e580903d2c74. Both pins updated. Local mock Chromium checked link at 320, 390 and 820 px and absence in notes. 13 service tests passed. Cloudflare confirmed deployment. Production unchanged, prior release blockers remain.
+
 ## 24 December 2026 · Private reader watermark
 
 Reader dev/reader-login 774100f030d71ee3cac9b4c913ae45ee80ac2dc5 deployed to synthetic staging only, build 44673011 version 4ff83f9e-2abd-40cf-9b56-bea6526d52f5. Both build pins updated. Account-derived code on reading pages and enlarged viewer. No email displayed by watermark. OS screenshots remain possible. Display capture policy limits page API only. Local service tests 13/13 and Wrangler dry run passed. Mock Chromium checked stamp, hidden print, drawing, simulated sync and older browser logout. Verify real iPhone and iPad before release. No production or billing changes. Owner wants both Surgery papers in protected reader. Keep synthetic staging separate and address existing release blockers including source rights, clinical review and private hosting before launch.
