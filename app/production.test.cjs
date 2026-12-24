@@ -11,3 +11,41 @@ test('real reader requires a pinned release and independent database',()=>{
   assert.equal(c.d1_databases[0].binding,'READER_DB');
   assert.doesNotMatch(JSON.stringify(c),/beta|staging|UIDS|EMAILS/i);
 });
+test('private payloads and unknown files never qualify as production static assets',async()=>{
+  const {publicAsset}=await import('./public-assets.mjs');
+  for(const p of ['/','/app/','/app/index.html','/app/sw.js','/app/notes-0123456789abcdef.ttf',
+      '/app/app-0123456789abcdef.css','/app/workspace-0123456789abcdef.js','/app/font-license.txt'])
+    assert.equal(publicAsset(p),true,p);
+  for(const p of ['/.private/reader.json','/app/pages/sample.json','/theory.html','/app/reader.json',
+      '/app/demo.js','/app/notes-0123456789abcdef.js.map','/app/study.sql','/app/.env'])
+    assert.equal(publicAsset(p),false,p);
+});
+test('full release Worker refuses missing controls, static spills and anonymous access',async t=>{
+  const fs=require('node:fs'),path=require('node:path');
+  const dir=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'production-check-'));
+  t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+  for(const name of ['production','public-assets','reader-service','study-service','friends','identity','journal'])
+    fs.copyFileSync(path.join(__dirname,name+'.mjs'),path.join(dir,name+'.mjs'));
+  fs.mkdirSync(path.join(dir,'.private'));
+  fs.writeFileSync(path.join(dir,'.private/reader.json'),JSON.stringify({
+    catalog:{ref:env.REVIEWED_READER_REF},pages:{'pages/sample.json':'synthetic'}
+  }));
+  const handler=(await import(require('node:url').pathToFileURL(path.join(dir,'production.mjs')))).default;
+  const origin='https://mbbs-reader.manitejabavandla.workers.dev';
+  let hits=0;
+  const bindings={READER_ORIGIN:origin,REVIEWED_READER_REF:env.REVIEWED_READER_REF,
+    ASSETS:{fetch:async()=>{hits++;return new Response('shell')}},READER_DB:{},LOOKUP_LIMIT:{},STUDENT_LIMIT:{}};
+  const get=(p,e=bindings)=>handler.fetch(new Request(origin+p),e);
+  for(const k of Object.keys(bindings))assert.equal((await get('/app/',{...bindings,[k]:undefined})).status,503);
+  for(const k of ['TEST_ONLY','PRIVATE_BETA','STAGING_UID','BETA_DB'])
+    assert.equal((await get('/app/',{...bindings,[k]:true})).status,503);
+  assert.equal((await get('/app/pages/sample.json')).status,404);
+  for(const key of ['open','pages/sample.json','journal','progress']){
+    const r=await handler.fetch(new Request(origin+'/reader/'+key,{method:'POST',headers:{origin}}),bindings);
+    assert.equal(r.status,401);
+    assert.equal(await r.text(),'');
+  }
+  assert.equal(hits,0);
+  assert.equal((await get('/app/')).status,200);
+  assert.equal(hits,1);
+});

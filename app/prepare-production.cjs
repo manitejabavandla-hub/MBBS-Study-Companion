@@ -23,6 +23,8 @@ async function prepare(){
   const result=require('./build-preview.cjs')(await sources(undefined,release.ref));
   if(result.catalog.ref!==release.ref||!result.pages.length||result.pages.some(k=>result.assets.has(k)))
     throw Error('Reader content isolation failed');
+  const {publicAsset}=await import("./public-assets.mjs");
+  for(const name of result.assets.keys())if(!publicAsset("/app/"+name))throw Error("Unexpected public asset");
   fs.writeFileSync(file,JSON.stringify(cfg),{mode:0o600,flag:'wx'});
 }
 module.exports=config;

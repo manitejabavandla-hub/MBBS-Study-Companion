@@ -1,5 +1,6 @@
+import {publicAsset} from './public-assets.mjs';
 // Dedicated full release. Public account registration, authenticated reading.
-import pack from './.private/reader.json';
+import pack from './.private/reader.json' with {type:'json'};
 import {serve} from './reader-service.mjs';
 export default {
   fetch(request,env){
@@ -8,6 +9,8 @@ export default {
        !env.READER_DB||!env.ASSETS||!env.LOOKUP_LIMIT||!env.STUDENT_LIMIT||
        env.TEST_ONLY||env.PRIVATE_BETA||env.BETA_DB||env.STAGING_UID)
       return new Response(null,{status:503,headers:{'Cache-Control':'no-store'}});
+    const path=new URL(request.url).pathname;
+    if(!path.startsWith("/reader/")&&!publicAsset(path))return new Response(null,{status:404,headers:{"Cache-Control":"no-store"}});
     return serve(request,{...env,FULL_READER:true,STUDY_DB:env.READER_DB,
       STUDY_PILOT:'enabled',READER_LEASES:'enabled',FRIENDS_PILOT:'disabled'},pack);
   }
