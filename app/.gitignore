@@ -6,3 +6,4 @@
 __pycache__/
 .synthetic/
 .beta.private.json
+.production.private.json

@@ -15,7 +15,7 @@ const reply=(status,body=null)=>new Response(body,{status,headers:{
   'Content-Security-Policy':"default-src 'none'; frame-ancestors 'none'; sandbox"
 }});
 export async function serve(request,env,pack,transport=fetch){
-  const paired=env.TEST_ONLY||env.PRIVATE_BETA===true;
+  const paired=env.TEST_ONLY||env.FULL_READER===true||env.PRIVATE_BETA===true;
   let step='request';
   function reject(status,code){
     const response=reply(status);

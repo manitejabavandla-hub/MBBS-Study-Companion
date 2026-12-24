@@ -249,7 +249,7 @@ test('friend API stays off without explicit staging enrollment and an active lea
   assert.equal((await read('friends',{body,env,user:{localId:'other'},claim:{sub:'other'}})).status,403);
 });
 
-test('staging permits two overlapping browsers, signs out the older one and preserves the newer lease',async t=>{
+for(const full of [false,true])test((full?'full reader':'staging')+' permits two overlapping browsers, signs out the older one and preserves the newer lease',async t=>{
   const {DatabaseSync}=require('node:sqlite');
   const db=new DatabaseSync(':memory:');t.after(()=>db.close());
   db.exec(require('node:fs').readFileSync(__dirname+'/study.sql','utf8'));
@@ -262,7 +262,7 @@ test('staging permits two overlapping browsers, signs out the older one and pres
     };
     return {bind,run:()=>s.run()};
   };
-  const env={TEST_ONLY:true,STAGING_UID:'student',READER_LEASES:'enabled',STUDY_DB:{prepare,batch:qs=>qs.map(q=>q.run())}};
+  const env={...full?{FULL_READER:true}:{TEST_ONLY:true,STAGING_UID:'student'},READER_LEASES:'enabled',STUDY_DB:{prepare,batch:qs=>qs.map(q=>q.run())}};
   const [a,b,c]=Array.from({length:3},()=>crypto.randomUUID());
   const call=(installation,key='pulse')=>read(key,{installation,env});
   const ok=async(d,k)=>assert.ok((await call(d,k)).ok);

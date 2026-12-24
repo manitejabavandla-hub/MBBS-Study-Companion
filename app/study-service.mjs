@@ -11,7 +11,7 @@ export async function studyRequest(key,request,env,id,pack,reply){
   if(key==='release-browser'){
     if(!db||env.READER_LEASES!=='enabled')return reply(404);
     const release=db.prepare('DELETE FROM browsers WHERE owner=? AND installation=?').bind(id.uid,request.headers.get('x-installation'));
-    if(env.TEST_ONLY||env.PRIVATE_BETA===true)await db.batch([release,db.prepare('DELETE FROM reader_overlap WHERE owner=?').bind(id.uid)]);
+    if(env.TEST_ONLY||env.FULL_READER===true||env.PRIVATE_BETA===true)await db.batch([release,db.prepare('DELETE FROM reader_overlap WHERE owner=?').bind(id.uid)]);
     else await release.run();
     return reply(204);
   }
@@ -22,9 +22,9 @@ export async function studyRequest(key,request,env,id,pack,reply){
     if(!db&&env.STUDY_PILOT==='enabled')return reply(503);
     if(age<0||age>300)return reply(403);
     if(db){
-      if(env.TEST_ONLY||env.PRIVATE_BETA===true)await db.prepare(overlapSchema).run();
+      if(env.TEST_ONLY||env.FULL_READER===true||env.PRIVATE_BETA===true)await db.prepare(overlapSchema).run();
       const tables=reset?['browsers']:['progress','journals','browsers'];
-      if(env.TEST_ONLY||env.PRIVATE_BETA===true)tables.push('reader_overlap');
+      if(env.TEST_ONLY||env.FULL_READER===true||env.PRIVATE_BETA===true)tables.push('reader_overlap');
       await db.batch([
         db.prepare('INSERT INTO reader_resets VALUES (?,unixepoch()) ON CONFLICT(owner) DO UPDATE SET cutoff=unixepoch()').bind(id.uid),
         ...(!reset&&env.TEST_ONLY&&env.FRIENDS_PILOT==='enabled'?[db.prepare('DELETE FROM friendships WHERE sender=? OR recipient=?').bind(id.uid,id.uid)]:[]),
