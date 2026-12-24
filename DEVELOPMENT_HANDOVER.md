@@ -1,5 +1,9 @@
 # Development handover — 24 December 2026 IST
 
+## 24 December 2026 · Deployment confirmed
+
+Cloudflare synthetic staging build 40eb473f version ee823b46-50b9-4aa0-b308-37bcc8157c14 deployed dev/reader-login 0ad2596ac8928fda6678a3a7e98063f5bef64bda. Both pins updated. Test completion date and ink sync on phone and tablet with dedicated test login next. No production changes, real-content release or invites. See prior beta checklist.
+
 ## 24 December 2026 · Prepare separate closed beta and rehearse recovery
 
 Reader dev/reader-login 0ad2596ac8928fda6678a3a7e98063f5bef64bda. Beta entry requires separate bindings, reviewed source pin and private UID list up to 20. No real content or invitations deployed. See app/BETA_RELEASE.md. Mocked full render 101 pages at 390 and 820, 543 questions each, 30 ms median local route to DOM. 15 Node tests passed, isolated SQLite restore only. Wrangler local beta dry run 487.70 KiB gzip without live bindings. Staging pin pending. Rights, clinical review, actual device checks, dedicated DB and hosted backup verification pending.
