@@ -52,7 +52,10 @@ test('home is searchable, year grouped and free of legacy UI, with paper and cha
   const a=await boot(),v=a.ids.view;
   assert.equal(v.children[0].text,'Subjects');
   assert.equal(v.children.at(-1).children.length,8);
-  assert.equal(v.text.match(/Notes coming soon/g).length,20);
+  const subjects=v.children.at(-1).children.flatMap(n=>n.children);
+  assert.equal(subjects.length,14);
+  assert.deepEqual(subjects.filter(n=>n.href).map(n=>n.href),['#surgery']);
+  assert.equal(v.text.match(/Notes coming soon/g).length,subjects.length-1);
   assert.doesNotMatch(v.text,/Today|Flashcards|Progress|Streak|assistant/i);
   const input=v.children[1];input.value='OBG';input.oninput();assert.match(v.text,/Obstetrics/);
   await a.goto('surgery');

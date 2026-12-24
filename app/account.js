@@ -15,9 +15,9 @@ const status = (message, error = false) => {
 };
 const errorMessages = {
   "auth/invalid-email": "Enter a valid email address.",
-  "auth/invalid-credential": "Email or password is incorrect.",
-  "auth/wrong-password": "Email or password is incorrect.",
-  "auth/user-not-found": "Email or password is incorrect.",
+  "auth/invalid-credential": "Email or password is incorrect. Use your MBBS app password or choose Continue with Google if you joined with Google.",
+  "auth/wrong-password": "Email or password is incorrect. Use your MBBS app password or choose Continue with Google if you joined with Google.",
+  "auth/user-not-found": "Email or password is incorrect. Use your MBBS app password or choose Continue with Google if you joined with Google.",
   "auth/email-already-in-use": "Unable to create an account with these details. Try signing in or resetting your password.",
   "auth/weak-password": "Choose a stronger password (at least 8 characters).",
   "auth/password-does-not-meet-requirements": "Choose a password that meets the account password requirements.",
@@ -27,7 +27,7 @@ const errorMessages = {
   "auth/popup-closed-by-user": "Google sign-in was closed. You can try again.",
   "auth/cancelled-popup-request": "Another Google sign-in attempt is open.",
   "auth/account-exists-with-different-credential": "Sign in with your original method. Account linking is not available yet.",
-  "auth/unauthorized-domain": "Google sign-in is unavailable on this domain. Use email sign-in or contact support.",
+  "auth/unauthorized-domain": `Google sign-in is unavailable. Ask support to authorize ${location.hostname} in Firebase, or use email sign-in.`,
   "auth/operation-not-allowed": "This sign-in method is not enabled. Contact the administrator.",
   "auth/web-storage-unsupported": "Browser storage is unavailable. Open the site in a regular browser tab and allow storage.",
   "auth/user-disabled": "This account is unavailable. Contact the administrator.",
@@ -232,6 +232,7 @@ async function start() {
       status('Browser slots released. Sign in again to read.');
     });
     $("open").onclick=()=>act("Checking your account…",openReader);
+    $("email").oninput = $("password").oninput = () => { if (!busy) status(""); };
     $("switch").onclick = () => { mode(!registering); status(registering ? "Create your student account." : "Use Google or your email address."); };
     $("google").onclick = () => act("Opening Google sign-in…", async () => {
       // Call popup directly from a user gesture. Do not use cross-site redirect on GitHub Pages.

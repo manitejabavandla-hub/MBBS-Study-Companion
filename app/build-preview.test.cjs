@@ -11,7 +11,9 @@ test('only web-app deploys and only hashed reader assets and install files are p
   const {assets,shell,pages,version}=build(input,out);
   const index=assets.get('index.html');
   assert.doesNotMatch(index,/<iframe|<details|Today|dock|dashboard|flashcard|assistant|sync\.js/i);
-  for(const [,href] of index.matchAll(/(?:src|href)="([^"#]+)"/g))assert.ok(shell.includes(href),href);
+  const localIndex=index.replace('<link rel="preconnect" href="https://mbbs-study-companion.firebaseapp.com">','')
+    .replace('<link rel="preconnect" href="https://accounts.google.com">','');
+  for(const [,href] of localIndex.matchAll(/(?:src|href)="([^"#]+)"/g))assert.ok(shell.includes(href),href);
   for(const name of assets.keys())assert.ok(!/sandbox|recall|study.webp|\.test\.|\.md|\.cjs|theory.html|questions-data/.test(name));
   assert.equal(pages.length,new Set(pages).size);
   assert.equal(assets.get('manifest.webmanifest').toString().includes('"standalone"'),true);

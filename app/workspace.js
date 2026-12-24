@@ -254,7 +254,8 @@ globalThis.study=(()=>{
         meter.max=bank.length||1;meter.value=completed.size;
       }
       if((catalog.personalCopy||catalog.studentEdition)){
-        panel.prepend(link('surgery','General Surgery · Papers I & II ›','revisionLink'),el('small','Student notes · Medical review pending'));
+        const papers=[1,2].map(n=>link('surgery/'+n,paperName(n)+' · '+bank.filter(q=>q.paper===n).length+' questions ›','revisionLink'));
+        panel.prepend(link('surgery','General Surgery ›','revisionLink'),...papers,el('small','Student notes · Medical review pending'));
       }
       if(catalog.planner||(catalog.personalCopy||catalog.studentEdition)){
         if(catalog.planner){meter.remove();summary.remove()}
