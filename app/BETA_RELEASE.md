@@ -11,3 +11,7 @@ Use beta.mjs only with a separate private beta Worker and a dedicated BETA_DB. N
 - Verify backup retention and restore into an isolated database. Check row counts, versions, dates, notebook marks, account resets and deletions before any recovery. Never restore deleted accounts or grant old browser sessions. The local recovery test cannot prove hosted recovery.
 - Check Google login, correct dates, annotations in both directions, offline lock, 30 minute overlap, third device refusal and removed tester refusal on physical devices. Check a real chapter in each paper. Record results without identifiers. Monitor request totals, D1 reads and writes, errors and latency. Pause expansion on sync conflicts, quota risk or any private content exposure.
 - Pause access by clearing BETA_UIDS. Revert only to a previously approved matching Worker and content release. Keep the database and verify revocations. Existing public material is still public.
+
+## Isolated hosted build
+
+Use a dedicated beta build pinned to the tested reader commit. Set BETA_DATABASE_ID only after verifying the separate database by name and UUID. Set REVIEWED_BETA_REF only after confirming review of the pinned papers. Run node app/prepare-beta.cjs then use app/.beta.private.json for Wrangler. Keep BETA_UIDS as a runtime secret only. Missing enrollment keeps the Worker closed. Do not use the public or staging build hooks.
