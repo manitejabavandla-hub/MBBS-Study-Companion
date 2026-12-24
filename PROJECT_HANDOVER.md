@@ -1,5 +1,13 @@
 # MBBS Study Companion project handover
 
+## Hosted synthetic reader · 24 December 2026
+
+[Staging login](https://mbbs-reader-staging.manitejabavandla.workers.dev/app/) is live. Cloudflare build c46c6a4b fetched and checked out dev/reader-login at 2bc86c528b31723f08fac99adc8a0b9a99e79d8f. Both build and deploy commands check that commit. Preview builds disabled. Future updates require reviewing both pins on the staging Worker. Never point this project at the default production configuration.
+
+- Cloudflare reported successful deployment with the separate mbbs-reader-staging D1 binding and both rate limiters. The owner-supplied Google account UID is configured as encrypted STAGING_UID in the staging runtime only. No founder permissions granted. No medical data, billing or production changes. This documentation follows 30494a2 on dev/firebase-auth.
+- Hosted signed-out check passed. Synthetic warning, Google and email sign-in appeared with no questions. This does not validate authenticated requests, Firebase authorized domains, UID enforcement in production or device sync. The login shell uses existing Firebase Auth. Do not create additional accounts or use real notes.
+- Next check the exact staging hostname in Firebase Authentication authorized domains, then use the selected Google account on iPad Safari. Confirm demo access, add a fictional note and bookmark, enable sync, return Home and wait for both sync messages. Release the browser slot before moving to phone. Record actual results. Production launch remains on hold.
+
 ## Hosted staging database · 24 December 2026
 
 [Reader 2bc86c5](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/2bc86c528b31723f08fac99adc8a0b9a99e79d8f) follows c1b5ce6. Documentation follows a182b18. Cloudflare dashboard sign-in succeeded and the separate mbbs-reader-staging D1 database was created with Asia Pacific placement hint. Verified progress, journals, browsers, reader_resets and progress_updated in sqlite_master. No student records, billing changes, production edits or Worker deployment.
