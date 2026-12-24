@@ -208,8 +208,8 @@ async function start() {
     if (!ready) unavailable("Sign-in is taking longer than usual. Check your connection or reload.");
   }, 15000);
   try {
-    const F = await import(sdk + "firebase-app.js");
-    A = await import(sdk + "firebase-auth.js");
+    const [F, authModule] = await Promise.all([import(sdk + "firebase-app.js"), import(sdk + "firebase-auth.js")]);
+    A = authModule;
     app = F.initializeApp(config);
     // Default browser Auth persistence uses local IndexedDB/storage with supported fallbacks.
     auth = A.getAuth(app);

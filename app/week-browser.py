@@ -4,7 +4,14 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright,expect
 root=Path(__file__).parent/'.synthetic'
 pack=json.loads((root/'fixture.json').read_text())
+cloud={'version':0,'data':{}}
 def route(r):
+    if r.request.url.endswith('/reader/progress'):return r.fulfill(json=cloud)
+    if r.request.url.endswith('/reader/save-progress'):
+        data=r.request.post_data_json
+        assert data['version']==cloud['version']
+        cloud.update(version=cloud['version']+1,data=data['data'])
+        return r.fulfill(json={'version':cloud['version']})
     u=r.request.url.split('?')[0]
     if 'gstatic.com/' in u:
         return r.fulfill(content_type='text/javascript',headers={'Access-Control-Allow-Origin':'*'},body="""export const initializeApp=()=>({}),getAuth=()=>({currentUser:{emailVerified:true,uid:'demo',displayName:'Demo User'}}),onAuthStateChanged=(a,f)=>f(a.currentUser),reload=async()=>{},getIdToken=async()=>'demo'""")
@@ -61,6 +68,26 @@ with sync_playwright() as pw:
         p.evaluate("write('review-demo1-LAQ1','3:19000')")
         go("due","text=Due now")
         expect(v).to_contain_text("Mastered · Overdue")
+        if width==390:
+            go('student','.developerCredit')
+            def sync(tab):
+                tab.get_by_text('Sync progress now',exact=True).click()
+                expect(tab.get_by_text('Synced at',exact=False)).to_be_visible()
+            sync(p)
+            peer=b.new_page(service_workers='block',viewport={'width':820,'height':1180})
+            peer.route('**/*',route)
+            peer.goto('https://test.invalid/app/#student')
+            peer.click('#account-open')
+            sync(peer)
+            assert peer.evaluate("read('day-demo1-LAQ1')")==p.evaluate("read('day-demo1-LAQ1')")
+            peer.click('#studentNav a[href="#home"]')
+            expect(peer.locator('#view')).to_contain_text('1 completed this week')
+            peer.evaluate("location.hash='surgery/1/demo1/LAQ'")
+            peer.get_by_role('button',name='Completed',exact=False).first.click()
+            peer.evaluate("location.hash='student'")
+            sync(peer)
+            assert 'day-demo1-LAQ1' not in cloud['data']
+            peer.close()
         assert not errors,errors
         print('PASS',width)
         p.close()

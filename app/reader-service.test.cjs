@@ -83,8 +83,11 @@ test('pilot progress isolation, concurrency, role rejection, aggregate gates and
     return {first:()=>s.get(),bind:(...args)=>({first:()=>s.get(...args),run:()=>({meta:s.run(...args)})})};
   }}};
   const send=(path,opts={})=>read(path,{env,pack:{...pack,catalog:{chapters:[{groups:[{ids:['q']}]}]}},...opts});
-  const body={version:0,data:{'complete-v1-q':'1','review-q':'1:20815'}};
+  const body={version:0,data:{'complete-v1-q':'1','review-q':'1:20815','day-q':'20812'}};
   assert.equal((await send('progress',{anonymous:true})).status,401);
+  for(const data of [{'day-q':'20812'},{...body.data,'day-q':'0'},{...body.data,'day-q':'tomorrow'}]){
+    assert.equal((await send('save-progress',{body:{version:0,data}})).status,400);
+  }
   for(const k of ['admin','premium','__proto__','review-z','complete-v1-other']){
     assert.equal((await send('save-progress',{body:{version:0,data:{[k]:'1'}}})).status,400);
   }

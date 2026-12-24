@@ -196,7 +196,7 @@ globalThis.study=(()=>{
           if(first+i===today)cell.className='currentDay';
           cell.append(el('strong',String(n)),bar,el('small',label));chart.append(cell);
         });
-        total.textContent=week.reduce((a,b)=>a+b,0)+' completed this week · This device';
+        total.textContent=week.reduce((a,b)=>a+b,0)+' completed this week';
         summary.textContent=completed.size+' of '+bank.length+' questions completed overall';
         meter.max=bank.length||1;meter.value=completed.size;
       }
@@ -307,11 +307,12 @@ function studyCloud(panel,bank,auto=false,refresh=()=>{}){
   const api=globalThis.studyApi;
   if(!api){panel.append(el('small','Saved on this device · Cloud sync unavailable'));return}
   const info=el('small');info.setAttribute('role','status');
-  const keys=bank.flatMap(q=>['complete-v1-','revision-v1-','review-','bookmark-'].map(k=>k+q.id));
+  const keys=bank.flatMap(q=>['complete-v1-','revision-v1-','review-','bookmark-','day-'].map(k=>k+q.id));
   const snapshot=()=>{
     const data={};
     for(const k of keys){
       const value=localStorage.getItem(readerPrefix+k);
+      if(k.startsWith('day-')&&(!/^[1-9]\d{4}$/.test(value)||!data['complete-v1-'+k.slice(4)]))continue;
       if(value!==null)data[k]=value;
     }
     return data;
@@ -324,6 +325,12 @@ function studyCloud(panel,bank,auto=false,refresh=()=>{}){
       const {version,data}=await api.call('progress');
       const local=snapshot(),merged={...data};
       for(const k of keys){
+        if(k.startsWith('day-')){
+          // Only keep dates for completed questions. Concurrent first completions use the earliest date.
+          if(!merged['complete-v1-'+k.slice(4)])delete merged[k];
+          else if(local[k]!==base[k]&&local[k])merged[k]=data[k]&&data[k]!==base[k]?String(Math.min(+local[k],+data[k])):local[k];
+          continue;
+        }
         if(base[k]===local[k])continue;
         if(data[k]!==base[k]&&local[k]!==data[k]){
           info.textContent='Two different review dates. Rate the question again after resolving the difference.';
@@ -345,7 +352,7 @@ function studyCloud(panel,bank,auto=false,refresh=()=>{}){
       if(!panel.isConnected||document.documentElement.dataset.ended!==undefined)return;
       if(JSON.stringify(snapshot())!==JSON.stringify(local))throw Error();
       for(const k of keys){
-        if(merged[k]===local[k])continue;
+        if(merged[k]===local[k]&&!k.startsWith('day-'))continue;
         if(merged[k]===undefined)localStorage.removeItem(readerPrefix+k);
         else localStorage.setItem(readerPrefix+k,merged[k]);
       }
@@ -354,7 +361,7 @@ function studyCloud(panel,bank,auto=false,refresh=()=>{}){
     }catch{loadProgress();info.textContent='Sync incomplete. Check storage and connection, then retry.'}
     finally{sync.disabled=false}
   };
-  panel.append(el('small','Optional · Sync completion, bookmarks, marks and review dates with Cloudflare. Tap on each device for manual progress sync.'),sync,info);
+  panel.append(el('small','Optional · Sync completion dates, bookmarks, marks and review dates with Cloudflare. Tap on each device for manual progress sync.'),sync,info);
   if(auto){
     sync.remove();
     info.previousElementSibling.remove();

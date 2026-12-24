@@ -57,8 +57,11 @@ export async function studyRequest(key,request,env,id,pack,reply){
   const ids=new Set(pack.catalog.chapters.flatMap(c=>c.groups.flatMap(g=>g.ids)));
   let finished=0;
   for(const [k,v] of Object.entries(data)){
-    const match=/^(complete-v1-|revision-v1-|review-|bookmark-)(.+)$/.exec(k);
-    if(!match||!ids.has(match[2])||typeof v!=='string'||(match[1]==='review-'?!/^[0-3]:[1-9]\d{4}$/.test(v):v!=='1'))return reply(400);
+    const match=/^(complete-v1-|revision-v1-|review-|day-|bookmark-)(.+)$/.exec(k);
+    if(!match||!ids.has(match[2])||typeof v!=='string')return reply(400);
+    if(match[1]==='day-'){
+      if(!/^[1-9]\d{4}$/.test(v)||data['complete-v1-'+match[2]]!=='1')return reply(400);
+    }else if(match[1]==='review-'?!/^[0-3]:[1-9]\d{4}$/.test(v):v!=='1')return reply(400);
     if(match[1]==='complete-v1-')finished++;
   }
   const payload=JSON.stringify(data);
