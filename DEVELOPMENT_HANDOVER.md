@@ -1,5 +1,9 @@
 # Development handover — 24 December 2026 IST
 
+## 24 December 2026 · Watermark removal
+
+dev/reader-login 88fa362a62cee98ed7cf2f024c82e08c9315c96e removes the generated account stamp from app/account.js and app/app.css. Updated app/release-browser.py and app/staging-browser.py. 64 Node tests passed. Local Chromium release check passed for 543 questions on 101 pages at 390 and 820 px with mocked access. Synthetic staging test not run. Print styling and permissions unchanged. OS screenshots cannot be reliably blocked by this website. No production rollout yet. Next confirm target site and release scope before updating the pinned build. Prior live configuration below.
+
 ## 24 December 2026 · Live check supersedes the deployment assumption below
 
 Cloudflare mbbs-reader already showed STUDENT_EDITION for ee22459f613809544fcd1c1b967fc8fe381895a0 and build commands pinned to ac15680. The live /app/ showed both paper titles and review notice. Continue with Google reached accounts.google.com after domain authorization. No credentials entered. The existing audience includes verified students. No runtime, audience or build changes made here. Do not promote or monetize pending rights and medical review. Candidate 311b3e6 remains on dev/reader-login only. Next confirm real Google and email sign-in and opening both papers on iPad. Record any exact error without identifiers. Review distribution scope before changing the build pin.
