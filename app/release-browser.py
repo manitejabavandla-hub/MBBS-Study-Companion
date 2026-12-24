@@ -41,6 +41,8 @@ with sync_playwright() as pw:
             assert p.locator('.question svg').count()>=sum(q['answer'].count('<svg') for q in data['questions'])
             assert p.locator('.question table').count()==sum(q['answer'].count('<table') for q in data['questions'])
             assert p.evaluate('document.documentElement.scrollWidth<=innerWidth'),data['key']
+            assert p.locator('#view[data-stamp],#viewer[data-stamp]').count()==0
+            assert p.locator('#view').evaluate("v=>getComputedStyle(v,'::after').content")== 'none'
             questions+=len(expected)
         assert questions==543 and not errors,errors
         print('PASS',width,questions,len(pack['pages']))

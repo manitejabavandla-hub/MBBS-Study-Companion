@@ -34,7 +34,8 @@ with http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,dir
             page.click('#account-submit')
             enter(page)
             expect(page.locator('.question')).to_have_count(2)
-            assert page.evaluate("""()=>{const v=document.querySelector('#view'),s=getComputedStyle(v,'::after');return /^MBBS · [0-9A-F]{10}$/.test(v.dataset.stamp)&&s.content.includes(v.dataset.stamp)&&s.pointerEvents==='none'&&document.querySelector('#viewer').dataset.stamp===v.dataset.stamp}""")
+            assert page.locator('#view[data-stamp],#viewer[data-stamp]').count()==0
+            assert page.locator('#view').evaluate("v=>getComputedStyle(v,'::after').content")== 'none'
             page.emulate_media(media='print')
             assert not page.locator('body').is_visible()
             page.emulate_media(media='screen')
