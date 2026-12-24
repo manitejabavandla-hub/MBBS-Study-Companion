@@ -14,6 +14,79 @@ globalThis.study=(()=>{
   function button(label,fn){
     const b=el('button',label,'studyBtn');b.type='button';b.onclick=fn;return b;
   }
+  function identityPanel(panel){
+    const row=el('div','','studentIdentity'),face=el('div','','studentFace');
+    const info=el('div'),tools=el('div','','studyChoices'),status=el('small');
+    status.setAttribute('role','status');
+    const file=el('input');file.type='file';file.accept='image/jpeg,image/png,image/webp';file.hidden=true;
+    const change=button('Add photo',()=>file.click());
+    const remove=button('Remove',()=>{
+      if(save('avatar',''))paint();else status.textContent='Could not remove photo.';
+    });
+    function paint(){
+      const src=read('avatar');
+      face.textContent=studentName.trim().slice(0,1).toUpperCase();
+      remove.hidden=!src;change.textContent=src?'Change photo':'Add photo';
+      status.textContent='Photo stays on this device.';
+      if(src?.startsWith('data:image/jpeg;base64,')){
+        const img=el('img');img.alt='Your profile photo';img.src=src;face.replaceChildren(img);
+      }
+    }
+    file.onchange=async()=>{
+      const image=file.files[0];file.value='';if(!image)return;
+      if(!['image/jpeg','image/png','image/webp'].includes(image.type)||image.size>8388608){
+        status.textContent='Choose a JPEG, PNG or WebP up to 8 MB.';return;
+      }
+      change.disabled=remove.disabled=true;
+      let bitmap;
+      try{
+        bitmap=await createImageBitmap(image);
+        const canvas=el('canvas');canvas.width=canvas.height=192;
+        const ctx=canvas.getContext('2d'),side=Math.min(bitmap.width,bitmap.height);
+        ctx.fillStyle='#fff';ctx.fillRect(0,0,192,192);
+        ctx.drawImage(bitmap,(bitmap.width-side)/2,(bitmap.height-side)/2,side,side,0,0,192,192);
+        if(!row.isConnected||!save('avatar',canvas.toDataURL('image/jpeg',.85)))throw Error();
+        paint();
+      }catch{status.textContent='Could not save this photo. Try a smaller image.'}
+      finally{bitmap?.close();change.disabled=remove.disabled=false}
+    };
+    tools.append(change,remove);info.append(el('strong',studentName),status,tools,file);
+    row.append(face,info);panel.append(row);paint();
+    if(globalThis.studyApi?.friends)friendPanel(panel);
+  }
+  function friendPanel(panel){
+    const box=el('details'),list=el('div'),msg=el('small'),alias=el('input'),code=el('input');
+    const field=(name,node)=>{const label=el('label',name);label.append(node);return label};
+    alias.maxLength=30;code.maxLength=36;code.autocapitalize='none';msg.setAttribute('role','status');
+    const controls=el('div','','studyChoices');
+    const call=async(action,id)=>{
+      if(box.dataset.busy)return;
+      if(['join','invite'].includes(action)&&!alias.value.trim()){msg.textContent='Choose a nickname first.';return}
+      box.dataset.busy='1';msg.textContent='Updating…';
+      try{
+        const api=globalThis.studyApi;
+        if(action!=='list'){
+          const result=await api.call('friends',{action,id,alias:alias.value.trim()});
+          code.value=result.code||'';
+          if(result.code){code.focus();code.select()}
+        }
+        const {items}=await api.call('friends',{action:'list'});
+        list.replaceChildren();
+        for(const item of items){
+          const row=el('div','','studyChoices');
+          row.append(el('strong',item.alias+' · '+({friend:'Friend',incoming:'Request',sent:'Pending'})[item.state]));
+          if(item.state==='incoming')row.append(button('Accept',()=>call('accept',item.id)));
+          row.append(button(item.state==='incoming'?'Decline':item.state==='sent'?'Cancel':'Remove',()=>call('remove',item.id)));
+          list.append(row);
+        }
+        msg.textContent=action==='invite'?'Share this code privately. It expires in 24 hours.':items.length?'Only nicknames are shared.':'No connections yet.';
+      }catch{msg.textContent='Could not update friends. Check the code and nickname or refresh.'}
+      finally{delete box.dataset.busy}
+    };
+    controls.append(button('Create invite',()=>call('invite')),button('Send request',()=>call('join',code.value.trim())),button('Refresh',()=>call('list')));
+    box.append(el('summary','Friends'),el('p','Share a one-use code or paste one from a friend. The person who created the code approves the request. Your notes and photos stay private.'),field('Your nickname',alias),field('Invitation code',code),controls,msg,list);
+    box.ontoggle=()=>{if(box.open)call('list')};panel.append(box);
+  }
   function nav(r){
     stop();stop=()=>{};
     if(!bar){
@@ -94,7 +167,7 @@ globalThis.study=(()=>{
       return;
     }
     if(key==='student'){
-      panel.append(el('strong',studentName),el('small','General Surgery'));
+      identityPanel(panel);
       for(const [k,label,type,v] of [['goal','Daily question goal','number',goal],['examDate','Exam date','date',date]]){
         const l=el('label',label),input=el('input');input.type=type;input.value=v||'';
         if(k==='goal'){input.min=1;input.max=500;input.required=true}

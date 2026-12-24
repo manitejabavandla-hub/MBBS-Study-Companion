@@ -236,3 +236,12 @@ test('Firebase request uses Worker-compatible manual redirects and refuses redir
   assert.equal(result.status,503);
   assert.equal(result.headers.get('X-Reader-Status'),'lookup-http');
 });
+
+test('friend API stays off without explicit staging enrollment and an active lease',async()=>{
+  const body={action:'list'};
+  const env={TEST_ONLY:true,STAGING_UID:'student',STAGING_FRIEND_UID:'peer',READER_LEASES:'enabled',FRIENDS_PILOT:'enabled'};
+  assert.equal((await read('friends',{body,env:{...env,TEST_ONLY:false}})).status,404);
+  assert.equal((await read('friends',{body,env:{...env,FRIENDS_PILOT:''}})).status,404);
+  assert.equal((await read('friends',{body,env:{...env,READER_LEASES:''}})).status,404);
+  assert.equal((await read('friends',{body,env,user:{localId:'other'},claim:{sub:'other'}})).status,403);
+});
