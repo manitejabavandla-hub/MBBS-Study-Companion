@@ -1,5 +1,11 @@
 # MBBS Study Companion project handover
 
+## 24 December 2026 · Two concurrent readers for 30 minutes on staging
+
+Reader 66054be8c81408705e5966294311887e9ccf4e00 on dev/reader-login deployed to staging only with both pins updated, build 842e1c29 version cdbfc4b5-f6a7-4f7c-a5e8-f2d1b021ec8d. Google button visible. Supersedes single-reader instructions for staging only. Production untouched. Documentation follows 1130cb5.
+
+Owner used phone after iPad, reported 1–2 s Google/Firebase delay. Preconnect hints added, actual effect unmeasured. Two registered browsers can overlap for 1800 seconds from second entry. Staging creates reader_overlap on open. Older browser loses access at deadline and signs out on next active request or heartbeat. Newer reader continues. No simultaneous third registration. 90 s heartbeat expiry ends inactive overlap. Refresh does not extend it. No sync data deletion. Local SQLite simulated clock and reader suites 13/13 passed, Chromium mock signout, profile, progress and notebook checks passed, staging dry run passed. Physical two-device cutoff and actual D1 behavior still need verification. Refresh both devices, enable sync on both and test iPad then phone without releasing either. Verify both sync confirmations and preserve any conflicting edits. No live billing or production change.
+
 ## 24 December 2026 · Faster reader startup and Profile on staging
 
 - dev/reader-login commits 5802e5e (preload static scripts, use SDK token with one session retry, keep Worker checks), 3f9089d (conditional invitations) and ad5869d9f3b016e587d708e4940b3e1d52187832 (Profile and tests). Both mbbs-reader-staging pins updated. Build 9e616672 deployed version 7de54de2-ba22-40c9-8ff9-940b82496580. Synthetic warning and Google button confirmed. Production, billing and medical notes unchanged. Documentation follows 4010ec7.
