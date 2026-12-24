@@ -1,5 +1,13 @@
 # MBBS Study Companion project handover
 
+## 24 December 2026 · Lookup diagnostics prepared for staging
+
+Reader commit `c1df62a44aaab517ea6c25990c1c061dbe511bfa` on dev/reader-login follows 0dcab68. Documentation follows 681f07c on dev/firebase-auth. The last confirmed deployment is still 955b1e94. No production, medical content, browser registrations, annotations or billing changes.
+
+- Updated app/identity.mjs, account.js and reader-service.test.cjs. The 5.5 second deadline uses an AbortController with timer cleanup. The staging-only status header and fixed UI messages distinguish lookup-transport, lookup-timeout, lookup-403, lookup-429, lookup-5xx, lookup-http, lookup-json and lookup-users. Existing 400/401 session handling and all identity checks remain in place. No raw exceptions or upstream bodies are returned.
+- Node 24 passed 9/9 reader service tests including timeout cancellation, timer cleanup and staging-only error isolation. Synthetic build and Wrangler 4.176.2 staging dry run passed. Wrangler dev could not enumerate sandbox interfaces. Direct workerd test at compatibility date 2026-01-15 passed a mocked 403 and confirmed AbortSignal.timeout exists locally. No live cause inferred. Full browser regression and live provider configuration remain unverified.
+- Next verify the staging account in Cloudflare and update both build and deploy pins on mbbs-reader-staging ONLY after staging checks. Reopen the private test on the same iPad, collect only the fixed code. For 403 inspect Identity Toolkit API access and key application restrictions privately without weakening restrictions. Do not reset slots. Keep production on hold.
+
 ## Resume here · 24 December 2026 · Confirmed staging [lookup]
 
 User retested on physical iPad Brave after deployment 955b1e94 (dev/reader-login 0dcab68). Google login and verified email visible. Open reader fails with [lookup]. This supersedes the request for a diagnostic code below. No further screenshot needed yet. Documentation-only checkpoint after e27a8b1. No new tests, code changes or deployment.
