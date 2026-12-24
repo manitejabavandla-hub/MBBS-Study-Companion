@@ -1,5 +1,11 @@
 # Development handover — 24 December 2026 IST
 
+## Staging access diagnostics · 24 December 2026
+
+User confirmed domain added. iPad Brave screenshot shows verified Google account but Open reader failed with a generic message. Cause unresolved. Reader dev/reader-login 0dcab6848362d195772e854bfd4775b477bf8e7c follows 2bc86c5. This documentation follows fa42eb5. Updated app/account.js, identity.mjs, reader-service.mjs, reader-service.test.cjs and staging-browser.py to distinguish failures with coarse staging-only response labels. No UID, credentials or raw exceptions shown. Original authorization checks preserved.
+
+46 local checks, Worker and D1 restore rehearsal, staging dry run and all four browser suites passed in Chromium and WebKit with demo accounts. Both Cloudflare staging command pins updated. Build 955b1e94 succeeded and signed-out login reloaded. No production changes. Next reload the staging page on the same device, press Open reader and collect only the bracketed code if it fails. Do not reset slots based on the old message. Live authenticated reading and sync still unverified.
+
 ## Hosted synthetic reader · 24 December 2026
 
 [Staging login](https://mbbs-reader-staging.manitejabavandla.workers.dev/app/) is live. Cloudflare build c46c6a4b fetched and checked out dev/reader-login at 2bc86c528b31723f08fac99adc8a0b9a99e79d8f. Both build and deploy commands check that commit. Preview builds disabled. Future updates require reviewing both pins on the staging Worker. Never point this project at the default production configuration.
