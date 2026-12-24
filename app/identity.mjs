@@ -47,6 +47,8 @@ export async function firebaseIdentity(header,key,transport=fetch,now=Math.floor
     !Number.isSafeInteger(claim.auth_time)||claim.auth_time>claim.iat||
     claim.auth_time<Number(user.validSince))return null;
   const identity={uid:user.localId,authTime:claim.auth_time};
+  // Only use the verified account record returned by Firebase, never a submitted address.
+  if(typeof user.email==='string')identity.email=user.email.trim().toLowerCase();
   if(['phone','totp'].includes(claim.firebase.sign_in_second_factor))identity.mfa=true;
   return identity;
 }

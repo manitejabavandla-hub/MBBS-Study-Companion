@@ -303,6 +303,15 @@ test('closed pilot checks enrollment on every private request and requires activ
   env.BETA_UIDS='student,peer';
   assert.equal((await read('open',{installation,env})).headers.get('X-Overlap'),'1800');
   assert.equal((await read(page,{installation,env})).status,200);
+  const byEmail={...env,BETA_UIDS:undefined,BETA_EMAILS:' Pilot@Example.org '};
+  const user={email:'pilot@example.org'};
+  for(const provider of ['google.com','password']){
+    const opts={installation,env:byEmail,user,claim:{firebase:{sign_in_provider:provider}}};
+    assert.equal((await read(page,opts)).status,200);
+    assert.equal((await read(page,{...opts,user:{email:'other@example.org'}})).status,403);
+    assert.equal((await read(page,{...opts,user:{...user,emailVerified:false}})).status,401);
+    assert.equal((await read(page,{...opts,env:{...byEmail,BETA_EMAILS:'*'}})).status,403);
+  }
   env.BETA_UIDS='peer';
   for(const key of [page,'open','pulse','progress','journal'])assert.equal((await read(key,{installation,env})).status,403);
 });

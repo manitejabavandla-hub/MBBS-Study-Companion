@@ -62,10 +62,13 @@ export async function serve(request,env,pack,transport=fetch){
     if(!identity)return reject(401,step);
     if(env.TEST_ONLY&&(!env.STAGING_UID||identity.uid!==env.STAGING_UID&&!(env.FRIENDS_PILOT==="enabled"&&identity.uid===env.STAGING_FRIEND_UID)))return reject(403,'account');
     if(env.PRIVATE_BETA===true){
-      const uids=typeof env.BETA_UIDS==='string'?env.BETA_UIDS.split(','):[];
+      const uids=typeof env.BETA_UIDS==='string'&&env.BETA_UIDS?env.BETA_UIDS.split(','):[];
+      const emails=typeof env.BETA_EMAILS==='string'&&env.BETA_EMAILS?
+        env.BETA_EMAILS.split(',').map(s=>s.trim().toLowerCase()):[];
       if(env.TEST_ONLY||env.READER_LEASES!=='enabled'||!env.STUDY_DB||
-        uids.length>20||uids.some(uid=>!/^[-_A-Za-z0-9]{1,128}$/.test(uid))||
-        !uids.includes(identity.uid))return reply(403);
+        uids.length+emails.length>20||uids.some(uid=>!/^[-_A-Za-z0-9]{1,128}$/.test(uid))||
+        emails.some(s=>s.length>254||!/^([^@\s*,]+)@[^@\s*,]+\.[^@\s*,]+$/.test(s))||
+        !(uids.includes(identity.uid)||emails.includes(identity.email)))return reply(403);
     }
     step='limits';
     if(!(await env.STUDENT_LIMIT.limit({key:identity.uid})).success)return reply(429);
