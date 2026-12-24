@@ -447,7 +447,7 @@ async function openReader(){
     }
     const mode=response.headers.get('X-Study');
     if(mode)globalThis.studyApi={friends:response.headers.get('X-Friends')==='enabled',founder:mode==='founder',call:async(key,payload)=>(await request(key,payload)).json()};
-    if(!catalog?.chapters?.length)throw Error();
+    if(!catalog?.chapters?.length&&!(catalog?.planner===true&&catalog.ref==='planner-only-v1'&&Array.isArray(catalog.chapters)))throw Error();
   }catch(err){
     owner=null;
     render(auth.currentUser);

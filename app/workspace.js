@@ -159,7 +159,53 @@ globalThis.study=(()=>{
     }
     update();footer.append(pin,select,status);
   }
+  function personalTopics(panel,key,today,items){
+    const status=el('small');status.setAttribute('role','status');
+    const persist=next=>{
+      if(!save('personal-topics',JSON.stringify(next))){status.textContent='Cannot save. Check browser storage.';return}
+      view.replaceChildren();show(key);
+    };
+    if(key==='home'){
+      const form=el('form','','studyPanel'),name=el('input'),subject=el('select');
+      name.placeholder='Topic you studied';name.required=true;name.maxLength=120;
+      name.setAttribute('aria-label',name.placeholder);
+      subject.setAttribute('aria-label','Subject');
+      for(const s of subjectNames)subject.append(new Option(s,s));
+      const add=el('button','Log study topic','studyBtn');add.type='submit';
+      form.append(el('strong','What did you study?'),subject,name,add,el('small','Saved on this device. Choose a revision date in History.'));
+      form.onsubmit=e=>{
+        e.preventDefault();
+        if(name.value.trim())persist([{id:crypto.randomUUID(),title:name.value.trim(),subject:subject.value,day:today},...items]);
+      };
+      view.append(form);form.append(status);return;
+    }
+    panel.append(status);
+    const list=key==='due'?items.filter(i=>i.next).sort((a,b)=>a.next-b.next):items;
+    panel.append(el('strong',key==='due'?list.filter(i=>i.next<=today).length+' due now':items.length+' study sessions'),
+      el('small',key==='due'?'Recall the answer from memory, then choose when to review it again.':'Log a topic on Home. Revision is optional.'));
+    if(!list.length)panel.append(link(key==='due'&&items.length?'notebook':'home',key==='due'&&items.length?'Choose a topic in History ›':'Log a topic ›','revisionLink'));
+    let offset=0;
+    function more(){
+      for(const item of list.slice(offset,offset+25)){
+        const row=el('section','','studyPanel'),select=el('select');
+        select.setAttribute('aria-label','Revision for '+item.title);
+        select.append(new Option('Plan revision…',''));
+        intervals.forEach((n,i)=>select.append(new Option(grades[i]+' · '+n+(n===1?' day':' days'),String(n))));
+        if(item.next)select.append(new Option('Stop revising','0'));
+        select.onchange=()=>{if(select.value)persist(items.map(t=>t.id===item.id?{...t,next:+select.value?today+Number(select.value):null}:t))};
+        row.append(el('small',item.subject+' · '+shortDate(item.day)),el('strong',item.title));
+        if(item.next)row.append(el('small',item.next<=today?'Due now':'Revise '+shortDate(item.next)));
+        row.append(select,button('Remove',()=>{if(confirm('Remove this topic and its revision date?'))persist(items.filter(t=>t.id!==item.id))}));
+        panel.append(row);
+      }
+      offset+=25;
+      if(offset<list.length)panel.append(button('Show more',e=>{e.currentTarget.remove();more()}));
+    }
+    more();
+  }
   function show(key){
+    const items=JSON.parse(read('personal-topics')||'[]');
+    if(catalog.planner&&['find','exam'].includes(key))key='notebook';
     const today=day(),date=read('examDate'),days=date?Date.parse(date)/86400000-today:null;
     const reviews=['student','home'].includes(key)?[]:bank.map(q=>({...q,review:read('review-'+q.id)?.split(':')}));
     const scheduled=reviews.filter(q=>q.review).sort((a,b)=>a.review[1]-b.review[1]);
@@ -167,6 +213,7 @@ globalThis.study=(()=>{
     const countdown=days===null?'Set your exam date':days<0?'Update your exam date':days===0?'Exam day':days+' days to your exam';
     const panel=el('section','','studyPanel');
     view.append(el('small',key==='home'?'STUDY PROGRESS':'MBBS COMPANION','context'),el('h1',key==='home'?'Your week':names[key]),panel);
+    if(catalog.planner&&['due','notebook'].includes(key))return personalTopics(panel,key,today,items);
     function card(to,title,detail){panel.append(row(to,title,detail))}
     if(key==='home'){
       let offset=0;
@@ -183,6 +230,7 @@ globalThis.study=(()=>{
         next.disabled=offset===0;
         range.textContent=shortDate(first)+' – '+shortDate(first+6)+' · '+new Date((first+6)*86400000).getUTCFullYear();
         const week=Array(7).fill(0);
+        for(const item of items)if(item.day>=first&&item.day<first+7)week[item.day-first]++;
         for(const id of completed){
           const n=Number(read('day-'+id));
           if(n>0&&n>=first&&n<first+7)week[n-first]++;
@@ -200,8 +248,12 @@ globalThis.study=(()=>{
         summary.textContent=completed.size+' of '+bank.length+' questions completed overall';
         meter.max=bank.length||1;meter.value=completed.size;
       }
+      if(catalog.planner){
+        meter.remove();summary.remove();
+        personalTopics(panel,key,today,items);
+      }
       render();
-      if(read('journal-opt')==='1')studyCloud(panel,bank,true,render);
+      if(!catalog.planner&&read('journal-opt')==='1')studyCloud(panel,bank,true,render);
       return;
     }
     if(key==='student'){
@@ -226,7 +278,8 @@ globalThis.study=(()=>{
           try{await releaseBrowser()}catch{status.textContent='Could not release. Check connection and retry.'}
         }),status);
       }
-      studyCloud(panel,bank);
+      if(catalog.planner)panel.append(el('small','Study topics and revision dates stay on this device. Avoid shared browsers.'));
+      else studyCloud(panel,bank);
       return;
     }
     if(key==='due'){

@@ -350,3 +350,4 @@ html[data-locked] body,html[data-locked] dialog{visibility:hidden!important}
 .activityWeek .currentDay{background:var(--tint);color:var(--blue)}
 .activityWeek progress{accent-color:#168479}
 .studyPanel .developerCredit{margin:0;text-align:left}
+.studyPanel strong{overflow-wrap:anywhere}.studyPanel form,.studyPanel section{min-width:0}.studyPanel>section{margin:0;padding:14px 0;border-top:1px solid var(--rule);border-radius:0}

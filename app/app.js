@@ -99,7 +99,7 @@ function resolveKey(path){
   const [name,p,id,type,anchor,...more]=path.split('/');
   if(name==='revision'&&['marked','todo','done'].includes(p)&&id===undefined)return {key:path,filter:p};
   if(name==='answer')return legacy(p);
-  if(name!=='surgery'||more.length)return {key:'subjects'};
+  if(catalog.planner||name!=='surgery'||more.length)return {key:'subjects'};
   if(!p)return {key:'surgery'};
   if(p!=='1'&&p!=='2')return {key:'subjects'};
   const paper=Number(p);
@@ -185,7 +185,7 @@ function subjectsView(){
       for(const name of names){
         if(!(name+' '+(aliases[name]||'')).toLowerCase().includes(term))continue;
         const i=subjectNames.indexOf(name);
-        const a=row(i===0?'surgery':'',name,i===0?'Paper I & Paper II':'Notes coming soon');
+        const a=row(i===0&&!catalog.planner?'surgery':'',name,i===0&&!catalog.planner?'Paper I & Paper II':'Notes coming soon');
         a.prepend(subjectIcon(i));grid.append(a);
       }
       if(grid.childElementCount)list.append(el('h2',year),grid);

@@ -6,10 +6,20 @@ const root=__dirname;
 function build(input,out=path.join(root,'.preview-dist')){
   const {catalog,assets}=compile(input);
   if(input.ref===release.ref)verifyRelease(input,catalog);
+  return emit(catalog,assets,out);
+}
+function emit(catalog,assets,out){
   const text=name=>fs.readFileSync(path.join(root,name),'utf8');
   for(const name of ['manifest.webmanifest','180.png','192.png','512.png','icon.svg'])
     assets.set(name,fs.readFileSync(path.join(root,name)));
   let index=text('index.html');
+  if(catalog.planner){
+    index=index.replace('Open reader','Open app').replace('<section id="mbbs-account"', '<p>Track your study week and plan revisions. Medical notes are coming soon.</p><section id="mbbs-account"')
+      .replace('Test reader · 23 December 2026','Study planner · 24 December 2026')
+      .replace(/<p>Settings and recovery copies.*?<\/p>/,'<p>Topics, ratings, exam date and profile photo stay in this browser after sign-out. They are not synced or encrypted by the app. Avoid shared devices. Cloudflare stores device and reset records to enforce account limits. Clearing site data removes local study history.</p>')
+      .replace(/Annotations remain.*?Profile\./,'Study topics stay on this device after sign-out.')
+      .replace('your pilot organiser','the developer via @manitejaa.b');
+  }
   for(const [file,body] of [
     ['app.css',text('app.css').replace('notes.ttf',catalog.font)],
     ['offline.js',text('offline.js')],
@@ -29,7 +39,7 @@ function build(input,out=path.join(root,'.preview-dist')){
   const version=digest(shell.map(k=>digest(assets.get(k))).join('')+text('sw.js')+JSON.stringify(catalog));
   assets.set('sw.js',text('sw.js'));
   const apiKey=text('account.js').match(/apiKey: "([A-Za-z0-9_-]+)"/)?.[1];
-  if(!apiKey||!pages.length)throw Error('Missing authentication or pages');
+  if(!apiKey||(!pages.length&&!catalog.planner))throw Error('Missing authentication or pages');
   const pack={apiKey,catalog,pages:Object.fromEntries(pages.map(p=>[p,assets.get(p)]))};
   // The deployable static tree MUST contain no answer files, even if a
   // hosting provider accidentally deploys only that tree.
@@ -56,3 +66,5 @@ async function main(){
 }
 if(require.main===module)main().catch(e=>{console.error(e);process.exitCode=1});
 module.exports=build;
+
+module.exports.planner=()=>emit({planner:true,subject:'General Surgery',ref:'planner-only-v1',chapters:[]},new Map(),path.join(root,'.preview-dist'));

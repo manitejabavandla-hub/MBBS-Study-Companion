@@ -4,7 +4,10 @@ import pack from './.private/reader.json' with {type:'json'};
 import {serve} from './reader-service.mjs';
 export default {
   fetch(request,env){
-    if(!/^[a-f0-9]{40}$/.test(pack.catalog.ref)||env.REVIEWED_READER_REF!==pack.catalog.ref||
+    const validRelease=env.PLANNER_ONLY==='1'
+      ? pack.catalog.planner===true&&pack.catalog.ref==='planner-only-v1'&&pack.catalog.chapters.length===0&&!Object.keys(pack.pages).length
+      : /^[a-f0-9]{40}$/.test(pack.catalog.ref)&&env.REVIEWED_READER_REF===pack.catalog.ref;
+    if(!validRelease||
        env.READER_ORIGIN!=='https://mbbs-reader.manitejabavandla.workers.dev'||
        !env.READER_DB||!env.ASSETS||!env.LOOKUP_LIMIT||!env.STUDENT_LIMIT||
        env.TEST_ONLY||env.PRIVATE_BETA||env.BETA_DB||env.STAGING_UID)
@@ -12,6 +15,6 @@ export default {
     const path=new URL(request.url).pathname;
     if(!path.startsWith("/reader/")&&!publicAsset(path))return new Response(null,{status:404,headers:{"Cache-Control":"no-store"}});
     return serve(request,{...env,FULL_READER:true,STUDY_DB:env.READER_DB,
-      STUDY_PILOT:'enabled',READER_LEASES:'enabled',FRIENDS_PILOT:'disabled'},pack);
+      STUDY_PILOT:pack.catalog.planner?'disabled':'enabled',READER_LEASES:'enabled',FRIENDS_PILOT:'disabled'},pack);
   }
 };

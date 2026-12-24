@@ -36,6 +36,7 @@ test('full release Worker refuses missing controls, static spills and anonymous 
   const bindings={READER_ORIGIN:origin,REVIEWED_READER_REF:env.REVIEWED_READER_REF,
     ASSETS:{fetch:async()=>{hits++;return new Response('shell')}},READER_DB:{},LOOKUP_LIMIT:{},STUDENT_LIMIT:{}};
   const get=(p,e=bindings)=>handler.fetch(new Request(origin+p),e);
+  assert.equal((await get('/app/',{...bindings,PLANNER_ONLY:'1'})).status,503);
   for(const k of Object.keys(bindings))assert.equal((await get('/app/',{...bindings,[k]:undefined})).status,503);
   for(const k of ['TEST_ONLY','PRIVATE_BETA','STAGING_UID','BETA_DB'])
     assert.equal((await get('/app/',{...bindings,[k]:true})).status,503);
@@ -48,4 +49,9 @@ test('full release Worker refuses missing controls, static spills and anonymous 
   assert.equal(hits,0);
   assert.equal((await get('/app/')).status,200);
   assert.equal(hits,1);
+});
+test('planner does not authorize any medical release',()=>{
+ const c=config({PLANNER_ONLY:'1',READER_DATABASE_ID:crypto.randomUUID()});
+ assert.equal(c.vars.PLANNER_ONLY,'1');
+ assert.ok(!('REVIEWED_READER_REF' in c.vars));
 });
