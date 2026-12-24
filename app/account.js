@@ -362,6 +362,20 @@ function lock(){
   document.body.replaceChildren();
   location.reload();
 }
+const readerHelp=new Map([
+  ['session','Sign out, then sign in again to refresh your session.'],
+  ['reset','This reader session was reset. Sign out and sign back in.'],
+  ['account','This Google account is not on the staging access list. Check the selected account.'],
+  ['storage','Allow site storage in this browser and reload the reader.'],
+  ['origin','The browser did not send the expected site origin. Open the staging link directly in Safari.'],
+  ['reader-slots','Another browser may be active. Release it from Profile or wait 90 seconds after closing it.'],
+  ['rate','Too many requests. Wait one minute before retrying.'],
+  ['network','The reader request did not complete. Check your connection and retry.'],
+  ['refresh','Firebase could not refresh your sign-in. Sign out and sign back in.'],
+  ['record','The server could not confirm the Firebase account record.'],
+  ['claims','The server could not confirm this session. Sign out and sign back in.'],
+  ...['host','body','encoding','limits','lookup','database','lease','catalog','request'].map(code=>[code,'Staging could not open the reader. Report this code to the developer.'])
+]);
 async function request(key,payload){
   const user=auth.currentUser;
   if(!user?.emailVerified||user.uid!==owner||ended)throw Error('Sign in again');
@@ -378,7 +392,11 @@ async function request(key,payload){
     signal:AbortSignal.timeout(10000)
   });
   if(key==='open'&&response.status===403&&response.headers.get('X-Reader-Recovery')==='available')throw Error('reader-slots');
-  if(ended||user!==auth.currentUser||!response.ok)throw Error('Reader unavailable');
+  if(ended||user!==auth.currentUser)throw Error('session');
+  if(!response.ok){
+    const code=response.headers.get('X-Reader-Status');
+    throw Error(readerHelp.has(code)?code:response.status===429?'rate':response.status===401?'session':'request');
+  }
   return response;
 }
 async function pulse(){
@@ -394,12 +412,14 @@ async function openReader(){
   const user=auth.currentUser;
   if(!user?.emailVerified||owner||ended)return;
   owner=user.uid;
-  let catalog;
+  let catalog,stage="refresh";
   try{
     await A.reload(user);
     if(!user.emailVerified||auth.currentUser!==user)throw Error();
     await A.getIdToken(user,true);
+    stage='network';
     const response=await request('open');
+    stage='catalog';
     catalog=await response.json();
     if(response.headers.get('X-Leases')==='enabled'){
       globalThis.releaseBrowser=async()=>{await request('release-browser');lock()};
@@ -411,7 +431,8 @@ async function openReader(){
     owner=null;
     render(auth.currentUser);
     if(err.message==='reader-slots'&&auth.currentUser===user)$('recover').hidden=false;
-    status('Could not open reader. Check your connection and verification. If another device is reading, release it from Profile or wait 90 seconds after closing it.',true);
+    const reason=readerHelp.has(err.message)?err.message:stage;
+    status(readerHelp.get(reason)+' ['+reason+']',true);
     return;
   }
   const scope=await accountScope(owner);

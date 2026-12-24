@@ -24,6 +24,7 @@ with http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Quiet,dir
             email,password=register(page)
             expect(page.locator('#account-delete')).to_be_hidden()
             page.click('#account-open')
+            expect(page.get_by_text('[reader-slots]',exact=False)).to_be_visible()
             page.once('dialog',lambda dialog:dialog.accept())
             page.click('#account-recover')
             expect(page.locator('#account-email')).to_be_visible()

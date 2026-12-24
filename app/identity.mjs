@@ -1,21 +1,25 @@
 // Firebase's end-user lookup verifies the supplied ID token. Only read the
 // matching token's claims after the pinned Google endpoint accepts it.
 const project="mbbs-study-companion";
-export async function firebaseIdentity(header,key,transport=fetch,now=Math.floor(Date.now()/1000)){
+export async function firebaseIdentity(header,key,transport=fetch,now=Math.floor(Date.now()/1000),stage=()=>{}){
+  stage("session");
   if(!header||header.length>8192)return null;
   const token=/^Bearer ([\w-]+\.[\w-]+\.[\w-]+)$/.exec(header)?.[1];
   if(!token)return null;
+  stage("lookup");
   const result=await transport("https://identitytoolkit.googleapis.com/v1/accounts:lookup?key="+encodeURIComponent(key),{
     method:"POST",redirect:"error",headers:{"Content-Type":"application/json"},
     body:JSON.stringify({idToken:token}),signal:AbortSignal.timeout(5500)
   });
-  if(result.status===400||result.status===401)return null;
+  if(result.status===400||result.status===401){stage("session");return null}
   if(!result.ok)throw Error("Firebase unavailable");
   const {users}=await result.json();
   if(!Array.isArray(users)||users.length!==1)return null;
+  stage("record");
   const user=users[0];
   if(!user?.localId||user.emailVerified!==true||user.disabled||
     !/^\d{1,12}$/.test(user.validSince??""))return null;
+  stage("claims");
   let claim;
   try{
     const body=token.split(".")[1].replaceAll("-","+").replaceAll("_","/");

@@ -15,9 +15,15 @@ const reply=(status,body=null)=>new Response(body,{status,headers:{
   'Content-Security-Policy':"default-src 'none'; frame-ancestors 'none'; sandbox"
 }});
 export async function serve(request,env,pack,transport=fetch){
+  let step='request';
+  function reject(status,code){
+    const response=reply(status);
+    if(env.TEST_ONLY)response.headers.set('X-Reader-Status',code);
+    return response;
+  }
   try{
     const url=new URL(request.url),path=url.pathname;
-    if(url.protocol!=='https:'||url.origin!==env.READER_ORIGIN)return reply(403);
+    if(url.protocol!=='https:'||url.origin!==env.READER_ORIGIN)return reject(403,'host');
     if(!path.startsWith('/reader/')){
       if(!['GET','HEAD'].includes(request.method))return reply(405);
       // The public build contains only the login document and UI assets.
@@ -32,27 +38,34 @@ export async function serve(request,env,pack,transport=fetch){
     }
     if(request.method!=='POST')return reply(405);
     const key=path.slice('/reader/'.length),length=Number(request.headers.get('content-length')||0);
-    if(request.headers.get('origin')!==url.origin||url.search||request.headers.has('transfer-encoding'))return reply(403);
+    if(request.headers.get('origin')!==url.origin||url.search)return reject(403,'origin');
+    if(request.headers.has('transfer-encoding'))return reject(403,'encoding');
     if(key==='save-progress'||key==='save-journal'){
       if(!Number.isInteger(length)||length<1||length>(key==='save-journal'?1600000:98304)||request.headers.get('content-type')!=='application/json')return reply(400);
-    }else if(length!==0)return reply(403);
+    }else if(length!==0)return reject(403,'body');
     const study=['reset-browsers','release-browser','journal','save-journal','progress','save-progress','erase-progress','overview'].includes(key);
     if(!study&&key!=='open'&&key!=='pulse'&&!Object.hasOwn(pack.pages,key))return reply(404);
     const header=request.headers.get('authorization');
-    if(!header||header.length>8192)return reply(401);
+    if(!header||header.length>8192)return reject(401,'session');
     // Use only the platform's client address, never forwarded headers supplied by clients.
+    step='limits';
     const ip=request.headers.get('cf-connecting-ip');
-    if(!ip||!env.LOOKUP_LIMIT||!env.STUDENT_LIMIT)return reply(503);
+    if(!ip||!env.LOOKUP_LIMIT||!env.STUDENT_LIMIT)return reject(503,step);
     const address=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('reader:'+ip));
     if(!(await env.LOOKUP_LIMIT.limit({key:Array.from(new Uint8Array(address)).join('-')})).success)return reply(429);
-    const identity=await firebaseIdentity(header,pack.apiKey,transport);
-    if(!identity)return reply(401);
-    if(env.TEST_ONLY&&(!env.STAGING_UID||identity.uid!==env.STAGING_UID))return reply(403);
+    step='lookup';
+    const identity=await firebaseIdentity(header,pack.apiKey,transport,undefined,code=>{step=code});
+    if(!identity)return reject(401,step);
+    if(env.TEST_ONLY&&(!env.STAGING_UID||identity.uid!==env.STAGING_UID))return reject(403,'account');
+    step='limits';
     if(!(await env.STUDENT_LIMIT.limit({key:identity.uid})).success)return reply(429);
+    step='database';
     if(env.STUDY_DB && (env.READER_LEASES==='enabled'||env.STUDY_PILOT==='enabled')){
       const reset=await env.STUDY_DB.prepare('SELECT cutoff FROM reader_resets WHERE owner=?').bind(identity.uid).first();
-      if(reset&&identity.authTime<=reset.cutoff)return reply(401);
+      if(reset&&identity.authTime<=reset.cutoff)return reject(401,'reset');
     }
+    step='lease';
+    if(env.READER_LEASES==='enabled'&&key==='open'&&!request.headers.get('x-installation'))return reject(403,'storage');
     if(env.READER_LEASES==='enabled'&&!['erase-progress','reset-browsers'].includes(key)&&
        !await lease(env.STUDY_DB,identity.uid,request.headers.get('x-installation'),key==='open')){
       if(key!=='open')return reply(403);
@@ -69,5 +82,5 @@ export async function serve(request,env,pack,transport=fetch){
       return response;
     }
     return reply(200,pack.pages[key]);
-  }catch{return reply(503)}
+  }catch{return reject(503,step)}
 }

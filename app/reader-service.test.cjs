@@ -161,3 +161,20 @@ test('reader lease rehearsal: 250 synthetic owners, two slots each, one holder',
     assert.equal(db.prepare('SELECT count(*) n FROM browsers WHERE expires>unixepoch()').get().n,250);
   }finally{db.close()}
 });
+
+test('staging reports coarse reader failures without identifiers or relaxed checks',async()=>{
+  const env={TEST_ONLY:true,STAGING_UID:'student'};
+  for(const [options,expected] of [
+    [{origin:'https://other.example'},'origin'],
+    [{claim:{aud:'other'}},'claims'],
+    [{user:{emailVerified:false}},'record'],
+    [{status:400},'session'],[{status:503},'lookup'],
+    [{env:{...env,STAGING_UID:'different'}},'account'],
+    [{env:{...env,READER_LEASES:'enabled'}},'storage']
+  ]){
+    const r=await read('open',{env,...options});
+    assert.equal(r.ok,false);
+    assert.equal(r.headers.get('X-Reader-Status'),expected);
+  }
+  assert.equal((await read('open',{anonymous:true})).headers.has('X-Reader-Status'),false);
+});
