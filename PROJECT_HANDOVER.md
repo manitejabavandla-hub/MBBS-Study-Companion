@@ -1,5 +1,9 @@
 # MBBS Study Companion project handover
 
+## 24 December 2026 · Verify both Surgery papers in the private reader
+
+Reader dev/reader-login cdc41bf3e2cbc54c9e6c7ada5be0d250ee9ee9ad. Local pinned private build ee22459f, all 34 input blob IDs checked. Mocked Chromium 390 and 820 each passed 101 pages and 543 entries including order, SVG and tables, references section and viewport width. No real content deployed. No clinical or rights approval implied. Staging remains 790956a.
+
 ## 24 December 2026 · Weekly Home and opt-in revision
 
 Private reader dev/reader-login 790956a715e7de33ac7fab236b4d98f93ccd1dde deployed to synthetic staging only. Both pins updated. Cloudflare build 49cf19ab version ea8326e4-ab22-4a9f-b608-81e596ff0aad. Weekly Monday–Sunday chart uses existing device-local completion dates. Overall completion and review dates retain existing sync. Mark complete alone creates no review. Hard/Medium/Easy schedule 1/3/7 days from rating with Stop revising. History defaults to completed and retains notes and drawings filters. Final year six major subjects incl ENT and Ophthalmology. Profile retains exam date, cloud, privacy and Maniteja Bavandla credit near top. Local week-browser.py passed mocked Chromium 320/390/820 including old overdue reviews. Physical device testing and protected production gates remain. No medical changes.
