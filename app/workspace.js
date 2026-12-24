@@ -195,6 +195,7 @@ globalThis.study=(()=>{
         panel.append(el('strong',type+' · '+group.filter(q=>completed.has(q.id)).length+' / '+group.length));
       }
       panel.append(el('h2','Cloud & privacy'));
+      if(globalThis.dualReading)panel.append(el('small','Two browsers can read together for 30 minutes. The browser that started reading first then signs out. Sync before switching.'));
       if(globalThis.releaseBrowser){
         const status=el('small');
         panel.append(button('Release this browser slot',async()=>{

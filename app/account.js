@@ -368,7 +368,8 @@ const readerHelp=new Map([
   ['account','This Google account is not on the staging access list. Check the selected account.'],
   ['storage','Allow site storage in this browser and reload the reader.'],
   ['origin','The browser did not send the expected site origin. Open the staging link directly in Safari.'],
-  ['reader-slots','Another browser may be active. Release it from Profile or wait 90 seconds after closing it.'],
+  ['reader-slots','Two browsers are already registered. Release a slot from Profile on one of them.'],
+  ['overlap-ended','The 30-minute shared reading period ended. Close the newer reader and wait 90 seconds before switching back.'],
   ['rate','Too many requests. Wait one minute before retrying.'],
   ['network','The reader request did not complete. Check your connection and retry.'],
   ['refresh','Firebase could not refresh your sign-in. Sign out and sign back in.'],
@@ -391,6 +392,13 @@ async function request(key,payload){
     credentials:'omit',mode:'same-origin',referrerPolicy:'origin',redirect:'error',
     signal:AbortSignal.timeout(10000)
   });
+  if(response.status===403&&response.headers.get('X-Reader-Status')==='overlap-ended'){
+    if(key!=='open'&&auth.currentUser===user){
+      document.documentElement.dataset.locked='';
+      try{await A.signOut(auth)}finally{lock()}
+    }
+    throw Error('overlap-ended');
+  }
   if(key==='open'&&response.status===403&&response.headers.get('X-Reader-Recovery')==='available')throw Error('reader-slots');
   if(ended||user!==auth.currentUser)throw Error('session');
   if(!response.ok){
@@ -434,6 +442,7 @@ async function openReader(){
     stage='catalog';
     catalog=await response.json();
     if(response.headers.get('X-Leases')==='enabled'){
+      globalThis.dualReading=response.headers.get('X-Overlap')==='1800';
       globalThis.releaseBrowser=async()=>{await request('release-browser');lock()};
     }
     const mode=response.headers.get('X-Study');

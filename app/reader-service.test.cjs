@@ -245,3 +245,38 @@ test('friend API stays off without explicit staging enrollment and an active lea
   assert.equal((await read('friends',{body,env:{...env,READER_LEASES:''}})).status,404);
   assert.equal((await read('friends',{body,env,user:{localId:'other'},claim:{sub:'other'}})).status,403);
 });
+
+test('staging permits two overlapping browsers, signs out the older one and preserves the newer lease',async t=>{
+  const {DatabaseSync}=require('node:sqlite');
+  const db=new DatabaseSync(':memory:');t.after(()=>db.close());
+  db.exec(require('node:fs').readFileSync(__dirname+'/study.sql','utf8'));
+  let clock=10000;db.function('unixepoch',()=>clock);
+  const prepare=sql=>{
+    const s=db.prepare(sql);
+    const bind=(...args)=>{
+      const values=sql.includes('?1')?[Object.fromEntries(args.map((v,i)=>[String(i+1),v]))]:args;
+      return {first:()=>s.get(...values),run:()=>sql.startsWith('SELECT')?{results:s.all(...values)}:{meta:s.run(...values)}};
+    };
+    return {bind,run:()=>s.run()};
+  };
+  const env={TEST_ONLY:true,STAGING_UID:'student',READER_LEASES:'enabled',STUDY_DB:{prepare,batch:qs=>qs.map(q=>q.run())}};
+  const [a,b,c]=Array.from({length:3},()=>crypto.randomUUID());
+  const call=(installation,key='pulse')=>read(key,{installation,env});
+  const ok=async(d,k)=>assert.ok((await call(d,k)).ok);
+  await ok(a,'open');clock+=20;await ok(b,'open');
+  assert.equal((await call(c,'open')).status,403);
+  for(let i=1;i<30;i++){
+    clock+=60;await ok(a,i===10?'open':'pulse');await ok(b,i===20?'open':'pulse');
+  }
+  clock+=59;await ok(a);await ok(b);
+  clock++;await ok(b);
+  for(const key of ['pulse','open',page])assert.equal((await call(a,key)).headers.get('X-Reader-Status'),'overlap-ended');
+  await ok(b,'release-browser');await ok(a,'open');await ok(b,'open');
+  clock+=60;await ok(b);clock+=31;await ok(b);
+  assert.equal(db.prepare('SELECT count(*) n FROM reader_overlap').get().n,0);
+  await ok(a,'open');
+  assert.equal(db.prepare('SELECT older FROM reader_overlap').get().older,b);
+  await ok(a,'release-browser');await ok(c,'open');
+  await ok(c,'reset-browsers');
+  assert.equal(db.prepare('SELECT count(*) n FROM reader_overlap').get().n,0);
+});

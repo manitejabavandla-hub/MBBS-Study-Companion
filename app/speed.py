@@ -10,11 +10,12 @@ with sync_playwright() as pw:
   def route(r):
    u=r.request.url.split('?')[0]
    if 'gstatic.com/' in u:
-    return r.fulfill(content_type='text/javascript',headers={'Access-Control-Allow-Origin':'*'},body="""export const initializeApp=()=>({}),getAuth=()=>({currentUser:{emailVerified:true,uid:'demo',displayName:'Demo User'}}),onAuthStateChanged=(a,f)=>f(a.currentUser),reload=()=>new Promise(r=>setTimeout(r,120)),getIdToken=async(u,force)=>{if(force)await reload();return 'demo'}""")
+    return r.fulfill(content_type='text/javascript',headers={'Access-Control-Allow-Origin':'*'},body="""export const signOut=async()=>localStorage.setItem('demo-ended','yes'),initializeApp=()=>({}),getAuth=()=>({currentUser:{emailVerified:true,uid:'demo',displayName:'Demo User'}}),onAuthStateChanged=(a,f)=>f(a.currentUser),reload=()=>new Promise(r=>setTimeout(r,120)),getIdToken=async(u,force)=>{if(force)await reload();return 'demo'}""")
    if u.endswith('/reader/open'):
     time.sleep(.12);return r.fulfill(json=pack['catalog'],headers={'X-Study':'student','X-Friends':'enabled'})
    if '/reader/' in u:
     key=u.split('/')[-1]
+    if key=='pulse':return r.fulfill(status=403,headers={'X-Reader-Status':'overlap-ended'})
     if key=='friends':
      return r.fulfill(json={'items':[]} if r.request.post_data_json['action']=='list' else {'code':'test-code'})
     if key.startswith('save-'):
@@ -77,6 +78,11 @@ with sync_playwright() as pw:
     p.reload();p.click('#account-open');synced(p)
    assert page.evaluate("read('bookmark-demo2-LAQ1')==='1'")
    print('PASS invitation UI and two isolated profiles with simulated cloud')
+   page.evaluate("document.dispatchEvent(new Event('visibilitychange'))")
+   page.wait_for_function("localStorage.getItem('demo-ended')==='yes'")
+   page.locator('#account-open').wait_for()
+   assert phone.locator('#studentNav').is_visible()
+   print('PASS older reader signed out, newer browser unchanged')
    peer.close()
   ctx.close()
  b.close()

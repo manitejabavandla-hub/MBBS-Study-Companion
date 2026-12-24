@@ -1,5 +1,5 @@
 import {friends} from './friends.mjs';
-import {journal} from './journal.mjs';
+import {journal,overlapSchema} from './journal.mjs';
 // No browser-provided owner, administrative role, content, or entitlements.
 export function founder(env,id){
   const age=Math.floor(Date.now()/1000)-id.authTime;
@@ -10,7 +10,9 @@ export async function studyRequest(key,request,env,id,pack,reply){
   const age=Math.floor(Date.now()/1000)-id.authTime;
   if(key==='release-browser'){
     if(!db||env.READER_LEASES!=='enabled')return reply(404);
-    await db.prepare('DELETE FROM browsers WHERE owner=? AND installation=?').bind(id.uid,request.headers.get('x-installation')).run();
+    const release=db.prepare('DELETE FROM browsers WHERE owner=? AND installation=?').bind(id.uid,request.headers.get('x-installation'));
+    if(env.TEST_ONLY)await db.batch([release,db.prepare('DELETE FROM reader_overlap WHERE owner=?').bind(id.uid)]);
+    else await release.run();
     return reply(204);
   }
   if(key==='erase-progress'||key==='reset-browsers'){
@@ -20,7 +22,9 @@ export async function studyRequest(key,request,env,id,pack,reply){
     if(!db&&env.STUDY_PILOT==='enabled')return reply(503);
     if(age<0||age>300)return reply(403);
     if(db){
+      if(env.TEST_ONLY)await db.prepare(overlapSchema).run();
       const tables=reset?['browsers']:['progress','journals','browsers'];
+      if(env.TEST_ONLY)tables.push('reader_overlap');
       await db.batch([
         db.prepare('INSERT INTO reader_resets VALUES (?,unixepoch()) ON CONFLICT(owner) DO UPDATE SET cutoff=unixepoch()').bind(id.uid),
         ...(!reset&&env.TEST_ONLY&&env.FRIENDS_PILOT==='enabled'?[db.prepare('DELETE FROM friendships WHERE sender=? OR recipient=?').bind(id.uid,id.uid)]:[]),

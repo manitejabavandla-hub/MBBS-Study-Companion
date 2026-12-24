@@ -67,3 +67,36 @@ export async function lease(db,owner,installation,open){
   const r=await db.prepare(sql).bind(...(open?[owner,installation,owner,installation]:[owner,installation])).run();
   return r.meta.changes===1;
 }
+
+// Staging only. Keep registration and heartbeat expiry separate from the
+// overlap deadline. D1 batches serialize simultaneous starts for one owner.
+export const overlapSchema=`CREATE TABLE IF NOT EXISTS reader_overlap (
+  owner TEXT PRIMARY KEY, older TEXT NOT NULL, newer TEXT NOT NULL, deadline INTEGER NOT NULL
+)`;
+export async function dualLease(db,owner,installation,open){
+  if(!db||!uuid(installation))return 'denied';
+  const q=(sql,...args)=>db.prepare(sql).bind(owner,...args);
+  const queries=[];
+  if(open)queries.push(q('INSERT OR IGNORE INTO browsers(owner,installation) SELECT ?,? WHERE (SELECT count(*) FROM browsers WHERE owner=?)<2',installation,owner));
+  // Expire the older lease even if the newer browser checks in first.
+  queries.push(q(`UPDATE browsers SET expires=0 WHERE owner=?1 AND installation IN
+    (SELECT older FROM reader_overlap WHERE owner=?1 AND deadline<=unixepoch()
+      AND (SELECT count(*) FROM browsers WHERE owner=?1 AND expires>=deadline)=2)`));
+  // Keep a timed-out browser blocked until the continuing reader releases
+  // or goes idle. Before cutoff, either idle device ends the overlap.
+  queries.push(q(`DELETE FROM reader_overlap WHERE owner=?1 AND
+    (NOT EXISTS(SELECT 1 FROM browsers WHERE owner=?1 AND installation=newer AND expires>unixepoch())
+    OR NOT EXISTS(SELECT 1 FROM browsers WHERE owner=?1 AND installation=older AND (expires>unixepoch() OR expires=0)))`));
+  if(open)queries.push(q(`INSERT OR IGNORE INTO reader_overlap(owner,older,newer,deadline)
+    SELECT ?1,installation,?2,unixepoch()+1800 FROM browsers
+    WHERE owner=?1 AND installation<>?2 AND expires>unixepoch()
+    AND EXISTS(SELECT 1 FROM browsers WHERE owner=?1 AND installation=?2)`,installation));
+  queries.push(q(`UPDATE browsers SET expires=unixepoch()+90 WHERE owner=?1 AND installation=?2
+    AND (?3=1 OR expires>unixepoch()) AND NOT EXISTS
+    (SELECT 1 FROM reader_overlap WHERE owner=?1 AND older=?2 AND deadline<=unixepoch())`,installation,open?1:0));
+  queries.push(q(`SELECT deadline-unixepoch() AS remaining FROM reader_overlap WHERE owner=? AND older=?`,installation));
+  const results=await db.batch(queries);
+  const remaining=results.at(-1).results[0]?.remaining;
+  if(remaining<=0)return 'ended';
+  return results.at(-2).meta.changes===1?'allowed':'denied';
+}
