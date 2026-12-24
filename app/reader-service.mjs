@@ -15,10 +15,11 @@ const reply=(status,body=null)=>new Response(body,{status,headers:{
   'Content-Security-Policy':"default-src 'none'; frame-ancestors 'none'; sandbox"
 }});
 export async function serve(request,env,pack,transport=fetch){
+  const paired=env.TEST_ONLY||env.PRIVATE_BETA===true;
   let step='request';
   function reject(status,code){
     const response=reply(status);
-    if(env.TEST_ONLY)response.headers.set('X-Reader-Status',code);
+    if(env.TEST_ONLY||code==='overlap-ended')response.headers.set('X-Reader-Status',code);
     return response;
   }
   try{
@@ -60,6 +61,12 @@ export async function serve(request,env,pack,transport=fetch){
     const identity=await firebaseIdentity(header,pack.apiKey,transport,undefined,code=>{step=code});
     if(!identity)return reject(401,step);
     if(env.TEST_ONLY&&(!env.STAGING_UID||identity.uid!==env.STAGING_UID&&!(env.FRIENDS_PILOT==="enabled"&&identity.uid===env.STAGING_FRIEND_UID)))return reject(403,'account');
+    if(env.PRIVATE_BETA===true){
+      const uids=typeof env.BETA_UIDS==='string'?env.BETA_UIDS.split(','):[];
+      if(env.TEST_ONLY||env.READER_LEASES!=='enabled'||!env.STUDY_DB||
+        uids.length>20||uids.some(uid=>!/^[-_A-Za-z0-9]{1,128}$/.test(uid))||
+        !uids.includes(identity.uid))return reply(403);
+    }
     step='limits';
     if(!(await env.STUDENT_LIMIT.limit({key:identity.uid})).success)return reply(429);
     step='database';
@@ -69,12 +76,12 @@ export async function serve(request,env,pack,transport=fetch){
     }
     step='lease';
     if(env.READER_LEASES==='enabled'&&key==='open'&&!request.headers.get('x-installation'))return reject(403,'storage');
-    if(env.TEST_ONLY&&env.READER_LEASES==='enabled'&&key==='open')
+    if(paired&&env.READER_LEASES==='enabled'&&key==='open')
       await env.STUDY_DB.prepare(overlapSchema).run();
     let access='allowed';
     if(env.READER_LEASES==='enabled'&&!['erase-progress','reset-browsers'].includes(key)){
       const device=request.headers.get('x-installation');
-      access=env.TEST_ONLY?await dualLease(env.STUDY_DB,identity.uid,device,key==='open'):
+      access=paired?await dualLease(env.STUDY_DB,identity.uid,device,key==='open'):
         await lease(env.STUDY_DB,identity.uid,device,key==='open')?'allowed':'denied';
     }
     if(access!=='allowed'){
@@ -88,7 +95,7 @@ export async function serve(request,env,pack,transport=fetch){
     if(key==='pulse')return reply(204);
     if(key==='open'){
       const response=reply(200,JSON.stringify(pack.catalog));
-      if(env.TEST_ONLY&&env.READER_LEASES==='enabled')response.headers.set('X-Overlap','1800');
+      if(paired&&env.READER_LEASES==='enabled')response.headers.set('X-Overlap','1800');
       if(env.READER_LEASES==='enabled')response.headers.set('X-Leases','enabled');
       if(env.TEST_ONLY&&env.FRIENDS_PILOT==='enabled'&&env.READER_LEASES==='enabled')response.headers.set('X-Friends','enabled');
       if(env.STUDY_DB&&env.STUDY_PILOT==='enabled')response.headers.set('X-Study',founder(env,identity)?'founder':'student');

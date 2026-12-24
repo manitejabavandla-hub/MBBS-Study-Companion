@@ -283,3 +283,26 @@ test('staging permits two overlapping browsers, signs out the older one and pres
   await ok(c,'reset-browsers');
   assert.equal(db.prepare('SELECT count(*) n FROM reader_overlap').get().n,0);
 });
+test('closed pilot checks enrollment on every private request and requires active leases',async t=>{
+  const {DatabaseSync}=require('node:sqlite');
+  const db=new DatabaseSync(':memory:');t.after(()=>db.close());
+  db.exec(require('node:fs').readFileSync(__dirname+'/study.sql','utf8'));
+  const prepare=sql=>{
+    const s=db.prepare(sql);
+    const bind=(...args)=>{
+      const values=sql.includes('?1')?[Object.fromEntries(args.map((v,i)=>[String(i+1),v]))]:args;
+      return {first:()=>s.get(...values),run:()=>sql.startsWith('SELECT')?{results:s.all(...values)}:{meta:s.run(...values)}};
+    };
+    return {bind,run:()=>s.run()};
+  };
+  const env={PRIVATE_BETA:true,READER_LEASES:'enabled',STUDY_DB:{prepare,batch:qs=>qs.map(q=>q.run())}};
+  const installation=crypto.randomUUID();
+  for(const BETA_UIDS of [undefined,'','other','student,','student,*',Array(21).fill('student').join(',')]){
+    assert.equal((await read('open',{installation,env:{...env,BETA_UIDS}})).status,403);
+  }
+  env.BETA_UIDS='student,peer';
+  assert.equal((await read('open',{installation,env})).headers.get('X-Overlap'),'1800');
+  assert.equal((await read(page,{installation,env})).status,200);
+  env.BETA_UIDS='peer';
+  for(const key of [page,'open','pulse','progress','journal'])assert.equal((await read(key,{installation,env})).status,403);
+});
