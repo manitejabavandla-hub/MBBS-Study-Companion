@@ -1,22 +1,22 @@
 # Surgery Paper II — copyright and originality audit
 
-**Status: in progress.** First and second reviews 24 December 2026 (IST). Dedicated audit-only branch; no changes to live answers, Paper I, global licence, navigation, application or history. This is not legal clearance, a plagiarism certificate or faculty sign-off.
+**Status: in progress.** Incremental reviews 24 December 2026 (IST). Dedicated audit-only branch; no changes to live answers, Paper I, global licence, navigation, application or history. This is not legal clearance, a plagiarism certificate or faculty sign-off.
 
 ## Snapshot and verified inventory
 
-Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/tree/ee22459f613809544fcd1c1b967fc8fe381895a0/paper2) · [Live Paper II](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/). Rechecked during the second review: retrieved 38 live documents (32 chapters, index, three root pages and two staging files): HTTP 200 and byte-for-byte matches to snapshot, recorded in [live.tsv](live.tsv). This verifies publication of those documents, not all routes in the redesign or legal rights.
+Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/tree/ee22459f613809544fcd1c1b967fc8fe381895a0/paper2) · [Live Paper II](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/). Rechecked during the latest review: retrieved 38 live documents (32 chapters, index, three root pages and two staging files): HTTP 200 and byte-for-byte matches to snapshot, recorded in [live.tsv](live.tsv). This verifies publication of those documents, not all routes in the redesign or legal rights.
 
 | Metric | Inventory | Manually reviewed against cited sources |
 |---|---:|---:|
-| Dedicated chapters | 32 | 4 current-body reviews |
-| Question links | 367 | 70 distinct bodies |
-| Distinct canonical answers | 363 | 70 |
+| Dedicated chapters | 32 | 5 current-body reviews |
+| Question links | 367 | 81 distinct bodies |
+| Distinct canonical answers | 363 | 81 |
 | LAQ links | 18 | 6 |
-| SAQ links | 336 | 64 |
+| SAQ links | 336 | 75 |
 | VSAQ links | 13 | 0 |
-| SVG figures | 132 | 24 |
-| Sequential flows | 214 | 45 |
-| Branching classifications | 240 | 42 |
+| SVG figures | 132 | 29 |
+| Sequential flows | 214 | 53 |
+| Branching classifications | 240 | 47 |
 | HTML tables in answer articles | 0 | 0 |
 | Raster images or other embeds in answer articles | 0 | 0 |
 
@@ -30,8 +30,9 @@ Category denotes stored question category; answer depth is tracked separately in
 - [02 Parathyroid/adrenals](02-parathyroid.md) — six bodies, two figures, nine charts; low apparent risk against reviewed textbook pages. Overall **Requires further review** for the same reasons.
 - [03 Breast](03-breast.md) — 21 bodies, seven figures, 25 charts; no substantial expressive SRB copying found. **Requires further review**: AJCC full staging scheme, ACR BI-RADS summary, ASCO selection criteria arrangement; [independent proposed framing](03-breast-proposals.md) staged for owner/faculty review only.
 - [04 Upper GI](04-uppergi.md) — 30 bodies, 12 figures, 36 charts; two exact normalized candidates concern standard facts, one limited close factual arrangement in S12; full AJCC stage mapping and external guideline rights open. [Independent S12 proposal](04-uppergi-proposals.md) staged only. **Requires further review**.
-- **Next: Chapter 05 Small and large intestine, start with first entry.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
-- Current manual review: no substantial copied SRB passages or traced figures located in 70 reviewed bodies/24 figures/87 charts. One close factual arrangement in Upper GI and the earlier external guideline eligibility arrangement in Breast flagged; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. No live medical content changed. Remaining 293 canonical dedicated bodies, 108 SVGs and 367 charts require manual review; shared urology separate.
+- [05 Small and large intestine](05-intestine.md) — 11 bodies, five figures, 13 charts; source similarities involve conventional facts, no substantial expressive copying or apparent tracing identified. **Requires further review** for broader rights and historical issues.
+- **Next: Chapter 06 Intestinal obstruction, start with L1.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
+- Current manual review: no substantial copied SRB passages or traced figures located in 81 reviewed bodies/29 figures/100 charts. One close factual arrangement in Upper GI and the earlier external guideline eligibility arrangement in Breast flagged; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. No live medical content changed. Remaining 282 canonical dedicated bodies, 103 SVGs and 354 charts require manual review; shared urology separate.
 
 ## Method and automated screening
 
