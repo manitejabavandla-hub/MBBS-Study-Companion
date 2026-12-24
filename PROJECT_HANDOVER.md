@@ -1,5 +1,11 @@
 # MBBS Study Companion project handover
 
+## 24 December 2026 · Worker redirect fix deployed
+
+Physical iPad Brave reported lookup-transport. Reproduced in workerd with compatibility date 2026-01-15. Request construction rejects redirect error without the fetch_redirect_error flag. Reader commit 98d5fbd689bfd92649f74c6d768d01deb1b005c3 uses manual redirect mode and still rejects non-OK responses including 307. No redirect following, credential logging or relaxed checks. Tests passed 10/10, direct workerd request construction with simulated 307/403/400 responses passed, synthetic build and staging dry run passed.
+
+Updated both staging pins. Cloudflare build 74bdff55 deployed mbbs-reader-staging version 1cd8dd89-54e3-4d2c-9128-49268dbd2c35. Signed-out Google button verified. Next reload the same iPad [staging page](https://mbbs-reader-staging.manitejabavandla.workers.dev/app/) and tap Open reader to verify actual authenticated access. No physical confirmation yet. Production, billing, medical notes and annotations unchanged. Documentation follows 8ff9a5e.
+
 ## 24 December 2026 · Staging diagnostics deployed
 
 Cloudflare staging build f1ece8a7 checked out c1df62a on dev/reader-login after both staging pins were updated. Deploy succeeded for mbbs-reader-staging version 806c2e91-5a85-4ef4-aadd-835aa77611e2. Signed-out [staging](https://mbbs-reader-staging.manitejabavandla.workers.dev/app/) loaded the synthetic warning and sign-in options. Supersedes the pending deployment below. No production or billing changes. Documentation follows bcb3c0b.
