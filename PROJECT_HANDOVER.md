@@ -1,5 +1,9 @@
 # MBBS Study Companion project handover
 
+## 24 December 2026 · Direct launch replaces beta plan
+
+Owner cancelled beta. Do not launch beta or enroll testers. Reader dev/reader-login a966c05035553420ac5375812a987f2068f943e6 adds app/prepare-production.cjs and production.mjs for verified Google and email signups without invitations, two browsers and 30 minute overlap. 19 local tests passed. No deployment. Existing public reader and staging unchanged. References preserved. Owner confirmed review pending. Review source rights and clinical accuracy before recording REVIEWED_READER_REF. New Worker mbbs-reader requires separate READER_DATABASE_ID and study.sql, Firebase domain, limits, recovery and physical checks. Use app/.production.private.json, no staging or beta credentials. Public copies remain separate.
+
 ## 24 December 2026 · Closed beta storage prepared, enrollment closed
 
 Owner confirmed review pending. No medical content deployment, billing or invites. Dedicated Cloudflare D1 mbbs-reader-beta created with Asia Pacific hint. Verified progress, journals, browsers and reader_resets tables. Friends disabled. Staging remains 0ad2596. Reader branch dev/reader-login c372a15 adds separate beta builder, 0432f90bc5d335a10698be52067781490ae49ec9 supports verified email enrollment via BETA_EMAILS runtime secret. UID entry unnecessary. Google or verified email/password. 17 local tests passed with mocked authentication. See app/BETA_RELEASE.md. Await content clearance and initial consenting tester addresses. Beta Worker, Firebase domain, hosted recovery and device checks still pending. Staging build checks HEAD equality, so repin to a tested revision before any future staging rebuild.
