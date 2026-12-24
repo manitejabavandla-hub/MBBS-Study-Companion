@@ -414,11 +414,23 @@ async function openReader(){
   owner=user.uid;
   let catalog,stage="refresh";
   try{
-    await A.reload(user);
-    if(!user.emailVerified||auth.currentUser!==user)throw Error();
-    await A.getIdToken(user,true);
+    // Preload only static interface scripts. Execution waits for authorization.
+    for(const tag of document.getElementById('reader').content.querySelectorAll('script[src]')){
+      const src=new URL(tag.getAttribute('src'),location.href);
+      if(src.origin!==location.origin||document.head.querySelector('link[rel="preload"][href="'+src.href+'"]'))continue;
+      const link=document.createElement('link');
+      link.rel='preload';link.as='script';link.href=src.href;link.integrity=tag.integrity;
+      document.head.append(link);
+    }
+    // SDK refreshes expired tokens. Worker still checks Firebase on each open.
     stage='network';
-    const response=await request('open');
+    let response;
+    try{response=await request('open')}
+    catch(error){
+      if(error.message!=='session'||auth.currentUser!==user||ended)throw error;
+      await A.getIdToken(user,true);
+      response=await request('open');
+    }
     stage='catalog';
     catalog=await response.json();
     if(response.headers.get('X-Leases')==='enabled'){
