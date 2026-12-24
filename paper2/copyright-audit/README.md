@@ -8,15 +8,15 @@ Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](htt
 
 | Metric | Inventory | Manually reviewed against cited sources |
 |---|---:|---:|
-| Dedicated chapters | 32 | 3 current-body reviews |
-| Question links | 367 | 40 distinct bodies |
-| Distinct canonical answers | 363 | 40 |
-| LAQ links | 18 | 3 |
-| SAQ links | 336 | 37 |
+| Dedicated chapters | 32 | 4 current-body reviews |
+| Question links | 367 | 70 distinct bodies |
+| Distinct canonical answers | 363 | 70 |
+| LAQ links | 18 | 6 |
+| SAQ links | 336 | 64 |
 | VSAQ links | 13 | 0 |
-| SVG figures | 132 | 12 |
-| Sequential flows | 214 | 27 |
-| Branching classifications | 240 | 24 |
+| SVG figures | 132 | 24 |
+| Sequential flows | 214 | 45 |
+| Branching classifications | 240 | 42 |
 | HTML tables in answer articles | 0 | 0 |
 | Raster images or other embeds in answer articles | 0 | 0 |
 
@@ -29,8 +29,9 @@ Category denotes stored question category; answer depth is tracked separately in
 - [01 Thyroid](01-thyroid.md) — 13 bodies, three figures, 17 charts; low apparent risk against reviewed textbook pages. Overall **Requires further review** (rights chain, HAQ and historical issues).
 - [02 Parathyroid/adrenals](02-parathyroid.md) — six bodies, two figures, nine charts; low apparent risk against reviewed textbook pages. Overall **Requires further review** for the same reasons.
 - [03 Breast](03-breast.md) — 21 bodies, seven figures, 25 charts; no substantial expressive SRB copying found. **Requires further review**: AJCC full staging scheme, ACR BI-RADS summary, ASCO selection criteria arrangement; [independent proposed framing](03-breast-proposals.md) staged for owner/faculty review only.
-- **Next: Chapter 04 Upper GI, start with first entry L1.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
-- Current manual review: no substantial copied SRB passages or traced figures located in 40 reviewed bodies/12 figures/51 charts. One potential close arrangement of external guideline eligibility criteria and two standardized classification rights questions flagged in Breast; no live medical content changed. Remaining 323 canonical dedicated bodies, 120 SVGs and 403 charts require manual review; shared urology separate.
+- [04 Upper GI](04-uppergi.md) — 30 bodies, 12 figures, 36 charts; two exact normalized candidates concern standard facts, one limited close factual arrangement in S12; full AJCC stage mapping and external guideline rights open. [Independent S12 proposal](04-uppergi-proposals.md) staged only. **Requires further review**.
+- **Next: Chapter 05 Small and large intestine, start with first entry.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
+- Current manual review: no substantial copied SRB passages or traced figures located in 70 reviewed bodies/24 figures/87 charts. One close factual arrangement in Upper GI and the earlier external guideline eligibility arrangement in Breast flagged; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. No live medical content changed. Remaining 293 canonical dedicated bodies, 108 SVGs and 367 charts require manual review; shared urology separate.
 
 ## Method and automated screening
 
