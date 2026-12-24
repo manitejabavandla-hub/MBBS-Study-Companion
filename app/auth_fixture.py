@@ -168,5 +168,6 @@ def register(page):
     return email,pw
 
 def enter(page):
-    page.locator("#account-open").click()
+    if page.locator("#account-open").is_visible() and page.locator("#account-open").is_enabled():
+        page.locator("#account-open").click()
     expect(page.locator("#view")).to_be_visible(timeout=12000)

@@ -30,7 +30,13 @@ with sync_playwright() as pw:
         errors=[]
         p.on('pageerror',lambda e:errors.append(str(e)))
         p.goto('https://test.invalid/app/')
+        p.locator('#studentNav').wait_for()
+        p.reload()
+        p.locator('#studentNav').wait_for()
+        p.click('#profile')
+        expect(p.locator('#account-logout')).to_be_visible()
         p.click('#account-open')
+        p.locator('#studentNav').wait_for()
         v=p.locator('#view')
         def go(key,selector):
             p.evaluate('key=>location.hash=key',key)
@@ -77,7 +83,7 @@ with sync_playwright() as pw:
             peer=b.new_page(service_workers='block',viewport={'width':820,'height':1180})
             peer.route('**/*',route)
             peer.goto('https://test.invalid/app/#student')
-            peer.click('#account-open')
+            peer.locator('#studentNav').wait_for()
             sync(peer)
             assert peer.evaluate("read('day-demo1-LAQ1')")==p.evaluate("read('day-demo1-LAQ1')")
             peer.click('#studentNav a[href="#home"]')

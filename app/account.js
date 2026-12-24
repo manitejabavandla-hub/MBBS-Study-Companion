@@ -174,7 +174,7 @@ async function act(message, task) {
   hidePassword(); busy = true; control(); status(message);
   try { await task(); }
   catch (error) { if(!document.getElementById("entry"))return lock(); $("password").value = ""; status(friendly(error), true); }
-  finally { busy = false; control(); }
+  finally { busy = false; if(document.getElementById("entry"))control(); }
 }
 async function accountScope(uid){
   const bytes=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('mbbs-native-profile:'+uid));
@@ -193,6 +193,18 @@ function cancelDelete(){
   pendingDelete=null;
   $("delete-address").textContent="";
   if($("confirm").open)$("confirm").close();
+}
+// One navigation to account controls or a lock screen must not reopen the reader.
+const accountOnly=location.hash.startsWith('#manage/');
+if(accountOnly)history.replaceState(null,'',location.pathname+location.search+location.hash.slice(8));
+function manageAccount(){
+  history.replaceState(null,'','#manage/'+location.hash);
+  location.reload();
+}
+async function resumeReader(){
+  $('user').hidden=true;
+  status('Opening your library…');
+  await openReader();
 }
 async function start() {
   const privacy=document.getElementById("privacy");
@@ -239,6 +251,7 @@ async function start() {
       const credential = await A.signInWithPopup(auth, new A.GoogleAuthProvider());
       if (auth.currentUser?.uid !== credential.user.uid) return;
       render(credential.user); status("Signed in with Google.");
+      if(credential.user.emailVerified)await resumeReader();
     });
     $("form").onsubmit = e => {
       e.preventDefault();
@@ -251,6 +264,7 @@ async function start() {
           if (auth.currentUser?.uid !== result.user.uid) return;
           render(result.user);
           status(result.user.emailVerified ? "Signed in." : pendingVerification(result.user));
+          if(result.user.emailVerified)await resumeReader();
           return;
         }
         const {user} = await A.createUserWithEmailAndPassword(auth,email,password);
@@ -346,7 +360,12 @@ async function start() {
       if(owner&&user?.uid!==owner)return lock();
       if(!document.getElementById("entry"))return;
       clearTimeout(watchdog); $("retry").hidden = true;
+      const initial=!ready;
       ready = true; render(user);
+      if(initial&&!accountOnly&&user?.emailVerified&&!busy){
+        void act('Opening your library…',resumeReader);
+        return;
+      }
       if (!busy || !user) status(user ? (user.emailVerified ? "Signed in." : pendingVerification(user)) : "Use Google or your email address.");
     }, () => {clearTimeout(watchdog); ready=false; render(null); $("guest").hidden=true; control(); unavailable("Could not restore your session. Reload and try again.");});
 
@@ -361,7 +380,7 @@ function lock(){
   ended=true;
   document.documentElement.dataset.ended='';
   document.body.replaceChildren();
-  location.reload();
+  manageAccount();
 }
 const readerHelp=new Map([
   ['session','Sign out, then sign in again to refresh your session.'],
@@ -473,7 +492,8 @@ async function openReader(){
   const scripts=[...fragment.querySelectorAll('script')];
   for(const tag of scripts)tag.remove();
   document.body.replaceChildren(fragment);
-  document.getElementById('profile').onclick=()=>location.reload();
+  globalThis.manageAccount=manageAccount;
+  document.getElementById('profile').onclick=manageAccount;
   const hide=()=>document.documentElement.dataset.locked='';
   addEventListener('offline',lock);
   addEventListener('pagehide',hide);

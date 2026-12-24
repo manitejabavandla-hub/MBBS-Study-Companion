@@ -332,9 +332,9 @@ function menu(r){
     for(const c of catalog.chapters.filter(ch=>ch.paper===r.paper))grid.append(progressRow(row(chapterKey(c),c.title,'',c.number),c.groups));
   }else{
     view.append(el('small',surgery+' · '+paperName(r.paper),'context'),el('h1',r.c.title));
+    void fontReady(); // Start loading handwriting while choosing a category.
     for(const g of r.c.groups){
       const a=row(readingKey(r.c,g),g.type+'s · '+g.marks+' marks',groupNames[g.type]+' · '+g.count+(g.count===1?' question':' questions'));
-      a.onpointerdown=()=>fontReady();
       grid.append(progressRow(a,[g]));
     }
   }

@@ -14,6 +14,7 @@ const reply=(status,body=null)=>new Response(body,{status,headers:{
   'X-Robots-Tag':'noindex, noarchive',
   'Content-Security-Policy':"default-src 'none'; frame-ancestors 'none'; sandbox"
 }});
+const initialized=new WeakSet();
 export async function serve(request,env,pack,transport=fetch){
   const paired=env.TEST_ONLY||env.FULL_READER===true||env.PRIVATE_BETA===true;
   let step='request';
@@ -32,6 +33,9 @@ export async function serve(request,env,pack,transport=fetch){
       const asset=await env.ASSETS.fetch(publicRequest);
       const out=new Response(asset.body,asset);
       for(const [k,v] of Object.entries(policy))out.headers.set(k,v);
+      // Only fingerprinted UI assets. Documents and all /reader/ responses stay no-store.
+      if(asset.status===200 && !url.search && /^\/app\/(?:(?:account|app|workspace|notes|offline)-[a-f0-9]{16}\.js|app-[a-f0-9]{16}\.css)$/.test(path))
+        out.headers.set('Cache-Control','private, max-age=31536000, immutable');
       out.headers.delete('Access-Control-Allow-Origin');
       out.headers.delete('Set-Cookie');
       out.headers.append('Content-Security-Policy',"frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'none'");
@@ -90,8 +94,10 @@ export async function serve(request,env,pack,transport=fetch){
     }
     step='lease';
     if(env.READER_LEASES==='enabled'&&key==='open'&&!request.headers.get('x-installation'))return reject(403,'storage');
-    if(paired&&env.READER_LEASES==='enabled'&&key==='open')
+    if(paired&&env.READER_LEASES==='enabled'&&key==='open'&&!initialized.has(env.STUDY_DB)){
       await env.STUDY_DB.prepare(overlapSchema).run();
+      initialized.add(env.STUDY_DB);
+    }
     let access='allowed';
     if(env.READER_LEASES==='enabled'&&!['erase-progress','reset-browsers'].includes(key)){
       const device=request.headers.get('x-installation');

@@ -30,7 +30,7 @@ with sync_playwright() as pw:
         p.set_default_timeout(3500)
         p.on('pageerror',lambda e:print(str(e)[:130]))
         p.goto('https://test.invalid/app/')
-        p.click('#account-open')
+        p.locator('#studentNav').wait_for()
         p.get_by_label('Topic you studied').fill('Review one')
         p.get_by_text('Log study topic',exact=True).click()
         v=p.locator('#view')

@@ -205,7 +205,7 @@ def check(engine, base):
         p.click('.resume')
         q.wait_for()
         other=ctx.new_page()
-        other.goto(base)
+        other.goto(base+"#manage/")
         other.click('#account-logout')
         expect(p.locator('#account-google')).to_be_visible(timeout=12000)
         other.close()

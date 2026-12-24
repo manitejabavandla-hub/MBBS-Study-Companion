@@ -42,7 +42,7 @@ export async function studyRequest(key,request,env,id,pack,reply){
     console.info('study.aggregate.read');
     if(stats.profiles<5)return reply(200,JSON.stringify({limited:true}));
     const usage=await db.prepare('SELECT count(*) AS notebooks FROM journals').first();
-    const sessions=await db.prepare('SELECT count(*) AS active FROM browsers WHERE expires>unixepoch()').first();
+    const sessions=await db.prepare('SELECT count(DISTINCT owner) AS active FROM browsers WHERE expires>unixepoch()').first();
     return reply(200,JSON.stringify({...stats,notebooks:usage.notebooks>=5?usage.notebooks:null,active:sessions.active>=5?sessions.active:null}));
   }
   if(key==='progress'){

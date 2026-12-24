@@ -278,7 +278,7 @@ globalThis.study=(()=>{
         input.onchange=()=>{if(!input.reportValidity())return;if(!save(k,input.value))input.setCustomValidity('Storage unavailable')};
         l.append(input);panel.append(l);
       }
-      panel.append(button('Toggle warm reading paper',()=>{if(save('warm',read('warm')==='1'?0:1))document.body.classList.toggle('warm')}),button('Manage account & sign out',()=>location.reload()));
+      panel.append(button('Toggle warm reading paper',()=>{if(save('warm',read('warm')==='1'?0:1))document.body.classList.toggle('warm')}),button('Manage account & sign out',()=>globalThis.manageAccount()));
       panel.append(el('h2','Cloud & privacy'));
       if(globalThis.dualReading)panel.append(el('small','Two browsers can read together for 30 minutes. The browser that started reading first then signs out. Sync before switching.'));
       if(globalThis.releaseBrowser){
@@ -452,7 +452,7 @@ function studyCloud(panel,bank,auto=false,refresh=()=>{}){
         const s=await api.call('overview');
         out.replaceChildren();
         if(s.limited){out.textContent='Counts hidden until five profiles sync.';return}
-        for(const [label,value] of [['Synced profiles',s.profiles],['Updated in 7 days',s.weekly],['Total completions',s.finished],['Cloud notebooks',s.notebooks],['Active browser leases',s.active]]){
+        for(const [label,value] of [['Synced profiles',s.profiles],['Updated in 7 days',s.weekly],['Total completions',s.finished],['Cloud notebooks',s.notebooks],['Recently active accounts',s.active]]){
           out.append(el('div',label+' · '+(value??'Below reporting threshold')));
         }
         out.append(el('small','Aggregate pilot figures only · '+new Date().toLocaleTimeString()));

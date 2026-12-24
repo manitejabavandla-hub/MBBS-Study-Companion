@@ -26,7 +26,6 @@ with sync_playwright() as pw:
         p.set_default_timeout(4000)
         p.on('pageerror',lambda e:errors.append(str(e)))
         p.goto('https://test.invalid/app/')
-        p.click('#account-open')
         p.locator('#studentNav').wait_for()
         questions=0
         for text in pack['pages'].values():

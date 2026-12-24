@@ -66,6 +66,10 @@ test('static assets receive no student headers and enforce privacy even without 
     assert.equal(r.headers.has('cookie'),false);
     return new Response('static',{headers:{'Access-Control-Allow-Origin':'*','Set-Cookie':'test'}});
   }}};
+  for(const path of ['app-0123456789abcdef.css','workspace-0123456789abcdef.js','app.js','index.html','pages/test.json']){
+    const asset=await serve(new Request(origin+'/app/'+path),env,pack);
+    assert.match(asset.headers.get('cache-control'),path.includes('0123456789abcdef')?/immutable/:/no-store/);
+  }
   const result=await serve(req,env,pack);
   assert.equal(result.status,200);
   for(const header of ['access-control-allow-origin','set-cookie'])assert.equal(result.headers.get(header),null);
