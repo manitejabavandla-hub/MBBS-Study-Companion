@@ -1,5 +1,9 @@
 # Development handover — 24 December 2026 IST
 
+## 24 December 2026 · Prepare separate closed beta and rehearse recovery
+
+Reader dev/reader-login 0ad2596ac8928fda6678a3a7e98063f5bef64bda. Beta entry requires separate bindings, reviewed source pin and private UID list up to 20. No real content or invitations deployed. See app/BETA_RELEASE.md. Mocked full render 101 pages at 390 and 820, 543 questions each, 30 ms median local route to DOM. 15 Node tests passed, isolated SQLite restore only. Wrangler local beta dry run 487.70 KiB gzip without live bindings. Staging pin pending. Rights, clinical review, actual device checks, dedicated DB and hosted backup verification pending.
+
 ## 24 December 2026 · Sync completion dates and parallelize Firebase startup
 
 Reader dev/reader-login 2add0754e1ebf6bab71ac87b71bf7a7bef87654b. Mock Chromium 320/390/820 passed including cross-context week sync and undo. 13 service tests passed. Simulated 120 ms delay per SDK module, 5 cold runs per build median navigation to account-open 357 to 262 ms, not Google OAuth. No staging change yet. Do not deploy to production.
