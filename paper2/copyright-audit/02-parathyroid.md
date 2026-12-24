@@ -1,0 +1,16 @@
+# 02 · Parathyroids and adrenals — current-content review
+
+Snapshot: [parathyroid.html at ee22459f](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/ee22459f613809544fcd1c1b967fc8fe381895a0/paper2/parathyroid.html). Six canonical SAQ answer bodies compared, two SVG illustrations, nine charts (six sequential, three branching) visually reviewed. Printed SRB pages and supplementary Maheshwari pages listed below; SRB PDF offset +12; Maheshwari offset +17. Both books were inspected where cited by S1. No distinctive copying or substantial close paraphrase located in the reviewed bodies; no apparent trace in the figures. This is not independent proof of authorship or legal clearance.
+
+| Anchor | Printed pages | Comparison findings | Body/visual risk |
+|---|---|---|---|
+| S1 | SRB 489–496; Maheshwari 312–314 | Classification, hormone mechanism, skeletal radiographic findings and operative criteria are medical facts; reorganized investigations and treatment thresholds differ from the older SRB presentation. Compared SRB fig 7.1 p490 (anatomy), figs 7.2–7.3 p492 and Maheshwari fig 37.6 p313 (radiographs). The SVG is a simplified posterior schematic of four glands, thyroid, trachea and nerves; source uses distinct anatomical composition and more structures. No radiographs reproduced. One tree and one flow reviewed. | Low apparent risk |
+| S2 | SRB 496–497 | Conventional MEN associations and genetics; distinct grouped classification tree and preoperative phaeochromocytoma decision sequence. One tree and one flow. | Low apparent risk |
+| S3 | SRB 498–499, 502–503 | Short definition overlap is standard tumour origin/clinical terminology. Modern preparation emphasizes alpha blockade, circulating volume and appropriate beta blockade; distinct concise structure. Fig 7.5 p498 shows adrenal anatomy in separate realistic drawings; the site uses a simplified triangular cross-section over kidney with a tumour shown in medulla, distinct palette, contours and labels. One SVG and one flow reviewed. | Low apparent risk |
+| S4A | SRB 497–498 | Hypocalcaemia symptoms and calcium treatment are conventional clinical facts; emergency sequence and monitoring details grouped differently. One flow reviewed. | Low apparent risk |
+| S4B | SRB 490–493 | Severe hypercalcaemia and renal physiology facts; independent compact feedback mechanism and treatment structure. One flow reviewed. | Low apparent risk |
+| S5 | SRB 498–500 | Cushing syndrome features and standard tests overlap as facts; separates exogenous causes then ACTH-dependent/independent causes, confirmation and targeted imaging. One tree, one flow reviewed. | Low apparent risk |
+
+No seven-or-more-word contiguous candidate appeared in the extracted cited SRB pages. Candidate overlaps S1 p493, S3 p502 and S5 p500 were evaluated in context and consisted of conventional diagnostic/operative concepts rather than sustained copying. The supplementary Maheshwari pages were visually compared for S1; they are not included in the initial machine-run locator set. No medical answer was changed. No copyright-driven replacement recommended on the present evidence.
+
+**Overall: Requires further review.** Remaining common question checklist, guideline, ownership and historical version risks apply. A later clinical faculty review remains necessary.

@@ -1,0 +1,537 @@
+{
+  "commit": "ee22459f613809544fcd1c1b967fc8fe381895a0",
+  "chapters": [
+    [
+      "01",
+      "thyroid.html",
+      {
+        "entries": 13,
+        "LAQ": 2,
+        "svg": 3,
+        "figure": 3,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 11,
+        "classification": 6,
+        "other_embed": 0,
+        "SAQ": 11
+      }
+    ],
+    [
+      "02",
+      "parathyroid.html",
+      {
+        "entries": 6,
+        "SAQ": 6,
+        "svg": 2,
+        "figure": 2,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 6,
+        "classification": 3,
+        "other_embed": 0
+      }
+    ],
+    [
+      "03",
+      "breast.html",
+      {
+        "entries": 21,
+        "LAQ": 1,
+        "svg": 7,
+        "figure": 7,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 10,
+        "classification": 15,
+        "other_embed": 0,
+        "SAQ": 20
+      }
+    ],
+    [
+      "04",
+      "uppergi.html",
+      {
+        "entries": 30,
+        "LAQ": 3,
+        "svg": 12,
+        "figure": 12,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 18,
+        "classification": 18,
+        "other_embed": 0,
+        "SAQ": 27
+      }
+    ],
+    [
+      "05",
+      "intestine.html",
+      {
+        "entries": 11,
+        "SAQ": 11,
+        "svg": 5,
+        "figure": 5,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 8,
+        "classification": 5,
+        "other_embed": 0
+      }
+    ],
+    [
+      "06",
+      "obstruction.html",
+      {
+        "entries": 12,
+        "LAQ": 1,
+        "svg": 6,
+        "figure": 6,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 12,
+        "classification": 9,
+        "other_embed": 0,
+        "SAQ": 11
+      }
+    ],
+    [
+      "07",
+      "appendix.html",
+      {
+        "entries": 4,
+        "LAQ": 1,
+        "svg": 4,
+        "figure": 4,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 5,
+        "classification": 3,
+        "other_embed": 0,
+        "SAQ": 3
+      }
+    ],
+    [
+      "08",
+      "rectum.html",
+      {
+        "entries": 17,
+        "LAQ": 1,
+        "svg": 9,
+        "figure": 9,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 18,
+        "classification": 11,
+        "other_embed": 0,
+        "SAQ": 16,
+        "reused": 2
+      }
+    ],
+    [
+      "09",
+      "hernia.html",
+      {
+        "entries": 21,
+        "LAQ": 1,
+        "svg": 9,
+        "figure": 9,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 9,
+        "classification": 11,
+        "other_embed": 0,
+        "SAQ": 20
+      }
+    ],
+    [
+      "10",
+      "peritoneum.html",
+      {
+        "entries": 9,
+        "SAQ": 7,
+        "svg": 2,
+        "figure": 2,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 7,
+        "classification": 2,
+        "other_embed": 0,
+        "VSAQ": 2
+      }
+    ],
+    [
+      "11",
+      "biliary.html",
+      {
+        "entries": 21,
+        "LAQ": 2,
+        "svg": 7,
+        "figure": 7,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 12,
+        "classification": 12,
+        "other_embed": 0,
+        "SAQ": 12,
+        "VSAQ": 7
+      }
+    ],
+    [
+      "12",
+      "liver.html",
+      {
+        "entries": 12,
+        "SAQ": 12,
+        "svg": 3,
+        "figure": 3,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 8,
+        "classification": 11,
+        "other_embed": 0
+      }
+    ],
+    [
+      "13",
+      "spleen.html",
+      {
+        "entries": 6,
+        "SAQ": 6,
+        "svg": 1,
+        "figure": 1,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 3,
+        "classification": 5,
+        "other_embed": 0
+      }
+    ],
+    [
+      "14",
+      "miscellaneous.html",
+      {
+        "entries": 9,
+        "SAQ": 9,
+        "svg": 2,
+        "figure": 2,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 4,
+        "classification": 13,
+        "other_embed": 0
+      }
+    ],
+    [
+      "15",
+      "operative.html",
+      {
+        "entries": 14,
+        "SAQ": 14,
+        "svg": 5,
+        "figure": 5,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 10,
+        "classification": 6,
+        "other_embed": 0
+      }
+    ],
+    [
+      "16",
+      "fractures.html",
+      {
+        "entries": 22,
+        "SAQ": 22,
+        "svg": 9,
+        "figure": 9,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 6,
+        "classification": 21,
+        "other_embed": 0
+      }
+    ],
+    [
+      "17",
+      "nerves.html",
+      {
+        "entries": 12,
+        "SAQ": 12,
+        "svg": 4,
+        "figure": 4,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 5,
+        "classification": 3,
+        "other_embed": 0
+      }
+    ],
+    [
+      "18",
+      "upperlimb.html",
+      {
+        "entries": 16,
+        "LAQ": 2,
+        "svg": 8,
+        "figure": 8,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 6,
+        "classification": 12,
+        "other_embed": 0,
+        "SAQ": 14
+      }
+    ],
+    [
+      "19",
+      "lowerlimb.html",
+      {
+        "entries": 10,
+        "LAQ": 1,
+        "svg": 5,
+        "figure": 5,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 2,
+        "classification": 16,
+        "other_embed": 0,
+        "SAQ": 9,
+        "reused": 1
+      }
+    ],
+    [
+      "20",
+      "congenital.html",
+      {
+        "entries": 4,
+        "SAQ": 4,
+        "svg": 3,
+        "figure": 3,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 3,
+        "classification": 4,
+        "other_embed": 0
+      }
+    ],
+    [
+      "21",
+      "boneinfection.html",
+      {
+        "entries": 11,
+        "LAQ": 2,
+        "svg": 4,
+        "figure": 4,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 9,
+        "classification": 6,
+        "other_embed": 0,
+        "SAQ": 9
+      }
+    ],
+    [
+      "22",
+      "bonetumours.html",
+      {
+        "entries": 6,
+        "LAQ": 1,
+        "svg": 4,
+        "figure": 4,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 3,
+        "classification": 3,
+        "other_embed": 0,
+        "SAQ": 5
+      }
+    ],
+    [
+      "23",
+      "arthritis.html",
+      {
+        "entries": 6,
+        "SAQ": 6,
+        "svg": 2,
+        "figure": 2,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 5,
+        "classification": 4,
+        "other_embed": 0
+      }
+    ],
+    [
+      "24",
+      "softtissue.html",
+      {
+        "entries": 6,
+        "SAQ": 6,
+        "svg": 2,
+        "figure": 2,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 3,
+        "classification": 2,
+        "other_embed": 0
+      }
+    ],
+    [
+      "25",
+      "metabolic.html",
+      {
+        "entries": 5,
+        "SAQ": 5,
+        "svg": 2,
+        "figure": 2,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 1,
+        "classification": 2,
+        "other_embed": 0,
+        "reused": 1
+      }
+    ],
+    [
+      "26",
+      "amputations.html",
+      {
+        "entries": 8,
+        "SAQ": 8,
+        "svg": 2,
+        "figure": 2,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 1,
+        "classification": 5,
+        "other_embed": 0
+      }
+    ],
+    [
+      "27",
+      "regional.html",
+      {
+        "entries": 11,
+        "SAQ": 11,
+        "svg": 2,
+        "figure": 2,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 4,
+        "classification": 5,
+        "other_embed": 0
+      }
+    ],
+    [
+      "28",
+      "orthomisc.html",
+      {
+        "entries": 18,
+        "SAQ": 18,
+        "svg": 3,
+        "figure": 3,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 8,
+        "classification": 18,
+        "other_embed": 0
+      }
+    ],
+    [
+      "29",
+      "anaesthesia.html",
+      {
+        "entries": 7,
+        "SAQ": 7,
+        "svg": 1,
+        "figure": 1,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 4,
+        "classification": 4,
+        "other_embed": 0
+      }
+    ],
+    [
+      "30",
+      "oncology.html",
+      {
+        "entries": 5,
+        "SAQ": 5,
+        "svg": 2,
+        "figure": 2,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 4,
+        "classification": 4,
+        "other_embed": 0
+      }
+    ],
+    [
+      "31",
+      "radiology.html",
+      {
+        "entries": 6,
+        "SAQ": 6,
+        "svg": 2,
+        "figure": 2,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 5,
+        "classification": 0,
+        "other_embed": 0
+      }
+    ],
+    [
+      "32",
+      "aetcom.html",
+      {
+        "entries": 8,
+        "SAQ": 4,
+        "svg": 0,
+        "figure": 0,
+        "raster_img": 0,
+        "table": 0,
+        "flow": 4,
+        "classification": 1,
+        "other_embed": 0,
+        "VSAQ": 4
+      }
+    ]
+  ],
+  "totals": {
+    "LAQ": 18,
+    "SAQ": 336,
+    "VSAQ": 13
+  },
+  "reused": [
+    {
+      "file": "rectum.html",
+      "anchor": "S8",
+      "canonical_target": "rectum.html#S7"
+    },
+    {
+      "file": "rectum.html",
+      "anchor": "S13",
+      "canonical_target": "obstruction.html#S7D"
+    },
+    {
+      "file": "lowerlimb.html",
+      "anchor": "S3B",
+      "canonical_target": "upperlimb.html#S2A"
+    },
+    {
+      "file": "metabolic.html",
+      "anchor": "S4",
+      "canonical_target": "parathyroid.html#S1"
+    }
+  ],
+  "exact_normalized_body_duplicates": [],
+  "exact_asset_markup_duplicates": [
+    [
+      "hernia.html#L1/div.classification",
+      "hernia.html#S4A/div.classification"
+    ]
+  ]
+}

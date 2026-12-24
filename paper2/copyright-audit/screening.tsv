@@ -1,0 +1,368 @@
+file	anchor	source	printed_pages_screened	pdf_offset	segments	longest_exact_run	exact_candidates	near_candidates	status
+aetcom.html	S1				17	0			unverified — no parsed textbook locator
+aetcom.html	S2				18	0			unverified — no parsed textbook locator
+aetcom.html	S3				21	0			unverified — no parsed textbook locator
+aetcom.html	S4				18	0			unverified — no parsed textbook locator
+aetcom.html	V1				3	0			unverified — no parsed textbook locator
+aetcom.html	V2				3	0			unverified — no parsed textbook locator
+aetcom.html	V3				3	0			unverified — no parsed textbook locator
+aetcom.html	V4				3	0			unverified — no parsed textbook locator
+amputations.html	S1A	Maheshwari	328,329,330,331,332,333	17	17	0			screened only
+amputations.html	S1B	Maheshwari	328,329,330,331,332,333	17	17	0			screened only
+amputations.html	S2	Maheshwari	329,332	17	17	0			screened only
+amputations.html	S3	Maheshwari	330,331	17	17	0			screened only
+amputations.html	S4	Maheshwari	331,332	17	14	0			screened only
+amputations.html	S5	Maheshwari	331,332,333	17	15	0			screened only
+amputations.html	S6	Maheshwari	332,333	17	16	0			screened only
+amputations.html	S7	Maheshwari	298,332,333	17	15	0			screened only
+anaesthesia.html	S1	SRB	1133,1134,1135	12	24	0			screened only
+anaesthesia.html	S2	SRB	1133,1134,1135,1136,1137	12	13	0			screened only
+anaesthesia.html	S3	SRB	1136,1137	12	17	0			screened only
+anaesthesia.html	S4A	SRB	1136,1137	12	16	0			screened only
+anaesthesia.html	S4B	SRB	1136,1137	12	15	0			screened only
+anaesthesia.html	S5	SRB	1136,1137	12	14	0			screened only
+anaesthesia.html	S6	SRB	1135,1136,1137	12	15	0			screened only
+appendix.html	L1	SRB	928,929,930,931,932,933,934,935,936,937,938,940,941	12	74	7	7w:p928:s16	0.353:p932:s0:len18;0.353:p930:s0:len18	screened only
+appendix.html	S2	SRB	937,938	12	32	0		0.385:p937:s9:len14;0.35:p937:s0:len21	screened only
+appendix.html	S3	SRB	937,938	12	25	0		0.412:p937:s0:len18	screened only
+appendix.html	S4	SRB	935,937,938,941	12	31	0			screened only
+arthritis.html	S1	Maheshwari	286,287,288,289,290	17	20	0			screened only
+arthritis.html	S2	Maheshwari	293	17	20	0			screened only
+arthritis.html	S3	Maheshwari	288	17	17	0			screened only
+arthritis.html	S4A	Maheshwari	147,149,150,151,294	17	18	0			screened only
+arthritis.html	S4B	Maheshwari	294	17	17	0			screened only
+arthritis.html	S5	Maheshwari	295,296,297,339,340,341	17	24	0			screened only
+biliary.html	L1	SRB	631,632,633,634,635,636,637,638,640,641,642,643,644,645,656,657	12	57	0			screened only
+biliary.html	L2	SRB	675,676,677,678,679,680,681,682,683	12	61	0		0.688:p677:s12:len18;0.368:p675:s0:len20	screened only
+biliary.html	S3	SRB	623,624,656,657	12	14	0		0.643:p624:s2:len15;0.429:p656:s2:len15;0.368:p623:s4:len21	screened only
+biliary.html	S4A	SRB	646,647,648,649,650	12	43	0			screened only
+biliary.html	V4B	SRB	646,647,648	12	7	0			screened only
+biliary.html	S4C	SRB	648	12	11	0			screened only
+biliary.html	V5	SRB	636,640	12	9	0			screened only
+biliary.html	S6	SRB	634,635,636,637,638,639	12	28	0		0.455:p636:s8:len12	screened only
+biliary.html	S7A	SRB	643,644	12	21	0			screened only
+biliary.html	S7B	SRB	644,648,649,650	12	18	0			screened only
+biliary.html	S7C	SRB	636,640	12	15	0		0.455:p636:s4:len12;0.364:p640:s4:len12	screened only
+biliary.html	S8A	SRB	655,656,657,658,659	12	20	0		0.583:p658:s18:len13;0.357:p657:s4:len15	screened only
+biliary.html	V8B	SRB	643,644,645	12	9	0			screened only
+biliary.html	S9	SRB	625,626,627,628,629,630	12	29	0		0.429:p628:s0:len22;0.381:p629:s0:len22	screened only
+biliary.html	S10	SRB	693,696,697,698,699,700	12	48	0		0.385:p696:s10:len14	screened only
+biliary.html	V11A	SRB	693	12	11	0			screened only
+biliary.html	S11B	SRB	702,703,704	12	20	0			screened only
+biliary.html	V12	SRB	679	12	19	0			screened only
+biliary.html	S13	SRB	682,683,684,685	12	38	0			screened only
+biliary.html	V14	SRB	672,675,704	12	13	0		0.389:p704:s0:len19;0.389:p672:s0:len19	screened only
+biliary.html	V15	SRB	630,653,654	12	12	0			screened only
+boneinfection.html	L1	Maheshwari	168,169,170,171,172,173,174,175	17	45	0			screened only
+boneinfection.html	L2	Maheshwari	182,183,184,185,186,187,188,189,190,191,192,193,194	17	43	0			screened only
+boneinfection.html	S1	Maheshwari	171,172,173,174,175	17	19	0			screened only
+boneinfection.html	S2	Maheshwari	175	17	15	0		0.364:p175:s9:len12	screened only
+boneinfection.html	S3A	Maheshwari	169,171,172,173,174	17	16	0		0.364:p172:s0:len23	screened only
+boneinfection.html	S3B	Maheshwari	169,171,172,173,174	17	15	0			screened only
+boneinfection.html	S4	Maheshwari	175,176,177	17	17	0			screened only
+boneinfection.html	S5	Maheshwari	191,192,193,194	17	17	0			screened only
+boneinfection.html	S6A	Maheshwari	182,183,184,185,187,188,189,190,191	17	18	0			screened only
+boneinfection.html	S6B	Maheshwari	187,188,189,190,191	17	16	0			screened only
+boneinfection.html	S7	Maheshwari	182,183,184,185,199,200,201,202	17	19	0		0.455:p201:s7:len12	screened only
+bonetumours.html	L1	Maheshwari	235,236,237,238,239,240,241,242,243,244,245,246,247	17	47	0			screened only
+bonetumours.html	S2	Maheshwari	235,236	17	18	0			screened only
+bonetumours.html	S3	Maheshwari	236,237,238,239	17	17	0			screened only
+bonetumours.html	S4	Maheshwari	242,243,244	17	19	0			screened only
+bonetumours.html	S5	Maheshwari	247,248	17	18	0			screened only
+bonetumours.html	S6	Maheshwari	248,249	17	17	0			screened only
+breast.html	L1	SRB	504,505,506,507,522,523,524,525,526,527,528,529,530,531,532,533,534,535,536,537,538,539,540,541,542,543,544,545,546,547,548,549,550,551	12	133	0			screened only
+breast.html	S2	SRB	515,516,517	12	28	0			screened only
+breast.html	S3	SRB	508,509,510,511,512,513,514	12	23	0			screened only
+breast.html	S4	SRB	508,509,510	12	26	0			screened only
+breast.html	S5A	SRB	514,515,518,519	12	27	0			screened only
+breast.html	S5B	SRB	517,519,521,522,555,556	12	30	0			screened only
+breast.html	S6	SRB	519,520,521	12	34	0			screened only
+breast.html	S7	SRB	512,513	12	29	0			screened only
+breast.html	S8	SRB	524,525,526,532	12	23	0			screened only
+breast.html	S9A	SRB	533,534,535,536,537,538	12	24	0			screened only
+breast.html	S9B	SRB	507,508,533,534,535	12	27	0			screened only
+breast.html	S10A	SRB	538,539,540,541,542,543,544	12	30	0		0.364:p538:s10:len12	screened only
+breast.html	S10B	SRB	538,539,540,541,542,543,547,548,549,550	12	22	0			screened only
+breast.html	S10C	SRB	552,553,554,555	12	19	0			screened only
+breast.html	S9A-r	SRB	506,507,536,537,538,539,542,543	12	21	0			screened only
+breast.html	S9B-r	SRB	527,528,529,530,532	12	23	0			screened only
+breast.html	S10A-r	SRB	551,552	12	26	0			screened only
+breast.html	S10B-r	SRB	506,517	12	22	0		0.364:p517:s1:len12	screened only
+breast.html	S12	SRB	516,517,555	12	26	0			screened only
+breast.html	S13	SRB	517,521,522,555,556	12	29	0			screened only
+breast.html	S14	SRB	508,509,510,511,512,513,514,515,516,517,518,519,520,521,522,533,534,535,536,537,538	12	41	0			screened only
+congenital.html	S1	Maheshwari	210,211,212,213,214,215,216,217,218	17	23	0			screened only
+congenital.html	S2	Maheshwari	219,220,221,222,223,224	17	22	0		0.364:p221:s7:len23	screened only
+congenital.html	S3	Maheshwari	216,217,218	17	17	0			screened only
+congenital.html	S4	Maheshwari	220,221	17	15	0			screened only
+fractures.html	S1	Maheshwari	1,2,3,57,58	17	23	9	9w:p1:s0	0.421:p1:s0:len20	screened only
+fractures.html	S2A	Maheshwari	1,7,367	17	18	0			screened only
+fractures.html	S2B	Maheshwari	2,21,22,23,42,43	17	16	0		0.4:p21:s5:len16;0.353:p22:s0:len18;0.353:p21:s0:len18	screened only
+fractures.html	S3	Maheshwari	1,3,4,5,38	17	20	0			screened only
+fractures.html	S4	Maheshwari	10,11,12	17	18	0			screened only
+fractures.html	S5	Maheshwari	13,14,21,22,23,24	17	21	0			screened only
+fractures.html	S6A	Maheshwari	17,18,26	17	17	0			screened only
+fractures.html	S6B	Maheshwari	27,103,372	17	21	0			screened only
+fractures.html	S7A	Maheshwari	26,27,28	17	16	0		0.4:p26:s4:len16	screened only
+fractures.html	S7B	Maheshwari	26,27,28,372	17	17	0			screened only
+fractures.html	S7C	Maheshwari	26,27,28,139,141	17	17	0			screened only
+fractures.html	S8A	Maheshwari	25,26,27,139,141	17	16	0			screened only
+fractures.html	S8B	Maheshwari	25,26,27,28	17	15	0			screened only
+fractures.html	S10	Maheshwari	33,34,35,158,372	17	18	0			screened only
+fractures.html	S11	Maheshwari	2,57,58,59,109	17	17	0		0.385:p109:s3:len14	screened only
+fractures.html	S11-r	Maheshwari	44,45	17	19	0			screened only
+fractures.html	S12	Maheshwari	46,47,48	17	22	0			screened only
+fractures.html	S13A	Maheshwari	48,49,50	17	20	0			screened only
+fractures.html	S13B	Maheshwari	48,49,50	17	20	0			screened only
+fractures.html	S13B-r	Maheshwari	49,50	17	20	0			screened only
+fractures.html	S14	Maheshwari	52,53	17	21	0			screened only
+fractures.html	S15	Maheshwari	57,58,59,60	17	16	0			screened only
+hernia.html	L1	SRB	739,740,741,742,743,744,745,746,747,748,749,750,751,752,757,758,759,760,761,762	12	56	7	7w:p744:s10	0.611:p750:s4:len19;0.556:p758:s4:len19;0.556:p746:s4:len19;0.5:p758:s6:len13;0.5:p750:s6:len13;0.467:p744:s16:len18;0.438:p743:s2:len17;0.417:p745:s6:len13	screened only
+hernia.html	S2A	SRB	739,740,741,742,743,744,760,761,762,763	12	30	0		0.429:p760:s29:len15;0.381:p739:s0:len22	screened only
+hernia.html	S2B	SRB	743,744,745,746,747,748,749,755,756	12	20	0		0.467:p747:s14:len16;0.4:p745:s0:len21;0.35:p746:s0:len21	screened only
+hernia.html	S3	SRB	747,748,749,763,764	12	22	0			screened only
+hernia.html	S4A	SRB	749,750,751,752,757,758,759,760	12	23	0			screened only
+hernia.html	S4B	SRB	749,750,751,752,753,755,756,757,774,775	12	26	0			screened only
+hernia.html	S5A	SRB	742,743,749,760,761,762	12	22	0			screened only
+hernia.html	S5B	SRB	760,761,762	12	24	0			screened only
+hernia.html	S7	SRB	755,756,757,768,769,774,775	12	28	0			screened only
+hernia.html	S8A	SRB	745,746,756,763	12	18	0		0.455:p763:s3:len12;0.364:p746:s3:len12	screened only
+hernia.html	S8B	SRB	741,742,743,775	12	18	0			screened only
+hernia.html	S8C	SRB	743,761,762,775	12	21	0			screened only
+hernia.html	S8D	SRB	743,760,761,762,764,765	12	21	0			screened only
+hernia.html	S8E	SRB	743,754,756,762,763,764	12	20	0			screened only
+hernia.html	S8F	SRB	772,773	12	19	0			screened only
+hernia.html	S9A	SRB	763,764,765	12	16	0		0.562:p763:s2:len17;0.429:p763:s0:len24;0.381:p764:s0:len24	screened only
+hernia.html	S9B	SRB	763,764,765	12	28	7	7w:p764:s4	0.562:p764:s0:len18;0.438:p765:s0:len18;0.375:p763:s0:len18	screened only
+hernia.html	S10A	SRB	769,770	12	20	0			screened only
+hernia.html	S10B	SRB	769,770,771	12	20	0		0.474:p771:s0:len20	screened only
+hernia.html	S10C	SRB	770,771	12	16	0			screened only
+hernia.html	S11	SRB	766,767,768,769	12	23	0			screened only
+intestine.html	S1	SRB	573,574,575,576,577,578,579,580,581,582,583	12	44	0			screened only
+intestine.html	S2A	SRB	883,884,885,886,887	12	22	0		0.389:p883:s5:len19;0.385:p887:s21:len14	screened only
+intestine.html	S2B	SRB	855,856,857,858	12	28	0		0.389:p855:s0:len19	screened only
+intestine.html	S3	SRB	858,859,860	12	20	0		0.364:p858:s0:len12	screened only
+intestine.html	S4	SRB	866,889,892	12	24	0			screened only
+intestine.html	S5	SRB	868,869,870	12	29	0			screened only
+intestine.html	S6	SRB	892,893,894,895,896,897,898,899,900	12	38	0		0.438:p898:s29:len17	screened only
+intestine.html	S7	SRB	883,884,885,886,887,889,890,891,892,893,894	12	24	0			screened only
+intestine.html	S8	SRB	894,895,947	12	21	0			screened only
+intestine.html	S9	SRB	879,880,881,882,883	12	25	0			screened only
+intestine.html	S10	SRB	888,889,895	12	27	0			screened only
+liver.html	S1A	SRB	584,585,621	12	18	7	7w:p584:s14	0.435:p584:s14:len25;0.389:p585:s4:len19	screened only
+liver.html	S1B	SRB	586,587,588,589	12	29	0			screened only
+liver.html	S2	SRB	593,594	12	24	0			screened only
+liver.html	S3	SRB	589,590,591,592,593	12	28	0			screened only
+liver.html	S4	SRB	594,595,596,597,598	12	24	0			screened only
+liver.html	S5	SRB	599,600,601,602,603,604	12	27	9	9w:p599:s0		screened only
+liver.html	S6	SRB	615	12	26	0			screened only
+liver.html	S7	SRB	612,614,615,616,617	12	21	0			screened only
+liver.html	S8	SRB	619,620	12	22	0			screened only
+liver.html	S9A	SRB	609,620	12	19	0		0.364:p620:s13:len12	screened only
+liver.html	S9B	SRB	331,332,333	12	27	0			screened only
+liver.html	S10	SRB	620	12	21	0		0.417:p620:s0:len13	screened only
+lowerlimb.html	L1	Maheshwari	132,133,134,135,136,137	17	48	0			screened only
+lowerlimb.html	S1	Maheshwari	123,124,125,126,127,128	17	21	0			screened only
+lowerlimb.html	S2	Maheshwari	141,142,143,144	17	29	0			screened only
+lowerlimb.html	S3A	Maheshwari	147,148	17	18	0			screened only
+lowerlimb.html	S3B	Maheshwari	101,102,103,105	17	0	0			screened only
+lowerlimb.html	S3C	Maheshwari	76,77,153	17	14	0			screened only
+lowerlimb.html	S3D				19	0			unverified — no parsed textbook locator
+lowerlimb.html	S3E	Maheshwari	152,153	17	18	0			screened only
+lowerlimb.html	S4A	Maheshwari	159,160,161,162,163,164,165	17	16	0			screened only
+lowerlimb.html	S4B	Maheshwari	166	17	17	0			screened only
+metabolic.html	S1	Maheshwari	308,309,310	17	20	0			screened only
+metabolic.html	S2	Maheshwari	310,311,312	17	21	0		0.364:p311:s10:len12	screened only
+metabolic.html	S3	Maheshwari	310,311,312,313	17	17	0			screened only
+metabolic.html	S4	Maheshwari	312,313,314	17	1	0			screened only
+metabolic.html	S5	Maheshwari	314,315	17	19	0			screened only
+miscellaneous.html	S1	SRB	562	12	22	0			screened only
+miscellaneous.html	S2A	SRB	43	12	20	0			screened only
+miscellaneous.html	S2B	SRB	560,679	12	25	0		0.35:p560:s0:len21	screened only
+miscellaneous.html	S3	SRB	1178	12	21	0			screened only
+miscellaneous.html	S4A	SRB	990,1152	12	16	0			screened only
+miscellaneous.html	S4B	SRB	592,593	12	20	0			screened only
+miscellaneous.html	S5	SRB	993,994	12	21	0			screened only
+miscellaneous.html	S6	SRB	328,329	12	21	0			screened only
+miscellaneous.html	S7	SRB	328,329,1129	12	20	0			screened only
+nerves.html	S1	Maheshwari	61,62,63,64,69,70,71,72,73,74	17	14	0		0.429:p71:s0:len15	screened only
+nerves.html	S2A	Maheshwari	67,68	17	15	0		0.45:p67:s0:len21;0.412:p67:s6:len18;0.357:p67:s3:len15;0.35:p68:s0:len21	screened only
+nerves.html	S2B	Maheshwari	63,64,65,69,70,71,72,73,74,93	17	19	0			screened only
+nerves.html	S3	Maheshwari	64,67,68,71,72,73,74	17	17	0			screened only
+nerves.html	S4	Maheshwari	67,68,104	17	20	0			screened only
+nerves.html	S5	Maheshwari	63,69,70,71,72,73,74	17	19	0			screened only
+nerves.html	S6A	Maheshwari	68,69,70,71,72,73,74	17	17	0		0.652:p68:s0:len24	screened only
+nerves.html	S6B	Maheshwari	64,69,70,71,72,73,74,131	17	16	0			screened only
+nerves.html	S7	Maheshwari	63,64,69,70,71,72,73,74	17	17	0			screened only
+nerves.html	S8	Maheshwari	69,70,71,74	17	17	0		0.35:p74:s0:len21	screened only
+nerves.html	S9A	Maheshwari	67,68	17	16	0		0.357:p68:s15:len16;0.35:p67:s0:len22	screened only
+nerves.html	S9B	Maheshwari	67,68	17	16	0		0.455:p68:s2:len23;0.455:p67:s2:len23	screened only
+obstruction.html	L1	SRB	908,909,910,911,912,913,914,915,916,924,925,926,927	12	86	0			screened only
+obstruction.html	S2	SRB	922,923,924	12	30	0			screened only
+obstruction.html	S3	SRB	853,854,855,879,880,881,882,883,927	12	29	8	8w:p853:s10	0.417:p853:s9:len14	screened only
+obstruction.html	S4	SRB	924,925,926,927	12	21	0			screened only
+obstruction.html	S5	SRB	919,920,921,922	12	40	0			screened only
+obstruction.html	S6	SRB	877,878,879	12	33	0			screened only
+obstruction.html	S7A	SRB	917,918,927	12	23	0			screened only
+obstruction.html	S7B	SRB	917,918,922	12	25	0			screened only
+obstruction.html	S7C	SRB	918,919	12	31	0		0.462:p918:s0:len14	screened only
+obstruction.html	S7D	SRB	957,958	12	32	0			screened only
+obstruction.html	S8	SRB	908,909,924,925	12	27	0			screened only
+obstruction.html	S9	SRB	908,909,910,911,916,917,918,919,920,921,922,923,924,925,926,927	12	22	0			screened only
+oncology.html	S1	SRB	1126,1127,1128	12	14	0			screened only
+oncology.html	S2	SRB	1127,1128	12	16	0			screened only
+oncology.html	S3	SRB	541,1128,1129,1130	12	17	0			screened only
+oncology.html	S4	SRB	1126,1127,1128	12	18	0			screened only
+oncology.html	S5	SRB	1129,1130	12	18	0			screened only
+operative.html	S1	SRB	1153,1154	12	26	0			screened only
+operative.html	S2	SRB	41,42,515,516,517	12	22	0			screened only
+operative.html	S3	SRB	1049,1050,1157	12	24	0			screened only
+operative.html	S4	SRB	1157	12	23	0			screened only
+operative.html	S5	SRB	1157,1158,1159	12	15	0			screened only
+operative.html	S6	SRB	307,308,309	12	16	0			screened only
+operative.html	S7	SRB	933,934,935,936,940	12	23	0			screened only
+operative.html	S8	SRB	751,752,753	12	17	7	7w:p752:s0;7w:p751:s0	0.368:p752:s2:len20;0.368:p751:s2:len20	screened only
+operative.html	S9	SRB	1160,1161	12	20	0			screened only
+operative.html	S10	SRB	1161,1162,1163	12	20	0			screened only
+operative.html	S11	SRB	749,750,751,752,753,757,758	12	16	0		0.385:p750:s5:len14;0.364:p757:s7:len12;0.364:p753:s7:len12;0.364:p751:s7:len12	screened only
+operative.html	S12	SRB	1155	12	18	0			screened only
+operative.html	S13	SRB	485,656,657	12	17	0			screened only
+operative.html	S14	SRB	483,503,790	12	20	0			screened only
+orthomisc.html	S1	Maheshwari	279	17	16	0			screened only
+orthomisc.html	S2A	Maheshwari	297,298,299	17	16	0			screened only
+orthomisc.html	S2B	Maheshwari	262,283,284,285	17	15	0			screened only
+orthomisc.html	S2C	Maheshwari	283,284,285	17	20	0		0.5:p284:s0:len13	screened only
+orthomisc.html	S2D	Maheshwari	280,281,282,283	17	18	0			screened only
+orthomisc.html	S3A	Maheshwari	230,231,232	17	17	0			screened only
+orthomisc.html	S3B	Maheshwari	230,231,232	17	14	0			screened only
+orthomisc.html	S4	Maheshwari	226,227,228,229,332,333	17	18	0			screened only
+orthomisc.html	S5A	Maheshwari	334,335,336,337	17	16	0			screened only
+orthomisc.html	S5B	Maheshwari	78,338,339,340,341	17	18	0			screened only
+orthomisc.html	S6	Maheshwari	7,170,241,247	17	17	0			screened only
+orthomisc.html	S7	Maheshwari	348,353,354	17	14	0			screened only
+orthomisc.html	S8	Maheshwari	151,152,356	17	13	0			screened only
+orthomisc.html	S9	Maheshwari	80,81,82,228,229,331	17	16	0			screened only
+orthomisc.html	S10	Maheshwari	81,301,303,304,305,306	17	16	0			screened only
+orthomisc.html	S11	Maheshwari	81,261,306	17	13	0			screened only
+orthomisc.html	S12	Maheshwari	301,326	17	13	0			screened only
+orthomisc.html	S13	Maheshwari	199,200,201	17	17	0			screened only
+parathyroid.html	S1	SRB	489,490,491,492,493,494,495,496	12	35	0		0.5:p493:s23:len15	screened only
+parathyroid.html	S2	SRB	496,497	12	21	0			screened only
+parathyroid.html	S3	SRB	498,499,502,503	12	28	0		0.462:p502:s0:len14	screened only
+parathyroid.html	S4A	SRB	497,498	12	26	0			screened only
+parathyroid.html	S4B	SRB	490,491,492,493	12	30	0			screened only
+parathyroid.html	S5	SRB	498,499,500	12	38	0		0.562:p500:s25:len17	screened only
+peritoneum.html	S1	SRB	557,558,559,560,561,562,563,564	12	36	0			screened only
+peritoneum.html	S2	SRB	567,568,569	12	22	0			screened only
+peritoneum.html	S3A	SRB	558,564,617,618	12	23	0		0.444:p564:s0:len19	screened only
+peritoneum.html	S3B	SRB	572,939	12	20	0			screened only
+peritoneum.html	S4	SRB	569,570	12	28	0		0.368:p569:s0:len20	screened only
+peritoneum.html	S6A	SRB	570,734	12	19	0		0.357:p734:s4:len15	screened only
+peritoneum.html	S6B	SRB	730,731,732	12	16	0			screened only
+peritoneum.html	V1	SRB	563,564	12	5	0			screened only
+peritoneum.html	V5	SRB	732,733	12	6	0		0.364:p732:s0:len12	screened only
+radiology.html	S1	SRB	781,1138,1139,1140	12	24	0			screened only
+radiology.html	S2	SRB	1140,1141,1142	12	20	0			screened only
+radiology.html	S3	SRB	626,648,675,1142	12	22	0			screened only
+radiology.html	S4	SRB	1142,1143	12	21	0			screened only
+radiology.html	S5	SRB	1143	12	20	0			screened only
+radiology.html	S6	SRB	1140	12	18	0			screened only
+rectum.html	L1	SRB	942,943,945,946,947,948,949,950,951,952	12	78	0		0.462:p943:s11:len14	screened only
+rectum.html	S1	SRB	945,946	12	21	0		0.409:p945:s0:len23	screened only
+rectum.html	S2	SRB	901,902,903,904,905	12	30	0			screened only
+rectum.html	S3	SRB	953,954,955,956,957	12	27	0			screened only
+rectum.html	S4	SRB	961,962,963,964,965,966,967,968	12	39	0			screened only
+rectum.html	S5A	SRB	970,971,972	12	23	0			screened only
+rectum.html	S5B	SRB	970,971,972	12	23	0		0.381:p971:s0:len22	screened only
+rectum.html	S6	SRB	971,972,973,974,975,976	12	29	0		0.5:p971:s0:len17;0.357:p975:s27:len15	screened only
+rectum.html	S7	SRB	968,969,970	12	34	0			screened only
+rectum.html	S8	SRB	968,969,970	12	0	0			screened only
+rectum.html	S9	SRB	958,959,960,961	12	25	0			screened only
+rectum.html	S10	SRB	980	12	26	0			screened only
+rectum.html	S11	SRB	980	12	22	0			screened only
+rectum.html	S12	SRB	952	12	21	0			screened only
+rectum.html	S13	SRB	957,958	12	0	0			screened only
+rectum.html	S14	SRB	945,946,947,948,961,962,963,964,980,981,982,983	12	25	0			screened only
+rectum.html	S15	SRB	981,982,983	12	25	0			screened only
+regional.html	S1	Maheshwari	316,317	17	16	0			screened only
+regional.html	S2	Maheshwari	316,317	17	18	0			screened only
+regional.html	S3	Maheshwari	247,248,317,318	17	16	0			screened only
+regional.html	S4	Maheshwari	317	17	16	0			screened only
+regional.html	S5	Maheshwari	318,319,323	17	18	0			screened only
+regional.html	S6	Maheshwari	321,322	17	18	0			screened only
+regional.html	S7	Maheshwari	326	17	17	0			screened only
+regional.html	S8	Maheshwari	326,327	17	16	0			screened only
+regional.html	S9A	Maheshwari	76,77,324,325	17	14	0			screened only
+regional.html	S9B	Maheshwari	324,325	17	15	0			screened only
+regional.html	S10	Maheshwari	318,319	17	17	0			screened only
+softtissue.html	S1	Maheshwari	301,302,305,306	17	21	0		0.429:p302:s5:len15	screened only
+softtissue.html	S2	Maheshwari	302,303,305	17	16	0		0.435:p303:s0:len24	screened only
+softtissue.html	S3	Maheshwari	302,305	17	19	0			screened only
+softtissue.html	S4	Maheshwari	303,304	17	18	0		0.667:p303:s0:len16;0.6:p304:s0:len16	screened only
+softtissue.html	S5	Maheshwari	303,306	17	18	0		0.353:p303:s5:len18	screened only
+softtissue.html	S6	Maheshwari	301,302,304,305	17	18	0			screened only
+spleen.html	S1	SRB	661,662,663,664	12	27	0			screened only
+spleen.html	S1K	SRB	662	12	16	0			screened only
+spleen.html	S2	SRB	664,665,666,667,668,669,670	12	19	0			screened only
+spleen.html	S3	SRB	671	12	21	0			screened only
+spleen.html	S4	SRB	665,671	12	23	0			screened only
+spleen.html	S5	SRB	661,670	12	19	0			screened only
+thyroid.html	L1	SRB	443,444,445,450,458,459,460,461,462,463,464,465,466,467,479,480,481,482,483,484,485,486	12	96	0		0.417:p480:s16:len13;0.417:p445:s16:len13;0.364:p445:s0:len12	screened only
+thyroid.html	L2	SRB	450,451,452,453,454,455,456,457,458,464,465,466,479,480,481,482,483,484,485,486	12	78	0			screened only
+thyroid.html	S1A	SRB	443,445,446,447	12	32	0			screened only
+thyroid.html	S1B	SRB	443,445,446,447,448	12	28	0		0.4:p447:s9:len12	screened only
+thyroid.html	S1C	SRB	447,448	12	28	0		0.417:p448:s25:len13	screened only
+thyroid.html	S2A	SRB	445,449,458,459,460,461,462,463,485	12	23	0			screened only
+thyroid.html	S2B	SRB	446,447,448,449,453,454,455,456,457,458,459,466	12	21	0			screened only
+thyroid.html	S3	SRB	453,454,455,456,457	12	34	0		0.643:p454:s0:len15	screened only
+thyroid.html	S4	SRB	467,468,469,470,472,473,474	12	27	0		0.417:p472:s0:len13	screened only
+thyroid.html	S5	SRB	478,485	12	29	0			screened only
+thyroid.html	S6A	SRB	483,484	12	28	0			screened only
+thyroid.html	S6B	SRB	479,480,481,482,483,484,485	12	24	0			screened only
+thyroid.html	S7	SRB	464,465,466,483,484,485	12	28	0			screened only
+uppergi.html	L1	SRB	776,777,778,779,780,781,787,788,789,790,791,792,793,794,795,796,797,798,799,800,801,802	12	75	0			screened only
+uppergi.html	L2	SRB	816,817,818,819,820,821,822,823,824	12	68	0		0.5:p816:s2:len14;0.417:p821:s0:len13	screened only
+uppergi.html	L3	SRB	734,835,836,837,838,839,840,841,842,843,844,845,846,849,850	12	99	7	7w:p838:s87		screened only
+uppergi.html	S4	SRB	778,781,782,783,784,785,786,787	12	28	0			screened only
+uppergi.html	S5	SRB	785,786,787	12	23	0		0.429:p786:s0:len15;0.357:p785:s0:len15	screened only
+uppergi.html	S6	SRB	787,788	12	24	0			screened only
+uppergi.html	S7A	SRB	779,780,791	12	23	0		0.375:p791:s0:len17	screened only
+uppergi.html	S7B	SRB	788,789,790,791	12	28	0			screened only
+uppergi.html	S7C	SRB	779,780,781,789,790,796,797	12	19	0			screened only
+uppergi.html	S8A	SRB	779,780,781,786,787,791,792,793	12	27	0			screened only
+uppergi.html	S8B	SRB	793,794,795	12	28	0			screened only
+uppergi.html	S9	SRB	793,802,803	12	24	0			screened only
+uppergi.html	S10	SRB	1114,1115,1116	12	26	0			screened only
+uppergi.html	S11	SRB	793,794,795	12	22	0			screened only
+uppergi.html	S12	SRB	804,805,806	12	19	7	7w:p805:s12		screened only
+uppergi.html	S13A	SRB	610,611,612,613,614,615,824,825,826,827,828	12	25	0			screened only
+uppergi.html	S13B	SRB	816,817,818,824,825,826,827,828	12	28	0		0.389:p826:s0:len19;0.389:p816:s0:len19	screened only
+uppergi.html	S14	SRB	805,818,851	12	22	0		0.636:p818:s0:len12;0.545:p851:s0:len12;0.455:p805:s3:len12	screened only
+uppergi.html	S15	SRB	793,824,825,826,827,828	12	21	0			screened only
+uppergi.html	S16A	SRB	818,819,820,835,836,837,838,839,840,841,842,843,844,845,846	12	35	0			screened only
+uppergi.html	S16B	SRB	813,814,815,818,819,820	12	26	0			screened only
+uppergi.html	S17	SRB	848,849	12	27	0		0.364:p848:s0:len12	screened only
+uppergi.html	S18	SRB	831,832	12	24	0			screened only
+uppergi.html	S19	SRB	811,812	12	24	0			screened only
+uppergi.html	S20	SRB	100,101,102,103	12	20	0			screened only
+uppergi.html	S21	SRB	828,829,830,831	12	26	0			screened only
+uppergi.html	S22A	SRB	837,838,839,840,841,842,843,844,845	12	22	0			screened only
+uppergi.html	S22B	SRB	839,840,841,845	12	21	0		0.545:p841:s4:len12;0.4:p841:s0:len16;0.364:p841:s3:len12	screened only
+uppergi.html	S22C	SRB	839,840,841	12	24	0			screened only
+uppergi.html	S23	SRB	827	12	26	0			screened only
+upperlimb.html	L1	Maheshwari	96,97,98,99,100,101,102,103,107	17	51	0		0.455:p98:s12:len12;0.385:p98:s37:len14	screened only
+upperlimb.html	L2	Maheshwari	111,112,113,114,116	17	51	0			screened only
+upperlimb.html	S1A	Maheshwari	89,90,91,92,95	17	23	0		0.429:p90:s0:len15	screened only
+upperlimb.html	S1B	Maheshwari	90,91,92	17	19	0			screened only
+upperlimb.html	S1C	Maheshwari	304,305	17	19	0			screened only
+upperlimb.html	S1D	Maheshwari	224	17	17	0			screened only
+upperlimb.html	S2A	Maheshwari	101,102,103,105	17	16	0			screened only
+upperlimb.html	S2B	Maheshwari	47,48,101,102,103	17	21	0			screened only
+upperlimb.html	S3A	Maheshwari	108,109,110,111	17	18	0			screened only
+upperlimb.html	S3B	Maheshwari	108,109,110,111	17	17	0			screened only
+upperlimb.html	S3C	Maheshwari	111,112,113,114	17	16	0			screened only
+upperlimb.html	S3D	Maheshwari	108,109,110,111	17	17	0			screened only
+upperlimb.html	S3E	Maheshwari	115,116,122	17	18	0		0.417:p115:s2:len13	screened only
+upperlimb.html	S4	Maheshwari	89,90,97,98,108,109,110,111,112,113,114,115,116	17	13	0		0.476:p115:s0:len22;0.381:p113:s0:len22	screened only
+upperlimb.html	S5A	Maheshwari	117,118	17	18	0		0.5:p117:s0:len21;0.35:p118:s0:len21	screened only
+upperlimb.html	S5B	Maheshwari	118,119	17	16	0		0.35:p119:s0:len21;0.35:p118:s0:len21	screened only
