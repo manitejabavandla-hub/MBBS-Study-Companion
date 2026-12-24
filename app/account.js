@@ -374,7 +374,7 @@ const readerHelp=new Map([
   ['refresh','Firebase could not refresh your sign-in. Sign out and sign back in.'],
   ['record','The server could not confirm the Firebase account record.'],
   ['claims','The server could not confirm this session. Sign out and sign back in.'],
-  ...['host','body','encoding','limits','lookup','database','lease','catalog','request'].map(code=>[code,'Staging could not open the reader. Report this code to the developer.'])
+  ...['host','body','encoding','limits','lookup','lookup-transport','lookup-timeout','lookup-403','lookup-429','lookup-5xx','lookup-http','lookup-json','lookup-users','database','lease','catalog','request'].map(code=>[code,'Staging could not open the reader. Report this code to the developer.'])
 ]);
 async function request(key,payload){
   const user=auth.currentUser;

@@ -6,14 +6,28 @@ export async function firebaseIdentity(header,key,transport=fetch,now=Math.floor
   if(!header||header.length>8192)return null;
   const token=/^Bearer ([\w-]+\.[\w-]+\.[\w-]+)$/.exec(header)?.[1];
   if(!token)return null;
-  stage("lookup");
-  const result=await transport("https://identitytoolkit.googleapis.com/v1/accounts:lookup?key="+encodeURIComponent(key),{
-    method:"POST",redirect:"error",headers:{"Content-Type":"application/json"},
-    body:JSON.stringify({idToken:token}),signal:AbortSignal.timeout(5500)
-  });
-  if(result.status===400||result.status===401){stage("session");return null}
-  if(!result.ok)throw Error("Firebase unavailable");
-  const {users}=await result.json();
+  stage("lookup-transport");
+  const controller=new AbortController();
+  const timer=setTimeout(()=>controller.abort(),5500);
+  let users;
+  try{
+    const result=await transport("https://identitytoolkit.googleapis.com/v1/accounts:lookup?key="+encodeURIComponent(key),{
+      method:"POST",redirect:"error",headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({idToken:token}),signal:controller.signal
+    });
+    if(result.status===400||result.status===401){stage("session");return null}
+    if(!result.ok){
+      stage(result.status===403?"lookup-403":result.status===429?"lookup-429":
+        result.status>=500?"lookup-5xx":"lookup-http");
+      throw Error("Firebase unavailable");
+    }
+    stage("lookup-json");
+    users=(await result.json())?.users;
+  }catch(error){
+    if(controller.signal.aborted||error?.name==="TimeoutError")stage("lookup-timeout");
+    throw Error("Firebase unavailable");
+  }finally{clearTimeout(timer)}
+  stage("lookup-users");
   if(!Array.isArray(users)||users.length!==1)return null;
   stage("record");
   const user=users[0];

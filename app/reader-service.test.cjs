@@ -15,6 +15,7 @@ async function read(key,options={}){
     options.onLookup?.();
     assert.equal(url,'https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=fixture');
     assert.equal(JSON.parse(init.body).idToken,token);
+    if(options.upstream)return options.upstream(init);
     return Response.json({users:[{...student,...options.user}]},{status:options.status||200});
   });
   assert.equal(result.headers.get('strict-transport-security'),'max-age=31536000');
@@ -168,7 +169,7 @@ test('staging reports coarse reader failures without identifiers or relaxed chec
     [{origin:'https://other.example'},'origin'],
     [{claim:{aud:'other'}},'claims'],
     [{user:{emailVerified:false}},'record'],
-    [{status:400},'session'],[{status:503},'lookup'],
+    [{status:400},'session'],[{status:503},'lookup-5xx'],
     [{env:{...env,STAGING_UID:'different'}},'account'],
     [{env:{...env,READER_LEASES:'enabled'}},'storage']
   ]){
@@ -177,4 +178,50 @@ test('staging reports coarse reader failures without identifiers or relaxed chec
     assert.equal(r.headers.get('X-Reader-Status'),expected);
   }
   assert.equal((await read('open',{anonymous:true})).headers.has('X-Reader-Status'),false);
+});
+
+test('lookup diagnostics stay fixed and staging-only on upstream failures',async()=>{
+  const env={TEST_ONLY:true,STAGING_UID:'student'};
+  const ui=require('node:fs').readFileSync(__dirname+'/account.js','utf8');
+  for(const [code,upstream] of [
+    ['403',()=>new Response('private',{status:403})],
+    ['429',()=>new Response('private',{status:429})],
+    ['5xx',()=>new Response('private',{status:502})],
+    ['http',()=>new Response('private',{status:404})],
+    ['json',()=>new Response('private')],
+    ['users',()=>Response.json({users:[]})],
+    ['users',()=>Response.json({users:[student,student]})],
+    ['transport',()=>{throw Error('private')}],
+    ['timeout',()=>{throw new DOMException('private','TimeoutError')}]
+  ]){
+    const r=await read('open',{env,upstream});
+    assert.equal(r.status,code==='users'?401:503);
+    assert.equal(r.headers.get('X-Reader-Status'),'lookup-'+code);
+    assert.ok(ui.includes("'lookup-"+code+"'"));
+    const normal=await read('open',{upstream});
+    assert.equal(normal.ok,false);
+    assert.equal(normal.headers.has('X-Reader-Status'),false);
+  }
+});
+
+test('lookup deadline cancels a stalled request and clears its timer',async t=>{
+  t.mock.timers.enable({apis:['setTimeout']});
+  const {firebaseIdentity}=await import('./identity.mjs');
+  let stage,signal;
+  const stalled=(_,init)=>new Promise((resolve,reject)=>{
+    signal=init.signal;
+    signal.addEventListener('abort',()=>reject(Error('private')));
+  });
+  const pending=firebaseIdentity('Bearer test.fixture.test','fixture',stalled,now,s=>{stage=s});
+  t.mock.timers.tick(5499);
+  assert.equal(signal.aborted,false);
+  t.mock.timers.tick(1);
+  await assert.rejects(pending,/Firebase unavailable/);
+  assert.equal(stage,'lookup-timeout');
+  await firebaseIdentity('Bearer test.fixture.test','fixture',async(_,init)=>{
+    signal=init.signal;
+    return new Response(null,{status:401});
+  });
+  t.mock.timers.tick(6000);
+  assert.equal(signal.aborted,false);
 });
