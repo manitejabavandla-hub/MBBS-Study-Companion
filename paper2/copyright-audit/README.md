@@ -1,22 +1,22 @@
 # Surgery Paper II — copyright and originality audit
 
-**Status: in progress.** First review 24 December 2026 (IST). Dedicated audit-only branch; no changes to live answers, Paper I, global licence, navigation, application or history. This is not legal clearance, a plagiarism certificate or faculty sign-off.
+**Status: in progress.** First and second reviews 24 December 2026 (IST). Dedicated audit-only branch; no changes to live answers, Paper I, global licence, navigation, application or history. This is not legal clearance, a plagiarism certificate or faculty sign-off.
 
 ## Snapshot and verified inventory
 
-Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/tree/ee22459f613809544fcd1c1b967fc8fe381895a0/paper2) · [Live Paper II](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/). Retrieved 38 live documents (32 chapters, index, three root pages and two staging files): HTTP 200 and byte-for-byte matches to snapshot, recorded in [live.tsv](live.tsv). This verifies publication of those documents, not all routes in the redesign or legal rights.
+Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/tree/ee22459f613809544fcd1c1b967fc8fe381895a0/paper2) · [Live Paper II](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/). Rechecked during the second review: retrieved 38 live documents (32 chapters, index, three root pages and two staging files): HTTP 200 and byte-for-byte matches to snapshot, recorded in [live.tsv](live.tsv). This verifies publication of those documents, not all routes in the redesign or legal rights.
 
 | Metric | Inventory | Manually reviewed against cited sources |
 |---|---:|---:|
-| Dedicated chapters | 32 | 2 current-body reviews |
-| Question links | 367 | 19 distinct bodies |
-| Distinct canonical answers | 363 | 19 |
-| LAQ links | 18 | 2 |
-| SAQ links | 336 | 17 |
+| Dedicated chapters | 32 | 3 current-body reviews |
+| Question links | 367 | 40 distinct bodies |
+| Distinct canonical answers | 363 | 40 |
+| LAQ links | 18 | 3 |
+| SAQ links | 336 | 37 |
 | VSAQ links | 13 | 0 |
-| SVG figures | 132 | 5 |
-| Sequential flows | 214 | 17 |
-| Branching classifications | 240 | 9 |
+| SVG figures | 132 | 12 |
+| Sequential flows | 214 | 27 |
+| Branching classifications | 240 | 24 |
 | HTML tables in answer articles | 0 | 0 |
 | Raster images or other embeds in answer articles | 0 | 0 |
 
@@ -28,8 +28,9 @@ Category denotes stored question category; answer depth is tracked separately in
 - [Question/asset inventory](inventory.tsv) and [summary](inventory-summary.json): stable IDs, fragments, source page locators, canonical links and SHA-256 evidence.
 - [01 Thyroid](01-thyroid.md) — 13 bodies, three figures, 17 charts; low apparent risk against reviewed textbook pages. Overall **Requires further review** (rights chain, HAQ and historical issues).
 - [02 Parathyroid/adrenals](02-parathyroid.md) — six bodies, two figures, nine charts; low apparent risk against reviewed textbook pages. Overall **Requires further review** for the same reasons.
-- **Next: Chapter 03 Breast, start with first entry L1.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
-- Current manual review: zero identified substantial copied passages, close paraphrases or traced figures in the 19 reviewed bodies/5 figures/26 charts. No replacement needed for those on present evidence. Remaining 344 canonical dedicated bodies, 127 SVGs and 428 charts require manual review; shared urology separate.
+- [03 Breast](03-breast.md) — 21 bodies, seven figures, 25 charts; no substantial expressive SRB copying found. **Requires further review**: AJCC full staging scheme, ACR BI-RADS summary, ASCO selection criteria arrangement; [independent proposed framing](03-breast-proposals.md) staged for owner/faculty review only.
+- **Next: Chapter 04 Upper GI, start with first entry L1.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
+- Current manual review: no substantial copied SRB passages or traced figures located in 40 reviewed bodies/12 figures/51 charts. One potential close arrangement of external guideline eligibility criteria and two standardized classification rights questions flagged in Breast; no live medical content changed. Remaining 323 canonical dedicated bodies, 120 SVGs and 403 charts require manual review; shared urology separate.
 
 ## Method and automated screening
 
