@@ -8,7 +8,7 @@ def route(r):
     u=r.request.url.split('?')[0]
     if 'gstatic.com/' in u:
         return r.fulfill(content_type='text/javascript',headers={'Access-Control-Allow-Origin':'*'},body="""export const initializeApp=()=>({}),getAuth=()=>({currentUser:{emailVerified:true,uid:'demo',displayName:'Demo User'}}),onAuthStateChanged=(a,f)=>f(a.currentUser),reload=async()=>{},getIdToken=async()=>'demo'""")
-    if u.endswith('/reader/open'):return r.fulfill(json=pack['catalog'],headers={'X-Study':'student'})
+    if u.endswith('/reader/open'):return r.fulfill(json=dict(pack['catalog'],personalCopy=True),headers={'X-Study':'student'})
     if '/reader/pages/' in u:return r.fulfill(body=pack['pages'][u.split('/reader/')[1]],content_type='application/json')
     if '/app/' in u:
         f=root/'app'/(u.split('/app/')[1] or 'index.html')

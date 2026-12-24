@@ -324,6 +324,7 @@ function revisionView(r){
 function menu(r){
   const grid=el('div','','grid');
   if(!r.paper){
+    if(catalog.personalCopy)view.append(el('small','Personal review copy · Unreviewed study material','context'));
     view.append(el('h1',surgery),link(globalThis.study?'due':'revision/marked',globalThis.study?'Revision ›':'Revision mode ›','revisionLink'));
     for(const p of [1,2])grid.append(progressRow(row('surgery/'+p,paperName(p),'',p===1?'I':'II'),catalog.chapters.filter(c=>c.paper===p).flatMap(c=>c.groups)));
   }else if(!r.c){

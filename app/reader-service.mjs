@@ -60,6 +60,17 @@ export async function serve(request,env,pack,transport=fetch){
     step='lookup';
     const identity=await firebaseIdentity(header,pack.apiKey,transport,undefined,code=>{step=code});
     if(!identity)return reject(401,step);
+    // Decide separately on every request. Never mutate the shared Worker pack.
+    if(env.PERSONAL_READER==='1'){
+      const owner=env.READER_OWNER_UID;
+      if(!owner||identity.uid!==owner){
+        if(Object.hasOwn(pack.pages,key))return reply(404);
+        pack={catalog:{planner:true,subject:'General Surgery',ref:'planner-only-v1',chapters:[]},pages:{}};
+        env={...env,STUDY_PILOT:'disabled'};
+      }else if(key==='open'){
+        pack={...pack,catalog:{...pack.catalog,personalCopy:true}};
+      }
+    }
     if(env.TEST_ONLY&&(!env.STAGING_UID||identity.uid!==env.STAGING_UID&&!(env.FRIENDS_PILOT==="enabled"&&identity.uid===env.STAGING_FRIEND_UID)))return reject(403,'account');
     if(env.PRIVATE_BETA===true){
       const uids=typeof env.BETA_UIDS==='string'&&env.BETA_UIDS?env.BETA_UIDS.split(','):[];

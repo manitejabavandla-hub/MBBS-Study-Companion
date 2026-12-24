@@ -213,6 +213,11 @@ globalThis.study=(()=>{
     const countdown=days===null?'Set your exam date':days<0?'Update your exam date':days===0?'Exam day':days+' days to your exam';
     const panel=el('section','','studyPanel');
     view.append(el('small',key==='home'?'STUDY PROGRESS':'MBBS COMPANION','context'),el('h1',key==='home'?'Your week':names[key]),panel);
+    if(catalog.personalCopy&&items.length&&['due','notebook'].includes(key)){
+      const topics=el('details');
+      topics.append(el('summary','Personal study topics · '+items.length));
+      panel.append(topics);personalTopics(topics,key,today,items);
+    }
     if(catalog.planner&&['due','notebook'].includes(key))return personalTopics(panel,key,today,items);
     function card(to,title,detail){panel.append(row(to,title,detail))}
     if(key==='home'){
@@ -248,8 +253,11 @@ globalThis.study=(()=>{
         summary.textContent=completed.size+' of '+bank.length+' questions completed overall';
         meter.max=bank.length||1;meter.value=completed.size;
       }
-      if(catalog.planner){
-        meter.remove();summary.remove();
+      if(catalog.personalCopy){
+        panel.prepend(link('surgery','General Surgery · Papers I & II ›','revisionLink'),el('small','Personal review copy · Medical review pending'));
+      }
+      if(catalog.planner||catalog.personalCopy){
+        if(catalog.planner){meter.remove();summary.remove()}
         personalTopics(panel,key,today,items);
       }
       render();

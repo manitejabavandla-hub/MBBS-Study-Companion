@@ -351,3 +351,5 @@ html[data-locked] body,html[data-locked] dialog{visibility:hidden!important}
 .activityWeek progress{accent-color:#168479}
 .studyPanel .developerCredit{margin:0;text-align:left}
 .studyPanel strong{overflow-wrap:anywhere}.studyPanel form,.studyPanel section{min-width:0}.studyPanel>section{margin:0;padding:14px 0;border-top:1px solid var(--rule);border-radius:0}
+#mbbs-account .account-password-row input{flex:1;min-width:0}
+#account-show{flex:none;white-space:nowrap}

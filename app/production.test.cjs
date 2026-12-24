@@ -55,3 +55,10 @@ test('planner does not authorize any medical release',()=>{
  assert.equal(c.vars.PLANNER_ONLY,'1');
  assert.ok(!('REVIEWED_READER_REF' in c.vars));
 });
+test('personal review never declares medical content cleared for distribution',()=>{
+ const e={PERSONAL_READER:'1',READER_DATABASE_ID:crypto.randomUUID()};
+ assert.equal(config(e).vars.PERSONAL_READER,'1');
+ assert.ok(!config(e).vars.REVIEWED_READER_REF);
+ assert.throws(()=>config({...e,PLANNER_ONLY:'1'}));
+ assert.throws(()=>config({...e,REVIEWED_READER_REF:env.REVIEWED_READER_REF}));
+});

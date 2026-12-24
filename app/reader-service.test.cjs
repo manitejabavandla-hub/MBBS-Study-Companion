@@ -315,3 +315,17 @@ test('closed pilot checks enrollment on every private request and requires activ
   env.BETA_UIDS='peer';
   for(const key of [page,'open','pulse','progress','journal'])assert.equal((await read(key,{installation,env})).status,403);
 });
+test('personal medical edition requires an exact verified owner on every request',async()=>{
+  const env={PERSONAL_READER:'1',READER_OWNER_UID:'student'};
+  const owner={env,user:{email:'Owner@example.org'}};
+  assert.equal((await (await read('open',owner)).json()).personalCopy,true);
+  assert.equal(await (await read(page,owner)).text(),'private answer');
+  for(const options of [{env,user:{localId:'other',email:'owner@example.org'},claim:{sub:'other'}},{env:{PERSONAL_READER:'1'},user:{email:'owner@example.org'}}]){
+    const res=await read('open',options);
+    assert.equal(res.headers.has('X-Study'),false);
+    assert.deepEqual((await res.json()).chapters,[]);
+    assert.equal((await read(page,options)).status,404);
+  }
+  assert.equal((await read(page,{env,user:{email:'owner@example.org',emailVerified:false}})).status,401);
+  assert.equal(await (await read(page,owner)).text(),'private answer');
+});

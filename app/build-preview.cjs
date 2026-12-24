@@ -13,6 +13,12 @@ function emit(catalog,assets,out){
   for(const name of ['manifest.webmanifest','180.png','192.png','512.png','icon.svg'])
     assets.set(name,fs.readFileSync(path.join(root,name)));
   let index=text('index.html');
+  if(process.env.PERSONAL_READER==='1'){
+    index=index.replace('Test reader · 23 December 2026','MBBS Companion').replace('Open reader','Open app')
+      .replace('<section id="mbbs-account"','<p>Plan your study week and track revision. Medical papers are under review.</p><section id="mbbs-account"')
+      .replace('your pilot organiser','the developer via @manitejaa.b')
+      .replace('Annotations remain on this device after sign-out. Optional sync is in Profile.', 'Personal topics stay on this device after sign-out.');
+  }
   if(catalog.planner){
     index=index.replace('Open reader','Open app').replace('<section id="mbbs-account"', '<p>Track your study week and plan revisions. Medical notes are coming soon.</p><section id="mbbs-account"')
       .replace('Test reader · 23 December 2026','Study planner · 24 December 2026')

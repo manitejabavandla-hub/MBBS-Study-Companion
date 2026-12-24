@@ -4,7 +4,9 @@ import pack from './.private/reader.json' with {type:'json'};
 import {serve} from './reader-service.mjs';
 export default {
   fetch(request,env){
-    const validRelease=env.PLANNER_ONLY==='1'
+    const validRelease=env.PERSONAL_READER==='1'
+      ? !env.REVIEWED_READER_REF&&!env.PLANNER_ONLY&&/^[a-f0-9]{40}$/.test(pack.catalog.ref)
+      : env.PLANNER_ONLY==='1'
       ? pack.catalog.planner===true&&pack.catalog.ref==='planner-only-v1'&&pack.catalog.chapters.length===0&&!Object.keys(pack.pages).length
       : /^[a-f0-9]{40}$/.test(pack.catalog.ref)&&env.REVIEWED_READER_REF===pack.catalog.ref;
     if(!validRelease||
