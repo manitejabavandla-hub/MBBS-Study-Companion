@@ -225,3 +225,14 @@ test('lookup deadline cancels a stalled request and clears its timer',async t=>{
   t.mock.timers.tick(6000);
   assert.equal(signal.aborted,false);
 });
+
+test('Firebase request uses Worker-compatible manual redirects and refuses redirect responses',async()=>{
+  let mode;
+  const result=await read('open',{env:{TEST_ONLY:true,STAGING_UID:'student'},upstream:init=>{
+    mode=init.redirect;
+    return Response.redirect('https://example.invalid/',307);
+  }});
+  assert.equal(mode,'manual');
+  assert.equal(result.status,503);
+  assert.equal(result.headers.get('X-Reader-Status'),'lookup-http');
+});

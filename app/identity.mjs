@@ -12,7 +12,7 @@ export async function firebaseIdentity(header,key,transport=fetch,now=Math.floor
   let users;
   try{
     const result=await transport("https://identitytoolkit.googleapis.com/v1/accounts:lookup?key="+encodeURIComponent(key),{
-      method:"POST",redirect:"error",headers:{"Content-Type":"application/json"},
+      method:"POST",redirect:"manual",headers:{"Content-Type":"application/json"},
       body:JSON.stringify({idToken:token}),signal:controller.signal
     });
     if(result.status===400||result.status===401){stage("session");return null}
