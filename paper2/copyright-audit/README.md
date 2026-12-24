@@ -8,15 +8,15 @@ Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](htt
 
 | Metric | Inventory | Manually reviewed against cited sources |
 |---|---:|---:|
-| Dedicated chapters | 32 | 6 current-body reviews |
-| Question links | 367 | 93 distinct bodies |
-| Distinct canonical answers | 363 | 93 |
-| LAQ links | 18 | 7 |
-| SAQ links | 336 | 86 |
+| Dedicated chapters | 32 | 7 current-body reviews |
+| Question links | 367 | 97 distinct bodies |
+| Distinct canonical answers | 363 | 97 |
+| LAQ links | 18 | 8 |
+| SAQ links | 336 | 89 |
 | VSAQ links | 13 | 0 |
-| SVG figures | 132 | 35 |
-| Sequential flows | 214 | 65 |
-| Branching classifications | 240 | 56 |
+| SVG figures | 132 | 39 |
+| Sequential flows | 214 | 70 |
+| Branching classifications | 240 | 59 |
 | HTML tables in answer articles | 0 | 0 |
 | Raster images or other embeds in answer articles | 0 | 0 |
 
@@ -32,8 +32,9 @@ Category denotes stored question category; answer depth is tracked separately in
 - [04 Upper GI](04-uppergi.md) — 30 bodies, 12 figures, 36 charts; two exact normalized candidates concern standard facts, one limited close factual arrangement in S12; full AJCC stage mapping and external guideline rights open. [Independent S12 proposal](04-uppergi-proposals.md) staged only. **Requires further review**.
 - [05 Small and large intestine](05-intestine.md) — 11 bodies, five figures, 13 charts; source similarities involve conventional facts, no substantial expressive copying or apparent tracing identified. **Requires further review** for broader rights and historical issues.
 - [06 Intestinal obstruction](06-obstruction.md) — 12 bodies, six figures, 21 charts; one exact eight-word anatomy candidate and two near matches are factual. WSES open-licence attribution follow-up and broader rights remain. **Requires further review**.
-- **Next: Chapter 07 Appendix, start with L1.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
-- Current manual review: no substantial copied SRB passages or traced figures located in 93 reviewed bodies/35 figures/121 charts. One close factual arrangement in Upper GI and the earlier external guideline eligibility arrangement in Breast flagged; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. No live medical content changed. Remaining 270 canonical dedicated bodies, 97 SVGs and 333 charts require manual review; shared urology separate.
+- [07 Appendix](07-appendix.md) — four bodies, four figures, eight charts; one exact anatomical candidate factual. Limited factual arrangement in S3/S4; [independent grouping proposals](07-appendix-proposals.md) staged only. **Requires further review**.
+- **Next: Chapter 08 Rectum, start with L1; count shared-answer links separately from distinct bodies.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
+- Current manual review: no substantial copied SRB passages or traced figures located in 97 reviewed bodies/39 figures/129 charts. Limited close factual arrangements in Upper GI and Appendix, and the earlier external guideline eligibility arrangement in Breast flagged; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. No live medical content changed. Remaining 266 canonical dedicated bodies, 93 SVGs and 325 charts require manual review; shared urology separate.
 
 ## Method and automated screening
 
