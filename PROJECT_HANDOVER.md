@@ -1,5 +1,11 @@
 # MBBS Study Companion project handover
 
+## 24 December 2026 · Staging diagnostics deployed
+
+Cloudflare staging build f1ece8a7 checked out c1df62a on dev/reader-login after both staging pins were updated. Deploy succeeded for mbbs-reader-staging version 806c2e91-5a85-4ef4-aadd-835aa77611e2. Signed-out [staging](https://mbbs-reader-staging.manitejabavandla.workers.dev/app/) loaded the synthetic warning and sign-in options. Supersedes the pending deployment below. No production or billing changes. Documentation follows bcb3c0b.
+
+Next have the owner reload on the original iPad, use the same Google account and tap Open reader. Record only the bracketed status if unsuccessful. Actual authenticated access, root cause and physical sync remain unverified. Preserve local data and device slots.
+
 ## 24 December 2026 · Lookup diagnostics prepared for staging
 
 Reader commit `c1df62a44aaab517ea6c25990c1c061dbe511bfa` on dev/reader-login follows 0dcab68. Documentation follows 681f07c on dev/firebase-auth. The last confirmed deployment is still 955b1e94. No production, medical content, browser registrations, annotations or billing changes.
