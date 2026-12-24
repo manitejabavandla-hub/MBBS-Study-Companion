@@ -1,5 +1,9 @@
 # MBBS Study Companion project handover
 
+## 24 December 2026 · Private reader watermark
+
+Reader dev/reader-login 774100f030d71ee3cac9b4c913ae45ee80ac2dc5 deployed to synthetic staging only, build 44673011 version 4ff83f9e-2abd-40cf-9b56-bea6526d52f5. Both build pins updated. Account-derived code on reading pages and enlarged viewer. No email displayed by watermark. OS screenshots remain possible. Display capture policy limits page API only. Local service tests 13/13 and Wrangler dry run passed. Mock Chromium checked stamp, hidden print, drawing, simulated sync and older browser logout. Verify real iPhone and iPad before release. No production or billing changes. Owner wants both Surgery papers in protected reader. Keep synthetic staging separate and address existing release blockers including source rights, clinical review and private hosting before launch.
+
 ## 24 December 2026 · Two concurrent readers for 30 minutes on staging
 
 Reader 66054be8c81408705e5966294311887e9ccf4e00 on dev/reader-login deployed to staging only with both pins updated, build 842e1c29 version cdbfc4b5-f6a7-4f7c-a5e8-f2d1b021ec8d. Google button visible. Supersedes single-reader instructions for staging only. Production untouched. Documentation follows 1130cb5.
