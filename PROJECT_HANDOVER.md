@@ -1,5 +1,9 @@
 # MBBS Study Companion project handover
 
+## 24 December 2026 · Production security checks
+
+Reader da42b35a08e556610dcf68ee954e777a0de3a07d on dev/reader-login. Production build and Worker restrict unauthenticated assets to known UI paths. Local node --test suite of 21 passed including actual production entry with synthetic pack, missing controls and anonymous reads. No live audit or deployment. Review pending for release ee22459f. Public source and earlier public distribution remain separate, so login cannot make those copies private. Do not remove medical files. Production database, domain, bindings, backup, Firebase provider configuration and end-to-end device checks still need verification. Beta cancelled.
+
 ## 24 December 2026 · Direct launch replaces beta plan
 
 Owner cancelled beta. Do not launch beta or enroll testers. Reader dev/reader-login a966c05035553420ac5375812a987f2068f943e6 adds app/prepare-production.cjs and production.mjs for verified Google and email signups without invitations, two browsers and 30 minute overlap. 19 local tests passed. No deployment. Existing public reader and staging unchanged. References preserved. Owner confirmed review pending. Review source rights and clinical accuracy before recording REVIEWED_READER_REF. New Worker mbbs-reader requires separate READER_DATABASE_ID and study.sql, Firebase domain, limits, recovery and physical checks. Use app/.production.private.json, no staging or beta credentials. Public copies remain separate.
