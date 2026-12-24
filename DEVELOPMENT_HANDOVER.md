@@ -1,5 +1,11 @@
 # Development handover — 24 December 2026 IST
 
+## 24 December 2026 · Physical iPad staging access confirmed
+
+Owner confirmed verified Google login and private Home on iPad Brave after build 74bdff55 (reader 98d5fbd). The 12 synthetic questions are expected. Opening reportedly took about two seconds. No instrumented timing yet. No new runtime changes or deployment.
+
+Next measure tap to visible Home, separating account reload, forced token refresh, reader request and rendering. Separate first and repeat opens. Check redundant round trips without weakening server verification, revocation or leases. Verify real iPad to iPhone and back with fictional annotations, bookmarks and one active reader. Production remains untouched. Previous checkpoint d5e05a1.
+
 ## 24 December 2026 · Worker redirect fix deployed
 
 Physical iPad Brave reported lookup-transport. Reproduced in workerd with compatibility date 2026-01-15. Request construction rejects redirect error without the fetch_redirect_error flag. Reader commit 98d5fbd689bfd92649f74c6d768d01deb1b005c3 uses manual redirect mode and still rejects non-OK responses including 307. No redirect following, credential logging or relaxed checks. Tests passed 10/10, direct workerd request construction with simulated 307/403/400 responses passed, synthetic build and staging dry run passed.
