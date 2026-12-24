@@ -1,5 +1,13 @@
 # MBBS Study Companion security review
 
+## Browser recovery and staging · 24 December 2026
+
+Reader [c1b5ce6](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/c1b5ce6c5ebcf7ed8abadcc4e4a13fe870dcd367) follows 5441902 on dev/reader-login. This handover follows 41b44b5 on dev/firebase-auth. See [staging and recovery](STAGING_RECOVERY.md). No production changes, billing, payments or medical edits.
+
+- Implemented reader reset after blocked entry with recent verified sign-in, cutoff checks on old sessions and cloud writes, and synthetic staging gated by a test UID. Changed account, reader service, study service, journal, schema, template, fixtures, tests, staging build, Worker and example configuration. The staging database needs the updated study.sql. Production and preview are separate.
+- Local reader ea29c02733a6c9af passed 45 Node checks. Chromium and WebKit passed login, ink, Paper II and synthetic recovery suites. Initial missing Origin on reset was fixed. Verified conflicting notebook choice, simulated storage exhaustion and retry. Local Miniflare passed reset, rejection of older reader sessions and restoration of synthetic notebook and progress into a second empty D1 emulator. Four gateway backup tests passed separately. Wrangler staging dry run passed. No real provider, hosted restore or physical iPad result.
+- Next verify authenticated access to isolated Cloudflare staging, configure a dedicated synthetic test UID and staging-only D1, confirm free limits and run the two-device checklist. No public rollout. Remaining risks include browser-label copying, multi-key local writes during interruption, retention of UID/reset timestamp, existing public source and content rights. Reset does not revoke all Firebase sessions.
+
 ## 24 December 2026 · Reader 5441902 staging supplement
 
 | Control | Status | Limitations and next checks |

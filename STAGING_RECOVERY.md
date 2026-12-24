@@ -1,0 +1,23 @@
+# Private staging and recovery rehearsal
+
+24 December 2026. Hold production. Use the synthetic reader from dev/reader-login only. Keep the original Worker and its web-app build settings unchanged.
+
+## Operator setup
+
+1. Use a new disposable test account in the existing Firebase project. Never use a student account. The Firebase project is shared, so email, password and sign-in operations still affect real Firebase Authentication. Use no patient information.
+2. Prepare a separate staging-only D1 database named mbbs-reader-staging and run the reader branch's app/study.sql in its console. Verify progress, journals, browsers and reader_resets exist. Never bind production data. Stop if a paid upgrade is requested.
+3. Build with node app/build-staging.cjs. This command needs no notes source. Use wrangler.staging.example.json only after replacing the all-zero D1 identifier in a private copy. The entry point is app/staging.mjs and public assets are app/.synthetic/public. Never use the production wrangler.jsonc or the preview build here.
+4. Set STAGING_UID privately on the staging Worker to the dedicated verified Firebase test account UID. Do not commit identifiers. Without both the binding and UID the staging Worker refuses service. Only this account can open the synthetic reader. The login shell is public. Do not configure founder access or analytics.
+5. Confirm the actual staging hostname matches the guard before any rollout. Do not add an unrelated OAuth domain. Test only after the operator verifies the staging origin and UID. If Google sign-in is needed, add only the exact staging hostname in Firebase Authentication settings. Leave the existing production domains untouched.
+
+## Physical tests on iPad and phone
+
+- In Safari on iPad, use the test account. Open the demo chapter. Add a bookmark, a fictional note and a line. Enable automatic sync in Profile. Return Home and wait for both successful sync messages.
+- In Profile release this browser slot, then sign into the same account on the phone. Enable automatic sync and confirm the bookmark, note and reading position. A different layout may hide ink. Check the original layout before treating a drawing as lost.
+- While the phone is reading, try opening on the iPad. Expect denial. Use Lost a device only with this disposable account. Sign in again if more than five minutes have passed. Reset, then sign in again after the reset second. Confirm older reader sessions cannot open new pages and the synced work remains. Reload the old phone session to check. Already-rendered pages can remain until the next heartbeat.
+- Reset affects this reader only. It does not revoke Google or Firebase refresh tokens globally or wipe local copies. A privileged operator must handle actual account compromise separately.
+- Pause sync on each device and sign out. On failure disable only the staging deployment and retain the isolated test database for diagnosis. No production rollback is needed.
+
+## Remaining release checks
+
+Test hosted D1 quotas, restored snapshots, interrupted writes across multiple keys, retention of the UID and reset timestamp, and real device rendering. The cutoff blocks old authorizations and stale journal/progress writes. It does not guarantee atomic localStorage changes or a full account-erasure workflow. The separate gateway backup tests do not demonstrate D1 restore. No public beta, content rights approval, payment activation or production release is implied.
