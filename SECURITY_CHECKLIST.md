@@ -1,5 +1,15 @@
 # Security checklist and iPad runbook
 
+## 24 December 2026 · Reader 5441902 staging supplement
+
+| Control | Status | Limitations and next checks |
+|---|---|---|
+| Reader access | Partial, tested locally | READER_LEASES=enabled needs dedicated STUDY_DB with all tables from app/study.sql. Two installation labels and one 90-second renewable browser lease. Profile can release this browser. Labels are copyable. This does not cap Firebase sign-ins or prevent multiple tabs. Add lost-device revocation. |
+| Personal sync | Partial, tested locally | STUDY_PILOT=enabled is for isolated rehearsals only. User-scoped snapshots with version checks. Local data and server payloads lack application-level encryption. No patient data. Test storage exhaustion, retention, simultaneous edits and deletion races. No guaranteed recovery or cross-width ink rendering. |
+| Founder | Partial | Server checks FOUNDER_UID and recent verified second factor. No enrollment flow validated. Aggregate counts only. Confirm access logs, suppression and expiry before use. |
+| Release | Blocked | No live beta or distribution rights approval. Do not point development branches at production. Local synthetic tests cannot certify real load, quotas or security. Verify trusted origin, real rate limiters, MFA, backup restore and two physical devices against private staging using cleared synthetic content. |
+| Monetization | Sandbox only | No live gateway or medical entitlement. Existing public material remains exposed. |
+
 23 December 2026 IST. Applies to the [security review](SECURITY.md). Tested means evidence in local tests only. Implemented means present in source without complete runtime verification. Partial means more work remains. Blocked means an external decision, production access or prerequisite is missing. N/A means intentionally out of scope for this build. Nothing below authorizes billing or a production change.
 
 | Control | Status | Evidence or gate |
