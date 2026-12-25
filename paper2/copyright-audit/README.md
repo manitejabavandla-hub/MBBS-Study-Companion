@@ -1,22 +1,22 @@
 # Surgery Paper II — copyright and originality audit
 
-**Status: in progress.** Incremental reviews 24 December 2026 (IST). Dedicated audit-only branch; no changes to live answers, Paper I, global licence, navigation, application or history. This is not legal clearance, a plagiarism certificate or faculty sign-off.
+**Status: in progress.** Incremental reviews through 26 December 2026 (IST). Dedicated audit-only branch; no changes to live answers, Paper I, global licence, navigation, application or history. This is not legal clearance, a plagiarism certificate or faculty sign-off.
 
 ## Snapshot and verified inventory
 
-Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/tree/ee22459f613809544fcd1c1b967fc8fe381895a0/paper2) · [Live Paper II](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/). Rechecked during the latest review: retrieved 38 live documents (32 chapters, index, three root pages and two staging files): HTTP 200 and byte-for-byte matches to snapshot, recorded in [live.tsv](live.tsv). This verifies publication of those documents, not all routes in the redesign or legal rights.
+Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/tree/ee22459f613809544fcd1c1b967fc8fe381895a0/paper2) · [Live Paper II](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/). Latest main refreshed at `e647539a2cfae63bef8a8ae18a8d3b774e62e9a6`; all 33 Paper II HTML blob IDs match the immutable snapshot. Fresh live retrieval: all 38 URLs HTTP 200, all 33 Paper II HTML files byte-for-byte match and four other checked root/staging documents unchanged; theory.html differs from prior snapshot as concurrent development continued. See [latest live verification](live-2026-12-26.tsv) and [prior live baseline](live.tsv). This verifies published file bytes, not all app routes/renderings or legal rights.
 
 | Metric | Inventory | Manually reviewed against cited sources |
 |---|---:|---:|
-| Dedicated chapters | 32 | 10 current-body reviews |
-| Question links | 367 | 142 distinct bodies |
-| Distinct canonical answers | 363 | 142 |
-| LAQ links | 18 | 10 |
-| SAQ links | 336 | 130 |
-| VSAQ links | 13 | 2 |
-| SVG figures | 132 | 59 |
-| Sequential flows | 214 | 104 |
-| Branching classifications | 240 | 83 |
+| Dedicated chapters | 32 | 11 current-body reviews |
+| Question links | 367 | 163 distinct bodies |
+| Distinct canonical answers | 363 | 163 |
+| LAQ links | 18 | 12 |
+| SAQ links | 336 | 142 |
+| VSAQ links | 13 | 9 |
+| SVG figures | 132 | 66 |
+| Sequential flows | 214 | 116 |
+| Branching classifications | 240 | 95 |
 | HTML tables in answer articles | 0 | 0 |
 | Raster images or other embeds in answer articles | 0 | 0 |
 
@@ -36,8 +36,9 @@ Category denotes stored question category; answer depth is tracked separately in
 - [08 Rectum and anal canal](08-rectum.md) — 15 bodies, nine figures, 29 charts; two internal reuse links verified without duplicate counting. AJCC major stage-group rights and ASCO clinical decision framing [proposal](08-rectum-proposals.md). **Requires further review**.
 - [09 Hernia](09-hernia.md) — 21 bodies, nine SVGs and 20 charts; two exact candidates anatomical, 22 near locators conventional. Restrictive guideline terms identified and [clarification/attribution proposals](09-hernia-proposals.md) staged only. **Requires further review**.
 - [10 Abdominal wall, peritoneum and mesentery](10-peritoneum.md) — nine bodies, two SVGs and nine charts; limited factual arrangement and BSG/BASL noncommercial licence concern; [proposals](10-peritoneum-proposals.md) staged only. **Requires further review**.
-- **Next: Chapter 11 Gallbladder and pancreas, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
-- Current manual review: no substantial copied SRB passages or traced figures located in 142 reviewed bodies/59 figures/187 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. No live medical content changed. Remaining 221 canonical dedicated bodies, 73 SVGs and 267 charts require manual review; shared urology separate.
+- [11 Gallbladder and pancreas](11-biliary.md) — 21 bodies, seven SVGs and 24 charts (structural review). No substantial SRB expression/trace found; Atlanta/CVS close factual descriptions, standardized score/classification provenance and guideline rights; [independent framing and diagram proposals](11-biliary-proposals.md), staged only. **Requires further review**.
+- **Next: Chapter 12 Liver, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
+- Current manual review: no substantial copied SRB passages or traced figures located in 163 reviewed bodies/66 figures/211 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. No live medical content changed. Remaining 200 canonical dedicated bodies, 66 SVGs and 243 charts require manual review; shared urology separate.
 
 ## Method and automated screening
 
