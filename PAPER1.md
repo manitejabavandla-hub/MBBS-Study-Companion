@@ -323,6 +323,12 @@ Baseline e647539 matched all 176 ordered IDs and 162 mirrored articles. Checked 
 
 Printed SRB selected pp. 37, 44–46, 50–52, 55–56, 60–67, 149–151, 159–160, 199–200 and 1056. PIRO remains externally sourced. MRSA mentioned on 46, cefoxitin from CDC. Surgical details cross-checked with IDSA, NICE, CDC, WHO, EAU, BOA, AAFP, DermNet and European S2k. Pending commit, live site, display tests and earlier outstanding source checks.
 
+### 26 December · 07 Q1–5
+
+06 75589a32ee5a3d07e65bcaf52a1e231ee1b905bf read back, Pages 51867461125 successful.
+
+HAQ p. 5, Q1 A–C including three-mark classification, Q2 three marks, Q3–5. Refined all five entries. Separate diabetic foot investigations cross-referenced, urgency and operative steps distinguished, four-week vascular reassessment threshold added. Pressure sore biopsy and dry heel exception, excision margins and monitoring clarified. Existing ulcer and heel diagrams and branching classifications retained. Printed SRB selected 15–17, 20, 22–24, 200–201, 233–234, 283–284. Verified Amit Jain categories from linked study, no SRB table assumed. IWGDF/IDSA, NICE, WHS, NCBI and NHS wound guidance checked. Live checks pending.
+
 ### Next checkpoint
 
-Verify 06 Q4–17 deployment. Continue 07 Q1A ulcer definition and classification, then Q1B/C and Q2–5. Keep mobile, physical length and final booklet audit pending.
+Verify 06–07 live. Resume 08 p. 6 first Q1 Buerger disease aetiology then clinical features, mechanism, investigations and management (15/6). Preserve repeated numbering on p. 6. Mobile, physical length, earlier source flags and full booklet audit remain pending.
