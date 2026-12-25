@@ -313,6 +313,10 @@ HAQ p. 4 Q1 A–C 4+5+6 and Q3 three marks retained. Q2 clarified muscle and ren
 
 p. 4 tetanus Q1 (both lengths), cellulitis Q2 and abscess Q3 A–D including 3-mark antibioma. SRB selected pp. 34–36, 38–43, 47–50. CDC treatment guidance, IDSA skin infection recommendations, WHO TB diagnostics, ACR palpable masses and ACEP abscess ultrasound reviewed. Preserved emergency airway priority and source control. Corrected heading hierarchy, distinguished routine cellulitis from collections, clarified nodal TB aspirate testing and drainage. Original Hilton sketch retained. No claim of full chapter review.
 
+### 26 December · deployment and regression evidence
+
+cf68b3e725b0851f972b4d19d63a05bd95c19d18 verified by readback and Pages 51861439425 succeeded. In theory.html on Pages all 176 distinct links opened an article, including the revised wording in 02, 03, 04, 05, 06 and 09. At 1363 px in handwritten and hybrid, with all 176 open, no measured horizontal overflow in checked articles, list items, branches or flows and no detected pairwise SVG text collisions. 180 trees, 1021 styled branch connectors, 38 SVGs and 96 process flows. 162 standalone article bodies identical to their inline versions. These checks do not certify mobile layout, every leader line, printed page estimates or complete medical coverage.
+
 ### Next checkpoint
 
-Verify latest live 03–06 and modes. Resume 06 Q4 carbuncle, first subpart etiopathology, then clinical features and treatment. Continue through Q17 and onward. Retain open mobile and length checks and earlier named source gaps including PIRO.
+06 Q4 carbuncle · etiopathology first, then clinical features and management. Preliminary screening only of Q4–7. Review management heading levels, operative urgency and complications. Continue through Q17, then 07–23 including the remaining review of 09. Keep outstanding source checks including 04 Q4 waste, 06 PIRO, 07 Amit Jain, 09 venesection and earlier unresolved printed numerals. Actual mobile, physical handwriting length and final booklet audit pending. No need to repeat the 26 December desktop check on unchanged content.
