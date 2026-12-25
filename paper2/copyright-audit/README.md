@@ -8,15 +8,15 @@ Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](htt
 
 | Metric | Inventory | Manually reviewed against cited sources |
 |---|---:|---:|
-| Dedicated chapters | 32 | 11 current-body reviews |
-| Question links | 367 | 163 distinct bodies |
-| Distinct canonical answers | 363 | 163 |
+| Dedicated chapters | 32 | 12 current-body reviews |
+| Question links | 367 | 175 distinct bodies |
+| Distinct canonical answers | 363 | 175 |
 | LAQ links | 18 | 12 |
-| SAQ links | 336 | 142 |
+| SAQ links | 336 | 154 |
 | VSAQ links | 13 | 9 |
-| SVG figures | 132 | 66 |
-| Sequential flows | 214 | 116 |
-| Branching classifications | 240 | 95 |
+| SVG figures | 132 | 69 |
+| Sequential flows | 214 | 124 |
+| Branching classifications | 240 | 106 |
 | HTML tables in answer articles | 0 | 0 |
 | Raster images or other embeds in answer articles | 0 | 0 |
 
@@ -37,8 +37,9 @@ Category denotes stored question category; answer depth is tracked separately in
 - [09 Hernia](09-hernia.md) — 21 bodies, nine SVGs and 20 charts; two exact candidates anatomical, 22 near locators conventional. Restrictive guideline terms identified and [clarification/attribution proposals](09-hernia-proposals.md) staged only. **Requires further review**.
 - [10 Abdominal wall, peritoneum and mesentery](10-peritoneum.md) — nine bodies, two SVGs and nine charts; limited factual arrangement and BSG/BASL noncommercial licence concern; [proposals](10-peritoneum-proposals.md) staged only. **Requires further review**.
 - [11 Gallbladder and pancreas](11-biliary.md) — 21 bodies, seven SVGs and 24 charts (structural review). No substantial SRB expression/trace found; Atlanta/CVS close factual descriptions, standardized score/classification provenance and guideline rights; [independent framing and diagram proposals](11-biliary-proposals.md), staged only. **Requires further review**.
-- **Next: Chapter 12 Liver, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
-- Current manual review: no substantial copied SRB passages or traced figures located in 163 reviewed bodies/66 figures/211 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. No live medical content changed. Remaining 200 canonical dedicated bodies, 66 SVGs and 243 charts require manual review; shared urology separate.
+- [12 Liver](12-liver.md) — 12 bodies, three SVGs and 19 charts (structural review). Two exact factual candidates; no substantial SRB copying or apparent trace identified. WHO stage-size treatment tree follows guideline arrangement, confirmed noncommercial/share-alike licence; CTP provenance and CC BY guideline attribution follow-up. [Proposals](12-liver-proposals.md) staged only. **Requires further review**.
+- **Next: Chapter 13 Spleen, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
+- Current manual review: no substantial copied SRB passages or traced figures located in 175 reviewed bodies/69 figures/230 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. The Chapter 12 WHO hydatid tree closely tracks the selection and ordering of its five recommendations; confirmed noncommercial/share-alike terms require permission/licence review before commercial reuse of protected adaptations. No live medical content changed. Remaining 188 canonical dedicated bodies, 63 SVGs and 224 charts require manual review; shared urology separate.
 
 ## Method and automated screening
 
