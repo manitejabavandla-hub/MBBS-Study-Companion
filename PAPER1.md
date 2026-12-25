@@ -283,6 +283,12 @@ Prior 09 revision d6ec900ccea27340fe4e86da97c7a3ff2b23c457 deployed successfully
 
 01 committed 2b8f02f73485b5812104a813dfe16a176060d395. 02 Q1 A–C and Q3 matched to HAQ p. 2. Retained Q1's two articles, all categories, both subpart star groups and three-mark acute reaction label. Reviewed printed SRB 116–119, NICE NG24 and Lifeblood suspected reactions. Clarified circulatory overload versus acute lung injury, blood bank tests, emergency treatment and metabolic monitoring. Reused original tree and flow. Q2, Q5 and Q6 retained pending individual final review. No faculty approval or physical page count inferred.
 
+### 26 December 2026 · Blood products and venous classification
+
+At ee22459f613809544fcd1c1b967fc8fe381895a0 (Pages 51169403152 succeeded), 23 chapters and 176 ordered anchors matched the inventory. Of 162 standalone articles, only 09 LAQ1 differed. Retained the more complete inline CEAP and nested recurrence, symptom and secondary aetiology branches in both copies. HAQ p. 7 Q1A, SRB printed 220 and CEAP 2020. Other subparts unchanged.
+
+HAQ p. 2 Q2 and Q6 retained, Q5 now specifies electronic crossmatch eligibility. SRB printed 111 and 115–117 support oxygen, component and compatibility basics. Electronic release criteria from Canadian Blood Services, component thresholds from NICE NG24, hyperbaric contraindication checked against NCBI. No new diagram required. Q4 is absent in the booklet. Prior 01 and 02 revisions were included in successful Pages run 50976567337 at 394612e, with 176 links checked in the prior desktop session. Current live, mobile, handwriting length and outstanding printed source checks remain open.
+
 ### Next checkpoint
 
-Verify live 01, 02, 04, 06, 08, 09, 16, 19, 20 and 22 changes. Resume 02 Q2 fresh frozen plasma and cryoprecipitate, then Q5, Q6 and 03. Prior mobile and source flags remain open.
+Verify latest 02 Q5 and 09 LAQ1A on Pages and both reading modes. Continue 03 Q1 causes, clinical features and management of hyponatraemia, then 2A–6. Preserve outstanding source and layout flags.
