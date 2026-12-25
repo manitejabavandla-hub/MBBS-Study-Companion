@@ -289,6 +289,12 @@ At ee22459f613809544fcd1c1b967fc8fe381895a0 (Pages 51169403152 succeeded), 23 ch
 
 HAQ p. 2 Q2 and Q6 retained, Q5 now specifies electronic crossmatch eligibility. SRB printed 111 and 115–117 support oxygen, component and compatibility basics. Electronic release criteria from Canadian Blood Services, component thresholds from NICE NG24, hyperbaric contraindication checked against NCBI. No new diagram required. Q4 is absent in the booklet. Prior 01 and 02 revisions were included in successful Pages run 50976567337 at 394612e, with 176 links checked in the prior desktop session. Current live, mobile, handwriting length and outstanding printed source checks remain open.
 
+### 26 December · 03 nutrition and acid–base balance
+
+fac563a8683a630ae8005c75fb10673f2d4b369c verified, Pages 51860856452 successful. Opened live 02 Q5 and 09 Q1 directly and saw the revised criteria and secondary branches.
+
+HAQ p. 3 Q1, 2A (three marks), 2B, 3, 4A/B, 5 and 6. All eight entries revised in both copies. SRB printed 87–95, 96–100 selected sections. European hyponatraemia guideline, UK Kidney Association, NICE CG32 and CG174, MSD acid–base guidance and WSES 2022. Added hypotonicity threshold, explained investigation purposes, made operative urgency explicit for bowel ischaemia with peritonitis, clarified access assessment. Retained existing diagrams, trees, question IDs and mark bands. Mobile and rendered modes pending new deployment. No new textbook credit for modern thresholds.
+
 ### Next checkpoint
 
-Verify latest 02 Q5 and 09 LAQ1A on Pages and both reading modes. Continue 03 Q1 causes, clinical features and management of hyponatraemia, then 2A–6. Preserve outstanding source and layout flags.
+Verify the latest 03 entries and layout. Continue 04 VSAQ 1 audit cycle and steps, then 2–10. Carry forward all prior source limitations, physical handwriting estimates, mobile checks and final booklet comparison.
