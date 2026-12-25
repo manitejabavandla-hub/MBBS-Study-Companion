@@ -307,6 +307,12 @@ Matched p. 3 headings including Q5A/B and Q6A/B. Q1 audit reference extended thr
 
 HAQ p. 4 Q1 A–C 4+5+6 and Q3 three marks retained. Q2 clarified muscle and renal tests, nerve protection, decompression and staged wound cover. Rerouted the fibular leader away from the lateral compartment letter. Printed 1–13 by section, BOAST September 2025, AO Surgery Reference, DermNet and NCBI. Check on deployment, physical handwriting length and mobile remain pending.
 
+### 26 December · 06 Q1–3D
+
+04 deployment cancelled. 05 67280f56f4105fe5220120b3c32ed04687e31b1d including 04 verified with Pages run 51861293448 successful.
+
+p. 4 tetanus Q1 (both lengths), cellulitis Q2 and abscess Q3 A–D including 3-mark antibioma. SRB selected pp. 34–36, 38–43, 47–50. CDC treatment guidance, IDSA skin infection recommendations, WHO TB diagnostics, ACR palpable masses and ACEP abscess ultrasound reviewed. Preserved emergency airway priority and source control. Corrected heading hierarchy, distinguished routine cellulitis from collections, clarified nodal TB aspirate testing and drainage. Original Hilton sketch retained. No claim of full chapter review.
+
 ### Next checkpoint
 
-Verify updated answers for 03–05 live. Next clinical review 06 Q1 tetanus, start with aetiology and mode of infection, check management for both mark options, then Q2–17 including Q3 A–D across pp. 4–5. Preserve prior open flags.
+Verify latest live 03–06 and modes. Resume 06 Q4 carbuncle, first subpart etiopathology, then clinical features and treatment. Continue through Q17 and onward. Retain open mobile and length checks and earlier named source gaps including PIRO.
