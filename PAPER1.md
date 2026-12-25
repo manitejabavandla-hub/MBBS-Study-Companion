@@ -295,6 +295,12 @@ fac563a8683a630ae8005c75fb10673f2d4b369c verified, Pages 51860856452 successful.
 
 HAQ p. 3 Q1, 2A (three marks), 2B, 3, 4A/B, 5 and 6. All eight entries revised in both copies. SRB printed 87–95, 96–100 selected sections. European hyponatraemia guideline, UK Kidney Association, NICE CG32 and CG174, MSD acid–base guidance and WSES 2022. Added hypotonicity threshold, explained investigation purposes, made operative urgency explicit for bowel ischaemia with peritonitis, clarified access assessment. Retained existing diagrams, trees, question IDs and mark bands. Mobile and rendered modes pending new deployment. No new textbook credit for modern thresholds.
 
+### 26 December · 04 Miscellaneous, VSAQs 1–10
+
+03 e5ac52e438fb4da1ca8515a1be0b8cc67e3607db read back, Pages run 51861023486 succeeded. Live content check to follow.
+
+Matched p. 3 headings including Q5A/B and Q6A/B. Q1 audit reference extended through printed 1167. Q7 now distinguishes both ambulatory groups from the overnight inpatient pathway (SRB 1165–66), gives selection criteria and explains the purpose of preoperative haemoglobin. Retained Q2–6 and 8–10 and the triangulation diagram. Confirmed prior Q2 and Q3 printed sections 1132–33, 1135 and 337. Q4 Indian segregation uses MPCB, dedicated SRB citation still not identified. Checked selected passages in 96–98, 133, 327, 1144–45 and 1160–61. Current practice references include NICE NG45, NG180, CG32, WHO triage, CDC reprocessing and Association of Anaesthetists day surgery guidance. No faculty sign-off implied.
+
 ### Next checkpoint
 
-Verify the latest 03 entries and layout. Continue 04 VSAQ 1 audit cycle and steps, then 2–10. Carry forward all prior source limitations, physical handwriting estimates, mobile checks and final booklet comparison.
+Check 03 and 04 latest deployment and live answers. Resume 05 Wounds, first HAQ on booklet p. 4, first subpart. Carry forward Q4 waste reference, previous source flags, actual mobile checks, handwriting length and full booklet comparison. No completion based on deployment.
