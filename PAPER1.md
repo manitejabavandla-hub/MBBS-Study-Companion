@@ -317,6 +317,12 @@ p. 4 tetanus Q1 (both lengths), cellulitis Q2 and abscess Q3 A–D including 3-m
 
 cf68b3e725b0851f972b4d19d63a05bd95c19d18 verified by readback and Pages 51861439425 succeeded. In theory.html on Pages all 176 distinct links opened an article, including the revised wording in 02, 03, 04, 05, 06 and 09. At 1363 px in handwritten and hybrid, with all 176 open, no measured horizontal overflow in checked articles, list items, branches or flows and no detected pairwise SVG text collisions. 180 trees, 1021 styled branch connectors, 38 SVGs and 96 process flows. 162 standalone article bodies identical to their inline versions. These checks do not certify mobile layout, every leader line, printed page estimates or complete medical coverage.
 
+### 26 December · 06 Q4–17, HAQ pp. 4–5
+
+Baseline e647539 matched all 176 ordered IDs and 162 mirrored articles. Checked Q4 aetiology, features and treatment, Q5, Q6 both lengths, Q7 including PIRO, Q8 all parts, Q9 acute and chronic and Q10–17. Retained Q1–3D. Revised investigation headings, drainage and re-exploration, urgent vascular repair and follow-up. New Q15 longitudinal injury comparison, existing classification trees retained. Q13 covers exposure precautions, not disease management.
+
+Printed SRB selected pp. 37, 44–46, 50–52, 55–56, 60–67, 149–151, 159–160, 199–200 and 1056. PIRO remains externally sourced. MRSA mentioned on 46, cefoxitin from CDC. Surgical details cross-checked with IDSA, NICE, CDC, WHO, EAU, BOA, AAFP, DermNet and European S2k. Pending commit, live site, display tests and earlier outstanding source checks.
+
 ### Next checkpoint
 
-06 Q4 carbuncle · etiopathology first, then clinical features and management. Preliminary screening only of Q4–7. Review management heading levels, operative urgency and complications. Continue through Q17, then 07–23 including the remaining review of 09. Keep outstanding source checks including 04 Q4 waste, 06 PIRO, 07 Amit Jain, 09 venesection and earlier unresolved printed numerals. Actual mobile, physical handwriting length and final booklet audit pending. No need to repeat the 26 December desktop check on unchanged content.
+Verify 06 Q4–17 deployment. Continue 07 Q1A ulcer definition and classification, then Q1B/C and Q2–5. Keep mobile, physical length and final booklet audit pending.
