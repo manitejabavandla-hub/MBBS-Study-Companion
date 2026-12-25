@@ -301,6 +301,12 @@ HAQ p. 3 Q1, 2A (three marks), 2B, 3, 4A/B, 5 and 6. All eight entries revised i
 
 Matched p. 3 headings including Q5A/B and Q6A/B. Q1 audit reference extended through printed 1167. Q7 now distinguishes both ambulatory groups from the overnight inpatient pathway (SRB 1165–66), gives selection criteria and explains the purpose of preoperative haemoglobin. Retained Q2–6 and 8–10 and the triangulation diagram. Confirmed prior Q2 and Q3 printed sections 1132–33, 1135 and 337. Q4 Indian segregation uses MPCB, dedicated SRB citation still not identified. Checked selected passages in 96–98, 133, 327, 1144–45 and 1160–61. Current practice references include NICE NG45, NG180, CG32, WHO triage, CDC reprocessing and Association of Anaesthetists day surgery guidance. No faculty sign-off implied.
 
+### 26 December · 05 Wounds
+
+04 1694941e6a668b13dffa881b3a1a12fb0fe6cb9f verified. Run 51861188988 pending when recorded.
+
+HAQ p. 4 Q1 A–C 4+5+6 and Q3 three marks retained. Q2 clarified muscle and renal tests, nerve protection, decompression and staged wound cover. Rerouted the fibular leader away from the lateral compartment letter. Printed 1–13 by section, BOAST September 2025, AO Surgery Reference, DermNet and NCBI. Check on deployment, physical handwriting length and mobile remain pending.
+
 ### Next checkpoint
 
-Check 03 and 04 latest deployment and live answers. Resume 05 Wounds, first HAQ on booklet p. 4, first subpart. Carry forward Q4 waste reference, previous source flags, actual mobile checks, handwriting length and full booklet comparison. No completion based on deployment.
+Verify updated answers for 03–05 live. Next clinical review 06 Q1 tetanus, start with aetiology and mode of infection, check management for both mark options, then Q2–17 including Q3 A–D across pp. 4–5. Preserve prior open flags.
