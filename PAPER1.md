@@ -637,6 +637,12 @@ Checked Q1–10 including Q4 definition and both lengths, Q5 repair, Q6 classifi
 
 Rechecked Q1A–D, Q2 and Q4 at 3 marks and Q3 at SAQ depth. Made the cross-reference to the separately requested diagnosis explicit and connected it to planning. Revisited SRB 393, 396–398, 400–404 and 410–412. Retain the earlier page 411 numeral qualification and external source limitations. 15 read back 55cbdb6.
 
+### 26 December · 17 · Neck and deployment check through 17
+
+Reviewed p. 10 Q1, 2 (3 marks), 3A/B, 4, 5, 6A/B and 7. Retained the existing diagnostic cross-reference, airway priority, branchial anatomy, and caution about Adson specificity. Revisited SRB sections 417, 419–421, 424–434. Q7 full enumeration remains a synthesis without a single matching printed list. Sampled WHO India, AAO-HNS, Hopkins and clinical reviews. No change to 17.
+
+16 read back 2d2879f. All six edits to 10–16 found on live theory.html. Opened all 52 anchors in 10–17 at 1363 px. In each mode 60 trees with 375 generated branch connectors, 19 SVGs and 27 flows. No measured overflow of tested blocks or SVG label collisions. Narrow screens, physical page fit and previously recorded exceptions remain pending.
+
 ### Next checkpoint
 
-17 p. 10 Q1 tuberculous lymphadenitis, then Q2–7. Verify Pages 10–16, retain mobile and source exceptions.
+18 shared I/II p. 11 Q1 PCKD, then Q2–8. Preserve previous exceptions.
