@@ -707,6 +707,10 @@ SRB scan confirms printed 411 at PDF 423. Printed numerals for 1048, 1049, 1056 
 
 All eight entries reviewed including the three-mark 2A and both acid–base questions. Q1 now distinguishes the emergency target from the total correction ceiling in high-risk patients (Sterns et al., PMC10843202). Q2A explains creatinine, magnesium and repeat potassium (NHS SPS). Retained the existing trees and enteral access drawing. Revisited SRB sections 87–92 and 96–100. Contemporary checks included UKKA 17, NICE CG32 and CG174 and MSD acid–base guidance. Modern thresholds rely on the clinical sources. Existing qualifications on individual printed numerals, length and display remain.
 
+### 27 December · 04 · HAQ p. 3 Q1–10
+
+03 Q1 and 2A from 570d770 verified on both live pages. Reviewed all ten three-mark entries including Q5A/B, 6A/B and Q7 selection to discharge. Q6A adds initial tube confirmation methods with NHS England citation. Revisited SRB nutrition, triage, HLA, analgesia, preoperative assessment, sterilisation and audit/day surgery sections. Checked WHO IITT and NICE NG180. Retain prior page qualifications, local protocol caveats and outstanding display checks.
+
 ### Next checkpoint
 
-Verify 03 live Q1 and Q2A, then 04 Q1 surgical audit through Q10. Preserve previous exceptions and full final review gates.
+Verify 04 Q6A on Pages. 05 Q1 A–C wound classification, stages and factors then Q2–3. Carry prior exceptions.
