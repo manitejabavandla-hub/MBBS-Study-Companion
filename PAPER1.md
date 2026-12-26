@@ -771,6 +771,10 @@ Q1A/B, 2A/B and 3–6 checked against seven entries. Retain separate short answe
 
 Baseline a4cec21, 176 distinct anchors and 162 matching mirrors. Q1A added afferent territories and deep cervical drainage (SRB p. 393, PDF 405, NBK534225). Retained labelled nerve drawing, Q1B nested tumour branches, Q1C diagnostic cross-reference, nerve landmarks and selection limits, Q1D timing tree. Revisited selected SRB 396–398, 400–404 and 410–412, Iowa operative landmarks, AAFP salivary disorders for Q2, PMC8391156 for Q3 surveillance and PMID 7653272 for Q4. Prior qualifications on independent URL and printed numeral checks remain. No physical fit or new rendering signoff.
 
+### 27 December · 17 · p. 10 Q1–7 including 3A/B and 6A/B
+
+16 read back bfbb8fb. Revisited SRB selected 417, 419–421, 424–434. Retained Q2 at three marks and original anatomical drawings. Q1 adds an explicit management cross-reference and diabetes screening with reassessment of hyperglycaemia per India joint framework and WHO TB Knowledge Sharing 4.1. Reviewed WHO nodal sampling, NTEP, AAO-HNS adult cystic mass guidance, macrocystic treatment, NBK482354 airway priorities, British Skull Base consensus and RCH torticollis guidance. Earlier reference qualifications stand.
+
 ### Next checkpoint
 
-Verify 16 Q1A on Pages. Resume 17 p. 10 Q1 tuberculous lymphadenitis aetiopathogenesis then presentation, diagnosis and management. Preserve earlier open gates and complete final audit through 23.
+Recheck live 16 and 17 Q1, then 18 shared I/II HAQ p. 11 Q1 PCKD through Q8. Leave earlier open gates pending.
