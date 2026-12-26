@@ -1,0 +1,43 @@
+# 03 Breast — retained historical versions
+
+26 Dec 2026 IST. **27 noncurrent normalized answer bodies across 19 anchors and four noncurrent chart variants** reviewed. Recomputed each body/chart hash from the recorded historical Git blob; reviewed changed text, order, candidate passages and the unchanged source-reviewed sections. The current file remains unchanged on refreshed main `17830278d37c01f046c818af203e199ad64b7434`. See [current Chapter 03 review](03-breast.md), [version-specific text hashes, commits and exact page locators](history-screen-breast.tsv) and [chart hashes/commits](history-visual-variants.tsv). SRB 6th edition printed page to PDF ordinal +12, actual printed footers checked including 505–509, 512, 514, 517, 519–522, 525–527, 532, 534, 537–539, 543, 551, 554, 556. No textbook figure or extract is included in this report.
+
+| Anchor | Versions | Printed source evidence and assessment (PDF +12) |
+|---|---:|---|
+| L1 | 3 | 504–507, 522–551. Older long anatomy and oncology body covers standard footprint, gland/duct architecture, planes, vessels/nerves, lymphatic levels, clinical features, work-up and treatment. Single eight-word normalized exact candidate p505 relates to usual bony surface landmarks; conventional clinical description. The older anatomy sequence overlaps source in subject matter; grouping by functional anatomy and nerve preservation is distinct. Other near candidates reflect factual tumour histology, clinical signs, axillary surgery and prognostic concepts. The older condensed TNM/stage mappings closely follow the standardized AJCC scheme in p532; see external rights below. |
+| S2 | 1 | 515–517. Heading reorganizations; prior-reviewed imaging/drainage decisions and clinical facts remain. |
+| S3 | 2 | 508–514. Earlier paragraph/list arrangement of development, reproductive years and involution; close selection of the ANDI clinical framework and illustrative examples at p508 (especially lobular growth abnormalities and involution). Core life-stage classification necessary, additional clinical application independently organized. Flag selection for further review, not text copying. |
+| S4 | 2 | 508–510. Conventional pericanalicular/intracanalicular architecture and triple assessment labels. Source p509 describes related features; earlier answer explains duct shape rather than duplicating source clinical/specimen material. |
+| S5A | 1 | 514–515, 518–519. Diagnosis heading and conventional milk-retention facts; no substantive new source expression. |
+| S5B | 2 | 517, 519, 521–522, 555–556. Discharge appearance groupings overlap the medical facts in p556 table; earlier four concise clinical pattern bullets reorder and select causes and red flags, not a full reproduction of the four-column table. |
+| S6 | 2 | 519–521. Earlier list of physiological phases, drug and endocrine/systemic causes; p520 tables organize differently and include other types and frequencies. |
+| S7 | 2 | 512–513. Conventional benign/borderline/malignant classification and ordering, no substantive new expression. |
+| S8 | 1 | 524–526, 532. Diagnostic heading changes, unchanged reviewed clinical facts. |
+| S9A-r | 1 | 506–507, 536–539, 542–543. Earlier compressed axillary-staging omission criteria track ASCO selection, not the older SRB technique and indications. External guideline selection open; clinical qualifications were further detailed in current answer. |
+| S9B | 1 | 507–508, 533–535. Older text list covers BI-RADS categories and actions, closely corresponding to the conventional seven-category scheme in p507. No copied source image. ACR comprehensive mapping rights remain open. |
+| S9B-r | 1 | 527–530, 532. Earlier inflammatory vs noninflammatory skin oedema classification and investigation/therapy sequence compared to source presentation; extent/timing criteria are accepted staging facts. |
+| S10A | 1 | 538–544. Patey/Auchincloss-related distinctions and complications correspond to standard operative selection; near candidate p538 describes the same procedure, not sustained matching expression. |
+| S10A-r | 1 | 551–552. Imaging/nodal sampling and treatment-heading changes; conventional male breast cancer evaluation. |
+| S10B-r | 1 | 506, 517. Near candidate p517 is the definition/venous anatomy of Mondor disease; diagnosis heading differs. |
+| S10C | 1 | 552–555. Earlier differentiation of pedicled, free and muscle-sparing TRAM uses medical vascular anatomy and operative choices, not copied artwork. |
+| S12 | 1 | 516–517, 555. Ordered body change, no novel segments; compare p517 conventional antibioma findings and distinct prior-reviewed diagnostic pathway. |
+| S13 | 1 | 517, 521–522, 555–556. Treatment heading, clinical duct ectasia facts unchanged. |
+| S14 | 2 | 508–522, 533–538. Earlier broad benign disease list and assessment/treatment headings synthesize across separate source topics; no reproduction of the book's chapter headings/arrangement as a whole. |
+
+## Retained chart versions — visual and selection review
+
+All four charts located at [L1 in commit 6064f92f](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/6064f92feeacdbccc227b724e9186f3df6b25a1b/paper2/breast.html#L1), blob `65c85ae339fc4e69a3ac7579affc7433242592db`; rendered the old DOM tree/flow structure and inspected each against source and current charts. Layout rendering here documents expression/selection, not browser responsiveness.
+
+- Classification 1: separate branches by benign, in situ and invasive/other lesions, including more detailed subtype selection and older LCIS phrasing. Compare SRB pp508–514,525–526 (PDF520–526,537–538). Tree composition is not a copied textbook graphic; grouping uses conventional entities. Low apparent risk.
+- Classification 2: condensed clinical TNM tree with explicit T4 and regional nodal subgroups. Compare SRB p532/PDF544. Different graphic but substantially preserves the conventional sequence and category selection; **Requires further review**, AJCC rights.
+- Classification 3: separate anatomic M0 stage tree, retains broad standard stage-group mappings corresponding to p532/PDF544. Different layout, no visual tracing; **Requires further review**, AJCC rights.
+- Flow 3: systemic treatment decision pathway for higher-risk biological types/locally advanced disease, with older more detailed operative follow-up nodes. Compare SRB pp538–551/PDF550–563, including differing surgical treatment/complications tables. Not a reproduction of those layouts. Low apparent risk.
+
+## Open external rights and clinical issues
+
+- [AJCC licensing page](https://www.facs.org/quality-programs/cancer-programs/american-joint-committee-on-cancer/cancer-staging-systems/cancer-staging-system-products/) reconfirmed: commercial app use and reuse of copyrighted material have separate permission channels. Review comprehensively retained staging arrangements (including historical prose and trees) with the rights holder/counsel; facts and protected compilation are not the same question.
+- [ACR permission agreement](https://cs.acr.org/-/media/ACR/Files/RADS/BI-RADS/Permission-Agreement.pdf) already identified in current review; licence unresolved for older list as well as current tree. Do not imply permission merely because the labels are standard.
+- [ASCO 2025 SLNB guideline](https://ascopubs.org/doi/10.1200/JCO-25-00099), recommendation 1.1, supports the general clinical selection but the old abbreviated answer omitted some qualifications (e.g. treatment impact, precise tumour eligibility and adjuvant care). Current file specifies further qualifying conditions. Maintain full clinical safeguards in any independent revision; frame by how nodal information would alter treatment, tumour/axillary features and therapy, not the guideline's published wording or table. No licence established.
+- For ANDI (S3), retain the standard phases as necessary facts but independently select illustrative examples around clinical assessment and management rather than closely echoing the textbook's development examples. Coordinate any alteration of current notes; this report is not a published replacement.
+
+**Finding:** 27 old bodies compared, four old charts inspected. One eight-word exact candidate is an ordinary anatomical description, not substantial distinctive prose; five versions contain near candidates reviewed in context. No substantial copied SRB prose or traced figure located. Historical L1 staging, S3 framework/example selection, S9A-r and S9B marked **Requires further review**; remaining body and asset evidence low apparent risk. All common rights/HAQ/ownership issues remain. No changes to live answers or Git history.
