@@ -719,6 +719,10 @@ All eight entries reviewed including the three-mark 2A and both acid–base ques
 
 Rechecked clinical treatment of tetanus against CDC and retained separate prophylaxis wording. Reviewed cellulitis, pyogenic and cold abscesses, antibioma, Hilton drainage, carbuncle and erysipelas. SRB selected sections 34–42 and 45–50. IDSA skin infection recommendations and MSD abscess drainage support Q3D specialist assessment near major neurovascular structures. Separated investigations, selection, procedure and complications while retaining the drawing. Prior 04 and 05 commits read back. Live site still showed older copies at first check.
 
+### 27 December · 06 · HAQ pp. 4–5 Q6–17
+
+Read through Q6–17 including 6/3-mark recognition, PIRO versus site depth, gas gangrene subparts, hand conditions, mycetoma, nail surgery, exposure precautions, Fournier, both traumatic mechanisms, hidradenitis and MRSA. Q9 now branches treatment by presentation and describes the ultrasound finding (AFP, Acute and Chronic Paronychia, 2017). Rechecked selected recommendations against IDSA, CDC, AAFP, WHO, EAU, BOAST and DermNet, and selected SRB sections 44–45, 50–52, 55–56, 60–64 and the scrotal section. Retain prior reference exceptions. 06 Q3D read back 0e71955. 04 deployment cancelled, 05 workflow succeeded with cumulative 04 changes.
+
 ### Next checkpoint
 
-Verify live 04 Q6, 05 Q1 and 06 Q3D. Continue 06 Q6 necrotising fasciitis, starting with recognition and emergency management through Q17 on p. 5. Carry earlier exceptions.
+Verify live 04 Q6, 05 Q1–3, 06 Q3D and Q9 then continue 07 p. 5 Q1A definition and classification of ulcer. Keep previous mobile, print, sources and final comparison checks open.
