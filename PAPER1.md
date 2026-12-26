@@ -643,6 +643,10 @@ Reviewed p. 10 Q1, 2 (3 marks), 3A/B, 4, 5, 6A/B and 7. Retained the existing di
 
 16 read back 2d2879f. All six edits to 10–16 found on live theory.html. Opened all 52 anchors in 10–17 at 1363 px. In each mode 60 trees with 375 generated branch connectors, 19 SVGs and 27 flows. No measured overflow of tested blocks or SVG label collisions. Narrow screens, physical page fit and previously recorded exceptions remain pending.
 
+### 26 December · 18 · Shared I/II · p. 11 kidneys and ureter
+
+Q1–8 checked including Q3 A–D, ESWL and PCNL, Q4A and both contrast routes in B, Q6 differential and spread. Revisited SRB sections 986–987, 993–994, 998–1000, 1002–1008, 1010–1015. Cross-checks included KDIGO, EAU and NCI. Q7 added EAU T1a/b decision tree and separated steps from indications. Live check pending.
+
 ### Next checkpoint
 
-18 shared I/II p. 11 Q1 PCKD, then Q2–8. Preserve previous exceptions.
+19 p. 11 Q1 vesical calculus types, then features, tests and treatment. Check 18 publication.
