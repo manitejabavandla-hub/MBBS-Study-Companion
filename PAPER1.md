@@ -517,6 +517,10 @@ Nine entries including 3A/B, 6A/B and three-mark Adson. Q1 diagnostic sampling s
 
 Q1 added the missing ≥60 ultrasound threshold in a three-branch family criteria tree (KDIGO). Q2 retained anterior view. Q3 A–D, ESWL three-mark core and PCNL sequence reviewed. Added sepsis blood cultures without delay and lower pole treatment selection (EAU). Q4 kept separate workup, pyeloplasty and both pyelography routes. Q5–8 retained renal TB cultures, both Wilms protocols and differential, T1 nephron preservation and intermittent obstruction. SRB 986–987, 993–994, 998–1000, 1002–1004, 1005–1008, 1010–1011 and 1012–1015 sections revisited. Cross-checks include EAU, KDIGO, NCI. Exact Dietl eponym location and live layout remain pending.
 
+### 26 December · 19 · Bladder and urethra · shared I/II · HAQ p. 11 Q1–6
+
+Eight entries incl. separate 3A/B and 4A/B, 3-mark Q3A and Q6. Retain Q1 tests separately, Q4 resuscitation and bladder leak diagram, Q5 procedure selection and Q6 tree. Q2 added timing and safety exclusions for immediate instillation. Q4A clarified complex tears. Q4B now distinguishes female pelvic fracture assessment and early repair from delayed reconstruction of complete male posterior disruption. SRB 1019–1027, 1029–1030, 1040–1044. Cross-checks EAU stones, cancer, trauma, stricture and paediatric guidance, FDA, AUA bladder pain and diverticulum review. Live checks pending.
+
 ### Next checkpoint
 
-19 p. 11 Q1 vesical calculus types then clinical features, investigations and treatment. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
+20 HAQ p. 12 Q1A acute retention, Q1B BPH, Q2 and Q3. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
