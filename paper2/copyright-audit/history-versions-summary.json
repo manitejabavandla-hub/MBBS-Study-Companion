@@ -1,0 +1,24 @@
+{
+  "snapshot": "ee22459f613809544fcd1c1b967fc8fe381895a0",
+  "changing_commits": 78,
+  "unique_path_blob_pairs": 97,
+  "current_version_keys": {
+    "classification": 240,
+    "flow": 214,
+    "body": 367,
+    "svg": 132
+  },
+  "all_reachable_version_keys": {
+    "body": 560,
+    "flow": 247,
+    "classification": 243,
+    "svg": 133
+  },
+  "historical_noncurrent_version_keys": {
+    "body": 193,
+    "flow": 33,
+    "svg": 1,
+    "classification": 3
+  },
+  "method": "Within path/anchor/type/ordinal, compare body whitespace-normalized text excluding question, references, SVGs/figures; compare exact HTML markup hash for each asset. Ordinal shifts and formatting may produce candidate differences. No visual or semantic clearance implied."
+}
