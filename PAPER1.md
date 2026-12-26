@@ -745,6 +745,10 @@ Reviewed nine entries including aneurysm A–D and haemangioma A/B. Q1b now bran
 
 09 read back a03740b. Q1 adds postoperative surveillance and leaves compression timing to the team (PMC8143942, practice varies). Q2 adds the purpose of baseline cardiac and lung assessment (PMC7084688). Retained NCI regimen examples, NICE NG52 biopsy hierarchy, Q4 function-directed nodulectomy with the original evidence limitation and Q5 dietary and intervention options. Reviewed selected SRB 239–257, WHO podoconiosis and PMC7595009. Existing page exceptions stand.
 
+### 27 December · 11 · HAQ p. 7 Q1–5
+
+10 read back 0fdded2. Reviewed melanoma risk, examination, biopsy, nodal assessment and definitive treatment. Retained both 3/6-mark cores and extensions, precursor versus in situ distinctions and risk-based surgery. Added original Q5 everted ulcer profile to contrast with Q3 rolled rim. SRB printed 282 describes eversion and induration, checked sections 280–294. Compared ESMO melanoma, BAD BCC R6 and cSCC low/high/very-high risk margins, NCBI Marjolin and AAD actinic keratosis material. Physical fit and rendering checks remain open.
+
 ### Next checkpoint
 
-Check 08–10 live revisions. 11 p. 7 Q1 melanoma aetiology first, then presentation and management, Q2–5. Carry prior outstanding gates.
+Verify live 08–11. Continue 12 p. 8 burns Q1 A–G then Q2–7. Preserve existing verification qualifications.
