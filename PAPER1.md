@@ -711,6 +711,10 @@ All eight entries reviewed including the three-mark 2A and both acid–base ques
 
 03 Q1 and 2A from 570d770 verified on both live pages. Reviewed all ten three-mark entries including Q5A/B, 6A/B and Q7 selection to discharge. Q6A adds initial tube confirmation methods with NHS England citation. Revisited SRB nutrition, triage, HLA, analgesia, preoperative assessment, sterilisation and audit/day surgery sections. Checked WHO IITT and NICE NG180. Retain prior page qualifications, local protocol caveats and outstanding display checks.
 
+### 27 December · 05 · HAQ p. 4 Q1–3
+
+04 read back c46f6bd. Q1A 4 marks adds three connected mechanism branches (SRB 2–4). Q1B 5 marks adds an original skin section comparing opposed edges with an open granulating defect (NCBI NBK470598). Retained overlapping phases and Q1C local/systemic factors for 6 marks. Revisited SRB 1–13, BOAST 2025 and DermNet. Q2 retains urgent decompression without an observation trial, monitoring and re-exploration. Q3 retains scar margins and recurrence. No change to marks or IDs.
+
 ### Next checkpoint
 
-Verify 04 Q6A on Pages. 05 Q1 A–C wound classification, stages and factors then Q2–3. Carry prior exceptions.
+Verify 04 Q6 and 05 Q1–3 on Pages, then 06 Q1 tetanus aetiology and mechanism. Retain earlier verification exceptions.
