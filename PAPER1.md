@@ -383,6 +383,10 @@ Baseline aba7e6f verified on Pages (51874885979). All 34 links in 11–15 opened
 
 16 Q1 A–D (15/6) retained facial nerve drawing, diagnostic section and operation. Separated tumour subgroups into individual branches. Reviewed Q2 and Q4 at three marks, Q3 at SAQ depth. SRB 393, 396–398, 400–404, 410–412 by topic. ESMO, NCBI, AAFP and specialist reviews checked. Live checks pending.
 
+### 26 December · 17 Neck · HAQ p. 10
+
+16 cceed64 read back with 176/162 anchor and mirror checks intact. 17 reviewed Q1, Q2 (3 marks), Q3 A/B, Q4–5, Q6 A/B and Q7. Kept existing stages and diagrams, added original floor-of-mouth spread diagram and clarified emergency investigations, persistent adult cyst evaluation and functional tumour preparation. SRB 417, 419–421, 424–426, 427–430 and 431–434 targeted. Checked NTEP, WHO, AAO-HNS, CHOP, NCBI and specialist literature. Dedicated printed Q7 list still to locate. Live checks outstanding.
+
 ### Next checkpoint
 
-Verify 16 deployment. Resume 17 p. 10 Q1 tuberculous lymphadenitis aetiopathogenesis, clinical features, diagnosis and management. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+Check 16–17 on Pages, then 18 shared Urology I/II HAQ p. 11 Q1 polycystic kidney disease. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
