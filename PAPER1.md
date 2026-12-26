@@ -483,6 +483,10 @@ Booklet pp. 4–5 compared to 11 panels. Q7 added an original SSI depth section 
 - 12 p. 8 Q1A–G, Q2–7 including 4A/B, 6A/B and 7A/B present. Checked Wallace example and Parkland arithmetic, distinct ABA adult starting volume, immediate burn care and electrical/acid priorities. Reviewed SRB sections 122–132, 316–319 and 328, ABA, MSD, ATSDR and graft guidance. Detailed checks of Q5–7 still pending. No edits to 10–12.
 - 09 fe1d4cfb9ae6718f82aff1f2761b08c9c5b63a28 verified, Pages 51906062873 successful. On the public theory page verified 06 Q7–8, 07 Q1 and Q4, 09 Q2 distinctive changes. 176/176 direct links opened. Both modes at 1363 px displayed 181 trees, 1038 connector pseudo-elements, 47 SVGs and 100 flows. No measured overflow in checked panels, lists, nodes and flows or SVG text collisions. 162 mirrored bodies identical. Does not establish narrow layout, every line clearance, standalone live behaviour or handwriting length. No chapter sign-off yet.
 
+### 26 December · 11 Q2–5 detailed review · HAQ p. 7
+
+Retained both 3-mark cores and 6-mark extensions. Moved Q2 history and Q3 risks out of investigations. Q3 and Q5 now identify British Association of Dermatologists clinical margins for standard excision. Q5 gained a three-way risk fork and deep plane and histology checks. Q4 precursor vs in-situ distinction retained. SRB sections 280–286 revisited, alongside StatPearls, AAD and British guidelines. No figure changes. Baseline 176 unique IDs, 162 matching mirrors. Live checks pending.
+
 ### Next checkpoint
 
-11 p. 7 Q2 Marjolin ulcer · 3-mark core and 6-mark extension, then detailed Q3–5. 12 p. 8 Q5 depth and management then Q6–7 including rejection. Next 13 Q1 TNM. Preserve checks above. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open. Add p. 1058 to 14 Q6 when next editing those references.
+12 p. 8 Q5 then Q6–7. Follow with 13 Q1. Add p. 1058 to 14 Q6 when editing references. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
