@@ -589,6 +589,10 @@ All eight entries checked including 2A (3 marks), 2B, 4A/B and both access proce
 
 Read back 6a72cb1 and 4984c1e. Four changed answers seen live after reload. 35/35 direct links opened in theory.html. Desktop 1363 px, handwritten and hybrid: 42 trees, 225/225 branch pseudo-elements, 7 SVGs, 18 flows. No measured overflow in tested elements, overlapping SVG text or text beyond SVG bounds. Narrow widths, line-to-label clearance, handwritten length and previous source exceptions remain open. No full sign-off.
 
+### 26 December · 06 Q1 · tetanus, 15/6 marks
+
+Reviewed aetiology, entry and toxin mechanism, signs, clinical forms including neonatal under generalised, clinical diagnosis, airway, treatment versus prophylaxis, wound surgery, recovery, complications and shorter-answer selection. Rechecked SRB 47–50 section and CDC clinical features and treatment guidance. Existing answer retained. No new layout claim for 06.
+
 ### Next checkpoint
 
-06 Surgical infections · HAQ p. 4 Q1 tetanus aetiology, mode of infection, clinical features, management and complications (15/6), then continuation on p. 5. Preserve earlier audit. Q4 biomedical waste in 04 remains externally sourced. Carry forward 09/11 length, mobile and outstanding source checks.
+06 Surgical infections p. 4 Q2 cellulitis (3 marks), then Q3A–D including Hilton’s method. Continue through p. 5. Keep prior source exceptions, 09/11 length and mobile gates open.
