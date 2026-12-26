@@ -749,6 +749,14 @@ Reviewed nine entries including aneurysm A–D and haemangioma A/B. Q1b now bran
 
 10 read back 0fdded2. Reviewed melanoma risk, examination, biopsy, nodal assessment and definitive treatment. Retained both 3/6-mark cores and extensions, precursor versus in situ distinctions and risk-based surgery. Added original Q5 everted ulcer profile to contrast with Q3 rolled rim. SRB printed 282 describes eversion and induration, checked sections 280–294. Compared ESMO melanoma, BAD BCC R6 and cSCC low/high/very-high risk margins, NCBI Marjolin and AAD actinic keratosis material. Physical fit and rendering checks remain open.
 
+### 27 December · Live 08–11 and review 12–13
+
+11 read back 682e351. Pages workflow 52014541538 successful. Loaded arteries, veins, lymph, skin and theory. Seven revised anchors opened in theory at 1363 px, both modes, 23 trees and 131 connector pseudo-elements, no article/list overflow. Of five SVGs, one showed overlapping text bounds. Increased scalene baseline separation in both copies of 08 SAQ2b. Standalone hashes can leave details collapsed. Use theory links.
+
+12 · p. 8 Q1 A–G, Q2–7 including 4A/B, 6A/B, 7A/B reviewed. Retain the classic case calculation separately from contemporary adult starting volumes. Selected SRB 122–132, 316–319, 328. Checked ABA, CDC/ATSDR, MSD, NBK551561 and renal rejection guidance.
+ 
+13 · p. 8 Q1–5 including three-mark oncogenes reviewed. Selected SRB 269–270, 272–274, 255 and 837. UICC staging FAQ, NCI definitions, ATA core sampling and MYC review PMC1025790 checked for scope. No answer edits 12–13. Existing source qualifications remain.
+
 ### Next checkpoint
 
-Verify live 08–11. Continue 12 p. 8 burns Q1 A–G then Q2–7. Preserve existing verification qualifications.
+Recheck live scalene label bounds 08 SAQ2b then 14 p. 9 Q1A cyst classification, Q1B sebaceous cyst. Earlier open gates remain including mobile rendering, physical fit, printed page exceptions and final booklet audit.
