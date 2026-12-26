@@ -651,6 +651,12 @@ Q1–8 checked including Q3 A–D, ESWL and PCNL, Q4A and both contrast routes i
 
 Eight entries Q1–6, including 3A/B and 4A/B. Rechecked SRB sections 1019–1027, 1029–1030, 1040–1044 and EAU stones, trauma, invasive cancer and stricture guidance plus AUA Hunner lesion guidance. Clarified why drainage alone is inadequate in traumatic intraperitoneal rupture. Split follow-up and cystography points. 18 read back e8b6680.
 
+### 26 December · 20–22 · HAQ pp. 12–13
+
+19 read back 56a2dc8. 20 Q1A/B, 2 and 3 reviewed including retention, alpha blockade before trial without catheter and prostate volume selection (SRB 1032–1036, 1047, EAU, NICE and NCI). 21 screened 13 entries including both Q2s, 5A/B, 8A/B and 11. Focused recheck of seminoma, torsion, Fournier and epididymo-orchitis against SRB sections 1048–1052, 1054–1059, 1063–1064, 1066, 1068–1075 and selected EAU/CDC guidance. Retain existing qualifications on printed pages. No edit to 20–21. Full line review of 21 Q1–6 and 11 still to confirm.
+
+22 reviewed eight entries including separate stove-in answer. Revisited 1098–1105, 1112, 1125 and NICE, WSES, BTS. Q5 added original labelled pleural loculation schematic and separated immediate drainage from microbiology. ARDS source qualification retained.
+
 ### Next checkpoint
 
-20 shared p. 12 Q1A retention, then 1B, 2, 3. Check deployment of 18–19.
+23 p. 13 Q1A extradural haematoma through Q6 then reconcile exceptions including 21 and verify live 18–23.
