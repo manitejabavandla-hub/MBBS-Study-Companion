@@ -451,6 +451,10 @@ Compared the numbered prompts on HAQ pp. 2–13 to the chapter inventory. No mis
 
 01 Q1A, Q1B both options and Q1–6 including 3A/B, 5A/B and 6A/B checked against the booklet. Retain both full LAQs. Added four-branch SIRS criteria and emergency decompression for airway compromise in Q6A per Difficult Airway Society guidance. 02 Q1A–C, Q2 both products, Q3 and complications, Q5 and Q6 compared. No Q4 in source. Clarified reaction treatment timing in Q1C. SRB 104–121 checked by section. Clinical cross-checks include SCCM, NICE NG24 and Lifeblood. No new anatomical illustrations. All 176 IDs distinct and 162 mirrors identical at baseline. Commit, revised live modes and viewport checks pending.
 
+### 26 December · Final audit · 03
+
+01–02 commit 5bde0789ac538bd10f02a5cd581283f0384ac2e3 verified by file readback. 03 p. 3 Q1, 2A/B, 3, 4A/B, 5 and 6 present in both copies. SRB sections 87–100 revisited. Q2B now separates glucose surveillance after insulin from potassium rebound checks per UK Kidney Association July 2026, section 17. Retained feeding diagram and trees. Reviewed NICE nutrition and fluid recommendations, European sodium guidance and MSD acid–base criteria. Live verification pending.
+
 ### Next checkpoint
 
-03 p. 3 Q1 hyponatraemia · causes, presentation, management. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open. Add p. 1058 to 14 Q6 when next editing those references.
+04 p. 3 VSAQ 1 audit cycle then Q2 perioperative care including printed source gaps. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open. Add p. 1058 to 14 Q6 when next editing those references.
