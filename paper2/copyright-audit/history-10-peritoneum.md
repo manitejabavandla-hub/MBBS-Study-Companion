@@ -1,0 +1,20 @@
+# 10 Abdominal wall, peritoneum and mesentery — historical versions
+
+26 Dec 2026 IST. **Seven noncurrent bodies** and **two historical flows** compared. Current chapter unchanged at main `24c1639bdb2c20554b595a2b53a0452b2d11c284`. [Current chapter comparison](10-peritoneum.md), [version screening](history-screen-peritoneum.tsv) and exact [body](history-body-variants.tsv)/[asset](history-visual-variants.tsv) registers. SRB 6th ed. PDF ordinal = printed +12; re-confirmed actual printed/PDF folios pp558,562–564,567–570,572,617–618,734. Other relevant pages had already been visually checked in the unchanged-body review. Compared changed sections/order and source context, including variants with the same individual segments but changed hash. No source exports uploaded.
+
+| Anchor | Count | Printed pages and evidence |
+|---|---:|---|
+| S1 | 1 | pp557–564. Older investigations/test purposes, stabilization, antibiotic and source-control management, complication grouping distinct from source p562 modality list and operative technique; conventional urgency and organ effects. No substantial exact or close expressive passage found. |
+| S2 | 1 | pp567–569. Earlier resuscitation sequence and catheter drainage treatment, distinct from source's detailed named drains and open approaches. |
+| S3A | 1 | pp558,564,617–618. Near p564 s0 standard SBP definition. Prior headings diagnosis and treatment separated; the clinical threshold/antibiotics/albumin and reassessment selection overlaps established guidance—not source's older disparate cell count and therapy. Existing BSG/BASL arrangement and rights concern remains. |
+| S3B | 1 | pp572,939. Normalized body variant without changed segmented prose; reviewed section ordering, clinical origin and specialist CRS/HIPEC vs older textbook treatment paragraph. |
+| S4 | 1 | pp569–570. Near p569 s0 is conventional anatomic condition name/definition. Earlier treatment heading differs, but a similar five-part cause selection/order noted in current report remains. Existing independent pathology regrouping proposal preserves scoring findings. |
+| S6A | 1 | pp570,734. Near p734 s4 concerns palpation during abdominal wall muscle contraction. No changed individual segments but ordering/hash differs; narrowly similar short examination phrase in current report remains a clarification opportunity. |
+| S6B | 1 | pp730–732. Previous diagnosis heading; standard embryology, findings and diagnosis/management vs source's more extensive anomaly descriptions. No sustained expressive match. |
+
+**Historical flows:** inspected both renderings from blob `6ce29c978841ae1cc119e28274599fa871d8eeec`, precise commit/anchor/ordinal/hash in visual register.
+- S1 flow 2, pp562–564 (PDF574–576): urgent clinical assessment, parallel initial treatment/antibiotic and source control priorities. Differs from source's extended treatment/operative narrative, fluid regimen and illustrated technique. 
+- S2 flow 1, pp567–569 (PDF579–581): short monitored percutaneous drainage and reassessment pathway distinct from source's named drainage devices/open operative methods and separate anatomy/CT images. 
+- [Surviving Sepsis Campaign 2026](https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026) supports rapid source recognition and early intervention. [IDSA 2024 IAI guidance](https://www.idsociety.org/practice-guideline/intra-abdominal-infections/) supports intra-abdominal cultures during source control for complicated infection. These clinical facts support the answer's general approach, not the reuse of guideline figures, tables or extensive wording.
+
+**Finding:** zero exact candidates and three versions with near candidates. No substantial distinctive source prose or copied graphic identified. **Requires further review** for S4 limited factual arrangement, S6A short clinical phrasing, S3A external guideline rights and prior current-report proposals; HAQ rights and historic retention unresolved. No main content or history changes.
