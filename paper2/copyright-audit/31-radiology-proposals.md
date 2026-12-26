@@ -1,0 +1,6 @@
+# Chapter 31 — proposals only, not medical publication
+
+- S3: Structure around diagnostic versus therapeutic intent, clinical likelihood of duct obstruction, urgent septic obstruction versus stable patient, then procedural hazards and prevention. Keep MRCP/EUS in appropriate stable patients, urgent biliary drainage and unstable-patient limitations, NSAID contraindications and appropriate prophylactic stenting. Cite current ASGE guidance for each clinical decision, independently phrase rather than importing a complete guideline recommendation tree.
+- S5: Preserve physics and 511 keV; label the simplified coincidence line and explicit detector positions. Credit IAEA as a factual reference, never import its graph or screenshot.
+- S6: Clarify the sample point and acute angle to flow axis in an independently drawn schematic, avoid imitating sonogram overlay. Explain measurement depends on accurate angle correction and validated criteria. Cite Hwang 2017, note CC BY-NC if any protected content adapted; commercial reuse needs verified permission.
+- Keep independent academic exam notes, link patient information rather than copy RSNA/ACR or Mayo text/photos. Preserve question order, EUS subpart, IDs, stars, original marks/depth and relevant safety information. Obtain medical and rights sign-off and test both modes before owner-coordinated publication.
