@@ -579,6 +579,10 @@ Compared the numbered question topics on HAQ pp. 2–13 against the chapter inde
 
 ### 26 December · Final subpart pass · HAQ p. 2\n\n01 both LAQ options include definition, classification, mechanism, findings and treatment with separate hypovolaemia workup. Checked 1–6 including 3A/B, 5A/B and 6B (3 marks). 02 checked 1A–C including acute reaction, 2 both products, 3 complications, 5 typing and compatibility, 6 oxygen (3 marks). No Q4 in source. SRB shock and transfusion sections revisited. Clarified potassium interpretation and major trauma replacement per European trauma R29, distinct from NICE NG24 outside major haemorrhage. Existing diagrams and trees retained. Commit, live and narrow checks pending at write.
 
+### 26 December · 03 · HAQ p. 3 Q1–6
+
+All eight entries checked including 2A (3 marks), 2B, 4A/B and both access procedures. SRB sections pp. 88–92, 97–100 revisited. Q2B glucose timing clarified per UKKA 17.2. Q4A both directions of Winter’s compensation check per MSD, separated emergency operative indication per WSES 2022. Existing access sketch retained. 01–02 read back 6a72cb1. Live and mobile verification open.
+
 ### Next checkpoint
 
-03 p. 3 Q1 hyponatraemia causes, presentation and management. Check 01 LAQ hypovolaemia and 02 Q3 live. Retain source exceptions, 09/11 length and mobile gates.
+04 p. 3 Q1 audit cycle and steps through Q10. Q4 waste source exception. Confirm 01–03 on Pages. Keep earlier unresolved gates.
