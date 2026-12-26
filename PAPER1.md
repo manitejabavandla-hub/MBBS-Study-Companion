@@ -335,6 +335,12 @@ HAQ p. 5, Q1 A–C including three-mark classification, Q2 three marks, Q3–5. 
 
 08 first Q1–2 and second Q1–9, including Q5 A–D and Q7 A/B checked against the booklet. Retained Q3 digital subtraction angiography and Q8 hamartoma. Revised nine entries, including heading structure. Both explicit investigation sections cross-referenced. Added heparin exceptions, postoperative neurovascular monitoring, ankle index interpretation, open repair process flow, endoleak surveillance, Z-plasty and propranolol feeding precautions. Existing anatomy diagrams and branching trees retained. SRB selected sections including 162, 168–169, 172–177, 183–187, 192–197, 201, 207–213. Pulmonary example remains external. Compared with 2024 ACC/AHA PAD guideline, MSD, SVS, AAP, NICE NG156, DermNet, NCBI, Hopkins and RadiologyInfo. Physical handwriting length, mobile, live and prior outstanding checks pending.
 
+### 26 December · 09 Q1–5
+
+08 bd4d213dcb82d94f74a4da92ff3f7cd41ef0f5b9 read back and Pages 51867856348 successful.
+
+HAQ p. 7 Q1 A–F and Q5 retained, including the full CEAP and saphenous sketch. Q2 updated DVT likely branch after negative proximal scan with positive D-dimer, retained separate indications for anticoagulation and clarified selection for thrombolysis. Q3 separated intervention from compression. Q4 clarified arterial assessment. Printed SRB sections 214–234 including Bisgaard 234, NICE NG158, NG89, CG168, NG152, SVS, Cochrane and NCBI cutdown checked. Dedicated SRB cutdown citation remains unverified.
+
 ### Next checkpoint
 
-Verify live 06–08. Resume 09 HAQ p. 7 Q1A definition and classification (retain full CEAP in both copies), then B–F and Q2–5. Earlier open flags include waste, PIRO, Amit Jain, dedicated cutdown reference, printed page numerals, mobile and final booklet audit.
+Check 06–09 live. Continue 10 p. 7 lymphoedema Q1 classification, causes, clinical features and management, then Q2–5. Retain unresolved printed sources, mobile checks, handwritten length estimates and full booklet audit.
