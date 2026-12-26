@@ -683,6 +683,10 @@ GitHub Pages run 51971625748 succeeded at f048c0b. Direct links 04 Q4, 10 Q4 and
 
 Integration note: use details[id^="p1-"] with summary and article. Standalone 06–23 omit the entry class on 141 answers. A details.entry-only query there would skip them. The unified theory.html has all 176 entries, including 01–02. Preserve IDs, do not append duplicate standalone content. No app inspection or changes.
 
+### 26 December · 16 · p. 10 Q1C, Q3, Q4
+
+Revisited SRB 400–404 and 410–412. Retained original citations and linked independent corroboration for ultrasound-guided sampling (UK guidance), operative landmarks (Iowa), selection for extracapsular dissection (Salzano et al., 2025), concordant Warthin surveillance (Diagnostics) and Frey testing and treatment (NORD). Size describes selected study patients, not an absolute indication. Previously challenged URLs not independently cleared. Rechecked all 176 IDs and 162 mirrored entries.
+
 ### Next checkpoint
 
-16 Q1C diagnosis and operative approach · corroborate five challenged references through accessible authoritative alternatives. Next 17 Q7 remaining level-based differential, 21 numeral checks if page images available, 22 Q4 current oxygenation criteria. Preserve external-only attributions above. Outstanding across 01–23: mobile widths in both modes, SVG leader clearance, physical LAQ fit and final clinical/subpart reconciliation beginning at 01 LAQ 1A/B against the existing matrix. Standalone text parity has passed.
+17 p. 10 Q7 neck level differential, 21 printed numerals, 22 Q4. Check deployment of 16 and previous global gates.
