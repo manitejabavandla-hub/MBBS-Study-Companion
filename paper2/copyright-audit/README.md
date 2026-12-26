@@ -8,15 +8,15 @@ Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](htt
 
 | Metric | Inventory | Manually reviewed against cited sources |
 |---|---:|---:|
-| Dedicated chapters | 32 | 17 current-body reviews |
-| Question links | 367 | 238 distinct bodies |
-| Distinct canonical answers | 363 | 238 |
-| LAQ links | 18 | 12 |
-| SAQ links | 336 | 217 |
+| Dedicated chapters | 32 | 18 current-body reviews |
+| Question links | 367 | 254 distinct bodies |
+| Distinct canonical answers | 363 | 254 |
+| LAQ links | 18 | 14 |
+| SAQ links | 336 | 231 |
 | VSAQ links | 13 | 9 |
-| SVG figures | 132 | 90 |
-| Sequential flows | 214 | 152 |
-| Branching classifications | 240 | 154 |
+| SVG figures | 132 | 98 |
+| Sequential flows | 214 | 158 |
+| Branching classifications | 240 | 166 |
 | HTML tables in answer articles | 0 | 0 |
 | Raster images or other embeds in answer articles | 0 | 0 |
 
@@ -43,12 +43,13 @@ Category denotes stored question category; answer depth is tracked separately in
 - [15 Operative Surgery](15-operative.md) — 14 bodies, five SVGs and 16 charts (structural review); one exact and near candidates concern standard operative anatomy/sequence, no substantial SRB copying or trace found. [Independent diagram/clinical attribution proposals](15-operative-proposals.md) staged only. **Requires further review**.
 - [16 Fractures](16-fractures.md) — 22 bodies, nine SVGs and 27 charts; no substantial Maheshwari copying/trace identified, BOAST urgency arrangement and S7C traction vector need correction; AO/RCH permission and AAST noncommercial licence open. [Proposals](16-fractures-proposals.md) only. **Requires further review**. Corrected Maheshwari annexure page offset in screening (six locator rows, no candidate changes).
 - [17 Peripheral nerve injuries](17-nerves.md) — 12 bodies, four SVGs and eight charts; no substantial textbook copying/trace, near anatomical/test mechanics and NC-ND rehabilitation source rights; [proposals](17-nerves-proposals.md) only. **Requires further review**.
-- **Next: Chapter 18 Upper limb injuries, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
-- Current manual review: no substantial copied SRB/Maheshwari passages or traced figures located in 238 reviewed bodies/90 figures/306 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. The Chapter 12 WHO hydatid tree closely tracks the selection and ordering of its five recommendations; confirmed noncommercial/share-alike terms require permission/licence review before commercial reuse of protected adaptations. No live medical content changed. Remaining 125 canonical dedicated bodies, 42 SVGs and 148 charts require manual review; shared urology separate.
+- [18 Upper limb injuries](18-upperlimb.md) — 16 bodies, eight SVGs and 18 charts; near conventional facts and no substantial textbook copying/trace; BOAST L1/L2 guideline arrangement and scaphoid circulation illustration [proposals](18-upperlimb-proposals.md) staged only. **Requires further review**.
+- **Next: Chapter 19 Lower limb injuries, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
+- Current manual review: no substantial copied SRB/Maheshwari passages or traced figures located in 254 reviewed bodies/98 figures/324 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. The Chapter 12 WHO hydatid tree closely tracks the selection and ordering of its five recommendations; confirmed noncommercial/share-alike terms require permission/licence review before commercial reuse of protected adaptations. Chapter 18 flags two close BOAST guideline arrangements for independent framing; no substantive Maheshwari match. No live medical content changed. Remaining 109 canonical dedicated bodies, 34 SVGs and 130 charts require manual review; shared urology separate.
 
 ## Method and automated screening
 
-Read cited printed pages locally using the user-supplied SRB 6th ed., Maheshwari 5th ed. and checklist. Actual PDF page offset confirmed by printed page: SRB +12, Maheshwari +17. Source files, extracted passages, visual contact sheets and textbook figures must never enter the repository. [screening.tsv](screening.tsv) retains only counts and locator records, not textbook text. Initial screen: 358/367 entry rows have parsable primary textbook locators; 9 without (8 AETCOM and lowerlimb S3D using MRC). Ten rows have a normalized contiguous candidate of at least seven words; 81 rows have at least one near-match locator (>=0.35 bigram overlap, segment >=12 words). These are triage signals, **not** copied sentences or plagiarism findings. Standard terminology, conventional definitions, classification, clinical algorithms and established facts are not flagged merely for similarity.
+Read cited printed pages locally using the user-supplied SRB 6th ed., Maheshwari 5th ed. and checklist. Actual PDF page offset confirmed by printed page: SRB +12, Maheshwari +17 through printed p341, then +16 from p343 (p342 absent from supplied copy). Source files, extracted passages, visual contact sheets and textbook figures must never enter the repository. [screening.tsv](screening.tsv) retains only counts and locator records, not textbook text. Initial screen: 358/367 entry rows have parsable primary textbook locators; 9 without (8 AETCOM and lowerlimb S3D using MRC). Ten rows have a normalized contiguous candidate of at least seven words; 81 rows have at least one near-match locator (>=0.35 bigram overlap, segment >=12 words). These are triage signals, **not** copied sentences or plagiarism findings. Standard terminology, conventional definitions, classification, clinical algorithms and established facts are not flagged merely for similarity.
 
 Manually examine relevant full pages, a sufficient context for every result and all answer sections, including subparts, tables or diagram text; review supplemental citations even if not parsed. Compare visual figures directly against book images: subject matter, composition, outlines, labels, distinctive geometry and photographic content. Log independently authored repairs only when justified, with appropriate clinical source checks, existing IDs, marks and diagram QA preserved. Nothing unreviewed should be published. Source metadata and figure references in individual notes; visual comparison is not proof of origin or licence. AETCOM and MRC require separate source rights/expression review. Future review should inspect non-answer assets and style-linked resources too.
 
