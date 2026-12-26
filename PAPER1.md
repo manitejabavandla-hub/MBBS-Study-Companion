@@ -597,6 +597,10 @@ Reviewed aetiology, entry and toxin mechanism, signs, clinical forms including n
 
 Compared 19 remaining entries including 3A–D, 6 short option, 7 PIRO, 8 types to treatment, 9 both forms, 15 both mechanisms. Q2 added NICE NG141 review timing and urgent red flags. Q3A separated adjuncts, prompt drainage and MSD follow-up. Q15 added BOAST 2026 realignment and repeat assessment. Kept existing illustrations and trees. Revisited SRB sections 34–46, 50–52, 55–56, 60–64, 67, 149–151, 159–160, 199–200 and 1056–57. PIRO remains externally sourced. Print numeral limitations and mobile gate remain.
 
+### 26 December · 07 · HAQ p. 5 Q1A–C and Q2–5
+
+Checked ulcer definition and branches, diabetic foot mechanism, findings, separate workup, surgical urgency and offloading, Jain three groups, trophic ulcer, pressure injury and skin care, Marjolin’s ulcer and larvae. Added an original monofilament technique sketch and site interpretation from IWGDF practical guidance. Revisited SRB sections 15–17, 20, 22–24, 200–201, 233–234 and 283–284. Jain still external. 06 read back 2ea8793. Check Pages, mobile and remaining gates.
+
 ### Next checkpoint
 
-07 p. 5 Q1A ulcer definition and classification, then B and C. Verify 06 changes on Pages. Retain prior exceptions and 09/11 length checks.
+08 HAQ p. 6 first Q1 TAO aetiology through management (15/6), Q2 acute ischaemia, then restarted numbering. Verify live 06–07, retain 09/11 length and source exceptions.
