@@ -657,6 +657,12 @@ Eight entries Q1–6, including 3A/B and 4A/B. Rechecked SRB sections 1019–102
 
 22 reviewed eight entries including separate stove-in answer. Revisited 1098–1105, 1112, 1125 and NICE, WSES, BTS. Q5 added original labelled pleural loculation schematic and separated immediate drainage from microbiology. ARDS source qualification retained.
 
+### 26 December · 23 and cross-chapter verification · incomplete sign-off
+
+Reviewed p. 13 Q1A/B, 2–3, 4 both lengths, 5 and 6 against SRB sections 1078–1086, Brain Trauma Foundation thresholds, Glasgow assessment aid and Pott consensus. Existing content retained. Finished reading remaining 21 entries including Q5A and 11 at three marks. This closes the reading step only. Keep printed page and individual guidance exceptions.
+
+Across three live batches 76 + 52 + 48 direct links opened in theory.html. 18 and 19 edits present. 22 read back 58d2bd9 and its new Q5 diagram subsequently appeared on refresh. Rechecked Q5 in both modes. Desktop 1363 px in both modes showed no measured overflow of tested blocks or SVG text collisions. Geometry does not verify leader clearance or phone sizes. The local Chromium launcher lacks its executable. No new certification of individual standalone Pages routes. Git source checks still show 176 anchors and all 162 mirrored summaries/articles matching. Existing chapter matrix and exceptions remain in force. Do not infer clinical or booklet sign-off from link counts.
+
 ### Next checkpoint
 
-23 p. 13 Q1A extradural haematoma through Q6 then reconcile exceptions including 21 and verify live 18–23.
+First unresolved source check · 04 p. 3 Q4 biomedical waste, verify SRB locator or explicitly document external-only basis against current Indian rules. Then 06 Q7 PIRO, 07 Q1C Jain, 08 Q8 management, 09 Q5 cutdown, 10 Q4 procedure, 13 Q5, 16 p. 411 and links, 17 Q7, 21 numeral flags, 22 Q4. Preserve prior resolved items. Across 01–23 verify narrow layouts in both modes, leader clearance, LAQ page fit, remaining source and clinical gates, standalone deployment and final HAQ subpart reconciliation before sign-off.
