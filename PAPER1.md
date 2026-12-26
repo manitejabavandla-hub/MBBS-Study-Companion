@@ -411,6 +411,42 @@ Baseline aba7e6f verified on Pages (51874885979). All 34 links in 11–15 opened
 
 22 read back at 6c870cc. 23 Q1A/B and Q2–6 reviewed, preserving 3-mark Q2/3 and Q4 6/3. Verified SRB 1078–1086 by topic. BTF, NICE, GCS aid, AAST and Pott consensus. Strengthened emergency epidural and acute subdural criteria and separated smaller clot indications in a nested tree. Live checks pending.
 
+### 26 December · Paper I publication audit · snapshot 91cab9a
+
+Compared the numbered prompts on HAQ pp. 2–13 to the chapter inventory. No missing numbered topic identified. Preserved combined subparts, the shock alternatives, skipped transfusion numbering, restarted arterial numbering, duplicated penile Q2 and separate stove-in chest. Counts refer to panels, not independent subparts. This is an inventory pass, not final clinical sign-off.
+
+|Chapter|LAQ/SAQ/VSAQ|Trees|SVG|Live links opened|
+|---|---|---:|---:|---:|
+|01|2/7/0|10|2|9/9|
+|02|0/4/1|7|1|5/5|
+|03|0/7/1|11|1|8/8|
+|04|0/0/10|7|1|10/10|
+|05|1/1/1|6|2|3/3|
+|06|1/12/7|10|4|20/20|
+|07|1/3/1|5|2|5/5|
+|08|1/8/2|13|3|11/11|
+|09|1/2/2|13|2|5/5|
+|10|0/4/1|11|2|5/5|
+|11|1/4/0|13|3|5/5|
+|12|1/5/1|7|3|7/7|
+|13|0/4/1|4|1|5/5|
+|14|1/3/3|6|2|7/7|
+|15|1/9/0|11|3|10/10|
+|16|1/1/2|3|1|4/4|
+|17|0/8/1|5|3|9/9|
+|18|2/6/0|8|3|8/8|
+|19|0/6/2|8|1|8/8|
+|20|0/3/1|3|1|4/4|
+|21|1/10/2|13|2|13/13|
+|22|0/3/5|1|2|8/8|
+|23|0/5/2|5|1|7/7|
+
+- 16 cceed64, 17 1bb52fb, 18 377823b, 19 0ca3c84, 20 e114873, 21 cceabab, 22 6c870cc, 23 91cab9a. Read back all commits. Cumulative Pages run 51894804907 succeeded, superseding cancelled intermediate runs. Verified distinctive changes in each on the published theory page.
+- All 176 IDs unchanged from aba7e6f. No changes to 01–15 answer bodies in this batch. All 162 standalone article bodies match inline. No TODO, placeholder or coming-soon string in the 176 answers. Tested 20 Q1B → Q2.
+- All 23 chapters share this desktop result. At 1363 px both modes showed 176 open panels, 180 trees, 1033 branch connector pseudo-elements, 46 SVGs and 100 flows. No measured article/list/tree/flow overflow or SVG text collision detected. This does not establish phone layout, line-to-label clearance or every standalone rendering.
+- 14 Q6 locator resolved in SRB printed p. 1058 (PDF 1070, transilluminant examples) and p. 71. 04 Q2–3 confirmed by sections on 1132–33, 1135 and 337. Retain external support where SRB-specific passages remain uncertain for 04 Q4, 06 PIRO, 07 Amit Jain, 08 hamartoma care, 09 cutdown, 10 podoconiosis operation, 13 oncogenes, 17 Q7 and 22 ARDS. Retain 21 printed numeral flags.
+- Content, investigation, management, complications and diagram reviews are recorded by chapter above. Keep individual clinical subpart checks, physical LAQ lengths, mobile and the final cross-check open for all chapters. Longest two panels by approximate total tokens split on whitespace are 09 Q1 and 11 Q1 (880 words each including labels). Do not trim mechanically. Student notes pending faculty review.
+
 ### Next checkpoint
 
-Check 16–23 in both modes on Pages. Audit HAQ p. 2 Ch01 Q1A onward through p. 13. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+Final audit pass from 01 p. 2 Q1A definition and classification, then Q1B both alternatives. Compare subparts and evidence, retain sound answers. Check narrow layout in both modes when available. For 14 Q6 include printed p. 1058 when next editing chapter references. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
