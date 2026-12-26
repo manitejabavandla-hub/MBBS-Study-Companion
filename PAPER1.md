@@ -791,6 +791,10 @@ Baseline a4cec21, 176 distinct anchors and 162 matching mirrors. Q1A added affer
 
 20 read back 423eff1. Reviewed selected SRB sections 1048–1052, 1054–1059, 1063–1064, 1066 and 1068–1075 with prior printed numeral caveats. Q4 adds an original longitudinal comparison of patent versus isolated fluid spaces and clarifies Jaboulay eversion (EAU paediatric hydrocele and NBK559125). Q8 explicitly cross-references staging. Retained three-mark VSAQs and emergency priorities. Checked EAU genital and paediatric guidance, CDC epididymitis and EAU Fournier guidance.
 
+### 27 December · 22 · HAQ p. 13 Q1–7 with separate stove-in chest
+
+21 read back 72c9168. Reviewed SRB 1098–1105, 1112, 1125 with p. 1100 numeral caveat. Q5 now branches nonpurulent adult parapneumonic fluid by immediate pH, including the intermediate range and lactate dehydrogenase per linked BTS guideline. Frank pus remains a separate drainage indication. Checked WSES/CWIS timing, NICE NG39, WSES-AAST bleeding, global ARDS definition, coronary conduit and NCI superior sulcus material.
+
 ### Next checkpoint
 
-Check deployment of 16–21 and Q4 diagram. Continue 22 p. 13 Q1 flail and stove-in chest, then through 23. Earlier source and layout gates remain.
+Check Pages 16–22, then 23 p. 13 Q1A extradural and 1B subdural through Q6. Earlier individual gates remain open.
