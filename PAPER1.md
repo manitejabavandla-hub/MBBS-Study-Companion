@@ -525,6 +525,10 @@ Eight entries incl. separate 3A/B and 4A/B, 3-mark Q3A and Q6. Retain Q1 tests s
 
 Retained the retention tree, separate BPH workup in 1B, operative sequence and resection drawing in Q2 and PSA three-mark answer. Added a symptom score tree, clarified flow interpretation, removed duplicate culture language and linked NICE CG97 section 1.7. Checked EAU male LUTS, NICE and SRB 1032–1036, 1047. Also confirmed 18 Q8 Dietl on printed p. 1002 (PDF 1014). Live verification pending.
 
+### 26 December · 21 · Penis, testis and scrotum · shared I/II · HAQ p. 12
+
+13 entries, preserving both Q2 prompts, Q5A three marks and B separately, Q8A/B 15/6 and Q11 three marks. Reviewed SRB 1050–1052, 1054–55, 1057–59, 1063–64, 1066, 1068–75. Confirmed 1069 visually and 1048, 1049, 1056 via textbook index with matched PDF content (numerals obscured or absent). Checked EAU paediatric, penile and testis guidance, CDC ulcer and epididymitis advice and IDSA. Q4 early assessment exceptions, Q6 persistent volume loss, Q8 routes tree separate from nodal drawing, Q10 screening. No delay to exploration or debridement. Pages and layout pending.
+
 ### Next checkpoint
 
-21 p. 12 Q1 phimosis, preserve both printed Q2 prompts and both Q5 parts. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
+22 HAQ p. 13 Q1 flail chest and separate stove-in question, then 2–7 and 23. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
