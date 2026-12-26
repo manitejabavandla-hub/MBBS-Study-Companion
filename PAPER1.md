@@ -391,6 +391,10 @@ Baseline aba7e6f verified on Pages (51874885979). All 34 links in 11–15 opened
 
 16 and 17 workflows 51894061305 and 51894164659 succeeded (cceed64 and 1bb52fb). 18 Q1–8 including Q3A–D with ESWL 3 marks and PCNL, Q4A and both B routes, Q6 differential and spread. Added familial ultrasound thresholds and PCNL sketch. Clarified renal reserve, renography, metabolic collection and preoperative checks. Targeted SRB 986–987, 993–994, 998–1000, 1002–1008, 1010–1015. EAU, KDIGO, Pei criteria, NCI, Hopkins, RadiologyInfo and NCBI cross-checks. Desktop/live pending.
 
+### 26 December · 19 Bladder and urethra · shared I/II, HAQ p. 11
+
+18 read back at 377823b. 19 Q1–6 including both parts of 3 and 4, explicit three marks for 3A and 6. SRB 1019–1027, 1029–1030, 1040–1044 targeted. EAU, AUA and PubMed checks. Kept paired rupture drawing. Clarified active cystography, deferred reconstruction, systemic treatment selection and stricture criteria. Separated hypospadias branches. Pending live checks.
+
 ### Next checkpoint
 
-Verify 16–18 on Pages and continue 19 p. 11 Q1 vesical calculus types, clinical features, investigations and treatment. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+Verify 16–19 on Pages then continue 20 p. 12 Q1A causes of acute urinary retention and Q1B benign prostatic enlargement. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
