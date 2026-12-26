@@ -733,6 +733,10 @@ Cumulative Pages workflow 52007690385 succeeded at 16620e6. Verified changed wor
 
 08 p. 6 first Q1 (TAO, 15/6) and Q2 (acute lower limb ischaemia) reviewed including the separate investigation sections, immediate viability, management and aftercare. Retained both. Revisited SRB 172–175 and 183–188, PMC4840397, Cochrane CD011033 and ACC/AHA 2024 lower-limb PAD guidance. No new printed numeral claims.
 
+### 27 December · 08 · HAQ p. 6 restarted Q1–9
+
+Reviewed nine entries including aneurysm A–D and haemangioma A/B. Q1b now branches resting ABI findings and adds the abnormal toe–brachial index threshold for non-compressible arteries (ACC/AHA 2024, PMC12782132). Q2b adds an original cross-section separating the vein from the scalene triangle (PMC9514726). Revisited SRB sections 162–169, 176–177, 192–197, 201–204 and 207–213. Selected checks included NICE NG156, AAP, DermNet, NBK539806 and the prior supporting literature. Previous location and printed numeral qualifications stand. No full display sign-off.
+
 ### Next checkpoint
 
-08 Arterial diseases, HAQ p. 6 restarted SAQ 1 Intermittent claudication (p1-08-saq1b), definition and clinical pattern first. Continue through 23 and then compare the full booklet. Keep prior source qualifications (especially 16, 17, 21 and 22), physical length, mobile, diagram leaders and all other outstanding gates open.
+Verify 08 Q1b and Q2b on Pages. Continue 09 p. 7 LAQ 1A definitions and classification. Keep prior open verification gates.
