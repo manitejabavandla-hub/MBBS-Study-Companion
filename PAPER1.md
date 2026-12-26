@@ -715,6 +715,10 @@ All eight entries reviewed including the three-mark 2A and both acid–base ques
 
 04 read back c46f6bd. Q1A 4 marks adds three connected mechanism branches (SRB 2–4). Q1B 5 marks adds an original skin section comparing opposed edges with an open granulating defect (NCBI NBK470598). Retained overlapping phases and Q1C local/systemic factors for 6 marks. Revisited SRB 1–13, BOAST 2025 and DermNet. Q2 retains urgent decompression without an observation trial, monitoring and re-exploration. Q3 retains scar margins and recurrence. No change to marks or IDs.
 
+### 27 December · 06 · p. 4 Q1, 2, 3A–D, 4 and 5
+
+Rechecked clinical treatment of tetanus against CDC and retained separate prophylaxis wording. Reviewed cellulitis, pyogenic and cold abscesses, antibioma, Hilton drainage, carbuncle and erysipelas. SRB selected sections 34–42 and 45–50. IDSA skin infection recommendations and MSD abscess drainage support Q3D specialist assessment near major neurovascular structures. Separated investigations, selection, procedure and complications while retaining the drawing. Prior 04 and 05 commits read back. Live site still showed older copies at first check.
+
 ### Next checkpoint
 
-Verify 04 Q6 and 05 Q1–3 on Pages, then 06 Q1 tetanus aetiology and mechanism. Retain earlier verification exceptions.
+Verify live 04 Q6, 05 Q1 and 06 Q3D. Continue 06 Q6 necrotising fasciitis, starting with recognition and emergency management through Q17 on p. 5. Carry earlier exceptions.
