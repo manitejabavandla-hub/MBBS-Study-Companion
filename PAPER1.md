@@ -783,6 +783,10 @@ Baseline a4cec21, 176 distinct anchors and 162 matching mirrors. Q1A added affer
 
 18 read back 75ceee0. Checked selected SRB 1019–1027 and 1040–1044. Q1 names uroflowmetry with its interpretation and cross-references tests. Q2 adds EAU repeat resection criteria in a tree and the timing separately from immediate instillation. Q6 distinguishes distal shaft from midshaft. Reviewed EAU bladder stones, non-muscle-invasive diagnosis, trauma, stricture and hypospadias guidance, FDA durvalumab and AUA bladder pain syndrome guidance. Prior reference qualifications stand.
 
+### 27 December · 20 · p. 12 Q1A/B, Q2 and Q3
+
+19 read back f3b18f0. Revisited selected SRB 1032–1036 and retention section PDF 1059. Kept Q1A tree and immediate safe drainage. Q1B cross-references workup. Q2 adds EAU timing from catheter removal and objective review, keeps procedure tree and resection diagram. Q3 retained three-mark interpretation. Checked NICE CG97, EAU male LUTS, NCI PSA.
+
 ### Next checkpoint
 
-Verify live 16–19. Continue 20 p. 12 Q1A acute retention causes, Q1B BPH then Q2/3. Remaining gates include prior printed page limitations, physical fit, mobile and full booklet audit.
+Confirm live 16–20. Resume 21 p. 12 Q1 phimosis and both numbered Q2s. Retain printed page, mobile, physical fit and final audit exceptions.
