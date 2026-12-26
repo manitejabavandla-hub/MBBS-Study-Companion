@@ -19,16 +19,16 @@ prostate.html	p1-20-saq1a	dfbc7f87b83ff0c08fb0a6c4fbb451fda12a9a42b5e792b2ecccf2
 prostate.html	p1-20-saq1b	0dc245f5f5264f11a290650e4eaa4a917d6766b02299865170dcb8f8ce1652db	1033,1034,1035,1036	1045,1046,1047,1048	29			manually compared — see shared-03-prostate.md
 prostate.html	p1-20-saq2	22f3d1ae2055b7cd0bfd5e50ea9d57b12fe94e1974cd3ede1a63d13e285a75ca	1033,1034,1035,1036	1045,1046,1047,1048	25			manually compared — see shared-03-prostate.md
 prostate.html	p1-20-vsaq3	377459466038bf51406b706b471d9cb18dec252a51b8d40fb36251b89c1328a5	1032,1033,1037,1038	1044,1045,1049,1050	5			manually compared — see shared-03-prostate.md
-genitalia.html	p1-21-laq8	320d4393c2126583c3fe2778ca03ff311ed7af6fcfbae47b5a2c1f374c2a1488	1070,1071,1072,1073,1074	1082,1083,1084,1085,1086	64			screen only — substantive comparison separately recorded
-genitalia.html	p1-21-saq1	349907def2d781bd4d22e947d041aa2de12435ba51a3e0ef949778aae9136147	1048,1049	1060,1061	22			screen only — substantive comparison separately recorded
-genitalia.html	p1-21-saq2a	c6338e8cac92b9b5fc8b4b4abe340a63ceb07d11cfa0c67981169ce419473349	1049	1061	18			screen only — substantive comparison separately recorded
-genitalia.html	p1-21-saq2b	e2326b1c6e8cc46cb44833a331992b336877a98a9dd09eb770a93e71bff2f12b	1051,1052,1053,1054,1055	1063,1064,1065,1066,1067	20			screen only — substantive comparison separately recorded
-genitalia.html	p1-21-saq3	b658d522f0818b0100c4d6f8675421726c900f2e4c8be598409855e7ee312557	1048,1050,1051,1052,1053,1054,1055	1060,1062,1063,1064,1065,1066,1067	18			screen only — substantive comparison separately recorded
-genitalia.html	p1-21-saq4	11f9072c2ad767a57d9fc62c0b8c6befe7c6c1cfbb9672fc09b729568befcb2f	1057,1058,1059,1060,1061	1069,1070,1071,1072,1073	26		0.375:p1057:s0	screen only — substantive comparison separately recorded
-genitalia.html	p1-21-saq5b	e568c6d2178463f1b72e1a417ee25722419dbf49bb3a4ae251493f8dbf4f0c3b	1068	1080	22			screen only — substantive comparison separately recorded
-genitalia.html	p1-21-saq6	fb7f3019c3d9a99982bd0c64bf033b3b3ae63e14d8fd91dad930462603a76bfe	1063,1064,1065	1075,1076,1077	22		0.545:p1063:s0;0.364:p1064:s4;0.364:p1063:s4	screen only — substantive comparison separately recorded
-genitalia.html	p1-21-saq7	ab6ece2035ba6dc708eeae05e886b2553e2fdaf486f61bb7a00f2306c3e978ae	1068,1069,1070	1080,1081,1082	22			screen only — substantive comparison separately recorded
-genitalia.html	p1-21-saq9	07b7d19016e3c3fad9f5e3eed35aa0fba5907bf8d0d793f064d88e025aa51e1d	1056,1057	1068,1069	23			screen only — substantive comparison separately recorded
-genitalia.html	p1-21-saq10	88892ed88a753ecc6c6db2907aff63ab79df0fdc9595ffdf5f4714ebc10d4cf2	1074,1075	1086,1087	18			screen only — substantive comparison separately recorded
-genitalia.html	p1-21-vsaq5a	36adbd371047403ab41ad28c82f3e4d92c3df564438dea68a3c32f357d537e71	1065,1066,1067,1068	1077,1078,1079,1080	11			screen only — substantive comparison separately recorded
-genitalia.html	p1-21-vsaq11	e7049104bd9bdd3f32e3012308b615e072d1cdfad9ed7b50e42f0eff9560a359	1048,1049,1050	1060,1061,1062	7			screen only — substantive comparison separately recorded
+genitalia.html	p1-21-laq8	320d4393c2126583c3fe2778ca03ff311ed7af6fcfbae47b5a2c1f374c2a1488	1070,1071,1072,1073,1074	1082,1083,1084,1085,1086	64			manually compared — see shared-04-genitalia.md
+genitalia.html	p1-21-saq1	349907def2d781bd4d22e947d041aa2de12435ba51a3e0ef949778aae9136147	1048,1049	1060,1061	22			manually compared — see shared-04-genitalia.md
+genitalia.html	p1-21-saq2a	c6338e8cac92b9b5fc8b4b4abe340a63ceb07d11cfa0c67981169ce419473349	1049	1061	18			manually compared — see shared-04-genitalia.md
+genitalia.html	p1-21-saq2b	e2326b1c6e8cc46cb44833a331992b336877a98a9dd09eb770a93e71bff2f12b	1051,1052,1053,1054,1055	1063,1064,1065,1066,1067	20			manually compared — see shared-04-genitalia.md
+genitalia.html	p1-21-saq3	b658d522f0818b0100c4d6f8675421726c900f2e4c8be598409855e7ee312557	27,28,29,1046,1048,1050,1051,1052,1053,1054,1055	39,40,41,1058,1060,1062,1063,1064,1065,1066,1067	18			manually compared — see shared-04-genitalia.md
+genitalia.html	p1-21-saq4	11f9072c2ad767a57d9fc62c0b8c6befe7c6c1cfbb9672fc09b729568befcb2f	1057,1058,1059,1060,1061	1069,1070,1071,1072,1073	26		0.375:p1057:s0	manually compared — see shared-04-genitalia.md
+genitalia.html	p1-21-saq5b	e568c6d2178463f1b72e1a417ee25722419dbf49bb3a4ae251493f8dbf4f0c3b	1068	1080	22			manually compared — see shared-04-genitalia.md
+genitalia.html	p1-21-saq6	fb7f3019c3d9a99982bd0c64bf033b3b3ae63e14d8fd91dad930462603a76bfe	1063,1064,1065	1075,1076,1077	22		0.545:p1063:s0;0.364:p1064:s4;0.364:p1063:s4	manually compared — see shared-04-genitalia.md
+genitalia.html	p1-21-saq7	ab6ece2035ba6dc708eeae05e886b2553e2fdaf486f61bb7a00f2306c3e978ae	1068,1069,1070	1080,1081,1082	22			manually compared — see shared-04-genitalia.md
+genitalia.html	p1-21-saq9	07b7d19016e3c3fad9f5e3eed35aa0fba5907bf8d0d793f064d88e025aa51e1d	1056,1057	1068,1069	23			manually compared — see shared-04-genitalia.md
+genitalia.html	p1-21-saq10	88892ed88a753ecc6c6db2907aff63ab79df0fdc9595ffdf5f4714ebc10d4cf2	1074,1075	1086,1087	18			manually compared — see shared-04-genitalia.md
+genitalia.html	p1-21-vsaq5a	36adbd371047403ab41ad28c82f3e4d92c3df564438dea68a3c32f357d537e71	1065,1066,1067,1068	1077,1078,1079,1080	11			manually compared — see shared-04-genitalia.md
+genitalia.html	p1-21-vsaq11	e7049104bd9bdd3f32e3012308b615e072d1cdfad9ed7b50e42f0eff9560a359	1048,1049,1050	1060,1061,1062	7			manually compared — see shared-04-genitalia.md
