@@ -761,6 +761,12 @@ Reviewed nine entries including aneurysm A–D and haemangioma A/B. Q1b now bran
 
 Q1A/B, 2A/B and 3–6 checked against seven entries. Retain separate short answers and Q1 six-mark core. Reviewed SRB sections 68–77, 80, 82 and 1058. DermNet epidermoid and Dercum, NICE NG12 adult lump pathway, NBK560573 and PMC9802603 checked. Q4 adds typical return to activity after wrist ganglion excision per linked AAOS patient guidance. Corrected the preceding MYC citation identifier. 08 spacing patch read back 3d06f32.
 
+### 27 December · Deployment checks and 15 · oral cavity p. 9
+
+3d06f32 and 2e9af16 Pages runs 52014817686 and 52014940847 succeeded. Confirmed revised scalene spacing on theory and recovery text after reload. In both modes at 1363 px the eight open answers (08 second 1/2, 09 Q1/3, 10 Q1/2, 11 Q5, 14 Q4) showed 24 trees with 135 generated branch connectors, six SVGs, no measured label collisions or tested article/list overflow. Separately rechecked Q4 after deployment. No mobile or physical page-fit signoff. Inventory 176 distinct IDs, all 162 mirrored articles match.
+
+15 Q1–10 including Q4 dual length and Q7 A/B reviewed without replacement. Targeted SRB sections 339–343, 350–353, 356–361 and 381–385. Cross-checks include ranula anatomy PMID 33526317, AHNS leukoplakia review, FDA and ASCO tongue treatment, NHS cleft timing, epulis PMC12427101, ameloblastoma PMID 39495234, dentigerous cyst PMC4379245 (case report), AAP frenotomy guidance and WHO noma stages. Existing evidence limitations remain.
+
 ### Next checkpoint
 
-Verify live 08 SAQ2b label bounds and 14 SAQ4 recovery. Continue 15 HAQ p. 9 Q1 ranula then Q2–10 including Q4 and Q7 alternatives. Preserve prior exceptions, physical fit, mobile checks and final booklet review.
+16 HAQ p. 10 Q1A parotid surgical anatomy then Q1B classification, Q1C mixed tumour and Q1D complications before Q2 onward. Continue through 23. Preserve earlier audit including unresolved printed page and reference checks, mobile layout and physical answer length. Final booklet reconciliation pending.
