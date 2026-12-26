@@ -601,6 +601,10 @@ Compared 19 remaining entries including 3A–D, 6 short option, 7 PIRO, 8 types 
 
 Checked ulcer definition and branches, diabetic foot mechanism, findings, separate workup, surgical urgency and offloading, Jain three groups, trophic ulcer, pressure injury and skin care, Marjolin’s ulcer and larvae. Added an original monofilament technique sketch and site interpretation from IWGDF practical guidance. Revisited SRB sections 15–17, 20, 22–24, 200–201, 233–234 and 283–284. Jain still external. 06 read back 2ea8793. Check Pages, mobile and remaining gates.
 
+### 26 December · 08 · HAQ p. 6 both numbered groups
+
+Reviewed 11 entries including TAO 15/6, acute limb ischaemia, restarted Q1–9, aneurysm A–D and haemangioma A/B. Preserved urgent viability decisions, comparison trees and anatomical sketches. Added symptomatic claudication option with heart failure exclusion per ACC/AHA 2024. Revisited SRB arterial sections 162–170, 172–177, 183–188, 192–197 and 207–213. Pulmonary hamartoma treatment remains externally sourced. 07 read back 8bda20e. No mobile sign-off.
+
 ### Next checkpoint
 
-08 HAQ p. 6 first Q1 TAO aetiology through management (15/6), Q2 acute ischaemia, then restarted numbering. Verify live 06–07, retain 09/11 length and source exceptions.
+09 p. 7 Q1A definition and classification through Q1F complications. Check long LAQ length, 06–08 deployment, unresolved source and layout gates.
