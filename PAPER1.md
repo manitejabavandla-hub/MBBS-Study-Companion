@@ -373,6 +373,10 @@ Baseline dbc1b71 matched 176 ordered IDs and 162 mirrored article bodies. Q1 res
 
 14 committed 351f0fa. First desktop check at 1363 px opened 24 entries in 11–14. New 11–13 content visible. Found adjacent label bounds intersecting at the top of the melanoma excision figure in both modes. Moved margin labels apart. No article overflow.
 
+### 26 December · 15 Oral cavity · HAQ p. 9
+
+11 label adjustment fcb11c8 workflow 51874735159 succeeded, superseding cancelled 14 deployment. Q1–10 reviewed by topic including Q4 15/6 and Q7 A/B synonym. SRB 339–342, 350–353, 356–361, 381–385 targeted. Checked ADA, AHNS, IARC, ASCO, FDA, NCI, NHS, AAP, WHO and jaw lesion literature. Kept existing trees and tongue/ranula illustrations, added original dentigerous cyst section, clarified biopsy referral, perioperative sequence and bleeding assessment. Pending live checks.
+
 ### Next checkpoint
 
-Recheck 11 scar labels and 14 ganglion publication, then 15 Q1 ranula (p. 9). Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+Confirm desktop 11–15 in both modes. Next 16 p. 10 Q1A surgical anatomy of parotid, then B classification and C. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
