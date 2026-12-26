@@ -605,6 +605,10 @@ Checked ulcer definition and branches, diabetic foot mechanism, findings, separa
 
 Reviewed 11 entries including TAO 15/6, acute limb ischaemia, restarted Q1–9, aneurysm A–D and haemangioma A/B. Preserved urgent viability decisions, comparison trees and anatomical sketches. Added symptomatic claudication option with heart failure exclusion per ACC/AHA 2024. Revisited SRB arterial sections 162–170, 172–177, 183–188, 192–197 and 207–213. Pulmonary hamartoma treatment remains externally sourced. 07 read back 8bda20e. No mobile sign-off.
 
+### 26 December · 09 · HAQ p. 7 Q1A–F and Q2–5
+
+Preserved complete CEAP and surgical anatomy. Tightened the reflux assessment and explained low arterial index before compression. Q2 added negative-test decisions by Wells branch (NICE NG158 1.1.6–11). Checked clinical features, therapy and prophylaxis, ulcer care, historical Bisgaard (SRB p. 234) and cutdown (external). Revisited SRB venous sections 214–234. 08 read back 6c83cd3. Physical handwritten fit of long 09 Q1 remains unverified.
+
 ### Next checkpoint
 
-09 p. 7 Q1A definition and classification through Q1F complications. Check long LAQ length, 06–08 deployment, unresolved source and layout gates.
+10 p. 7 Q1 lymphoedema classification, causes, clinical features and management. Verify 06–09 deployment. Preserve exceptions and length checks for 09 and 11.
