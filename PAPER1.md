@@ -529,6 +529,10 @@ Retained the retention tree, separate BPH workup in 1B, operative sequence and r
 
 13 entries, preserving both Q2 prompts, Q5A three marks and B separately, Q8A/B 15/6 and Q11 three marks. Reviewed SRB 1050–1052, 1054–55, 1057–59, 1063–64, 1066, 1068–75. Confirmed 1069 visually and 1048, 1049, 1056 via textbook index with matched PDF content (numerals obscured or absent). Checked EAU paediatric, penile and testis guidance, CDC ulcer and epididymitis advice and IDSA. Q4 early assessment exceptions, Q6 persistent volume loss, Q8 routes tree separate from nodal drawing, Q10 screening. No delay to exploration or debridement. Pages and layout pending.
 
+### 26 December · 22 · Thoracic surgery · HAQ p. 13 Q1–7 and stove-in chest
+
+Eight entries. Retain Q1 and Q2 diagrams and emergency care, Q5 pleural pH and drainage escalation. Q3 prioritises instability over adult output criteria (WSES–AAST). Q4 added ventilated adult oxygenation criterion. Reviewed SRB 1098–1105, 1112, 1125 and p. 108 for ARDS as complication only. No dedicated SRB ARDS treatment passage confirmed. Checked trauma guidance, NICE, BTS, Berlin criteria, ATS, coronary revascularisation guidance and NCI. Layout and deployment pending.
+
 ### Next checkpoint
 
-22 HAQ p. 13 Q1 flail chest and separate stove-in question, then 2–7 and 23. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
+23 p. 13 Q1A extradural then 1B, 2–6. Stop before p. 14. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
