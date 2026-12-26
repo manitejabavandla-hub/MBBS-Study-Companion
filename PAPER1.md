@@ -695,6 +695,14 @@ Added an original anterior landmark sketch separate from the branching tree. SRB
 
 17 read back eb9ca1d. SRB printed p. 108 names ARDS following shock. Global consensus PMID 37487152 supports the high-flow example alongside the ventilated criterion. Kept two examples for brevity, not an exhaustive list of oxygenation pathways. Retained ATS protective ventilation and proning. Prior 21 index evidence retained pending page-image availability.
 
+### 26 December · Live checks and final clinical pass · 01–02
+
+Pages run 51978790977 succeeded. Verified updated 16 LAQ1 and SAQ3, 17 SAQ7 and 22 VSAQ4 in theory and sampled each standalone on Pages after cc6b737. Also opened both 01 LAQs and 02 SAQ1. At 1363 px in handwritten and hybrid, seven entries showed no measured horizontal overflow or SVG text collisions or clipping. All 99 branches in 13 trees had connector pseudo-elements. This does not test mobile, leader placement or actual handwritten page fit. Preserve all 181 article panels within 176 answers. Each 01 LAQ contains three and 02 SAQ1 contains two. All 162 mirrored answers matched.
+
+Retained 01 LAQ1 A/B and SAQs 1–6 including both parts of 3, 5 and 6. Checked separate investigations in haemorrhage, shock resuscitation, adult sepsis criteria, central pressure technique, organ dysfunction and immediate neck decompression against the prior SRB review and selected SCCM, NICE, Sepsis-3, trauma and DAS guidance. Retained 02 Q1 A–C, Q2, Q3, Q5 and Q6 after reading both panels where applicable and checking component thresholds, reactions, compatibility and hyperbaric exclusions against NG24, Lifeblood, European trauma guidance, Canadian Blood Services and NCBI. No booklet Q4. No new clinical edits to 01–02.
+
+SRB scan confirms printed 411 at PDF 423. Printed numerals for 1048, 1049, 1056 and 1100 remain absent or obscured at PDF 1060, 1061, 1068 and 1112. Preserve index and text qualifications.
+
 ### Next checkpoint
 
-Verify published 16, 17 and 22. Resolve 21 numerals if available. Final clinical pass 01 Q1A/B, preserving both articles and all later panels within each details element. Mobile and physical fit checks outstanding.
+03 Nutrition and acid–base balance, first HAQ introduction and all requested subparts, then continue in order through 23. Carry forward prior exceptions including 16 URL checks, 17 synthesis, 21 source and line checks, 22 sources, mobile layout, leader lines and actual page fit. Finish booklet comparison before sign-off.
