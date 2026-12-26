@@ -647,6 +647,10 @@ Reviewed p. 10 Q1, 2 (3 marks), 3A/B, 4, 5, 6A/B and 7. Retained the existing di
 
 Q1–8 checked including Q3 A–D, ESWL and PCNL, Q4A and both contrast routes in B, Q6 differential and spread. Revisited SRB sections 986–987, 993–994, 998–1000, 1002–1008, 1010–1015. Cross-checks included KDIGO, EAU and NCI. Q7 added EAU T1a/b decision tree and separated steps from indications. Live check pending.
 
+### 26 December · 19 · Shared I/II · p. 11 bladder and urethra
+
+Eight entries Q1–6, including 3A/B and 4A/B. Rechecked SRB sections 1019–1027, 1029–1030, 1040–1044 and EAU stones, trauma, invasive cancer and stricture guidance plus AUA Hunner lesion guidance. Clarified why drainage alone is inadequate in traumatic intraperitoneal rupture. Split follow-up and cystography points. 18 read back e8b6680.
+
 ### Next checkpoint
 
-19 p. 11 Q1 vesical calculus types, then features, tests and treatment. Check 18 publication.
+20 shared p. 12 Q1A retention, then 1B, 2, 3. Check deployment of 18–19.
