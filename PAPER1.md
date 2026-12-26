@@ -521,6 +521,10 @@ Q1 added the missing ≥60 ultrasound threshold in a three-branch family criteri
 
 Eight entries incl. separate 3A/B and 4A/B, 3-mark Q3A and Q6. Retain Q1 tests separately, Q4 resuscitation and bladder leak diagram, Q5 procedure selection and Q6 tree. Q2 added timing and safety exclusions for immediate instillation. Q4A clarified complex tears. Q4B now distinguishes female pelvic fracture assessment and early repair from delayed reconstruction of complete male posterior disruption. SRB 1019–1027, 1029–1030, 1040–1044. Cross-checks EAU stones, cancer, trauma, stricture and paediatric guidance, FDA, AUA bladder pain and diverticulum review. Live checks pending.
 
+### 26 December · 20 · Prostate · shared I/II · HAQ p. 12 Q1A–B, Q2, Q3
+
+Retained the retention tree, separate BPH workup in 1B, operative sequence and resection drawing in Q2 and PSA three-mark answer. Added a symptom score tree, clarified flow interpretation, removed duplicate culture language and linked NICE CG97 section 1.7. Checked EAU male LUTS, NICE and SRB 1032–1036, 1047. Also confirmed 18 Q8 Dietl on printed p. 1002 (PDF 1014). Live verification pending.
+
 ### Next checkpoint
 
-20 HAQ p. 12 Q1A acute retention, Q1B BPH, Q2 and Q3. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
+21 p. 12 Q1 phimosis, preserve both printed Q2 prompts and both Q5 parts. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
