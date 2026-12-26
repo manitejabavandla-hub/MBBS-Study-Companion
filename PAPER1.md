@@ -737,6 +737,10 @@ Cumulative Pages workflow 52007690385 succeeded at 16620e6. Verified changed wor
 
 Reviewed nine entries including aneurysm A–D and haemangioma A/B. Q1b now branches resting ABI findings and adds the abnormal toe–brachial index threshold for non-compressible arteries (ACC/AHA 2024, PMC12782132). Q2b adds an original cross-section separating the vein from the scalene triangle (PMC9514726). Revisited SRB sections 162–169, 176–177, 192–197, 201–204 and 207–213. Selected checks included NICE NG156, AAP, DermNet, NBK539806 and the prior supporting literature. Previous location and printed numeral qualifications stand. No full display sign-off.
 
+### 27 December · 09 · HAQ p. 7 Q1A–F and Q2–5
+
+08 read back 3864f9d. Preserved all four CEAP domains and recurrence designations. Q1E distinguishes superficial truncal reflux from the longer common femoral, femoral and popliteal thresholds (SVS/AVF/AVLS 1.3.1). Q3 gives ESVS 2022 arterial safety limits and stop criteria. Retained DVT probability pathways, prophylaxis, historical Bisgaard context and cutdown diagram. SRB selected 214–234, NICE CG168, NG158 and NG89, NBK532880. No new textbook attribution for current thresholds.
+
 ### Next checkpoint
 
-Verify 08 Q1b and Q2b on Pages. Continue 09 p. 7 LAQ 1A definitions and classification. Keep prior open verification gates.
+Verify live 08 and 09. Continue 10 p. 7 Q1 classification of lymphoedema through Q5. Preserve previous audit exceptions.
