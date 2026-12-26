@@ -15,10 +15,10 @@ bladder.html	p1-19-saq4b	08ee5a47d3a267c51f7ee04bf89c9b891ce65443d69f2ff46d76334
 bladder.html	p1-19-saq5	8f15d281b09809006555303769e0f6b42c917218ea0ae7cdb659a5950ff97b5c	1042,1043,1044	1054,1055,1056	29			manually compared — see shared-02-bladder.md
 bladder.html	p1-19-vsaq3a	163461747013f80f48e603121f4fb7bdef65e6d2800ce9d3c6e02a8201ed5f97	1029,1030	1041,1042	15			manually compared — see shared-02-bladder.md
 bladder.html	p1-19-vsaq6	4f9e1b4ccbebee31b9d937b5aa8867b07b6df7d8269c4036f95409065aafccb9	1044,1045	1056,1057	14			manually compared — see shared-02-bladder.md
-prostate.html	p1-20-saq1a	dfbc7f87b83ff0c08fb0a6c4fbb451fda12a9a42b5e792b2ecccf2a93cbd6525	1036,1047,1048	1048,1059,1060	25		0.5:p1047:s0	screen only — substantive comparison separately recorded
-prostate.html	p1-20-saq1b	0dc245f5f5264f11a290650e4eaa4a917d6766b02299865170dcb8f8ce1652db	1033,1034,1035,1036	1045,1046,1047,1048	29			screen only — substantive comparison separately recorded
-prostate.html	p1-20-saq2	22f3d1ae2055b7cd0bfd5e50ea9d57b12fe94e1974cd3ede1a63d13e285a75ca	1033,1034,1035,1036	1045,1046,1047,1048	25			screen only — substantive comparison separately recorded
-prostate.html	p1-20-vsaq3	377459466038bf51406b706b471d9cb18dec252a51b8d40fb36251b89c1328a5	1032,1033,1037,1038	1044,1045,1049,1050	5			screen only — substantive comparison separately recorded
+prostate.html	p1-20-saq1a	dfbc7f87b83ff0c08fb0a6c4fbb451fda12a9a42b5e792b2ecccf2a93cbd6525	1036,1047,1048	1048,1059,1060	25		0.5:p1047:s0	manually compared — see shared-03-prostate.md
+prostate.html	p1-20-saq1b	0dc245f5f5264f11a290650e4eaa4a917d6766b02299865170dcb8f8ce1652db	1033,1034,1035,1036	1045,1046,1047,1048	29			manually compared — see shared-03-prostate.md
+prostate.html	p1-20-saq2	22f3d1ae2055b7cd0bfd5e50ea9d57b12fe94e1974cd3ede1a63d13e285a75ca	1033,1034,1035,1036	1045,1046,1047,1048	25			manually compared — see shared-03-prostate.md
+prostate.html	p1-20-vsaq3	377459466038bf51406b706b471d9cb18dec252a51b8d40fb36251b89c1328a5	1032,1033,1037,1038	1044,1045,1049,1050	5			manually compared — see shared-03-prostate.md
 genitalia.html	p1-21-laq8	320d4393c2126583c3fe2778ca03ff311ed7af6fcfbae47b5a2c1f374c2a1488	1070,1071,1072,1073,1074	1082,1083,1084,1085,1086	64			screen only — substantive comparison separately recorded
 genitalia.html	p1-21-saq1	349907def2d781bd4d22e947d041aa2de12435ba51a3e0ef949778aae9136147	1048,1049	1060,1061	22			screen only — substantive comparison separately recorded
 genitalia.html	p1-21-saq2a	c6338e8cac92b9b5fc8b4b4abe340a63ceb07d11cfa0c67981169ce419473349	1049	1061	18			screen only — substantive comparison separately recorded
