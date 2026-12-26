@@ -470,6 +470,12 @@ Booklet pp. 4–5 compared to 11 panels. Q7 added an original SSI depth section 
 
 06 e0b213d verified by readback. 07 Q1A classification, Q1B all four requested parts with separate investigations, Q1C three-mark classification checked against Table 1 of the linked study. Dedicated SRB Amit Jain passage remains unconfirmed. Updated signs and timing in Q1B using IWGDF/IDSA. Immediate source control takes priority. Reviewed Q2, Q3 skin care and staging, Q4 malignant transformation and Q5 larval therapy. Q4 explicitly rules out dressings as definitive treatment. SRB 15–17, 20, 22–24, 200–201, 233–234, 283–284 checked by section. Retain trees, ulcer and heel sketches. Live publication checks pending.
 
+### 26 December · Final audit · 08–09, HAQ pp. 6–7
+
+- 07 commit 1e8d7f2 and 06 e0b213d read back, Pages runs 51905922871 and 51905833828 succeeded.
+- 08 both groups checked (Q1 TAO 15/6, Q2 limb ischaemia, then Q1–9 including 5A–D and 7A/B). Retained 11 panels and figures. SRB selected arterial sections, aneurysms and vascular lesions revisited. Reviewed MSD, AHA/ACC, NICE and pulmonary hamartoma guidance. Dedicated SRB lung management passage still unverified.
+- 09 Q1 A–F includes all four CEAP domains. Q2 clinical features, tests, management and prevention compared with checklist. Expanded both Wells branches per NICE NG158 1.1.3–10 to specify testing order and interim treatment when results are delayed. Q3 ulcer, Q4 Bisgaard and Q5 venesection retained. SRB chapter sections 214–234 revisited. Dedicated cutdown locator still unverified. NICE CG168, CEAP update and EVRA checked for relevant points. No new drawings. Earlier unresolved gates carry forward. Live checks pending.
+
 ### Next checkpoint
 
-08 p. 6 arterial disease first question. Check all subparts including outstanding hamartoma source flag. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open. Add p. 1058 to 14 Q6 when next editing those references.
+10 p. 7 Q1 lymphoedema · classification then causes, features and management. Continue Q2–5, including Q4 surgical evidence. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open. Add p. 1058 to 14 Q6 when next editing those references.
