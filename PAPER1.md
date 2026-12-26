@@ -663,6 +663,10 @@ Reviewed p. 13 Q1A/B, 2–3, 4 both lengths, 5 and 6 against SRB sections 1078�
 
 Across three live batches 76 + 52 + 48 direct links opened in theory.html. 18 and 19 edits present. 22 read back 58d2bd9 and its new Q5 diagram subsequently appeared on refresh. Rechecked Q5 in both modes. Desktop 1363 px in both modes showed no measured overflow of tested blocks or SVG text collisions. Geometry does not verify leader clearance or phone sizes. The local Chromium launcher lacks its executable. No new certification of individual standalone Pages routes. Git source checks still show 176 anchors and all 162 mirrored summaries/articles matching. Existing chapter matrix and exceptions remain in force. Do not infer clinical or booklet sign-off from link counts.
 
+### 26 December · 04 Q4 · HAQ p. 3, 3 marks
+
+Four-colour tree retained. Added required containers for the examples and distinguished cytotoxic vials. Basis is Indian Bio-Medical Waste Management Rules, Schedule I as amended, HSPCB consolidated text and existing MPCB links. External rule, no verified SRB colour schedule. No claim that a negative text search excludes an image-only passage. Live check pending.
+
 ### Next checkpoint
 
-First unresolved source check · 04 p. 3 Q4 biomedical waste, verify SRB locator or explicitly document external-only basis against current Indian rules. Then 06 Q7 PIRO, 07 Q1C Jain, 08 Q8 management, 09 Q5 cutdown, 10 Q4 procedure, 13 Q5, 16 p. 411 and links, 17 Q7, 21 numeral flags, 22 Q4. Preserve prior resolved items. Across 01–23 verify narrow layouts in both modes, leader clearance, LAQ page fit, remaining source and clinical gates, standalone deployment and final HAQ subpart reconciliation before sign-off.
+06 Q7 PIRO then 07 Q1C and remaining exceptions previously listed. Verify 04 Q4 live.
