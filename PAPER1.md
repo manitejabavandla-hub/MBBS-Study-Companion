@@ -495,6 +495,10 @@ Retained both 3-mark cores and 6-mark extensions. Moved Q2 history and Q3 risks 
 
 Rechecked TNM, core biopsy, cytology, four-star markers and three-mark oncogenes. Retained the staging and activation trees and needle section. SRB 269–270, 272–274 and 255 (Burkitt MYC only). The other mechanisms rely on the linked molecular reference. No management subpart. Cumulative Pages and layout checks pending.
 
+### 26 December · 14 · Swellings · HAQ p. 9 Q1–6
+
+Checked seven entries including Q1A/B (15/6), Q2A and separate 3-mark Q2B, Q3–4 and 3-mark Q5–6. Retained cyst and ganglion sections, trees and operation flows. Reviewed SRB 68–77, 80, 82 and 1058. Added the hydrocele reference and replaced a generic hand surgeon landing page with AAOS ganglion guidance. Cross-checks include DermNet, NICE NG12, dermoid imaging and glomus literature. Pages and layout pending.
+
 ### Next checkpoint
 
-14 Q1A cyst tree then Q1B and Q2–6 on p. 9. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+15 p. 9 Q1 ranula then Q2–10. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
