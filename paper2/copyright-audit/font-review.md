@@ -9,3 +9,7 @@
 - [SIL OFL official guidance](https://openfontlicense.org/): OFL permits commercial use and software bundling under its conditions, including retaining notices, not selling the font by itself, and keeping the font software under OFL; it does not force medical text/software under OFL merely because typeset with it. This supports compatibility in principle with separate MIT software licence. Keep the font-specific notice independent, include accessible third-party credits in eventual commercial distribution and verify that any extraction/build/app bundling preserves the OFL and author notice. No change to global licence or app.
 
 **Conclusion:** Low apparent font-notice risk for these Paper II HTML blobs; **Requires further review** for exact embedded binary provenance and app/package-level compliance, including redistribution/license-file retention. A font name or embedded licence does not itself prove origin. Owner/app developer should identify the original download or reproducible build and preserve an independent third-party notice. 
+
+## Shared urology extension — 26 Dec 2026 IST
+
+All 15 reachable shared urology HTML revisions (including four current) at main `0a9be01a2b89cf3d3d4e2062eb9459b0dc7aecf3` byte-verified. Each has one identical caveat binary and same complete normalized OFL notice recorded above. See [shared revision inventory](shared-history-blobs.tsv) for exact blob and hash locators. No new font binary or notice variant. Package-level preservation and upstream build origin remain unverified; do not edit shared files.

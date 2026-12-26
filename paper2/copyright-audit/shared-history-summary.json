@@ -1,0 +1,35 @@
+{
+  "current": {
+    "body": 33,
+    "classification": 35,
+    "svg": 7,
+    "flow": 17
+  },
+  "historical_noncurrent": {
+    "body": 34,
+    "classification": 6,
+    "flow": 1
+  },
+  "path_blob_pairs": 15,
+  "by_path": {
+    "bladder.html": {
+      "body": 10,
+      "classification": 2
+    },
+    "genitalia.html": {
+      "body": 10,
+      "classification": 3,
+      "flow": 1
+    },
+    "kidneys.html": {
+      "body": 9
+    },
+    "prostate.html": {
+      "body": 5,
+      "classification": 1
+    }
+  },
+  "current_identities": 33,
+  "old_identities": 33,
+  "method": "Full reachable main path histories via GitHub commits API; verified exact Git blob hash for each of 15 file revisions. Body key per path/anchor excludes figure/caption and small sources; asset key ordinal/markup hash, ordinal shifts may count variants. Source and text not exported."
+}
