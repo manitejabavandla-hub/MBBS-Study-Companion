@@ -755,8 +755,12 @@ Reviewed nine entries including aneurysm A–D and haemangioma A/B. Q1b now bran
 
 12 · p. 8 Q1 A–G, Q2–7 including 4A/B, 6A/B, 7A/B reviewed. Retain the classic case calculation separately from contemporary adult starting volumes. Selected SRB 122–132, 316–319, 328. Checked ABA, CDC/ATSDR, MSD, NBK551561 and renal rejection guidance.
  
-13 · p. 8 Q1–5 including three-mark oncogenes reviewed. Selected SRB 269–270, 272–274, 255 and 837. UICC staging FAQ, NCI definitions, ATA core sampling and MYC review PMC1025790 checked for scope. No answer edits 12–13. Existing source qualifications remain.
+13 · p. 8 Q1–5 including three-mark oncogenes reviewed. Selected SRB 269–270, 272–274, 255 and 837. UICC staging FAQ, NCI definitions, ATA core sampling and MYC review PMC10257908 checked for scope. No answer edits 12–13. Existing source qualifications remain.
+
+### 27 December · 14 · Swellings · HAQ p. 9
+
+Q1A/B, 2A/B and 3–6 checked against seven entries. Retain separate short answers and Q1 six-mark core. Reviewed SRB sections 68–77, 80, 82 and 1058. DermNet epidermoid and Dercum, NICE NG12 adult lump pathway, NBK560573 and PMC9802603 checked. Q4 adds typical return to activity after wrist ganglion excision per linked AAOS patient guidance. Corrected the preceding MYC citation identifier. 08 spacing patch read back 3d06f32.
 
 ### Next checkpoint
 
-Recheck live scalene label bounds 08 SAQ2b then 14 p. 9 Q1A cyst classification, Q1B sebaceous cyst. Earlier open gates remain including mobile rendering, physical fit, printed page exceptions and final booklet audit.
+Verify live 08 SAQ2b label bounds and 14 SAQ4 recovery. Continue 15 HAQ p. 9 Q1 ranula then Q2–10 including Q4 and Q7 alternatives. Preserve prior exceptions, physical fit, mobile checks and final booklet review.
