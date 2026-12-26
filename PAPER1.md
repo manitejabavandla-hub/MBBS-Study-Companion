@@ -329,6 +329,12 @@ Printed SRB selected pp. 37, 44–46, 50–52, 55–56, 60–67, 149–151, 159�
 
 HAQ p. 5, Q1 A–C including three-mark classification, Q2 three marks, Q3–5. Refined all five entries. Separate diabetic foot investigations cross-referenced, urgency and operative steps distinguished, four-week vascular reassessment threshold added. Pressure sore biopsy and dry heel exception, excision margins and monitoring clarified. Existing ulcer and heel diagrams and branching classifications retained. Printed SRB selected 15–17, 20, 22–24, 200–201, 233–234, 283–284. Verified Amit Jain categories from linked study, no SRB table assumed. IWGDF/IDSA, NICE, WHS, NCBI and NHS wound guidance checked. Live checks pending.
 
+### 26 December · 08 arterial diseases, HAQ p. 6
+
+07 bab3ec30e07133f652aac187dc2d254e024b4c0e read back. Pages 51867605887 successful.
+
+08 first Q1–2 and second Q1–9, including Q5 A–D and Q7 A/B checked against the booklet. Retained Q3 digital subtraction angiography and Q8 hamartoma. Revised nine entries, including heading structure. Both explicit investigation sections cross-referenced. Added heparin exceptions, postoperative neurovascular monitoring, ankle index interpretation, open repair process flow, endoleak surveillance, Z-plasty and propranolol feeding precautions. Existing anatomy diagrams and branching trees retained. SRB selected sections including 162, 168–169, 172–177, 183–187, 192–197, 201, 207–213. Pulmonary example remains external. Compared with 2024 ACC/AHA PAD guideline, MSD, SVS, AAP, NICE NG156, DermNet, NCBI, Hopkins and RadiologyInfo. Physical handwriting length, mobile, live and prior outstanding checks pending.
+
 ### Next checkpoint
 
-Verify 06–07 live. Resume 08 p. 6 first Q1 Buerger disease aetiology then clinical features, mechanism, investigations and management (15/6). Preserve repeated numbering on p. 6. Mobile, physical length, earlier source flags and full booklet audit remain pending.
+Verify live 06–08. Resume 09 HAQ p. 7 Q1A definition and classification (retain full CEAP in both copies), then B–F and Q2–5. Earlier open flags include waste, PIRO, Amit Jain, dedicated cutdown reference, printed page numerals, mobile and final booklet audit.
