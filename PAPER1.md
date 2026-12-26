@@ -577,6 +577,8 @@ Compared the numbered question topics on HAQ pp. 2–13 against the chapter inde
 
 **Source exceptions.** 04 Q4 biomedical waste, 06 Q7 PIRO, 07 Q1C Jain, 08 Q8 management, 09 Q5 cutdown, 10 Q4 operative details, 13 Q5 mechanisms beyond the verified MYC example, 17 Q7 complete differential and 22 Q4 modern ARDS criteria rely in part on external references. Do not assign invented SRB pages. 16 reference search matched all six NCBI titles, but direct reads returned challenges. AAFP opened. Earlier printed numeral limitations remain as qualified above. No final sign-off.
 
+### 26 December · Final subpart pass · HAQ p. 2\n\n01 both LAQ options include definition, classification, mechanism, findings and treatment with separate hypovolaemia workup. Checked 1–6 including 3A/B, 5A/B and 6B (3 marks). 02 checked 1A–C including acute reaction, 2 both products, 3 complications, 5 typing and compatibility, 6 oxygen (3 marks). No Q4 in source. SRB shock and transfusion sections revisited. Clarified potassium interpretation and major trauma replacement per European trauma R29, distinct from NICE NG24 outside major haemorrhage. Existing diagrams and trees retained. Commit, live and narrow checks pending at write.
+
 ### Next checkpoint
 
-Final subpart and source exception audit. Start HAQ p. 2 Chapter 01 LAQ 1A shock classification and both 1B alternatives against the existing audit. Record only outstanding findings and avoid rewriting passing answers. First unresolved dedicated SRB lookup is 04 Q4 biomedical waste. Verify the longest answers 09 and 11 and obtain narrow-width evidence when supported. Do not repeat the settled inventory or treat desktop as mobile.
+03 p. 3 Q1 hyponatraemia causes, presentation and management. Check 01 LAQ hypovolaemia and 02 Q3 live. Retain source exceptions, 09/11 length and mobile gates.
