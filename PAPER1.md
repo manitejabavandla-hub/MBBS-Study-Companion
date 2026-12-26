@@ -347,6 +347,12 @@ HAQ p. 7 Q1 A–F and Q5 retained, including the full CEAP and saphenous sketch.
 
 10 Q1–5 HAQ p. 7. Q1 primary and acquired causes, signs, stage and management retained, added bypass mapping. Q2–3 refined staging and laboratory indications. Q4 clarified selected nodule excision. Q5 maintained three marks. Retained original drawings. Selected SRB 240–257 (classification 242, lymphomas 249–256, chyluria 256–257), with NCI, NICE, FDA, WHO, Johns Hopkins and specialist clinical publications. Dedicated SRB podoconiosis operative reference unverified, procedure attributed to external study. Live, mobile, physical length and earlier outstanding gates remain.
 
+### 26 December · 06–10 publication and checks
+
+10 commit 53b17d96fe7ba9b2161481b78f4c0804959d3901 verified, Pages run 51868232617 successful. Across 06–10, 36 articles changed versus e647539. All 176 anchors in the same order and 162 matching mirrored articles. Tested all 46 direct theory links for chapters 06–10 after publication. Confirmed new wording in each chapter. Both modes at 1363 px showed 52 trees, 270 styled branches, 13 diagrams, 32 process flows. No measured horizontal overflow in checked articles, list items, branches or flows. No detected paired SVG text overlap or left/right/bottom text overrun. Actual mobile verification, visual line-by-line checks, physical page counts and earlier named source limitations remain pending. No change to app or Paper II.
+
+11 p. 7 Q1 initial review of melanoma aetiology and presentation through examination and spread using printed SRB 287–291, NCI and DermNet (acral pattern, ABCDE and EFG). Retained those sections. No changes published for 11 yet.
+
 ### Next checkpoint
 
-Verify live 06–10. Resume chapter 11 p. 7 melanoma Q1 aetiology, then clinical features and management. Continue through 23. Retain earlier source gaps, mobile and handwriting checks, full booklet audit.
+11 p. 7 Q1 melanoma · start at Management, investigations and staging. Verify biopsy technique, resection margins, sentinel node selection, systemic therapy and follow-up against current guidance and SRB 292–294 onward. Continue Q2–5 then 12–23. Preserve prior open flags including 04 waste, 06 PIRO, 07 Amit Jain, 09 venesection, 10 podoconiosis surgery, earlier unconfirmed printed numerals, actual mobile layout, handwriting length and final HAQ comparison.
