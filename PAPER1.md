@@ -675,6 +675,14 @@ Four-colour tree retained. Added required containers for the examples and distin
 
 10 read back 45e8bf4. Verified printed SRB 837 (PDF 849) for H-ras mutation and 536 (PDF 548) for receptor overexpression. These pages support examples, not all molecular mechanisms. Retained MYC 255 and cited NCI separately for the increased gene copy number example. Expanded HER2 in the existing tree.
 
+### 26 December · 16–23 source exceptions and standalone deployment
+
+16 Q1D/Q4 Frey reference confirmed by SRB contents (PDF 6), index (1210 and 1229) and matched PDF 423 for printed 411. No new visual numeral claim. AAFP and PMC9482556 opened. Direct access challenges remain for PMC9808465, NBK557651, PMC8391156, PMC11001827 and PMC13804472. 17 Q7 dermoid versus thyroglossal supported by PMC5124824, full level-based list remains a synthesis. 21 Q1, second topic paraphimosis and Q9 matched textbook contents PDF 9, index 1223/1222/1210 and corresponding texts at PDF 1060/1061/1068 for printed 1048/1049/1056. Numerals themselves not newly visible. 22 Q4 SRB mentions ARDS as a complication. Continue to cite external criteria and treatment separately. No textbook treatment page assigned.
+
+GitHub Pages run 51971625748 succeeded at f048c0b. Direct links 04 Q4, 10 Q4 and 13 Q5 opened with new text. Both modes at 1363 px showed ten generated connectors and no measured block overflow in these three entries. Loaded 21 standalone pages on Pages and matched all 162 summary and article text pairs by ID to the live notebook. Source comparison also matched all 162 summary/article HTML pairs. No new diagrams or trees, two existing trees revised.
+
+Integration note: use details[id^="p1-"] with summary and article. Standalone 06–23 omit the entry class on 141 answers. A details.entry-only query there would skip them. The unified theory.html has all 176 entries, including 01–02. Preserve IDs, do not append duplicate standalone content. No app inspection or changes.
+
 ### Next checkpoint
 
-16 p. 411 and reference links, 17 Q7, 21 numerals, 22 Q4. Check Pages 04, 10 and 13 and previous global gates.
+16 Q1C diagnosis and operative approach · corroborate five challenged references through accessible authoritative alternatives. Next 17 Q7 remaining level-based differential, 21 numeral checks if page images available, 22 Q4 current oxygenation criteria. Preserve external-only attributions above. Outstanding across 01–23: mobile widths in both modes, SVG leader clearance, physical LAQ fit and final clinical/subpart reconciliation beginning at 01 LAQ 1A/B against the existing matrix. Standalone text parity has passed.
