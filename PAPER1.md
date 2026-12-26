@@ -403,6 +403,10 @@ Baseline aba7e6f verified on Pages (51874885979). All 34 links in 11–15 opened
 
 20 read back at e114873. 19 workflow cancelled, check cumulative publication. 21 all 13 entries including both printed Q2s, Q5 A/B, Q8 A/B 15/6 and Q11. Targeted SRB 1050–1055, 1057–1059, 1063–1064, 1066–1068, 1070–1075. Printed numbers still unresolved for PDF 1060–61, 1068 and 1081. Checked EAU, CDC, IDSA and NCBI. Updated varicocele comparison, Fournier resuscitation and seminoma assessment. Retained torsion and nodal diagrams. Live pending.
 
+### 26 December · 22 Thoracic surgery · HAQ p. 13
+
+20 workflow 51894535552 succeeded including 19. 21 cceabab read back. 22 Q1 including separate stove-in 3 marks and Q2–7 retained all 8 entries. SRB 1098–1105, 1112, 1125 by topic. ARDS dedicated printed discussion not established, modern ventilation from ATS. WSES/AAST, NICE, BTS, NHLBI and NCI checked. Added original tension pneumothorax diagram, clarified early fixation, pleural drain size and prone duration. Live pending.
+
 ### Next checkpoint
 
-Verify 16–21, then 22 p. 13 Q1 flail chest and 3-mark stove-in chest. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+Check 16–22 live, then 23 p. 13 Q1A extradural haemorrhage and Q1B subdural haemorrhage. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
