@@ -399,6 +399,10 @@ Baseline aba7e6f verified on Pages (51874885979). All 34 links in 11–15 opened
 
 18 workflow 51894342673 succeeded. 19 committed 0ca3c84. 20 Q1A–B and Q2 at SAQ depth, Q3 at 3 marks. Kept existing resection diagram and procedure tree. Clarified trial without catheter, incision selection and PSA interpretation. SRB printed 1032–1035 and 1047 checked by topic including PSA text on PDF 1044. EAU, NICE, NCI and AAFP checked. Live verification pending.
 
+### 26 December · 21 Penis, testis and scrotum · shared I/II, HAQ p. 12
+
+20 read back at e114873. 19 workflow cancelled, check cumulative publication. 21 all 13 entries including both printed Q2s, Q5 A/B, Q8 A/B 15/6 and Q11. Targeted SRB 1050–1055, 1057–1059, 1063–1064, 1066–1068, 1070–1075. Printed numbers still unresolved for PDF 1060–61, 1068 and 1081. Checked EAU, CDC, IDSA and NCBI. Updated varicocele comparison, Fournier resuscitation and seminoma assessment. Retained torsion and nodal diagrams. Live pending.
+
 ### Next checkpoint
 
-Check 16–20 live and Q1B to Q2 link. Resume 21 p. 12 Q1 phimosis then both Q2 entries. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+Verify 16–21, then 22 p. 13 Q1 flail chest and 3-mark stove-in chest. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
