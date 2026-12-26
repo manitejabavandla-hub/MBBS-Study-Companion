@@ -609,6 +609,12 @@ Reviewed 11 entries including TAO 15/6, acute limb ischaemia, restarted Q1–9, 
 
 Preserved complete CEAP and surgical anatomy. Tightened the reflux assessment and explained low arterial index before compression. Q2 added negative-test decisions by Wells branch (NICE NG158 1.1.6–11). Checked clinical features, therapy and prophylaxis, ulcer care, historical Bisgaard (SRB p. 234) and cutdown (external). Revisited SRB venous sections 214–234. 08 read back 6c83cd3. Physical handwritten fit of long 09 Q1 remains unverified.
 
+### 26 December · 10 · p. 7 Q1–5 and earlier live verification
+
+06–09 commits 2ea8793, 8bda20e, 6c83cd3 and b1de28f showed all seven revised answers on Pages. Earlier desktop check across 06–11 opened 51 anchors. Both modes at 1363 px showed 65 trees, 342 branch pseudo-elements, 18 diagrams and 35 process flows. No measured horizontal overflow or SVG label clipping or collision. That check predates the changes below.
+
+10 Q1 classification through surgery, Q2–3 lymphoma diagnosis/staging and therapy, Q4 nodulectomy and Q5 chyluria reviewed. SRB 240–257 revisited. Chyluria begins on printed 256 and continues on the following page. Added dietary mechanism and separated test purposes in Q5. Q4 operative technique remains externally sourced. Mobile and updated live checks pending.
+
 ### Next checkpoint
 
-10 p. 7 Q1 lymphoedema classification, causes, clinical features and management. Verify 06–09 deployment. Preserve exceptions and length checks for 09 and 11.
+11 p. 7 Q1 melanoma aetiology through management and Q2–5. Check live 10 Q5, lengths of 09 and 11, mobile and outstanding references.
