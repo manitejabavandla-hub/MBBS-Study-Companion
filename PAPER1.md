@@ -671,6 +671,10 @@ Four-colour tree retained. Added required containers for the examples and distin
 
 04 read back aa9b80f. 06 Q7 retained PIRO as systemic assessment, distinct from surgical site depth (PubMed 15857560 and existing PIRO reference). 07 Q1C three branches consistent with Jain, Int Surg J 2018, 5:368–372, table on p. 369. 08 Q8 SRB 213 supports definition, pulmonary decisions rely on NBK539806. 09 Q5 access anatomy and technique rely on NBK532880. No SRB page assigned to these external elements. 10 Q4 SRB 244 for condition, not a procedure citation. Added operative and haemostasis detail and separate wound review from the linked Ethiopian series PMC7857577. Observational evidence, not a universal surgical protocol.
 
+### 26 December · 13 Q5 · 3 marks
+
+10 read back 45e8bf4. Verified printed SRB 837 (PDF 849) for H-ras mutation and 536 (PDF 548) for receptor overexpression. These pages support examples, not all molecular mechanisms. Retained MYC 255 and cited NCI separately for the increased gene copy number example. Expanded HER2 in the existing tree.
+
 ### Next checkpoint
 
-13 Q5 verify oncogene examples. Then 16, 17, 21 and 22 sources and outstanding global gates. Pages 04 and 10 pending.
+16 p. 411 and reference links, 17 Q7, 21 numerals, 22 Q4. Check Pages 04, 10 and 13 and previous global gates.
