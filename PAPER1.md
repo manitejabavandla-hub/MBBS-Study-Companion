@@ -691,6 +691,10 @@ Revisited SRB 400–404 and 410–412. Retained original citations and linked in
 
 Added an original anterior landmark sketch separate from the branching tree. SRB printed 427 (PDF 439) describes subhyoid bursitis and movement. The answer combines sources by level. AAFP pediatric location table covers submental nodes and midline thyroid, dermoid and duct lesions. Central neck anatomy PMC7548385 and suprasternal dermoid PMID 16340283 corroborate other levels. Do not attribute the entire differential to p. 427. Chapter 16 read back c58fdc3.
 
+### 26 December · 22 · p. 13 Q4, 3 marks
+
+17 read back eb9ca1d. SRB printed p. 108 names ARDS following shock. Global consensus PMID 37487152 supports the high-flow example alongside the ventilated criterion. Kept two examples for brevity, not an exhaustive list of oxygenation pathways. Retained ATS protective ventilation and proning. Prior 21 index evidence retained pending page-image availability.
+
 ### Next checkpoint
 
-21 check printed numbers and 22 Q4 oxygenation. Test 16 and 17 deployments, then existing global gates.
+Verify published 16, 17 and 22. Resolve 21 numerals if available. Final clinical pass 01 Q1A/B, preserving both articles and all later panels within each details element. Mobile and physical fit checks outstanding.
