@@ -455,6 +455,13 @@ Compared the numbered prompts on HAQ pp. 2–13 to the chapter inventory. No mis
 
 01–02 commit 5bde0789ac538bd10f02a5cd581283f0384ac2e3 verified by file readback. 03 p. 3 Q1, 2A/B, 3, 4A/B, 5 and 6 present in both copies. SRB sections 87–100 revisited. Q2B now separates glucose surveillance after insulin from potassium rebound checks per UK Kidney Association July 2026, section 17. Retained feeding diagram and trees. Reviewed NICE nutrition and fluid recommendations, European sodium guidance and MSD acid–base criteria. Live verification pending.
 
+### 26 December · Final audit · 04–05 and 06 through Q6
+
+- 04 p. 3 VSAQs 1–10 including 5A/B, 6A/B and Q7 selection to discharge compared. Retain existing content. Reconfirmed Q2 preoperative and recovery material, Q3 drug groups and regional analgesia (printed 1133, 1135, 337 and 1137). NICE perioperative guidance, WHO checklist and triage checked. Q4 still needs SRB locator and full colour-rule verification against the Indian schedule.
+- 05 p. 4 Q1A/B/C (4+5+6), Q2 and Q3 compared. SRB 1–13 section checks and BOAST compartment syndrome, scar distinction and healing guidance reviewed. No edits needed in this pass.
+- 06 pp. 4–5 numbering present through Q17. Read Q1 (15/6 including cause, entry, mechanism, clinical features, treatment and complications), Q2, 3A–D, 4, 5 and 6 (6/3). SRB sections 34–42, 45–50, 60–61. CDC tetanus and necrotising fasciitis, IDSA skin infection and WHO nodal TB guidance checked for relevant points. Retain current answers. This is a coverage and targeted clinical check, not blanket clearance of every recommendation.
+- 344f9fbc0042ea6fe1e135392de74a88f7051420 read back. Pages run 51899678484 succeeded and supersedes cancelled run 51899609622. Confirmed all four edits from 01–03 live in theory.html. All 176 direct links opened their answer. At 1363 px, handwritten and hybrid each showed 181 trees with 1037 connector pseudo-elements, 46 SVGs and 100 flows. No measured horizontal overflow in checked answer blocks, lists, nodes or flows or detected SVG label collisions. All 162 mirrored bodies match. No new anatomical diagrams. Standalone live rendering, narrow screens, individual line clearance, actual handwriting length and earlier source flags remain open.
+
 ### Next checkpoint
 
-04 p. 3 VSAQ 1 audit cycle then Q2 perioperative care including printed source gaps. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open. Add p. 1058 to 14 Q6 when next editing those references.
+06 p. 4 Q7 surgical site infection · definition, classification and PIRO source check first, then Q8 all subparts and Q9–17 including p. 5. Continue 07–23 and resolve outstanding gates before sign-off. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open. Add p. 1058 to 14 Q6 when next editing those references.
