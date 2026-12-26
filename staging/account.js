@@ -37,11 +37,62 @@ const errorMessages = {
   "auth/user-disabled": "This account is unavailable. Contact the administrator.",
   "auth/requires-recent-login": "Please sign out and sign in again to continue."
 };
-const friendly = error => errorMessages[error?.code] || "Something went wrong. Please try again.";
+const friendly = error => Object.hasOwn(errorMessages, error?.code) ? errorMessages[error.code] : "Something went wrong. Please try again.";
 const privateHost = $("notice").dataset.host === "private";
 let busy = false, registering = false, ready = false;
 let auth, A, app, analyticsFrame, analyticsTimer, optedIn = false;
 const cooldown = new Map();
+let verificationOutcome = null;
+// Render fixed messages and allowlisted codes only, never error.message,
+// customData, raw responses, email addresses, credentials or action links.
+const verificationErrors = {
+  "auth/too-many-requests": "Firebase is limiting requests. Wait before trying again.",
+  "auth/quota-exceeded": "The project's sending quota may be exhausted. Contact the administrator.",
+  "auth/network-request-failed": "Connection interrupted. Check your inbox before requesting another message.",
+  "auth/invalid-email": "Check the email address shown in your profile.",
+  "auth/invalid-recipient-email": "Check the email address shown in your profile.",
+  "auth/missing-email": "This account has no email address. Sign out and use your correct address.",
+  "auth/invalid-sender": "The administrator needs to check the verification email sender.",
+  "auth/invalid-message-payload": "The administrator needs to check the verification email template.",
+  "auth/unauthorized-domain": "The administrator needs to check the authorized domains.",
+  "auth/unauthorized-continue-uri": "The administrator needs to check the email action URL and authorized domains.",
+  "auth/invalid-continue-uri": "The administrator needs to check the email action URL.",
+  "auth/invalid-api-key": "The administrator needs to check the existing Firebase web configuration.",
+  "auth/app-not-authorized": "The administrator needs to check Firebase app authorization.",
+  "auth/operation-not-allowed": "The administrator needs to check the enabled authentication provider.",
+  "auth/user-token-expired": "Sign out and sign in again before retrying.",
+  "auth/invalid-user-token": "Sign out and sign in again before retrying.",
+  "auth/user-disabled": "This account is unavailable. Contact the administrator.",
+  "auth/user-not-found": "This account is unavailable. Sign in again or contact the administrator.",
+  "auth/internal-error": "Firebase could not confirm the request. Contact the administrator if this persists."
+};
+function verificationFailure(error) {
+  const code = error?.code;
+  if (typeof code === "string" && Object.hasOwn(verificationErrors, code))
+    return "Verification email request could not be confirmed. " + verificationErrors[code] + " (" + code + ")";
+  return "Verification email request could not be confirmed. Check your connection or contact the administrator. (unclassified)";
+}
+async function requestVerification(user) {
+  if (!user || user.emailVerified || auth.currentUser !== user) return null;
+  let message, failed = false;
+  try {
+    // Keep the existing Firebase-hosted action handler; no custom mail service.
+    await A.sendEmailVerification(user);
+    message = "Firebase accepted the verification email request; inbox delivery is not confirmed. Check the address above, Spam and All Mail. Open the newest link.";
+  } catch (error) {
+    failed = true;
+    message = verificationFailure(error);
+  }
+  if (auth.currentUser !== user) return null;
+  verificationOutcome = {user, message, failed};
+  pauseButton("resend");
+  return verificationOutcome;
+}
+function pendingVerification(user, prefix = "Email not verified yet.") {
+  if (verificationOutcome?.user === user)
+    return prefix + " " + verificationOutcome.message;
+  return prefix + " Check your inbox and spam folder or request a verification email.";
+}
 function pauseButton(id) {
   const button = $(id);
   const end = Date.now() + 30000;
@@ -84,6 +135,7 @@ function mode(value) {
 }
 function render(user) {
   showTools(user, auth, sdk);
+  if (verificationOutcome?.user !== user || user?.emailVerified) verificationOutcome = null;
   hidePassword();
   $("switch").hidden = !!user || !ready;
   $("clear").hidden = true;
@@ -248,7 +300,7 @@ async function start() {
         if (response.status === 401) return status("Please verify your email and sign in again.", true);
         if (!response.ok) throw Error("Reader unavailable");
         const next = new URLSearchParams(location.search).get("next");
-        const path = /^\/(?:paper2\/)?[a-z0-9-]+\.html$/.test(next) ? next : "/study.html";
+        const path = $("notice").dataset.reader==="/app/" ? "/app/" : /^\/(?:paper2\/)?[a-z0-9-]+\.html$/.test(next) ? next : "/study.html";
         location.replace(path + location.hash);
       });
     }
@@ -269,19 +321,19 @@ async function start() {
           const result = await A.signInWithEmailAndPassword(auth,email,password);
           if (auth.currentUser?.uid !== result.user.uid) return;
           render(result.user); report("login_success");
-          status(result.user.emailVerified ? "Signed in." : "Check your inbox to verify your email.");
+          status(result.user.emailVerified ? "Signed in." : pendingVerification(result.user));
           return;
         }
         const {user} = await A.createUserWithEmailAndPassword(auth,email,password);
         if (auth.currentUser?.uid !== user.uid) return;
         report("registration_success");
-        let profileSaved = true, emailSent = true;
+        let profileSaved = true;
         try { await A.updateProfile(user,{displayName:name}); } catch { profileSaved = false; }
-        if (auth.currentUser?.uid !== user.uid) return;
-        try { await A.sendEmailVerification(user); } catch { emailSent = false; }
-        if (auth.currentUser?.uid !== user.uid) return;
+        if (auth.currentUser !== user) return;
+        const outcome = await requestVerification(user);
+        if (!outcome || auth.currentUser !== user) return;
         render(user);
-        status((emailSent ? "Account created. Check your inbox and spam folder to verify your email." : "Account created, but verification email could not be sent. Use Resend verification email.") + (profileSaved ? "" : " You can edit your name after verification."), !emailSent || !profileSaved);
+        status("Account created. " + outcome.message + (profileSaved ? "" : " You can edit your name after verification."), outcome.failed || !profileSaved);
       });
     };
     $("reset").onclick = () => {
@@ -295,20 +347,21 @@ async function start() {
         status("If an account exists for that email, a reset link will be sent. Check your inbox and spam folder.");
       });
     };
-    $("resend").onclick = () => act("Sending verification email…", async () => {
-      const user = auth.currentUser;
-      if (!user || user.emailVerified) return;
-      await A.sendEmailVerification(user);
-      if (auth.currentUser !== user) return;
-      pauseButton("resend"); status("Verification email sent. Check your inbox and spam folder.");
-    });
+    $("resend").onclick = () => {
+      if (cooldown.has("resend")) return;
+      return act("Requesting verification email…", async () => {
+        const user = auth.currentUser;
+        const outcome = await requestVerification(user);
+        if (outcome && auth.currentUser === user) status(outcome.message, outcome.failed);
+      });
+    };
     $("refresh").onclick = () => act("Checking verification…", async () => {
       const user=auth.currentUser; if (!user) return;
       await A.reload(user);
       if (auth.currentUser !== user) return;
       await A.getIdToken(user,true);
       if (auth.currentUser?.uid !== user.uid) return;
-      render(user); status(user.emailVerified ? "Email verified. Welcome!" : "Email not verified yet. Open the link in your email.", !user.emailVerified);
+      render(user); status(user.emailVerified ? "Email verified. Welcome!" : pendingVerification(user), !user.emailVerified);
     });
     $("edit").onsubmit = e => {
       e.preventDefault(); const name=$("edit-name").value.trim();
@@ -337,7 +390,7 @@ async function start() {
     A.onAuthStateChanged(auth, user => {
       clearTimeout(watchdog); $("retry").hidden = true;
       ready = true; render(user);
-      if (!busy || !user) status(user ? (user.emailVerified ? "Signed in." : "Please verify your email.") : "Use Google or your email address.");
+      if (!busy || !user) status(user ? (user.emailVerified ? "Signed in." : pendingVerification(user)) : "Use Google or your email address.");
     }, () => {clearTimeout(watchdog); ready=false; render(null); $("guest").hidden=true; control(); unavailable("Could not restore your session. Reload and try again.");});
     setupAnalytics();
   } catch { clearTimeout(watchdog); unavailable("Sign-in could not load. Check your internet connection or browser settings and reload."); }

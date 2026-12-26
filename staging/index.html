@@ -55,6 +55,14 @@
 <button id="save">Save test profile</button> <button id="remove">Remove test profile</button>
 <hr><button id="list">Open admin dashboard</button>
 <p role="status" id="result"></p>
+<hr><h2>Private annotation transfer</h2>
+<p>Use a backup from the reader's Pen → My notes. Save a copy to your account, then download it on another device and restore it in the reader. This is manual transfer, not background sync. Firebase stores the file in your account; it is not end-to-end encrypted. Keep a local backup.</p>
+<label for="cloud-file">Choose annotation backup (up to 200 KB)</label>
+<input type="file" id="cloud-file" accept=".json,application/json">
+<button id="cloud-upload">Save to my account</button>
+<button id="cloud-download">Download my backup</button>
+<button id="cloud-remove">Delete cloud backup</button>
+<p role="status" id="cloud-result"></p>
 <div id="directory" hidden><h2>Test profiles</h2><small>Most recent first · 25 per page. Open the dashboard again to refresh.</small>
 <ol id="profiles"></ol><button id="more">Next page</button></div>
 </section><script type="module" src="./account.js"></script></html>

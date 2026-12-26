@@ -1,0 +1,9 @@
+rules_version = '2';
+service firebase.storage {
+  // No shipped feature needs direct bucket access, including for admins.
+  match /b/{bucket}/o {
+    match /{object=**} {
+      allow read, write: if false;
+    }
+  }
+}
