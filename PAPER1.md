@@ -499,6 +499,10 @@ Rechecked TNM, core biopsy, cytology, four-star markers and three-mark oncogenes
 
 Checked seven entries including Q1A/B (15/6), Q2A and separate 3-mark Q2B, Q3–4 and 3-mark Q5–6. Retained cyst and ganglion sections, trees and operation flows. Reviewed SRB 68–77, 80, 82 and 1058. Added the hydrocele reference and replaced a generic hand surgeon landing page with AAOS ganglion guidance. Cross-checks include DermNet, NICE NG12, dermoid imaging and glomus literature. Pages and layout pending.
 
+### 26 December · 15 · Oral cavity · HAQ p. 9 Q1–4
+
+Checked ranula, leukoplakia, potentially malignant disorders, erythroplakia definition and tongue carcinoma including the six-mark option. SRB 356–357, 359–361 and 381–385. Reviewed ranula meta-analysis, oral disorder consensus, leukoplakia guidance, ASCO neck guideline and FDA indication. Q4 investigations separate as asked. Clarified cN0 selection, surveillance, contralateral management and nodal yield. Retained both anatomical drawings and surgical sequence. Live and layout checks pending.
+
 ### Next checkpoint
 
-15 p. 9 Q1 ranula then Q2–10. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+15 p. 9 Q5 cleft lip and palate types and repair, then Q6–10. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
