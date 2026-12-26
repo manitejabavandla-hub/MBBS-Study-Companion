@@ -513,6 +513,10 @@ Checked ranula, leukoplakia, potentially malignant disorders, erythroplakia defi
 
 Nine entries including 3A/B, 6A/B and three-mark Adson. Q1 diagnostic sampling separate as asked, initial molecular test clarified. Retained nodal therapy and abscess limitations, Q3 adult cancer exclusion, Q4–5 airway priority and Q6 vascular precautions. Replaced the Q3B anatomical arrow chain with an original axial carotid sketch. SRB 417, 419–421, 424–426, 427–430 and 431–434 reviewed. Cross-checks include NTEP, WHO, IDSA, second arch operative series, CHOP, Ludwig airway review, endocrine consensus and paediatric physiotherapy. Desktop, mobile and live checks pending.
 
+### 26 December · 18 · Kidneys and ureter · shared I/II · HAQ p. 11 Q1–8
+
+Q1 added the missing ≥60 ultrasound threshold in a three-branch family criteria tree (KDIGO). Q2 retained anterior view. Q3 A–D, ESWL three-mark core and PCNL sequence reviewed. Added sepsis blood cultures without delay and lower pole treatment selection (EAU). Q4 kept separate workup, pyeloplasty and both pyelography routes. Q5–8 retained renal TB cultures, both Wilms protocols and differential, T1 nephron preservation and intermittent obstruction. SRB 986–987, 993–994, 998–1000, 1002–1004, 1005–1008, 1010–1011 and 1012–1015 sections revisited. Cross-checks include EAU, KDIGO, NCI. Exact Dietl eponym location and live layout remain pending.
+
 ### Next checkpoint
 
-18 p. 11 Q1 polycystic kidney disease then Q2–8. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
+19 p. 11 Q1 vesical calculus types then clinical features, investigations and treatment. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
