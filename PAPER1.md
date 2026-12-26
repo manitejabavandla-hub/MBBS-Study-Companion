@@ -491,6 +491,10 @@ Retained both 3-mark cores and 6-mark extensions. Moved Q2 history and Q3 risks 
 
 11 commit a23c776 read back. 12 Q5 removed repeated depth labels and highlighted blanching. Q6A indications, uses and types and B thin graft, bed and graft take reviewed. Q7A autograft and B rejection now distinguish solid organ mechanisms, kidney-specific management and temporary skin cover. Reviewed SRB printed sections 122–124, 316–319, 328, AAFP, split graft review, Renal Association and skin allograft review. Retain diagrams and tree structure. Cumulative deployment and layout pending.
 
+### 26 December · 13 · Neoplasms · HAQ p. 8 Q1–5
+
+Rechecked TNM, core biopsy, cytology, four-star markers and three-mark oncogenes. Retained the staging and activation trees and needle section. SRB 269–270, 272–274 and 255 (Burkitt MYC only). The other mechanisms rely on the linked molecular reference. No management subpart. Cumulative Pages and layout checks pending.
+
 ### Next checkpoint
 
-13 p. 8 Q1 TNM then 2–5. 14 p. 9 Q1 onward including Q6 printed p. 1058. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+14 Q1A cyst tree then Q1B and Q2–6 on p. 9. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
