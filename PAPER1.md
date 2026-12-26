@@ -623,6 +623,12 @@ Reviewed melanoma risk, examination, biopsy, nodal planning, excision, systemic 
 
 Checked seven entries including Wallace, Parkland calculation (classic estimate versus contemporary adult starting volume), electrical and acid burns, Thiersch technique, autograft and rejection. Q4B separated emergency decontamination from investigation and definitive management. Added electrolyte risks and deep wound management using ATSDR and RACGP. Revisited SRB sections 122–132, 316–319 and 328. 11 read back 1dfa767. Desktop/live checks of new wording pending.
 
+### 26 December · 13–14 · pp. 8–9
+
+13 Q1–5 TNM, core versus cytology, tumour markers and oncogene mechanisms checked. Preserved diagnostic limitations and examples (SRB 269–274 and MYC 255). Mechanisms beyond MYC remain externally supported. 12 read back 02dd6b1.
+
+14 Q1A/B both lengths, 2A/B and 3–6 reviewed against sections 68–77, 80–82 and 1058. Expanded Q6 by anatomical site including both scrotal examples, ranula and meningocele from the printed p. 1058 list. Kept existing ganglion example and the qualification on diagnostic limits. Verify deployment and narrow layout separately.
+
 ### Next checkpoint
 
-13 HAQ p. 8 Q1 TNM then Q2–5. Verify chapters 10–12 on Pages. Retain earlier gates and external citations.
+15 p. 9 Q1 ranula through Q10 noma. Confirm 10–14 deployments including 14 Q6 nested connectors. Keep outstanding gates.
