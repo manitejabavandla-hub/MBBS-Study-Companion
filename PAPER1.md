@@ -787,6 +787,10 @@ Baseline a4cec21, 176 distinct anchors and 162 matching mirrors. Q1A added affer
 
 19 read back f3b18f0. Revisited selected SRB 1032–1036 and retention section PDF 1059. Kept Q1A tree and immediate safe drainage. Q1B cross-references workup. Q2 adds EAU timing from catheter removal and objective review, keeps procedure tree and resection diagram. Q3 retained three-mark interpretation. Checked NICE CG97, EAU male LUTS, NCI PSA.
 
+### 27 December · 21 · p. 12 Q1–11 including duplicate 2, 5A/B and 8A/B
+
+20 read back 423eff1. Reviewed selected SRB sections 1048–1052, 1054–1059, 1063–1064, 1066 and 1068–1075 with prior printed numeral caveats. Q4 adds an original longitudinal comparison of patent versus isolated fluid spaces and clarifies Jaboulay eversion (EAU paediatric hydrocele and NBK559125). Q8 explicitly cross-references staging. Retained three-mark VSAQs and emergency priorities. Checked EAU genital and paediatric guidance, CDC epididymitis and EAU Fournier guidance.
+
 ### Next checkpoint
 
-Confirm live 16–20. Resume 21 p. 12 Q1 phimosis and both numbered Q2s. Retain printed page, mobile, physical fit and final audit exceptions.
+Check deployment of 16–21 and Q4 diagram. Continue 22 p. 13 Q1 flail and stove-in chest, then through 23. Earlier source and layout gates remain.
