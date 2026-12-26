@@ -537,6 +537,10 @@ Eight entries. Retain Q1 and Q2 diagrams and emergency care, Q5 pleural pH and d
 
 Seven entries. Retained separate extradural and subdural thresholds and comparison sketch, three-mark fracture and Pott answers, 6/3 GCS pathways, lucid interval and complications. Q2 clarified open fracture depression criterion and limited dural repair to tears. Q4 distinguished motor localisation from withdrawal. SRB 1078–1086, Pott confirmed p. 1086. Brain Trauma Foundation, international Pott consensus, official GCS aid, NICE and AAST checks. No Paper II changes. No sign-off until outstanding tests and source gaps resolved.
 
+### 26 December · 17 Q3B · hybrid label clearance
+
+Cumulative live checks through 851749c confirmed all seven chapters and all 176 links. Hybrid bounding boxes for Medial and External carotid intersected. Moved Medial below the tract, opposite the internal carotid leader. Recheck after publication.
+
 ### Next checkpoint
 
-Final booklet audit p. 2 Q1A onward. Verify cumulative deployment of 17–23 and responsive layout. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
+17 Q3B retest hybrid SVG after deployment. Then close remaining audit items. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
