@@ -667,6 +667,10 @@ Across three live batches 76 + 52 + 48 direct links opened in theory.html. 18 an
 
 Four-colour tree retained. Added required containers for the examples and distinguished cytotoxic vials. Basis is Indian Bio-Medical Waste Management Rules, Schedule I as amended, HSPCB consolidated text and existing MPCB links. External rule, no verified SRB colour schedule. No claim that a negative text search excludes an image-only passage. Live check pending.
 
+### 26 December · 06–10 · targeted source reconciliation
+
+04 read back aa9b80f. 06 Q7 retained PIRO as systemic assessment, distinct from surgical site depth (PubMed 15857560 and existing PIRO reference). 07 Q1C three branches consistent with Jain, Int Surg J 2018, 5:368–372, table on p. 369. 08 Q8 SRB 213 supports definition, pulmonary decisions rely on NBK539806. 09 Q5 access anatomy and technique rely on NBK532880. No SRB page assigned to these external elements. 10 Q4 SRB 244 for condition, not a procedure citation. Added operative and haemostasis detail and separate wound review from the linked Ethiopian series PMC7857577. Observational evidence, not a universal surgical protocol.
+
 ### Next checkpoint
 
-06 Q7 PIRO then 07 Q1C and remaining exceptions previously listed. Verify 04 Q4 live.
+13 Q5 verify oncogene examples. Then 16, 17, 21 and 22 sources and outstanding global gates. Pages 04 and 10 pending.
