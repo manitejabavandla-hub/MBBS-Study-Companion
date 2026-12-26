@@ -407,6 +407,10 @@ Baseline aba7e6f verified on Pages (51874885979). All 34 links in 11–15 opened
 
 20 workflow 51894535552 succeeded including 19. 21 cceabab read back. 22 Q1 including separate stove-in 3 marks and Q2–7 retained all 8 entries. SRB 1098–1105, 1112, 1125 by topic. ARDS dedicated printed discussion not established, modern ventilation from ATS. WSES/AAST, NICE, BTS, NHLBI and NCI checked. Added original tension pneumothorax diagram, clarified early fixation, pleural drain size and prone duration. Live pending.
 
+### 26 December · 23 Neurosurgery · HAQ p. 13
+
+22 read back at 6c870cc. 23 Q1A/B and Q2–6 reviewed, preserving 3-mark Q2/3 and Q4 6/3. Verified SRB 1078–1086 by topic. BTF, NICE, GCS aid, AAST and Pott consensus. Strengthened emergency epidural and acute subdural criteria and separated smaller clot indications in a nested tree. Live checks pending.
+
 ### Next checkpoint
 
-Check 16–22 live, then 23 p. 13 Q1A extradural haemorrhage and Q1B subdural haemorrhage. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+Check 16–23 in both modes on Pages. Audit HAQ p. 2 Ch01 Q1A onward through p. 13. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
