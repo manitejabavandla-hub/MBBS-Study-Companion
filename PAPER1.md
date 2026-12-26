@@ -353,6 +353,10 @@ HAQ p. 7 Q1 A–F and Q5 retained, including the full CEAP and saphenous sketch.
 
 11 p. 7 Q1 initial review of melanoma aetiology and presentation through examination and spread using printed SRB 287–291, NCI and DermNet (acral pattern, ABCDE and EFG). Retained those sections. No changes published for 11 yet.
 
+### 26 December · 11 Skin tumours, HAQ p. 7
+
+Baseline dbc1b71 matched 176 ordered IDs and 162 mirrored article bodies. Q1 resumed at investigations. Retained ESMO margin and sentinel node trees. Added original trunk section and operative flow, clarified nodal staging and perioperative testing. Q2–3 kept both 3/6 lengths. Q4–5 clarified invasion and risk-based surgery. Reviewed printed SRB 280–295 by section, ESMO, NCI, NICE, AAD, DermNet and NCBI. Student notes pending faculty review. Publication and display checks pending.
+
 ### Next checkpoint
 
-11 p. 7 Q1 melanoma · start at Management, investigations and staging. Verify biopsy technique, resection margins, sentinel node selection, systemic therapy and follow-up against current guidance and SRB 292–294 onward. Continue Q2–5 then 12–23. Preserve prior open flags including 04 waste, 06 PIRO, 07 Amit Jain, 09 venesection, 10 podoconiosis surgery, earlier unconfirmed printed numerals, actual mobile layout, handwriting length and final HAQ comparison.
+Check 11 live. Resume p. 8 Chapter 12 Q1A burns definition and classification then B–G and Q2–7. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
