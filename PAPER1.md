@@ -629,6 +629,10 @@ Checked seven entries including Wallace, Parkland calculation (classic estimate 
 
 14 Q1A/B both lengths, 2A/B and 3–6 reviewed against sections 68–77, 80–82 and 1058. Expanded Q6 by anatomical site including both scrotal examples, ranula and meningocele from the printed p. 1058 list. Kept existing ganglion example and the qualification on diagnostic limits. Verify deployment and narrow layout separately.
 
+### 26 December · 15 · p. 9 oral cavity
+
+Checked Q1–10 including Q4 definition and both lengths, Q5 repair, Q6 classification, Q7 A/B synonym and Q10 emergency. SRB sections 339–342, 350–353, 356–361 and 381–385 revisited. Q4 now explicitly cross-references the separate biopsy and staging workup under management. Linked the eligibility test to perioperative treatment per FDA and kept airway rescue first. ASCO neck levels rechecked. 14 read back f6de22c.
+
 ### Next checkpoint
 
-15 p. 9 Q1 ranula through Q10 noma. Confirm 10–14 deployments including 14 Q6 nested connectors. Keep outstanding gates.
+16 p. 10 Q1A surgical anatomy, B tumour classification, C pleomorphic adenoma, D complications, then Q2–4. Verify 10–15 live, unresolved mobile, length and source gates.
