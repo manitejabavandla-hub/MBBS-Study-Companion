@@ -4,19 +4,19 @@
 
 ## Snapshot and verified inventory
 
-Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/tree/ee22459f613809544fcd1c1b967fc8fe381895a0/paper2) · [Live Paper II](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/). Latest main refreshed at `aba7e6f449ce308d29e881f82644508464315ca8`; all 33 Paper II HTML blob IDs match the immutable snapshot. Fresh live retrieval: all 38 URLs HTTP 200, all 33 Paper II HTML files byte-for-byte match and four other checked root/staging documents unchanged; theory.html differs from prior snapshot as concurrent development continued. See [latest live verification](live-2026-12-26-0641.tsv) and [prior live baseline](live.tsv). This verifies published file bytes, not all app routes/renderings or legal rights.
+Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/tree/ee22459f613809544fcd1c1b967fc8fe381895a0/paper2) · [Live Paper II](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/). Latest main refreshed at `aba7e6f449ce308d29e881f82644508464315ca8`; all 33 Paper II HTML blob IDs match the immutable snapshot. Fresh live retrieval: all 38 URLs HTTP 200, all 33 Paper II HTML files byte-for-byte match and four other checked root/staging documents unchanged; theory.html differs from prior snapshot as concurrent development continued. See [latest live verification](live-2026-12-26-0748.tsv) and [prior live baseline](live.tsv). This verifies published file bytes, not all app routes/renderings or legal rights.
 
 | Metric | Inventory | Manually reviewed against cited sources |
 |---|---:|---:|
-| Dedicated chapters | 32 | 20 current-body reviews |
-| Question links | 367 | 267 distinct bodies |
-| Distinct canonical answers | 363 | 267 |
-| LAQ links | 18 | 15 |
-| SAQ links | 336 | 243 |
+| Dedicated chapters | 32 | 21 current-body reviews |
+| Question links | 367 | 278 distinct bodies |
+| Distinct canonical answers | 363 | 278 |
+| LAQ links | 18 | 17 |
+| SAQ links | 336 | 252 |
 | VSAQ links | 13 | 9 |
-| SVG figures | 132 | 106 |
-| Sequential flows | 214 | 163 |
-| Branching classifications | 240 | 186 |
+| SVG figures | 132 | 110 |
+| Sequential flows | 214 | 172 |
+| Branching classifications | 240 | 192 |
 | HTML tables in answer articles | 0 | 0 |
 | Raster images or other embeds in answer articles | 0 | 0 |
 
@@ -46,8 +46,9 @@ Category denotes stored question category; answer depth is tracked separately in
 - [18 Upper limb injuries](18-upperlimb.md) — 16 bodies, eight SVGs and 18 charts; near conventional facts and no substantial textbook copying/trace; BOAST L1/L2 guideline arrangement and scaphoid circulation illustration [proposals](18-upperlimb-proposals.md) staged only. **Requires further review**.
 - [19 Lower limb injuries](19-lowerlimb.md) — ten links (nine distinct bodies, one reused), five SVGs and 18 charts; no substantial textbook copy/trace, NICE and BOAST close guideline selection, MRC licence attribution correction. [Proposals](19-lowerlimb-proposals.md) only. **Requires further review**.
 - [20 Congenital malformations](20-congenital.md) — four bodies, three SVGs and seven charts; no substantial textbook copy/trace, BSCOS consensus bracing advice near arrangement under NC-ND licence; [proposals](20-congenital-proposals.md) only. **Requires further review**.
-- **Next: Chapter 21 Orthopaedic infections, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
-- Current manual review: no substantial copied SRB/Maheshwari passages or traced figures located in 267 reviewed bodies/106 figures/349 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. The Chapter 12 WHO hydatid tree closely tracks the selection and ordering of its five recommendations; confirmed noncommercial/share-alike terms require permission/licence review before commercial reuse of protected adaptations. Chapter 18 flags two close BOAST guideline arrangements for independent framing; no substantive Maheshwari match. Chapter 19 identified close NICE and BOAST selections and a licensed MRC scale requiring credit; NICE international/AI-use terms should be reviewed across chapters. Chapter 20 flags external NC-ND clubfoot consensus bracing arrangement. No live medical content changed. Remaining 96 canonical dedicated bodies, 26 SVGs and 105 charts require manual review; shared urology separate.
+- [21 Orthopaedic infections](21-boneinfection.md) — 11 bodies, four figures and 15 charts; no substantial textbook expressive copying or apparent trace identified. L1 external pediatric guideline criterion selection and NTEP citation clarification; [independent proposals](21-boneinfection-proposals.md) only. **Requires further review**.
+- **Next: Chapter 22 Bone tumours, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
+- Current manual review: no substantial copied SRB/Maheshwari passages or traced figures located in 278 reviewed bodies/110 figures/364 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. The Chapter 12 WHO hydatid tree closely tracks the selection and ordering of its five recommendations; confirmed noncommercial/share-alike terms require permission/licence review before commercial reuse of protected adaptations. Chapter 18 flags two close BOAST guideline arrangements for independent framing; no substantive Maheshwari match. Chapter 19 identified close NICE and BOAST selections and a licensed MRC scale requiring credit; NICE international/AI-use terms should be reviewed across chapters. Chapter 20 flags external NC-ND clubfoot consensus bracing arrangement. Chapter 21 flags closely selected pediatric AHO guideline criteria for independent organization and NTEP source clarification. No live medical content changed. Remaining 85 canonical dedicated bodies, 22 SVGs and 90 charts require manual review; shared urology separate.
 
 ## Method and automated screening
 
