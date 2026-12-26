@@ -727,6 +727,12 @@ Read through Q6–17 including 6/3-mark recognition, PIRO versus site depth, gas
 
 06 Q9 read back 2ad3d72. Added an original plantar site map to Q1B alongside the pressure technique (IWGDF Practical Guidelines and PMC7336185). Preserved separate investigations and emergency intervention, Jain’s three groups and existing wound care diagrams. Checked selected SRB ulcer material 15–27, IWGDF/IDSA, WHS and NCBI Marjolin guidance. Keep previous reference exceptions and specialist product limitations on Q5.
 
+### 27 December · Live verification through 07 and opening 08 review
+
+Cumulative Pages workflow 52007690385 succeeded at 16620e6. Verified changed wording and drawings in all four live standalones and theory.html?rev=16620e6 for 04 Q6, 05 Q1, 06 Q3D and Q9, 07 Q1B. Earlier unversioned page had older text. All seven targeted theory anchors opened, including 05 Q2 and Q3. Desktop 1363 px in Notes and system fonts showed no measured content overflow or overlapping/out-of-bounds SVG text across 7 SVGs. All 110 branches in 14 trees had connector pseudo-elements. Mobile, line-to-label inspection, physical answer length and full source checks remain separate. 23 chapters, 176 unique IDs, 162 matching mirrors. No app changes.
+
+08 p. 6 first Q1 (TAO, 15/6) and Q2 (acute lower limb ischaemia) reviewed including the separate investigation sections, immediate viability, management and aftercare. Retained both. Revisited SRB 172–175 and 183–188, PMC4840397, Cochrane CD011033 and ACC/AHA 2024 lower-limb PAD guidance. No new printed numeral claims.
+
 ### Next checkpoint
 
-Verify current 04–07 deployments including 07 Q1B plantar labels. Resume 08 HAQ p. 6 first LAQ, first subpart. Keep earlier source, mobile, actual paper fit and final comparison checks open.
+08 Arterial diseases, HAQ p. 6 restarted SAQ 1 Intermittent claudication (p1-08-saq1b), definition and clinical pattern first. Continue through 23 and then compare the full booklet. Keep prior source qualifications (especially 16, 17, 21 and 22), physical length, mobile, diagram leaders and all other outstanding gates open.
