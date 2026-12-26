@@ -4,19 +4,19 @@
 
 ## Snapshot and verified inventory
 
-Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/tree/ee22459f613809544fcd1c1b967fc8fe381895a0/paper2) · [Live Paper II](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/). Latest main refreshed at `e647539a2cfae63bef8a8ae18a8d3b774e62e9a6`; all 33 Paper II HTML blob IDs match the immutable snapshot. Fresh live retrieval: all 38 URLs HTTP 200, all 33 Paper II HTML files byte-for-byte match and four other checked root/staging documents unchanged; theory.html differs from prior snapshot as concurrent development continued. See [latest live verification](live-2026-12-26.tsv) and [prior live baseline](live.tsv). This verifies published file bytes, not all app routes/renderings or legal rights.
+Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/tree/ee22459f613809544fcd1c1b967fc8fe381895a0/paper2) · [Live Paper II](https://manitejabavandla-hub.github.io/MBBS-Study-Companion/paper2/). Latest main refreshed at `dbc1b71638389227da8d8e98d0a2e81af67c29f2`; all 33 Paper II HTML blob IDs match the immutable snapshot. Fresh live retrieval: all 38 URLs HTTP 200, all 33 Paper II HTML files byte-for-byte match and four other checked root/staging documents unchanged; theory.html differs from prior snapshot as concurrent development continued. See [latest live verification](live-2026-12-26-0547.tsv) and [prior live baseline](live.tsv). This verifies published file bytes, not all app routes/renderings or legal rights.
 
 | Metric | Inventory | Manually reviewed against cited sources |
 |---|---:|---:|
-| Dedicated chapters | 32 | 13 current-body reviews |
-| Question links | 367 | 181 distinct bodies |
-| Distinct canonical answers | 363 | 181 |
+| Dedicated chapters | 32 | 14 current-body reviews |
+| Question links | 367 | 190 distinct bodies |
+| Distinct canonical answers | 363 | 190 |
 | LAQ links | 18 | 12 |
-| SAQ links | 336 | 160 |
+| SAQ links | 336 | 169 |
 | VSAQ links | 13 | 9 |
-| SVG figures | 132 | 70 |
-| Sequential flows | 214 | 127 |
-| Branching classifications | 240 | 111 |
+| SVG figures | 132 | 72 |
+| Sequential flows | 214 | 131 |
+| Branching classifications | 240 | 124 |
 | HTML tables in answer articles | 0 | 0 |
 | Raster images or other embeds in answer articles | 0 | 0 |
 
@@ -39,8 +39,9 @@ Category denotes stored question category; answer depth is tracked separately in
 - [11 Gallbladder and pancreas](11-biliary.md) — 21 bodies, seven SVGs and 24 charts (structural review). No substantial SRB expression/trace found; Atlanta/CVS close factual descriptions, standardized score/classification provenance and guideline rights; [independent framing and diagram proposals](11-biliary-proposals.md), staged only. **Requires further review**.
 - [12 Liver](12-liver.md) — 12 bodies, three SVGs and 19 charts (structural review). Two exact factual candidates; no substantial SRB copying or apparent trace identified. WHO stage-size treatment tree follows guideline arrangement, confirmed noncommercial/share-alike licence; CTP provenance and CC BY guideline attribution follow-up. [Proposals](12-liver-proposals.md) staged only. **Requires further review**.
 - [13 Spleen](13-spleen.md) — six bodies, one SVG and eight charts (structural review). No substantial SRB expression/trace found; limited conventional injury-type ordering similarity, WSES attribution and artwork clarity proposals staged in report only. **Requires further review**.
-- **Next: Chapter 14 Miscellaneous, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
-- Current manual review: no substantial copied SRB passages or traced figures located in 181 reviewed bodies/70 figures/238 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. The Chapter 12 WHO hydatid tree closely tracks the selection and ordering of its five recommendations; confirmed noncommercial/share-alike terms require permission/licence review before commercial reuse of protected adaptations. No live medical content changed. Remaining 182 canonical dedicated bodies, 62 SVGs and 216 charts require manual review; shared urology separate.
+- [14 Miscellaneous](14-miscellaneous.md) — nine bodies, two figures and 17 charts (structural review). No substantial SRB expression/trace found; standardized SOFA/APACHE provenance, restrictive ERAS and white-bile article licences and transplant reference/rights open. [Proposals](14-miscellaneous-proposals.md) staged only. **Requires further review**.
+- **Next: Chapter 15 Operative Surgery, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
+- Current manual review: no substantial copied SRB passages or traced figures located in 190 reviewed bodies/72 figures/255 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. The Chapter 12 WHO hydatid tree closely tracks the selection and ordering of its five recommendations; confirmed noncommercial/share-alike terms require permission/licence review before commercial reuse of protected adaptations. No live medical content changed. Remaining 173 canonical dedicated bodies, 60 SVGs and 199 charts require manual review; shared urology separate.
 
 ## Method and automated screening
 
