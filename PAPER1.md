@@ -541,6 +541,42 @@ Seven entries. Retained separate extradural and subdural thresholds and comparis
 
 Cumulative live checks through 851749c confirmed all seven chapters and all 176 links. Hybrid bounding boxes for Medial and External carotid intersected. Moved Medial below the tract, opposite the internal carotid leader. Recheck after publication.
 
+### 26 December · Paper I booklet reconciliation and cumulative deployment · a75beca
+
+Compared the numbered question topics on HAQ pp. 2–13 against the chapter index. No missing numbered topic identified. Preserve the shock alternatives, transfusion numbering gap, restarted arterial numbering, split 14 Q2, both 21 Q2s and the separate 22 stove-in answer. Urology 18–21 is shared I/II. No Paper II content included. These are **answer IDs**, not counts of separately marked subparts. Prefix each suffix with p1-NN- for the chapter. The 15 LAQs, 115 SAQs and 46 VSAQs include mixed-mark routes.
+
+|Chapter|HAQ page|L/S/V|Trees|SVGs|Flows|Answer ID suffixes|
+|---|---|---|---|---|---|---|
+|01|2|2/7/0|11|2|10|laq1a, laq1b, saq1, saq2, saq3, saq4, saq5a, saq5b, saq6|
+|02|2|0/4/1|7|1|2|saq1, saq2, saq3, saq5, vsaq6|
+|03|3|0/7/1|11|1|2|saq1, vsaq2a, saq2b, saq3, saq4a, saq4b, saq5, saq6|
+|04|3|0/0/10|7|1|3|vsaq1, vsaq2, vsaq3, vsaq4, vsaq5, vsaq6, vsaq7, vsaq8, vsaq9, vsaq10|
+|05|4|1/1/1|6|2|1|laq1, saq2, vsaq3|
+|06|4–5|1/12/7|10|5|9|laq1, saq3a, saq3b, saq3d, saq4, saq6, saq7, saq8, saq11, saq12, saq14, saq15, saq16, vsaq2, vsaq3c, vsaq5, vsaq9, vsaq10, vsaq13, vsaq17|
+|07|5|1/3/1|5|2|4|laq1, saq3, saq4, saq5, vsaq2|
+|08|6|1/8/2|13|3|9|laq1, saq2, saq1b, saq2b, saq3, saq4, saq5, saq7, saq9, vsaq6, vsaq8|
+|09|7|1/2/2|13|2|6|laq1, saq2, saq3, vsaq4, vsaq5|
+|10|7|0/4/1|11|2|4|saq1, saq2, saq3, saq4, vsaq5|
+|11|7|1/4/0|13|3|3|laq1, saq2, saq3, saq4, saq5|
+|12|8|1/5/1|7|3|4|laq1, saq3, saq4, saq5, saq6, saq7, vsaq2|
+|13|8|0/4/1|4|1|2|saq1, saq2, saq3, saq4, vsaq5|
+|14|9|1/3/3|6|2|3|laq1, saq2a, saq3, saq4, vsaq2b, vsaq5, vsaq6|
+|15|9|1/9/0|11|3|3|laq4, saq1, saq2, saq3, saq5, saq6, saq7, saq8, saq9, saq10|
+|16|10|1/1/2|3|1|5|laq1, saq3, vsaq2, vsaq4|
+|17|10|0/8/1|5|4|3|saq1, saq3a, saq3b, saq4, saq5, saq6a, saq6b, saq7, vsaq2|
+|18|11|2/6/0|9|3|8|laq3, laq4, saq1, saq2, saq5, saq6, saq7, saq8|
+|19|11|0/6/2|8|1|1|saq1, saq2, saq3b, saq4a, saq4b, saq5, vsaq3a, vsaq6|
+|20|12|0/3/1|4|1|2|saq1a, saq1b, saq2, vsaq3|
+|21|12|1/10/2|14|2|6|laq8, saq1, saq2a, saq2b, saq3, saq4, saq5b, saq6, saq7, saq9, saq10, vsaq5a, vsaq11|
+|22|13|0/3/5|1|2|5|saq1, saq2, saq5, vsaq1, vsaq3, vsaq4, vsaq6, vsaq7|
+|23|13|0/5/2|5|1|4|saq1a, saq1b, saq4, saq5, saq6, vsaq2, vsaq3|
+
+**Checked across all rows.** All 176 unique anchors opened in the public theory notebook. 162 mirrored summaries and articles matched GitHub source byte for byte, 01–02 inline. All standalone pages loaded with their expected counts and a link to theory.html#paper1. No missing p1- article cross-reference or common placeholder string found. At 1363 CSS pixels, handwritten and hybrid views each had 184 trees, 1050 branch connector pseudo-elements, 48 SVGs and 99 process flows. No horizontal overflow measured in open articles, nodes, limbs, lists and flows, or SVG text overlap or text outside the SVG bounds after the 17 Q3B fix. Original 17–23 commits 5e90365, d3f4726, 5c9dbaa, dd25c49, 8866638, 12ad493, 851749c and label fix a75beca read back. Confirmed distinctive edits from each on Pages.
+
+**Clinical and visual gates still open.** Per-chapter entries above record the review of marks, alternatives, workup, management, operations, complications, diagrams and sources. This inventory alone cannot certify all subparts. Six first-subheading exceptions identified in 15 Q4, 16 Q1, 18 Q4/Q6, 19 Q1 and 20 Q1B have separately requested diagnosis or investigations. 04 Q3 asks for analgesics. No blanket heading insertion. Original page lengths unmeasured. LAQs span approximately 565–880 words including labels and prompts. 09 and 11 Q1 are the longest. Verify reproducibility individually. Desktop geometry does not certify line-to-label clearance or mobile. Local Chromium launcher lacks the executable and the live browser remained desktop width. Student notes pending faculty review.
+
+**Source exceptions.** 04 Q4 biomedical waste, 06 Q7 PIRO, 07 Q1C Jain, 08 Q8 management, 09 Q5 cutdown, 10 Q4 operative details, 13 Q5 mechanisms beyond the verified MYC example, 17 Q7 complete differential and 22 Q4 modern ARDS criteria rely in part on external references. Do not assign invented SRB pages. 16 reference search matched all six NCBI titles, but direct reads returned challenges. AAFP opened. Earlier printed numeral limitations remain as qualified above. No final sign-off.
+
 ### Next checkpoint
 
-17 Q3B retest hybrid SVG after deployment. Then close remaining audit items. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
+Final subpart and source exception audit. Start HAQ p. 2 Chapter 01 LAQ 1A shock classification and both 1B alternatives against the existing audit. Record only outstanding findings and avoid rewriting passing answers. First unresolved dedicated SRB lookup is 04 Q4 biomedical waste. Verify the longest answers 09 and 11 and obtain narrow-width evidence when supported. Do not repeat the settled inventory or treat desktop as mobile.
