@@ -395,6 +395,10 @@ Baseline aba7e6f verified on Pages (51874885979). All 34 links in 11–15 opened
 
 18 read back at 377823b. 19 Q1–6 including both parts of 3 and 4, explicit three marks for 3A and 6. SRB 1019–1027, 1029–1030, 1040–1044 targeted. EAU, AUA and PubMed checks. Kept paired rupture drawing. Clarified active cystography, deferred reconstruction, systemic treatment selection and stricture criteria. Separated hypospadias branches. Pending live checks.
 
+### 26 December · 20 Prostate · shared I/II, HAQ p. 12
+
+18 workflow 51894342673 succeeded. 19 committed 0ca3c84. 20 Q1A–B and Q2 at SAQ depth, Q3 at 3 marks. Kept existing resection diagram and procedure tree. Clarified trial without catheter, incision selection and PSA interpretation. SRB printed 1032–1035 and 1047 checked by topic including PSA text on PDF 1044. EAU, NICE, NCI and AAFP checked. Live verification pending.
+
 ### Next checkpoint
 
-Verify 16–19 on Pages then continue 20 p. 12 Q1A causes of acute urinary retention and Q1B benign prostatic enlargement. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+Check 16–20 live and Q1B to Q2 link. Resume 21 p. 12 Q1 phimosis then both Q2 entries. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
