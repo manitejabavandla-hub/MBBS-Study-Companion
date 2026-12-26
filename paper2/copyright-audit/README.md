@@ -8,15 +8,15 @@ Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](htt
 
 | Metric | Inventory | Manually reviewed against cited sources |
 |---|---:|---:|
-| Dedicated chapters | 32 | 27 current-body reviews |
-| Question links | 367 | 319 distinct bodies |
-| Distinct canonical answers | 363 | 319 |
+| Dedicated chapters | 32 | 27 current-body reviews + 1 partial |
+| Question links | 367 | 326 distinct bodies |
+| Distinct canonical answers | 363 | 326 |
 | LAQ links | 18 | 18 |
-| SAQ links | 336 | 292 |
+| SAQ links | 336 | 299 |
 | VSAQ links | 13 | 9 |
-| SVG figures | 132 | 124 |
-| Sequential flows | 214 | 189 |
-| Branching classifications | 240 | 213 |
+| SVG figures | 132 | 126 |
+| Sequential flows | 214 | 192 |
+| Branching classifications | 240 | 218 |
 | HTML tables in answer articles | 0 | 0 |
 | Raster images or other embeds in answer articles | 0 | 0 |
 
@@ -53,8 +53,9 @@ Category denotes stored question category; answer depth is tracked separately in
 - [25 Metabolic bone disease](25-metabolic.md) — five links, four distinct bodies, two SVGs and three charts; no substantial textbook text/trace; ISCD/NOGG criteria and rickets clinical dose selection; [proposals](25-metabolic-proposals.md) only. **Requires further review**.
 - [26 Amputations and prostheses](26-amputations.md) — eight bodies, two SVGs and six charts; no substantial textbook expression/trace; S4 HAQ star discrepancy and external rehabilitation/device source rights. [Proposals](26-amputations-proposals.md) only. **Requires further review**.
 - [27 Miscellaneous regional diseases](27-regional.md) — eleven bodies, two SVGs and nine charts; no substantial textbook text/trace; external GeneReviews restricted permission and RCH guidance selection. [Proposals](27-regional-proposals.md) only. **Requires further review**.
-- **Next: Chapter 28 Miscellaneous orthopaedics, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
-- Current manual review: no substantial copied SRB/Maheshwari passages or traced figures located in 319 reviewed bodies/124 figures/402 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. The Chapter 12 WHO hydatid tree closely tracks the selection and ordering of its five recommendations; confirmed noncommercial/share-alike terms require permission/licence review before commercial reuse of protected adaptations. Chapter 18 flags two close BOAST guideline arrangements for independent framing; no substantive Maheshwari match. Chapter 19 identified close NICE and BOAST selections and a licensed MRC scale requiring credit; NICE international/AI-use terms should be reviewed across chapters. Chapter 20 flags external NC-ND clubfoot consensus bracing arrangement. Chapter 21 flags closely selected pediatric AHO guideline criteria for independent organization and NTEP source clarification. Chapter 22 flags external clinical staging/biopsy and warning-feature selection, and incomplete supplemental licence verification. Chapter 23 flags close clinical guideline selection (NICE and IWGDF), current WFH source/rights clarification. Chapter 24 flags the external AAFP bursitis abstract selection with restrictive rights. Chapter 25 flags clinical criteria/dose selection, shared answer verified without double count. Chapter 26 flags external supplement rights and Jaipur Foot HAQ star mismatch. Chapter 27 identifies restricted GeneReviews terms and close selected OI/torticollis management guidance. No live medical content changed. Remaining 44 canonical dedicated bodies, 8 SVGs and 52 charts require manual review; shared urology separate.
+- [28 Miscellaneous orthopaedics (partial)](28-orthomisc-part1.md) — seven of eighteen bodies, two of three SVGs and eight of 26 charts; no substantial textbook expression/trace in checked subset; clinical source selection and permissions open. **Remaining unverified**.
+- **Next: Chapter 28 Miscellaneous orthopaedics, S4 post-polio residual paralysis in a 12-year-old.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
+- Current manual review: no substantial copied SRB/Maheshwari passages or traced figures located in 326 reviewed bodies/126 figures/410 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. The Chapter 12 WHO hydatid tree closely tracks the selection and ordering of its five recommendations; confirmed noncommercial/share-alike terms require permission/licence review before commercial reuse of protected adaptations. Chapter 18 flags two close BOAST guideline arrangements for independent framing; no substantive Maheshwari match. Chapter 19 identified close NICE and BOAST selections and a licensed MRC scale requiring credit; NICE international/AI-use terms should be reviewed across chapters. Chapter 20 flags external NC-ND clubfoot consensus bracing arrangement. Chapter 21 flags closely selected pediatric AHO guideline criteria for independent organization and NTEP source clarification. Chapter 22 flags external clinical staging/biopsy and warning-feature selection, and incomplete supplemental licence verification. Chapter 23 flags close clinical guideline selection (NICE and IWGDF), current WFH source/rights clarification. Chapter 24 flags the external AAFP bursitis abstract selection with restrictive rights. Chapter 25 flags clinical criteria/dose selection, shared answer verified without double count. Chapter 26 flags external supplement rights and Jaipur Foot HAQ star mismatch. Chapter 27 identifies restricted GeneReviews terms and close selected OI/torticollis management guidance. Chapter 28 part 1 flags close selected supplemental sports rehab/SRS/spina bifida guidance, and incomplete licence evidence. No live medical content changed. Remaining 37 canonical dedicated bodies, 6 SVGs and 44 charts require manual review; shared urology separate.
 
 ## Method and automated screening
 
