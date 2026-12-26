@@ -387,6 +387,10 @@ Baseline aba7e6f verified on Pages (51874885979). All 34 links in 11–15 opened
 
 16 cceed64 read back with 176/162 anchor and mirror checks intact. 17 reviewed Q1, Q2 (3 marks), Q3 A/B, Q4–5, Q6 A/B and Q7. Kept existing stages and diagrams, added original floor-of-mouth spread diagram and clarified emergency investigations, persistent adult cyst evaluation and functional tumour preparation. SRB 417, 419–421, 424–426, 427–430 and 431–434 targeted. Checked NTEP, WHO, AAO-HNS, CHOP, NCBI and specialist literature. Dedicated printed Q7 list still to locate. Live checks outstanding.
 
+### 26 December · 18 Kidneys and ureter · Urology shared I/II, HAQ p. 11
+
+16 and 17 workflows 51894061305 and 51894164659 succeeded (cceed64 and 1bb52fb). 18 Q1–8 including Q3A–D with ESWL 3 marks and PCNL, Q4A and both B routes, Q6 differential and spread. Added familial ultrasound thresholds and PCNL sketch. Clarified renal reserve, renography, metabolic collection and preoperative checks. Targeted SRB 986–987, 993–994, 998–1000, 1002–1008, 1010–1015. EAU, KDIGO, Pei criteria, NCI, Hopkins, RadiologyInfo and NCBI cross-checks. Desktop/live pending.
+
 ### Next checkpoint
 
-Check 16–17 on Pages, then 18 shared Urology I/II HAQ p. 11 Q1 polycystic kidney disease. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+Verify 16–18 on Pages and continue 19 p. 11 Q1 vesical calculus types, clinical features, investigations and treatment. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
