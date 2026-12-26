@@ -779,6 +779,10 @@ Baseline a4cec21, 176 distinct anchors and 162 matching mirrors. Q1A added affer
 
 17 read back d1fddc7. Reviewed selected SRB 986–987, 993–994, 998–1000, 1002–1008 and 1010–1015. Q1 KDIGO, Q2 horseshoe CT anatomy, Q3 A–D incl ESWL 3m and PCNL, Q4 A/B incl both contrast routes, Q5 EAU urinary TB and India NTEP phases, Q6 NCI Wilms protocol distinction, Q7 EAU nephron preservation, Q8 intermittent obstruction. Q4 and Q6 now explicitly point to dedicated workups. Q5 replaces incomplete phase description with India-specific treatment flow. Preserve emergency drainage priority.
 
+### 27 December · 19 · p. 11 Q1–6 including 3A/B and 4A/B
+
+18 read back 75ceee0. Checked selected SRB 1019–1027 and 1040–1044. Q1 names uroflowmetry with its interpretation and cross-references tests. Q2 adds EAU repeat resection criteria in a tree and the timing separately from immediate instillation. Q6 distinguishes distal shaft from midshaft. Reviewed EAU bladder stones, non-muscle-invasive diagnosis, trauma, stricture and hypospadias guidance, FDA durvalumab and AUA bladder pain syndrome guidance. Prior reference qualifications stand.
+
 ### Next checkpoint
 
-Verify live 16–18 then 19 p. 11 Q1 vesical calculus types, clinical features, investigations and treatment. Earlier verification gaps remain.
+Verify live 16–19. Continue 20 p. 12 Q1A acute retention causes, Q1B BPH then Q2/3. Remaining gates include prior printed page limitations, physical fit, mobile and full booklet audit.
