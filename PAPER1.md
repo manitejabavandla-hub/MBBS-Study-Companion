@@ -767,6 +767,10 @@ Q1A/B, 2A/B and 3–6 checked against seven entries. Retain separate short answe
 
 15 Q1–10 including Q4 dual length and Q7 A/B reviewed without replacement. Targeted SRB sections 339–343, 350–353, 356–361 and 381–385. Cross-checks include ranula anatomy PMID 33526317, AHNS leukoplakia review, FDA and ASCO tongue treatment, NHS cleft timing, epulis PMC12427101, ameloblastoma PMID 39495234, dentigerous cyst PMC4379245 (case report), AAP frenotomy guidance and WHO noma stages. Existing evidence limitations remain.
 
+### 27 December · 16 · p. 10 Q1A–D and Q2–4
+
+Baseline a4cec21, 176 distinct anchors and 162 matching mirrors. Q1A added afferent territories and deep cervical drainage (SRB p. 393, PDF 405, NBK534225). Retained labelled nerve drawing, Q1B nested tumour branches, Q1C diagnostic cross-reference, nerve landmarks and selection limits, Q1D timing tree. Revisited selected SRB 396–398, 400–404 and 410–412, Iowa operative landmarks, AAFP salivary disorders for Q2, PMC8391156 for Q3 surveillance and PMID 7653272 for Q4. Prior qualifications on independent URL and printed numeral checks remain. No physical fit or new rendering signoff.
+
 ### Next checkpoint
 
-16 HAQ p. 10 Q1A parotid surgical anatomy then Q1B classification, Q1C mixed tumour and Q1D complications before Q2 onward. Continue through 23. Preserve earlier audit including unresolved printed page and reference checks, mobile layout and physical answer length. Final booklet reconciliation pending.
+Verify 16 Q1A on Pages. Resume 17 p. 10 Q1 tuberculous lymphadenitis aetiopathogenesis then presentation, diagnosis and management. Preserve earlier open gates and complete final audit through 23.
