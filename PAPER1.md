@@ -687,6 +687,10 @@ Integration note: use details[id^="p1-"] with summary and article. Standalone 06
 
 Revisited SRB 400–404 and 410–412. Retained original citations and linked independent corroboration for ultrasound-guided sampling (UK guidance), operative landmarks (Iowa), selection for extracapsular dissection (Salzano et al., 2025), concordant Warthin surveillance (Diagnostics) and Frey testing and treatment (NORD). Size describes selected study patients, not an absolute indication. Previously challenged URLs not independently cleared. Rechecked all 176 IDs and 162 mirrored entries.
 
+### 26 December · 17 · HAQ p. 10 Q7
+
+Added an original anterior landmark sketch separate from the branching tree. SRB printed 427 (PDF 439) describes subhyoid bursitis and movement. The answer combines sources by level. AAFP pediatric location table covers submental nodes and midline thyroid, dermoid and duct lesions. Central neck anatomy PMC7548385 and suprasternal dermoid PMID 16340283 corroborate other levels. Do not attribute the entire differential to p. 427. Chapter 16 read back c58fdc3.
+
 ### Next checkpoint
 
-17 p. 10 Q7 neck level differential, 21 printed numerals, 22 Q4. Check deployment of 16 and previous global gates.
+21 check printed numbers and 22 Q4 oxygenation. Test 16 and 17 deployments, then existing global gates.
