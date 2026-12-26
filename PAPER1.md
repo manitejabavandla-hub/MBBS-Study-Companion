@@ -703,6 +703,10 @@ Retained 01 LAQ1 A/B and SAQs 1–6 including both parts of 3, 5 and 6. Checked 
 
 SRB scan confirms printed 411 at PDF 423. Printed numerals for 1048, 1049, 1056 and 1100 remain absent or obscured at PDF 1060, 1061, 1068 and 1112. Preserve index and text qualifications.
 
+### 26 December · 03 · clinical pass, HAQ p. 3
+
+All eight entries reviewed including the three-mark 2A and both acid–base questions. Q1 now distinguishes the emergency target from the total correction ceiling in high-risk patients (Sterns et al., PMC10843202). Q2A explains creatinine, magnesium and repeat potassium (NHS SPS). Retained the existing trees and enteral access drawing. Revisited SRB sections 87–92 and 96–100. Contemporary checks included UKKA 17, NICE CG32 and CG174 and MSD acid–base guidance. Modern thresholds rely on the clinical sources. Existing qualifications on individual printed numerals, length and display remain.
+
 ### Next checkpoint
 
-03 Nutrition and acid–base balance, first HAQ introduction and all requested subparts, then continue in order through 23. Carry forward prior exceptions including 16 URL checks, 17 synthesis, 21 source and line checks, 22 sources, mobile layout, leader lines and actual page fit. Finish booklet comparison before sign-off.
+Verify 03 live Q1 and Q2A, then 04 Q1 surgical audit through Q10. Preserve previous exceptions and full final review gates.
