@@ -593,6 +593,10 @@ Read back 6a72cb1 and 4984c1e. Four changed answers seen live after reload. 35/3
 
 Reviewed aetiology, entry and toxin mechanism, signs, clinical forms including neonatal under generalised, clinical diagnosis, airway, treatment versus prophylaxis, wound surgery, recovery, complications and shorter-answer selection. Rechecked SRB 47–50 section and CDC clinical features and treatment guidance. Existing answer retained. No new layout claim for 06.
 
+### 26 December · 06 · HAQ pp. 4–5 Q2–17
+
+Compared 19 remaining entries including 3A–D, 6 short option, 7 PIRO, 8 types to treatment, 9 both forms, 15 both mechanisms. Q2 added NICE NG141 review timing and urgent red flags. Q3A separated adjuncts, prompt drainage and MSD follow-up. Q15 added BOAST 2026 realignment and repeat assessment. Kept existing illustrations and trees. Revisited SRB sections 34–46, 50–52, 55–56, 60–64, 67, 149–151, 159–160, 199–200 and 1056–57. PIRO remains externally sourced. Print numeral limitations and mobile gate remain.
+
 ### Next checkpoint
 
-06 Surgical infections p. 4 Q2 cellulitis (3 marks), then Q3A–D including Hilton’s method. Continue through p. 5. Keep prior source exceptions, 09/11 length and mobile gates open.
+07 p. 5 Q1A ulcer definition and classification, then B and C. Verify 06 changes on Pages. Retain prior exceptions and 09/11 length checks.
