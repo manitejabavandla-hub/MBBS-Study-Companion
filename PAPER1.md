@@ -363,8 +363,12 @@ Baseline dbc1b71 matched 176 ordered IDs and 162 mirrored article bodies. Q1 res
 
 ### 26 December · 13 Neoplasms · HAQ p. 8
 
-12 read back at 11291f2. 13 reviewed Q1–4 at SAQ depth and Q5 at 3 marks. Clarified cM0, core discordance, follicular cytology and marker uses. Kept existing branching trees and core needle drawing. SRB 269–270, 272–274 checked by topic. UICC, NCI, ATA, EAU, RadiologyInfo, NCBI cross-checks. Q5 printed SRB oncogene locator unresolved. Live evidence pending.
+12 read back at 291f2b6. 13 reviewed Q1–4 at SAQ depth and Q5 at 3 marks. Clarified cM0, core discordance, follicular cytology and marker uses. Kept existing branching trees and core needle drawing. SRB 269–270, 272–274 checked by topic. UICC, NCI, ATA, EAU, RadiologyInfo, NCBI cross-checks. Q5 printed SRB oncogene locator unresolved. Live evidence pending.
+
+### 26 December · 14 Swellings · HAQ p. 9
+
+11–13 workflows succeeded at caaca93, 291f2b6 and e8361b8. Q1A/B 15/6, 2A/B, 3, 4 and 5–6 reviewed by topic against SRB 68–77, 80, 82, NICE, DermNet, IDSA, NCBI and ASSH. Q6 dedicated printed list unconfirmed. Preserved acute care and cyst section, separated management headings, added dorsal ganglion drawing and expected lipoma imaging. Live display checks pending.
 
 ### Next checkpoint
 
-Check deployments 11–13 then p. 9 Chapter 14 Q1A classify cysts and Q1B epidermoid cyst features, complications and management (15/6). Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+Verify 11–14 on Pages. Resume 15 p. 9 oral cavity Q1 ranula. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
