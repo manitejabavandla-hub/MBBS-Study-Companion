@@ -341,6 +341,12 @@ HAQ p. 5, Q1 A–C including three-mark classification, Q2 three marks, Q3–5. 
 
 HAQ p. 7 Q1 A–F and Q5 retained, including the full CEAP and saphenous sketch. Q2 updated DVT likely branch after negative proximal scan with positive D-dimer, retained separate indications for anticoagulation and clarified selection for thrombolysis. Q3 separated intervention from compression. Q4 clarified arterial assessment. Printed SRB sections 214–234 including Bisgaard 234, NICE NG158, NG89, CG168, NG152, SVS, Cochrane and NCBI cutdown checked. Dedicated SRB cutdown citation remains unverified.
 
+### 26 December · 10 Lymphatics
+
+09 80e78c837f81cae82b22a3a6c72ff6accbd7449f read back, Pages 51868059952 successful. Rechecked all 162 mirrored articles after 09.
+
+10 Q1–5 HAQ p. 7. Q1 primary and acquired causes, signs, stage and management retained, added bypass mapping. Q2–3 refined staging and laboratory indications. Q4 clarified selected nodule excision. Q5 maintained three marks. Retained original drawings. Selected SRB 240–257 (classification 242, lymphomas 249–256, chyluria 256–257), with NCI, NICE, FDA, WHO, Johns Hopkins and specialist clinical publications. Dedicated SRB podoconiosis operative reference unverified, procedure attributed to external study. Live, mobile, physical length and earlier outstanding gates remain.
+
 ### Next checkpoint
 
-Check 06–09 live. Continue 10 p. 7 lymphoedema Q1 classification, causes, clinical features and management, then Q2–5. Retain unresolved printed sources, mobile checks, handwritten length estimates and full booklet audit.
+Verify live 06–10. Resume chapter 11 p. 7 melanoma Q1 aetiology, then clinical features and management. Continue through 23. Retain earlier source gaps, mobile and handwriting checks, full booklet audit.
