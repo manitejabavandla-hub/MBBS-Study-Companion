@@ -615,6 +615,10 @@ Preserved complete CEAP and surgical anatomy. Tightened the reflux assessment an
 
 10 Q1 classification through surgery, Q2–3 lymphoma diagnosis/staging and therapy, Q4 nodulectomy and Q5 chyluria reviewed. SRB 240–257 revisited. Chyluria begins on printed 256 and continues on the following page. Added dietary mechanism and separated test purposes in Q5. Q4 operative technique remains externally sourced. Mobile and updated live checks pending.
 
+### 26 December · 11 · p. 7 Q1–5
+
+Reviewed melanoma risk, examination, biopsy, nodal planning, excision, systemic treatment and follow-up. Consolidated repeated examination instructions and moved preoperative blood count into investigations. Preserved both operative and depth sketches, excision margins and staging. Checked Q2–3 short and extended sections, Q4 risk states and Q5 invasive SCC. Revisited SRB 280–295 and ESMO melanoma guidance. Actual handwritten page count remains unmeasured. 10 read back e3a8664.
+
 ### Next checkpoint
 
-11 p. 7 Q1 melanoma aetiology through management and Q2–5. Check live 10 Q5, lengths of 09 and 11, mobile and outstanding references.
+12 p. 8 burns Q1A–G, then Q2–7. Verify 10 and 11 live. Keep mobile and source exceptions open.
