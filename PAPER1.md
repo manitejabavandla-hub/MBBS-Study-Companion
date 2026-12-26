@@ -775,6 +775,10 @@ Baseline a4cec21, 176 distinct anchors and 162 matching mirrors. Q1A added affer
 
 16 read back bfbb8fb. Revisited SRB selected 417, 419–421, 424–434. Retained Q2 at three marks and original anatomical drawings. Q1 adds an explicit management cross-reference and diabetes screening with reassessment of hyperglycaemia per India joint framework and WHO TB Knowledge Sharing 4.1. Reviewed WHO nodal sampling, NTEP, AAO-HNS adult cystic mass guidance, macrocystic treatment, NBK482354 airway priorities, British Skull Base consensus and RCH torticollis guidance. Earlier reference qualifications stand.
 
+### 27 December · 18 · Urology shared I/II · p. 11 Q1–8
+
+17 read back d1fddc7. Reviewed selected SRB 986–987, 993–994, 998–1000, 1002–1008 and 1010–1015. Q1 KDIGO, Q2 horseshoe CT anatomy, Q3 A–D incl ESWL 3m and PCNL, Q4 A/B incl both contrast routes, Q5 EAU urinary TB and India NTEP phases, Q6 NCI Wilms protocol distinction, Q7 EAU nephron preservation, Q8 intermittent obstruction. Q4 and Q6 now explicitly point to dedicated workups. Q5 replaces incomplete phase description with India-specific treatment flow. Preserve emergency drainage priority.
+
 ### Next checkpoint
 
-Recheck live 16 and 17 Q1, then 18 shared I/II HAQ p. 11 Q1 PCKD through Q8. Leave earlier open gates pending.
+Verify live 16–18 then 19 p. 11 Q1 vesical calculus types, clinical features, investigations and treatment. Earlier verification gaps remain.
