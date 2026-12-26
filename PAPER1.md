@@ -447,6 +447,10 @@ Compared the numbered prompts on HAQ pp. 2–13 to the chapter inventory. No mis
 - 14 Q6 locator resolved in SRB printed p. 1058 (PDF 1070, transilluminant examples) and p. 71. 04 Q2–3 confirmed by sections on 1132–33, 1135 and 337. Retain external support where SRB-specific passages remain uncertain for 04 Q4, 06 PIRO, 07 Amit Jain, 08 hamartoma care, 09 cutdown, 10 podoconiosis operation, 13 oncogenes, 17 Q7 and 22 ARDS. Retain 21 printed numeral flags.
 - Content, investigation, management, complications and diagram reviews are recorded by chapter above. Keep individual clinical subpart checks, physical LAQ lengths, mobile and the final cross-check open for all chapters. Longest two panels by approximate total tokens split on whitespace are 09 Q1 and 11 Q1 (880 words each including labels). Do not trim mechanically. Student notes pending faculty review.
 
+### 26 December · Final audit · booklet p. 2
+
+01 Q1A, Q1B both options and Q1–6 including 3A/B, 5A/B and 6A/B checked against the booklet. Retain both full LAQs. Added four-branch SIRS criteria and emergency decompression for airway compromise in Q6A per Difficult Airway Society guidance. 02 Q1A–C, Q2 both products, Q3 and complications, Q5 and Q6 compared. No Q4 in source. Clarified reaction treatment timing in Q1C. SRB 104–121 checked by section. Clinical cross-checks include SCCM, NICE NG24 and Lifeblood. No new anatomical illustrations. All 176 IDs distinct and 162 mirrors identical at baseline. Commit, revised live modes and viewport checks pending.
+
 ### Next checkpoint
 
-Final audit pass from 01 p. 2 Q1A definition and classification, then Q1B both alternatives. Compare subparts and evidence, retain sound answers. Check narrow layout in both modes when available. For 14 Q6 include printed p. 1058 when next editing chapter references. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+03 p. 3 Q1 hyponatraemia · causes, presentation, management. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open. Add p. 1058 to 14 Q6 when next editing those references.
