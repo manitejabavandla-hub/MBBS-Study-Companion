@@ -1,0 +1,9 @@
+# Peripheral nerve injuries — review-only proposals
+
+No changes to main. Keep 12 stable anchors, combined SAQ depth and original HAQ alternatives/stars.
+
+- S1: separate classic Seddon three categories (conduction block, axon injury in a preserved pathway, discontinuity) from the modern grading of severity within axonotmetic injury. Retain Wallerian degeneration and approximate variable regrowth, show conduction block with an intact line and an inhibitory symbol, not a break. Confirm classification credit and external clinical source rights. 
+- S2A: add a verified anatomical source for superficial palmaris brevis and deep intrinsic hand groups in addition to Maheshwari p67 (source table's branch allocation differs). Preserve forearm flexor carpi ulnaris and medial flexor digitorum profundus. Distinguish common patterns from variable deep-head thumb flexor supply.
+- S6A: restructure the course by clinical relevance: posterior-cord nerve, C5–C6; passage through quadrangular space to lateral shoulder; surgical-neck relation explains injury with fracture or dislocation. Use clinical localization, not the textbook narrative. 
+- S8/S9A/S9B: retain standard test mechanics, independent short observations and limitations. For S9B add distinct labels for thumb IP, index support, sheet and pull direction, using original two-panel schematic. For S7 clarify dashed neutral comparison.
+- Management: verify referral timings from BOAST and local policies; closed palsy observation must not delay urgent consultation when division/entrapment suspected or intervention-associated deficit develops. Avoid copying published full nerve-care algorithms or tables. Bateman et al. article has noncommercial/no-derivatives terms; cite and link, not reproduce adaptations. Verify faculty medical accuracy and both modes before publication.

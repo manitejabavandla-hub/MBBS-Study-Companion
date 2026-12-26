@@ -8,15 +8,15 @@ Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](htt
 
 | Metric | Inventory | Manually reviewed against cited sources |
 |---|---:|---:|
-| Dedicated chapters | 32 | 16 current-body reviews |
-| Question links | 367 | 226 distinct bodies |
-| Distinct canonical answers | 363 | 226 |
+| Dedicated chapters | 32 | 17 current-body reviews |
+| Question links | 367 | 238 distinct bodies |
+| Distinct canonical answers | 363 | 238 |
 | LAQ links | 18 | 12 |
-| SAQ links | 336 | 205 |
+| SAQ links | 336 | 217 |
 | VSAQ links | 13 | 9 |
-| SVG figures | 132 | 86 |
-| Sequential flows | 214 | 147 |
-| Branching classifications | 240 | 151 |
+| SVG figures | 132 | 90 |
+| Sequential flows | 214 | 152 |
+| Branching classifications | 240 | 154 |
 | HTML tables in answer articles | 0 | 0 |
 | Raster images or other embeds in answer articles | 0 | 0 |
 
@@ -42,8 +42,9 @@ Category denotes stored question category; answer depth is tracked separately in
 - [14 Miscellaneous](14-miscellaneous.md) — nine bodies, two figures and 17 charts (structural review). No substantial SRB expression/trace found; standardized SOFA/APACHE provenance, restrictive ERAS and white-bile article licences and transplant reference/rights open. [Proposals](14-miscellaneous-proposals.md) staged only. **Requires further review**.
 - [15 Operative Surgery](15-operative.md) — 14 bodies, five SVGs and 16 charts (structural review); one exact and near candidates concern standard operative anatomy/sequence, no substantial SRB copying or trace found. [Independent diagram/clinical attribution proposals](15-operative-proposals.md) staged only. **Requires further review**.
 - [16 Fractures](16-fractures.md) — 22 bodies, nine SVGs and 27 charts; no substantial Maheshwari copying/trace identified, BOAST urgency arrangement and S7C traction vector need correction; AO/RCH permission and AAST noncommercial licence open. [Proposals](16-fractures-proposals.md) only. **Requires further review**. Corrected Maheshwari annexure page offset in screening (six locator rows, no candidate changes).
-- **Next: Chapter 17 Peripheral nerve injuries, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
-- Current manual review: no substantial copied SRB/Maheshwari passages or traced figures located in 226 reviewed bodies/86 figures/298 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. The Chapter 12 WHO hydatid tree closely tracks the selection and ordering of its five recommendations; confirmed noncommercial/share-alike terms require permission/licence review before commercial reuse of protected adaptations. No live medical content changed. Remaining 137 canonical dedicated bodies, 46 SVGs and 156 charts require manual review; shared urology separate.
+- [17 Peripheral nerve injuries](17-nerves.md) — 12 bodies, four SVGs and eight charts; no substantial textbook copying/trace, near anatomical/test mechanics and NC-ND rehabilitation source rights; [proposals](17-nerves-proposals.md) only. **Requires further review**.
+- **Next: Chapter 18 Upper limb injuries, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
+- Current manual review: no substantial copied SRB/Maheshwari passages or traced figures located in 238 reviewed bodies/90 figures/306 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. The Chapter 12 WHO hydatid tree closely tracks the selection and ordering of its five recommendations; confirmed noncommercial/share-alike terms require permission/licence review before commercial reuse of protected adaptations. No live medical content changed. Remaining 125 canonical dedicated bodies, 42 SVGs and 148 charts require manual review; shared urology separate.
 
 ## Method and automated screening
 
