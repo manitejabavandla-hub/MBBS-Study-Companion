@@ -8,15 +8,15 @@ Reviewed main at `ee22459f613809544fcd1c1b967fc8fe381895a0`. [Main snapshot](htt
 
 | Metric | Inventory | Manually reviewed against cited sources |
 |---|---:|---:|
-| Dedicated chapters | 32 | 25 current-body reviews |
-| Question links | 367 | 300 distinct bodies |
-| Distinct canonical answers | 363 | 300 |
+| Dedicated chapters | 32 | 26 current-body reviews |
+| Question links | 367 | 308 distinct bodies |
+| Distinct canonical answers | 363 | 308 |
 | LAQ links | 18 | 18 |
-| SAQ links | 336 | 273 |
+| SAQ links | 336 | 281 |
 | VSAQ links | 13 | 9 |
-| SVG figures | 132 | 120 |
-| Sequential flows | 214 | 184 |
-| Branching classifications | 240 | 203 |
+| SVG figures | 132 | 122 |
+| Sequential flows | 214 | 185 |
+| Branching classifications | 240 | 208 |
 | HTML tables in answer articles | 0 | 0 |
 | Raster images or other embeds in answer articles | 0 | 0 |
 
@@ -51,8 +51,9 @@ Category denotes stored question category; answer depth is tracked separately in
 - [23 Arthritis and degenerative disorders](23-arthritis.md) — six bodies, two SVGs and nine charts; no substantial textbook expression/trace, close NICE/IWGDF clinical recommendation selections and older WFH source; [proposals](23-arthritis-proposals.md) only. **Requires further review**.
 - [24 Affections of soft tissue](24-softtissue.md) — six bodies, two SVGs and five charts; no substantial textbook text/trace, S6 external AAFP abstract selection and rights issue. [Proposals](24-softtissue-proposals.md) only. **Requires further review**.
 - [25 Metabolic bone disease](25-metabolic.md) — five links, four distinct bodies, two SVGs and three charts; no substantial textbook text/trace; ISCD/NOGG criteria and rickets clinical dose selection; [proposals](25-metabolic-proposals.md) only. **Requires further review**.
-- **Next: Chapter 26 Amputations and prostheses, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
-- Current manual review: no substantial copied SRB/Maheshwari passages or traced figures located in 300 reviewed bodies/120 figures/387 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. The Chapter 12 WHO hydatid tree closely tracks the selection and ordering of its five recommendations; confirmed noncommercial/share-alike terms require permission/licence review before commercial reuse of protected adaptations. Chapter 18 flags two close BOAST guideline arrangements for independent framing; no substantive Maheshwari match. Chapter 19 identified close NICE and BOAST selections and a licensed MRC scale requiring credit; NICE international/AI-use terms should be reviewed across chapters. Chapter 20 flags external NC-ND clubfoot consensus bracing arrangement. Chapter 21 flags closely selected pediatric AHO guideline criteria for independent organization and NTEP source clarification. Chapter 22 flags external clinical staging/biopsy and warning-feature selection, and incomplete supplemental licence verification. Chapter 23 flags close clinical guideline selection (NICE and IWGDF), current WFH source/rights clarification. Chapter 24 flags the external AAFP bursitis abstract selection with restrictive rights. Chapter 25 flags clinical criteria/dose selection, shared answer verified without double count. No live medical content changed. Remaining 63 canonical dedicated bodies, 12 SVGs and 67 charts require manual review; shared urology separate.
+- [26 Amputations and prostheses](26-amputations.md) — eight bodies, two SVGs and six charts; no substantial textbook expression/trace; S4 HAQ star discrepancy and external rehabilitation/device source rights. [Proposals](26-amputations-proposals.md) only. **Requires further review**.
+- **Next: Chapter 27 Regional conditions, start with first HAQ.** Refresh main and branch head first; recheck reviewed rows if article/file hashes change, and preserve concurrent work. Then continue in HAQ order. No chapter is declared copyright-safe or fully cleared.
+- Current manual review: no substantial copied SRB/Maheshwari passages or traced figures located in 308 reviewed bodies/122 figures/393 charts. Limited close factual arrangements in Upper GI, Appendix and Peritoneum, and the earlier external guideline eligibility arrangement in Breast flagged; Atlanta/CVS factual descriptors and Ranson/Todani provenance in Chapter 11 warrant specific review; standardized AJCC and BI-RADS mappings and guideline rights remain unresolved. The Chapter 12 WHO hydatid tree closely tracks the selection and ordering of its five recommendations; confirmed noncommercial/share-alike terms require permission/licence review before commercial reuse of protected adaptations. Chapter 18 flags two close BOAST guideline arrangements for independent framing; no substantive Maheshwari match. Chapter 19 identified close NICE and BOAST selections and a licensed MRC scale requiring credit; NICE international/AI-use terms should be reviewed across chapters. Chapter 20 flags external NC-ND clubfoot consensus bracing arrangement. Chapter 21 flags closely selected pediatric AHO guideline criteria for independent organization and NTEP source clarification. Chapter 22 flags external clinical staging/biopsy and warning-feature selection, and incomplete supplemental licence verification. Chapter 23 flags close clinical guideline selection (NICE and IWGDF), current WFH source/rights clarification. Chapter 24 flags the external AAFP bursitis abstract selection with restrictive rights. Chapter 25 flags clinical criteria/dose selection, shared answer verified without double count. No live medical content changed. Remaining 55 canonical dedicated bodies, 10 SVGs and 61 charts require manual review; shared urology separate.
 
 ## Method and automated screening
 
