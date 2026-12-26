@@ -11,7 +11,11 @@ def words(s):return re.findall(r"[a-z0-9]+",re.sub(r'(?<=\w)-\s*\n\s*(?=\w)','',
 def grams(t,k):return set(zip(*(t[i:] for i in range(k)))) if len(t)>=k else set()
 @functools.lru_cache(maxsize=512)
 def page(book,p):
- d,off=sources[book];t=d[p+off-1].get_text(sort=False);b=words(t)
+ d,off=sources[book]
+ if book=="Maheshwari":
+  if p==342: raise ValueError("printed 342 absent in supplied PDF")
+  if p>=343:off=16
+ t=d[p+off-1].get_text(sort=False);b=words(t)
  idx=collections.defaultdict(list)
  for i in range(len(b)-3):idx[tuple(b[i:i+4])].append(i)
  return b,idx
@@ -48,7 +52,7 @@ for p in sorted((src/'paper2').glob('*.html')):
     if len(w)>=12:
      g=grams(w,2);share=len(g & pg2)/len(g)
      if share>=0.35:over.append((round(share,3),pn,i,len(w)))
-  records.append({'file':p.name,'anchor':q.get('id'),'source':b or '', 'printed_pages_screened':','.join(map(str,ps)),'pdf_offset':sources[b][1] if b else '', 'segments':len(seg),'longest_exact_run':max((m[0] for m in maxes),default=0),'exact_candidates':';'.join(f'{n}w:p{pn}:s{i}' for n,pn,i in sorted(maxes,reverse=True)[:10]),'near_candidates':';'.join(f'{n}:p{pn}:s{i}:len{l}' for n,pn,i,l in sorted(over,reverse=True)[:8]),'status':'screened only' if ps else 'unverified — no parsed textbook locator'})
+  records.append({'file':p.name,'anchor':q.get('id'),'source':b or '', 'printed_pages_screened':','.join(map(str,ps)),'pdf_offset':('17 through p341;16 from p343; p342 absent' if b=='Maheshwari' and any(p>=342 for p in pages) else sources[b][1]) if b else '', 'segments':len(seg),'longest_exact_run':max((m[0] for m in maxes),default=0),'exact_candidates':';'.join(f'{n}w:p{pn}:s{i}' for n,pn,i in sorted(maxes,reverse=True)[:10]),'near_candidates':';'.join(f'{n}:p{pn}:s{i}:len{l}' for n,pn,i,l in sorted(over,reverse=True)[:8]),'status':'screened only' if ps else 'unverified — no parsed textbook locator'})
 with report.open('w') as f:
  w=csv.DictWriter(f,fieldnames=records[0],delimiter='\t');w.writeheader();w.writerows(records)
 print('records',len(records),'screened',sum(bool(r['printed_pages_screened']) for r in records),'exact candidates ≥7 words',sum(bool(r['exact_candidates']) for r in records),'near candidates',sum(bool(r['near_candidates']) for r in records))
