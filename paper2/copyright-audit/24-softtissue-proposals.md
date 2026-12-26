@@ -1,0 +1,10 @@
+# 24 · Review-only proposed refinements
+
+Keep IDs, all six SAQs, linked classifications and diagrams, and marks. No live edits.
+
+- S6: organize around **is this infection? what caused the fluid? how can function be restored?** A local pressure-related collection with preserved motion usually needs relief from mechanical stress, protective padding and symptom control rather than needle drainage. If hot erythematous or associated with a skin break, assess infection and distinguish a septic joint (marked pain on passive motion); suspected systemic sepsis needs urgent treatment. Ultrasound can localize a bursa; when septic bursitis suspected, sample aseptically when feasible before antibiotics without delaying urgent therapy. Culture guides initial staphylococcal/streptococcal coverage; cell count and crystal microscopy clarify causes. Drain persistent/loculated infected collections if medical treatment inadequate; selective bursectomy for recurrent disabling disease. Thus the medical decision rationale—not the AAFP abstract sequence—structures the answer. Preserve risk factors, tree and follow-up.
+- S2: clarify first-line combined steroid injection and thumb-spica immobilization when suitable, instead of a mandatory failed splint before injection; clinical examination should distinguish true Finkelstein from forceful thumb-in-fist Eichhoff manoeuvre. Retain operative septum and superficial radial nerve protection.
+- S4: show carpal arch and retinacular roof independently, label radial/ulnar orientation, depict tendon groups as counts rather than exact spatial positions. Avoid use of full CTS-6 scale without rights verification. S5 add clearer A1/MCP and A2 proximal phalanx relationship if redrawing. No source drawing contours copied.
+- S1/S3: maintain function-led choice and clinically relevant caveats; cite BSSH/BESS and not their patient leaflets or full recommendation structures.
+
+Consult cited clinical sources in chapter report. No approval, publication or final device QA claimed; retain pending faculty review.
