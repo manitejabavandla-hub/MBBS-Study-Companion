@@ -369,6 +369,10 @@ Baseline dbc1b71 matched 176 ordered IDs and 162 mirrored article bodies. Q1 res
 
 11–13 workflows succeeded at caaca93, 291f2b6 and e8361b8. Q1A/B 15/6, 2A/B, 3, 4 and 5–6 reviewed by topic against SRB 68–77, 80, 82, NICE, DermNet, IDSA, NCBI and ASSH. Q6 dedicated printed list unconfirmed. Preserved acute care and cyst section, separated management headings, added dorsal ganglion drawing and expected lipoma imaging. Live display checks pending.
 
+### 26 December · 11 diagram spacing · desktop follow-up
+
+14 committed 351f0fa. First desktop check at 1363 px opened 24 entries in 11–14. New 11–13 content visible. Found adjacent label bounds intersecting at the top of the melanoma excision figure in both modes. Moved margin labels apart. No article overflow.
+
 ### Next checkpoint
 
-Verify 11–14 on Pages. Resume 15 p. 9 oral cavity Q1 ranula. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+Recheck 11 scar labels and 14 ganglion publication, then 15 Q1 ranula (p. 9). Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
