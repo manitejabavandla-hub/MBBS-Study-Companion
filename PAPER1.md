@@ -723,6 +723,10 @@ Rechecked clinical treatment of tetanus against CDC and retained separate prophy
 
 Read through Q6–17 including 6/3-mark recognition, PIRO versus site depth, gas gangrene subparts, hand conditions, mycetoma, nail surgery, exposure precautions, Fournier, both traumatic mechanisms, hidradenitis and MRSA. Q9 now branches treatment by presentation and describes the ultrasound finding (AFP, Acute and Chronic Paronychia, 2017). Rechecked selected recommendations against IDSA, CDC, AAFP, WHO, EAU, BOAST and DermNet, and selected SRB sections 44–45, 50–52, 55–56, 60–64 and the scrotal section. Retain prior reference exceptions. 06 Q3D read back 0e71955. 04 deployment cancelled, 05 workflow succeeded with cumulative 04 changes.
 
+### 27 December · 07 · HAQ p. 5 Q1A–C and Q2–5
+
+06 Q9 read back 2ad3d72. Added an original plantar site map to Q1B alongside the pressure technique (IWGDF Practical Guidelines and PMC7336185). Preserved separate investigations and emergency intervention, Jain’s three groups and existing wound care diagrams. Checked selected SRB ulcer material 15–27, IWGDF/IDSA, WHS and NCBI Marjolin guidance. Keep previous reference exceptions and specialist product limitations on Q5.
+
 ### Next checkpoint
 
-Verify live 04 Q6, 05 Q1–3, 06 Q3D and Q9 then continue 07 p. 5 Q1A definition and classification of ulcer. Keep previous mobile, print, sources and final comparison checks open.
+Verify current 04–07 deployments including 07 Q1B plantar labels. Resume 08 HAQ p. 6 first LAQ, first subpart. Keep earlier source, mobile, actual paper fit and final comparison checks open.
