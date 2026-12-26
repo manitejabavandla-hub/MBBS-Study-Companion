@@ -795,6 +795,10 @@ Baseline a4cec21, 176 distinct anchors and 162 matching mirrors. Q1A added affer
 
 21 read back 72c9168. Reviewed SRB 1098–1105, 1112, 1125 with p. 1100 numeral caveat. Q5 now branches nonpurulent adult parapneumonic fluid by immediate pH, including the intermediate range and lactate dehydrogenase per linked BTS guideline. Frank pus remains a separate drainage indication. Checked WSES/CWIS timing, NICE NG39, WSES-AAST bleeding, global ARDS definition, coronary conduit and NCI superior sulcus material.
 
+### 27 December · 23 · p. 13 Q1A/B, Q2–6
+
+22 read back 785c832. Q1A separates scan and examination criteria for specialist observation and makes serial imaging and neurological checks explicit (Brain Trauma Foundation surgical guidance). Retained the distinct acute subdural indications, Q2–3 three-mark scope, Q4 adult scoring and NT rule, Q5 deterioration priority and Q6 timing tree. Selected SRB 1078–1086, Pott consensus PMC12423165, GCS FAQ and IDSA recommendation 81. No Paper II content included.
+
 ### Next checkpoint
 
-Check Pages 16–22, then 23 p. 13 Q1A extradural and 1B subdural through Q6. Earlier individual gates remain open.
+Verify 16–23 on Pages. Reconcile HAQs pp. 2–13 against all 176 IDs and previous exceptions including printed numerals, mode and viewport checks and physical answer fit before any signoff.
