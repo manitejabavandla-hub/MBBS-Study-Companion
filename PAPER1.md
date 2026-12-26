@@ -741,6 +741,10 @@ Reviewed nine entries including aneurysm A–D and haemangioma A/B. Q1b now bran
 
 08 read back 3864f9d. Preserved all four CEAP domains and recurrence designations. Q1E distinguishes superficial truncal reflux from the longer common femoral, femoral and popliteal thresholds (SVS/AVF/AVLS 1.3.1). Q3 gives ESVS 2022 arterial safety limits and stop criteria. Retained DVT probability pathways, prophylaxis, historical Bisgaard context and cutdown diagram. SRB selected 214–234, NICE CG168, NG158 and NG89, NBK532880. No new textbook attribution for current thresholds.
 
+### 27 December · 10 · HAQ p. 7 Q1–5
+
+09 read back a03740b. Q1 adds postoperative surveillance and leaves compression timing to the team (PMC8143942, practice varies). Q2 adds the purpose of baseline cardiac and lung assessment (PMC7084688). Retained NCI regimen examples, NICE NG52 biopsy hierarchy, Q4 function-directed nodulectomy with the original evidence limitation and Q5 dietary and intervention options. Reviewed selected SRB 239–257, WHO podoconiosis and PMC7595009. Existing page exceptions stand.
+
 ### Next checkpoint
 
-Verify live 08 and 09. Continue 10 p. 7 Q1 classification of lymphoedema through Q5. Preserve previous audit exceptions.
+Check 08–10 live revisions. 11 p. 7 Q1 melanoma aetiology first, then presentation and management, Q2–5. Carry prior outstanding gates.
