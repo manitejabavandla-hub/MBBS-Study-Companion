@@ -619,6 +619,10 @@ Preserved complete CEAP and surgical anatomy. Tightened the reflux assessment an
 
 Reviewed melanoma risk, examination, biopsy, nodal planning, excision, systemic treatment and follow-up. Consolidated repeated examination instructions and moved preoperative blood count into investigations. Preserved both operative and depth sketches, excision margins and staging. Checked Q2–3 short and extended sections, Q4 risk states and Q5 invasive SCC. Revisited SRB 280–295 and ESMO melanoma guidance. Actual handwritten page count remains unmeasured. 10 read back e3a8664.
 
+### 26 December · 12 · p. 8 Q1A–G, Q2–7
+
+Checked seven entries including Wallace, Parkland calculation (classic estimate versus contemporary adult starting volume), electrical and acid burns, Thiersch technique, autograft and rejection. Q4B separated emergency decontamination from investigation and definitive management. Added electrolyte risks and deep wound management using ATSDR and RACGP. Revisited SRB sections 122–132, 316–319 and 328. 11 read back 1dfa767. Desktop/live checks of new wording pending.
+
 ### Next checkpoint
 
-12 p. 8 burns Q1A–G, then Q2–7. Verify 10 and 11 live. Keep mobile and source exceptions open.
+13 HAQ p. 8 Q1 TNM then Q2–5. Verify chapters 10–12 on Pages. Retain earlier gates and external citations.
