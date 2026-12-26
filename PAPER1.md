@@ -633,6 +633,10 @@ Checked seven entries including Wallace, Parkland calculation (classic estimate 
 
 Checked Q1–10 including Q4 definition and both lengths, Q5 repair, Q6 classification, Q7 A/B synonym and Q10 emergency. SRB sections 339–342, 350–353, 356–361 and 381–385 revisited. Q4 now explicitly cross-references the separate biopsy and staging workup under management. Linked the eligibility test to perioperative treatment per FDA and kept airway rescue first. ASCO neck levels rechecked. 14 read back f6de22c.
 
+### 26 December · 16 · p. 10 parotid and salivary glands
+
+Rechecked Q1A–D, Q2 and Q4 at 3 marks and Q3 at SAQ depth. Made the cross-reference to the separately requested diagnosis explicit and connected it to planning. Revisited SRB 393, 396–398, 400–404 and 410–412. Retain the earlier page 411 numeral qualification and external source limitations. 15 read back 55cbdb6.
+
 ### Next checkpoint
 
-16 p. 10 Q1A surgical anatomy, B tumour classification, C pleomorphic adenoma, D complications, then Q2–4. Verify 10–15 live, unresolved mobile, length and source gates.
+17 p. 10 Q1 tuberculous lymphadenitis, then Q2–7. Verify Pages 10–16, retain mobile and source exceptions.
