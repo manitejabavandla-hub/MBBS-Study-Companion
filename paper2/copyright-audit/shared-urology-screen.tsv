@@ -7,14 +7,14 @@ kidneys.html	p1-18-saq5	01c361419525cbf9c8fd8652d26733295173e4618d71364b20059a2e
 kidneys.html	p1-18-saq6	d9733e88c2614e3bee318eb3e46d69da221a0132c863cd6e76e815eb11f35b0c	1012,1013	1024,1025	26			manually compared — see shared-01-kidneys.md
 kidneys.html	p1-18-saq7	c1b92badbd33f0475d7cbe804e0205845a961bc7bc4dbcc48fec329e5dc5aefe	1013,1014,1015,1016,1017	1025,1026,1027,1028,1029	24			manually compared — see shared-01-kidneys.md
 kidneys.html	p1-18-saq8	ee8163abdb1ae701083ce9b7f5aaed8bc423cd51d3369120e3164d3b616d5846	1000,1001,1002,1003,1004	1012,1013,1014,1015,1016	19			manually compared — see shared-01-kidneys.md
-bladder.html	p1-19-saq1	db0a5deba53b8b664603fa6701b7f06e157b1564fa2d7b6c49a3ec67aa2c374c	1019,1020,1021	1031,1032,1033	29			screen only — substantive comparison separately recorded
-bladder.html	p1-19-saq2	6ba4b5ae129d4858a88b84381f6c0a33be8d4b84a561a8e7778f498bdae87d12	1023,1024,1025,1026	1035,1036,1037,1038	24			screen only — substantive comparison separately recorded
-bladder.html	p1-19-saq3b	cfa9ca48b056dbb8ac6cc80fa269bdae58ecb660e1856448eb3466357a96c790	1022	1034	18			screen only — substantive comparison separately recorded
-bladder.html	p1-19-saq4a	02e842ab8df9299000f84d1b448a630f45d43a2c2cc11df8bba8b00899d00740	1026,1027	1038,1039	20			screen only — substantive comparison separately recorded
-bladder.html	p1-19-saq4b	08ee5a47d3a267c51f7ee04bf89c9b891ce65443d69f2ff46d76334761abe8ca	1040,1041,1042	1052,1053,1054	24			screen only — substantive comparison separately recorded
-bladder.html	p1-19-saq5	8f15d281b09809006555303769e0f6b42c917218ea0ae7cdb659a5950ff97b5c	1042,1043,1044	1054,1055,1056	29			screen only — substantive comparison separately recorded
-bladder.html	p1-19-vsaq3a	163461747013f80f48e603121f4fb7bdef65e6d2800ce9d3c6e02a8201ed5f97	1029,1030	1041,1042	15			screen only — substantive comparison separately recorded
-bladder.html	p1-19-vsaq6	4f9e1b4ccbebee31b9d937b5aa8867b07b6df7d8269c4036f95409065aafccb9	1044,1045	1056,1057	14			screen only — substantive comparison separately recorded
+bladder.html	p1-19-saq1	db0a5deba53b8b664603fa6701b7f06e157b1564fa2d7b6c49a3ec67aa2c374c	1019,1020,1021	1031,1032,1033	29			manually compared — see shared-02-bladder.md
+bladder.html	p1-19-saq2	6ba4b5ae129d4858a88b84381f6c0a33be8d4b84a561a8e7778f498bdae87d12	1023,1024,1025,1026	1035,1036,1037,1038	24			manually compared — see shared-02-bladder.md
+bladder.html	p1-19-saq3b	cfa9ca48b056dbb8ac6cc80fa269bdae58ecb660e1856448eb3466357a96c790	1022	1034	18			manually compared — see shared-02-bladder.md
+bladder.html	p1-19-saq4a	02e842ab8df9299000f84d1b448a630f45d43a2c2cc11df8bba8b00899d00740	1026,1027	1038,1039	20			manually compared — see shared-02-bladder.md
+bladder.html	p1-19-saq4b	08ee5a47d3a267c51f7ee04bf89c9b891ce65443d69f2ff46d76334761abe8ca	1040,1041,1042	1052,1053,1054	24			manually compared — see shared-02-bladder.md
+bladder.html	p1-19-saq5	8f15d281b09809006555303769e0f6b42c917218ea0ae7cdb659a5950ff97b5c	1042,1043,1044	1054,1055,1056	29			manually compared — see shared-02-bladder.md
+bladder.html	p1-19-vsaq3a	163461747013f80f48e603121f4fb7bdef65e6d2800ce9d3c6e02a8201ed5f97	1029,1030	1041,1042	15			manually compared — see shared-02-bladder.md
+bladder.html	p1-19-vsaq6	4f9e1b4ccbebee31b9d937b5aa8867b07b6df7d8269c4036f95409065aafccb9	1044,1045	1056,1057	14			manually compared — see shared-02-bladder.md
 prostate.html	p1-20-saq1a	dfbc7f87b83ff0c08fb0a6c4fbb451fda12a9a42b5e792b2ecccf2a93cbd6525	1036,1047,1048	1048,1059,1060	25		0.5:p1047:s0	screen only — substantive comparison separately recorded
 prostate.html	p1-20-saq1b	0dc245f5f5264f11a290650e4eaa4a917d6766b02299865170dcb8f8ce1652db	1033,1034,1035,1036	1045,1046,1047,1048	29			screen only — substantive comparison separately recorded
 prostate.html	p1-20-saq2	22f3d1ae2055b7cd0bfd5e50ea9d57b12fe94e1974cd3ede1a63d13e285a75ca	1033,1034,1035,1036	1045,1046,1047,1048	25			screen only — substantive comparison separately recorded
