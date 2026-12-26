@@ -1,0 +1,7 @@
+# 29 Anaesthesia — proposed independent changes (not published)
+ 
+- S3: Organize LAST emergency principles around recognition, immediate life support, toxicity-specific treatment and observation. Retain essential lipid-emulsion and resuscitation cautions and link the current ASRA checklist. Do not adapt its whole graphic or drug-dose chart without rights review.
+- S4A: Rename the tree “Spinal anaesthesia complications” and group branches as acute physiological effects, puncture/recovery effects, rare neurological/infective emergencies. Preserve emergency MRI/decompression and high spinal rescue. Clarify that severe neurological complications can develop after the procedure.
+- S4B: Redesign simple drawing with posterior approach, ligamentum flavum, epidural space, separate dura/arachnoid boundary and CSF-labelled subarachnoid compartment; name each needle/catheter path. Teacher review before publishing.
+- S6: Independently structure by recovery goals (respiratory function, movement, comfort), then assessment for surgical/medication hazards and route-adjusted multimodal treatment, followed by monitoring and de-escalation. Keep indicated nonopioid contraindications and patient-only PCA safety. Cite NICE NG180 as clinical background without importing its enumerated recommendations or exact structure. 
+- Verify external rights before release and add any required notices; preserve IDs, 6–7-mark depth and both display modes. These are outlines for review, not approved replacement answers. 
