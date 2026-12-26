@@ -466,6 +466,10 @@ Compared the numbered prompts on HAQ pp. 2–13 to the chapter inventory. No mis
 
 Booklet pp. 4–5 compared to 11 panels. Q7 added an original SSI depth section and CDC surveillance windows. SRB p. 63 confirms depth classification. PIRO remains a separate sepsis framework (PMID 19242329). No dedicated SRB PIRO passage found in searchable text. Q8 definition, causes, types, mechanism, presentation, diagnosis and treatment checked. Separated empiric and targeted antibiotics from urgent excision per IDSA. Q9 both forms, Q10, Q13 and Q17 short answers, Q11–12 and Q14–16 longer answers retained. Q15 both mechanisms present. SRB sections rechecked for skin, mycetoma, nails, gangrene and HIV. Q17 dedicated MRSA testing guidance is external (CDC). Cross-checks include AAFP, WHO, EAU, CDC, BOA and European S2k. No anchor changes or new tree needed. Prior commit b1421e7 had 176 unique IDs and 162 matched mirrors. Readback, deployment and layout pending.
 
+### 26 December · Final audit · 07, HAQ p. 5
+
+06 e0b213d verified by readback. 07 Q1A classification, Q1B all four requested parts with separate investigations, Q1C three-mark classification checked against Table 1 of the linked study. Dedicated SRB Amit Jain passage remains unconfirmed. Updated signs and timing in Q1B using IWGDF/IDSA. Immediate source control takes priority. Reviewed Q2, Q3 skin care and staging, Q4 malignant transformation and Q5 larval therapy. Q4 explicitly rules out dressings as definitive treatment. SRB 15–17, 20, 22–24, 200–201, 233–234, 283–284 checked by section. Retain trees, ulcer and heel sketches. Live publication checks pending.
+
 ### Next checkpoint
 
-07 p. 5 Q1A definition and classification then Q1B diabetic foot and Q1C Amit Jain. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open. Add p. 1058 to 14 Q6 when next editing those references.
+08 p. 6 arterial disease first question. Check all subparts including outstanding hamartoma source flag. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open. Add p. 1058 to 14 Q6 when next editing those references.
