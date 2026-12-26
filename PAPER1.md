@@ -361,6 +361,10 @@ Baseline dbc1b71 matched 176 ordered IDs and 162 mirrored article bodies. Q1 res
 
 11 caaca93 read back, Pages workflow 51874095718 succeeded. 12 checked Q1 A–G and Q2–7 including Q4/6/7 A and B. Retained 3-mark Parkland and Q3 tree. Reviewed printed SRB 122–132, 316–319, 328 by topic. ABA, MSD, NCBI and ATSDR cross-checks. Clarified urgent release and graft care, added split graft section drawing and two operative flows. Live and display checks pending.
 
+### 26 December · 13 Neoplasms · HAQ p. 8
+
+12 read back at 11291f2. 13 reviewed Q1–4 at SAQ depth and Q5 at 3 marks. Clarified cM0, core discordance, follicular cytology and marker uses. Kept existing branching trees and core needle drawing. SRB 269–270, 272–274 checked by topic. UICC, NCI, ATA, EAU, RadiologyInfo, NCBI cross-checks. Q5 printed SRB oncogene locator unresolved. Live evidence pending.
+
 ### Next checkpoint
 
-Verify 11–12 live and resume 13 p. 8 Q1 TNM then Q2–5. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+Check deployments 11–13 then p. 9 Chapter 14 Q1A classify cysts and Q1B epidermoid cyst features, complications and management (15/6). Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
