@@ -799,6 +799,16 @@ Baseline a4cec21, 176 distinct anchors and 162 matching mirrors. Q1A added affer
 
 22 read back 785c832. Q1A separates scan and examination criteria for specialist observation and makes serial imaging and neurological checks explicit (Brain Trauma Foundation surgical guidance). Retained the distinct acute subdural indications, Q2–3 three-mark scope, Q4 adult scoring and NT rule, Q5 deterioration priority and Q6 timing tree. Selected SRB 1078–1086, Pott consensus PMC12423165, GCS FAQ and IDSA recommendation 81. No Paper II content included.
 
+### 27 December · Paper I reconciliation · 2af2b5b
+
+Pages workflow 52022040507 succeeded. Chapters 16–23 were committed as bfbb8fb, d1fddc7, 75ceee0, f3b18f0, 423eff1, 72c9168, 785c832 and 2af2b5b. Verified new wording or drawing on theory.html at 16 LAQ1, 17 SAQ1, 18 SAQ5, 19 SAQ2, 20 SAQ2, 21 SAQ4, 22 SAQ5 and 23 SAQ1A. No changes to 01–15 answer bodies in these commits.
+
+HAQs pp. 2–13 compared at topic and numbering level. No missing topic found. 15 LAQ + 115 SAQ + 46 VSAQ anchors = 176 entries. Per-chapter totals 9,5,8,10,3,20,5,11,5,5,5,7,5,7,10,4,9,8,8,4,13,8,7. Preserve both shock options, blood Q4 numbering gap, infection continuation on p. 5, arterial restart, combined burns subparts, oral Q7 synonym, shared urology, two printed genital Q2s and separate stove-in chest. 01 LAQs and 02 Q1 each contain multiple article elements. Count complete details blocks. No obvious placeholder strings. All 162 standalone article bodies matched theory at last readback.
+
+All 176 Pages anchors opened. At 1363 px in both modes, 191 trees, 1080 generated connectors, 56 SVGs, 100 process flows. No measured horizontal overflow of inspected article, list, node, limb or flow boxes, or SVG text-to-text or text-to-boundary conflicts. Browser screenshot timed out. Inspected Q4 hydrocele separately via librsvg, with a tight gap at the isolated fluid leader. No general line-to-label or mobile signoff.
+
+Open gates across chapters · preserve individual qualifications above. Topic mapping does not independently certify every subpart, mark, star, operative detail or current recommendation. Mobile viewport, physical LAQ reproducibility, individual prior exceptions and remaining source and link checks are open. SRB 1048, 1049, 1056 and 1100 still depend on indirect pagination. No new faculty approval.
+
 ### Next checkpoint
 
-Verify 16–23 on Pages. Reconcile HAQs pp. 2–13 against all 176 IDs and previous exceptions including printed numerals, mode and viewport checks and physical answer fit before any signoff.
+Final audit exceptions only. Begin 01 LAQ1A definition and classification, including all three article blocks for fit, then both options for exact marks, stars, management placement and mobile display. Use existing chapter matrix, skip passed checks, and prioritise unresolved primary references starting 04 Q4 waste segregation and 06 Q7 PIRO. Check 21 SAQ4 isolated fluid leader clearance at narrow width. Do not restart chapter generation or infer completion from counts.
