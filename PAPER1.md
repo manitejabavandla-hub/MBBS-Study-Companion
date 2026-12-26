@@ -377,6 +377,12 @@ Baseline dbc1b71 matched 176 ordered IDs and 162 mirrored article bodies. Q1 res
 
 11 label adjustment fcb11c8 workflow 51874735159 succeeded, superseding cancelled 14 deployment. Q1–10 reviewed by topic including Q4 15/6 and Q7 A/B synonym. SRB 339–342, 350–353, 356–361, 381–385 targeted. Checked ADA, AHNS, IARC, ASCO, FDA, NCI, NHS, AAP, WHO and jaw lesion literature. Kept existing trees and tongue/ranula illustrations, added original dentigerous cyst section, clarified biopsy referral, perioperative sequence and bleeding assessment. Pending live checks.
 
+### 26 December · 16 Salivary glands · HAQ p. 10
+
+Baseline aba7e6f verified on Pages (51874885979). All 34 links in 11–15 opened in theory. At 1363 px both modes had 41 trees, 249 connector styles, 12 SVGs and 15 process flows, no measured overflow or overlapping SVG text. All 176 IDs unique and 162 paired articles identical.
+
+16 Q1 A–D (15/6) retained facial nerve drawing, diagnostic section and operation. Separated tumour subgroups into individual branches. Reviewed Q2 and Q4 at three marks, Q3 at SAQ depth. SRB 393, 396–398, 400–404, 410–412 by topic. ESMO, NCBI, AAFP and specialist reviews checked. Live checks pending.
+
 ### Next checkpoint
 
-Confirm desktop 11–15 in both modes. Next 16 p. 10 Q1A surgical anatomy of parotid, then B classification and C. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
+Verify 16 deployment. Resume 17 p. 10 Q1 tuberculous lymphadenitis aetiopathogenesis, clinical features, diagnosis and management. Keep earlier printed reference gaps, actual handwriting length, mobile and final HAQ checks open.
