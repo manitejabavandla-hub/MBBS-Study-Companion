@@ -533,6 +533,10 @@ Retained the retention tree, separate BPH workup in 1B, operative sequence and r
 
 Eight entries. Retain Q1 and Q2 diagrams and emergency care, Q5 pleural pH and drainage escalation. Q3 prioritises instability over adult output criteria (WSES–AAST). Q4 added ventilated adult oxygenation criterion. Reviewed SRB 1098–1105, 1112, 1125 and p. 108 for ARDS as complication only. No dedicated SRB ARDS treatment passage confirmed. Checked trauma guidance, NICE, BTS, Berlin criteria, ATS, coronary revascularisation guidance and NCI. Layout and deployment pending.
 
+### 26 December · 23 · Neurosurgery · HAQ p. 13 Q1A/B, Q2–6
+
+Seven entries. Retained separate extradural and subdural thresholds and comparison sketch, three-mark fracture and Pott answers, 6/3 GCS pathways, lucid interval and complications. Q2 clarified open fracture depression criterion and limited dural repair to tears. Q4 distinguished motor localisation from withdrawal. SRB 1078–1086, Pott confirmed p. 1086. Brain Trauma Foundation, international Pott consensus, official GCS aid, NICE and AAST checks. No Paper II changes. No sign-off until outstanding tests and source gaps resolved.
+
 ### Next checkpoint
 
-23 p. 13 Q1A extradural then 1B, 2–6. Stop before p. 14. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
+Final booklet audit p. 2 Q1A onward. Verify cumulative deployment of 17–23 and responsive layout. Revisit 16 reference destinations, earlier printed reference gaps, handwriting length, mobile and final HAQ checks.
