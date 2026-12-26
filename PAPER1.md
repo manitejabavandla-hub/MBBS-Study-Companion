@@ -583,6 +583,12 @@ Compared the numbered question topics on HAQ pp. 2–13 against the chapter inde
 
 All eight entries checked including 2A (3 marks), 2B, 4A/B and both access procedures. SRB sections pp. 88–92, 97–100 revisited. Q2B glucose timing clarified per UKKA 17.2. Q4A both directions of Winter’s compensation check per MSD, separated emergency operative indication per WSES 2022. Existing access sketch retained. 01–02 read back 6a72cb1. Live and mobile verification open.
 
+### 26 December · 04–05 subparts and Pages verification · 01–05
+
+04 HAQ p. 3 Q1–10 including 5A/B, 6A/B and day-care eligibility through discharge accounted for. Q4 India four colours rechecked against MPCB p. 11. No dedicated SRB citation verified in index or selected sections. WHO routine triage confirmed. 05 HAQ p. 4 Q1 A/B/C (4+5+6), Q2, Q3 (3 marks) accounted for. Revisited SRB wound sections pp. 1–13 and BOAST pressure and re-exploration guidance. Preserved existing trees and drawings. No new figures.
+
+Read back 6a72cb1 and 4984c1e. Four changed answers seen live after reload. 35/35 direct links opened in theory.html. Desktop 1363 px, handwritten and hybrid: 42 trees, 225/225 branch pseudo-elements, 7 SVGs, 18 flows. No measured overflow in tested elements, overlapping SVG text or text beyond SVG bounds. Narrow widths, line-to-label clearance, handwritten length and previous source exceptions remain open. No full sign-off.
+
 ### Next checkpoint
 
-04 p. 3 Q1 audit cycle and steps through Q10. Q4 waste source exception. Confirm 01–03 on Pages. Keep earlier unresolved gates.
+06 Surgical infections · HAQ p. 4 Q1 tetanus aetiology, mode of infection, clinical features, management and complications (15/6), then continuation on p. 5. Preserve earlier audit. Q4 biomedical waste in 04 remains externally sourced. Carry forward 09/11 length, mobile and outstanding source checks.
