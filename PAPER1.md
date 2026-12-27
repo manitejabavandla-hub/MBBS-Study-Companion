@@ -883,6 +883,10 @@ Q1 retained aetiology, clinical patterns, diagnostic versus definitive excision,
 
 11 workflow 52059693957 succeeded. 12 Q1 A–G checked, added a release and reassessment flow. Retained Wallace diagram, Q2 classic calculation and separate ABA adult starting estimate. Q3 complications retained. Q4 A/B separated acid burn surgery and contracture review. Q5 partial thickness and Q6 A/B graft types, uses and Thiersch retained. Q7 A/B branched acute rejection mechanisms and specialist treatment. Selected SRB pp. 122–132, 316–319 and 328. Checked ABA, MSD and Renal Association. Physical length, mobile and earlier outstanding source checks remain open.
 
+### 27 December · 13 · Neoplasms · HAQ p. 8
+
+Q1 subdivided M1 by clinical versus microscopic evidence. Q2 clarified planned biopsy tract removal for suspected sarcoma. Q3 added original needle and superficial nodule section, rendered separately at width 320. Q4 marker applications and Q5 three-mark oncogene answer retained. Targeted SRB pp. 255, 269–270, 272–274, 536 and 837. Checked UICC, SEER, UK sarcoma guidance, ATA and NCI. Earlier verification caveats still apply.
+
 ### Next checkpoint
 
-Verify 09–12 live. Continue 13 Q1 TNM classification, then core biopsy, HAQ p. 8. Carry earlier open checks.
+Verify published 09–13 and resume 14 Q1A cyst classification then Q1B clinical features, complications and management on HAQ p. 9. Preserve earlier mobile, source and exam fit exceptions.
