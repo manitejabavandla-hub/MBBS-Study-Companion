@@ -815,6 +815,14 @@ Checked all three article blocks per 01 LAQ option against HAQ p. 2. Separate in
 
 HAQs pp. 2–13 · five additional priority labels in summaries for haemorrhagic shock, 04 Q6A, 08 Q5B and C, 12 Q1D. Shifted the 21 Q4 isolated-fluid leader 12 viewBox units clear of the label. Retained existing IDs and diagrams. Deployment pending.
 
+### 27 December · Live verification of f902ab8
+
+Pages 52041209903 succeeded. Reopened both 01 LAQs and 04 VSAQ6, 08 SAQ5, 12 LAQ1, 21 SAQ4 on live theory. Confirmed new Clauss line, summary labels and moved SVG line. At 1363 px in both modes these six open entries had 16 trees, 79 of 79 connector pseudo-elements, 5 SVGs and 10 process flows. No measured horizontal overflow in summaries, articles, nodes, limbs, list items or flows and no measured SVG text collisions or clipped labels. Hydrocele SVG separately checked with librsvg at 320 × 216. This does not test a phone viewport.
+
+Readback 176 unique entries and 162 exact mirror matches. All 101 booklet star groups match summary counts by chapter and star length, allowing for category reordering. This checks distribution, not each attachment. No topic added or removed.
+
+04 Q4 Schedule I confirmed via HSPCB consolidated rules pp. 12–14. 06 Q7 SRB pp. 62–63 cover SSI and anatomical classes. PIRO separately supported by PMID 19242329, surveillance by CDC NHSN chapter 9. No specific printed SRB reference verified for the waste schedule or PIRO in the bounded sections and index. Keep external attribution.
+
 ### Next checkpoint
 
-Verify latest Pages changes at 01 LAQ1 (both options), 04 VSAQ6, 08 SAQ5, 12 LAQ1 and 21 SAQ4, then resolve 04 Q4 and 06 Q7 source exceptions. Narrow screen check from 01 LAQ1A classification through both options, including 21 SAQ4 label clearance. Physical writing fit, remaining individual source and link checks and prior open gates still pending. Do not regenerate completed answers.
+Start mobile verification at 01 LAQ1A definition and mechanism tree in both modes, then LAQ1B and remaining chapters including 21 SAQ4. If mobile unavailable, advance the subpart audit at 01 SAQ1 shock syndrome, then SAQ2 and SAQ3 A/B. Preserve the above live and distribution checks. Physical writing fit, 04 Q4 and 06 Q7 SRB exceptions, indirect printed numerals 1048, 1049, 1056 and 1100, remaining links and individual clinical gates remain open.
