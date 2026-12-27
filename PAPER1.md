@@ -857,6 +857,10 @@ Selected SRB sections pp. 37, 44–46, 50–52, 55–56, 60–63, 67, 149–151,
 
 06 b7db648 Pages workflow 52053575304 succeeded. 07 Q1A definition and branches retained. Q1B tightened history and pattern distinctions, tied stars to B, clarified suspected Charcot precautions, vibration testing and MRI purpose, added a drainage and reinspection flow. Kept the separate investigations and urgent surgery exceptions. Q1C checked all three categories against Table 1 of linked classification paper. Q2 trophic ulcer, Q3 pressure staging and skin care, Q4 scar malignancy and Q5 larvae reviewed for coverage. Selected SRB pp. 15–17, 20, 22–24, 200–201, 233–234 and 283–284. Checked IWGDF/IDSA, NICE NG19, CG179 and WHS. Q1 still needs physical exam-length testing including drawings.
 
+### 27 December · 08 · HAQ p. 6
+
+07 09e5fd5 Pages workflow 52053694672 succeeded. Reviewed both numbering groups across 11 entries. Condensed overlapping Buerger points and separated Rutherford I acute claudication from IIa thrombolysis selection per ESVS acute limb ischaemia guidance p. 16. Targeted SRB checks within pp. 162–170, 172–177, 183–188, 192–197, 201 and 207–213. Checked ACC/AHA, ESVS, MSD, SVS, NICE and AAP guidance. Physical length and mobile testing pending.
+
 ### Next checkpoint
 
-Verify published 06 Q4/11/14/15 and 07 Q1. Resume at 08 Q1 thromboangiitis obliterans aetiology, then clinical features, pathogenesis, investigations and treatment. Preserve both printed numbering groups. Keep all prior source, physical fit and mobile exceptions.
+Verify 06 Q4/11/14/15, 07 LAQ1, 08 LAQ1 and SAQ2 live. Resume 09 Q1A varicose veins definition and classification including full CEAP then surgical anatomy. Preserve prior open gates.
