@@ -357,12 +357,25 @@ globalThis.study=(()=>{
       if(key==='exam'&&(marked.has(q.id)||tags.includes('Hard')||Number(q.review?.[1])<=today))tags.push('Last day');
       return {...q,tags,notes,text:[q.title,q.detail,notes].join(' ').toLowerCase()};
     });
-    if(key==='notebook')panel.append(el('strong',completed.size+' completed'),el('small','Change Completed to Notes, Drawings or Bookmarked to find saved work.'));
+    if(key==='notebook'){
+      const shortcuts=el('div','','historyShortcuts');
+      for(const type of ['Completed','Bookmarked','Notes','Drawings']){
+        const shortcut=button(type,()=>{
+          state.list=type;
+          choices.lastElementChild.value=type;
+          refresh();
+        });
+        shortcut.dataset.filter=type;shortcuts.append(shortcut);
+      }
+      panel.append(shortcuts);
+    }
     let matches,frame;
     function refresh(){
       const parts=state.query.trim().toLowerCase().split(/\s+/);
       matches=index.filter(q=>(!state.type||state.type===q.type)&&(!state.paper||state.paper===paperName(q.paper))&&(!state.list||q.tags.includes(state.list))&&parts.every(p=>q.text.includes(p)));
-      status.textContent=matches.length+' questions';
+      for(const item of panel.querySelectorAll('.historyShortcuts button'))
+        item.setAttribute('aria-pressed',String(item.dataset.filter===state.list));
+      status.textContent=matches.length===1?'1 question':matches.length+' questions';
       results.replaceChildren();
       function more(offset){
         for(const q of matches.slice(offset,offset+30))results.append(row(q.key,q.title,[q.detail,...q.tags,q.notes.slice(0,200)].filter(Boolean).join(' · ')));

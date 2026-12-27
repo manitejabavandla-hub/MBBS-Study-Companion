@@ -356,3 +356,19 @@ html[data-locked] body,html[data-locked] dialog{visibility:hidden!important}
 #account-factor form{display:grid;gap:12px}
 #account-factor input,#account-factor select{min-width:0;font:inherit;padding:12px}
 #account-factor button{background:var(--tint)}
+
+/* Preserve the original paper geometry for existing handwriting. */
+.roomy .question{line-height:1.55;background-size:auto;background-image:repeating-linear-gradient(transparent 0 calc(1.55em - 1px),var(--line) calc(1.55em - 1px) 1.55em)}
+.roomy.standard .question{line-height:1.85;background:none}
+#relaxed{width:100%;margin-bottom:6px}
+#relaxed[aria-pressed=true],.historyShortcuts [aria-pressed=true]{background:var(--blue);color:var(--paper)}
+.historyShortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.historyShortcuts button{font-size:14px;padding:7px}
+#drawBar{background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 6px 24px #0002}
+.drawTools button{background:transparent;border-radius:15px}
+#drawBar #drawDone{background:var(--tint);color:var(--blue)}
+#pan thead th{z-index:1}
+#pan tr>th:first-child{position:sticky;left:0;max-width:36vw}
+#pan thead th:first-child{z-index:2}
+#pan{scrollbar-color:var(--blue) var(--bg)}
+#viewer .sizeLine button{min-height:44px}

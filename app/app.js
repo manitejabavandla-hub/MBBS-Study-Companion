@@ -358,6 +358,7 @@ function loadPage(c,g){
 }
 let focused=false;
 function focusReading(on){
+  if(!on&&focused&&document.fullscreenElement===document.documentElement)document.exitFullscreen().catch(()=>{});
   focused=on;
   document.body.classList.toggle('focused',on);
   $('exitFocus').hidden=!on;
@@ -367,7 +368,16 @@ $('focusMode').onclick=()=>{
   showMarking(false);
   pageInk.close();
   focusReading(true);
+  if(document.fullscreenEnabled&&document.documentElement.requestFullscreen&&!document.fullscreenElement)
+    document.documentElement.requestFullscreen().catch(()=>{});
   view.focus({preventScroll:true});
+};
+document.addEventListener('fullscreenchange',()=>{
+  if(focused&&!document.fullscreenElement)focusReading(false);
+});
+$('pan').ondblclick=e=>{
+  if(e.target.closest('a,button')||window.getSelection()?.toString())return;
+  zoomTo(zoomIndex?0:3);
 };
 $('exitFocus').onclick=()=>focusReading(false);
 document.addEventListener('keydown',e=>{
@@ -567,6 +577,17 @@ function navigate(path,back=false){
   if(r.key===current&&active&&where){restore(where);remember();return}
   render(r,where);
 }
+function spacing(on){
+  document.body.classList.toggle('roomy',on);
+  $('relaxed').setAttribute('aria-pressed',String(on));
+}
+spacing(read('roomy')==='1');
+$('relaxed').onclick=()=>{
+  const next=!document.body.classList.contains('roomy');
+  const pos=active&&position();
+  spacing(next);write('roomy',next?'1':'0');
+  if(pos)requestAnimationFrame(()=>restore(pos));
+};
 initNotes();
 history.scrollRestoration='manual';
 document.addEventListener('click',e=>{
