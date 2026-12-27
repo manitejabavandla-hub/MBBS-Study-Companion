@@ -1,5 +1,9 @@
 # MBBS Study Companion project handover
 
+## 28 December 2026 · Installation and founder setup release
+
+dev/reader-login c41442d adds direct Google retry after popup cancellation and uses authenticated token time for setup. 1e479270baf4496a8a61888b3b01111c4e0215f0 adds Safari and Chrome installation help on Home and Profile, hidden in standalone mode. Changed app/account.js, workspace.js and week-browser.py. Cloudflare mbbs-reader build 25495a95 successfully deployed Worker 35afb204. Live account and workspace filenames matched local. 68 Node tests, Chromium synthetic tests at 320/390/820 including guide and standalone simulation, simulated founder verification retry, provider denial and dry run passed. Real installation and founder pairing unverified. Next verify project TOTP configuration with authorized Firebase administrator access. Owner must privately pair their authenticator. Keep verified founder and recent MFA guard.
+
 ## 28 December 2026 · Live unlimited-browser deployment
 
 Deployed dev/reader-login b7ef7c7f3d13f473c0ffe1a5d65aa70fa510b55e to https://mbbs-reader.manitejabavandla.workers.dev/app/. Replaced ea38dd9 with the tested SHA in both Cloudflare build and deploy commands. Build 916d50e2 confirmed the checkout and successful deployment of Worker 10960d7f-d14f-4f60-a3bc-34f8cd10081c. Cloudflare reported Ready at 100% traffic. Reloading the live sign-in screen confirmed app-68d444dbbd169475.css and account-56f8dc589d408d9c.js match the local student build. The content pin, database, main and web-app were unchanged. No account reset, billing change or paid features.
