@@ -809,6 +809,12 @@ All 176 Pages anchors opened. At 1363 px in both modes, 191 trees, 1080 generate
 
 Open gates across chapters · preserve individual qualifications above. Topic mapping does not independently certify every subpart, mark, star, operative detail or current recommendation. Mobile viewport, physical LAQ reproducibility, individual prior exceptions and remaining source and link checks are open. SRB 1048, 1049, 1056 and 1100 still depend on indirect pagination. No new faculty approval.
 
+### 27 December · Shock options and booklet priority labels
+
+Checked all three article blocks per 01 LAQ option against HAQ p. 2. Separate investigations with cross-reference for hypovolaemia, parallel investigations first under septic management. Tightened both, preserving mechanism branches and operative sequences. SRB shock and bleeding sections pp. 104–109, 113–115, Sepsis-3, SSC adult 2026, NICE NG39 and European trauma guideline sixth edition (fibrinogen, R29). Counts including metadata and diagram labels 658 and 628 whitespace tokens. Physical fit unverified.
+
+HAQs pp. 2–13 · five additional priority labels in summaries for haemorrhagic shock, 04 Q6A, 08 Q5B and C, 12 Q1D. Shifted the 21 Q4 isolated-fluid leader 12 viewBox units clear of the label. Retained existing IDs and diagrams. Deployment pending.
+
 ### Next checkpoint
 
-Final audit exceptions only. Begin 01 LAQ1A definition and classification, including all three article blocks for fit, then both options for exact marks, stars, management placement and mobile display. Use existing chapter matrix, skip passed checks, and prioritise unresolved primary references starting 04 Q4 waste segregation and 06 Q7 PIRO. Check 21 SAQ4 isolated fluid leader clearance at narrow width. Do not restart chapter generation or infer completion from counts.
+Verify latest Pages changes at 01 LAQ1 (both options), 04 VSAQ6, 08 SAQ5, 12 LAQ1 and 21 SAQ4, then resolve 04 Q4 and 06 Q7 source exceptions. Narrow screen check from 01 LAQ1A classification through both options, including 21 SAQ4 label clearance. Physical writing fit, remaining individual source and link checks and prior open gates still pending. Do not regenerate completed answers.
