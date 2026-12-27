@@ -939,6 +939,44 @@ HAQ 13 Q1–7 including separate stove-in chest, eight entries. Selected SRB 108
 
 HAQ 13 Q1A/B–6, seven entries including both GCS lengths. SRB 1078–1086. Checked Brain Trauma Foundation, Glasgow assessment aid, NICE NG232 and Pott consensus. Clarified lucid interval observation and emergency operation. Original sagittal diagram added to Q3. Live and layout pending.
 
+### 27 December · Booklet reconciliation and live desktop checks at 98a7911
+
+Compared HAQ pp. 2–13 with answer subjects from 01 onward. No missing numbered topic identified. These are anchor categories, not a count of individual subparts. Retain both shock options, transfusion numbering gap, two arterial series, oral Q7 synonyms, both genital Q2s, combined seminoma Q8 and separate stove-in answer. Read each suffix as p1- plus two-digit chapter plus hyphen and suffix.
+
+|Ch|HAQ p.|LAQ|SAQ|VSAQ|SVG|Trees|Flows|Answer suffixes|
+|---|---|---|---|---|---|---|---|---|
+|01|2|2|7|0|2|11|12|laq1a, laq1b, saq1, saq2, saq3, saq4, saq5a, saq5b, saq6|
+|02|2|0|4|1|1|7|2|saq1, saq2, saq3, saq5, vsaq6|
+|03|3|0|7|1|1|11|2|saq1, vsaq2a, saq2b, saq3, saq4a, saq4b, saq5, saq6|
+|04|3|0|0|10|1|7|3|vsaq1, vsaq2, vsaq3, vsaq4, vsaq5, vsaq6, vsaq7, vsaq8, vsaq9, vsaq10|
+|05|4|1|1|1|3|6|1|laq1, saq2, vsaq3|
+|06|4–5|1|12|7|6|11|10|laq1, saq3a, saq3b, saq3d, saq4, saq6, saq7, saq8, saq11, saq12, saq14, saq15, saq16, vsaq2, vsaq3c, vsaq5, vsaq9, vsaq10, vsaq13, vsaq17|
+|07|5|1|3|1|4|5|5|laq1, saq3, saq4, saq5, vsaq2|
+|08|6|1|8|2|4|14|9|laq1, saq2, saq1b, saq2b, saq3, saq4, saq5, saq7, saq9, vsaq6, vsaq8|
+|09|7|1|2|2|2|13|7|laq1, saq2, saq3, vsaq4, vsaq5|
+|10|7|0|4|1|2|11|4|saq1, saq2, saq3, saq4, vsaq5|
+|11|7|1|4|0|4|13|3|laq1, saq2, saq3, saq4, saq5|
+|12|8|1|5|1|3|8|5|laq1, saq3, saq4, saq5, saq6, saq7, vsaq2|
+|13|8|0|4|1|2|4|2|saq1, saq2, saq3, saq4, vsaq5|
+|14|9|1|3|3|2|6|3|laq1, saq2a, saq3, saq4, vsaq2b, vsaq5, vsaq6|
+|15|9|1|9|0|4|11|3|laq4, saq1, saq2, saq3, saq5, saq6, saq7, saq8, saq9, saq10|
+|16|10|1|1|2|2|3|4|laq1, saq3, vsaq2, vsaq4|
+|17|10|0|8|1|5|5|3|saq1, saq3a, saq3b, saq4, saq5, saq6a, saq6b, saq7, vsaq2|
+|18|11|2|6|0|3|10|9|laq3, laq4, saq1, saq2, saq5, saq6, saq7, saq8|
+|19|11|0|6|2|2|9|1|saq1, saq2, saq3b, saq4a, saq4b, saq5, vsaq3a, vsaq6|
+|20|12|0|3|1|1|4|2|saq1a, saq1b, saq2, vsaq3|
+|21|12|1|10|2|3|14|6|laq8, saq1, saq2a, saq2b, saq3, saq4, saq5b, saq6, saq7, saq9, saq10, vsaq5a, vsaq11|
+|22|13|0|3|5|3|3|5|saq1, saq2, saq5, vsaq1, vsaq3, vsaq4, vsaq6, vsaq7|
+|23|13|0|5|2|2|6|4|saq1a, saq1b, saq4, saq5, saq6, vsaq2, vsaq3|
+
+**Evidence applicable to every row**
+
+- GitHub readback passed for 176 unique articles and 162 identical mirrors. No unresolved numbered p1 answer href found in theory. No TODO, TBD, placeholder or coming soon match in these entries.
+- Content commits 6d6eedd, e91b0b6, 0709a58, 70f50ab, e75ab15 and 98a7911. Pages run 52091562941 succeeded. After refresh all 176 live theory anchors opened with nonempty answers, including all 17 revised text checks. Standalone checks passed for 17 Q1, 18 Q6, 19 Q5, 20 Q2, 21 carcinoma penis, 22 Q3 and 23 Q3.
+- Both modes at 1363 CSS px showed 176 answers, 192 trees, 1096 of 1096 branch connectors generated, 62 SVGs and 105 flow blocks. No measured horizontal overflow in summaries, articles, list items, nodes, limbs or flows. No detected SVG text collisions or text outside SVG bounds. These checks do not certify anatomy, all line crossings or mobile widths.
+- HAQ subject mapping passed. Earlier per-chapter subpart, length, management, complications, illustration and contemporary guidance notes stand as reviewed with exceptions, not full independent clinical sign-off. No management heading lacked an investigation keyword. Purpose, placement, duplication and clinical adequacy still require individual validation. Physical writing length and mobile layout pending for every row. Longest LAQ by rough inclusive token count is 09 Q1, including chart and reference text. Do not cut automatically.
+- Dedicated SRB matches for 04 Q4 waste and 06 Q7 PIRO still unresolved after targeted text search. Preserve all earlier source limitations including printed numbers 1048, 1049, 1056 and 1100. Student revision notes pending faculty review. No chapter promoted to final completion.
+
 ### Next checkpoint
 
-Reconcile HAQ 2–13 from 01 Q1A. Check neck standalone and 18–23 live. Retain earlier pending gates including mobile from 01 Q1A, handwriting length, waste and PIRO source gaps and indirect SRB pagination 1048, 1049, 1056 and 1100. Reconcile HAQ pp. 2–13 after 23.
+First unresolved verification is 01 Q1A shock definition and classification on a mobile viewport in both modes, then Q1B hypovolaemic and septic alternatives including 3–4 page handwritten fit. If mobile rendering remains unavailable, pursue outstanding source and clinical checks from 04 Q4 waste, 06 Q7 PIRO and the obscured numerals. Preserve this inventory and verified desktop results. Do not repeat the completed content pass or pause until outstanding gates close.
