@@ -901,6 +901,10 @@ Q1 subdivided M1 by clinical versus microscopic evidence. Q2 clarified planned b
 
 Q3 added reverse-smoking palatal changes to the tree. Q4 retained erythroplakia, clinical findings, glossectomy, neck treatment and six-mark guide. Grouped pretreatment testing with separately requested investigations. Q5 added original four-panel Veau oral-view figure, tested separately at width 320. Q6 epulis retained. Q7 A/B clarified sampling limitations. Q8–10 retained existing cyst, feeding and noma care. Selected SRB pp. 339–342, 350–353, 358–361 and 381–385. Checked oral disorder literature, ASCO, FDA indication, NHS, WHO, AAP material and jaw pathology. Mobile, physical fit, prior exceptions and Pages checks open.
 
+### 27 December · 16 · Salivary glands · HAQ p. 10
+
+Q1 A–D anatomical and tumour branches preserved. Split preoperative checks and added original modified Blair incision view, separately rendered at 320 px. Q2 separated acute infection and urgent drainage from persistent stone treatment. Q3 moved baseline facial assessment to investigations. Q4 retained Minor test and symptom control. Selected SRB pp. 393, 396–398, 400–404, 410–412. Iowa, PMC10473345, AAFP, Warthin and extracapsular dissection literature and Frey treatment checked. Mobile and physical length remain open.
+
 ### Next checkpoint
 
-Check 15 publication and resume 16 Q1A parotid surgical anatomy on HAQ p. 10. Retain previous exceptions.
+Verify 15 and 16 live. Resume 17 Q1 tuberculous lymphadenitis aetiopathogenesis, clinical features, diagnosis and management, HAQ p. 10. Preserve prior exceptions.
