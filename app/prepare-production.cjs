@@ -33,6 +33,7 @@ async function prepare(){
     return;
   }
   const result=require('./build-preview.cjs')(await sources(undefined,release.ref));
+  if(cfg.vars.STUDENT_EDITION&&!result.catalog.pyqs)throw Error('PYQ source key missing');
   if(result.catalog.ref!==release.ref||!result.pages.length||result.pages.some(k=>result.assets.has(k)))
     throw Error('Reader content isolation failed');
   const {publicAsset}=await import("./public-assets.mjs");

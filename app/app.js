@@ -97,6 +97,7 @@ function resolveKey(path){
   if(globalThis.study&&path==='revision/marked')path='due';
   if(globalThis.study && Object.hasOwn(study.names,path))return {key:path,workspace:true};
   const [name,p,id,type,anchor,...more]=path.split('/');
+  if(name==='pyqs'&&/^[0-5]$/.test(p)&&catalog.pyqs?.[p]&&id===undefined)return {key:path,pyq:Number(p)};
   if(name==='revision'&&['marked','todo','done'].includes(p)&&id===undefined)return {key:path,filter:p};
   if(name==='answer')return legacy(p);
   if(catalog.planner||name!=='surgery'||more.length)return {key:'subjects'};
@@ -185,7 +186,7 @@ function subjectsView(){
       for(const name of names){
         if(!(name+' '+(aliases[name]||'')).toLowerCase().includes(term))continue;
         const i=subjectNames.indexOf(name);
-        const a=row(i===0&&!catalog.planner?'surgery':'',name,i===0&&!catalog.planner?'Paper I & Paper II':'Notes coming soon');
+        const a=row(i===0&&!catalog.planner?'surgery':catalog.pyqs?.[i]?'pyqs/'+i:'',name,i===0&&!catalog.planner?(catalog.pyqs?'Paper I · Paper II · PYQs':'Paper I & Paper II'):catalog.pyqs?.[i]?'PYQs':'Notes coming soon');
         a.prepend(subjectIcon(i));grid.append(a);
       }
       if(grid.childElementCount)list.append(el('h2',year),grid);
@@ -335,6 +336,7 @@ function menu(r){
     if(catalog.personalCopy||catalog.studentEdition)view.append(el('small','Student notes · Medical review pending','context'));
     view.append(el('h1',surgery),link(globalThis.study?'due':'revision/marked',globalThis.study?'Revision ›':'Revision mode ›','revisionLink'));
     for(const p of [1,2])grid.append(progressRow(row('surgery/'+p,paperName(p),'',p===1?'I':'II'),catalog.chapters.filter(c=>c.paper===p).flatMap(c=>c.groups)));
+    if(catalog.pyqs)grid.append(row('pyqs/0','PYQs','Previous year questions'));
   }else if(!r.c){
     view.append(el('small',surgery,'context'),el('h1',paperName(r.paper)));
     for(const c of catalog.chapters.filter(ch=>ch.paper===r.paper))grid.append(progressRow(row(chapterKey(c),c.title,'',c.number),c.groups));
@@ -549,6 +551,45 @@ async function reader(r,where,version){
     if(revision===version)console.debug('Reader '+(warmPage?'warm':'first')+' render '+Math.round(performance.now()-started)+' ms');
   }));
 }
+async function showPyqs(i,version){
+  const doc=catalog.pyqs[i],status=el('p','Opening questions…');
+  if(i===0){$('back').href='#surgery';$('backLabel').textContent=surgery}
+  view.append(el('small',subjectNames[i],'context'),el('h1','PYQs'),status);
+  try{
+    const pages=await (await globalThis.readCategory(doc.key)).json();
+    if(revision!==version)return;
+    if(pages.length!==doc.count)throw Error();
+    const controls=el('div','','weekControls'),prev=el('button','‹'),next=el('button','›'),pick=el('select'),zoom=el('button','Zoom in');
+    const paper=el('div','','pyqPaper');
+    prev.setAttribute('aria-label','Previous page');next.setAttribute('aria-label','Next page');
+    pick.setAttribute('aria-label','Page');
+    pages.forEach((_,n)=>pick.append(new Option('Page '+(n+1)+' of '+pages.length,n)));
+    controls.append(prev,pick,next,zoom);
+    status.replaceWith(controls,paper);
+    function draw(n){
+      const [art,lines]=pages[n],ns='http://www.w3.org/2000/svg';
+      const svg=document.createElementNS(ns,'svg');
+      svg.setAttribute('viewBox','0 0 595.28 841.89');
+      function add(tag,attrs){
+        const item=document.createElementNS(ns,tag);
+        for(const [name,value] of Object.entries(attrs))item.setAttribute(name,value);
+        svg.append(item);return item;
+      }
+      for(const [type,fill,stroke,width,x,y,a,b] of art){
+        const attrs={fill:fill?'#'+fill:'none',stroke:stroke?'#'+stroke:'none','stroke-width':width};
+        if(type==='re')add('rect',{...attrs,x,y,width:a-x,height:b-y});
+        else add('line',{...attrs,x1:x,y1:y,x2:a,y2:b});
+      }
+      for(const [str,x,y,w,size,bold,color] of lines)
+        add('text',{x,y,fill:'#'+color,'font-size':size,'font-weight':bold?700:400,textLength:w,lengthAdjust:'spacingAndGlyphs'}).textContent=str;
+      paper.replaceChildren(svg);paper.scrollLeft=0;
+      pick.selectedIndex=n;prev.disabled=n===0;next.disabled=n===pages.length-1;
+    }
+    zoom.onclick=()=>{zoom.textContent=paper.classList.toggle('wide')?'Fit page':'Zoom in'};
+    prev.onclick=()=>draw(pick.selectedIndex-1);next.onclick=()=>draw(pick.selectedIndex+1);
+    pick.onchange=()=>draw(pick.selectedIndex);draw(0);
+  }catch{if(version===revision)status.textContent='Could not load PYQs. Check your connection and reopen this subject.'}
+}
 function render(r,where){
   const version=++revision;
   if($('readingSettings').open)$('readingSettings').close();
@@ -567,12 +608,13 @@ function render(r,where){
   $('backLabel').textContent=fromRevision?(globalThis.study?.names[history.state.from]||'Revision mode'):r.filter?surgery:r.group?r.c.title:r.c?paperName(r.paper):r.paper?surgery:'Subjects';
   view.className=r.group?'reading':'';
   view.replaceChildren();
-  if(r.workspace)study.show(r.key);
+  if(r.pyq!==undefined)showPyqs(r.pyq,version);
+  else if(r.workspace)study.show(r.key);
   else if(home)subjectsView();
   else if(r.filter)revisionView(r);
   else if(r.group)reader(r,where,version);
   else menu(r);
-  document.title=(r.c?r.c.title:r.paper?paperName(r.paper):home?'Subjects':surgery)+' · MBBS Companion';
+  document.title=(r.pyq!==undefined?subjectNames[r.pyq]+' · PYQs':r.c?r.c.title:r.paper?paperName(r.paper):home?'Subjects':surgery)+' · MBBS Companion';
   view.focus({preventScroll:true});
   scrollTo(0,typeof where==='number'?where:0);
 }

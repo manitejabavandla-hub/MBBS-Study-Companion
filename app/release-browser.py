@@ -28,7 +28,28 @@ with sync_playwright() as pw:
         p.goto('https://test.invalid/app/')
         p.locator('#studentNav').wait_for()
         questions=0
-        for text in pack['pages'].values():
+        docs=pack['catalog'].get('pyqs',[])
+        if docs:
+            assert [d['count'] for d in docs]==[15,15,13,9,8,9]
+            for i,doc in enumerate(docs):
+                p.evaluate("location.hash='subjects'")
+                if i==0:
+                    p.locator('#view a[href="#surgery"]').click()
+                    for n in [1,2]:expect(p.locator(f'#view a[href="#surgery/{n}"]')).to_be_visible()
+                p.locator(f'#view a[href="#pyqs/{i}"]').click()
+                paper=p.locator('.pyqPaper')
+                expect(paper).to_be_visible()
+                assert not (root/'app'/doc['key']).exists()
+                for n,(_,lines) in enumerate(json.loads(pack['pages'][doc['key']])):
+                    p.locator('#view select').select_option(str(n))
+                    assert paper.locator('text').all_text_contents()==[line[0] for line in lines]
+                p.get_by_text('Zoom in',exact=True).filter(visible=True).first.click()
+                assert paper.evaluate('p=>p.scrollWidth>p.clientWidth')
+                assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
+                p.get_by_text('Fit page',exact=True).filter(visible=True).first.click()
+            print('PASS PYQs',width)
+        for name,text in pack['pages'].items():
+            if name in [d['key'] for d in docs]:continue
             data=json.loads(text)
             start=time.perf_counter()
             p.evaluate('key=>location.hash=key',data['key'])

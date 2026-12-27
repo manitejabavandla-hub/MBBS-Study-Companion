@@ -48,11 +48,26 @@ function emit(catalog,assets,out){
   assets.set('index.html',index);
   const shell=[...assets.keys()].filter(k=>!k.startsWith('pages/')&&!k.endsWith('.txt'));
   const pages=[...assets.keys()].filter(k=>k.startsWith('pages/'));
+  const extra={};
+  if(catalog.studentEdition&&process.env.PYQ_SOURCE_KEY){
+    const data=fs.readFileSync(path.join(root,'pyqs.enc'));
+    const dec=require('node:crypto').createDecipheriv('aes-256-gcm',Buffer.from(process.env.PYQ_SOURCE_KEY,'hex'),data.subarray(0,12));
+    dec.setAuthTag(data.subarray(-16));
+    const docs=JSON.parse(require('node:zlib').inflateSync(Buffer.concat([dec.update(data.subarray(12,-16)),dec.final()])));
+    const ids=['General-Surgery','General-Medicine','Obstetrics-and-Gynaecology','Paediatrics','Ophthalmology','ENT'];
+    catalog.pyqs=ids.map((id,i)=>{
+      if(docs[id]?.length!==[15,15,13,9,8,9][i])throw Error('Incomplete PYQ source');
+      const key='pages/pyq-'+id+'.json';
+      extra[key]=JSON.stringify(docs[id]);
+      return {key,count:docs[id].length};
+    });
+  }
   const version=digest(shell.map(k=>digest(assets.get(k))).join('')+text('sw.js')+JSON.stringify(catalog));
   assets.set('sw.js',text('sw.js'));
   const apiKey=text('account.js').match(/apiKey: "([A-Za-z0-9_-]+)"/)?.[1];
   if(!apiKey||(!pages.length&&!catalog.planner))throw Error('Missing authentication or pages');
   const pack={apiKey,catalog,pages:Object.fromEntries(pages.map(p=>[p,assets.get(p)]))};
+  Object.assign(pack.pages,extra);
   // The deployable static tree MUST contain no answer files, even if a
   // hosting provider accidentally deploys only that tree.
   for(const page of pages)assets.delete(page);
