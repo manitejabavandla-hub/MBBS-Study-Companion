@@ -357,3 +357,16 @@ test('founder reports shield small groups, deduplicate readings and restrict cat
   db.exec("DELETE FROM reader_samples WHERE owner='private0'");
   assert.equal((await report()).reading.monthly,null);
 });
+
+test('production-style founder pin matches verified UID and email, requires fresh MFA and never leaks roles',async()=>{
+  const env={STUDY_PILOT:'enabled',STUDY_DB:{prepare:()=>({bind:()=>({first:()=>null})})},
+    FOUNDER_DIGEST:require('node:crypto').createHash('sha256').update('student:owner@example.org').digest('hex')};
+  const user={email:'Owner@example.org'}, claim={firebase:{sign_in_provider:'google.com',sign_in_second_factor:'totp'}};
+  const mode=async opts=>(await read('open',{env,...opts})).headers.get('X-Study');
+  assert.equal(await mode({user}),'founder-locked');
+  assert.equal(await mode({user,claim}),'founder');
+  assert.equal(await mode({user:{email:'other@example.org'},claim}),'student');
+  assert.equal(await mode({user:{...user,localId:'other'},claim:{...claim,sub:'other'}}),'student');
+  assert.equal((await read('overview',{env,user})).status,403);
+  assert.equal(env.FOUNDER_UID,undefined);
+});

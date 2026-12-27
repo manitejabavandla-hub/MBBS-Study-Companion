@@ -519,7 +519,34 @@ async function openReader(){
       globalThis.releaseBrowser=async()=>{await request('release-browser');lock()};
     }
     const mode=response.headers.get('X-Study');
-    if(mode)globalThis.studyApi={insights:response.headers.get('X-Insights')==='optional',friends:response.headers.get('X-Friends')==='enabled',founder:mode==='founder',call:async(key,payload)=>(await request(key,payload)).json()};
+    if(mode==='founder-locked'&&A.multiFactor){
+      const multi=A.multiFactor(user);
+      globalThis.founderSetup=multi.enrolledFactors.length?'reauth':async panel=>{
+        const session=await multi.getSession();
+        const generator=A.TotpMultiFactorGenerator;
+        const secret=await generator.generateSecret(session);
+        if(!panel.isConnected||ended||document.hidden||auth.currentUser!==user)return;
+        const key=document.createElement('code'),code=document.createElement('input'),done=document.createElement('button'),cancel=document.createElement('button');
+        key.textContent=secret.secretKey;key.style.overflowWrap='anywhere';
+        code.placeholder='Six-digit authenticator code';code.setAttribute('aria-label',code.placeholder);
+        code.inputMode='numeric';code.maxLength=6;code.autocomplete='one-time-code';
+        done.textContent='Enable authenticator';cancel.textContent='Cancel';
+        panel.replaceChildren('Enter this private key in your authenticator app. Never share it. Future sign-ins will require this authenticator.',key,code,done,cancel);
+        const clear=()=>{panel.replaceChildren();clearTimeout(timer);document.removeEventListener('visibilitychange',clear)};
+        const timer=setTimeout(clear,120000);
+        document.addEventListener('visibilitychange',clear);
+        cancel.onclick=clear;
+        done.onclick=async()=>{
+          if(!/^\d{6}$/.test(code.value)||auth.currentUser!==user)return;
+          done.disabled=true;
+          try{
+            await multi.enroll(generator.assertionForEnrollment(secret,code.value),'MBBS Companion');
+            clear();panel.textContent='Enabled. Sign out and back in with your authenticator.';
+          }catch{clear();panel.textContent='Setup failed. Check your code and sign in again.'}
+        };
+      };
+    }
+    if(mode)globalThis.studyApi={locked:mode==='founder-locked',insights:response.headers.get('X-Insights')==='optional',friends:response.headers.get('X-Friends')==='enabled',founder:mode==='founder',call:async(key,payload)=>(await request(key,payload)).json()};
     if(!catalog?.chapters?.length&&!(catalog?.planner===true&&catalog.ref==='planner-only-v1'&&Array.isArray(catalog.chapters)))throw Error();
   }catch(err){
     owner=null;

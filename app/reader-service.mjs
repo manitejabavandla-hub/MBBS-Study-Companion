@@ -14,6 +14,15 @@ const reply=(status,body=null)=>new Response(body,{status,headers:{
   'X-Robots-Tag':'noindex, noarchive',
   'Content-Security-Policy':"default-src 'none'; frame-ancestors 'none'; sandbox"
 }});
+const samplesReady=new WeakSet();
+async function ensureSamples(db){
+  if(samplesReady.has(db))return;
+  await db.batch([
+    db.prepare('CREATE TABLE IF NOT EXISTS reader_samples (owner TEXT NOT NULL, minute INTEGER NOT NULL, chapter TEXT NOT NULL, viewport TEXT NOT NULL, PRIMARY KEY(owner,minute))'),
+    db.prepare('CREATE INDEX IF NOT EXISTS sample_time ON reader_samples(minute)')
+  ]);
+  samplesReady.add(db);
+}
 const initialized=new WeakSet();
 export async function serve(request,env,pack,transport=fetch){
   const paired=env.TEST_ONLY||env.FULL_READER===true||env.PRIVATE_BETA===true;
@@ -111,10 +120,21 @@ export async function serve(request,env,pack,transport=fetch){
       blocked.headers.set('X-Reader-Recovery','available');
       return blocked;
     }
+    const insights=env.READER_INSIGHTS==="enabled"&&env.STUDY_PILOT==="enabled"&&!!env.STUDY_DB;
+    if((key==='open'||key==='overview')&&env.FOUNDER_DIGEST&&identity.email){
+      const pair=identity.uid+':'+identity.email;
+      const digest=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(pair));
+      if(Array.from(new Uint8Array(digest),n=>n.toString(16).padStart(2,'0')).join('')===env.FOUNDER_DIGEST)
+        env={...env,FOUNDER_UID:identity.uid};
+    }
+    if(insights&&(key==='erase-progress'||key==='overview'&&founder(env,identity)))await ensureSamples(env.STUDY_DB);
     if(study)return studyRequest(key,request,env,identity,pack,reply).catch(()=>reply(503));
-    const insights=env.READER_INSIGHTS==='enabled'&&env.STUDY_PILOT==='enabled'&&!!env.STUDY_DB;
     if(key==='pulse'){
-      if(insights)await sampleReading(env.STUDY_DB,identity.uid,pack.catalog,request.headers.get('X-Reading')).catch(()=>{});
+      const sample=request.headers.get('X-Reading');
+      if(insights&&sample)try{
+        await ensureSamples(env.STUDY_DB);
+        await sampleReading(env.STUDY_DB,identity.uid,pack.catalog,sample);
+      }catch{/* Optional reporting must never interrupt a valid lease. */}
       return reply(204);
     }
     if(key==='open'){
@@ -123,7 +143,7 @@ export async function serve(request,env,pack,transport=fetch){
       if(paired&&env.READER_LEASES==='enabled')response.headers.set('X-Overlap','1800');
       if(env.READER_LEASES==='enabled')response.headers.set('X-Leases','enabled');
       if(env.TEST_ONLY&&env.FRIENDS_PILOT==='enabled'&&env.READER_LEASES==='enabled')response.headers.set('X-Friends','enabled');
-      if(env.STUDY_DB&&env.STUDY_PILOT==='enabled')response.headers.set('X-Study',founder(env,identity)?'founder':'student');
+      if(env.STUDY_DB&&env.STUDY_PILOT==='enabled')response.headers.set('X-Study',founder(env,identity)?'founder':env.FOUNDER_DIGEST&&identity.uid===env.FOUNDER_UID?'founder-locked':'student');
       return response;
     }
     return reply(200,pack.pages[key]);

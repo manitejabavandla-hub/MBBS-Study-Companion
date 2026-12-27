@@ -279,6 +279,19 @@ globalThis.study=(()=>{
         l.append(input);panel.append(l);
       }
       panel.append(button('Toggle warm reading paper',()=>{if(save('warm',read('warm')==='1'?0:1))document.body.classList.toggle('warm')}),button('Manage account & sign out',()=>globalThis.manageAccount()));
+      if(globalThis.studyApi?.locked){
+        panel.append(el('h2','Founder dashboard · Locked'),el('small','Sign in again with your enrolled authenticator. Open this dashboard within five minutes of signing in.'));
+        if(typeof globalThis.founderSetup==='function'){
+          const setup=el('section');setup.style.display='grid';
+          const enroll=button('Set up authenticator',async()=>{
+            enroll.disabled=true;
+            try{await globalThis.founderSetup(setup)}
+            catch{setup.textContent='Sign in again and check whether Firebase authenticator enrollment is enabled.'}
+            finally{enroll.disabled=false}
+          });
+          panel.append(enroll,setup);
+        }
+      }
       if(globalThis.studyApi?.founder)founderDashboard(panel,globalThis.studyApi);
       panel.append(el('h2','Cloud & privacy'));
       if(globalThis.studyApi?.insights){
