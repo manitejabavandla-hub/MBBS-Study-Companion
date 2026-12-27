@@ -1,5 +1,13 @@
 # Development handover — 24 December 2026 IST
 
+## 28 December 2026 · Live unlimited-browser deployment
+
+Deployed dev/reader-login b7ef7c7f3d13f473c0ffe1a5d65aa70fa510b55e to https://mbbs-reader.manitejabavandla.workers.dev/app/. Replaced ea38dd9 with the tested SHA in both Cloudflare build and deploy commands. Build 916d50e2 confirmed the checkout and successful deployment of Worker 10960d7f-d14f-4f60-a3bc-34f8cd10081c. Cloudflare reported Ready at 100% traffic. Reloading the live sign-in screen confirmed app-68d444dbbd169475.css and account-56f8dc589d408d9c.js match the local student build. The content pin, database, main and web-app were unchanged. No account reset, billing change or paid features.
+
+Verified accounts now have no fixed browser count or 30-minute shared reading cutoff in production. Firebase identity, online checks, revocation and abuse limits remain. Sessions may end on logout, revocation or loss of browser data. The temporary policy has no scheduled end date. Keep staging policies separate. Tests and rollout caveats below.
+
+Next verify the previously blocked Safari browser opens a question and reopens after closing without a new sign-in. No live student account or physical iPad tested here. Before reinstating limits, establish an end date and reconcile extra active registrations and stale overlap rows without losing study data.
+
 ## 28 December 2026 · Reader upgrade verified locally
 
 dev/reader-login b7ef7c7f3d13f473c0ffe1a5d65aa70fa510b55e includes 0dc5a5e unlimited production access for verified accounts, with no shared 30-minute sign-out. No account resets or data migration needed. app/reader-service.test.cjs covers two active legacy registrations plus overlap, a third open, six readers for 32 simulated minutes and reset enforcement. app/account.js fixes the undefined sample in the legacy manual reset action. app/owner-browser.py checks three contexts, reload and logout isolation. app/build-preview.test.cjs and app/navigation.test.cjs now validate expected Firebase preloads, hidden account ID disclosure and realistic document root.
