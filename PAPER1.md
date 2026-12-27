@@ -823,6 +823,10 @@ Readback 176 unique entries and 162 exact mirror matches. All 101 booklet star g
 
 04 Q4 Schedule I confirmed via HSPCB consolidated rules pp. 12–14. 06 Q7 SRB pp. 62–63 cover SSI and anatomical classes. PIRO separately supported by PMID 19242329, surveillance by CDC NHSN chapter 9. No specific printed SRB reference verified for the waste schedule or PIRO in the bounded sections and index. Keep external attribution.
 
+### 27 December · 01 short answers · HAQ p. 2
+
+SAQ1 separates electrocardiography, bedside echocardiography and abdominal ultrasound. SAQ2 clarifies organ injury, perioperative coagulation and urgent control of an anastomotic leak. SAQ3A adds duration and surgical versus diffuse bleeding to the existing tree from SRB p. 113. SAQ3B adds damage-control steps and transfusion monitoring. SAQ6A adds the airway contingency after decompression and 6B separates support, haemostasis and complications. Checked selected SRB pp. 104–115, ESICM 2025, SSC 2026, NICE NG39, European major bleeding guideline and Difficult Airway Society consensus. Q4 and Q5A/B present with measurement diagram, criteria and types. Detailed independent checks for these still open. Mobile browser unavailable.
+
 ### Next checkpoint
 
-Start mobile verification at 01 LAQ1A definition and mechanism tree in both modes, then LAQ1B and remaining chapters including 21 SAQ4. If mobile unavailable, advance the subpart audit at 01 SAQ1 shock syndrome, then SAQ2 and SAQ3 A/B. Preserve the above live and distribution checks. Physical writing fit, 04 Q4 and 06 Q7 SRB exceptions, indirect printed numerals 1048, 1049, 1056 and 1100, remaining links and individual clinical gates remain open.
+Verify 01 SAQ1, 2, 3 and 6 live, then 01 SAQ4 CVP technique and reference, Q5A SIRS and Q5B MODS. Continue to 02 Q1A. Preserve all prior exceptions, including narrow viewport from 01 LAQ1A and physical fit.
