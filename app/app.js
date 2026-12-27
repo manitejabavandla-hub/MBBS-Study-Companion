@@ -201,7 +201,10 @@ const revisionPrefix=readerPrefix+'revision-v1-';
 const marked=new Set(),completed=new Set();
 const progressViews=[];
 let progressAvailable=true;
+// Every footer in a category displays the same completion count.
+let categorySummaries=new WeakMap();
 function loadProgress(){
+  categorySummaries=new WeakMap();
   completed.clear();marked.clear();
   try{
     for(const c of catalog.chapters)for(const g of c.groups)for(const id of g.ids){
@@ -218,6 +221,10 @@ function summary(groups){
   let count=0;
   for(const id of ids)if(completed.has(id))count++;
   return count+' of '+ids.size+' complete';
+}
+function categorySummary(group){
+  if(!categorySummaries.has(group))categorySummaries.set(group,summary([group]));
+  return categorySummaries.get(group);
 }
 function progressRow(a,groups){
   const count=el('small','','progressCount');
@@ -245,7 +252,7 @@ function completion(q,group){
     button.setAttribute('aria-pressed',String(done));
     button.setAttribute('aria-label',button.textContent+' · '+q.label+(done?' · Tap to undo':''));
     button.disabled=!progressAvailable;
-    count.textContent=summary([group]);
+    count.textContent=categorySummary(group);
   };
   function toggle(set,prefix){
     if(!progressAvailable||document.documentElement?.dataset?.ended!==undefined)return;
@@ -256,6 +263,7 @@ function completion(q,group){
     }catch{count.textContent='Could not save. Check browser storage.';return}
     if(set===completed)globalThis.study?.record(q.uid,next);
     if(next)set.add(q.uid);else set.delete(q.uid);
+    if(set===completed)categorySummaries=new WeakMap();
     for(const refresh of progressViews)refresh();
   }
   button.onclick=()=>toggle(completed,completionPrefix);

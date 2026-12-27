@@ -95,10 +95,24 @@ async function readingStats(db,catalog,safe){
     max(minute)>unixepoch()/60-1440 AS daily,max(minute)>unixepoch()/60-10080 AS weekly,
     min(minute)<=unixepoch()/60-10080 AS earlier${window} GROUP BY owner)
     SELECT count(*) AS monthly,sum(daily) AS daily,sum(weekly) AS weekly,
-      sum(weekly AND earlier) AS repeat_count,round(avg(minutes),1) AS average FROM readers`).first();
+      sum(weekly AND earlier) AS repeat_count,round(avg(minutes),1) AS average,sum(minutes) AS sampled_minutes FROM readers`).first();
   const output={daily:safe(totals.daily),weekly:safe(totals.weekly),monthly:safe(totals.monthly),
-    returning:safe(totals.repeat_count),average:totals.monthly>=5?totals.average:null,chapters:[],screens:[]};
+    returning:safe(totals.repeat_count),average:totals.monthly>=5?totals.average:null,
+    sampledMinutes:totals.monthly>=5?totals.sampled_minutes:null,days:[],chapters:[],screens:[]};
   if(!output.monthly)return output;
+  // Seven calendar days in India time, including today. Never reveal a day's
+  // counts or minutes for cohorts smaller than five distinct readers.
+  const {results:days}=await db.prepare(`WITH RECURSIVE days(day) AS (
+    SELECT (unixepoch()/60+330)/1440-6 UNION ALL
+    SELECT day+1 FROM days WHERE day<(unixepoch()/60+330)/1440
+  ), counts AS (
+    SELECT (minute+330)/1440 AS day,count(DISTINCT owner) AS readers,count(*) AS minutes
+    FROM reader_samples WHERE minute>=(unixepoch()/60+330)/1440*1440-330-8640
+      AND minute<=unixepoch()/60 GROUP BY 1
+  )
+  SELECT date(days.day*86400,'unixepoch') AS day,readers,minutes
+  FROM days LEFT JOIN counts USING(day) ORDER BY days.day`).all();
+  output.days=days.map(({day,readers,minutes})=>[day,safe(readers),readers>=5?minutes:null]);
   for(const field of ['chapter','viewport']){
     const {results}=await db.prepare('SELECT '+field+' AS category,count(DISTINCT owner) AS readers'+window+
       ' GROUP BY '+field+' HAVING count(DISTINCT owner)>=5 ORDER BY readers DESC,category LIMIT 5').all();

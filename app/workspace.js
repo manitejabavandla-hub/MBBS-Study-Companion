@@ -322,11 +322,11 @@ globalThis.study=(()=>{
         });
         function paint(){
           const on=read('share-reading')==='1';
-          opt.textContent='Share reading statistics · '+(on?'On':'Off');
+          opt.textContent='Help improve MBBS Companion · '+(on?'On':'Off');
           opt.setAttribute('aria-pressed',String(on));
         }
         paint();
-        panel.append(opt,el('small','Optional on this browser. Share account ID, reading minute, chapter and screen size group for 30-day aggregate reports. No annotations. Turning off stops future samples.'));
+        panel.append(opt,el('small','Optional reading statistics. Shares your account ID, sampled reading minute, chapter and screen size group on this browser for aggregate 30-day reports. Never shares private annotations. Switching off stops future samples; it does not delete earlier samples.'));
       }
       if(globalThis.dualReading)panel.append(el('small','Two browsers can read together for 30 minutes. The browser that started reading first then signs out. Sync before switching.'));
       if(globalThis.releaseBrowser){
@@ -630,8 +630,19 @@ function founderDashboard(panel,api){
       group('Cloud sync',[['Synced profiles',s.profiles],['Synced in 7 days',s.weekly],['Questions completed',s.finished],['Cloud notebooks',s.notebooks]]);
       const r=s.reading;
       if(!r){out.append(el('small','Optional reading statistics are disabled.'));return}
-      group('Opted-in readers',[['Last 24 hours',r.daily],['Last 7 days',r.weekly],['Last 30 days',r.monthly],['Returning this week',r.returning],['Mean minutes per reader',r.average]]);
-      out.append(el('small','Estimated from visible reading samples over 30 days. Returning readers also read in the preceding 23 days.'));
+      group('Opted-in readers',[['Last 24 hours',r.daily],['Last 7 days',r.weekly],['Last 30 days',r.monthly],['Returning this week',r.returning],['Sampled minutes · 30 days',r.sampledMinutes],['Mean sampled minutes per reader',r.average]]);
+      out.append(el('small','Based on optional reading samples, not exact time spent or all registered students. Returning readers also read in the preceding 23 days.'));
+      if(r.days?.length){
+        const table=el('table','','founderDays'),head=el('tr');
+        for(const label of ['Date (IST)','Readers','Sampled minutes'])head.append(el('th',label));
+        table.append(head);
+        for(const [day,readers,minutes] of r.days){
+          const tr=el('tr');
+          for(const value of [day,readers,minutes])tr.append(el('td',value==null?'—':String(value)));
+          table.append(tr);
+        }
+        out.append(el('h3','Reading activity · 7 days'),table,el('small','Today is partial. A dash means fewer than five readers or no data.'));
+      }
       if(r.chapters.length)group('Top chapters · 30 days',r.chapters);
       if(r.screens.length)group('Readers by screen width · 30 days',r.screens);
     }catch{

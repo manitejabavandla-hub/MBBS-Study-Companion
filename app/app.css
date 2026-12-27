@@ -352,6 +352,9 @@ html[data-locked] body,html[data-locked] dialog{visibility:hidden!important}
 .founderGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr));gap:10px}
 .founderGrid>div{display:flex;flex-direction:column;justify-content:space-between;padding:14px;border-radius:17px;background:var(--bg)}
 .founderGrid strong{font-size:26px;font-variant-numeric:tabular-nums}
+.founderDays{width:100%;border-collapse:collapse;text-align:left;font-size:clamp(12px,3.5vw,15px);font-variant-numeric:tabular-nums}
+.founderDays th,.founderDays td{padding:9px 3px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.founderDays th:last-child,.founderDays td:last-child{text-align:right}
 .founderGrid:first-of-type>div:first-child{background:var(--tint);color:var(--blue)}
 #account-factor form{display:grid;gap:12px}
 #account-factor input,#account-factor select{min-width:0;font:inherit;padding:12px}

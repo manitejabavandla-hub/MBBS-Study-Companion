@@ -66,7 +66,7 @@ test('static assets receive no student headers and enforce privacy even without 
     assert.equal(r.headers.has('cookie'),false);
     return new Response('static',{headers:{'Access-Control-Allow-Origin':'*','Set-Cookie':'test'}});
   }}};
-  for(const path of ['app-0123456789abcdef.css','workspace-0123456789abcdef.js','app.js','index.html','pages/test.json']){
+  for(const path of ['app-0123456789abcdef.css','workspace-0123456789abcdef.js','notes-0123456789abcdef.ttf','notes.ttf','app.js','index.html','pages/test.json']){
     const asset=await serve(new Request(origin+'/app/'+path),env,pack);
     assert.match(asset.headers.get('cache-control'),path.includes('0123456789abcdef')?/immutable/:/no-store/);
   }
@@ -352,8 +352,17 @@ test('founder reports shield small groups, deduplicate readings and restrict cat
   db.exec("INSERT INTO reader_samples SELECT owner,minute-12000,chapter,'large' FROM reader_samples");
   const stats=await report();
   assert.equal(stats.active,5);assert.equal(stats.linked,5);
-  assert.deepEqual(stats.reading,{daily:5,weekly:5,monthly:5,returning:5,average:2,chapters:[['Demo',5]],screens:[['large',5],['small',5]]});
+  const {days,...reading}=stats.reading;
+  assert.deepEqual(reading,{daily:5,weekly:5,monthly:5,returning:5,average:2,sampledMinutes:10,chapters:[['Demo',5]],screens:[['large',5],['small',5]]});
+  assert.equal(days.length,7);
+  assert.deepEqual(days.at(-1).slice(1),[5,5]);
+  assert.ok(days.slice(0,-1).every(d=>d[1]===null&&d[2]===null));
+  assert.equal(days.at(-1)[0],new Date(Date.now()+19800000).toISOString().slice(0,10));
   assert.doesNotMatch(JSON.stringify(stats),/private|secret/);
+  db.exec("INSERT INTO reader_samples SELECT owner,minute-1440,chapter,viewport FROM reader_samples WHERE minute=unixepoch()/60 AND owner!='private0'");
+  assert.deepEqual((await report()).reading.days.at(-2).slice(1),[null,null]);
+  db.exec("INSERT INTO reader_samples SELECT owner,minute-1440,chapter,viewport FROM reader_samples WHERE minute=unixepoch()/60 AND owner='private0'");
+  assert.deepEqual((await report()).reading.days.at(-2).slice(1),[5,5]);
   db.exec("DELETE FROM reader_samples WHERE owner='private0'");
   assert.equal((await report()).reading.monthly,null);
 });

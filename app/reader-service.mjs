@@ -42,8 +42,8 @@ export async function serve(request,env,pack,transport=fetch){
       const asset=await env.ASSETS.fetch(publicRequest);
       const out=new Response(asset.body,asset);
       for(const [k,v] of Object.entries(policy))out.headers.set(k,v);
-      // Only fingerprinted UI assets. Documents and all /reader/ responses stay no-store.
-      if(asset.status===200 && !url.search && /^\/app\/(?:(?:account|app|workspace|notes|offline)-[a-f0-9]{16}\.js|app-[a-f0-9]{16}\.css)$/.test(path))
+      // Only fingerprinted UI assets and handwriting font. Documents and all /reader/ responses stay no-store.
+      if(asset.status===200 && !url.search && /^\/app\/(?:(?:account|app|workspace|notes|offline)-[a-f0-9]{16}\.js|app-[a-f0-9]{16}\.css|notes-[a-f0-9]{16}\.ttf)$/.test(path))
         out.headers.set('Cache-Control','private, max-age=31536000, immutable');
       out.headers.delete('Access-Control-Allow-Origin');
       out.headers.delete('Set-Cookie');

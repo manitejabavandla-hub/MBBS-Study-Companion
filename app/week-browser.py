@@ -141,7 +141,7 @@ with sync_playwright() as pw:
             if r.request.url.endswith('/reader/open'):
                 return r.fulfill(json=pack['catalog'],headers={'X-Study':'founder','X-Insights':'optional'})
             if r.request.url.endswith('/reader/overview'):
-                return r.fulfill(json=dict(active=10,linked=40,profiles=37,weekly=12,finished=84,notebooks=None,reading=dict(daily=6,weekly=10,monthly=18,returning=5,average=12.5,chapters=[['Demo',10]],screens=[['small',5]])))
+                return r.fulfill(json=dict(active=10,linked=40,profiles=37,weekly=12,finished=84,notebooks=None,reading=dict(daily=6,weekly=10,monthly=18,returning=5,average=12.5,sampledMinutes=225,days=[['2026-12-28',6,18],['2026-12-29',None,None]],chapters=[['Demo',10]],screens=[['small',5]])))
             return route(r)
         p.route('**/*',dashboard)
         p.goto('https://test.invalid/app/#student')
@@ -152,9 +152,11 @@ with sync_playwright() as pw:
         assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
         p.get_by_text('Refresh',exact=True).click()
         expect(p.locator('.founder')).to_contain_text('12.5')
+        expect(p.locator('.founderDays')).to_contain_text('Sampled minutes')
+        expect(p.locator('.founderDays')).to_contain_text('2026-12-28')
         p.get_by_text('Close dashboard').click()
         expect(p.locator('.founder')).to_be_empty()
-        p.get_by_text('Share reading statistics · Off').click()
+        p.get_by_text('Help improve MBBS Companion · Off').click()
         p.evaluate("location.hash='surgery/1/demo1/LAQ'")
         p.locator('.question').first.wait_for()
         assert p.evaluate('readingSample()').endswith('|surgery/1/demo1')
