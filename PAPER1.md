@@ -853,6 +853,10 @@ Q4 added original section through connected pus cavities and drainage flow, Q11 
 
 Selected SRB sections pp. 37, 44–46, 50–52, 55–56, 60–63, 67, 149–151, 159–160, 199–200 and 1056–1057. P. 199 names both traumatic categories, details of vascular intervention rely on BOAST June 2026. Checks included IDSA, CDC, NICE, WHO, AAFP, EAU, WSES–AAST, DermNet and occupational HIV guidance. Earlier Q7 PIRO and obscured numeral limitations remain.
 
+### 27 December · 07 Q1–5 · HAQ p. 5
+
+06 b7db648 Pages workflow 52053575304 succeeded. 07 Q1A definition and branches retained. Q1B tightened history and pattern distinctions, tied stars to B, clarified suspected Charcot precautions, vibration testing and MRI purpose, added a drainage and reinspection flow. Kept the separate investigations and urgent surgery exceptions. Q1C checked all three categories against Table 1 of linked classification paper. Q2 trophic ulcer, Q3 pressure staging and skin care, Q4 scar malignancy and Q5 larvae reviewed for coverage. Selected SRB pp. 15–17, 20, 22–24, 200–201, 233–234 and 283–284. Checked IWGDF/IDSA, NICE NG19, CG179 and WHS. Q1 still needs physical exam-length testing including drawings.
+
 ### Next checkpoint
 
-Verify 06 SAQ4/11/14/15 on Pages, then 07 Q1A definition and classification followed by B diabetic foot and C Amit Jain. Keep earlier source, mobile and physical fit checks open.
+Verify published 06 Q4/11/14/15 and 07 Q1. Resume at 08 Q1 thromboangiitis obliterans aetiology, then clinical features, pathogenesis, investigations and treatment. Preserve both printed numbering groups. Keep all prior source, physical fit and mobile exceptions.
