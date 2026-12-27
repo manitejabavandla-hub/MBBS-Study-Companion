@@ -1047,6 +1047,10 @@ Retained 12 Q1A–G, Q2 calculation (7200 mL, equal halves), Q3–7 including pa
 
 17 Q1–7 including 3A/B and 6A/B, 18 Q1–8 including both stone procedures and both pyelography routes. Added immediate ethambutol withholding and urgent specialist assessment for suspected optic toxicity in 17 Q1 and 18 Q5 (BTS clinical statement PMC9021811). 18 Q3 added NICE NG118 imaging timing with urgent drainage priority and a six-mark route. Selected SRB 419–421, 424–426, 428–434, 986–987, 994–996, 998–1017. No new branches or figures. Local notebook and both chapters passed automated overflow and SVG text checks in both modes at all five widths. Pages workflow 52133837728 succeeded for 15–16.
 
+### 27 December · 19–21 · HAQ pp. 11–12
+
+19 Q1–6 including paired parts, 20 Q1A/B–3 and 21 Q1–11 including both Q2s, Q5A/B and Q8A/B screened. Selected SRB within 1019–1075, EAU trauma, bladder tumour and male lower urinary tract guidance, WSES-AAST anorectal emergencies. Added approximate day 10 cystogram after injury in 19 Q4A for conservatively managed uncomplicated extraperitoneal tears. Retained 20. Aligned 21 Q9 re-exploration timing with 06. No new figures or trees. Notebook plus 19 and 21 passed automated local overflow and SVG text checks in both modes at five widths. 17–18 Pages workflow 52134024873 succeeded.
+
 ### Next checkpoint
 
-Verify 15–18 live, then 19 Q1 vesical calculus through Q6 and 20 Q1A–3. Preserve outstanding physical length, printed page and review exceptions.
+Verify 15–21 changes live, then 22 Q1 flail and stove-in chest through 23 Q6, then reconcile booklet exceptions.
