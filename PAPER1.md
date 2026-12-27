@@ -1029,6 +1029,10 @@ Rechecked Q1A–F and Q2–5. Preserved full CEAP, anatomy and operative flows. 
 
 Preserved Q1 stages, bypass drawing and Q5 three-mark answer. Expanded the CD marker abbreviation in Q2 and Q3, clarified tumour lysis prevention and the rasburicase safety check (eviQ 108), and added secondary healing after limited nodulectomy and postoperative monitoring (PMC7857577). Reviewed selected SRB pp. 239–256, NICE NG52 and NCI Hodgkin PDQ. Nodulectomy remains externally supported. Local notebook and chapter checks in both modes passed at all five widths.
 
+### 27 December · 11 · skin tumours, HAQ p. 7
+
+Q1 compressed risk factors and clinical recognition, preserving the Breslow and excision figures, all trees, ESMO margins and nodal criteria. About 758 to 682 words excluding prompt and artwork. Verify physical fit separately. Q2–3 retain both mark variants. Q4–5 scope checked. Targeted SRB pp. 280–295, NCI, ESMO, AAD. Notebook and standalone both local modes across five widths passed automated overflow and label checks. 09 workflow 52126607994 cancelled, check cumulative content on latest Pages.
+
 ### Next checkpoint
 
-Verify recent edits 07–10 live. Continue 11 Q1 malignant melanoma, then both 6/3-mark variants and Q4–5. Preserve earlier verification exceptions.
+Verify 07–11 live including 09 Q2. Resume 12 Q1A–G burns and Q2 classic Parkland calculation, then Q3–7. Preserve all unresolved verification flags.
