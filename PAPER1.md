@@ -1013,6 +1013,10 @@ Pages run 52119973055 succeeded. After refresh the published notebook opened all
 
 07 HAQ p. 5 Q1A–C mapped, classification branches present. Selected SRB pp. 15–28, IWGDF/IDSA and external three-group Amit Jain classification checked. Dedicated SRB passage for Q1C still unconfirmed. About 810 whitespace tokens including headings, question, artwork labels and symbols warrant an exam-length review before deciding on any cuts.
 
+### 27 December · 07 · HAQ page 5 Q1A–C and Q2–5
+
+Reduced repeated examination and mechanism prose. Retained both drawings, the diagnostic thresholds, separate investigations with management cross-reference, urgent drainage, surgical options and the three-mark Amit Jain tree. Explicit postoperative surveillance. About 682 to 612 word-like tokens excluding prompt and figures. Four pages would require about 153 words per page plus drawing space, so actual handwritten fit remains open. Q2–5 retained after scope check. Selected SRB 15–26, IWGDF/IDSA, NICE NG19 and CG179, Marjolin review. Dedicated SRB Q1C passage still unverified. Both modes in notebook and standalone passed local overflow and label tests at 320/360/390/768/1363 px.
+
 ### Next checkpoint
 
-07 Q1B diabetic foot · assess writing time and page space for clinical features and investigations in the combined 15-mark Q1A–C. Keep emergency priorities, diagrams, both classifications and explicit 3-mark Q1C. Then Q2 trophic ulcer (3 marks), Q3–5 and 08–23 in order. Do not restart 01–06 or republish unchanged answers. Retain physical handwriting fit, individual illustration and clinical checks, SRB source exceptions and pending faculty review.
+Verify 07 Q1 live. Resume 08 first group Q1 Buerger disease, Q2 acute limb ischaemia, then second group Q1–9. Retain earlier source and physical page limitations.
