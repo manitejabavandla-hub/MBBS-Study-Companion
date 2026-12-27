@@ -1017,6 +1017,10 @@ Pages run 52119973055 succeeded. After refresh the published notebook opened all
 
 Reduced repeated examination and mechanism prose. Retained both drawings, the diagnostic thresholds, separate investigations with management cross-reference, urgent drainage, surgical options and the three-mark Amit Jain tree. Explicit postoperative surveillance. About 682 to 612 word-like tokens excluding prompt and figures. Four pages would require about 153 words per page plus drawing space, so actual handwritten fit remains open. Q2–5 retained after scope check. Selected SRB 15–26, IWGDF/IDSA, NICE NG19 and CG179, Marjolin review. Dedicated SRB Q1C passage still unverified. Both modes in notebook and standalone passed local overflow and label tests at 320/360/390/768/1363 px.
 
+### 27 December · 08 · both HAQ p. 6 groups
+
+Reviewed first Q1–2 then second Q1–9 including 5A–D and 7A/B. Strengthened Rutherford II arterial versus venous signals (PMC6363542), clarified NICE NG156 repair selection and emergency assessment, added hepatic screening indication per AAP infantile haemangioma guidance. Existing trees and drawings retained. Selected SRB 172–177, 184–187, 189–196, 201, 205–209 and 212–213. Hamartoma management still externally sourced. Local notebook and chapter layout checks passed both modes at 320/360/390/768/1363 px.
+
 ### Next checkpoint
 
-Verify 07 Q1 live. Resume 08 first group Q1 Buerger disease, Q2 acute limb ischaemia, then second group Q1–9. Retain earlier source and physical page limitations.
+Check 07 Q1 and 08 Q2, second group Q5 and Q7 on Pages. Continue 09 Q1A–F varicose veins and Q2–5. Preserve pending physical fit, individual clinical and figure checks and SRB exceptions.
