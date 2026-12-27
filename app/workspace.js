@@ -566,6 +566,17 @@ function founderDashboard(panel,api){
       if(token!==sequence||!out.isConnected)return;
       const again=el('button','Refresh','studyBtn');again.onclick=refresh;
       out.replaceChildren(el('h2','Founder dashboard'),el('small','Updated '+new Date().toLocaleTimeString()+' · Hides after 1 minute'),again);
+      const resources=el('details');
+      resources.append(el('summary','Service health & accounts'));
+      for(const [name,url] of [
+        ['Registered users · Firebase','https://console.firebase.google.com/project/mbbs-study-companion/authentication/users'],
+        ['Worker errors & requests · Cloudflare','https://dash.cloudflare.com/?to=/:account/workers-and-pages'],
+        ['Database usage · Cloudflare','https://dash.cloudflare.com/?to=/:account/workers/d1']
+      ]){
+        const a=el('a',name);a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+        const row=el('p');row.append(a);resources.append(row);
+      }
+      out.append(resources);
       if(s.limited){out.append(el('p','Counts hidden until five accounts link browsers or sync.'));return}
       group('Reader access',[['Online now',s.active],['Linked accounts',s.linked]]);
       out.append(el('small','Distinct accounts with a current 90-second lease or a linked browser. Registration totals are in Firebase. A dash hides groups under five.'));

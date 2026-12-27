@@ -146,6 +146,14 @@ function render(user) {
   $("photo").removeAttribute("src");
   $("display").textContent = "";
   $("address").textContent = "";
+  $("identifier").open=false;
+  $("identifier").hidden=!user?.emailVerified;
+  $("uid").value=user?.emailVerified?user.uid:"";
+  $("copy").onclick=async()=>{
+    if(!user?.emailVerified||user!==auth.currentUser)return;
+    try{await navigator.clipboard.writeText(user.uid);status("Account ID copied.")}
+    catch{$("uid").select();status("Select Copy to copy your account ID.")}
+  };
   $("edit-name").value = "";
   $("verification").textContent = "";
   if (user) {

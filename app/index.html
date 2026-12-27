@@ -39,6 +39,10 @@
 </div>
 <div id="account-user" hidden>
 <div class="account-person"><img id="account-photo" alt="" referrerpolicy="no-referrer" hidden width="48" height="48"><div><strong id="account-display"></strong><p id="account-address"></p><small id="account-verification"></small></div></div>
+<details id="account-identifier" hidden><summary>Account ID</summary>
+<label for="account-uid">Firebase User UID</label>
+<input readonly id="account-uid" autocomplete="off">
+<button type="button" id="account-copy">Copy ID</button></details>
 <div id="account-verify-actions" hidden><button type="button" id="account-resend">Resend verification email</button> <button type="button" id="account-refresh">I've verified my email</button></div>
 <form id="account-edit" hidden><label for="account-edit-name">Profile name</label><input id="account-edit-name" autocomplete="name" maxlength="100" required><button type="submit">Save name</button></form>
 <button id="account-open" type="button" hidden>Open reader</button>
