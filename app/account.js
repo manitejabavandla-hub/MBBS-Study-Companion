@@ -521,16 +521,26 @@ async function openReader(){
     const mode=response.headers.get('X-Study');
     if(mode==='founder-locked'&&A.multiFactor){
       const multi=A.multiFactor(user);
+      // Token refresh must never count as a new login. Use the last actual
+      // authentication, including a recent successful reauthentication.
+      const google=user.providerData?.some(p=>p.providerId==='google.com');
+      let verifiedAt=0;
+      if(google){
+        try{verifiedAt=(await A.getIdTokenResult(user)).claims.auth_time*1000}catch{}
+      }
       globalThis.founderSetup=multi.enrolledFactors.length?'reauth':async panel=>{
         const valid=()=>panel.isConnected&&!ended&&auth.currentUser===user;
-        const last=Date.parse(user.metadata?.lastSignInTime);
-        if(Date.now()-last>240000&&user.providerData?.some(p=>p.providerId==='google.com')){
+        const age=Date.now()-verifiedAt;
+        if(google&&!(age>=0&&age<240000)){
           panel.textContent='Confirm your Google account in the pop-up.';
           await A.reauthenticateWithPopup(user,new A.GoogleAuthProvider());
+          if(!valid())return;
+          verifiedAt=(await A.getIdTokenResult(user,true)).claims.auth_time*1000;
           if(!valid())return;
           panel.textContent='Contacting Firebase…';
         }
         const session=await multi.getSession();
+        if(!valid())return;
         const generator=A.TotpMultiFactorGenerator;
         const secret=await generator.generateSecret(session);
         if(!valid())return;

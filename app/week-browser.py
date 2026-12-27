@@ -204,7 +204,11 @@ with sync_playwright() as pw:
         if r.request.url.endswith("/reader/pulse"):return r.fulfill(status=204)
         if 'gstatic.com/' in r.request.url:
             return r.fulfill(content_type='text/javascript',headers={'Access-Control-Allow-Origin':'*'},body="""
-            export const initializeApp=()=>({}),getAuth=()=>({currentUser:{emailVerified:true,uid:'demo'}}),
+            let attempts=0;
+            export const initializeApp=()=>({}),getAuth=()=>({currentUser:{emailVerified:true,uid:'demo',providerData:[{providerId:'google.com'}]}}),
+            GoogleAuthProvider=class {},reauthenticateWithPopup=async()=>{
+              if(location.search!=='?retry'||++attempts===1)throw {code:'auth/popup-closed-by-user'};
+            },getIdTokenResult=async()=>({claims:{auth_time:location.search==='?retry'&&attempts<2?1:Math.floor(Date.now()/1000)}}),
             onAuthStateChanged=(a,f)=>f(a.currentUser),getIdToken=async()=>'demo',
             multiFactor=()=>({enrolledFactors:[],getSession:async()=>({}),enroll:async()=>{}}),
             TotpMultiFactorGenerator={assertionForEnrollment:()=>({}),generateSecret:async()=>{
@@ -231,5 +235,13 @@ with sync_playwright() as pw:
     expect(p.locator('.setupSteps')).to_contain_text('auth/operation-not-allowed')
     p.locator('.setupDialog').get_by_text('Close',exact=True).click()
     expect(p.locator('.setupDialog')).to_be_hidden()
-    print('PASS locked founder enrollment fixture and provider rejection')
+    p.goto('https://test.invalid/app/?retry#student')
+    p.get_by_text('Set up authenticator').click()
+    expect(p.get_by_text('test-only')).to_have_count(0)
+    p.get_by_text('Retry Google verification').click()
+    expect(p.get_by_text('test-only')).to_be_visible()
+    p.locator('.setupDialog').get_by_text('Close',exact=True).click()
+    expect(p.get_by_text('test-only')).to_have_count(0)
+    expect(p.locator('.founder')).to_have_count(0)
+    print('PASS locked founder enrollment, provider rejection and Google cancellation retry')
     b.close()
