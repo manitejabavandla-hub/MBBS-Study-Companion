@@ -931,6 +931,10 @@ Verified SRB 1029–1030 on diverticula and added reference. HAQ 12 prostate all
 
 HAQ 12 all 13 entries including both Q2s, Q5 A/B and Q8 A/B. Retained 3 diagrams, operative sequences and classification trees. Clarified occult node staging, cultures and epididymitis follow-up. EAU paediatric, penile and testicular cancer, infections, CDC STI guidance. Targeted SRB 1050–55, 1057–64, 1066, 1068–75 including visible 1069. Index-only page labels 1048, 1049 and 1056 remain indirect. Live and layout pending.
 
+### 27 December · 22 · thoracic surgery
+
+HAQ 13 Q1–7 including separate stove-in chest, eight entries. Selected SRB 108, 1098–1105, 1112 and 1125. Flail and stove-in pagination still indirect. Checked WSES-AAST thoracic trauma, NICE NG39, BTS pleural infection, global ARDS definition, ACC and NCI. Clarified small stable haemothorax versus urgent surgery and effusion findings. Retained three diagrams. Live and layout pending.
+
 ### Next checkpoint
 
-Check 17 Q1 standalone and 18–21 live. Resume 22 Q1 flail and stove-in chest. Retain earlier pending gates including mobile from 01 Q1A, handwriting length, waste and PIRO source gaps and indirect SRB pagination 1048, 1049, 1056 and 1100. Reconcile HAQ pp. 2–13 after 23.
+Check 17 Q1 standalone and 18–22 live. Resume 23 Q1A extradural and Q1B subdural operative thresholds. Retain earlier pending gates including mobile from 01 Q1A, handwriting length, waste and PIRO source gaps and indirect SRB pagination 1048, 1049, 1056 and 1100. Reconcile HAQ pp. 2–13 after 23.
