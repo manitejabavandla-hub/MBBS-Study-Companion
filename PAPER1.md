@@ -1051,6 +1051,10 @@ Retained 12 Q1A–G, Q2 calculation (7200 mL, equal halves), Q3–7 including pa
 
 19 Q1–6 including paired parts, 20 Q1A/B–3 and 21 Q1–11 including both Q2s, Q5A/B and Q8A/B screened. Selected SRB within 1019–1075, EAU trauma, bladder tumour and male lower urinary tract guidance, WSES-AAST anorectal emergencies. Added approximate day 10 cystogram after injury in 19 Q4A for conservatively managed uncomplicated extraperitoneal tears. Retained 20. Aligned 21 Q9 re-exploration timing with 06. No new figures or trees. Notebook plus 19 and 21 passed automated local overflow and SVG text checks in both modes at five widths. 17–18 Pages workflow 52134024873 succeeded.
 
+### 27 December · 22–23 · HAQ p. 13
+
+22 Q1–7 including separate stove-in chest, 23 Q1A/B–6 including both Glasgow score routes. Selected SRB 1078–1084, 1098–1105, 1112 and 1125. Rechecked scan headers for 1048, 1049, 1056 and 1100, still obscured. Added flail fixation flow (WSES/CWIS), a community pleural infection antibiotic example with local policy caveat (BTS 2023) and observation sequence after recovery to 15 (NICE NG232 1.9.10–12). Reviewed Brain Trauma Foundation surgical criteria. Existing illustrations and classifications retained. All 176 notebook entries and both chapter files passed automated local overflow and SVG text bounds checks at 320/360/390/768/1363 px in both modes.
+
 ### Next checkpoint
 
-Verify 15–21 changes live, then 22 Q1 flail and stove-in chest through 23 Q6, then reconcile booklet exceptions.
+Live verification from 15 Q4 through 23 Q5 and full booklet reconciliation. Carry source and physical fit exceptions forward.
