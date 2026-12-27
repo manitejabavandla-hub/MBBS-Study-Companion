@@ -1,5 +1,9 @@
 # MBBS Study Companion project handover
 
+## 28 December 2026 · Concurrent reading
+
+Candidate dev/reader-login 0dc5a5e2f009b915006b7c25078ec4cc8640353e enables UNLIMITED_BROWSERS in production entry. No cap, overlap timeout or slot UI for this mode. Keeps 90-second renewable presence, Firebase checks and resets. Expired presence rows pruned per account on open. Legacy staging remains capped. Before restoring caps reconcile active registrations and old overlap records. Synthetic build and 19 Node tests passed including six simulated browsers for 32 minutes. Browser suite and Cloudflare deployment pending. No production configuration change.
+
 ## 28 December 2026 · Profile privacy
 
 Reader candidate 201c83c53a6341dd967927f0cd16cc3bb2a9dcfc removes standalone statistics button. Existing opt-in preference remains as a checkbox under collapsed Privacy settings. No new telemetry. Node 18/18, synthetic build and syntax checks passed. Browser validation and deployment pending. Previous release pins unchanged.
