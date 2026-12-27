@@ -865,6 +865,12 @@ Selected SRB sections pp. 37, 44–46, 50–52, 55–56, 60–63, 67, 149–151,
 
 08 5ed70d0 read back. 09 Q1 A–F retained the four CEAP branches, anatomy diagram, duplex cutoffs and separate investigation cross-reference. Added thrombotic and bleeding risk assessment before ablation and open SFJ ligation and limited stripping flow. Reviewed Q2 DVT, Q3 ulcer, Q4 Bisgaard and Q5 venesection against prompts. Selected SRB pp. 214–216, 218–220, 222–226, 228–234 including stripping p. 230 and Bisgaard p. 234. Q5 relies on external cutdown reference. Checked NICE CG168, NG158, NG152, SVS/AVF/AVLS 11.2 and NCBI cutdown. Physical length, mobile and earlier exceptions open.
 
+### 27 December · Live checks · 06–09
+
+08 workflow 52053953744 and 09 workflow 52054084959 succeeded. Verified revised text via Pages theory anchors 06-saq4/11/14/15, 07-laq1 and 08-laq1/saq2. 09-laq1 initially showed earlier content. Confirmed new stripping flow in standalone and after direct reload of theory.html?rev=1f4b4eb#p1-09-laq1. Recheck ordinary cached route next run. Chrome 1363 px handwritten and hybrid measured no horizontal overflow in sampled answers or SVG label box collisions. Refreshed 09 alone had 10 trees, 68 branches with connector pseudo-elements, 1 SVG and 4 flows in both modes. Source check at 1f4b4eb counted 176 unique answers, 162 matched mirrors, 23 chapters. No full mobile or handwritten page-length signoff.
+
+10 SAQ1 reviewed HAQ p. 7, SRB lymphatics selections pp. 239–246, NCI PDQ and postoperative bypass review PMC8143942. Existing staging, diagnostic purpose, bypass diagram and compression caution retained.
+
 ### Next checkpoint
 
-Verify 06–09 changes live and resume 10 Q1 on HAQ p. 7. Preserve all earlier unresolved gates.
+Recheck ordinary 09 LAQ1 after reload. Resume 10 SAQ1 D · bypass complications (patency and thrombosis), then Q2 Hodgkin lymphoma histology, staging and treatment. Continue 10–23 and final booklet reconciliation. Preserve all earlier exceptions including waste and PIRO textbook locations, obscured numerals, exam length and true mobile checks from 01 LAQ1A.
