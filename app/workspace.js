@@ -316,17 +316,19 @@ globalThis.study=(()=>{
       if(globalThis.studyApi?.founder)founderDashboard(panel,globalThis.studyApi);
       panel.append(el('h2','Cloud & privacy'));
       if(globalThis.studyApi?.insights){
-        const opt=button('',()=>{
-          if(save('share-reading',read('share-reading')==='1'?'0':'1'))paint();
-          else opt.textContent='Storage unavailable';
-        });
-        function paint(){
-          const on=read('share-reading')==='1';
-          opt.textContent='Help improve MBBS Companion · '+(on?'On':'Off');
-          opt.setAttribute('aria-pressed',String(on));
-        }
-        paint();
-        panel.append(opt,el('small','Optional reading statistics. Shares your account ID, sampled reading minute, chapter and screen size group on this browser for aggregate 30-day reports. Never shares private annotations. Switching off stops future samples; it does not delete earlier samples.'));
+        const privacy=el('details'),label=el('label'),choice=el('input'),status=el('small');
+        choice.type='checkbox';
+        choice.checked=read('share-reading')==='1';
+        status.setAttribute('role','status');
+        choice.onchange=()=>{
+          const saved=save('share-reading',choice.checked?'1':'0');
+          choice.checked=read('share-reading')==='1';
+          status.textContent=saved?'':'Could not save this preference.';
+        };
+        label.append(choice,' Share reading statistics');
+        privacy.append(el('summary','Privacy settings'),label,status,
+          el('small','Optional on this browser. Shares your account ID, sampled reading minute, chapter and screen size group for 30-day aggregate reports. Excludes annotations. Turning off stops future samples.'));
+        panel.append(privacy);
       }
       if(globalThis.dualReading)panel.append(el('small','Two browsers can read together for 30 minutes. The browser that started reading first then signs out. Sync before switching.'));
       if(globalThis.releaseBrowser){
