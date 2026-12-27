@@ -871,6 +871,10 @@ Selected SRB sections pp. 37, 44–46, 50–52, 55–56, 60–63, 67, 149–151,
 
 10 SAQ1 reviewed HAQ p. 7, SRB lymphatics selections pp. 239–246, NCI PDQ and postoperative bypass review PMC8143942. Existing staging, diagnostic purpose, bypass diagram and compression caution retained.
 
+### 27 December · 10 · Lymphatics Q1–5 · HAQ p. 7
+
+Q1 D added bypass thrombosis and loss of patency. Q2 retained histology, staging, excision biopsy and risk-adapted treatment, added relapse and late effects follow-up. Q3 added tumour lysis prevention and monitoring. Q4 limited nodulectomy retained against WHO and the Ethiopian study. Q5 three-mark answer retained. Checked selected passages within SRB pp. 242–257, NCI, FDA, eviQ, PMC8143942 and PMC7366404. Modern bypass care and podoconiosis surgery rely on external sources. Trees and two existing diagrams retained. Prior source, mobile, physical length and deployment checks remain open.
+
 ### Next checkpoint
 
-Recheck ordinary 09 LAQ1 after reload. Resume 10 SAQ1 D · bypass complications (patency and thrombosis), then Q2 Hodgkin lymphoma histology, staging and treatment. Continue 10–23 and final booklet reconciliation. Preserve all earlier exceptions including waste and PIRO textbook locations, obscured numerals, exam length and true mobile checks from 01 LAQ1A.
+Check 09 Q1 canonical URL and 10 Q1–3 deployment. Resume 11 Q1 melanoma aetiology, presentation and management. Preserve earlier exceptions.
