@@ -905,6 +905,10 @@ Q3 added reverse-smoking palatal changes to the tree. Q4 retained erythroplakia,
 
 Q1 A–D anatomical and tumour branches preserved. Split preoperative checks and added original modified Blair incision view, separately rendered at 320 px. Q2 separated acute infection and urgent drainage from persistent stone treatment. Q3 moved baseline facial assessment to investigations. Q4 retained Minor test and symptom control. Selected SRB pp. 393, 396–398, 400–404, 410–412. Iowa, PMC10473345, AAFP, Warthin and extracapsular dissection literature and Frey treatment checked. Mobile and physical length remain open.
 
+### 27 December · 17 · Neck · HAQ p. 10
+
+Q1 added baseline visual testing and urgent ethambutol toxicity review. Q2 Adson limitations retained. Q3A reinforced adult cystic metastasis exclusion, Q3B tract preserved. Q4 retained airway warning, Q5 clarified culture at drainage without delaying airway rescue. Q6A separated biochemical findings, nerve examination and genetic assessment. Q6B infant physiotherapy and Q7 anatomical tree retained. Selected SRB pp. 417, 419–421, 424–426, 428–434 and NTEP, WHO, CDC, AAO-HNS, NCBI Ludwig and paraganglioma sources. No new figure needed. Prior verification exceptions open.
+
 ### Next checkpoint
 
-Verify 15 and 16 live. Resume 17 Q1 tuberculous lymphadenitis aetiopathogenesis, clinical features, diagnosis and management, HAQ p. 10. Preserve prior exceptions.
+Verify 15–17 live. Resume 18 shared Urology, HAQ p. 11 Q1 polycystic kidney disease then Q2 horseshoe kidney. Keep earlier exceptions.
