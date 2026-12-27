@@ -879,6 +879,10 @@ Q1 D added bypass thrombosis and loss of patency. Q2 retained histology, staging
 
 Q1 retained aetiology, clinical patterns, diagnostic versus definitive excision, Breslow and excision diagrams and staging trees. Clarified limits of observation and early versus late nodal morbidity. Q2 kept 3/6 mark distinction and clarified representative sampling and limits of dressings. Q3–5 checked rodent ulcer, precursors versus in situ malignancy and cutaneous squamous cancer margins. Targeted SRB pp. 280–285, 288–295, ESMO, NICE NG14, NCBI Marjolin, BAD and AAD. No new visual needed in this pass. Physical fit, mobile and full publication checks open.
 
+### 27 December · 12 · Burns and skin grafting · HAQ p. 8
+
+11 workflow 52059693957 succeeded. 12 Q1 A–G checked, added a release and reassessment flow. Retained Wallace diagram, Q2 classic calculation and separate ABA adult starting estimate. Q3 complications retained. Q4 A/B separated acid burn surgery and contracture review. Q5 partial thickness and Q6 A/B graft types, uses and Thiersch retained. Q7 A/B branched acute rejection mechanisms and specialist treatment. Selected SRB pp. 122–132, 316–319 and 328. Checked ABA, MSD and Renal Association. Physical length, mobile and earlier outstanding source checks remain open.
+
 ### Next checkpoint
 
-Verify 09–11 live. Continue 12 Q1A definition and classification on p. 8, then Q1B immediate care. Carry all earlier verification gaps.
+Verify 09–12 live. Continue 13 Q1 TNM classification, then core biopsy, HAQ p. 8. Carry earlier open checks.
