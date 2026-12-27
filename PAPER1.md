@@ -1033,6 +1033,12 @@ Preserved Q1 stages, bypass drawing and Q5 three-mark answer. Expanded the CD ma
 
 Q1 compressed risk factors and clinical recognition, preserving the Breslow and excision figures, all trees, ESMO margins and nodal criteria. About 758 to 682 words excluding prompt and artwork. Verify physical fit separately. Q2–3 retain both mark variants. Q4–5 scope checked. Targeted SRB pp. 280–295, NCI, ESMO, AAD. Notebook and standalone both local modes across five widths passed automated overflow and label checks. 09 workflow 52126607994 cancelled, check cumulative content on latest Pages.
 
+### 27 December · Live 07–11 and prompt review 12–15
+
+Workflow 52126837245 at 52c5a3b succeeded after cancellation of intermediate 09 and 10 deployments. Direct Pages checks confirmed revised text in theory and standalone for 07 Q1, 08 acute ischaemia Q2, aneurysm Q5 and haemangioma Q7, 09 Q2, 10 Q2/3/4 and 11 Q1. All nine notebook links expanded. At 1363 px, both modes showed 30 trees, 163/163 connector pseudo-elements, eight SVGs and 12 flows across these entries without measured horizontal overflow. Local widths only for mobile. Notebook-wide 176 unique IDs, 162 exact mirrors and 133 Management/Treatment h3 headings with investigations first h4. Structural checks do not validate clinical completeness.
+
+Retained 12 Q1A–G, Q2 calculation (7200 mL, equal halves), Q3–7 including paired parts after prompt check. Selected SRB 122–132, 316–319 and 328, ABA, ANZCOR and MSD. Retained 13 Q1–5 including core versus cytology and marker limitations. SRB 269, 272–274 and NCI. Dedicated SRB Q5 oncogene section remains unconfirmed. Retained 14 Q1A/B, 2A/B and 3–6. Selected SRB 68–82, DermNet, NICE NG12 and AAOS. 15 Q1–3 matched HAQ p. 9 and reviewed ranula extent, leukoplakia and potentially malignant conditions against selected SRB 356–361, ranula literature and ADA guidance. No new images or classification trees in this pass.
+
 ### Next checkpoint
 
-Verify 07–11 live including 09 Q2. Resume 12 Q1A–G burns and Q2 classic Parkland calculation, then Q3–7. Preserve all unresolved verification flags.
+15 Q4 · HAQ p. 9. Begin with erythroplakia definition, then carcinoma tongue aetiology, features, separate investigations and treatment for 15/6 marks. Continue Q5 cleft types and repair through Q10, then 16–23 and final audit. Keep 07 and 11 physical handwritten length, all prior SRB exceptions, individual clinical and illustration checks and faculty review open. No further Pages recheck needed for the nine unchanged 07–11 answer pairs.
