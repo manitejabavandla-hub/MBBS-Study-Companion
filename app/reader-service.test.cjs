@@ -388,6 +388,15 @@ test('unlimited production browsers remain active beyond 30 minutes and respect 
     prepare(sql){const s=db.prepare(sql);return {bind:(...a)=>({first:()=>s.get(...a),run:()=>({meta:s.run(...a)})})}},
     batch:qs=>qs.map(q=>q.run())}};
   const devices=Array.from({length:6},()=>crypto.randomUUID());
+  // A production upgrade must accept browser three with both old slots still active.
+  db.exec((await import('./journal.mjs')).overlapSchema);
+  const insert=db.prepare('INSERT INTO browsers VALUES (?,?,?)');
+  for(const id of devices.slice(0,2))insert.run('student',id,clock+90);
+  db.prepare('INSERT INTO reader_overlap VALUES (?,?,?,?)').run('student',devices[0],devices[1],clock+60);
+  const third=await read('open',{installation:devices[2],env});
+  assert.equal(third.status,200);
+  assert.equal(third.headers.get('X-Reader-Recovery'),null);
+  for(const installation of devices.slice(0,2))assert.equal((await read('pulse',{installation,env})).status,204);
   for(const installation of devices){
     const r=await read('open',{installation,env});
     assert.equal(r.status,200);

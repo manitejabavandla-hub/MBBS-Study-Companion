@@ -10,9 +10,21 @@ test('only web-app deploys and only hashed reader assets and install files are p
   const input=await sources(local);
   const {assets,shell,pages,version}=build(input,out);
   const index=assets.get('index.html');
-  assert.doesNotMatch(index,/<iframe|<details|Today|dock|dashboard|flashcard|assistant|sync\.js/i);
-  const localIndex=index.replace('<link rel="preconnect" href="https://mbbs-study-companion.firebaseapp.com">','')
-    .replace('<link rel="preconnect" href="https://accounts.google.com">','');
+  const accountDetails='<details id="account-identifier" hidden><summary>Account ID</summary>';
+  assert.ok(index.includes(accountDetails));
+  assert.doesNotMatch(index.replace(accountDetails,''),/<iframe|<details|Today|dock|dashboard|flashcard|assistant|sync\.js/i);
+  const firebaseHints=[
+    '<link rel="modulepreload" crossorigin="anonymous" href="https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js">',
+    '<link rel="modulepreload" crossorigin="anonymous" href="https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js">',
+    '<link rel="preconnect" href="https://identitytoolkit.googleapis.com" crossorigin>',
+    '<link rel="preconnect" href="https://mbbs-study-companion.firebaseapp.com">',
+    '<link rel="preconnect" href="https://accounts.google.com">'
+  ];
+  let localIndex=index;
+  for(const hint of firebaseHints){
+    assert.ok(localIndex.includes(hint),hint);
+    localIndex=localIndex.replace(hint,'');
+  }
   for(const [,href] of localIndex.matchAll(/(?:src|href)="([^"#]+)"/g))assert.ok(shell.includes(href),href);
   for(const name of assets.keys())assert.ok(!/sandbox|recall|study.webp|\.test\.|\.md|\.cjs|theory.html|questions-data/.test(name));
   assert.equal(pages.length,new Set(pages).size);

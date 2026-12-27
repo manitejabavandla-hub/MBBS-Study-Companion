@@ -34,7 +34,7 @@ async function boot(storage={},disk=new Map(),offline=false,hash=''){
     localStorage:{get length(){return Object.keys(storage).length},key:i=>Object.keys(storage)[i],getItem:key=>storage[key]??null,removeItem:k=>delete storage[k],setItem:(k,v)=>storage[k]=v},
     matchMedia:()=>({matches:false}),scrollY:0,scrollTo:(x,y)=>{ctx.scrollY=y},clearTimeout,setTimeout,
     requestAnimationFrame:()=>{},requestIdleCallback:fn=>{ctx.idle=fn},
-    document:{getElementById:k=>ids[k],querySelector:()=>({}),body:new Node('body'),addEventListener(){},
+    document:{documentElement:new Node('html'),fullscreenElement:null,getElementById:k=>ids[k],querySelector:()=>({}),body:new Node('body'),addEventListener(){},
       createElementNS:(_,t)=>new Node(t),createElement:t=>new Node(t)},Option:class extends Node{constructor(t,v){super('option',t);this.value=v}},
     addEventListener:(k,f)=>events[k]=f,caches:{open:async()=>store},navigator:{onLine:!offline},
     fetch:async url=>{calls.push(url);if(!ctx.navigator.onLine)throw Error('offline');return new Response(assets.get(url))}});

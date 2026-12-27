@@ -269,7 +269,7 @@ async function start() {
       if(!user?.emailVerified||!confirm("Release both browser slots and end reader access on all devices? Synced work will be kept. You will need to sign in again."))return;
       const token=await A.getIdToken(user,true);
       if(user!==auth.currentUser)return;
-      const r=await fetch('/reader/reset-browsers',{method:'POST',headers:{...(sample?{'X-Reading':sample}:{}),Authorization:'Bearer '+token},
+      const r=await fetch('/reader/reset-browsers',{method:'POST',headers:{Authorization:'Bearer '+token},
         cache:'no-store',credentials:'omit',mode:'same-origin',referrerPolicy:'origin',redirect:'error',signal:AbortSignal.timeout(10000)});
       if(user!==auth.currentUser)return;
       if(r.status!==204){status('Sign out, sign back in and retry the reset within five minutes.',true);return}
