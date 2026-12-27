@@ -522,27 +522,42 @@ async function openReader(){
     if(mode==='founder-locked'&&A.multiFactor){
       const multi=A.multiFactor(user);
       globalThis.founderSetup=multi.enrolledFactors.length?'reauth':async panel=>{
+        const valid=()=>panel.isConnected&&!ended&&auth.currentUser===user;
+        const last=Date.parse(user.metadata?.lastSignInTime);
+        if(Date.now()-last>240000&&user.providerData?.some(p=>p.providerId==='google.com')){
+          panel.textContent='Confirm your Google account in the pop-up.';
+          await A.reauthenticateWithPopup(user,new A.GoogleAuthProvider());
+          if(!valid())return;
+          panel.textContent='Contacting Firebase…';
+        }
         const session=await multi.getSession();
         const generator=A.TotpMultiFactorGenerator;
         const secret=await generator.generateSecret(session);
-        if(!panel.isConnected||ended||document.hidden||auth.currentUser!==user)return;
-        const key=document.createElement('code'),code=document.createElement('input'),done=document.createElement('button'),cancel=document.createElement('button');
-        key.textContent=secret.secretKey;key.style.overflowWrap='anywhere';
+        if(!valid())return;
+        const key=document.createElement('code'),code=document.createElement('input'),done=document.createElement('button'),message=document.createElement('p');
+        key.textContent=secret.secretKey;
         code.placeholder='Six-digit authenticator code';code.setAttribute('aria-label',code.placeholder);
         code.inputMode='numeric';code.maxLength=6;code.autocomplete='one-time-code';
-        done.textContent='Enable authenticator';cancel.textContent='Cancel';
-        panel.replaceChildren('Enter this private key in your authenticator app. Never share it. Future sign-ins will require this authenticator.',key,code,done,cancel);
-        const clear=()=>{panel.replaceChildren();clearTimeout(timer);document.removeEventListener('visibilitychange',clear)};
-        const timer=setTimeout(clear,120000);
-        document.addEventListener('visibilitychange',clear);
-        cancel.onclick=clear;
+        done.textContent='Enable authenticator';
+        panel.replaceChildren('1. In your authenticator app, add a time-based account using this private setup key. Never share it.',key,'2. Return here and enter the current six digits.',code,done,message);
+        const expiry=setTimeout(()=>{
+          if(valid())panel.textContent='Setup expired. Close and start again.';
+        },120000);
         done.onclick=async()=>{
-          if(!/^\d{6}$/.test(code.value)||auth.currentUser!==user)return;
-          done.disabled=true;
+          if(!valid())return;
+          if(!/^\d{6}$/.test(code.value)){message.textContent='Enter all six digits.';code.focus();return}
+          done.disabled=true;message.textContent='Verifying…';
           try{
             await multi.enroll(generator.assertionForEnrollment(secret,code.value),'MBBS Companion');
-            clear();panel.textContent='Enabled. Sign out and back in with your authenticator.';
-          }catch{clear();panel.textContent='Setup failed. Check your code and sign in again.'}
+            clearTimeout(expiry);
+            if(valid())panel.textContent='Enabled. Sign out and back in with your authenticator.';
+          }catch(error){
+            if(!valid())return;
+            if(error.code==='auth/invalid-verification-code'){
+              message.textContent='Incorrect code. Enter the next six digits.';done.disabled=false;code.value='';return;
+            }
+            panel.textContent='Setup failed. Sign in again and restart setup.';
+          }
         };
       };
     }

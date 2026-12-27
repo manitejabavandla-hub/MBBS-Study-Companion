@@ -193,21 +193,35 @@ with sync_playwright() as pw:
     p=b.new_page(service_workers='block')
     p.set_default_timeout(4500)
     def locked(r):
+        if r.request.url.endswith("/reader/pulse"):return r.fulfill(status=204)
         if 'gstatic.com/' in r.request.url:
             return r.fulfill(content_type='text/javascript',headers={'Access-Control-Allow-Origin':'*'},body="""
             export const initializeApp=()=>({}),getAuth=()=>({currentUser:{emailVerified:true,uid:'demo'}}),
             onAuthStateChanged=(a,f)=>f(a.currentUser),getIdToken=async()=>'demo',
             multiFactor=()=>({enrolledFactors:[],getSession:async()=>({}),enroll:async()=>{}}),
-            TotpMultiFactorGenerator={assertionForEnrollment:()=>({}),generateSecret:async()=>({secretKey:'test-only'})}""")
+            TotpMultiFactorGenerator={assertionForEnrollment:()=>({}),generateSecret:async()=>{
+              await new Promise(resolve=>setTimeout(resolve,400));
+              if(location.search==='?blocked')throw {code:'auth/operation-not-allowed'};
+              return {secretKey:'test-only'}
+            }}""")
         if r.request.url.endswith('/reader/open'):return r.fulfill(json=pack['catalog'],headers={'X-Study':'founder-locked'})
         return route(r)
     p.route('**/*',locked)
     p.goto('https://test.invalid/app/#student')
     p.get_by_text('Set up authenticator').click()
+    expect(p.locator('.setupDialog')).to_be_visible()
     expect(p.get_by_text('test-only')).to_be_visible()
+    p.evaluate("document.dispatchEvent(new Event('visibilitychange'))")
+    p.get_by_text('Enable authenticator').click()
+    expect(p.get_by_text('Enter all six digits.')).to_be_visible()
     p.get_by_placeholder('Six-digit authenticator code').fill('123456')
     p.get_by_text('Enable authenticator').click()
     expect(p.get_by_text('Enabled. Sign out',exact=False)).to_be_visible()
     expect(p.locator('.founder')).to_have_count(0)
-    print('PASS locked founder enrollment fixture')
+    p.goto('https://test.invalid/app/?blocked#student')
+    p.get_by_text('Set up authenticator').click()
+    expect(p.locator('.setupSteps')).to_contain_text('auth/operation-not-allowed')
+    p.locator('.setupDialog').get_by_text('Close',exact=True).click()
+    expect(p.locator('.setupDialog')).to_be_hidden()
+    print('PASS locked founder enrollment fixture and provider rejection')
     b.close()

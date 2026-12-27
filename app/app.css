@@ -372,3 +372,8 @@ html[data-locked] body,html[data-locked] dialog{visibility:hidden!important}
 #pan thead th:first-child{z-index:2}
 #pan{scrollbar-color:var(--blue) var(--bg)}
 #viewer .sizeLine button{min-height:44px}
+.setupDialog .setupSteps{display:grid;gap:14px;overflow-wrap:anywhere}
+.setupDialog code{display:block;padding:12px;background:var(--bg);font:600 17px/1.55 monospace;user-select:all;-webkit-user-select:all}
+.setupDialog input{font-size:17px;width:100%}
+.setupDialog button{width:100%;margin-top:8px;background:var(--tint);color:var(--blue)}
+.setupDialog h2{margin-top:0}

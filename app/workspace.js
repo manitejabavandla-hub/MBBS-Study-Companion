@@ -282,15 +282,36 @@ globalThis.study=(()=>{
       if(globalThis.studyApi?.locked){
         panel.append(el('h2','Founder dashboard · Locked'),el('small','Sign in again with your enrolled authenticator. Open this dashboard within five minutes of signing in.'));
         if(typeof globalThis.founderSetup==='function'){
-          const setup=el('section');setup.style.display='grid';
-          const enroll=button('Set up authenticator',async()=>{
-            enroll.disabled=true;
-            try{await globalThis.founderSetup(setup)}
-            catch{setup.textContent='Sign in again and check whether Firebase authenticator enrollment is enabled.'}
-            finally{enroll.disabled=false}
+          const dialog=el('dialog','','setupDialog');
+          dialog.setAttribute('aria-label','Authenticator setup');
+          const close=button('Close',()=>dialog.close());
+          const enroll=button('Set up authenticator',()=>{
+            const setup=el('section','','setupSteps');
+            setup.setAttribute('aria-live','polite');
+            setup.textContent='Contacting Firebase…';
+            dialog.replaceChildren(el('h2','Authenticator setup'),setup,close);
+            dialog.showModal();
+            const timer=setTimeout(()=>{
+              if(setup.isConnected)setup.replaceWith(el('p','Firebase took too long. Close this window and retry.'));
+            },90000);
+            globalThis.founderSetup(setup).catch(err=>{
+              const messages={
+                'auth/requires-recent-login':'Sign out and sign back in with Google, then retry immediately.',
+                'auth/operation-not-allowed':'Firebase has not enabled this sign-in method. Check TOTP in the project settings.',
+                'auth/unsupported-first-factor':'Sign in using Google before setting up your authenticator.',
+                'auth/network-request-failed':'Connection failed. Reconnect and retry.',
+                'auth/too-many-requests':'Too many attempts. Wait before trying again.',
+                'auth/user-mismatch':'Choose the Google account you used to sign in.',
+                'auth/popup-blocked':'Allow pop-ups or sign out and back in with Google.',
+                'auth/popup-closed-by-user':'Google verification closed. Close this window to retry.'
+              };
+              const tag=/^auth\/[a-z-]{1,60}$/.test(err?.code)?err.code:'setup';
+              setup.textContent=(messages[tag]||'Firebase could not start setup. Check that authenticator enrollment is enabled.')+' ['+tag+']';
+            }).finally(()=>clearTimeout(timer));
           });
-          panel.append(enroll,setup);
-        }
+          dialog.onclose=()=>dialog.replaceChildren();
+          panel.append(enroll,dialog);
+        }else panel.append(button('Open account controls',()=>globalThis.manageAccount()));
       }
       if(globalThis.studyApi?.founder)founderDashboard(panel,globalThis.studyApi);
       panel.append(el('h2','Cloud & privacy'));
