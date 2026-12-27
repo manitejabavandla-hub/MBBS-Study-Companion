@@ -841,6 +841,12 @@ SAQ1 separates electrocardiography, bedside echocardiography and abdominal ultra
 
 Checked cycle in Q1, perioperative phases in Q2, analgesia groups Q3, four waste colours Q4, both comparison pairs Q5, enteral and parenteral routes Q6, selection and discharge Q7, routine versus mass triage Q8, triangulation Q9 and HLA Q10. Selected SRB sections at pp. 96–98, 133, 327, 337, 1132–1133, 1135, 1144–1145, 1160–1162, 1165–1167. Added p. 1162 for the technique and physiologic effects, clarified Q9 diagram caption and expanded DNA in Q10. Selected checks HQIP audit, NICE NG180, CDC sterilisation, NHS England nasogastric placement and WHO IITT. Q4 retains separate statutory source. Clinical checks on day surgery and transplant laboratory practice remain partial.
 
+### 27 December · Live checks for 01–04 and review through 06 Q3D
+
+Verified successful Pages runs 52047382879 (b865c9f), 52047509625 (dbf09f4), 52047634024 (ebaa1eb), 52047748124 (b8e65c2). Verified revised text on live theory for 01 SAQs 1, 2, 3 and 6, 02 SAQs 1 and 3, 03 SAQs 2B, 4A, 4B and 5, 04 VSAQs 9 and 10. At 1363 px both modes displayed these 12 answers with 12 trees, 77 of 77 connector pseudo-elements, 2 SVGs and 9 flows. No overflow detected in measured boxes or SVG label collisions or clipping. Mobile not tested. Readback 176 unique entries, 162 identical standalone mirrors.
+
+05 HAQ p. 4 · Q1A/B/C retains 4+5+6 with classification, overlapping phases and separate local/systemic branches. Q2 immediate decompression and Q3 scar margins reviewed. SRB pp. 1–13 selected, BOAST 2025 and DermNet. Six trees and three existing diagrams retained. 06 p. 4 Q1 tetanus cause, transmission, toxin mechanism, clinical features, immediate care and complications including 6-mark option, Q2 cellulitis and Q3A–D abscess topics checked for coverage. Selected SRB pp. 34–36, 38–42, 47–50, CDC tetanus, NICE NG141, IDSA skin infection and WHO nodal TB guidance. Selected checks only. No new claims of full diagram or operative accuracy.
+
 ### Next checkpoint
 
-Verify live 01 SAQ1/2/3/6, 02 SAQ1/3, 03 Q2B/4A/4B/5 and 04 Q9/10. Resume 05 Q1A 4 marks, B 5 marks and C 6 marks. Keep previous exceptions, mobile from 01 LAQ1A and physical fit.
+Continue 06 Q4 carbuncle, beginning with aetiopathology, then clinical features and treatment. Follow HAQ pp. 4–5 including continuation. Keep open previous exceptions including 04 Q4 and 06 Q7 SRB, 1048/1049/1056/1100 numerals, 04 Q7 and Q10 clinical sources, physical writing fit, remaining links and mobile at 01 LAQ1A onward. Do not regenerate verified articles.
