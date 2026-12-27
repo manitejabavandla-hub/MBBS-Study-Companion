@@ -1069,6 +1069,10 @@ Reviewed HAQ pp. 2–13. For 04 Q4, 06 Q7 and 07 Q1C, alternate terms for waste 
 
 Approximate LAQ word counts including headings and branch text, excluding prompts, small notes and figures. 01 A/B 550/522, 05 511, 06 641, 07 616, 08 647, 09 752, 11 670, 12 712, 14 597, 15 666, 16 648, 18 Q3/4 664/616, 21 514. Counts do not establish physical page fit.
 
+### 27 December · 12 Q1 A–G · HAQ p. 8
+
+Consolidated burn depth into the degrees tree in C and moved the separate labelled depth diagram alongside it. Kept the cause tree in A and the Wallace drawing in D. Added one immediate-care flow in B, prioritising airway, breathing and circulation and keeping thermal cooling from delaying resuscitation. SRB pp. 122–124 and 126, American Burn Association burn referral guidance and ANZCOR 9.1.3. Retained the separate Parkland calculation. No new SVG or tree. Local notebook and chapter passed automated layout, label and overflow tests at 320/360/390/768/1363 px in both modes. Pages workflow 52141224644 for a9d0837 succeeded.
+
 ### Next checkpoint
 
-Verify 09 Q1 live in both copies. Review 01 Q1A shock physical fit and 09 Q1A–F and 12 Q1A–G as highest length risks. Do not infer actual handwriting from browser height. Preserve existing audit and external source exceptions.
+Check live 09 Q1 A/E/F and 12 Q1 A–C in both copies. Preserve source exceptions, physical fit uncertainties and all earlier audit evidence.
