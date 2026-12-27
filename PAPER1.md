@@ -837,6 +837,10 @@ SAQ1 separates electrocardiography, bedside echocardiography and abdominal ultra
 
 02 dbf09f4 workflow 52047509625 succeeded. Reviewed all eight 03 entries against p. 3. Q1 retains modern sodium definition and risk-specific limits. Q2A remains 3 marks. Q2B extends glucose surveillance for repeat insulin doses under UKKA July 2026. Q3 checked refeeding precautions. Q4A clarifies urgent angiography and findings, peritonitis priority, second look after revascularisation and complications. Q4B retains urine chloride distinction. Q5 adds NICE duration for considering gastrostomy. Q6 five Rs retained. Checked SRB selected pp. 87–100, narrowed alkalosis and acidosis sections to pp. 90 and 91 respectively. Sources include European hyponatraemia guidance, NHS SPS, UKKA, NICE CG32/CG174, MSD acid-base guidance and WSES 2022. Individual operative illustration accuracy and physical length still pending.
 
+### 27 December · 04 · ten VSAQs on HAQ p. 3
+
+Checked cycle in Q1, perioperative phases in Q2, analgesia groups Q3, four waste colours Q4, both comparison pairs Q5, enteral and parenteral routes Q6, selection and discharge Q7, routine versus mass triage Q8, triangulation Q9 and HLA Q10. Selected SRB sections at pp. 96–98, 133, 327, 337, 1132–1133, 1135, 1144–1145, 1160–1162, 1165–1167. Added p. 1162 for the technique and physiologic effects, clarified Q9 diagram caption and expanded DNA in Q10. Selected checks HQIP audit, NICE NG180, CDC sterilisation, NHS England nasogastric placement and WHO IITT. Q4 retains separate statutory source. Clinical checks on day surgery and transplant laboratory practice remain partial.
+
 ### Next checkpoint
 
-Verify live 01 SAQ1/2/3/6, 02 SAQ1/3, 03 Q2B/4A/4B/5 then continue 04 VSAQ1 audit cycle. Keep previous exceptions and 01 LAQ1A mobile checkpoint.
+Verify live 01 SAQ1/2/3/6, 02 SAQ1/3, 03 Q2B/4A/4B/5 and 04 Q9/10. Resume 05 Q1A 4 marks, B 5 marks and C 6 marks. Keep previous exceptions, mobile from 01 LAQ1A and physical fit.
