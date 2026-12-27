@@ -935,6 +935,10 @@ HAQ 12 all 13 entries including both Q2s, Q5 A/B and Q8 A/B. Retained 3 diagrams
 
 HAQ 13 Q1–7 including separate stove-in chest, eight entries. Selected SRB 108, 1098–1105, 1112 and 1125. Flail and stove-in pagination still indirect. Checked WSES-AAST thoracic trauma, NICE NG39, BTS pleural infection, global ARDS definition, ACC and NCI. Clarified small stable haemothorax versus urgent surgery and effusion findings. Retained three diagrams. Live and layout pending.
 
+### 27 December · 23 · neurosurgery
+
+HAQ 13 Q1A/B–6, seven entries including both GCS lengths. SRB 1078–1086. Checked Brain Trauma Foundation, Glasgow assessment aid, NICE NG232 and Pott consensus. Clarified lucid interval observation and emergency operation. Original sagittal diagram added to Q3. Live and layout pending.
+
 ### Next checkpoint
 
-Check 17 Q1 standalone and 18–22 live. Resume 23 Q1A extradural and Q1B subdural operative thresholds. Retain earlier pending gates including mobile from 01 Q1A, handwriting length, waste and PIRO source gaps and indirect SRB pagination 1048, 1049, 1056 and 1100. Reconcile HAQ pp. 2–13 after 23.
+Reconcile HAQ 2–13 from 01 Q1A. Check neck standalone and 18–23 live. Retain earlier pending gates including mobile from 01 Q1A, handwriting length, waste and PIRO source gaps and indirect SRB pagination 1048, 1049, 1056 and 1100. Reconcile HAQ pp. 2–13 after 23.
