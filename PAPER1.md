@@ -923,6 +923,10 @@ HAQ 11. Retained Q4A imaging and urgent drainage, Q4B both contrast routes, exis
 
 HAQ 11 Q1–6 including both parts of 3 and 4, eight IDs. Selected SRB 1019–1027, 1040–1044. Q3A dedicated textbook page pending. EAU stones, cancer, trauma, strictures and paediatric guidance, FDA and AUA. Clarified observation, surveillance and leak testing. Added original urethrogram detail in Q5. Existing trees retained. Layout and live pending.
 
+### 27 December · 19 Q3A source resolved and 20 Q1A–3
+
+Verified SRB 1029–1030 on diverticula and added reference. HAQ 12 prostate all four entries reviewed against selected SRB 1032–1036, 1047, EAU male lower urinary tract guidance, NICE CG97 and NCI. Clarified progression risk, postoperative checks and prostate-specific antigen monitoring. Retained existing trees and resection diagram. Live and layout pending.
+
 ### Next checkpoint
 
-Recheck neck Q1 and 18–19 live. Resume 20 Q1A retention causes, Q1B benign enlargement and Q2 management. Retain earlier pending gates including mobile from 01 Q1A, handwriting length, waste and PIRO source gaps and indirect SRB pagination 1048, 1049, 1056 and 1100. Reconcile HAQ pp. 2–13 after 23.
+Check 17 Q1 standalone and 18–20 live. Resume 21 Q1 phimosis, both questions numbered 2, then Q3–11. Retain earlier pending gates including mobile from 01 Q1A, handwriting length, waste and PIRO source gaps and indirect SRB pagination 1048, 1049, 1056 and 1100. Reconcile HAQ pp. 2–13 after 23.
