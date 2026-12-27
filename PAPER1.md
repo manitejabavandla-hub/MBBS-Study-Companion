@@ -897,6 +897,10 @@ Q1 subdivided M1 by clinical versus microscopic evidence. Q2 clarified planned b
 
 15 Q1 ranula and Q2 leukoplakia reviewed against p. 9, selected SRB passages pp. 357–360, PMC5771944 and American Head and Neck Society leukoplakia review. Retained the existing diagram, airway warning, operative precautions and biopsy guidance.
 
+### 27 December · 15 · Q3–10 · HAQ p. 9
+
+Q3 added reverse-smoking palatal changes to the tree. Q4 retained erythroplakia, clinical findings, glossectomy, neck treatment and six-mark guide. Grouped pretreatment testing with separately requested investigations. Q5 added original four-panel Veau oral-view figure, tested separately at width 320. Q6 epulis retained. Q7 A/B clarified sampling limitations. Q8–10 retained existing cyst, feeding and noma care. Selected SRB pp. 339–342, 350–353, 358–361 and 381–385. Checked oral disorder literature, ASCO, FDA indication, NHS, WHO, AAP material and jaw pathology. Mobile, physical fit, prior exceptions and Pages checks open.
+
 ### Next checkpoint
 
-15 Q3 oral potentially malignant disorders · verify the clinical pattern tree and individual conditions, then Q4 erythroplakia definition and tongue carcinoma subparts, HAQ p. 9. Continue through 23 then reconcile pp. 2–13. Keep previous verification gaps including true mobile from 01 Q1A, handwritten page fit, waste and PIRO references and indirect SRB pagination 1048, 1049, 1056 and 1100.
+Check 15 publication and resume 16 Q1A parotid surgical anatomy on HAQ p. 10. Retain previous exceptions.
