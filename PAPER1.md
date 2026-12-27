@@ -999,6 +999,10 @@ Rechecked 01 SAQs 1–6 including 3A/B, 5A/B, 6A/B and 02 Q1A–C, 2, 3, 5, 6. P
 
 HAQ p. 3 Q1–6, including both parts of 2 and 4. Resumed the previously tested edits after matching notebook and chapter SHAs. Added Q2A severe potassium threshold, Q3 monitoring frequency for refeeding risk, Q5 time-limited nasogastric option. No new figures or trees. Selected SRB 87–100, NICE CG32 and CG174, UKKA, NHS SPS, MSD and hyponatraemia guidance. Offline width checks in both modes at 320, 360, 390, 768 and 1363 px on both pages showed no measured overflow or SVG label clashes. Live check pending.
 
+### 27 December · 04–05 · crossmatch and compartment surveillance
+
+Reviewed 04 Q1–10 including 5A/B and 6A/B, and 05 Q1A–C (4+5+6), Q2 and Q3 (3 marks). Clarified 04 Q10 donor-specific antibody interpretation (BSHI/BTS) and 05 Q2 hourly assessment and absolute pressure trigger for consideration of urgent decompression (BOAST September 2025). Clear syndrome still requires immediate fasciotomy. Existing trees and leg illustration retained. Selected printed SRB checks included pp. 327 and 1–13. 04 Q4 waste rules still lack a dedicated SRB citation. Offline notebook and both chapters tested at 320/360/390/768/1363 px in both modes without measured overflow or SVG label collision. Live checks pending.
+
 ### Next checkpoint
 
-Verify 01 SAQ1, 5A, 02 Q1C and 03 Q2A, 3 and 5 live. Continue 04 Q1 audit cycle through Q10, then 05 Q1A wound classification. Retain physical handwriting fit, individual illustration and clinical checks, SRB source exceptions and pending faculty review.
+Verify 01–05 recent changes live. Resume 06 Q1 tetanus mechanism and treatment, then Q2 cellulitis. Retain physical handwriting fit, individual illustration and clinical checks, SRB source exceptions and pending faculty review.
