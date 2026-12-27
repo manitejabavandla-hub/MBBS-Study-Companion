@@ -1061,6 +1061,14 @@ Retained 12 Q1A–G, Q2 calculation (7200 mL, equal halves), Q3–7 including pa
 - Cross-checked every chapter against the preserved reconciliation table. All 176 IDs match both ways (15 LAQ, 115 SAQ, 46 VSAQ). All 162 standalone summaries and articles match. No TODO, TBD, placeholder or coming soon in the answers. 62 SVGs, 193 trees, 1097 limbs and 108 flows. Update earlier flow counts for 15 to 4, 22 and 23 each gain one. All 133 Management/Treatment h3 headings have investigations as first h4.
 - Retain individual HAQ and guidance reviews above. These counts cannot certify all clinical decisions, subpart depth, anatomical detail or physical handwriting length. No missing chapter identified. No new full tree or SVG in 15–23 this pass. The notebook remains student revision material pending faculty review.
 
+### 27 December · Source exceptions and 09 Q1 A–F
+
+Reviewed HAQ pp. 2–13. For 04 Q4, 06 Q7 and 07 Q1C, alternate terms for waste disposal, predisposition/insult and mixed diabetic foot did not identify dedicated SRB text. Retain Schedule I/MPCB, PIRO sepsis framework separate from surgical site anatomy, and Jain Table 1. 13 Q5 has disease examples (SRB 255, 468, 536, 837), not a confirmed general section. Existing four obscured page labels remain indirect.
+
+09 Q1 (HAQ p. 7) merged causes into CEAP E, kept all C/E/A/P codes, added Esi/Ese examples and shortened duplicated anatomy and reflux wording. Clarified early post-ablation duplex for high-risk patients and urgent symptom-driven assessment. Selected SRB 214–225, CEAP 2020, NICE CG168, SVS/AVF/AVLS 2023 §§11.1–11.2. No new tree or diagram. All 176 notebook and five standalone vein answers passed local layout measurements in both modes at 320/360/390/768/1363 px, with 1091 notebook connectors.
+
+Approximate LAQ word counts including headings and branch text, excluding prompts, small notes and figures. 01 A/B 550/522, 05 511, 06 641, 07 616, 08 647, 09 752, 11 670, 12 712, 14 597, 15 666, 16 648, 18 Q3/4 664/616, 21 514. Counts do not establish physical page fit.
+
 ### Next checkpoint
 
-Exception review only. Start at 04 VSAQ4, biomedical waste segregation (HAQ p. 3), dedicated SRB 6e passage unresolved. Then 06 Q7 PIRO, 07 Q1C Amit Jain and 13 Q5 oncogenes. Preserve external evidence if no textbook match. Do not repeat the same negative searches or replace obscured numerals with guessed pages. Direct print evidence needed for 1048, 1049, 1056 and 1100. Physical length unconfirmed across chapters, beginning at 01 Q1A shock, with 09 Q1 flagged for fit. Keep previous gate evidence. Do not reopen unchanged chapters for routine rewrites or mark verified completion on deployment.
+Verify 09 Q1 live in both copies. Review 01 Q1A shock physical fit and 09 Q1A–F and 12 Q1A–G as highest length risks. Do not infer actual handwriting from browser height. Preserve existing audit and external source exceptions.
