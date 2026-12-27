@@ -1073,6 +1073,12 @@ Approximate LAQ word counts including headings and branch text, excluding prompt
 
 Consolidated burn depth into the degrees tree in C and moved the separate labelled depth diagram alongside it. Kept the cause tree in A and the Wallace drawing in D. Added one immediate-care flow in B, prioritising airway, breathing and circulation and keeping thermal cooling from delaying resuscitation. SRB pp. 122–124 and 126, American Burn Association burn referral guidance and ANZCOR 9.1.3. Retained the separate Parkland calculation. No new SVG or tree. Local notebook and chapter passed automated layout, label and overflow tests at 320/360/390/768/1363 px in both modes. Pages workflow 52141224644 for a9d0837 succeeded.
 
+### 27 December · Verification after a2c1764
+
+Pages run 52141387213 succeeded. Verified updated 09 Q1 and 12 Q1 on live theory and standalone pages after refreshing cached content. Both notebook modes at 1363 px displayed three SVGs, eight flows and 79/79 branch connectors across these answers without detected horizontal overflow. Mobile results above are local. The 23-chapter inventory still matches all 176 answer IDs. 162/162 mirrors identical, 62 SVGs, 193 trees, 109 flows. All 133 management/treatment headings have an investigations first subsection. This is a structural check. No clinical or physical writing sign-off implied.
+
+12 Q1 is now about 702 words under the preceding counting method. Four pages would need at least 138 words/page for 01 Q1A, 188 for 09 Q1 and 176 for 12 Q1, before drawing space. Allowing half a page total for drawings as an illustrative estimate changes those to 158, 215 and 201 words per remaining page. Actual handwriting density unknown. Preserve full CEAP and both burn drawings.
+
 ### Next checkpoint
 
-Check live 09 Q1 A/E/F and 12 Q1 A–C in both copies. Preserve source exceptions, physical fit uncertainties and all earlier audit evidence.
+Outstanding individual checks begin with 01 Q1A hypovolaemic shock, part B, investigations during resuscitation and definitive haemostasis. Check first-use abbreviations and exam fit without repeating the overall topic audit or reducing by percentage. Record only new evidence. Physical handwriting fit remains open for all LAQs. Retain the four source exceptions (04 Q4, 06 Q7, 07 Q1C, 13 Q5) and obscured print numerals 1048, 1049, 1056, 1100 until better evidence is available. Student notes pending faculty review.
