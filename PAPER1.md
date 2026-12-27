@@ -1003,6 +1003,10 @@ HAQ p. 3 Q1–6, including both parts of 2 and 4. Resumed the previously tested 
 
 Reviewed 04 Q1–10 including 5A/B and 6A/B, and 05 Q1A–C (4+5+6), Q2 and Q3 (3 marks). Clarified 04 Q10 donor-specific antibody interpretation (BSHI/BTS) and 05 Q2 hourly assessment and absolute pressure trigger for consideration of urgent decompression (BOAST September 2025). Clear syndrome still requires immediate fasciotomy. Existing trees and leg illustration retained. Selected printed SRB checks included pp. 327 and 1–13. 04 Q4 waste rules still lack a dedicated SRB citation. Offline notebook and both chapters tested at 320/360/390/768/1363 px in both modes without measured overflow or SVG label collision. Live checks pending.
 
+### 27 December · 06 · surgical infections
+
+Reconciled Q1–17 including 3A–D (20 answers, HAQ pp. 4–5). Retained tetanus mechanism, clinical diagnosis, immediate airway priority and treatment dose after CDC check. Q11 added characteristic magnetic resonance finding (PMC7036743), Q14 clarified timing of repeat surgery after emergency source control (WSES–AAST, PMC8447593), Q17 added a severe skin infection example (UK MRSA guidance, PMC8210269). Targeted SRB checks included 34–42, 45, 47–52, 55–56, 60–63 and 1056 with numeral caveat. PIRO still external. Existing diagrams and trees retained. Notebook and chapter both modes passed offline overflow and label checks at 320/360/390/768/1363. Pages workflow 52119795377 for bb257bf succeeded. Live content verification pending.
+
 ### Next checkpoint
 
-Verify 01–05 recent changes live. Resume 06 Q1 tetanus mechanism and treatment, then Q2 cellulitis. Retain physical handwriting fit, individual illustration and clinical checks, SRB source exceptions and pending faculty review.
+Verify 01–06 live, then 07 Q1A ulcer definition and classification through Q1B diabetic foot, Q1C Amit Jain. Retain physical handwriting fit, individual illustration and clinical checks, SRB source exceptions and pending faculty review.
