@@ -983,6 +983,14 @@ Matched notebook blob 0437a9ef2baede021a701a4d022a2ac0191e985b at 3f981b3 before
 
 Retested 176 notebook answers plus 162 copies in all 21 standalone chapters at 320, 360, 390, 768 and 1363 CSS px, both handwriting and hybrid. All had positive article widths. No detected page or measured element overflow, SVG text collision, label outside view or label box below 10 px. Both modes used expected font families. Notebook generated all 1096 limb connectors. These measurements cover responsive layout, not physical phones, reader behaviour, visual quality of every stroke or handwritten page length. Live check of this change pending.
 
+### 27 December · Live figures and remaining exam checks
+
+696257fbb309abdcec527a94eb41dc912cb4029d deployed successfully in Pages run 52098372938. Opened all seven revised theory anchors, confirmed the 355 px figure width at desktop in both modes and checked the live standalone copies individually. Readback still 176 unique answers and 162 identical mirrors. No new clinical text or additions. All 133 h3 headings containing Management or Treatment in 131 entries have an investigations heading as first h4. This checks structure only.
+
+01 HAQ p. 2 Q1A and Q1B both alternatives reviewed for scope and emergency priorities. Targeted SRB shock section, SSC 2026, NICE NG39 and European trauma guidance. No further edits indicated by these checks. Approximate word counts including branch and flow text but excluding question, references in small elements and figures are 555 and 522. Physical 3–4 page fit remains unverified. Do not automatically cut these answers.
+
+04 Q4 and 06 Q7 retain external MPCB and PIRO study references. No dedicated entry for either topic identified in SRB index search. SRB 62–63 covers surgical site infection and anatomical classes. Verified the following page assignments independently by subject text, printed index entries and both surrounding printed numerals. Phimosis 1048 and paraphimosis 1049 between 1047 and 1050, Fournier 1056 between 1055 and 1057, flail and stove-in chest 1100 between 1099 and 1101. The four page numbers themselves remain obscured. Retain that qualification.
+
 ### Next checkpoint
 
-Confirm updated figure margins on Pages from 06 Q4 through 22 Q2. Next clinical and exam-fit verification 01 Q1A and both Q1B shock alternatives. Preserve unresolved 04 Q4 waste, 06 Q7 PIRO, obscured numerals and all earlier evidence.
+Next check 01 SAQ1 shock syndrome, starting with investigation findings by mechanism, then short answers in order for clinical completeness and realistic writing length. Use the existing audit to avoid rewriting passing material. For length prioritise 09 Q1 CEAP space, 11 Q1 melanoma and 12 Q1 burns during their chapters. Keep physical handwriting fit, individual illustration accuracy, source exceptions and faculty review pending. Responsive width tests and live 696257f checks need repeating only on changes.
