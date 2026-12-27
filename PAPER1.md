@@ -1039,6 +1039,10 @@ Workflow 52126837245 at 52c5a3b succeeded after cancellation of intermediate 09 
 
 Retained 12 Q1A–G, Q2 calculation (7200 mL, equal halves), Q3–7 including paired parts after prompt check. Selected SRB 122–132, 316–319 and 328, ABA, ANZCOR and MSD. Retained 13 Q1–5 including core versus cytology and marker limitations. SRB 269, 272–274 and NCI. Dedicated SRB Q5 oncogene section remains unconfirmed. Retained 14 Q1A/B, 2A/B and 3–6. Selected SRB 68–82, DermNet, NICE NG12 and AAOS. 15 Q1–3 matched HAQ p. 9 and reviewed ranula extent, leukoplakia and potentially malignant conditions against selected SRB 356–361, ranula literature and ADA guidance. No new images or classification trees in this pass.
 
+### 27 December · 15 Q4–10 and 16 Q1–4 · HAQ pp. 9–10
+
+15 Q4 erythroplakia, oral tongue and six-mark route reviewed. Expanded clinical T1 selection within the existing neck tree and added a separate flow for eligible perioperative pembrolizumab recipients (NCI PDQ, ASCO, FDA 12 June 2025). Q5–10 retained including both names in Q7. 16 Q1A–D, Q2–4 retained with Q3 adding an optional six-month ultrasound review (Current Trends and Controversies in the Management of Warthin Tumor, 2021). Selected SRB 339–342, 350–353, 358–360, 381–385, 393–398, 400–404 and 410–412. Existing figures and branches retained. Notebook plus both chapters passed automated local overflow and SVG label tests at 320/360/390/768/1363 px in both modes. Live check pending.
+
 ### Next checkpoint
 
-15 Q4 · HAQ p. 9. Begin with erythroplakia definition, then carcinoma tongue aetiology, features, separate investigations and treatment for 15/6 marks. Continue Q5 cleft types and repair through Q10, then 16–23 and final audit. Keep 07 and 11 physical handwritten length, all prior SRB exceptions, individual clinical and illustration checks and faculty review open. No further Pages recheck needed for the nine unchanged 07–11 answer pairs.
+Verify 15 Q4 and 16 Q3 live. Continue 17 Q1 tuberculous lymphadenitis through Q7. Retain earlier physical length, individual figure, clinical and printed page exceptions.
