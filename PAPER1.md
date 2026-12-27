@@ -827,6 +827,12 @@ Readback 176 unique entries and 162 exact mirror matches. All 101 booklet star g
 
 SAQ1 separates electrocardiography, bedside echocardiography and abdominal ultrasound. SAQ2 clarifies organ injury, perioperative coagulation and urgent control of an anastomotic leak. SAQ3A adds duration and surgical versus diffuse bleeding to the existing tree from SRB p. 113. SAQ3B adds damage-control steps and transfusion monitoring. SAQ6A adds the airway contingency after decompression and 6B separates support, haemostasis and complications. Checked selected SRB pp. 104–115, ESICM 2025, SSC 2026, NICE NG39, European major bleeding guideline and Difficult Airway Society consensus. Q4 and Q5A/B present with measurement diagram, criteria and types. Detailed independent checks for these still open. Mobile browser unavailable.
 
+### 27 December · 02 transfusion · HAQ p. 2
+
+01 b865c9f Pages workflow 52047382879 succeeded. Checked Q4 right atrial range, phlebostatic level and fluid responsiveness limitation, Q5A classic criteria, Q5B primary/secondary distinction and six systems against selected SRB 109–112, MSD pressure table, CVP review, Sepsis-3 and SOFA literature. Retained text and diagram.
+
+02 Q1A observation per pack and Q1C haemolysis work-up and renal surveillance refined. Q1B stable threshold, Q2 plasma/cryoprecipitate distinction, Q5 antibody screen and electronic issue, Q6 hyperbaric indications and untreated pneumothorax reviewed. Preserved printed gap after Q3. Q3 adds pretransfusion sampling and damage-control steps. Narrowed the massive transfusion citation to p. 118, as the section ends there. Checked selected SRB 111 and 115–119, Lifeblood monitoring, reactions, massive transfusion and compatibility guidance, NICE NG24/NG39, UHMS and NCBI contraindications. Local policies may differ. No physical fit or mobile signoff.
+
 ### Next checkpoint
 
-Verify 01 SAQ1, 2, 3 and 6 live, then 01 SAQ4 CVP technique and reference, Q5A SIRS and Q5B MODS. Continue to 02 Q1A. Preserve all prior exceptions, including narrow viewport from 01 LAQ1A and physical fit.
+Verify published 01 SAQs 1, 2, 3, 6 and 02 SAQs 1 and 3, then continue subpart audit at 03 SAQ1 hyponatraemia causes, clinical features and management. Preserve previous exceptions.
