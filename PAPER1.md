@@ -909,6 +909,12 @@ Q1 A–D anatomical and tumour branches preserved. Split preoperative checks and
 
 Q1 added baseline visual testing and urgent ethambutol toxicity review. Q2 Adson limitations retained. Q3A reinforced adult cystic metastasis exclusion, Q3B tract preserved. Q4 retained airway warning, Q5 clarified culture at drainage without delaying airway rescue. Q6A separated biochemical findings, nerve examination and genetic assessment. Q6B infant physiotherapy and Q7 anatomical tree retained. Selected SRB pp. 417, 419–421, 424–426, 428–434 and NTEP, WHO, CDC, AAO-HNS, NCBI Ludwig and paraganglioma sources. No new figure needed. Prior verification exceptions open.
 
+### 27 December · Live verification · 15–17 and initial Urology review
+
+Pages workflows 52084357770, 52084477454 and 52084568222 succeeded. Live theory.html showed 15 Q3/4/5/7 and 16 Q1/2/3. Cached navigation initially returned earlier Neck content. After reloading the ordinary 17 Q6A URL and opening Q1/3A/5 in that page all four changes appeared. Tested both modes at 1363 px, no measured overflow or SVG label collisions in sampled entries. Refreshed Neck sample had 10/10 connector pseudo-elements, two trees and three figures. Standalone neck.html fresh delivery remains to check. Main source at e61e6fe has 176 unique entries, 162 exact mirrors and 23 chapters.
+
+18 shared I/II HAQ p. 11 Q1–3 retained. Reviewed age-based familial cyst criteria, tolvaptan threshold, horseshoe anatomy and stone subparts A–D including three-mark ESWL, PCNL and emergency drainage. Selected SRB pp. 993–994 and 1005–1011, Pei PMID 18945943, KDIGO 2025, NCBI NBK431105 and EAU urolithiasis.
+
 ### Next checkpoint
 
-Verify 15–17 live. Resume 18 shared Urology, HAQ p. 11 Q1 polycystic kidney disease then Q2 horseshoe kidney. Keep earlier exceptions.
+Recheck standalone neck.html Q1 for ethambutol text after refresh. Resume 18 Q4A hydronephrosis definition, causes, pathogenesis, features, investigations and treatment then Q4B IV and retrograde pyelography. Continue through 23, then reconcile HAQ pp. 2–13. Preserve all earlier exceptions including mobile from 01 Q1A, physical length, waste and PIRO source gaps and indirect SRB pagination 1048, 1049, 1056 and 1100.
