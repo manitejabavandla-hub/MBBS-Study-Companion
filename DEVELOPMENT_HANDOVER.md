@@ -1,5 +1,9 @@
 # Development handover — 24 December 2026 IST
 
+## Six subject PYQs · deployment pending
+
+dev/reader-login 10ff0f1da624ceeb3ebc7c228f6e6b8716c8dcd5 adds app/pyqs.enc, app.js, app.css, prepare-production.cjs, build-preview.cjs and release-browser.py changes. PDF page text and vector layout for 69 pages are bundled encrypted. Surgery links Paper I, Paper II and PYQs. Other final year subjects open their PYQs directly. 68 Node tests, Wrangler dry run, mocked Chromium 390/820 all six documents and 543 existing Surgery entries passed. Physical iPad and signed-in production unverified. Next resume Cloudflare authentication and configure the private production build secret PYQ_SOURCE_KEY in mbbs-reader before updating both build and deploy pins and retrying. No plaintext sources or keys in Git. If the local release key is lost before deployment, repackage from the six original PDFs with a new key. Keep the existing notes pin and student edition.
+
 ## 28 December 2026 · Installation and founder setup release
 
 dev/reader-login c41442d adds direct Google retry after popup cancellation and uses authenticated token time for setup. 1e479270baf4496a8a61888b3b01111c4e0215f0 adds Safari and Chrome installation help on Home and Profile, hidden in standalone mode. Changed app/account.js, workspace.js and week-browser.py. Cloudflare mbbs-reader build 25495a95 successfully deployed Worker 35afb204. Live account and workspace filenames matched local. 68 Node tests, Chromium synthetic tests at 320/390/820 including guide and standalone simulation, simulated founder verification retry, provider denial and dry run passed. Real installation and founder pairing unverified. Next verify project TOTP configuration with authorized Firebase administrator access. Owner must privately pair their authenticator. Keep verified founder and recent MFA guard.
