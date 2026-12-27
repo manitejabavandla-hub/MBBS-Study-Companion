@@ -891,6 +891,12 @@ Q1 subdivided M1 by clinical versus microscopic evidence. Q2 clarified planned b
 
 12 workflow 52077869053 succeeded. 14 Q1A/B classification, presentation, complications and definitive cyst excision preserved. Q2A divided deep muscular lipomas into intermuscular and intramuscular branches per SRB p. 69. Q2B Dercum, Q3 dermoid, Q4 ganglion including differential and Q6 transillumination retained. Q5 named Love’s pin test and clarified blunt pressure. Selected SRB pp. 68–77, 80, 82 and 1058. Consulted DermNet, IDSA, NICE NG12 and PMC8597357. No new diagram in this chapter. Mobile, exam page fit and prior exceptions remain pending.
 
+### 27 December · Pages verification · 09–14 and start of 15
+
+13 workflow 52077991695 and 14 workflow 52078078566 succeeded. After refresh on the ordinary theory.html URL, all 14 tested anchors opened and contained their changes (09 Q1, 10 Q1–3, 11 Q1–2, 12 Q1/4/7, 13 Q1–3, 14 Q2A/5). Handwritten and hybrid Chrome at 1363 px showed 35 trees, connector pseudo-elements on 207/207 branches, 15 flows and 9 SVGs. No measured horizontal overflow of tested elements, SVG label box collisions or out-of-bounds labels. Source inventory at 285a9df retained 23 chapters, 176 unique IDs and 162 identical standalone articles. This is a structural check, not full clinical signoff.
+
+15 Q1 ranula and Q2 leukoplakia reviewed against p. 9, selected SRB passages pp. 357–360, PMC5771944 and American Head and Neck Society leukoplakia review. Retained the existing diagram, airway warning, operative precautions and biopsy guidance.
+
 ### Next checkpoint
 
-Verify 09–14 publication. Continue 15 Q1 ranula definition and types then management, HAQ p. 9. Carry forward prior verification exceptions.
+15 Q3 oral potentially malignant disorders · verify the clinical pattern tree and individual conditions, then Q4 erythroplakia definition and tongue carcinoma subparts, HAQ p. 9. Continue through 23 then reconcile pp. 2–13. Keep previous verification gaps including true mobile from 01 Q1A, handwritten page fit, waste and PIRO references and indirect SRB pagination 1048, 1049, 1056 and 1100.
