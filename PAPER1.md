@@ -991,6 +991,10 @@ Retested 176 notebook answers plus 162 copies in all 21 standalone chapters at 3
 
 04 Q4 and 06 Q7 retain external MPCB and PIRO study references. No dedicated entry for either topic identified in SRB index search. SRB 62–63 covers surgical site infection and anatomical classes. Verified the following page assignments independently by subject text, printed index entries and both surrounding printed numerals. Phimosis 1048 and paraphimosis 1049 between 1047 and 1050, Fournier 1056 between 1055 and 1057, flail and stove-in chest 1100 between 1099 and 1101. The four page numbers themselves remain obscured. Retain that qualification.
 
+### 27 December · 01–02 short answers · HAQ p. 2
+
+Rechecked 01 SAQs 1–6 including 3A/B, 5A/B, 6A/B and 02 Q1A–C, 2, 3, 5, 6. Preserved numbering gap. 01 SAQ1 adds one mechanism-based echocardiography tree and limitations of early haemoglobin and trauma ultrasound. 5A clarifies perfusion markers and imaging. 02 Q1C adds bacterial contamination to the acute reaction tree and explains paired cultures. No new SVG. Selected SRB pp. 104–111, 113–118 including hyperbaric oxygen p. 111. Cross-checks included ESICM, SSC, European trauma guidance, DAS, Lifeblood and NICE NG24. Offline 176 answers, 1101 connector pseudo-elements, no measured overflow or SVG label collisions in either mode at 320, 360, 390, 768 and 1363 px. Live check pending.
+
 ### Next checkpoint
 
-Next check 01 SAQ1 shock syndrome, starting with investigation findings by mechanism, then short answers in order for clinical completeness and realistic writing length. Use the existing audit to avoid rewriting passing material. For length prioritise 09 Q1 CEAP space, 11 Q1 melanoma and 12 Q1 burns during their chapters. Keep physical handwriting fit, individual illustration accuracy, source exceptions and faculty review pending. Responsive width tests and live 696257f checks need repeating only on changes.
+Verify 01 SAQ1, 5A and 02 Q1C on Pages. Continue with 03 Q1 hyponatraemia causes, clinical features and management. Keep physical handwriting fit, individual clinical and illustration checks, prior SRB exceptions and faculty review pending.
