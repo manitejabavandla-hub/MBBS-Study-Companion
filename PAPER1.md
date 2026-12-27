@@ -1021,6 +1021,10 @@ Reduced repeated examination and mechanism prose. Retained both drawings, the di
 
 Reviewed first Q1–2 then second Q1–9 including 5A–D and 7A/B. Strengthened Rutherford II arterial versus venous signals (PMC6363542), clarified NICE NG156 repair selection and emergency assessment, added hepatic screening indication per AAP infantile haemangioma guidance. Existing trees and drawings retained. Selected SRB 172–177, 184–187, 189–196, 201, 205–209 and 212–213. Hamartoma management still externally sourced. Local notebook and chapter layout checks passed both modes at 320/360/390/768/1363 px.
 
+### 27 December · 09 · HAQ p. 7
+
+Rechecked Q1A–F and Q2–5. Preserved full CEAP, anatomy and operative flows. Q2 separates Wells branches from shared delays and anticoagulation cautions per NICE NG158. Four fewer connector elements after pooling repeated instructions. SRB selected pp. 214–234, Q5 cutdown still external. Notebook and chapter passed both local modes across five widths. 07 and 08 Pages workflows succeeded, direct readback pending.
+
 ### Next checkpoint
 
-Check 07 Q1 and 08 Q2, second group Q5 and Q7 on Pages. Continue 09 Q1A–F varicose veins and Q2–5. Preserve pending physical fit, individual clinical and figure checks and SRB exceptions.
+Verify 07–09 recent changes live. Continue 10 Q1 lymphoedema to Q5 chyluria. Retain the earlier source and exam fit exceptions.
