@@ -1,4 +1,4 @@
-import {lease,dualLease,overlapSchema} from './journal.mjs';
+import {lease,unrestrictedLease,dualLease,overlapSchema} from './journal.mjs';
 import {founder,studyRequest,sampleReading} from './study-service.mjs';
 import {firebaseIdentity} from './identity.mjs';
 
@@ -26,6 +26,7 @@ async function ensureSamples(db){
 const initialized=new WeakSet();
 export async function serve(request,env,pack,transport=fetch){
   const paired=env.TEST_ONLY||env.FULL_READER===true||env.PRIVATE_BETA===true;
+  const unlimited=env.FULL_READER===true&&env.UNLIMITED_BROWSERS===true;
   let step='request';
   function reject(status,code){
     const response=reply(status);
@@ -103,19 +104,20 @@ export async function serve(request,env,pack,transport=fetch){
     }
     step='lease';
     if(env.READER_LEASES==='enabled'&&key==='open'&&!request.headers.get('x-installation'))return reject(403,'storage');
-    if(paired&&env.READER_LEASES==='enabled'&&key==='open'&&!initialized.has(env.STUDY_DB)){
+    if(!unlimited&&paired&&env.READER_LEASES==='enabled'&&key==='open'&&!initialized.has(env.STUDY_DB)){
       await env.STUDY_DB.prepare(overlapSchema).run();
       initialized.add(env.STUDY_DB);
     }
     let access='allowed';
     if(env.READER_LEASES==='enabled'&&!['erase-progress','reset-browsers'].includes(key)){
       const device=request.headers.get('x-installation');
-      access=paired?await dualLease(env.STUDY_DB,identity.uid,device,key==='open'):
+      access=unlimited?await unrestrictedLease(env.STUDY_DB,identity.uid,device,key==='open'):
+        paired?await dualLease(env.STUDY_DB,identity.uid,device,key==='open'):
         await lease(env.STUDY_DB,identity.uid,device,key==='open')?'allowed':'denied';
     }
     if(access!=='allowed'){
       if(access==='ended')return reject(403,'overlap-ended');
-      if(key!=='open')return reply(403);
+      if(unlimited||key!=='open')return reply(403);
       const blocked=reply(403);
       blocked.headers.set('X-Reader-Recovery','available');
       return blocked;
@@ -140,8 +142,8 @@ export async function serve(request,env,pack,transport=fetch){
     if(key==='open'){
       const response=reply(200,JSON.stringify(pack.catalog));
       if(insights)response.headers.set('X-Insights','optional');
-      if(paired&&env.READER_LEASES==='enabled')response.headers.set('X-Overlap','1800');
-      if(env.READER_LEASES==='enabled')response.headers.set('X-Leases','enabled');
+      if(!unlimited&&paired&&env.READER_LEASES==='enabled')response.headers.set('X-Overlap','1800');
+      if(!unlimited&&env.READER_LEASES==='enabled')response.headers.set('X-Leases','enabled');
       if(env.TEST_ONLY&&env.FRIENDS_PILOT==='enabled'&&env.READER_LEASES==='enabled')response.headers.set('X-Friends','enabled');
       if(env.STUDY_DB&&env.STUDY_PILOT==='enabled')response.headers.set('X-Study',founder(env,identity)?'founder':env.FOUNDER_DIGEST&&identity.uid===env.FOUNDER_UID?'founder-locked':'student');
       return response;

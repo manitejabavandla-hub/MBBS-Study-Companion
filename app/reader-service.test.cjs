@@ -379,3 +379,26 @@ test('production-style founder pin matches verified UID and email, requires fres
   assert.equal((await read('overview',{env,user})).status,403);
   assert.equal(env.FOUNDER_UID,undefined);
 });
+
+test('unlimited production browsers remain active beyond 30 minutes and respect resets',async t=>{
+  const db=new (require('node:sqlite').DatabaseSync)(':memory:');t.after(()=>db.close());
+  db.exec(require('node:fs').readFileSync(__dirname+'/study.sql','utf8'));
+  let clock=now;db.function('unixepoch',()=>clock);
+  const env={FULL_READER:true,UNLIMITED_BROWSERS:true,READER_LEASES:'enabled',STUDY_DB:{
+    prepare(sql){const s=db.prepare(sql);return {bind:(...a)=>({first:()=>s.get(...a),run:()=>({meta:s.run(...a)})})}},
+    batch:qs=>qs.map(q=>q.run())}};
+  const devices=Array.from({length:6},()=>crypto.randomUUID());
+  for(const installation of devices){
+    const r=await read('open',{installation,env});
+    assert.equal(r.status,200);
+    for(const h of ['X-Leases','X-Overlap','X-Reader-Recovery'])assert.equal(r.headers.get(h),null);
+  }
+  for(let i=0;i<32;i++){
+    clock+=60;
+    for(const installation of devices)assert.equal((await read('pulse',{installation,env})).status,204);
+  }
+  for(const installation of devices)assert.equal((await read(page,{installation,env})).status,200);
+  assert.equal((await read(page,{installation:crypto.randomUUID(),env})).status,403);
+  db.prepare('INSERT INTO reader_resets VALUES (?,?)').run('student',clock);
+  assert.equal((await read('open',{installation:devices[0],env})).status,401);
+});

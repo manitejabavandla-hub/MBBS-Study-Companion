@@ -73,6 +73,20 @@ export async function lease(db,owner,installation,open){
 export const overlapSchema=`CREATE TABLE IF NOT EXISTS reader_overlap (
   owner TEXT PRIMARY KEY, older TEXT NOT NULL, newer TEXT NOT NULL, deadline INTEGER NOT NULL
 )`;
+// Keep presence and revocation checks without a browser cap or overlap clock.
+export async function unrestrictedLease(db,owner,installation,open){
+  if(!db||!uuid(installation))return 'denied';
+  if(open){
+    await db.batch([
+      db.prepare('DELETE FROM browsers WHERE owner=? AND expires<=unixepoch()').bind(owner),
+      db.prepare('INSERT OR REPLACE INTO browsers VALUES (?,?,unixepoch()+90)').bind(owner,installation)
+    ]);
+    return 'allowed';
+  }
+  const result=await db.prepare('UPDATE browsers SET expires=unixepoch()+90 WHERE owner=? AND installation=? AND expires>unixepoch()').bind(owner,installation).run();
+  return result.meta.changes===1?'allowed':'denied';
+}
+
 export async function dualLease(db,owner,installation,open){
   if(!db||!uuid(installation))return 'denied';
   const q=(sql,...args)=>db.prepare(sql).bind(owner,...args);
