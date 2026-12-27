@@ -1007,6 +1007,12 @@ Reviewed 04 Q1–10 including 5A/B and 6A/B, and 05 Q1A–C (4+5+6), Q2 and Q3 (
 
 Reconciled Q1–17 including 3A–D (20 answers, HAQ pp. 4–5). Retained tetanus mechanism, clinical diagnosis, immediate airway priority and treatment dose after CDC check. Q11 added characteristic magnetic resonance finding (PMC7036743), Q14 clarified timing of repeat surgery after emergency source control (WSES–AAST, PMC8447593), Q17 added a severe skin infection example (UK MRSA guidance, PMC8210269). Targeted SRB checks included 34–42, 45, 47–52, 55–56, 60–63 and 1056 with numeral caveat. PIRO still external. Existing diagrams and trees retained. Notebook and chapter both modes passed offline overflow and label checks at 320/360/390/768/1363. Pages workflow 52119795377 for bb257bf succeeded. Live content verification pending.
 
+### 27 December · Live readback at 5dc4f44 and 07 Q1 scope
+
+Pages run 52119973055 succeeded. After refresh the published notebook opened all 11 recent anchors with expected text (01 SAQ1 and 5A, 02 SAQ1, 03 Q2A/3/5, 04 Q10, 05 Q2, 06 Q11/14/17). Checked all eight corresponding standalone entries. Live at 1363 px in both modes, 11 trees, 59 connector pseudo-elements, two SVGs, four flows and no measured horizontal overflow in inspected elements. Mobile widths tested locally only. Main readback 176 unique IDs, all 162 standalone articles identical.
+
+07 HAQ p. 5 Q1A–C mapped, classification branches present. Selected SRB pp. 15–28, IWGDF/IDSA and external three-group Amit Jain classification checked. Dedicated SRB passage for Q1C still unconfirmed. About 810 whitespace tokens including headings, question, artwork labels and symbols warrant an exam-length review before deciding on any cuts.
+
 ### Next checkpoint
 
-Verify 01–06 live, then 07 Q1A ulcer definition and classification through Q1B diabetic foot, Q1C Amit Jain. Retain physical handwriting fit, individual illustration and clinical checks, SRB source exceptions and pending faculty review.
+07 Q1B diabetic foot · assess writing time and page space for clinical features and investigations in the combined 15-mark Q1A–C. Keep emergency priorities, diagrams, both classifications and explicit 3-mark Q1C. Then Q2 trophic ulcer (3 marks), Q3–5 and 08–23 in order. Do not restart 01–06 or republish unchanged answers. Retain physical handwriting fit, individual illustration and clinical checks, SRB source exceptions and pending faculty review.
