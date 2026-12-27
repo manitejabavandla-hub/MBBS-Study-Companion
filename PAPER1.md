@@ -915,6 +915,10 @@ Pages workflows 52084357770, 52084477454 and 52084568222 succeeded. Live theory.
 
 18 shared I/II HAQ p. 11 Q1–3 retained. Reviewed age-based familial cyst criteria, tolvaptan threshold, horseshoe anatomy and stone subparts A–D including three-mark ESWL, PCNL and emergency drainage. Selected SRB pp. 993–994 and 1005–1011, Pei PMID 18945943, KDIGO 2025, NCBI NBK431105 and EAU urolithiasis.
 
+### 27 December · 18 Q4–8 · shared Urology
+
+HAQ 11. Retained Q4A imaging and urgent drainage, Q4B both contrast routes, existing trees and labelled kidney. Clarified Q5 optic toxicity, Q6 biopsy staging, Q7 adjuvant selection and Q8 leak and restenosis. Selected SRB 986–987, 998–1004, 1012–1016. Checked EAU, NCI PDQ, NTEP, BAUS, RadiologyInfo and Hopkins. No new figures. Live and layout pending.
+
 ### Next checkpoint
 
-Recheck standalone neck.html Q1 for ethambutol text after refresh. Resume 18 Q4A hydronephrosis definition, causes, pathogenesis, features, investigations and treatment then Q4B IV and retrograde pyelography. Continue through 23, then reconcile HAQ pp. 2–13. Preserve all earlier exceptions including mobile from 01 Q1A, physical length, waste and PIRO source gaps and indirect SRB pagination 1048, 1049, 1056 and 1100.
+Recheck neck Q1 ethambutol and 18 live. Resume 19 Q1 stone types, symptoms, tests and treatment. Retain earlier pending gates including mobile from 01 Q1A, handwriting length, waste and PIRO source gaps and indirect SRB pagination 1048, 1049, 1056 and 1100. Reconcile HAQ pp. 2–13 after 23.
