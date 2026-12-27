@@ -455,14 +455,31 @@ async function request(key,payload){
   }
   return response;
 }
+// An expired browser lease needs a new authorized open. Keep the current route.
+function resumeOnline(){
+  if(ended)return;
+  ended=true;
+  document.documentElement.dataset.ended='';
+  document.body.replaceChildren();
+  const reload=()=>location.reload();
+  if(navigator.onLine)return reload();
+  document.documentElement.removeAttribute('data-locked');
+  const message=document.createElement('p'),retry=document.createElement('button');
+  message.textContent='Reading paused. Your notes will reopen when you reconnect.';
+  message.setAttribute('role','status');
+  retry.textContent='Retry';retry.onclick=reload;
+  document.body.append(message,retry);
+  addEventListener('online',reload,{once:true});
+}
 async function pulse(){
   if(!owner||ended||checking||document.hidden)return;
+  if(!navigator.onLine||Date.now()>=validUntil)return resumeOnline();
   checking=true;
   try{
-    if(!navigator.onLine||(await request('pulse')).status!==204)throw Error();
+    if((await request('pulse')).status!==204)throw Error();
     validUntil=Date.now()+90000;
     if(!document.hidden)document.documentElement.removeAttribute('data-locked');
-  }catch{lock()}finally{checking=false}
+  }catch{if(!navigator.onLine)resumeOnline();else lock()}finally{checking=false}
 }
 async function openReader(){
   const user=auth.currentUser;
@@ -512,7 +529,11 @@ async function openReader(){
   globalThis.readerPrefix='mbbs-account-'+scope+'-';
   globalThis.readCategory=async key=>{
     if(!/^pages\/[\w-]+\.json$/.test(key))throw Error();
-    try{return await request(key)}catch(error){lock();throw error}
+    try{return await request(key)}catch(error){
+      if(!navigator.onLine)resumeOnline();
+      else if(!['TimeoutError','TypeError'].includes(error.name)||Date.now()>=validUntil)lock();
+      throw error;
+    }
   };
   const meta=document.createElement('meta');
   meta.name='reader-scope';meta.content=scope;document.head.append(meta);
@@ -523,14 +544,14 @@ async function openReader(){
   globalThis.manageAccount=manageAccount;
   document.getElementById('profile').onclick=manageAccount;
   const hide=()=>document.documentElement.dataset.locked='';
-  addEventListener('offline',lock);
+  addEventListener('offline',resumeOnline);
   addEventListener('pagehide',hide);
   addEventListener('pageshow',pulse);
   document.addEventListener('visibilitychange',()=>document.hidden?hide():pulse());
   validUntil=Date.now()+90000;
   setInterval(()=>{
     if(ended||document.hidden)return;
-    if(Date.now()>validUntil)return lock();
+    if(Date.now()>validUntil)return resumeOnline();
     if(Date.now()>validUntil-30000)pulse();
   },5000);
   try{

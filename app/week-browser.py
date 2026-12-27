@@ -5,7 +5,14 @@ from playwright.sync_api import sync_playwright,expect
 root=Path(__file__).parent/'.synthetic'
 pack=json.loads((root/'fixture.json').read_text())
 cloud={'version':0,'data':{}}
+journal={'version':0,'data':{}}
 def route(r):
+    if r.request.url.endswith('/reader/journal'):return r.fulfill(json=journal)
+    if r.request.url.endswith('/reader/save-journal'):
+        payload=r.request.post_data_json
+        assert payload['version']==journal['version']
+        journal.update(version=journal['version']+1,data=payload['data'])
+        return r.fulfill(json={'version':journal['version']})
     if r.request.url.endswith('/reader/progress'):return r.fulfill(json=cloud)
     if r.request.url.endswith('/reader/save-progress'):
         data=r.request.post_data_json
@@ -94,7 +101,19 @@ with sync_playwright() as pw:
             peer.evaluate("location.hash='student'")
             sync(peer)
             assert 'day-demo1-LAQ1' not in cloud['data']
+            p.evaluate('''write("ink-v1-demo1-LAQ1",JSON.stringify([{id:crypto.randomUUID(),version:crypto.randomUUID(),body:"Synthetic annotation",style:"yellow",quote:"Demo",start:0,left:"",right:"",lines:[]}]))''')
+            for tab in (p,peer):
+                tab.get_by_text('Enable automatic sync').click()
+                if tab==peer:tab.get_by_text("Keep cloud copy").click()
+                expect(tab.get_by_text('Notebook synced',exact=False)).to_be_visible()
+            assert 'Synthetic annotation' in peer.evaluate("read('ink-v1-demo1-LAQ1')")
             peer.close()
+        go('surgery/1/demo1/LAQ','.rating')
+        p.context.set_offline(True)
+        expect(p.get_by_text('Reading paused.',exact=False)).to_be_visible()
+        expect(p.locator('.question')).to_have_count(0)
+        p.context.set_offline(False)
+        p.locator('.rating').first.wait_for(timeout=8000)
         assert not errors,errors
         print('PASS',width)
         p.close()
