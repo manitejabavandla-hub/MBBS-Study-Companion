@@ -927,6 +927,10 @@ HAQ 11 Q1–6 including both parts of 3 and 4, eight IDs. Selected SRB 1019–10
 
 Verified SRB 1029–1030 on diverticula and added reference. HAQ 12 prostate all four entries reviewed against selected SRB 1032–1036, 1047, EAU male lower urinary tract guidance, NICE CG97 and NCI. Clarified progression risk, postoperative checks and prostate-specific antigen monitoring. Retained existing trees and resection diagram. Live and layout pending.
 
+### 27 December · 21 · genital and scrotal conditions
+
+HAQ 12 all 13 entries including both Q2s, Q5 A/B and Q8 A/B. Retained 3 diagrams, operative sequences and classification trees. Clarified occult node staging, cultures and epididymitis follow-up. EAU paediatric, penile and testicular cancer, infections, CDC STI guidance. Targeted SRB 1050–55, 1057–64, 1066, 1068–75 including visible 1069. Index-only page labels 1048, 1049 and 1056 remain indirect. Live and layout pending.
+
 ### Next checkpoint
 
-Check 17 Q1 standalone and 18–20 live. Resume 21 Q1 phimosis, both questions numbered 2, then Q3–11. Retain earlier pending gates including mobile from 01 Q1A, handwriting length, waste and PIRO source gaps and indirect SRB pagination 1048, 1049, 1056 and 1100. Reconcile HAQ pp. 2–13 after 23.
+Check 17 Q1 standalone and 18–21 live. Resume 22 Q1 flail and stove-in chest. Retain earlier pending gates including mobile from 01 Q1A, handwriting length, waste and PIRO source gaps and indirect SRB pagination 1048, 1049, 1056 and 1100. Reconcile HAQ pp. 2–13 after 23.
