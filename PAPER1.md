@@ -847,6 +847,12 @@ Verified successful Pages runs 52047382879 (b865c9f), 52047509625 (dbf09f4), 520
 
 05 HAQ p. 4 · Q1A/B/C retains 4+5+6 with classification, overlapping phases and separate local/systemic branches. Q2 immediate decompression and Q3 scar margins reviewed. SRB pp. 1–13 selected, BOAST 2025 and DermNet. Six trees and three existing diagrams retained. 06 p. 4 Q1 tetanus cause, transmission, toxin mechanism, clinical features, immediate care and complications including 6-mark option, Q2 cellulitis and Q3A–D abscess topics checked for coverage. Selected SRB pp. 34–36, 38–42, 47–50, CDC tetanus, NICE NG141, IDSA skin infection and WHO nodal TB guidance. Selected checks only. No new claims of full diagram or operative accuracy.
 
+### 27 December · 06 Q4–17 · HAQ pp. 4–5
+
+Q4 added original section through connected pus cavities and drainage flow, Q11 distinguished antibacterial and antifungal examples, Q14 added anti-MRSA coverage, testicular preservation and indications for diversion, Q15 clarified the UK trauma standard for starting reperfusion. Reviewed Q5 erysipelas, Q6 emergency debridement, Q7 SSI versus PIRO, Q8 gas gangrene including patterns and management, Q9–10 nail fold versus pulp, Q12 ingrowing nail, Q13 exposure, Q16 Hurley staging and Q17 resistance testing. Preserved existing category depths and Q6 6/3 distinction.
+
+Selected SRB sections pp. 37, 44–46, 50–52, 55–56, 60–63, 67, 149–151, 159–160, 199–200 and 1056–1057. P. 199 names both traumatic categories, details of vascular intervention rely on BOAST June 2026. Checks included IDSA, CDC, NICE, WHO, AAFP, EAU, WSES–AAST, DermNet and occupational HIV guidance. Earlier Q7 PIRO and obscured numeral limitations remain.
+
 ### Next checkpoint
 
-Continue 06 Q4 carbuncle, beginning with aetiopathology, then clinical features and treatment. Follow HAQ pp. 4–5 including continuation. Keep open previous exceptions including 04 Q4 and 06 Q7 SRB, 1048/1049/1056/1100 numerals, 04 Q7 and Q10 clinical sources, physical writing fit, remaining links and mobile at 01 LAQ1A onward. Do not regenerate verified articles.
+Verify 06 SAQ4/11/14/15 on Pages, then 07 Q1A definition and classification followed by B diabetic foot and C Amit Jain. Keep earlier source, mobile and physical fit checks open.
