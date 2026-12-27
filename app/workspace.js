@@ -213,6 +213,16 @@ globalThis.study=(()=>{
     const countdown=days===null?'Set your exam date':days<0?'Update your exam date':days===0?'Exam day':days+' days to your exam';
     const panel=el('section','','studyPanel');
     view.append(el('small',key==='home'?'STUDY PROGRESS':'MBBS COMPANION','context'),el('h1',key==='home'?'Your week':names[key]),panel);
+    if((key==='home'||key==='student')&&!navigator.standalone&&!matchMedia('(display-mode: standalone)').matches){
+      const guide=el('details','','installGuide');
+      guide.append(el('summary','Add to Home Screen'),
+        el('strong','iPhone or iPad · Safari'),
+        el('p','Open this page in Safari. Tap Share (the square with an up arrow), then Add to Home Screen. Scroll down if needed. Turn on Open as Web App if shown, then tap Add.'),
+        el('strong','Android · Chrome'),
+        el('p','Open this page in Chrome. Tap ⋮, then Add to Home screen. Choose Install if offered, or Create shortcut, and confirm.'),
+        el('small','Open the MBBS icon to study. You may need to sign in once there. Reading still requires internet. Your existing local notes stay in this browser.'));
+      panel.append(guide);
+    }
     if((catalog.personalCopy||catalog.studentEdition)&&items.length&&['due','notebook'].includes(key)){
       const topics=el('details');
       topics.append(el('summary','Personal study topics · '+items.length));
