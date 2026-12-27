@@ -1043,6 +1043,10 @@ Retained 12 Q1A–G, Q2 calculation (7200 mL, equal halves), Q3–7 including pa
 
 15 Q4 erythroplakia, oral tongue and six-mark route reviewed. Expanded clinical T1 selection within the existing neck tree and added a separate flow for eligible perioperative pembrolizumab recipients (NCI PDQ, ASCO, FDA 12 June 2025). Q5–10 retained including both names in Q7. 16 Q1A–D, Q2–4 retained with Q3 adding an optional six-month ultrasound review (Current Trends and Controversies in the Management of Warthin Tumor, 2021). Selected SRB 339–342, 350–353, 358–360, 381–385, 393–398, 400–404 and 410–412. Existing figures and branches retained. Notebook plus both chapters passed automated local overflow and SVG label tests at 320/360/390/768/1363 px in both modes. Live check pending.
 
+### 27 December · 17 and 18 · HAQ pp. 10–11
+
+17 Q1–7 including 3A/B and 6A/B, 18 Q1–8 including both stone procedures and both pyelography routes. Added immediate ethambutol withholding and urgent specialist assessment for suspected optic toxicity in 17 Q1 and 18 Q5 (BTS clinical statement PMC9021811). 18 Q3 added NICE NG118 imaging timing with urgent drainage priority and a six-mark route. Selected SRB 419–421, 424–426, 428–434, 986–987, 994–996, 998–1017. No new branches or figures. Local notebook and both chapters passed automated overflow and SVG text checks in both modes at all five widths. Pages workflow 52133837728 succeeded for 15–16.
+
 ### Next checkpoint
 
-Verify 15 Q4 and 16 Q3 live. Continue 17 Q1 tuberculous lymphadenitis through Q7. Retain earlier physical length, individual figure, clinical and printed page exceptions.
+Verify 15–18 live, then 19 Q1 vesical calculus through Q6 and 20 Q1A–3. Preserve outstanding physical length, printed page and review exceptions.
