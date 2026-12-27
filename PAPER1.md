@@ -875,6 +875,10 @@ Selected SRB sections pp. 37, 44–46, 50–52, 55–56, 60–63, 67, 149–151,
 
 Q1 D added bypass thrombosis and loss of patency. Q2 retained histology, staging, excision biopsy and risk-adapted treatment, added relapse and late effects follow-up. Q3 added tumour lysis prevention and monitoring. Q4 limited nodulectomy retained against WHO and the Ethiopian study. Q5 three-mark answer retained. Checked selected passages within SRB pp. 242–257, NCI, FDA, eviQ, PMC8143942 and PMC7366404. Modern bypass care and podoconiosis surgery rely on external sources. Trees and two existing diagrams retained. Prior source, mobile, physical length and deployment checks remain open.
 
+### 27 December · 11 · Skin tumours · HAQ p. 7
+
+Q1 retained aetiology, clinical patterns, diagnostic versus definitive excision, Breslow and excision diagrams and staging trees. Clarified limits of observation and early versus late nodal morbidity. Q2 kept 3/6 mark distinction and clarified representative sampling and limits of dressings. Q3–5 checked rodent ulcer, precursors versus in situ malignancy and cutaneous squamous cancer margins. Targeted SRB pp. 280–285, 288–295, ESMO, NICE NG14, NCBI Marjolin, BAD and AAD. No new visual needed in this pass. Physical fit, mobile and full publication checks open.
+
 ### Next checkpoint
 
-Check 09 Q1 canonical URL and 10 Q1–3 deployment. Resume 11 Q1 melanoma aetiology, presentation and management. Preserve earlier exceptions.
+Verify 09–11 live. Continue 12 Q1A definition and classification on p. 8, then Q1B immediate care. Carry all earlier verification gaps.
