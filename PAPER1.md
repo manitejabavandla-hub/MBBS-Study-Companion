@@ -995,6 +995,10 @@ Retested 176 notebook answers plus 162 copies in all 21 standalone chapters at 3
 
 Rechecked 01 SAQs 1–6 including 3A/B, 5A/B, 6A/B and 02 Q1A–C, 2, 3, 5, 6. Preserved numbering gap. 01 SAQ1 adds one mechanism-based echocardiography tree and limitations of early haemoglobin and trauma ultrasound. 5A clarifies perfusion markers and imaging. 02 Q1C adds bacterial contamination to the acute reaction tree and explains paired cultures. No new SVG. Selected SRB pp. 104–111, 113–118 including hyperbaric oxygen p. 111. Cross-checks included ESICM, SSC, European trauma guidance, DAS, Lifeblood and NICE NG24. Offline 176 answers, 1101 connector pseudo-elements, no measured overflow or SVG label collisions in either mode at 320, 360, 390, 768 and 1363 px. Live check pending.
 
+### 27 December · 03 · nutrition and acid–base balance
+
+HAQ p. 3 Q1–6, including both parts of 2 and 4. Resumed the previously tested edits after matching notebook and chapter SHAs. Added Q2A severe potassium threshold, Q3 monitoring frequency for refeeding risk, Q5 time-limited nasogastric option. No new figures or trees. Selected SRB 87–100, NICE CG32 and CG174, UKKA, NHS SPS, MSD and hyponatraemia guidance. Offline width checks in both modes at 320, 360, 390, 768 and 1363 px on both pages showed no measured overflow or SVG label clashes. Live check pending.
+
 ### Next checkpoint
 
-Verify 01 SAQ1, 5A and 02 Q1C on Pages. Continue with 03 Q1 hyponatraemia causes, clinical features and management. Keep physical handwriting fit, individual clinical and illustration checks, prior SRB exceptions and faculty review pending.
+Verify 01 SAQ1, 5A, 02 Q1C and 03 Q2A, 3 and 5 live. Continue 04 Q1 audit cycle through Q10, then 05 Q1A wound classification. Retain physical handwriting fit, individual illustration and clinical checks, SRB source exceptions and pending faculty review.
