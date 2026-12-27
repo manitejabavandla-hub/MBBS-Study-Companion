@@ -1,5 +1,9 @@
 # Development handover — 24 December 2026 IST
 
+## 28 December 2026 · Founder setup dialog
+
+Live reader ea38dd9244ee83cbf5a515f0d14bba0bbd06aace via Cloudflare f2300715. Verified new account and workspace filenames on production. Immediate modal, recent Google verification for older Google sessions, setup survives app switching within the active lease, two-minute key expiry, sanitized Firebase errors. 18 Node tests and synthetic Chromium suite passed including blocked provider and mock enrollment. Firebase admin console signed out. Firebase TOTP project configuration and actual private pairing remain unverified. Never request setup keys or codes. No billing or medical changes.
+
 ## 28 December 2026 · Three-phase reader release
 
 Live https://mbbs-reader.manitejabavandla.workers.dev/app/ build cbc21b59 pinned to dev/reader-login 4286240d34cfdc5b20231f0af82bb5095bdb4792. Live account, workspace and app scripts matched byte for byte. Signed-out open and overview returned 401. Same student edition ee22459, 55 chapters / 101 pages. Earlier milestones 8f3b646 reconnect and sync, 17a6df5 account ID and founder resources, 8485ef8 verified UID/email digest plus MFA and optional aggregate metrics. Founder Profile shows locked until Firebase TOTP enrollment and recent verified MFA. Verify provider support before changing project settings. No billing. Opt-in samples use existing D1 with lazy table creation, monitor write limits. Focus mode, spacing, bookmark filters and viewer changes. 18 Node tests and synthetic Chromium at 320/390/820 passed including simulated multi-browser annotation conflict and recovery, offline reconnect, mock enrollment and MFA. Median simulated startup 181 ms and LAQ 91.5 ms (8 runs). Pending real device and signed-in production validation, actual Firebase TOTP availability and dashboard data. No medical edits.
