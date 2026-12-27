@@ -1,5 +1,11 @@
 # MBBS Study Companion project handover
 
+## 28 December 2026 · Reader upgrade verified locally
+
+dev/reader-login b7ef7c7f3d13f473c0ffe1a5d65aa70fa510b55e includes 0dc5a5e unlimited production access for verified accounts, with no shared 30-minute sign-out. No account resets or data migration needed. app/reader-service.test.cjs covers two active legacy registrations plus overlap, a third open, six readers for 32 simulated minutes and reset enforcement. app/account.js fixes the undefined sample in the legacy manual reset action. app/owner-browser.py checks three contexts, reload and logout isolation. app/build-preview.test.cjs and app/navigation.test.cjs now validate expected Firebase preloads, hidden account ID disclosure and realistic document root.
+
+68 Node tests passed. Chromium with local Firebase Auth Emulator and mocked reader passed three contexts, logout isolation, Google demo, email verification, staging reset and a separate persistent-profile browser restart before and after logout. Synthetic week/founder at 320/390/820 and release check 543 questions at 390/820 passed. Wrangler student dry run passed. WebKit download blocked. No remote user tests. Next check the live mbbs-reader build pin against this commit and deploy if needed. Keep student content pin and database unchanged. No automatic expiry specified. Before reintroducing caps, reconcile legacy overlap and excess registrations. Do not roll back to capped code blindly.
+
 ## 28 December 2026 · Concurrent reading
 
 Candidate dev/reader-login 0dc5a5e2f009b915006b7c25078ec4cc8640353e enables UNLIMITED_BROWSERS in production entry. No cap, overlap timeout or slot UI for this mode. Keeps 90-second renewable presence, Firebase checks and resets. Expired presence rows pruned per account on open. Legacy staging remains capped. Before restoring caps reconcile active registrations and old overlap records. Synthetic build and 19 Node tests passed including six simulated browsers for 32 minutes. Browser suite and Cloudflare deployment pending. No production configuration change.
