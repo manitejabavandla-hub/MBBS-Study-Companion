@@ -887,6 +887,10 @@ Q1 retained aetiology, clinical patterns, diagnostic versus definitive excision,
 
 Q1 subdivided M1 by clinical versus microscopic evidence. Q2 clarified planned biopsy tract removal for suspected sarcoma. Q3 added original needle and superficial nodule section, rendered separately at width 320. Q4 marker applications and Q5 three-mark oncogene answer retained. Targeted SRB pp. 255, 269–270, 272–274, 536 and 837. Checked UICC, SEER, UK sarcoma guidance, ATA and NCI. Earlier verification caveats still apply.
 
+### 27 December · 14 · Swellings · HAQ p. 9
+
+12 workflow 52077869053 succeeded. 14 Q1A/B classification, presentation, complications and definitive cyst excision preserved. Q2A divided deep muscular lipomas into intermuscular and intramuscular branches per SRB p. 69. Q2B Dercum, Q3 dermoid, Q4 ganglion including differential and Q6 transillumination retained. Q5 named Love’s pin test and clarified blunt pressure. Selected SRB pp. 68–77, 80, 82 and 1058. Consulted DermNet, IDSA, NICE NG12 and PMC8597357. No new diagram in this chapter. Mobile, exam page fit and prior exceptions remain pending.
+
 ### Next checkpoint
 
-Verify published 09–13 and resume 14 Q1A cyst classification then Q1B clinical features, complications and management on HAQ p. 9. Preserve earlier mobile, source and exam fit exceptions.
+Verify 09–14 publication. Continue 15 Q1 ranula definition and types then management, HAQ p. 9. Carry forward prior verification exceptions.
