@@ -833,6 +833,10 @@ SAQ1 separates electrocardiography, bedside echocardiography and abdominal ultra
 
 02 Q1A observation per pack and Q1C haemolysis work-up and renal surveillance refined. Q1B stable threshold, Q2 plasma/cryoprecipitate distinction, Q5 antibody screen and electronic issue, Q6 hyperbaric indications and untreated pneumothorax reviewed. Preserved printed gap after Q3. Q3 adds pretransfusion sampling and damage-control steps. Narrowed the massive transfusion citation to p. 118, as the section ends there. Checked selected SRB 111 and 115–119, Lifeblood monitoring, reactions, massive transfusion and compatibility guidance, NICE NG24/NG39, UHMS and NCBI contraindications. Local policies may differ. No physical fit or mobile signoff.
 
+### 27 December · 03 · HAQ p. 3
+
+02 dbf09f4 workflow 52047509625 succeeded. Reviewed all eight 03 entries against p. 3. Q1 retains modern sodium definition and risk-specific limits. Q2A remains 3 marks. Q2B extends glucose surveillance for repeat insulin doses under UKKA July 2026. Q3 checked refeeding precautions. Q4A clarifies urgent angiography and findings, peritonitis priority, second look after revascularisation and complications. Q4B retains urine chloride distinction. Q5 adds NICE duration for considering gastrostomy. Q6 five Rs retained. Checked SRB selected pp. 87–100, narrowed alkalosis and acidosis sections to pp. 90 and 91 respectively. Sources include European hyponatraemia guidance, NHS SPS, UKKA, NICE CG32/CG174, MSD acid-base guidance and WSES 2022. Individual operative illustration accuracy and physical length still pending.
+
 ### Next checkpoint
 
-Verify published 01 SAQs 1, 2, 3, 6 and 02 SAQs 1 and 3, then continue subpart audit at 03 SAQ1 hyponatraemia causes, clinical features and management. Preserve previous exceptions.
+Verify live 01 SAQ1/2/3/6, 02 SAQ1/3, 03 Q2B/4A/4B/5 then continue 04 VSAQ1 audit cycle. Keep previous exceptions and 01 LAQ1A mobile checkpoint.
