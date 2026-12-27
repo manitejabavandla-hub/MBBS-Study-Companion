@@ -919,6 +919,10 @@ Pages workflows 52084357770, 52084477454 and 52084568222 succeeded. Live theory.
 
 HAQ 11. Retained Q4A imaging and urgent drainage, Q4B both contrast routes, existing trees and labelled kidney. Clarified Q5 optic toxicity, Q6 biopsy staging, Q7 adjuvant selection and Q8 leak and restenosis. Selected SRB 986–987, 998–1004, 1012–1016. Checked EAU, NCI PDQ, NTEP, BAUS, RadiologyInfo and Hopkins. No new figures. Live and layout pending.
 
+### 27 December · 19 · bladder and urethra
+
+HAQ 11 Q1–6 including both parts of 3 and 4, eight IDs. Selected SRB 1019–1027, 1040–1044. Q3A dedicated textbook page pending. EAU stones, cancer, trauma, strictures and paediatric guidance, FDA and AUA. Clarified observation, surveillance and leak testing. Added original urethrogram detail in Q5. Existing trees retained. Layout and live pending.
+
 ### Next checkpoint
 
-Recheck neck Q1 ethambutol and 18 live. Resume 19 Q1 stone types, symptoms, tests and treatment. Retain earlier pending gates including mobile from 01 Q1A, handwriting length, waste and PIRO source gaps and indirect SRB pagination 1048, 1049, 1056 and 1100. Reconcile HAQ pp. 2–13 after 23.
+Recheck neck Q1 and 18–19 live. Resume 20 Q1A retention causes, Q1B benign enlargement and Q2 management. Retain earlier pending gates including mobile from 01 Q1A, handwriting length, waste and PIRO source gaps and indirect SRB pagination 1048, 1049, 1056 and 1100. Reconcile HAQ pp. 2–13 after 23.
