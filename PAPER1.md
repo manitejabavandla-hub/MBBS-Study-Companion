@@ -861,6 +861,10 @@ Selected SRB sections pp. 37, 44–46, 50–52, 55–56, 60–63, 67, 149–151,
 
 07 09e5fd5 Pages workflow 52053694672 succeeded. Reviewed both numbering groups across 11 entries. Condensed overlapping Buerger points and separated Rutherford I acute claudication from IIa thrombolysis selection per ESVS acute limb ischaemia guidance p. 16. Targeted SRB checks within pp. 162–170, 172–177, 183–188, 192–197, 201 and 207–213. Checked ACC/AHA, ESVS, MSD, SVS, NICE and AAP guidance. Physical length and mobile testing pending.
 
+### 27 December · 09 · HAQ p. 7
+
+08 5ed70d0 read back. 09 Q1 A–F retained the four CEAP branches, anatomy diagram, duplex cutoffs and separate investigation cross-reference. Added thrombotic and bleeding risk assessment before ablation and open SFJ ligation and limited stripping flow. Reviewed Q2 DVT, Q3 ulcer, Q4 Bisgaard and Q5 venesection against prompts. Selected SRB pp. 214–216, 218–220, 222–226, 228–234 including stripping p. 230 and Bisgaard p. 234. Q5 relies on external cutdown reference. Checked NICE CG168, NG158, NG152, SVS/AVF/AVLS 11.2 and NCBI cutdown. Physical length, mobile and earlier exceptions open.
+
 ### Next checkpoint
 
-Verify 06 Q4/11/14/15, 07 LAQ1, 08 LAQ1 and SAQ2 live. Resume 09 Q1A varicose veins definition and classification including full CEAP then surgical anatomy. Preserve prior open gates.
+Verify 06–09 changes live and resume 10 Q1 on HAQ p. 7. Preserve all earlier unresolved gates.
