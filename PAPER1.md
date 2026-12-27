@@ -1025,6 +1025,10 @@ Reviewed first Q1–2 then second Q1–9 including 5A–D and 7A/B. Strengthened
 
 Rechecked Q1A–F and Q2–5. Preserved full CEAP, anatomy and operative flows. Q2 separates Wells branches from shared delays and anticoagulation cautions per NICE NG158. Four fewer connector elements after pooling repeated instructions. SRB selected pp. 214–234, Q5 cutdown still external. Notebook and chapter passed both local modes across five widths. 07 and 08 Pages workflows succeeded, direct readback pending.
 
+### 27 December · 10 · HAQ p. 7 Q1–5
+
+Preserved Q1 stages, bypass drawing and Q5 three-mark answer. Expanded the CD marker abbreviation in Q2 and Q3, clarified tumour lysis prevention and the rasburicase safety check (eviQ 108), and added secondary healing after limited nodulectomy and postoperative monitoring (PMC7857577). Reviewed selected SRB pp. 239–256, NICE NG52 and NCI Hodgkin PDQ. Nodulectomy remains externally supported. Local notebook and chapter checks in both modes passed at all five widths.
+
 ### Next checkpoint
 
-Verify 07–09 recent changes live. Continue 10 Q1 lymphoedema to Q5 chyluria. Retain the earlier source and exam fit exceptions.
+Verify recent edits 07–10 live. Continue 11 Q1 malignant melanoma, then both 6/3-mark variants and Q4–5. Preserve earlier verification exceptions.
