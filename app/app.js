@@ -336,7 +336,7 @@ function menu(r){
     if(catalog.personalCopy||catalog.studentEdition)view.append(el('small','Student notes · Medical review pending','context'));
     view.append(el('h1',surgery),link(globalThis.study?'due':'revision/marked',globalThis.study?'Revision ›':'Revision mode ›','revisionLink'));
     for(const p of [1,2])grid.append(progressRow(row('surgery/'+p,paperName(p),'',p===1?'I':'II'),catalog.chapters.filter(c=>c.paper===p).flatMap(c=>c.groups)));
-    if(catalog.pyqs)grid.append(row('pyqs/0','PYQs','Previous year questions'));
+    if(catalog.pyqs)grid.append(row('pyqs/0','PYQs','12-year priority · 2015–2026'));
   }else if(!r.c){
     view.append(el('small',surgery,'context'),el('h1',paperName(r.paper)));
     for(const c of catalog.chapters.filter(ch=>ch.paper===r.paper))grid.append(progressRow(row(chapterKey(c),c.title,'',c.number),c.groups));
@@ -577,7 +577,8 @@ async function showPyqs(i,version){
       }
       for(const [type,fill,stroke,width,x,y,a,b] of art){
         const attrs={fill:fill?'#'+fill:'none',stroke:stroke?'#'+stroke:'none','stroke-width':width};
-        if(type==='re')add('rect',{...attrs,x,y,width:a-x,height:b-y});
+        if(type==='path')add('path',{...attrs,d:x});
+        else if(type==='re')add('rect',{...attrs,x,y,width:a-x,height:b-y});
         else add('line',{...attrs,x1:x,y1:y,x2:a,y2:b});
       }
       for(const [str,x,y,w,size,bold,color] of lines)
