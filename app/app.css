@@ -392,3 +392,56 @@ html[data-locked] body,html[data-locked] dialog{visibility:hidden!important}
 .pyqStack{display:grid;gap:12px}
 .pyqSlot{width:100%;aspect-ratio:595.28/841.89;background:white;overflow:hidden;border-radius:8px}
 .pyqSlot:empty{background:linear-gradient(110deg,#eeeeef,#fafafa)}
+
+/* Frost only small controls. Keep the fixed pencil palette outside any filter containing block. */
+body{
+ --frost:rgba(251,253,255,.84);--edge:#ffffffda;--glint:#fff9;
+ --depth:0 8px 28px #17345717,0 1px 4px #18376512;
+ --wash:#90ccff48;--iris:#c4b5ff42;--dockText:#46536a;
+ --lens:var(--paper);
+}
+body.dark{
+ --frost:rgba(26,31,42,.89);--edge:#bccfff38;--glint:#ffffff16;
+ --depth:0 10px 30px #0005,0 1px 4px #0003;
+ --wash:#226cb53b;--iris:#6453bf2b;--dockText:#c5cfdf
+}
+body:has(#entry),body.withNav:has(.studyPanel,.grid):not(:has(.reading,.pyqPaper)){
+ background-image:radial-gradient(ellipse at 5% 0%,var(--wash),transparent 58%),radial-gradient(ellipse at 95% 14%,var(--iris),transparent 55%);
+ background-size:100% 85vh;background-repeat:no-repeat;min-height:100vh
+}
+#bar{background:transparent}
+#bar::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:var(--lens);box-shadow:inset 0 -1px var(--edge)}
+#studentNav,#drawBar,#mbbs-account{
+ background:linear-gradient(155deg,var(--glint),transparent 42%),var(--lens);
+ border:1px solid var(--edge);box-shadow:inset 0 1px var(--glint),var(--depth)
+}
+#studentNav{
+ width:min(690px,calc(100% - 20px - env(safe-area-inset-left) - env(safe-area-inset-right)));
+ margin-inline:auto;bottom:max(10px,env(safe-area-inset-bottom));padding:5px;border-radius:32px;
+}
+#studentNav a{min-height:48px;align-content:center;border-radius:26px;color:var(--dockText)}
+#studentNav a[aria-current]{border-radius:26px;background:var(--tint);box-shadow:inset 0 1px var(--edge),0 1px 4px #13498712}
+#mbbs-account{border-radius:28px}
+.grid .row,.studyPanel,.resume,input[type=search]{
+ border:1px solid var(--edge);box-shadow:inset 0 1px var(--glint),0 3px 14px #142f540c;
+ background-color:var(--lens)
+}
+input[type=search]{border-radius:26px;border-color:var(--rule)}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+ @media (update:fast) and (prefers-reduced-motion:no-preference){
+  body{--lens:var(--frost)}
+  #bar::before,#studentNav,#drawBar,#mbbs-account{
+   -webkit-backdrop-filter:blur(18px) saturate(145%);backdrop-filter:blur(18px) saturate(145%)
+  }
+ }
+}
+@media(prefers-reduced-motion:no-preference){
+ #studentNav a,#studentNav svg,.grid a.row{transition:transform .18s ease,background-color .18s ease,color .18s ease}
+ #studentNav a[aria-current] svg{transform:translateY(-1px) scale(1.06)}
+ #studentNav a:active,.grid a.row:active{transform:scale(.97)}
+}
+@media(max-width:360px){#studentNav a{font-size:11px}}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more),(forced-colors:active),(update:slow){
+ body{--lens:var(--paper);--edge:var(--rule);--glint:transparent;--wash:transparent;--iris:transparent}
+ #bar::before,#studentNav,#drawBar,#mbbs-account{-webkit-backdrop-filter:none;backdrop-filter:none}
+}
