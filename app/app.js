@@ -6,7 +6,7 @@ const subjects=[
 ];
 const subjectNames=subjects.flatMap(([,names])=>names);
 const surgery=subjectNames[0];
-const aliases={'Otorhinolaryngology (ENT)':'ear nose throat','Obstetrics & Gynaecology':'obg obgyn obstetrics gynecology','Community Medicine':'psm spm','Forensic Medicine & Toxicology':'fmt','Paediatrics':'pediatrics'};
+const aliases={'Otorhinolaryngology (ENT)':'ear nose throat','Obstetrics & Gynaecology':'obg obgyn obstetrics gynecology','Community Medicine':'psm spm preventive social medicine','Forensic Medicine & Toxicology':'fmt','Paediatrics':'pediatrics'};
 const subjectSymbols=[
   'M3 20q4 1 7-2L21 6a2 2 0 0 0-3-3L7 15Z M9 13l4 3',
   'M4 3H2v5a5 5 0 0 0 10 0V3h-2M7 13v3a6 6 0 0 0 12 0v-3m0 0a3 3 0 1 0 0-6 3 3 0 1 0 0 6',
@@ -97,7 +97,7 @@ function resolveKey(path){
   if(globalThis.study&&path==='revision/marked')path='due';
   if(globalThis.study && Object.hasOwn(study.names,path))return {key:path,workspace:true};
   const [name,p,id,type,anchor,...more]=path.split('/');
-  if(name==='pyqs'&&/^[0-5]$/.test(p)&&catalog.pyqs?.[p]&&id===undefined)return {key:path,pyq:Number(p)};
+  if(name==='pyqs'&&/^(?:[0-9]|1[0-3])$/.test(p)&&catalog.pyqs?.[p]&&id===undefined)return {key:path,pyq:Number(p)};
   if(name==='revision'&&['marked','todo','done'].includes(p)&&id===undefined)return {key:path,filter:p};
   if(name==='answer')return legacy(p);
   if(catalog.planner||name!=='surgery'||more.length)return {key:'subjects'};

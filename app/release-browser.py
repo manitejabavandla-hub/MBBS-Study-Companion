@@ -30,7 +30,7 @@ with sync_playwright() as pw:
         questions=0
         docs=pack['catalog'].get('pyqs',[])
         if docs:
-            assert [d['count'] for d in docs]==[60,49,54,25,42,50]
+            assert [d['count'] for d in docs]==[60,49,54,25,42,50,43,34,39,34,29,35,35,32]
             for i,doc in enumerate(docs):
                 p.evaluate("location.hash='subjects'")
                 if i==0:

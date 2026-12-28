@@ -59,11 +59,19 @@ function emit(catalog,assets,out){
     dec.setAuthTag(data.subarray(-16));
     const docs=JSON.parse(require('node:zlib').inflateSync(Buffer.concat([dec.update(data.subarray(12,-16)),dec.final()])));
     const ids=['General-Surgery','General-Medicine','Obstetrics-and-Gynaecology','Paediatrics','Ophthalmology','ENT'];
+    const junior=fs.readFileSync(path.join(root,'junior.enc'));
+    const decrypt=require('node:crypto').createDecipheriv('aes-256-gcm',Buffer.from(process.env.JUNIOR_PYQ_KEY,'hex'),junior.subarray(0,12));
+    decrypt.setAuthTag(junior.subarray(-16));
+    const juniorDocs=JSON.parse(require('node:zlib').inflateSync(Buffer.concat([decrypt.update(junior.subarray(12,-16)),decrypt.final()])));
+    for(const id of ['SPM','FMT','Pathology','Pharmacology','Microbiology','Anatomy','Physiology','Biochemistry']){
+      ids.push(id);
+      docs[id]=juniorDocs[id];
+    }
     catalog.pyqs=ids.map((id,i)=>{
-      if(docs[id]?.length!==[60,49,54,25,42,50][i])throw Error('Incomplete PYQ source');
+      if(docs[id]?.length!==[60,49,54,25,42,50,43,34,39,34,29,35,35,32][i])throw Error('Incomplete PYQ source');
       const key='pages/pyq-'+id+'.json';
       extra[key]=JSON.stringify(docs[id]);
-      return {key,count:docs[id].length,first:docs[id][0]};
+      return {key,count:docs[id].length,first:i<6?docs[id][0]:undefined};
     });
   }
   const version=digest(shell.map(k=>digest(assets.get(k))).join('')+text('sw.js')+JSON.stringify(catalog));
