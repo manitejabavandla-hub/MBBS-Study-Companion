@@ -1,5 +1,11 @@
 # MBBS Study Companion project handover
 
+## 28 December 2026 · Continuous PYQs and sign-in startup live
+
+dev/reader-login f9fa293 then e61d7d3f6441bda2e37313b3b985c978d5afbed0. Production mbbs-reader bb19988e-f568-4f0d-9c96-71192c53001c. app/app.js, app.css, build-preview.cjs, release-browser.py, account.js and speedauth.py. Virtualized vertical pages, optional page jump and zoom. Authenticated catalog includes six first pages, increasing login payload. Four fingerprinted UI scripts preload during Firebase startup, verified session skips interim profile render. No changes to authentication policy or notes.
+
+68 Node tests passed. Chromium mocked 390/820 passed all 276 pages and 543 answers plus delayed-response and wheel checks. Firebase Auth emulator passed registration, verification, Google, email, reload and logout. Wrangler dry run and production build passed. Live assets verified. Existing background tab stayed on Connecting, fresh production tab showed Google and email controls. No production credential or iPad timing test. Broader login-browser.py stopped at line 50 on pre-existing hidden revisionFlag when study is enabled. Next reproduce warm resume on Safari, measure startup, reconcile legacy revision test with visible scheduling controls.
+
 ## 28 December 2026 · Six 12-year PYQ collections live
 
 Supersedes the earlier pending set. Cloudflare mbbs-reader version be4b4391-91d4-4db3-bbca-c00877108690 deployed dev/reader-login e2d9f9920d8c246d6dbfde8fe927d0c8d357539c. Keep the encrypted PYQ_SOURCE_KEY build secret. Never commit raw files or key. Release files under app/ include app.js, app.css, pyqs.enc, build-preview.cjs, prepare-production.cjs and release-browser.py.
