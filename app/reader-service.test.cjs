@@ -411,3 +411,37 @@ test('unlimited production browsers remain active beyond 30 minutes and respect 
   db.prepare('INSERT INTO reader_resets VALUES (?,?)').run('student',clock);
   assert.equal((await read('open',{installation:devices[0],env})).status,401);
 });
+
+test('answer review requests are limited, private, deduplicated and erased with account data',async()=>{
+  const {DatabaseSync}=require('node:sqlite'),db=new DatabaseSync(':memory:');
+  db.exec(require('node:fs').readFileSync(__dirname+'/study.sql','utf8'));
+  const {studyRequest}=await import('./study-service.mjs');
+  const binding={prepare(sql){
+    const s=db.prepare(sql);
+    const make=(...args)=>({first:()=>s.get(...args),all:()=>({results:s.all(...args)}),run:()=>({meta:s.run(...args)})});
+    return {...make(),bind:make};
+  },batch:ops=>ops.map(op=>op.run())};
+  const env={STUDY_DB:binding,READER_INSIGHTS:'enabled',STUDY_PILOT:'enabled',READER_LEASES:'enabled',FOUNDER_UID:'boss'};
+  const ids=Array.from({length:11},(_,i)=>'q'+i);
+  const catalog={studentEdition:true,chapters:[{groups:[{ids}]}]};
+  const send=(uid,body={question:'q0'},key='flag-answer')=>studyRequest(key,{json:async()=>body},env,
+    {uid,authTime:now,mfa:uid==='boss'},{catalog},(status,data)=>({status,data:data&&JSON.parse(data)}));
+  assert.equal((await read('flag-answer',{anonymous:true,body:{question:'q0'},env,pack:{catalog,pages:{}}})).status,401);
+  for(const body of [{question:'missing'},{question:'q0',owner:'boss'},{question:['q0']},null])
+    assert.equal((await send('student',body)).status,400);
+  for(let i=0;i<5;i++)db.prepare('INSERT INTO browsers VALUES (?,?,unixepoch()+90)').run('user'+i,'test');
+  const overview=async()=> (await send('boss',{},'overview')).data.flags;
+  for(let i=0;i<4;i++)await send('user'+i);
+  assert.deepEqual(await overview(),[]);
+  for(let i=0;i<2;i++)assert.equal((await send('user4')).status,200);
+  assert.deepEqual(await overview(),[{question:'q0',reports:5}]);
+  assert.equal((await send('user4',{},'overview')).status,403);
+  for(const question of ids.slice(1,10))assert.equal((await send('user4',{question})).status,200);
+  assert.equal((await send('user4',{question:'q10'})).status,429);
+  assert.equal((await send('user4',{},'erase-progress')).status,204);
+  assert.equal(db.prepare("SELECT count(*) AS n FROM answer_flags WHERE owner='user4'").get().n,0);
+  db.exec('UPDATE answer_flags SET created=unixepoch()-2592001');
+  await send('new');
+  assert.equal(db.prepare('SELECT count(*) AS n FROM answer_flags').get().n,1);
+  db.close();
+});

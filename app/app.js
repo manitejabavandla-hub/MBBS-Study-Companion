@@ -271,6 +271,23 @@ function completion(q,group){
   flag.onclick=()=>toggle(marked,revisionPrefix);
   progressViews.push(update);update();
   footer.append(button,count);footer.append(flag);globalThis.study?.rate(footer,q.uid);
+  if(catalog.studentEdition&&globalThis.studyApi?.insights){
+    const report=el('button','Report answer');
+    report.setAttribute('aria-label','Report answer · '+q.label);
+    report.onclick=async()=>{
+      if(!confirm('Request a review of “'+q.title+'”? This sends your account ID and question ID. No notes are sent. Reports expire from the dashboard after 30 days.'))return;
+      report.disabled=true;
+      try{
+        const result=await globalThis.studyApi.call('flag-answer',{question:q.uid});
+        if(!result.received)throw Error();
+        report.textContent='Review requested';
+      }catch(error){
+        report.disabled=false;
+        report.textContent=error.message==='rate'?'Limit reached · Try later':'Retry report';
+      }
+    };
+    footer.append(report);
+  }
   return footer;
 }
 addEventListener('storage',e=>{
@@ -552,6 +569,7 @@ async function reader(r,where,version){
   }));
 }
 async function showPyqs(i,version){
+  const destination=i===0?pendingBooklet:null;pendingBooklet=null;
   const doc=catalog.pyqs[i],status=el('p','Opening questions…');
   if(i===0){$('back').href='#surgery';$('backLabel').textContent=surgery}
   view.append(el('small',subjectNames[i],'context'),el('h1','PYQs'),status);
@@ -648,6 +666,11 @@ async function showPyqs(i,version){
       if(revision!==version)return;
       if(data.length!==doc.count)throw Error();
       pages=data;
+      if(destination&&slots[destination.n]){
+        const slot=slots[destination.n];draw(destination.n);
+        const rect=slot.getBoundingClientRect();
+        scrollBy(0,rect.top-top+rect.height*(destination.y-22)/841.89);
+      }
       track();
       observer.disconnect();
       slots.forEach(slot=>observer.observe(slot));
@@ -660,7 +683,7 @@ async function showPyqs(i,version){
   }
   load();
 }
-let closePyqs;
+let closePyqs,pendingBooklet;
 function render(r,where){
   closePyqs?.();
   const version=++revision;
@@ -733,3 +756,69 @@ globalThis.readingSample=()=>{
   if(!active?.c||document.hidden||document.documentElement.hasAttribute('data-locked')||read('share-reading')!=='1')return;
   return (innerWidth<600?'small':innerWidth<1024?'medium':'large')+'|'+chapterKey(active.c);
 };
+
+// Search only the visible group. Keep offsets and annotation anchors untouched.
+const findAnswer=el('input'),hits=el('div'),answerTools=el('details','','examPlan');
+findAnswer.type='search';findAnswer.id='answerFind';hits.id='answerHits';
+findAnswer.placeholder='Search this question group';findAnswer.maxLength=100;
+findAnswer.setAttribute('aria-label','Find in these answers');
+answerTools.append(el('summary','Find in these answers'),findAnswer,hits);
+$('readingSettings').append(answerTools);
+function clearAnswerSearch(){
+  findAnswer.value='';hits.replaceChildren();findAnswer.parentElement.open=false;
+}
+$('readingSettings').addEventListener('close',clearAnswerSearch);
+findAnswer.oninput=()=>{
+  hits.replaceChildren();
+  const term=findAnswer.value.trim().toLowerCase();
+  if(!term||!active)return;
+  for(const node of active.nodes){
+    const parts=node.querySelectorAll('h2,h3,h4,p,li,td,th,figcaption,dt,dd');
+    const target=[...parts].find(part=>part.textContent.toLowerCase().includes(term))||
+      (node.textContent.toLowerCase().includes(term)?node:null);
+    if(!target)continue;
+    const button=el('button',node.querySelector('h2').textContent,'studyBtn');
+    button.onclick=()=>{
+      $('readingSettings').close();
+      if(!target.isConnected)return;
+      scrollBy(0,target.getBoundingClientRect().top-readingTop()-12);
+      remember();
+    };
+    hits.append(button);
+  }
+  if(!hits.childElementCount)hits.textContent='No matches in these answers.';
+};
+
+// Keep edge navigation, horizontal tables, selection, ink and pinch gestures native.
+let swipe;
+view.addEventListener('touchstart',e=>{
+  swipe=null;
+  if(!active||e.touches.length!==1||!$('drawBar').hidden||!$('markBar').hidden||
+      e.target.closest('a,button,select,input,textarea,.wide,figure,table,canvas,svg')||
+      !e.target.closest('.question')||(globalThis.visualViewport?.scale||1)>1)return;
+  const {clientX:x,clientY:y}=e.touches[0];
+  if(x>32&&x<innerWidth-32)swipe={x,y,at:e.timeStamp,page:active,id:position().id};
+},{passive:true});
+view.addEventListener('touchcancel',()=>{swipe=null},{passive:true});
+view.addEventListener('touchend',e=>{
+  const s=swipe;swipe=null;
+  if(!s||s.page!==active||e.touches.length||e.timeStamp-s.at>600||!getSelection()?.isCollapsed)return;
+  const dx=e.changedTouches[0].clientX-s.x,dy=e.changedTouches[0].clientY-s.y;
+  if(Math.abs(dx)<65||Math.abs(dy)>24)return;
+  const index=active.nodes.findIndex(n=>n.dataset.id===s.id);
+  const next=active.nodes[index+(dx<0?1:-1)];
+  if(next){restore({id:next.dataset.id,offset:0});remember()}
+},{passive:true});
+
+let pinch;
+const distance=([a,b])=>Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);
+$('pan').addEventListener('touchstart',e=>{
+  pinch=e.touches.length===2?{start:distance(e.touches),level:zoomLevels[zoomIndex]}:null;
+},{passive:true});
+$('pan').addEventListener('touchmove',e=>{
+  if(!pinch?.start||e.touches.length!==2||!e.cancelable)return;
+  e.preventDefault();
+  const level=pinch.level*distance(e.touches)/pinch.start;
+  const best=zoomLevels.reduce((a,v,i)=>Math.abs(v-level)<Math.abs(zoomLevels[a]-level)?i:a,0);
+  if(best!==zoomIndex)zoomTo(best);
+},{passive:false});

@@ -141,7 +141,7 @@ globalThis.study=(()=>{
     stop();stop=()=>{};
     if(!bar){
       bank=catalog.chapters.flatMap(c=>c.groups.flatMap(g=>g.ids.map((id,i)=>({
-        id,title:g.titles[i],type:g.type,paper:c.paper,key:readingKey(c,g)+'/'+g.anchors[i],
+        id,marks:Number(g.marks)||0,title:g.titles[i],type:g.type,paper:c.paper,key:readingKey(c,g)+'/'+g.anchors[i],
         detail:paperName(c.paper)+' · '+c.title+' · '+g.type+' '+(i+1)
       }))));
       bar=el('nav');bar.id='studentNav';bar.setAttribute('aria-label','Study navigation');
@@ -280,6 +280,7 @@ globalThis.study=(()=>{
     if(catalog.planner&&['due','notebook'].includes(key))return personalTopics(panel,key,today,items);
     function card(to,title,detail){panel.append(row(to,title,detail))}
     if(key==='home'){
+      if(!catalog.planner)panel.append(link('exam','Exam plan & timed recall ›','revisionLink'),el('small',countdown));
       let offset=0;
       const summary=el('strong'),meter=el('progress'),range=el('strong'),chart=el('div','','activityWeek');
       meter.setAttribute('aria-label','All questions completed');
@@ -377,7 +378,7 @@ globalThis.study=(()=>{
           panel.append(enroll,dialog);
         }else panel.append(button('Open account controls',()=>globalThis.manageAccount()));
       }
-      if(globalThis.studyApi?.founder)founderDashboard(panel,globalThis.studyApi);
+      if(globalThis.studyApi?.founder)founderDashboard(panel,globalThis.studyApi,bank);
       panel.append(el('h2','Cloud & privacy'));
       if(globalThis.studyApi?.insights){
         const privacy=el('details'),label=el('label'),choice=el('input'),status=el('small');
@@ -457,12 +458,47 @@ globalThis.study=(()=>{
       panel.append(shortcuts);
     }
     let matches,frame;
+    const plan=el('section','','examPlan'),windowDays=el('select');
+    if(key==='exam'){
+      if(catalog.pyqs?.[0]?.key==='pages/pyq-General-Surgery.json')surgeryPriorities(panel);
+      windowDays.setAttribute('aria-label','Study window');
+      for(const n of [30,15,7,1])windowDays.append(new Option(n===1?'Last night':n+' days',n));
+      windowDays.value=read('plan-window')||'7';
+      windowDays.onchange=()=>{save('plan-window',windowDays.value);refresh()};
+      panel.append(el('h2','Your study plan'),windowDays,plan,link('student','Edit exam date in Profile ›','revisionLink'));
+    }
+    function schedule(){
+      const nights=Math.min(+windowDays.value,days>=0&&days!==null?Math.max(1,days):Infinity);
+      const final=nights===1;
+      const queue=matches.filter(q=>final||!completed.has(q.id));
+      // Personal revision flags only. No inferred university priorities.
+      queue.sort((a,b)=>Number(b.tags.includes('Last day'))-Number(a.tags.includes('Last day'))||b.marks-a.marks);
+      plan.replaceChildren();
+      if(!queue.length){plan.append(el('small',matches.length?'Finished this selection. Use Last night to revisit it.':'No matching questions.'));return}
+      const count=Math.ceil(queue.length/nights);
+      const batch=queue.slice(0,count);
+      plan.append(el('strong','Today · '+count+' questions · '+batch.reduce((sum,q)=>sum+q.marks,0)+' marks'),
+        el('small',queue.length+' questions over '+nights+(final?' day, including completed questions.':' days, excluding completed questions.')+' Marked, hard and due questions come first, then higher marks. Filters below apply.'));
+      const list=el('details');
+      list.append(el('summary','Today’s questions'));
+      let cursor=0;
+      function more(){
+        const end=Math.min(cursor+20,batch.length);
+        for(;cursor<end;cursor++){
+          const q=batch[cursor];
+          list.append(row(q.key,q.title,q.detail+' · '+q.marks+' marks'));
+        }
+        if(cursor<batch.length)list.append(button('More planned questions',e=>{e.currentTarget.remove();more()}));
+      }
+      more();plan.append(list);
+    }
     function refresh(){
       const parts=state.query.trim().toLowerCase().split(/\s+/);
       matches=index.filter(q=>(!state.type||state.type===q.type)&&(!state.paper||state.paper===paperName(q.paper))&&(!state.list||q.tags.includes(state.list))&&parts.every(p=>q.text.includes(p)));
       for(const item of panel.querySelectorAll('.historyShortcuts button'))
         item.setAttribute('aria-pressed',String(item.dataset.filter===state.list));
       status.textContent=matches.length===1?'1 question':matches.length+' questions';
+      if(key==='exam')schedule();
       results.replaceChildren();
       function more(offset){
         for(const q of matches.slice(offset,offset+30))results.append(row(q.key,q.title,[q.detail,...q.tags,q.notes.slice(0,200)].filter(Boolean).join(' · ')));
@@ -475,7 +511,7 @@ globalThis.study=(()=>{
       const practice=el('div'),minutes=el('select');
       minutes.setAttribute('aria-label','Practice duration');
       for(const m of [2,5,10,15,20])minutes.append(new Option(m+' min',m));
-      panel.append(el('strong',countdown),el('small','Choose Last day for marked, difficult or overdue questions.'),el('small',days>0?Math.ceil((bank.length-completed.size)/days)+' unfinished questions per day to finish':'Choose a question type and practise from memory.'),minutes,button('Start timed recall',()=>{
+      panel.append(el('strong',countdown),el('small','Choose Last day for marked, difficult or overdue questions.'),el('small','Timed recall uses all matching questions.'),minutes,button('Start timed recall',()=>{
         refresh();stop();
         if(!matches.length){practice.replaceChildren(el('p','Change filters to start.'));return}
         const q=matches[Math.floor(Math.random()*matches.length)],clock=el('strong'),end=Date.now()+minutes.value*60000;
@@ -508,10 +544,14 @@ function studyCloud(panel,bank,auto=false,refresh=()=>{}){
   };
   const sync=el('button','Sync progress now','studyBtn');
   sync.onclick=async()=>{
+    const automatic=auto||read('journal-opt')==='1';
+    const valid=()=>panel.isConnected&&!active&&document.documentElement.dataset.ended===undefined&&(!automatic||read('journal-opt')==='1');
+    if(!valid())return;
     sync.disabled=true;info.textContent='Checking both copies…';
     try{
       const base=JSON.parse(localStorage.getItem(readerPrefix+'sync-base')||'{}');
       const {version,data}=await api.call('progress');
+      if(!valid()){info.textContent='Sync stopped.';return}
       const local=snapshot(),merged={...data};
       for(const k of keys){
         if(k.startsWith('day-')){
@@ -527,7 +567,7 @@ function studyCloud(panel,bank,auto=false,refresh=()=>{}){
           if(q){
             const choose=el('button','Use synced date for '+q.title,'studyBtn');
             choose.onclick=()=>{
-              if(localStorage.getItem(readerPrefix+k)!==local[k])return;
+              if(!valid()||localStorage.getItem(readerPrefix+k)!==local[k])return;
               if(data[k])localStorage.setItem(readerPrefix+k,data[k]);else localStorage.removeItem(readerPrefix+k);
               choose.remove();sync.click();
             };
@@ -538,7 +578,7 @@ function studyCloud(panel,bank,auto=false,refresh=()=>{}){
         if(local[k]===undefined)delete merged[k];else merged[k]=local[k];
       }
       if(JSON.stringify(merged)!==JSON.stringify(data))await api.call('save-progress',{version,data:merged});
-      if(!panel.isConnected||document.documentElement.dataset.ended!==undefined)return;
+      if(!valid()){info.textContent='Sync stopped.';return}
       if(JSON.stringify(snapshot())!==JSON.stringify(local))throw Error();
       for(const k of keys){
         if(merged[k]===local[k]&&!k.startsWith('day-'))continue;
@@ -547,13 +587,17 @@ function studyCloud(panel,bank,auto=false,refresh=()=>{}){
       }
       localStorage.setItem(readerPrefix+'sync-base',JSON.stringify(merged));
       loadProgress();refresh();info.textContent='Synced at '+new Date().toLocaleTimeString();
-    }catch{loadProgress();info.textContent='Sync incomplete. Check storage and connection, then retry.'}
+    }catch{
+      if(!valid())return;
+      loadProgress();info.textContent='Sync incomplete. Check storage and connection, then retry.';
+      sync.hidden=false;sync.textContent='Retry progress sync';
+    }
     finally{sync.disabled=false}
   };
   panel.append(el('small','Optional · Sync completion dates, bookmarks, marks and review dates with Cloudflare. Tap on each device for manual progress sync.'),sync,info);
   if(auto){
-    sync.remove();
-    info.previousElementSibling.remove();
+    sync.previousElementSibling.remove();
+    sync.hidden=true;
     sync.click();
   }else{
     const opt=el('button','','studyBtn');
@@ -642,18 +686,24 @@ async function syncJournal(panel,bank,api){
     }
     localStorage.setItem(readerPrefix+'journal-base',JSON.stringify(next));
     info.textContent='Notebook synced · '+new Date().toLocaleTimeString();
-  }catch{info.textContent='Notebook sync incomplete. Check storage and connection, then retry.'}
+  }catch{
+    if(!allowed())return;
+    const retry=el('button','Retry notebook sync','studyBtn');
+    retry.onclick=()=>{if(allowed()&&!syncingJournal){info.remove();syncJournal(panel,bank,api)}};
+    info.replaceChildren('Notebook sync incomplete. Check storage and connection. ',retry);
+  }
   finally{syncingJournal=false}
 }
 
-function founderDashboard(panel,api){
+function founderDashboard(panel,api,bank){
   const open=el('button','Founder dashboard','studyBtn'),out=el('section','','founder');
   open.setAttribute('aria-expanded','false');
   out.hidden=true;out.setAttribute('aria-live','polite');
   panel.append(open,out);
   let timer,sequence=0;
+  const lifecycle=new MutationObserver(()=>{if(!panel.isConnected)close()});
   function close(){
-    sequence++;clearTimeout(timer);out.replaceChildren();out.hidden=true;
+    lifecycle.disconnect();sequence++;clearTimeout(timer);out.replaceChildren();out.hidden=true;
     open.textContent='Founder dashboard';open.setAttribute('aria-expanded','false');
     document.removeEventListener('visibilitychange',close);
     window.removeEventListener('pagehide',close);
@@ -668,6 +718,8 @@ function founderDashboard(panel,api){
     out.append(el('h3',title),grid);
   }
   async function refresh(){
+    if(document.hidden||!panel.isConnected)return;
+    lifecycle.observe(view,{childList:true});
     const token=++sequence;
     clearTimeout(timer);timer=setTimeout(close,60000);
     out.hidden=false;out.textContent='Loading totals…';
@@ -694,11 +746,33 @@ function founderDashboard(panel,api){
       group('Reader access',[['Online now',s.active],['Linked accounts',s.linked]]);
       out.append(el('small','Distinct accounts with a current 90-second lease or a linked browser. Registration totals are in Firebase. A dash hides groups under five.'));
       group('Cloud sync',[['Synced profiles',s.profiles],['Synced in 7 days',s.weekly],['Questions completed',s.finished],['Cloud notebooks',s.notebooks]]);
+      if(s.flags){
+        out.append(el('h3','Answers to review · 30 days'),el('small','Up to 20 questions flagged by at least five different accounts. Reports do not change answers.'));
+        if(!s.flags.length)out.append(el('p','No questions reached the reporting threshold.'));
+        for(const flag of s.flags){
+          const q=bank.find(item=>item.id===flag.question);
+          if(q)out.append(row(q.key,q.title,q.detail+' · '+flag.reports+' reports'));
+        }
+      }
       const r=s.reading;
       if(!r){out.append(el('small','Optional reading statistics are disabled.'));return}
       group('Opted-in readers',[['Last 24 hours',r.daily],['Last 7 days',r.weekly],['Last 30 days',r.monthly],['Returning this week',r.returning],['Sampled minutes · 30 days',r.sampledMinutes],['Mean sampled minutes per reader',r.average]]);
       out.append(el('small','Based on optional reading samples, not exact time spent or all registered students. Returning readers also read in the preceding 23 days.'));
+      const ratios=[];
+      if(r.monthly&&r.weekly)ratios.push(['Weekly share of monthly readers',Math.round(100*r.weekly/r.monthly)+'%']);
+      if(r.returning&&r.weekly)ratios.push(['Returning share of weekly readers',Math.round(100*r.returning/r.weekly)+'%']);
+      if(ratios.length)group('Engagement · opted in',ratios);
       if(r.days?.length){
+        const chart=el('div','','founderTrend');
+        chart.setAttribute('aria-hidden','true');
+        const peak=Math.max(1,...r.days.map(d=>d[1]||0));
+        for(const [date,count] of r.days){
+          const col=el('div'),bar=el('span');
+          bar.style.height=(count?Math.max(2,Math.round(80*count/peak)):0)+'px';
+          col.append(el('strong',count==null?'—':String(count)),bar,el('small',date.slice(-2)));
+          chart.append(col);
+        }
+        out.append(el('h3','Daily readers · IST'),chart);
         const table=el('table','','founderDays'),head=el('tr');
         for(const label of ['Date (IST)','Readers','Sampled minutes'])head.append(el('th',label));
         table.append(head);
@@ -712,8 +786,77 @@ function founderDashboard(panel,api){
       if(r.chapters.length)group('Top chapters · 30 days',r.chapters);
       if(r.screens.length)group('Readers by screen width · 30 days',r.screens);
     }catch{
-      if(token===sequence)out.textContent='Dashboard unavailable. Check your connection and sign in again with a second factor.';
+      if(token===sequence){
+        const retry=el('button','Retry dashboard','studyBtn');retry.onclick=refresh;
+        out.replaceChildren('Dashboard unavailable. Check your connection. If access has expired, sign in again with your authenticator. ',retry);
+      }
     }
   }
   open.onclick=()=>out.hidden?refresh():close();
+}
+
+// Extract only from the authenticated Surgery booklet, never from a public index.
+function surgeryPriorities(panel){
+  const box=el('details','','examPlan'),summary=el('summary','Surgery · 12-year important questions');
+  const body=el('div');
+  box.append(summary,body);panel.append(box);
+  let loading=false;
+  async function load(){
+    if(loading||body.dataset.ready)return;
+    loading=true;body.textContent='Opening priority list…';
+    try{
+      const doc=catalog.pyqs[0];
+      const pages=await (await globalThis.readCategory(doc.key)).json();
+      if(!box.isConnected)return;
+      const rows=[];
+      pages.forEach((page,n)=>{
+        if(n<4)return;
+        let item;
+        for(const [text,x,y,,size] of page[1]){
+          if(x===56.02&&size===10.8&&/^A?\d+\.$/.test(text)){
+            item={n,y,title:'',added:text.startsWith('A')};
+          }else if(item&&x===83.2&&size===10.8)item.title+=(item.title?' ':'')+text;
+          else if(item&&x>475&&/^(TIER [123](-MCQ)?|NOT IN)$/.test(text)){
+            item.tier=text==='NOT IN'?4:Number(text[5]);
+            rows.push(item);item=null;
+          }
+        }
+      });
+      if(rows.some(r=>!r.title)||rows.length!==460||[80,110,202,68].some((total,i)=>rows.filter(r=>r.tier===i+1).length!==total))throw Error();
+      const pick=el('select'),filter=el('input'),list=el('div'),status=el('small');
+      pick.setAttribute('aria-label','Booklet priority');
+      ['Tier 1 · 80','Tier 2 · 110','Tier 3 · 202','Not seen · 68'].forEach((label,i)=>pick.append(new Option(label,i+1)));
+      filter.type='search';filter.placeholder='Search this tier';filter.setAttribute('aria-label',filter.placeholder);
+      status.setAttribute('role','status');
+      function update(){
+        const term=filter.value.trim().toLowerCase();
+        const matches=rows.filter(r=>r.tier===Number(pick.value)&&r.title.toLowerCase().includes(term));
+        status.textContent=matches.length+' of '+rows.filter(r=>r.tier===Number(pick.value)).length+' in this tier';
+        list.replaceChildren();
+        let offset=0;
+        function more(){
+          for(const entry of matches.slice(offset,offset+15)){
+            const a=row('pyqs/0',entry.title,'Page '+(entry.n+1)+(entry.added?' · Added':''));
+            a.onclick=e=>{
+              if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+              pendingBooklet={n:entry.n,y:entry.y};
+            };
+            list.append(a);
+          }
+          offset+=15;
+          if(offset<matches.length){
+            const next=el('button','More questions','studyBtn');
+            next.onclick=()=>{next.remove();more()};list.append(next);
+          }
+        }
+        more();
+      }
+      pick.onchange=filter.oninput=update;
+      body.replaceChildren(el('small','NTRUHS & KNRUHS · 2015–2026. Topic-level repeats from the booklet, including 24 additions. Some sessions were unavailable. Open a question for its original wording and evidence.'),pick,filter,status,list);
+      update();body.dataset.ready='1';
+    }catch{
+      body.replaceChildren(el('small','Priority list unavailable. '),link('pyqs/0','Open Surgery PYQs ›','revisionLink'));
+    }finally{loading=false}
+  }
+  box.ontoggle=()=>{if(box.open)load()};
 }

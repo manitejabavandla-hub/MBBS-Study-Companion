@@ -542,3 +542,17 @@ body.dark #bar .toolbar :is(#jumpWrap,#pen,#draw,#type,#theme){
  #bar .toolbar :is(#jumpWrap,#pen,#draw,#type,#theme){background:var(--paper);box-shadow:none}
  #bar .toolbar :is(#draw,#pen)[aria-pressed=true]{background:var(--blue);outline:2px solid currentColor}
 }
+
+.examPlan{display:grid;gap:10px;min-width:0}
+.examPlan summary{padding:12px 0;color:var(--blue);font-weight:650;cursor:pointer}
+.examPlan input,.examPlan select{box-sizing:border-box;width:100%;min-height:44px;margin:5px 0;padding:8px 12px;border-radius:14px;background:var(--bg);border:1px solid var(--rule);color:var(--ink);font-size:16px}
+.examPlan .row{margin-block:6px;overflow-wrap:anywhere}
+#answerHits{max-height:32vh;overflow:auto}
+#answerHits button{display:block;width:100%;min-height:44px;text-align:left}
+.founderTrend{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;padding:14px 6px;background:var(--bg);border-radius:18px}
+.founderTrend>div{display:flex;align-items:center;justify-content:flex-end;flex-direction:column;gap:6px}
+.founderTrend strong{font-size:12px;overflow-wrap:anywhere;max-width:100%}
+.founderTrend span{width:60%;max-width:34px;border-radius:6px;background:var(--blue)}
+@media(prefers-reduced-transparency:no-preference) and (prefers-contrast:no-preference){
+ #markBar{background:var(--sheen),var(--lens);box-shadow:var(--rim),var(--depth);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+}

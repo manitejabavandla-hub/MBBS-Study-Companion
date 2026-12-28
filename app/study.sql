@@ -30,3 +30,6 @@ CREATE TABLE IF NOT EXISTS reader_samples (
   viewport TEXT NOT NULL, PRIMARY KEY(owner,minute)
 );
 CREATE INDEX IF NOT EXISTS sample_time ON reader_samples(minute);
+
+CREATE TABLE IF NOT EXISTS answer_flags (owner TEXT NOT NULL, question TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY(owner,question));
+CREATE INDEX IF NOT EXISTS flag_time ON answer_flags(created);

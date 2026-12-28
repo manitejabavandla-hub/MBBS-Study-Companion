@@ -19,6 +19,8 @@ async function ensureSamples(db){
   if(samplesReady.has(db))return;
   await db.batch([
     db.prepare('CREATE TABLE IF NOT EXISTS reader_samples (owner TEXT NOT NULL, minute INTEGER NOT NULL, chapter TEXT NOT NULL, viewport TEXT NOT NULL, PRIMARY KEY(owner,minute))'),
+    db.prepare('CREATE TABLE IF NOT EXISTS answer_flags (owner TEXT NOT NULL, question TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY(owner,question))'),
+    db.prepare('CREATE INDEX IF NOT EXISTS flag_time ON answer_flags(created)'),
     db.prepare('CREATE INDEX IF NOT EXISTS sample_time ON reader_samples(minute)')
   ]);
   samplesReady.add(db);
@@ -55,13 +57,16 @@ export async function serve(request,env,pack,transport=fetch){
     const key=path.slice('/reader/'.length),length=Number(request.headers.get('content-length')||0);
     if(request.headers.get('origin')!==url.origin||url.search)return reject(403,'origin');
     if(request.headers.has('transfer-encoding'))return reject(403,'encoding');
-    if(key==='friends'){
+    if(key==='flag-answer'){
+      if(!pack.catalog.studentEdition||env.READER_INSIGHTS!=='enabled'||env.READER_LEASES!=='enabled')return reply(404);
+      if(!Number.isInteger(length)||length<2||length>256||request.headers.get('content-type')!=='application/json')return reply(400);
+    }else if(key==='friends'){
       if(!env.TEST_ONLY||env.FRIENDS_PILOT!=='enabled'||env.READER_LEASES!=='enabled')return reply(404);
       if(!Number.isInteger(length)||length<2||length>512||request.headers.get('content-type')!=='application/json')return reply(400);
     }else if(key==='save-progress'||key==='save-journal'){
       if(!Number.isInteger(length)||length<1||length>(key==='save-journal'?1600000:98304)||request.headers.get('content-type')!=='application/json')return reply(400);
     }else if(length!==0)return reject(403,'body');
-    const study=['friends','reset-browsers','release-browser','journal','save-journal','progress','save-progress','erase-progress','overview'].includes(key);
+    const study=['flag-answer','friends','reset-browsers','release-browser','journal','save-journal','progress','save-progress','erase-progress','overview'].includes(key);
     if(!study&&key!=='open'&&key!=='pulse'&&!Object.hasOwn(pack.pages,key))return reply(404);
     const header=request.headers.get('authorization');
     if(!header||header.length>8192)return reject(401,'session');
@@ -129,7 +134,7 @@ export async function serve(request,env,pack,transport=fetch){
       if(Array.from(new Uint8Array(digest),n=>n.toString(16).padStart(2,'0')).join('')===env.FOUNDER_DIGEST)
         env={...env,FOUNDER_UID:identity.uid};
     }
-    if(insights&&(key==='erase-progress'||key==='overview'&&founder(env,identity)))await ensureSamples(env.STUDY_DB);
+    if(insights&&(key==='flag-answer'||key==='erase-progress'||key==='overview'&&founder(env,identity)))await ensureSamples(env.STUDY_DB);
     if(study)return studyRequest(key,request,env,identity,pack,reply).catch(()=>reply(503));
     if(key==='pulse'){
       const sample=request.headers.get('X-Reading');

@@ -25,7 +25,7 @@ export async function studyRequest(key,request,env,id,pack,reply){
       if(env.TEST_ONLY||env.FULL_READER===true||env.PRIVATE_BETA===true)await db.prepare(overlapSchema).run();
       const tables=reset?['browsers']:['progress','journals','browsers'];
       if(env.TEST_ONLY||env.FULL_READER===true||env.PRIVATE_BETA===true)tables.push('reader_overlap');
-      if(!reset&&env.READER_INSIGHTS==='enabled')tables.push('reader_samples');
+      if(!reset&&env.READER_INSIGHTS==='enabled')tables.push('reader_samples','answer_flags');
       await db.batch([
         db.prepare('INSERT INTO reader_resets VALUES (?,unixepoch()) ON CONFLICT(owner) DO UPDATE SET cutoff=unixepoch()').bind(id.uid),
         ...(!reset&&env.TEST_ONLY&&env.FRIENDS_PILOT==='enabled'?[db.prepare('DELETE FROM friendships WHERE sender=? OR recipient=?').bind(id.uid,id.uid)]:[]),
@@ -37,6 +37,26 @@ export async function studyRequest(key,request,env,id,pack,reply){
   if(!db||env.STUDY_PILOT!=='enabled')return reply(404);
   if(key==='friends')return friends(request,db,id.uid,reply);
   if(key==='journal'||key==='save-journal')return journal(db,id.uid,key,request,pack.catalog,reply,id.authTime);
+  if(key==='flag-answer'){
+    if(env.READER_INSIGHTS!=='enabled'||!pack.catalog.studentEdition)return reply(404);
+    let body;
+    try{body=await request.json()}catch{return reply(400)}
+    if(!body||Object.keys(body).length!==1||typeof body.question!=='string'||
+      !pack.catalog.chapters.some(c=>c.groups.some(g=>g.ids.includes(body.question))))return reply(400);
+    // A report never edits content. Deduplicate and cap submissions atomically.
+    const [,insert]=await db.batch([
+      db.prepare('DELETE FROM answer_flags WHERE created<=unixepoch()-2592000'),
+      db.prepare(`INSERT OR IGNORE INTO answer_flags SELECT ?,?,unixepoch()
+        WHERE NOT EXISTS (SELECT 1 FROM reader_resets WHERE owner=? AND cutoff>=?)
+        AND (SELECT count(*) FROM answer_flags WHERE owner=? AND created>unixepoch()-86400)<10`)
+        .bind(id.uid,body.question,id.uid,id.authTime,id.uid)
+    ]);
+    if(!insert.meta.changes){
+      const existing=await db.prepare('SELECT 1 FROM answer_flags WHERE owner=? AND question=?').bind(id.uid,body.question).first();
+      if(!existing)return reply(429);
+    }
+    return reply(200,JSON.stringify({received:true}));
+  }
   if(key==='overview'){
     if(!founder(env,id))return reply(403);
     console.info('study.aggregate.read');
@@ -50,6 +70,12 @@ export async function studyRequest(key,request,env,id,pack,reply){
     const result={profiles:safe(stats.profiles),weekly:safe(stats.weekly),finished:stats.profiles>=5?stats.finished:null,
       notebooks:safe(usage.notebooks),active:safe(sessions.active),linked:safe(sessions.linked)};
     if(env.READER_INSIGHTS==='enabled')result.reading=await readingStats(db,pack.catalog,safe);
+    if(env.READER_INSIGHTS==='enabled'&&pack.catalog.studentEdition){
+      const {results}=await db.prepare(`SELECT question,count(*) AS reports FROM answer_flags
+        WHERE created>unixepoch()-2592000 GROUP BY question HAVING count(*)>=5
+        ORDER BY reports DESC,question LIMIT 20`).all();
+      result.flags=results;
+    }
     return reply(200,JSON.stringify(result));
   }
   if(key==='progress'){
