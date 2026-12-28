@@ -31,6 +31,16 @@ with sync_playwright() as pw:
             assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
             assert p.locator('#studentNav a').evaluate_all('els=>els.length===5&&els.every(e=>e.scrollWidth<=e.clientWidth+1&&e.clientHeight>=44)')
         p.screenshot(path=f'glass{width}.png')
+        nav=p.locator('#studentNav')
+        def position():
+            return nav.evaluate("""e=>{const s=getComputedStyle(e,'::after');return [new DOMMatrix(s.transform).m41,parseFloat(s.width),s.opacity]}""")
+        for i in [4,0,2,3,1]:
+            nav.locator('a').nth(i).click()
+            expect(nav.locator('a').nth(i)).to_have_attribute('aria-current','page')
+            p.wait_for_timeout(610)
+            x,w,opacity=position()
+            assert abs(x-i*w)<1 and opacity=='1',(width,i,x,w,opacity)
         p.emulate_media(reduced_motion='reduce')
         assert p.locator('#studentNav').evaluate("e=>getComputedStyle(e).backdropFilter==='none'")
+        assert nav.evaluate("e=>getComputedStyle(e,'::after').transitionDuration==='0s'")
         print('PASS',width)

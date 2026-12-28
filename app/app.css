@@ -445,3 +445,54 @@ input[type=search]{border-radius:26px;border-color:var(--rule)}
  body{--lens:var(--paper);--edge:var(--rule);--glint:transparent;--wash:transparent;--iris:transparent}
  #bar::before,#studentNav,#drawBar,#mbbs-account{-webkit-backdrop-filter:none;backdrop-filter:none}
 }
+
+/* A single moving lens and a softer, slower trailing reflection. */
+body{--sheen:linear-gradient(163deg,#fff9,transparent 38%,transparent 78%,#c3eaff50);
+ --rim:inset 0 1px 1px #fffe,inset 0 -1px 2px #658ab42b,inset 1px 0 1px #fffa;
+ --pool:#61b6ff42;--pool-light:#d3efffc9;--pool-edge:#fff;--selected:#004eac;
+ --wash:#72c2ff68;--iris:#b3a2ff54}
+body.dark{--sheen:linear-gradient(165deg,#bcdeff1c,transparent 38%,transparent 78%,#84baff0c);
+ --rim:inset 0 1px 1px #fff3,inset 0 -1px 2px #719cd629,inset 1px 0 1px #fff1;
+ --pool:#198aff4d;--pool-light:#578bc94d;--pool-edge:#b2e4ff63;--selected:#b7e1ff;
+ --wash:#2067b745;--iris:#8560e038}
+#studentNav,#drawBar,#mbbs-account{background:var(--sheen),var(--lens);box-shadow:var(--rim),var(--depth)}
+#bar::before{background:var(--sheen),var(--lens)}
+.grid .row,.studyPanel,.resume{background-image:var(--sheen);box-shadow:var(--rim),0 5px 16px #1230750a}
+input[type=search]{box-shadow:var(--rim),0 3px 14px #122d5010}
+@media(update:fast) and (prefers-reduced-motion:no-preference){
+ @supports (backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px)){
+  body{--frost:rgba(249,252,255,.73)}
+  body.dark{--frost:rgba(22,28,40,.81)}
+  #studentNav,#drawBar,#bar::before{-webkit-backdrop-filter:blur(24px) saturate(175%);backdrop-filter:blur(24px) saturate(175%)}
+ }
+}
+@supports selector(:has(*)){
+ #studentNav{isolation:isolate;--shift:0%;--slot:calc((100% - 10px)/5)}
+ #studentNav a{position:relative;z-index:1;width:20%}
+ #studentNav:has(a:nth-child(2)[aria-current]){--shift:100%}
+ #studentNav:has(a:nth-child(3)[aria-current]){--shift:200%}
+ #studentNav:has(a:nth-child(4)[aria-current]){--shift:300%}
+ #studentNav:has(a:nth-child(5)[aria-current]){--shift:400%}
+ #studentNav:has(a[aria-current]) a[aria-current]{background:transparent;box-shadow:none;color:var(--selected)}
+ #studentNav::before,#studentNav::after{
+  content:"";position:absolute;inset:5px auto 5px 5px;width:var(--slot);border-radius:999px;
+  pointer-events:none;opacity:0;transform:translate3d(var(--shift),0,0)
+ }
+ #studentNav:has(a[aria-current])::before,#studentNav:has(a[aria-current])::after{opacity:1}
+ #studentNav::before{background:radial-gradient(ellipse,var(--pool),transparent 72%)}
+ #studentNav::after{background:linear-gradient(150deg,var(--pool-light),var(--pool) 72%,var(--pool-light));
+  box-shadow:inset 0 1px 1px var(--pool-edge),inset 0 -1px 2px #288de42e,0 2px 6px #12589517}
+ @media(prefers-reduced-motion:no-preference) and (update:fast){
+  #studentNav::after{transition:transform .46s cubic-bezier(.24,.82,.24,1.04),opacity .16s}
+  #studentNav::before{transition:transform .58s cubic-bezier(.36,.65,.27,1),opacity .15s}
+  #studentNav a:active{transform:scale(.94)}
+  #studentNav a[aria-current] svg{transition:transform .4s cubic-bezier(.2,.95,.35,1.35);transform:translateY(-1px) scale(1.09)}
+  #view>.grid,#view>.studyPanel{animation:glassEnter .29s cubic-bezier(.2,.75,.24,1)}
+  @keyframes glassEnter{from{opacity:.72;transform:translateY(5px)}}
+ }
+}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more),(forced-colors:active){
+ body,body.dark{--sheen:none;--rim:inset 0 0 transparent;--wash:transparent;--iris:transparent}
+ #studentNav::before,#studentNav::after{display:none}
+ #studentNav:has(a[aria-current]) a[aria-current]{background:var(--tint);color:var(--blue);outline:1px solid currentColor;outline-offset:-2px}
+}
