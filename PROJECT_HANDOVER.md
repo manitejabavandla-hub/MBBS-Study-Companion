@@ -1,5 +1,9 @@
 # MBBS Study Companion project handover
 
+## 29 December 2026 · Glass controls live
+
+dev/reader-login 584555a, Worker e2699a95-0a71-4436-888f-aaf9a7d6c20f. app/app.css and app/glasstest.py. Navigation, cards, login and drawing palette refreshed with solid fallbacks. Live QR URL served matching CSS. 68 Node tests, five simulated auth cases, layout and reduced motion at 320/390/820/1280, mocked reader with 543 answers and real senior and synthetic junior pages passed. Next check physical Safari PWA scrolling, pencil placement and auth recovery.
+
 ## Mobile sign-in recovery and border fix · 28 December 2026
 
 Reader dev/reader-login b42d6ca deployed 66831887-9f20-43ae-ba7c-befac77d4cba. app/account.js adds embedded browser guidance, clean URL copy and popup retry. app/build-preview.cjs removes shifted borders and duplicate contents numbers from senior pages. app/mobile-auth.py adds Chromium simulations. 68 tests passed, local Firebase emulator login, restoration and logout passed, 390 and 820 browser tests passed with real senior and synthetic junior data. Production used both original encrypted bundles. Live script and sign-in controls verified. Observed Firebase handler matches authDomain. Next verify console allowlists and reproduce on iPhone Safari and installed PWA. No proxy enabled.
