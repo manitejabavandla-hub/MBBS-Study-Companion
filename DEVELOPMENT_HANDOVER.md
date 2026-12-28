@@ -1,5 +1,9 @@
 # Development handover — 24 December 2026 IST
 
+## Revised PYQs live · 28 December 2026
+
+dev/reader-login fb39d70 deployed to mbbs-reader 61255a0f-df9a-4ee5-8c71-5157a646781e. Updated app/app.js, build-preview.cjs, pyqs.enc and release-browser.py. Surgery 60, Medicine 49, OBG 54, Paediatrics 25, Ophthalmology 42, ENT 50. All 280 pages matched source text ignoring whitespace. All 12 source QR codes decoded correctly. 68 tests, mocked Chromium 390 and 820 including QR links and 543 answers, Wrangler dry run and live asset match passed. Next verify signed-in iPad scrolling and QR taps.
+
 ## Public app link for printed PDFs · 28 December 2026
 
 Keep https://mbbs-reader.manitejabavandla.workers.dev/app/ working for every production release and rollback. Students have a static QR for this exact address. Keep the Cloudflare Worker name, account subdomain and /app/ path active. If hosting moves, keep this URL serving the app or redirecting to the verified replacement over HTTPS before switching. Verify the published URL from a signed-out browser after every deployment.
