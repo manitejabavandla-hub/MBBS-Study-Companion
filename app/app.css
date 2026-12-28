@@ -381,9 +381,14 @@ html[data-locked] body,html[data-locked] dialog{visibility:hidden!important}
 .setupDialog button{width:100%;margin-top:8px;background:var(--tint);color:var(--blue)}
 .setupDialog h2{margin-top:0}
 
-.pyqPaper{overflow:auto;background:white;border-radius:10px;margin:12px 0 90px;max-width:100%}
+.pyqPaper{overflow-x:auto;margin:12px 0 90px;max-width:100%}
 .pyqPaper svg{display:block;width:100%;height:auto;font-family:Arial,sans-serif}
-.pyqPaper.wide svg{min-width:1050px;width:165%}
+.pyqPaper.wide .pyqStack{min-width:1050px;width:165%}
 #view>.weekControls select{font:inherit;min-width:0;width:auto;color:inherit;background:transparent;border:0}
 #view>.weekControls button{padding:5px;font-size:16px;color:var(--blue)}
 #view>.weekControls button:disabled{opacity:.35}
+
+.pyqControls{position:sticky;z-index:1;background:var(--bg)}
+.pyqStack{display:grid;gap:12px}
+.pyqSlot{width:100%;aspect-ratio:595.28/841.89;background:white;overflow:hidden;border-radius:8px}
+.pyqSlot:empty{background:linear-gradient(110deg,#eeeeef,#fafafa)}

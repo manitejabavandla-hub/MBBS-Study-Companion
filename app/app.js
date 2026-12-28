@@ -555,18 +555,25 @@ async function showPyqs(i,version){
   const doc=catalog.pyqs[i],status=el('p','Opening questions…');
   if(i===0){$('back').href='#surgery';$('backLabel').textContent=surgery}
   view.append(el('small',subjectNames[i],'context'),el('h1','PYQs'),status);
-  try{
-    const pages=await (await globalThis.readCategory(doc.key)).json();
-    if(revision!==version)return;
-    if(pages.length!==doc.count)throw Error();
-    const controls=el('div','','weekControls'),prev=el('button','‹'),next=el('button','›'),pick=el('select'),zoom=el('button','Zoom in');
-    const paper=el('div','','pyqPaper');
-    prev.setAttribute('aria-label','Previous page');next.setAttribute('aria-label','Next page');
-    pick.setAttribute('aria-label','Page');
-    pages.forEach((_,n)=>pick.append(new Option('Page '+(n+1)+' of '+pages.length,n)));
-    controls.append(prev,pick,next,zoom);
-    status.replaceWith(controls,paper);
-    function draw(n){
+  const controls=el('div','','weekControls pyqControls'),pick=el('select'),zoom=el('button','Zoom in');
+  const paper=el('div','','pyqPaper'),stack=el('div','','pyqStack');
+  paper.append(stack);
+  pick.setAttribute('aria-label','Page');
+  controls.append(pick,zoom);
+  status.before(controls,paper);
+  const slots=Array.from({length:doc.count},(_,n)=>{
+    pick.append(new Option('Page '+(n+1)+' of '+doc.count,n));
+    const slot=el('div','','pyqSlot');
+    slot.dataset.page=n;
+    slot.setAttribute('role','group');
+    slot.setAttribute('aria-label','Page '+(n+1));
+    stack.append(slot);
+    return slot;
+  });
+  let pages=[doc.first],frame=0,top=0;
+  function draw(n){
+      const slot=slots[n];
+      if(!pages[n]||slot.firstChild)return;
       const [art,lines]=pages[n],ns='http://www.w3.org/2000/svg';
       const svg=document.createElementNS(ns,'svg');
       svg.setAttribute('viewBox','0 0 595.28 841.89');
@@ -583,15 +590,73 @@ async function showPyqs(i,version){
       }
       for(const [str,x,y,w,size,bold,color] of lines)
         add('text',{x,y,fill:'#'+color,'font-size':size,'font-weight':bold?700:400,textLength:w,lengthAdjust:'spacingAndGlyphs'}).textContent=str;
-      paper.replaceChildren(svg);paper.scrollLeft=0;
-      pick.selectedIndex=n;prev.disabled=n===0;next.disabled=n===pages.length-1;
+      slot.append(svg);
+  }
+  function track(){
+    frame=0;
+    const box=stack.getBoundingClientRect(),step=slots[0].getBoundingClientRect().height+12;
+    const index=Math.max(0,Math.min(doc.count-1,Math.floor((top+innerHeight*.32-box.top)/step)));
+    pick.selectedIndex=index;
+    for(let n=Math.max(0,index-1);n<=Math.min(index+2,doc.count-1);n++)draw(n);
+  }
+  function queue(){if(!frame)frame=requestAnimationFrame(track)}
+  function size(){
+    const bar=readingTop();
+    controls.style.top=bar+'px';
+    top=bar+controls.offsetHeight;
+    queue();
+  }
+  const observer=new IntersectionObserver(entries=>{
+    for(const {target,isIntersecting} of entries){
+      if(isIntersecting)draw(+target.dataset.page);
+      else target.replaceChildren();
     }
-    zoom.onclick=()=>{zoom.textContent=paper.classList.toggle('wide')?'Fit page':'Zoom in'};
-    prev.onclick=()=>draw(pick.selectedIndex-1);next.onclick=()=>draw(pick.selectedIndex+1);
-    pick.onchange=()=>draw(pick.selectedIndex);draw(0);
-  }catch{if(version===revision)status.textContent='Could not load PYQs. Check your connection and reopen this subject.'}
+  },{rootMargin:'150% 0px'});
+  slots.forEach(slot=>observer.observe(slot));
+  addEventListener('scroll',queue,{passive:true});
+  addEventListener('resize',size);
+  closePyqs=()=>{
+    observer.disconnect();
+    removeEventListener('scroll',queue);
+    removeEventListener('resize',size);
+    cancelAnimationFrame(frame);
+    closePyqs=null;
+  };
+  draw(0);
+  size();
+  pick.onchange=()=>{
+    const n=pick.selectedIndex;
+    draw(n);
+    scrollBy(0,slots[n].getBoundingClientRect().top-top);
+  };
+  zoom.onclick=()=>{
+    const offset=(top-stack.getBoundingClientRect().top)/(slots[0].getBoundingClientRect().height+12);
+    zoom.textContent=paper.classList.toggle('wide')?'Fit page':'Zoom in';
+    if(offset>0)scrollBy(0,stack.getBoundingClientRect().top+offset*(slots[0].getBoundingClientRect().height+12)-top);
+    queue();
+  };
+  status.remove();
+  async function load(){
+    try{
+      const data=await (await globalThis.readCategory(doc.key)).json();
+      if(revision!==version)return;
+      if(data.length!==doc.count)throw Error();
+      pages=data;
+      track();
+      observer.disconnect();
+      slots.forEach(slot=>observer.observe(slot));
+    }catch{
+      if(version!==revision)return;
+      const retry=el('button','Retry loading pages');
+      controls.after(retry);
+      retry.onclick=()=>{retry.remove();load()};
+    }
+  }
+  load();
 }
+let closePyqs;
 function render(r,where){
+  closePyqs?.();
   const version=++revision;
   if($('readingSettings').open)$('readingSettings').close();
   focusReading(false);

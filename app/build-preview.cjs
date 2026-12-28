@@ -59,7 +59,7 @@ function emit(catalog,assets,out){
       if(docs[id]?.length!==[59,49,53,24,42,49][i])throw Error('Incomplete PYQ source');
       const key='pages/pyq-'+id+'.json';
       extra[key]=JSON.stringify(docs[id]);
-      return {key,count:docs[id].length};
+      return {key,count:docs[id].length,first:docs[id][0]};
     });
   }
   const version=digest(shell.map(k=>digest(assets.get(k))).join('')+text('sw.js')+JSON.stringify(catalog));

@@ -41,8 +41,13 @@ with sync_playwright() as pw:
                 expect(paper).to_be_visible()
                 assert not (root/'app'/doc['key']).exists()
                 for n,(_,lines) in enumerate(json.loads(pack['pages'][doc['key']])):
-                    p.locator('#view select').select_option(str(n))
-                    assert paper.locator('text').all_text_contents()==[line[0] for line in lines]
+                    slot=paper.locator('.pyqSlot').nth(n)
+                    slot.evaluate("e=>e.scrollIntoView({block:'center'})")
+                    slot.locator('svg').wait_for()
+                    assert slot.locator('text').all_text_contents()==[line[0] for line in lines]
+                assert paper.locator('svg').count()<15
+                p.locator('#view select').select_option('0')
+                paper.locator('.pyqSlot').first.locator('svg').wait_for()
                 p.get_by_text('Zoom in',exact=True).filter(visible=True).first.click()
                 assert paper.evaluate('p=>p.scrollWidth>p.clientWidth')
                 assert p.evaluate('document.documentElement.scrollWidth<=innerWidth')
