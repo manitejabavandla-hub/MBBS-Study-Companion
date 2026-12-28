@@ -1,5 +1,9 @@
 # MBBS Study Companion project handover
 
+## Mobile sign-in recovery and border fix · 28 December 2026
+
+Reader dev/reader-login b42d6ca deployed 66831887-9f20-43ae-ba7c-befac77d4cba. app/account.js adds embedded browser guidance, clean URL copy and popup retry. app/build-preview.cjs removes shifted borders and duplicate contents numbers from senior pages. app/mobile-auth.py adds Chromium simulations. 68 tests passed, local Firebase emulator login, restoration and logout passed, 390 and 820 browser tests passed with real senior and synthetic junior data. Production used both original encrypted bundles. Live script and sign-in controls verified. Observed Firebase handler matches authDomain. Next verify console allowlists and reproduce on iPhone Safari and installed PWA. No proxy enabled.
+
 ## 28 December 2026 · Junior PYQs live
 
 Reader 61cf7824ac497051f610355b9820ca2952e792e9 deployed on existing mbbs-reader version 1889b0c3-5ae6-4092-8863-38dc718a0b92. Keep both encrypted build variables PYQ_SOURCE_KEY and JUNIOR_PYQ_KEY. app/junior.enc adds 281 pages (SPM 43, FMT 34, Pathology 39, Pharmacology 34, Microbiology 29, Anatomy 35, Physiology 35, Biochemistry 32). Existing six unchanged. Verified all new page texts ignoring whitespace, 16 linked images, syntax and 14 route resolutions with synthetic senior data. Cloudflare build/deploy and live signed-out controls passed. Browser regression, signed-in mobile layout and QR scanning pending. No main edits.
