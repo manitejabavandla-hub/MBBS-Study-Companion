@@ -1,4 +1,8 @@
 # Development handover — 24 December 2026 IST
+## 29 December 2026 · Liquid navigation live
+
+Reader dev/reader-login fcacbdc deployed bc152d78-f88d-4fdb-97b4-d4e6459e4281. Verified QR URL asset hashes. app/app.css, app/workspace.js and app/touch-nav.py add press lift, drag stretch and release with reduced motion. 69 tests passed, local mocked Chromium reader 390/820 (synthetic junior), touch 390/820, navigation 320/390/820/1280 passed. Next verify touch feel on physical iOS Safari. Earlier pending items remain.
+
 ## 29 December 2026 · Reader, Surgery exam plan and founder reports live
 
 dev/reader-login 5d70d9be679db599c51ee9292586d9419beae609. Cloudflare mbbs-reader d493933c-42ba-4609-81da-885e7a98725d. Verified https://mbbs-reader.manitejabavandla.workers.dev/app/ sign-in shell references the three tested assets. Medical edition unchanged. No main changes or billing.
