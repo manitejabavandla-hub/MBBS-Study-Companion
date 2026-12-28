@@ -1,5 +1,9 @@
 # Development handover — 24 December 2026 IST
 
+## 29 December 2026 · Reader toolbar live
+
+Reader dev/reader-login a94523b deployed 6724f3e7-9867-4899-8e78-9234951235ac. app/app.css and app/topcheck.py. Five glass controls. 68 unit checks passed, local Chromium 320/390/820 toolbar and 390/820 mocked reader passed with synthetic junior fixture. Production CSS hash a802c5b8a02c2350 verified. Next check physical iPhone and iPad Safari appearance.
+
 ## 29 December 2026 · Slide to select live
 
 Reader dev/reader-login c46986e deployed 92cffdef-97ed-4321-bc1d-355b94d59b66. app/workspace.js, app/app.css, app/glasstest.py and app/touch-nav.py. Drag on a tab and release to select. 68 tests, touch simulation at 390 and 820 including cancellation, mouse and keyboard checks at four widths, mocked reader with synthetic junior pages passed. Production CSS and JS matched at QR link. Next check physical iPad Safari gestures.
