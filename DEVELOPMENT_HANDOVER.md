@@ -1,5 +1,11 @@
 # Development handover — 24 December 2026 IST
 
+## Public app link for printed PDFs · 28 December 2026
+
+Keep https://mbbs-reader.manitejabavandla.workers.dev/app/ working for every production release and rollback. Students have a static QR for this exact address. Keep the Cloudflare Worker name, account subdomain and /app/ path active. If hosting moves, keep this URL serving the app or redirecting to the verified replacement over HTTPS before switching. Verify the published URL from a signed-out browser after every deployment.
+
+The QR and branded card decoded to the same URL at 100%, 25% and 15% size. The live URL opened the Google and email sign-in page. Physical prints were not tested. This update affects only the two handover documents on dev/firebase-auth. The last checked production source remains dev/reader-login e61d7d3. The next development task remains the Safari startup and revision check below.
+
 ## 28 December 2026 · Continuous PYQs and sign-in startup live
 
 dev/reader-login f9fa293 then e61d7d3f6441bda2e37313b3b985c978d5afbed0. Production mbbs-reader bb19988e-f568-4f0d-9c96-71192c53001c. app/app.js, app.css, build-preview.cjs, release-browser.py, account.js and speedauth.py. Virtualized vertical pages, optional page jump and zoom. Authenticated catalog includes six first pages, increasing login payload. Four fingerprinted UI scripts preload during Firebase startup, verified session skips interim profile render. No changes to authentication policy or notes.
