@@ -1,5 +1,9 @@
 # MBBS Study Companion project handover
 
+## 29 December 2026 · Moving glass selection live
+
+Reader dev/reader-login 67e7911 deployed cb59b2c8-48bf-4bb1-bb4c-e12cb25e93bc. app/app.css and app/glasstest.py. Moving highlight and trailing reflection with reduced motion fallback. All five tab positions verified at four widths. 68 tests, mobile simulations and mocked reader at 390 and 820 passed with synthetic junior data. Confirmed live stylesheet at QR link. Next check physical iPad frame pacing and rapid navigation.
+
 ## 29 December 2026 · Glass controls live
 
 dev/reader-login 584555a, Worker e2699a95-0a71-4436-888f-aaf9a7d6c20f. app/app.css and app/glasstest.py. Navigation, cards, login and drawing palette refreshed with solid fallbacks. Live QR URL served matching CSS. 68 Node tests, five simulated auth cases, layout and reduced motion at 320/390/820/1280, mocked reader with 543 answers and real senior and synthetic junior pages passed. Next check physical Safari PWA scrolling, pencil placement and auth recovery.
