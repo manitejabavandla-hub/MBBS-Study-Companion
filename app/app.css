@@ -436,9 +436,9 @@ input[type=search]{border-radius:26px;border-color:var(--rule)}
  }
 }
 @media(prefers-reduced-motion:no-preference){
- #studentNav a,#studentNav svg,.grid a.row{transition:transform .18s ease,background-color .18s ease,color .18s ease}
- #studentNav a[aria-current] svg{transform:translateY(-1px) scale(1.06)}
- #studentNav a:active,.grid a.row:active{transform:scale(.97)}
+ .grid a.row{transition:transform .18s ease,background-color .18s ease,color .18s ease}
+
+ .grid a.row:active{transform:scale(.97)}
 }
 @media(max-width:360px){#studentNav a{font-size:11px}}
 @media(prefers-reduced-transparency:reduce),(prefers-contrast:more),(forced-colors:active),(update:slow){
@@ -485,8 +485,8 @@ input[type=search]{box-shadow:var(--rim),0 3px 14px #122d5010}
  @media(prefers-reduced-motion:no-preference) and (update:fast){
   #studentNav::after{transition:transform .46s cubic-bezier(.24,.82,.24,1.04),opacity .16s}
   #studentNav::before{transition:transform .58s cubic-bezier(.36,.65,.27,1),opacity .15s}
-  #studentNav a:active{transform:scale(.94)}
-  #studentNav a[aria-current] svg{transition:transform .4s cubic-bezier(.2,.95,.35,1.35);transform:translateY(-1px) scale(1.09)}
+
+
   #view>.grid,#view>.studyPanel{animation:glassEnter .29s cubic-bezier(.2,.75,.24,1)}
   @keyframes glassEnter{from{opacity:.72;transform:translateY(5px)}}
  }
@@ -506,9 +506,7 @@ input[type=search]{box-shadow:var(--rim),0 3px 14px #122d5010}
 #studentNav[data-sliding] a{cursor:grabbing;opacity:1;transform:none;color:var(--dockText)}
 #studentNav[data-sliding] a[aria-current] svg{transform:none}
 #studentNav[data-sliding] a[data-hovered]{color:var(--selected)}
-@media(prefers-reduced-motion:no-preference){
- #studentNav[data-sliding] a[data-hovered] svg{transform:translateY(-2px) scale(1.13)}
-}
+
 @media(prefers-reduced-transparency:reduce),(prefers-contrast:more),(forced-colors:active){
  #studentNav[data-sliding] a[data-hovered]{outline:2px solid currentColor;outline-offset:-2px}
 }
@@ -557,19 +555,20 @@ body.dark #bar .toolbar :is(#jumpWrap,#pen,#draw,#type,#theme){
  #markBar{background:var(--sheen),var(--lens);box-shadow:var(--rim),var(--depth);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
 }
 
-/* Translate before stretching so the glass stays centered on each tab. */
-@supports selector(:has(*)){
- @media(prefers-reduced-motion:no-preference){
-  #studentNav a:active{transform:none}
-  #studentNav[data-pressing]::after{
-   opacity:1;transform:translate3d(var(--shift),0,0) scale(1.065,1.145);
-   transition:transform .19s cubic-bezier(.21,.84,.31,1.18),opacity .1s;
-   background:radial-gradient(ellipse at 35% 0%,var(--glint),transparent 62%),
-    linear-gradient(150deg,var(--pool-light),var(--pool) 72%,var(--pool-light));
-   box-shadow:inset 0 2px 2px var(--pool-edge),inset 0 -2px 3px #288de42e,0 4px 10px #12589524
-  }
-  #studentNav[data-pressing][data-sliding]::after{
-   transform:translate3d(var(--shift),0,0) scale(1.11,1.075);transition:none
-  }
+/* Only the lens and its diffused wake move. Keep labels on a fixed grid. */
+#studentNav a,#studentNav a:active,#studentNav a svg{transform:none;transition:color .12s}
+@media(prefers-reduced-motion:no-preference){
+ #studentNav[data-liquid]::before,#studentNav[data-liquid]::after{
+  transition:none;opacity:1;will-change:transform
+ }
+ #studentNav[data-liquid]::before{
+  transform:translate3d(var(--wake,var(--shift)),0,0) scaleX(var(--sx,1))
+ }
+ #studentNav[data-liquid]::after{
+  transform:translate3d(var(--shift),0,0) scale(var(--sx,1),var(--sy,1));
+  background:radial-gradient(ellipse 56% 78% at var(--light-x,50%) var(--light-y,20%),var(--glint),transparent 88%),
+   linear-gradient(150deg,var(--pool-light),var(--pool) 72%,var(--pool-light));
+  box-shadow:inset 0 1px 1px var(--pool-edge),inset 0 -2px 3px #288de42e,0 3px 8px #12589520;
+  -webkit-backdrop-filter:saturate(125%) blur(2px);backdrop-filter:saturate(125%) blur(2px)
  }
 }

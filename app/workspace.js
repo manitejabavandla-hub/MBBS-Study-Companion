@@ -93,31 +93,74 @@ globalThis.study=(()=>{
     const links=Array.from(dock.children);
     let start=null,dragging=false,suppress=false;
     const motion=matchMedia('(prefers-reduced-motion: no-preference)');
-    let pulse;
-    function swell(a){
-      if(!motion.matches||!a.animate)return;
-      pulse?.cancel();
-      pulse=a.animate([
-        {transform:'scale(1)'},
-        {transform:'translateY(-2px) scale(1.12)',offset:.29},
-        {transform:'scale(.985,1.025)',offset:.62},
-        {transform:'scale(1)'}
-      ],{duration:390,easing:'ease-out'});
+    // One slot is one unit. Only the dock's two pseudo-elements use these values.
+    let frame=0,last=0,x=0,velocity=0,pressure=0,speed=0,trail=0,goal=0;
+    const selected=()=>Math.max(0,links.findIndex(a=>a.hasAttribute('aria-current')));
+    function reset(){
+      cancelAnimationFrame(frame);
+      frame=last=velocity=pressure=speed=trail=0;
+      for(const key of ['shift','wake','sx','sy','light-x','light-y'])dock.style.removeProperty('--'+key);
+      dock.removeAttribute('data-liquid');
     }
+    function tick(now){
+      frame=0;
+      if(!motion.matches){reset();return}
+      const dt=Math.min(.033,(now-last)/1000);
+      last=now;
+      // Substep the damped springs for consistent response on slow and fast displays.
+      const steps=Math.max(1,Math.ceil(dt*180)),h=dt/steps;
+      for(let i=0;i<steps;i++){
+        if(dragging){x=goal;velocity=0}
+        else{
+          velocity+=((goal-x)*720-41*velocity)*h;
+          x+=velocity*h;
+        }
+        speed+=(((start ? .10 : 0)-pressure)*1050-49*speed)*h;
+        pressure+=speed*h;
+        trail+=(x-trail)*h*20;
+        trail=x-Math.max(-.23,Math.min(.23,x-trail));
+      }
+      const lag=x-trail;
+      const set=(key,v)=>dock.style.setProperty('--'+key,v);
+      set('shift',100*(x-lag*.12)+'%');
+      set('wake',100*trail+'%');
+      set('sx',1+pressure+Math.abs(lag)*.42);
+      set('sy',1+pressure-Math.abs(lag)*.09);
+      if(start){
+        set('light-x',Math.min(95,Math.max(5,100*((start.cx-start.left)/start.width-x)))+'%');
+        set('light-y',Math.min(96,Math.max(4,100*(start.cy-start.top)/(start.bottom-start.top)))+'%');
+      }
+      if(Math.abs(goal-x)+Math.abs(lag)+Math.abs(velocity)/25+
+         Math.abs((start?0.10:0)-pressure)+Math.abs(speed)/30>.0005)wake();
+      else if(!start)reset();
+    }
+    function wake(){
+      if(frame)return;
+      if(!dock.hasAttribute('data-liquid')){
+        x=trail=selected();
+        dock.dataset.liquid='';
+      }
+      if(!last||performance.now()-last>40)last=performance.now();
+      frame=requestAnimationFrame(tick);
+    }
+    motion.addEventListener?.('change',reset);
     for(const a of links)a.draggable=false;
     function finish(e){
       if(!start || (e.pointerId!=null && e.pointerId!==start.id))return;
       const commit=dragging && e.type==='pointerup' &&
         e.clientY>=start.top-40 && e.clientY<=start.bottom+40;
       const target=commit?links[Math.round(position(e.clientX))]:null;
+      goal=target?links.indexOf(target):e.type==='pointerup'&&!dragging?start.tab:selected();
       suppress=dragging;
       start=null;
       dragging=false;
       dock.removeAttribute('data-sliding');
       dock.removeAttribute('data-pressing');
-      if(e.type!=='pointerup')pulse?.cancel();
-      else if(target)swell(target);
-      dock.style.removeProperty('--shift');
+      if(motion.matches){
+        // A quick tap can end before the first frame.
+        if(e.type==='pointerup'&&pressure<.025)speed=7;
+        wake();
+      }else reset();
       for(const a of links)a.removeAttribute('data-hovered');
       if(target&&!target.hasAttribute('aria-current'))target.click();
     }
@@ -130,12 +173,13 @@ globalThis.study=(()=>{
       const a=e.target.closest('a');
       if(!a)return;
       const {left,width,top,bottom}=links[0].getBoundingClientRect();
-      start={id:e.pointerId,x:e.clientX,y:e.clientY,left,width,top,bottom};
+      start={tab:links.indexOf(a),id:e.pointerId,x:e.clientX,y:e.clientY,left,width,top,bottom};
       a.setPointerCapture(e.pointerId);
       if(motion.matches){
         dock.dataset.pressing='';
-        dock.style.setProperty('--shift',links.indexOf(a)*100+'%');
-        swell(a);
+        start.cx=e.clientX;start.cy=e.clientY;
+        goal=start.tab;
+        wake();
       }
     });
     dock.addEventListener('pointermove',e=>{
@@ -145,11 +189,14 @@ globalThis.study=(()=>{
         if(dy>dx&&dy>7){finish(e);suppress=true;return}
         if(dx<7)return;
         dragging=true;
-        pulse?.cancel();
+
         dock.dataset.sliding='';
       }
       const x=position(e.clientX);
-      dock.style.setProperty('--shift',x*100+'%');
+      if(motion.matches){
+        goal=x;start.cx=e.clientX;start.cy=e.clientY;
+        wake();
+      }else dock.style.setProperty('--shift',x*100+'%');
       links.forEach((a,i)=>a.toggleAttribute('data-hovered',i===Math.round(x)));
     });
     for(const event of ['pointerup','pointercancel','lostpointercapture'])dock.addEventListener(event,finish);

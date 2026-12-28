@@ -31,15 +31,27 @@ with sync_playwright() as pw:
             rect=nav.locator('a').nth(i).bounding_box()
             points=[] if kind in ['End','Cancel'] else [dict(x=rect['x']+rect['width']/2,y=rect['y']+20)]
             session.send('Input.dispatchTouchEvent',dict(type='touch'+kind,touchPoints=points))
+        def stable():
+            return nav.evaluate("""e=>[e,...e.querySelectorAll('a,svg')].map(n=>{
+              const r=n.getBoundingClientRect();return [r.x,r.y,r.width,r.height,getComputedStyle(n).transform]
+            })""")
+        initial=stable()
         for start,end,cancel in [(1,4,False),(4,0,False),(0,3,True)]:
             touch('Start',start)
             p.wait_for_timeout(240)
-            assert nav.evaluate("e=>new DOMMatrix(getComputedStyle(e,'::after').transform).m22>1.1")
+            assert nav.evaluate("e=>{const y=new DOMMatrix(getComputedStyle(e,'::after').transform).m22;return y>1.075&&y<1.125}")
+            assert stable()==initial
             touch('Move',end)
+            p.wait_for_timeout(60)
+            assert stable()==initial
             expect(nav.locator('a').nth(end)).to_have_attribute('data-hovered','')
             touch('Cancel' if cancel else 'End',end)
             expect(nav.locator('a').nth(start if cancel else end)).to_have_attribute('aria-current','page')
-        nav.locator('a').nth(2).tap()
+            p.wait_for_timeout(600)
+            assert stable()==initial
+        for i in [1,4,0,2]:
+            nav.locator('a').nth(i).tap()
+            assert stable()==initial
         expect(nav.locator('a').nth(2)).to_have_attribute('aria-current','page')
         p.wait_for_timeout(650)
         assert nav.evaluate("e=>new DOMMatrix(getComputedStyle(e,'::after').transform).m22===1&&!e.hasAttribute('data-pressing')")
