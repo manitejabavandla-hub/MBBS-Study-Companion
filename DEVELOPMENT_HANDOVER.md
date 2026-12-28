@@ -1,5 +1,9 @@
 # Development handover — 24 December 2026 IST
 
+## 28 December 2026 · Junior PYQs live
+
+Reader 61cf7824ac497051f610355b9820ca2952e792e9 deployed on existing mbbs-reader version 1889b0c3-5ae6-4092-8863-38dc718a0b92. Keep both encrypted build variables PYQ_SOURCE_KEY and JUNIOR_PYQ_KEY. app/junior.enc adds 281 pages (SPM 43, FMT 34, Pathology 39, Pharmacology 34, Microbiology 29, Anatomy 35, Physiology 35, Biochemistry 32). Existing six unchanged. Verified all new page texts ignoring whitespace, 16 linked images, syntax and 14 route resolutions with synthetic senior data. Cloudflare build/deploy and live signed-out controls passed. Browser regression, signed-in mobile layout and QR scanning pending. No main edits.
+
 ## Revised PYQs live · 28 December 2026
 
 dev/reader-login fb39d70 deployed to mbbs-reader 61255a0f-df9a-4ee5-8c71-5157a646781e. Updated app/app.js, build-preview.cjs, pyqs.enc and release-browser.py. Surgery 60, Medicine 49, OBG 54, Paediatrics 25, Ophthalmology 42, ENT 50. All 280 pages matched source text ignoring whitespace. All 12 source QR codes decoded correctly. 68 tests, mocked Chromium 390 and 820 including QR links and 543 answers, Wrangler dry run and live asset match passed. Next verify signed-in iPad scrolling and QR taps.
