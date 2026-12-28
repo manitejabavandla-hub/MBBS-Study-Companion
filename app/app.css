@@ -512,3 +512,33 @@ input[type=search]{box-shadow:var(--rim),0 3px 14px #122d5010}
 @media(prefers-reduced-transparency:reduce),(prefers-contrast:more),(forced-colors:active){
  #studentNav[data-sliding] a[data-hovered]{outline:2px solid currentColor;outline-offset:-2px}
 }
+
+/* Reader lenses share the header blur. No extra compositing per button. */
+#bar .toolbar :is(#jumpWrap,#pen,#draw,#type,#theme){
+ --lens-base:rgba(214,232,255,.42);
+ --glint:#ffffffed;
+ --shade:#25497930;
+ border-radius:999px;
+ background:radial-gradient(ellipse at 28% 0%,var(--glint),transparent 58%),
+ linear-gradient(150deg,transparent 45%,var(--lens-base) 74%,var(--glint)),var(--lens-base);
+ box-shadow:inset 0 1.5px 1px var(--glint),inset 0 -1px 2px var(--shade),
+ 0 0 0 1px var(--shade),0 3px 7px #10294814;
+}
+body.dark #bar .toolbar :is(#jumpWrap,#pen,#draw,#type,#theme){
+ --lens-base:rgba(84,119,165,.22);
+ --glint:#ffffff36;
+ --shade:#a2ceff38;
+}
+#bar .toolbar :is(#draw,#pen)[aria-pressed=true]{
+ background:linear-gradient(#ffffff26,transparent 50%),var(--blue);
+ color:var(--paper);
+}
+@media(min-width:700px){#bar .toolbar #jumpWrap{padding-inline:10px}}
+@media(prefers-reduced-motion:no-preference){
+ #bar .toolbar :is(#jumpWrap,#pen,#draw,#type,#theme){transition:transform .23s cubic-bezier(.2,.9,.32,1.35)}
+ #bar .toolbar :is(#jumpWrap,#pen,#draw,#type,#theme):active{transform:scale(.94)}
+}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more),(forced-colors:active){
+ #bar .toolbar :is(#jumpWrap,#pen,#draw,#type,#theme){background:var(--paper);box-shadow:none}
+ #bar .toolbar :is(#draw,#pen)[aria-pressed=true]{background:var(--blue);outline:2px solid currentColor}
+}
