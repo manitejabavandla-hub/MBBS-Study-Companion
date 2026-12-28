@@ -590,6 +590,12 @@ async function showPyqs(i,version){
       }
       for(const [str,x,y,w,size,bold,color] of lines)
         add('text',{x,y,fill:'#'+color,'font-size':size,'font-weight':bold?700:400,textLength:w,lengthAdjust:'spacingAndGlyphs'}).textContent=str;
+      for(const [x,y,width,height,png,url] of pages[n][2]||[]){
+        const appLink=url==='https://mbbs-reader.manitejabavandla.workers.dev/app/';
+        if(!appLink&&url!=='https://www.instagram.com/manitejaa.b/')continue;
+        const link=add('a',{href:url,target:'_blank',rel:'noopener noreferrer','aria-label':appLink?'Open MBBS Study Companion':'Open Instagram profile'});
+        link.append(add('image',{x,y,width,height,href:'data:image/png;base64,'+png}));
+      }
       slot.append(svg);
   }
   function track(){

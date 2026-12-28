@@ -30,7 +30,7 @@ with sync_playwright() as pw:
         questions=0
         docs=pack['catalog'].get('pyqs',[])
         if docs:
-            assert [d['count'] for d in docs]==[59,49,53,24,42,49]
+            assert [d['count'] for d in docs]==[60,49,54,25,42,50]
             for i,doc in enumerate(docs):
                 p.evaluate("location.hash='subjects'")
                 if i==0:
@@ -40,10 +40,13 @@ with sync_playwright() as pw:
                 paper=p.locator('.pyqPaper')
                 expect(paper).to_be_visible()
                 assert not (root/'app'/doc['key']).exists()
-                for n,(_,lines) in enumerate(json.loads(pack['pages'][doc['key']])):
+                for n,(_,lines,*extras) in enumerate(json.loads(pack['pages'][doc['key']])):
                     slot=paper.locator('.pyqSlot').nth(n)
                     slot.evaluate("e=>e.scrollIntoView({block:'center'})")
                     slot.locator('svg').wait_for()
+                    if extras:
+                        assert slot.locator('svg image').count()==2
+                        assert slot.locator('svg a').evaluate_all('els=>els.map(e=>e.getAttribute("href"))')==[r[-1] for r in extras[0]]
                     assert slot.locator('text').all_text_contents()==[line[0] for line in lines]
                 assert paper.locator('svg').count()<15
                 p.locator('#view select').select_option('0')

@@ -60,7 +60,7 @@ function emit(catalog,assets,out){
     const docs=JSON.parse(require('node:zlib').inflateSync(Buffer.concat([dec.update(data.subarray(12,-16)),dec.final()])));
     const ids=['General-Surgery','General-Medicine','Obstetrics-and-Gynaecology','Paediatrics','Ophthalmology','ENT'];
     catalog.pyqs=ids.map((id,i)=>{
-      if(docs[id]?.length!==[59,49,53,24,42,49][i])throw Error('Incomplete PYQ source');
+      if(docs[id]?.length!==[60,49,54,25,42,50][i])throw Error('Incomplete PYQ source');
       const key='pages/pyq-'+id+'.json';
       extra[key]=JSON.stringify(docs[id]);
       return {key,count:docs[id].length,first:docs[id][0]};
