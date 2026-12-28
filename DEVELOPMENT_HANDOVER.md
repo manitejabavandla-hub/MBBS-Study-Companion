@@ -1,5 +1,9 @@
 # Development handover — 24 December 2026 IST
 
+## 29 December 2026 · Slide to select live
+
+Reader dev/reader-login c46986e deployed 92cffdef-97ed-4321-bc1d-355b94d59b66. app/workspace.js, app/app.css, app/glasstest.py and app/touch-nav.py. Drag on a tab and release to select. 68 tests, touch simulation at 390 and 820 including cancellation, mouse and keyboard checks at four widths, mocked reader with synthetic junior pages passed. Production CSS and JS matched at QR link. Next check physical iPad Safari gestures.
+
 ## 29 December 2026 · Moving glass selection live
 
 Reader dev/reader-login 67e7911 deployed cb59b2c8-48bf-4bb1-bb4c-e12cb25e93bc. app/app.css and app/glasstest.py. Moving highlight and trailing reflection with reduced motion fallback. All five tab positions verified at four widths. 68 tests, mobile simulations and mocked reader at 390 and 820 passed with synthetic junior data. Confirmed live stylesheet at QR link. Next check physical iPad frame pacing and rapid navigation.
