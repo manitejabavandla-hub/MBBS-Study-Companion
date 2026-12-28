@@ -1,5 +1,15 @@
 # Development handover — 24 December 2026 IST
 
+## 28 December 2026 · Six 12-year PYQ collections live
+
+Supersedes the earlier pending set. Cloudflare mbbs-reader version be4b4391-91d4-4db3-bbca-c00877108690 deployed dev/reader-login e2d9f9920d8c246d6dbfde8fe927d0c8d357539c. Keep the encrypted PYQ_SOURCE_KEY build secret. Never commit raw files or key. Release files under app/ include app.js, app.css, pyqs.enc, build-preview.cjs, prepare-production.cjs and release-browser.py.
+
+Authenticated viewer with page controls and zoom. General Surgery 59 pages alongside Papers I and II, Medicine 49, OBG 53, Paediatrics 24, Ophthalmology 42, ENT 49. Text matched all 276 source pages ignoring whitespace. Fonts may vary. 68 Node tests passed, mocked Chromium checks at 390 and 820 covered all pages and 543 answers. Wrangler dry run passed. Cloudflare build and deployment succeeded. Live signed-out JS and CSS hashes matched. No signed-in production or physical device verification.
+
+Next verify signed-in navigation, zoom and page layout on iPad Safari for each subject. Confirm redistribution rights before commercial use.
+
+### Historical checkpoints
+
 ## Six subject PYQs · deployment pending
 
 dev/reader-login 10ff0f1da624ceeb3ebc7c228f6e6b8716c8dcd5 adds app/pyqs.enc, app.js, app.css, prepare-production.cjs, build-preview.cjs and release-browser.py changes. PDF page text and vector layout for 69 pages are bundled encrypted. Surgery links Paper I, Paper II and PYQs. Other final year subjects open their PYQs directly. 68 Node tests, Wrangler dry run, mocked Chromium 390/820 all six documents and 543 existing Surgery entries passed. Physical iPad and signed-in production unverified. Next resume Cloudflare authentication and configure the private production build secret PYQ_SOURCE_KEY in mbbs-reader before updating both build and deploy pins and retrying. No plaintext sources or keys in Git. If the local release key is lost before deployment, repackage from the six original PDFs with a new key. Keep the existing notes pin and student edition.
