@@ -572,3 +572,26 @@ body.dark #bar .toolbar :is(#jumpWrap,#pen,#draw,#type,#theme){
   -webkit-backdrop-filter:saturate(125%) blur(2px);backdrop-filter:saturate(125%) blur(2px)
  }
 }
+
+/* A filter on the parent would flatten the backdrop before the lens samples it. */
+@supports selector(:has(*)) and ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+ @media(prefers-reduced-motion:no-preference) and (update:fast){
+  body #studentNav{
+   -webkit-backdrop-filter:none;backdrop-filter:none;
+   background:var(--sheen),color-mix(in srgb,var(--paper) 68%,transparent)
+  }
+  #studentNav a{text-shadow:0 0 3px var(--paper),0 1px 2px var(--paper)}
+  body #studentNav::after,body #studentNav[data-liquid]::after{
+   -webkit-backdrop-filter:blur(1px) saturate(145%);backdrop-filter:blur(1px) saturate(145%);
+   background:radial-gradient(ellipse 46% 64% at var(--light-x,36%) var(--light-y,6%),var(--glint),transparent 85%),
+    linear-gradient(165deg,var(--pool-light),var(--pool) 32%,transparent 65%,var(--pool));
+   box-shadow:inset 0 1px 1px var(--pool-edge),inset 0 -1px 2px #288de459,inset 1px 0 1px var(--glint),0 2px 6px #12589520
+  }
+  body:has(#studyLens) #studentNav::after{
+   backdrop-filter:url("#studyLens") blur(.6px) saturate(145%)
+  }
+ }
+}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more),(forced-colors:active){
+ body #studentNav{background:var(--paper)}
+}

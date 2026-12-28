@@ -89,6 +89,39 @@ globalThis.study=(()=>{
     box.append(el('summary','Friends'),el('p','Share a one-use code or paste one from a friend. The person who created the code approves the request. Your notes and photos stay private.'),field('Your nickname',alias),field('Invitation code',code),controls,msg,list);
     box.ontoggle=()=>{if(box.open)call('list')};panel.append(box);
   }
+  // A stationary displacement field in lens coordinates. The compositor moves
+  // it with the pill, so scrolling and dragging need no page copies or readbacks.
+  function installLens(){
+    if(!globalThis.CSS?.supports('backdrop-filter','url("#studyLens")')||
+       !globalThis.SVGDisplacementMapElement)return;
+    const canvas=document.createElement('canvas');
+    const w=canvas.width=192,h=canvas.height=112;
+    const ctx=canvas.getContext('2d');
+    if(!ctx)return;
+    const pixels=ctx.createImageData(w,h);
+    for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+      const u=(x+.5)/w*2-1,v=(y+.5)/h*2-1;
+      const r=Math.min(1,Math.hypot(Math.max(0,Math.abs(u)*1.72-.72),v));
+      const bend=26+88*Math.pow(r,3);
+      const i=(y*w+x)*4;
+      pixels.data[i]=128-u*bend;
+      pixels.data[i+1]=128-v*bend*.78;
+      pixels.data[i+3]=255;
+    }
+    ctx.putImageData(pixels,0,0);
+    const svg=(tag,attrs)=>{
+      const node=document.createElementNS('http://www.w3.org/2000/svg',tag);
+      for(const [k,v] of Object.entries(attrs))node.setAttribute(k,v);
+      return node;
+    };
+    const root=svg('svg',{width:0,height:0,'aria-hidden':'true',focusable:'false'});
+    root.style.position='absolute';
+    const filter=svg('filter',{id:'studyLens',x:0,y:0,width:'100%',height:'100%','color-interpolation-filters':'sRGB'});
+    filter.append(svg('feImage',{href:canvas.toDataURL(),preserveAspectRatio:'none',result:'curve'}),
+      svg('feDisplacementMap',{in:'SourceGraphic',in2:'curve',scale:18,xChannelSelector:'R',yChannelSelector:'G'}));
+    root.append(filter);
+    document.body.append(root);
+  }
   function enableSliding(dock){
     const links=Array.from(dock.children);
     let start=null,dragging=false,suppress=false;
@@ -219,6 +252,7 @@ globalThis.study=(()=>{
         svg.append(p);a.append(svg,label);bar.append(a);
       }
       enableSliding(bar);
+      installLens();
       document.body.append(bar);
       document.addEventListener('keydown',e=>{
         if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'&&!document.querySelector('dialog[open]')){
