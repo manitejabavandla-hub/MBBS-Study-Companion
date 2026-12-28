@@ -1,4 +1,11 @@
 # Development handover — 24 December 2026 IST
+## 29 December 2026 · Reader, Surgery exam plan and founder reports live
+
+dev/reader-login 5d70d9be679db599c51ee9292586d9419beae609. Cloudflare mbbs-reader d493933c-42ba-4609-81da-885e7a98725d. Verified https://mbbs-reader.manitejabavandla.workers.dev/app/ sign-in shell references the three tested assets. Medical edition unchanged. No main changes or billing.
+Files app/app.css, app/app.js, app/index.html, app/workspace.js, app/reader-service.mjs, app/study-service.mjs, app/study.sql, app/reader-service.test.cjs, app/phase-browser.py.
+Home → Exam plan offers rolling 30/15/7/last-night goals and separate authenticated Surgery tier index (80/110/202/68, includes 24 additions). Uploaded 60-page PDF tier sequences match pages 5–60. Layout-specific extraction falls back to original booklet. No inferred one-to-one mapping to 543 reader IDs. Aa search, swipe within group, pinch enlarged view, mark-bar glass. Sync retry and pause guards. Profile founder trends and review queue require recent MFA, groups of five, opt-in usage data. Answer reports explicitly confirmed, capped 10 new/account/day, 30-day visibility, D1 table created lazily, expired rows cleaned on next submission and account erase supported.
+Tests 69/69 Node including local SQLite, release Chromium 390/820 543 answers and PYQs (junior synthetic), phase-browser 320/820 simulated gestures, founder/flags, sync pause and two-context progress with mock backend. Mock mobile auth error UX passed. No live authenticated data accessed.
+Next verify a dedicated staging account on physical iOS Safari and installed PWA with real MFA, test report persistence, sync conflicts between two devices and rehearse backup restore. Live D1 writes unverified. Registration totals, errors and quotas remain in provider consoles. No individual question-open tracking. Review rights before commercial distribution.
 
 ## 29 December 2026 · Reader toolbar live
 
