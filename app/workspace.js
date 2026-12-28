@@ -92,6 +92,18 @@ globalThis.study=(()=>{
   function enableSliding(dock){
     const links=Array.from(dock.children);
     let start=null,dragging=false,suppress=false;
+    const motion=matchMedia('(prefers-reduced-motion: no-preference)');
+    let pulse;
+    function swell(a){
+      if(!motion.matches||!a.animate)return;
+      pulse?.cancel();
+      pulse=a.animate([
+        {transform:'scale(1)'},
+        {transform:'translateY(-2px) scale(1.12)',offset:.29},
+        {transform:'scale(.985,1.025)',offset:.62},
+        {transform:'scale(1)'}
+      ],{duration:390,easing:'ease-out'});
+    }
     for(const a of links)a.draggable=false;
     function finish(e){
       if(!start || (e.pointerId!=null && e.pointerId!==start.id))return;
@@ -102,6 +114,9 @@ globalThis.study=(()=>{
       start=null;
       dragging=false;
       dock.removeAttribute('data-sliding');
+      dock.removeAttribute('data-pressing');
+      if(e.type!=='pointerup')pulse?.cancel();
+      else if(target)swell(target);
       dock.style.removeProperty('--shift');
       for(const a of links)a.removeAttribute('data-hovered');
       if(target&&!target.hasAttribute('aria-current'))target.click();
@@ -117,14 +132,20 @@ globalThis.study=(()=>{
       const {left,width,top,bottom}=links[0].getBoundingClientRect();
       start={id:e.pointerId,x:e.clientX,y:e.clientY,left,width,top,bottom};
       a.setPointerCapture(e.pointerId);
+      if(motion.matches){
+        dock.dataset.pressing='';
+        dock.style.setProperty('--shift',links.indexOf(a)*100+'%');
+        swell(a);
+      }
     });
     dock.addEventListener('pointermove',e=>{
       if(!start||e.pointerId!==start.id)return;
       if(!dragging){
         const dx=Math.abs(e.clientX-start.x),dy=Math.abs(e.clientY-start.y);
-        if(dy>dx&&dy>7){start=null;suppress=true;return}
+        if(dy>dx&&dy>7){finish(e);suppress=true;return}
         if(dx<7)return;
         dragging=true;
+        pulse?.cancel();
         dock.dataset.sliding='';
       }
       const x=position(e.clientX);

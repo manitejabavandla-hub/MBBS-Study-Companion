@@ -556,3 +556,20 @@ body.dark #bar .toolbar :is(#jumpWrap,#pen,#draw,#type,#theme){
 @media(prefers-reduced-transparency:no-preference) and (prefers-contrast:no-preference){
  #markBar{background:var(--sheen),var(--lens);box-shadow:var(--rim),var(--depth);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
 }
+
+/* Translate before stretching so the glass stays centered on each tab. */
+@supports selector(:has(*)){
+ @media(prefers-reduced-motion:no-preference){
+  #studentNav a:active{transform:none}
+  #studentNav[data-pressing]::after{
+   opacity:1;transform:translate3d(var(--shift),0,0) scale(1.065,1.145);
+   transition:transform .19s cubic-bezier(.21,.84,.31,1.18),opacity .1s;
+   background:radial-gradient(ellipse at 35% 0%,var(--glint),transparent 62%),
+    linear-gradient(150deg,var(--pool-light),var(--pool) 72%,var(--pool-light));
+   box-shadow:inset 0 2px 2px var(--pool-edge),inset 0 -2px 3px #288de42e,0 4px 10px #12589524
+  }
+  #studentNav[data-pressing][data-sliding]::after{
+   transform:translate3d(var(--shift),0,0) scale(1.11,1.075);transition:none
+  }
+ }
+}
