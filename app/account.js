@@ -280,9 +280,43 @@ async function start() {
     $("open").onclick=()=>act("Checking your account…",openReader);
     $("email").oninput = $("password").oninput = () => { if (!busy) status(""); };
     $("switch").onclick = () => { mode(!registering); status(registering ? "Create your student account." : "Use Google or your email address."); };
-    $("google").onclick = () => act("Opening Google sign-in…", async () => {
-      // Call popup directly from a user gesture. Do not use cross-site redirect on GitHub Pages.
-      const credential = await A.signInWithPopup(auth, new A.GoogleAuthProvider()).catch(completeFactor);
+    const embedded=/Instagram|WhatsApp|FBAN|FBAV|; wv\)/i.test(navigator.userAgent);
+    const help=document.createElement('p'),copy=document.createElement('button');
+    const cleanURL=new URL('/app/',location.origin).href;
+    help.textContent='Open this link directly in Safari or Chrome. Start sign-in there and finish in the same browser. If a Google window shows a missing state error, close it and retry here.';
+    copy.type='button';
+    copy.textContent='Copy app link';
+    copy.onclick=async()=>{
+      try{await navigator.clipboard.writeText(cleanURL);copy.textContent='Link copied'}
+      catch{help.textContent='Copy this address into Safari or Chrome and sign in there: '+cleanURL}
+    };
+    $('google').after(help,copy);
+    const guide=()=>{copy.hidden=help.hidden=false};
+    copy.hidden=help.hidden=!embedded;
+    if(embedded)$('google').hidden=true;
+    $('google').onclick = () => act("Opening Google sign-in…", async () => {
+      if(embedded){guide();return status('Use your browser for Google sign-in.',true)}
+      // Never hand off an OAuth callback or its state between browsers.
+      // Probe synchronously to keep the popup in the original user gesture.
+      try{
+        const key='mbbs-probe-'+crypto.randomUUID();
+        sessionStorage.setItem(key,'1');
+        const ok=sessionStorage.getItem(key)==='1';
+        sessionStorage.removeItem(key);
+        if(!ok)throw Error();
+      }catch{
+        guide();$('google').textContent='Retry Google sign-in';
+        return status('This tab cannot keep sign-in information. Open the app directly in Safari or Chrome.',true);
+      }
+      let credential;
+      try{
+        credential=await A.signInWithPopup(auth,new A.GoogleAuthProvider()).catch(completeFactor);
+      }catch(error){
+        guide();$('google').textContent='Retry Google sign-in';
+        if(/missing initial state/i.test(error?.message)||['auth/missing-initial-state','auth/web-storage-unsupported','auth/popup-closed-by-user','auth/popup-blocked','auth/cancelled-popup-request'].includes(error?.code))
+          return status('Google sign-in did not finish. Close the Google window and retry, or use your existing email login.',true);
+        throw error;
+      }
       if(!credential)return status("Sign-in cancelled.");
       if (auth.currentUser?.uid !== credential.user.uid) return;
       render(credential.user); status("Signed in with Google.");

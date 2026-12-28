@@ -70,6 +70,16 @@ function emit(catalog,assets,out){
     catalog.pyqs=ids.map((id,i)=>{
       if(docs[id]?.length!==[60,49,54,25,42,50,43,34,39,34,29,35,35,32][i])throw Error('Incomplete PYQ source');
       const key='pages/pyq-'+id+'.json';
+      // Inserted PDF headers clip a translated frame. The PDF also paints
+      // corrected contents numbers over old values. SVG separates art and text.
+      if(i<6)for(const page of docs[id].slice(0,4)){
+        const [art,lines]=page;
+        page[0]=art.filter(([kind,,,,x,y,right,bottom])=>
+          !(kind==='re'&&x<32&&y>160&&right>560&&bottom>900));
+        const number=row=>row[1]>500&&/^\d+$/.test(row[0]);
+        page[1]=lines.filter((row,n)=>!number(row)||!lines.slice(n+1).some(other=>
+          number(other)&&Math.abs(row[2]-other[2])<1&&Number(other[0])===Number(row[0])+1));
+      }
       extra[key]=JSON.stringify(docs[id]);
       return {key,count:docs[id].length,first:i<6?docs[id][0]:undefined};
     });
