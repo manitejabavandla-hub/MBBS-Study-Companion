@@ -496,3 +496,19 @@ input[type=search]{box-shadow:var(--rim),0 3px 14px #122d5010}
  #studentNav::before,#studentNav::after{display:none}
  #studentNav:has(a[aria-current]) a[aria-current]{background:var(--tint);color:var(--blue);outline:1px solid currentColor;outline-offset:-2px}
 }
+
+#studentNav,#studentNav a{
+ touch-action:pan-y pinch-zoom;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none
+}
+#studentNav a{-webkit-user-drag:none}
+#studentNav[data-sliding]::after{transition:none;opacity:1}
+#studentNav[data-sliding]::before{transition-duration:90ms;opacity:1}
+#studentNav[data-sliding] a{cursor:grabbing;opacity:1;transform:none;color:var(--dockText)}
+#studentNav[data-sliding] a[aria-current] svg{transform:none}
+#studentNav[data-sliding] a[data-hovered]{color:var(--selected)}
+@media(prefers-reduced-motion:no-preference){
+ #studentNav[data-sliding] a[data-hovered] svg{transform:translateY(-2px) scale(1.13)}
+}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more),(forced-colors:active){
+ #studentNav[data-sliding] a[data-hovered]{outline:2px solid currentColor;outline-offset:-2px}
+}

@@ -89,6 +89,54 @@ globalThis.study=(()=>{
     box.append(el('summary','Friends'),el('p','Share a one-use code or paste one from a friend. The person who created the code approves the request. Your notes and photos stay private.'),field('Your nickname',alias),field('Invitation code',code),controls,msg,list);
     box.ontoggle=()=>{if(box.open)call('list')};panel.append(box);
   }
+  function enableSliding(dock){
+    const links=Array.from(dock.children);
+    let start=null,dragging=false,suppress=false;
+    for(const a of links)a.draggable=false;
+    function finish(e){
+      if(!start || (e.pointerId!=null && e.pointerId!==start.id))return;
+      const commit=dragging && e.type==='pointerup' &&
+        e.clientY>=start.top-40 && e.clientY<=start.bottom+40;
+      const target=commit?links[Math.round(position(e.clientX))]:null;
+      suppress=dragging;
+      start=null;
+      dragging=false;
+      dock.removeAttribute('data-sliding');
+      dock.style.removeProperty('--shift');
+      for(const a of links)a.removeAttribute('data-hovered');
+      if(target&&!target.hasAttribute('aria-current'))target.click();
+    }
+    function position(x){
+      return Math.max(0,Math.min(links.length-1,(x-start.left)/start.width-.5));
+    }
+    dock.addEventListener('pointerdown',e=>{
+      if(!e.isPrimary||e.button!==0||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;
+      suppress=false;
+      const a=e.target.closest('a');
+      if(!a)return;
+      const {left,width,top,bottom}=links[0].getBoundingClientRect();
+      start={id:e.pointerId,x:e.clientX,y:e.clientY,left,width,top,bottom};
+      a.setPointerCapture(e.pointerId);
+    });
+    dock.addEventListener('pointermove',e=>{
+      if(!start||e.pointerId!==start.id)return;
+      if(!dragging){
+        const dx=Math.abs(e.clientX-start.x),dy=Math.abs(e.clientY-start.y);
+        if(dy>dx&&dy>7){start=null;suppress=true;return}
+        if(dx<7)return;
+        dragging=true;
+        dock.dataset.sliding='';
+      }
+      const x=position(e.clientX);
+      dock.style.setProperty('--shift',x*100+'%');
+      links.forEach((a,i)=>a.toggleAttribute('data-hovered',i===Math.round(x)));
+    });
+    for(const event of ['pointerup','pointercancel','lostpointercapture'])dock.addEventListener(event,finish);
+    window.addEventListener('blur',finish);
+    dock.addEventListener('click',e=>{
+      if(suppress&&e.detail>0){e.preventDefault();e.stopPropagation();suppress=false}
+    },true);
+  }
   function nav(r){
     stop();stop=()=>{};
     if(!bar){
@@ -102,6 +150,7 @@ globalThis.study=(()=>{
         svg.setAttribute('viewBox','0 0 24 24');svg.setAttribute('aria-hidden','true');p.setAttribute('d',d);
         svg.append(p);a.append(svg,label);bar.append(a);
       }
+      enableSliding(bar);
       document.body.append(bar);
       document.addEventListener('keydown',e=>{
         if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'&&!document.querySelector('dialog[open]')){
