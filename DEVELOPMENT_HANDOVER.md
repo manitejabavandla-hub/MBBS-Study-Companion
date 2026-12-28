@@ -1,4 +1,8 @@
 # Development handover — 24 December 2026 IST
+## 29 December 2026 · Glass-only navigation live
+
+Reader dev/reader-login ff126aeaab10985a483408b1bea2f1e77a908738 supersedes the fcacbdc tab animation. Cloudflare mbbs-reader 2a1f7331-d827-4c35-a8a1-1ba4d90d70e5 deployed successfully. Sign-in shell verified at https://mbbs-reader.manitejabavandla.workers.dev/app/ . Same medical edition ee22459, 55 chapters, 101 reading pages. Only app/workspace.js, app/app.css and app/touch-nav.py changed. Lens pressure, reflection and lag use requestAnimationFrame with stationary icons and labels. Node 69/69 passed on local fixtures. Simulated 60/120 Hz gesture checks passed at 320, 390, 820 and 1280. Chromium executable absent so updated Playwright touch test still needs execution. Physical iOS/Android and installed PWA feel and frame rates unverified. Prior pending items remain.
+
 ## 29 December 2026 · Liquid navigation live
 
 Reader dev/reader-login fcacbdc deployed bc152d78-f88d-4fdb-97b4-d4e6459e4281. Verified QR URL asset hashes. app/app.css, app/workspace.js and app/touch-nav.py add press lift, drag stretch and release with reduced motion. 69 tests passed, local mocked Chromium reader 390/820 (synthetic junior), touch 390/820, navigation 320/390/820/1280 passed. Next verify touch feel on physical iOS Safari. Earlier pending items remain.
