@@ -1,4 +1,8 @@
 # MBBS Study Companion project handover
+## 29 December 2026 · Lens refraction
+
+Reader c253b47e813c86b934428ad482aab737de450432 deployed on mbbs-reader version 23c87b67-9091-4a87-abd0-79313d49a5e7. QR URL sign-in checked. Navigation uses an SVG displacement filter on supporting browsers with translucent fallback. Node 69/69, simulated gestures and displacement geometry passed. Visual distortion on Safari, installed PWAs and Chromium still needs device verification. No content or account changes.
+
 ## 29 December 2026 · Glass-only navigation live
 
 Reader dev/reader-login ff126aeaab10985a483408b1bea2f1e77a908738 supersedes the fcacbdc tab animation. Cloudflare mbbs-reader 2a1f7331-d827-4c35-a8a1-1ba4d90d70e5 deployed successfully. Sign-in shell verified at https://mbbs-reader.manitejabavandla.workers.dev/app/ . Same medical edition ee22459, 55 chapters, 101 reading pages. Only app/workspace.js, app/app.css and app/touch-nav.py changed. Lens pressure, reflection and lag use requestAnimationFrame with stationary icons and labels. Node 69/69 passed on local fixtures. Simulated 60/120 Hz gesture checks passed at 320, 390, 820 and 1280. Chromium executable absent so updated Playwright touch test still needs execution. Physical iOS/Android and installed PWA feel and frame rates unverified. Prior pending items remain.
