@@ -45,6 +45,10 @@ function emit(catalog,assets,out){
     const integrity='sha384-'+createHash('sha384').update(body).digest('base64');
     index=index.replace('"'+file+'"','"'+hashed+'" integrity="'+integrity+'"');
   }
+  // Fetch only fingerprinted interface code while Firebase restores the session.
+  const hints=[...index.matchAll(/<script defer src="([^"]+)" integrity="([^"]+)"/g)]
+    .map(([,src,sri])=>'<link rel="preload" as="script" href="'+src+'" integrity="'+sri+'">');
+  index=index.replace('</head>',hints.join('\n')+'\n</head>');
   assets.set('index.html',index);
   const shell=[...assets.keys()].filter(k=>!k.startsWith('pages/')&&!k.endsWith('.txt'));
   const pages=[...assets.keys()].filter(k=>k.startsWith('pages/'));

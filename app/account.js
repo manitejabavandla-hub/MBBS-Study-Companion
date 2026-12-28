@@ -235,6 +235,7 @@ async function completeFactor(error){
   return resolver.resolveSignIn(assertion);
 }
 async function resumeReader(){
+  $('guest').hidden=true;
   $('user').hidden=true;
   status('Opening your library…');
   await openReader();
@@ -396,11 +397,12 @@ async function start() {
       if(!document.getElementById("entry"))return;
       clearTimeout(watchdog); $("retry").hidden = true;
       const initial=!ready;
-      ready = true; render(user);
+      ready = true;
       if(initial&&!accountOnly&&user?.emailVerified&&!busy){
         void act('Opening your library…',resumeReader);
         return;
       }
+      render(user);
       if (!busy || !user) status(user ? (user.emailVerified ? "Signed in." : pendingVerification(user)) : "Use Google or your email address.");
     }, () => {clearTimeout(watchdog); ready=false; render(null); $("guest").hidden=true; control(); unavailable("Could not restore your session. Reload and try again.");});
 
@@ -498,6 +500,7 @@ async function openReader(){
     // Preload only static interface scripts. Execution waits for authorization.
     for(const tag of document.getElementById('reader').content.querySelectorAll('script[src]')){
       const src=new URL(tag.getAttribute('src'),location.href);
+      if(document.head.querySelector('link[rel="preload"][href="'+tag.getAttribute('src')+'"]'))continue;
       if(src.origin!==location.origin||document.head.querySelector('link[rel="preload"][href="'+src.href+'"]'))continue;
       const link=document.createElement('link');
       link.rel='preload';link.as='script';link.href=src.href;link.integrity=tag.integrity;
