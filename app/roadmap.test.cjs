@@ -23,3 +23,18 @@ test('reconnect respects opt-out and retries once',()=>{
   queue();opt='0';online();assert.equal(count,0);
   opt='1';queue();queue();online();online();assert.equal(count,1);
 });
+
+test('fresh reader starts in Library and explicit links and navigation remain intact',()=>{
+  const startup=a.slice(a.indexOf("addEventListener('hashchange'"),a.indexOf('// Reuse the existing authenticated heartbeat'));
+  for(const study of [undefined,{}])for(const key of ['', 'home','subjects','notebook','due','student','pyqs/3','surgery/1/ch1/LAQ/anchor']){
+    const calls=[],events={};
+    const location={hash:key?'#'+key:''};
+    const recent={key:'surgery/1/ch1/LAQ',id:'old',offset:20};
+    vm.runInNewContext(startup,{study,location,addEventListener:(name,fn)=>events[name]=fn,
+      resolveKey:path=>({key:path}),lastReading:()=>recent,
+      render:(route,position)=>calls.push([route.key,position]),navigate:(path,back)=>calls.push([path,back])});
+    assert.deepEqual(calls[0],[key||'subjects',null]);
+    location.hash='#home';events.hashchange();assert.deepEqual(calls.at(-1),['home',true]);
+    location.hash='';events.hashchange();assert.deepEqual(calls.at(-1),['subjects',true]);
+  }
+});

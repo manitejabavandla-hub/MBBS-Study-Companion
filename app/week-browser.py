@@ -38,6 +38,8 @@ with sync_playwright() as pw:
         p.on('pageerror',lambda e:errors.append(str(e)))
         p.goto('https://test.invalid/app/')
         p.locator('#studentNav').wait_for()
+        expect(p.locator('#studentNav a[href="#subjects"]')).to_have_attribute('aria-current','page')
+        expect(p.locator('#view h1')).to_have_text('Subjects')
         p.reload()
         p.locator('#studentNav').wait_for()
         p.click('#profile')
@@ -51,6 +53,8 @@ with sync_playwright() as pw:
             p.evaluate('key=>location.hash=key',key)
             p.locator(selector).first.wait_for()
             assert p.evaluate('document.documentElement.scrollWidth<=innerWidth'),key
+        expect(v.locator('h1')).to_have_text('Subjects')
+        p.click('#studentNav a[href="#home"]')
         expect(v).to_contain_text('Your week')
         guide=v.locator('.installGuide')
         guide.locator('summary').click()

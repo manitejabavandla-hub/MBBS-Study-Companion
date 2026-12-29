@@ -31,6 +31,8 @@ with sync_playwright() as pw:
         p.on('pageerror',lambda e:errors.append(str(e)))
         p.goto('https://test.invalid/app/')
         p.locator('#studentNav').wait_for()
+        expect(p.locator('#studentNav a[href="#subjects"]')).to_have_attribute('aria-current','page')
+        expect(p.locator('#view h1')).to_have_text('Subjects')
         questions=0
         docs=pack['catalog'].get('pyqs',[])
         if docs:

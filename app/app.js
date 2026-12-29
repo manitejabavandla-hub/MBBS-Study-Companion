@@ -852,8 +852,8 @@ document.addEventListener('click',e=>{
   if(location.hash!==a.hash)history.pushState({from:current},'',a.hash);
   navigate(a.hash.slice(1));
 });
-addEventListener('hashchange',()=>navigate(location.hash.slice(1)||(globalThis.study?'home':'subjects'),true));
-const initial=resolveKey(location.hash.slice(1)||(globalThis.study?'home':'subjects')),recent=lastReading();
+addEventListener('hashchange',()=>navigate(location.hash.slice(1)||'subjects',true));
+const initial=resolveKey(location.hash.slice(1)||'subjects'),recent=lastReading();
 render(initial,initial.anchor?{id:initial.anchor,offset:0}:initial.key===recent?.key?recent:null);
 
 // Reuse the existing authenticated heartbeat, only while an answer is visible.

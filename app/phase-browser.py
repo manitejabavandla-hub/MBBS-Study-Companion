@@ -27,6 +27,8 @@ with sync_playwright() as pw:
         p.route('**/*',route)
         p.set_default_timeout(4500)
         p.goto('https://test.invalid/app/')
+        expect(p.locator('#studentNav a[href="#subjects"]')).to_have_attribute('aria-current','page')
+        p.click('#studentNav a[href="#home"]')
         p.locator('a[href="#exam"]').first.click()
         p.get_by_label('Study window').select_option('30')
         expect(p.locator('.examPlan strong').first).to_contain_text('19 questions')

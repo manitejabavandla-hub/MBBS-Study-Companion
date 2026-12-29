@@ -31,6 +31,8 @@ with sync_playwright() as pw:
         p.on('pageerror',lambda e:print(str(e)[:130]))
         p.goto('https://test.invalid/app/')
         p.locator('#studentNav').wait_for()
+        expect(p.locator('#view h1')).to_have_text('Subjects')
+        p.click('#studentNav a[href="#home"]')
         p.get_by_label('Topic you studied').fill('Review one')
         p.get_by_text('Log study topic',exact=True).click()
         v=p.locator('#view')
