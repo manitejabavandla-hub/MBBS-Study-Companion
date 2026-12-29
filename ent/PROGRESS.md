@@ -11,6 +11,6 @@
 
 - The ENT reader parser accepted both chapters. All 15 IDs are unique. Retain IDs and anchors through edits.
 - Chapter 1 embeds the area question under ent-ear-drum. Chapter 2 includes the masking topic under ent-ear-barany-mask.
-- Six and three marks are suggested writing depths. Confirm individual mark allocations if exam papers specify different values.
+- University marks confirmed by Mani: LAQ 15, SAQ 7, VSAQ 3. Updated SAQ labels and metadata in 9cd9584db0f79d1f4d4856cc59fa32a467f1837c. Answer depth review pending.
 - Faculty review, commercial rights review, visual checks on small screens and owner approval remain open. Review SVG labels at phone width.
 - Content branch only. The primary app developer handles integration, live testing and deployment after validation and approval.
