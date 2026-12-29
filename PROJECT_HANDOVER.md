@@ -1,4 +1,8 @@
 # MBBS Study Companion project handover
+## Reader update · 29 December 2026
+
+Reader a7ef534 then 6aaef91e5f03d4d50dfc4b0df3b94ed8db2113a7 deployed on mbbs-reader version c639a2f4-0135-4fcb-9df9-343528627a14 build 3dc4fba7. QR /app/ sign-in reloaded. 77 Node tests passed. Production unchanged edition, 55 chapters, 101 reading pages, 14 booklets with 561 pages. Added reader width, on-demand booklet page search, daily exam batches, opted-in reconnect retry and aggregate IST peak hours. Pending signed-in device checks including ink and width changes, sync, startup timing, performance/error reporting and reviewed new medical subjects. Prior version fdd5fcd9 for rollback.
+
 ## Booklet and dashboard release · 29 December 2026
 
 Reader 83b4857 then ddae252393c94a17abafaff45ae89bfec03a7e13 deployed on mbbs-reader version fdd5fcd9-03ab-4e57-8511-2bd3bf6ed26a. Existing QR sign-in verified. 74 Node tests passed. Protected ten-page parts with compatibility join for full Surgery index and older clients. Production verified 14 booklets, 561 pages, 1446800 bytes combined first parts vs 5791681 full uncompressed. Account-specific local page resume, due shortcut, account guard, founder blur close, peak reported full day and inventory. Pinned Surgery unchanged, 55 chapters. Chromium missing locally. Authenticated browser UI, iOS timing, MFA, real device sync and recovery still need verification. Medical accuracy review, new subject answers and remaining roadmap work pending. Do not infer medical approval from structural checks.
