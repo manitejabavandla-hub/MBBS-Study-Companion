@@ -1,4 +1,9 @@
 # Development handover — 24 December 2026 IST
+## Library-first reader release · 29 December 2026
+
+- Owner requested Library as the first page on a fresh app opening. Reader commit `375fb77cdf9956ebf1f4867f108be5ed2306d21f` defaults empty hashes to `subjects` after verified login and on browser back navigation. Explicit Home, History, Revision, Profile, PYQ and direct note links still work; the existing Library Continue studying card and stored positions stay intact. Authentication, tab styling, sync settings, content and storage unchanged. Automatic opted-in sync remains in Home/Profile as before.
+- Candidate incorporates prior booklet-search fix db48db61. 41 targeted Node tests passed, including navigation, booklet retry, auth/security and production fixture guards; updated four browser scripts and checked Python syntax, but did not run physical or signed-in browser tests locally. Cloudflare build 47bad639-643c-49e5-8bd7-b0eb20f32768 checked out exact reader commit, built edition ee22459 with 55 chapters, 101 reading pages and 14 booklets / 561 pages. Both build/deploy pins updated together; existing Worker mbbs-reader version f84572d6 showed Ready at 100% traffic. Live QR URL sign-in and app-3310cd0888004fa4.js matched local SHA-256 after reload. Prior worker c639a2f4 remains rollback. No main changes, billing, secrets or database alterations. Next physical iPad/iPhone fresh launch after sign-in, direct link and Home/Library navigation checks.
+
 ## Development takeover · 29 December 2026 (candidate, not deployed)
 
 - Recovered current production reader `6aaef91e5f03d4d50dfc4b0df3b94ed8db2113a7` from the repository and prior handover, independently opened the existing QR URL and confirmed its signed-out Google/email controls. Previous handover records Worker version `c639a2f4-0135-4fcb-9df9-343528627a14`, build 3dc4fba7, and 77 passing Node tests; current session did not independently inspect Cloudflare version or authenticate.
