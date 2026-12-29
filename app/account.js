@@ -115,9 +115,35 @@ function pauseButton(id) {
 const control = () => {
   document.querySelectorAll("#mbbs-account button,#account-form input,#account-edit input").forEach(el => {el.disabled = busy || !ready || cooldown.has(el.id.slice(8));});
 };
+let revealTimer;
 function hidePassword() {
+  clearTimeout(revealTimer);
+  if (!$("password") || !$("show")) return;
+  $("show").setAttribute("aria-label","Show password");
   $("password").type = "password";
   $("show").textContent = "Show";
+}
+function togglePassword() {
+  if ($("password").type === "text") return hidePassword();
+  $("password").type = "text";
+  $("show").textContent = "Hide";
+  $("show").setAttribute("aria-label","Hide password");
+  revealTimer = setTimeout(hidePassword,15000);
+}
+function clearSignInFields(){
+  hidePassword();
+  for(const id of ["password","otp"]){
+    const field=$(id);
+    if(field)field.value="";
+  }
+}
+function pasteCode(event){
+  const code=event.clipboardData?.getData("text/plain").replace(/\s/g,"");
+  if(!code)return;
+  event.preventDefault();
+  const field=event.currentTarget;
+  field.value=/^[0-9]{6}$/.test(code)?code:"";
+  if(!field.value)field.reportValidity();
 }
 function mode(value) {
   hidePassword();
@@ -260,11 +286,9 @@ async function start() {
     // Default browser Auth persistence uses local IndexedDB/storage with supported fallbacks.
     auth = A.getAuth(app);
     $("photo").addEventListener("error", () => { $("photo").hidden = true; });
-    $("show").onclick = () => {
-      if ($("password").type === "text") return hidePassword();
-      $("password").type = "text";
-      $("show").textContent = "Hide";
-    };
+    $("show").onclick = togglePassword;
+    $("otp").addEventListener("paste",pasteCode);
+    window.addEventListener("pagehide",clearSignInFields);
     $("recover").onclick=()=>act("Checking recent sign-in…",async()=>{
       const user=auth.currentUser;
       if(!user?.emailVerified||!confirm("Release both browser slots and end reader access on all devices? Synced work will be kept. You will need to sign in again."))return;

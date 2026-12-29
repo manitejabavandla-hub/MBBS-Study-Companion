@@ -31,7 +31,7 @@
 <form id="account-form">
 <div id="account-name-wrap" hidden><label for="account-name">Full name</label><input id="account-name" autocomplete="name" maxlength="100"></div>
 <label for="account-email">Email address</label><input id="account-email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" required>
-<label for="account-password">Password</label><div class="account-password-row"><input id="account-password" aria-describedby="account-hint" type="password" autocomplete="current-password" required><button type="button" id="account-show" aria-controls="account-password">Show</button></div>
+<label for="account-password">Password</label><div class="account-password-row"><input id="account-password" spellcheck="false" autocapitalize="none" autocorrect="off" aria-describedby="account-hint" type="password" autocomplete="current-password" required><button type="button" id="account-show" aria-label="Show password" aria-controls="account-password">Show</button></div>
 <small id="account-hint" hidden>Use at least 8 characters.</small>
 <div class="account-actions"><button type="submit" id="account-submit">Sign in</button>
 <button type="button" id="account-reset">Forgot password?</button></div>
@@ -65,8 +65,8 @@
 <form method="dialog">
 <h2 id="factorTitle">Authenticator code</h2>
 <select id="account-factor-choice" aria-label="Authenticator"></select>
-<label for="account-otp">Enter the six digits from your authenticator app</label>
-<input id="account-otp" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" required>
+<label for="account-otp">Enter or paste the six digits from your authenticator app</label>
+<input id="account-otp" enterkeyhint="go" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" required>
 <button value="verify">Verify</button><button value="cancel" formnovalidate>Cancel</button>
 </form></dialog>
 <dialog id="privacy" aria-labelledby="privacyTitle">

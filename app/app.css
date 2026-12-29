@@ -595,3 +595,13 @@ body.dark #bar .toolbar :is(#jumpWrap,#pen,#draw,#type,#theme){
 @media(prefers-reduced-transparency:reduce),(prefers-contrast:more),(forced-colors:active){
  body #studentNav{background:var(--paper)}
 }
+
+/* Keep account controls comfortable on compact screens and with large type. */
+#mbbs-account button,#account-factor button,#account-factor select{min-height:44px}
+#mbbs-account #account-show{min-width:68px;white-space:nowrap;overflow-wrap:normal;background:var(--tint);color:var(--blue)}
+#account-factor form{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#account-factor :is(h2,label,input,select){grid-column:1/-1;min-width:0;margin:0}
+#account-factor :is(input,select){width:100%;font-size:16px;border:1px solid var(--rule);border-radius:12px;padding:12px;background:var(--bg);color:var(--ink)}
+#account-factor #account-otp{font:600 22px/1.4 ui-monospace,monospace;letter-spacing:.24em;text-align:center;padding-inline:4px}
+#account-factor button{border-radius:14px;background:var(--tint);color:var(--blue)}
+#account-factor button[value=verify]{background:#0763c7;color:white}
