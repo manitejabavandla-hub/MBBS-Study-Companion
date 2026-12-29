@@ -2,14 +2,14 @@
 Student revision notes pending faculty review. Audit branch only. No release approval.
 
 ## Next checkpoint
-2026-12-30 · Continue at p1-02-saq1 A principles, B indications, C complications including a distinct acute transfusion reaction 3-mark response. Then SAQ2, 3, 5 and hyperbaric oxygen. Source numbering jumps over 4. Do not invent it. Continue through 23, then second pass from 01 and handover. Recheck chapter 01 visual gate when browser available. Do not regenerate completed drafts.
+2026-12-30 · Continue at p1-03-saq1 (hyponatraemia, causes, clinical features and treatment). Reconcile HAQ p. 3 and standalone chapter file. Continue through 23, then second pass from 01 and handover. Recheck chapter 01 visual gate when browser available. Do not regenerate completed drafts.
 
 ## Source and progress
 Original reader pin and audit base ee22459f613809544fcd1c1b967fc8fe381895a0. Main comparison d02f6489b676979e8aa37f87a232336c9beba363. Main is 149 commits ahead at intake. Reconcile each chapter before editing. Do not bulk import main (compiler attribute issues including font-weight and opacity). Reader dev/reader-login 72c618b, development handover dev/firebase-auth 5be28b5. Production content not independently established.
 Content C1 = fcb6f247fb838460c54e125ddcbb46f0127354c7, theory.html chapter 01 only. Commit and blob verified. Chapters 01–02 inline, later chapters require matching standalone copies. Paper II excluded even for shared urology 18–21.
 
 23 chapters, 176 existing reader entries (15 LAQ, 115 SAQ, 46 VSAQ by primary reader type, including 8 and 4 combined labels respectively). 176/176 structurally present, not proof of exhaustive question coverage. HAQ pp 2–13 and supplementary 12-year compilation inspected privately. Full individual reconciliation, extra PYQs (including trauma airway MCQ topic), repeat scopes, alternatives, required drawings and original university papers still open. Do not treat extra topics as confirmed written questions. Counts use existing IDs only.
-1 chapter drafted, 22 await drafting. Independent authorship 9/176 (5.1%), first academic self-check 9, originality screen 9, structural checks on 9 rewrites and ID comparison 176, 167 pending development. Full technical/second pass/faculty approval 0. No confirmed missing entries added, no adjudicated rights violations or quantified prior medical errors. Two new SVGs, 12 tree instances, 13 sequential flows, no comparison tables rebuilt. Old visuals in 01 retired without presuming derivative status. No external artwork used.
+2 chapters drafted, 21 await drafting. Independent authorship 14/176 (8.0%), first academic self-check 14, originality screen 14, structural checks on 14 rewrites and ID comparison 176, 162 pending development. Full technical/second pass/faculty approval 0. No confirmed missing entries added, no adjudicated rights violations or quantified prior medical errors. Three new SVGs, 14 tree instances, 18 sequential flows, three tables rebuilt. Old visuals in 01–02 retired without presuming derivative status. No external artwork used.
 
 ## Question register
 Original status for each row = existing, independent provenance unconfirmed, requires fresh assessment. Old assets = SVG/tree/flow/table counts by markup. Target marks use primary type plus combined labels. Check explicit subparts privately. Flags are search leads only (A alternative, M multiple parts, D drawing, R repeated title). Preserve title-derived legacy hashes. Chapter names delimit rows.
@@ -28,11 +28,11 @@ P = all six checks, references, asset review, source mapping and redevelopment p
 |p1-01-saq5b|p1-ch1-p1-01-saq5b|cced94ad9f5e9edf |SAQ|7|0/1/1/0||C1|
 |p1-01-saq6|p1-ch1-p1-01-saq6|4ad9dc8b781dc917 |SAQ|7 + 3 subpart|0/1/0/0||C1|
 |**Blood transfusion**||||||||
-|p1-02-saq1|p1-ch2-p1-02-saq1|54f6b2001064ca6d |SAQ|7 + 3 subpart|0/2/0/0||P|
-|p1-02-saq2|p1-ch2-p1-02-saq2|243ea05496a28453 |SAQ|7|0/2/0/0||P|
-|p1-02-saq3|p1-ch2-p1-02-saq3|bcda2192b9e8f536 |SAQ|7|0/1/1/0||P|
-|p1-02-saq5|p1-ch2-p1-02-saq5|ef5351f45d63245c |SAQ|7|1/1/1/0||P|
-|p1-02-vsaq6|p1-ch2-p1-02-vsaq6|e50233fc5b0479dc |VSAQ|3|0/1/0/0||P|
+|p1-02-saq1|p1-ch2-p1-02-saq1|54f6b2001064ca6d |SAQ|7 + 3 subpart|0/2/0/0||C2|
+|p1-02-saq2|p1-ch2-p1-02-saq2|243ea05496a28453 |SAQ|7|0/2/0/0||C2|
+|p1-02-saq3|p1-ch2-p1-02-saq3|bcda2192b9e8f536 |SAQ|7|0/1/1/0||C2|
+|p1-02-saq5|p1-ch2-p1-02-saq5|ef5351f45d63245c |SAQ|7|1/1/1/0||C2|
+|p1-02-vsaq6|p1-ch2-p1-02-vsaq6|e50233fc5b0479dc |VSAQ|3|0/1/0/0||C2|
 |**Nutrition and acid–base balance**||||||||
 |p1-03-saq1|p1-ch3-p1-03-saq1|0fae6c882e83b058 |SAQ|7|0/2/0/0||P|
 |p1-03-saq2b|p1-ch3-p1-03-saq2b|26d59a6e018b277d |SAQ|7|0/2/1/0||P|
@@ -242,3 +242,13 @@ Trees and flows independently built from physiology and management decisions. Co
 Normalized contiguous eight-word matches against available bounded reference extracts including OCR and guideline snippets: none detected for these nine. Comparison with old audit/main flagged short clinical phrases including pressure criteria, organ failure lists and CVP physiology. Reviewed as conventional terminology. No full-book or external plagiarism search or visual rights clearance. No copied source comparisons stored here. Further review required for expressive similarity, licensing and clinical accuracy.
 Unmodified reader compiler accepted 176 entries. Compared all anchors, UID, legacy and previous aliases, order, chapter and type. First nine compiled as two 15 and seven 7. Explicit 3-mark B retained inside saq6. Keep data-answer-marks inside article since reader defaults to 6–7. Legacy digest depends on title. Re-anchor text selections and review drawing coordinates before integration. No student data changes. Chromium wrapper lacks executable. Screen, hybrid/handwritten interaction, tablet, SVG label collisions, print, deep links and handwritten timing unverified. Test long answer continuation pages. No production tests or changes.
 
+
+## C2 · 30 December 2026
+Content commit c1c7238e93766761779bef92ab88b635b085aa6b verified by branch readback. Same main as C1. HAQ p. 2 has five entries, no Q4. Chapter 02 only, inline. C2 indicates the same six self-checks and limitations as C1. Reader compiler accepted 176 questions, all IDs, titles, aliases, order and types unchanged. Primary marks 7/7/7/7/3. Separate 3-mark article inside SAQ1. Check pagination, subpart display, text selections and ink alignment on device. No browser, print, timing, link availability or external rights clearance claimed. Original numbered brief available in summary only this session. Verify full wording before final sign-off.
+
+- saq1 · Sriram Bhat M, SRB 6e pp. 116–118, NICE NG24 and Lifeblood acute reaction guidance. One timing tree and one response flow. Retained monitoring, haemolysis investigation and sepsis work-up from main as clinical requirements. Replaced both old articles.
+- saq2 · SRB pp. 116–117 and 120, NICE NG24 sections on plasma and cryoprecipitate. Component tree, preparation flow and selection table. Separate major bleeding from routine thresholds. Confirm local pool sizes.
+- saq3 · SRB p. 118 and Lifeblood massive transfusion complications. Mechanism flow and correction table. Retained emergency operative control and serial testing. Confirm local protocol and trauma drug guidance in pass two.
+- saq5 · SRB p. 117 for context, Canadian Blood Services and Lifeblood for testing. Original three-well B negative SVG from antigen logic, adult reaction matrix and screening flow. Confirm electronic issue eligibility locally.
+- vsaq6 · SRB PDF p. 73 adjunct context, UHMS indications and StatPearls NBK557661. Pressure mechanism flow. Confirm printed page and local hyperbaric indications.
+- No eight-word contiguous matches in final answer bodies against targeted textbook extracts, sampled web results or main chapter. One conventional monitoring interval phrase matched older audit copy. Old two-well illustration discarded. Scope excludes full-source, image and semantic clearance. Faculty and legal reviews outstanding.
