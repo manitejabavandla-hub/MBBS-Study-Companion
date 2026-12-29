@@ -1,4 +1,8 @@
 # MBBS Study Companion project handover
+## Account screen refinements · 185e8a0
+
+Reader 185e8a0c5e7e76d381505f5372454897243eab82 live on mbbs-reader f2a5770b-3394-4ea4-8fed-7c13c192e89c. Original QR URL refreshed and Show password label verified. 15-second reveal timeout, clear password and OTP on pagehide, spaced OTP paste, larger controls. No session or backend changes. Node 71/71 passed with local fixtures. Production built 55 chapters, 101 reading pages. Physical iOS and real MFA flow unverified.
+
 ## 29 December 2026 · Lens refraction
 
 Reader c253b47e813c86b934428ad482aab737de450432 deployed on mbbs-reader version 23c87b67-9091-4a87-abd0-79313d49a5e7. QR URL sign-in checked. Navigation uses an SVG displacement filter on supporting browsers with translucent fallback. Node 69/69, simulated gestures and displacement geometry passed. Visual distortion on Safari, installed PWAs and Chromium still needs device verification. No content or account changes.
