@@ -516,7 +516,7 @@ async function request(key,payload){
     throw Error('overlap-ended');
   }
   if(key==='open'&&response.status===403&&response.headers.get('X-Reader-Recovery')==='available')throw Error('reader-slots');
-  if(ended||user!==auth.currentUser)throw Error('session');
+  if(ended||user!==auth.currentUser||user.uid!==owner||!user.emailVerified)throw Error('session');
   if(!response.ok){
     const code=response.headers.get('X-Reader-Status');
     throw Error(readerHelp.has(code)?code:response.status===429?'rate':response.status===401?'session':'request');

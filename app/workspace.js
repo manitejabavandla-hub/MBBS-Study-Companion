@@ -512,6 +512,8 @@ globalThis.study=(()=>{
       panel.append(el('strong',due.length+' due today or overdue'),
         el('small','Choose a difficulty below any answer. Hard returns tomorrow, Medium in 3 days and Easy in 7 days. Mark complete only updates progress.'),
         el('small','Open a question, try writing the answer from memory, then rate it again or choose Stop revising.'));
+      if(due.length)panel.append(link(due[0].key,'Start with the first due question ›','revisionLink'));
+      else if(scheduled.length)panel.append(el('strong','Next review · '+shortDate(+scheduled[0].review[1])));
       if(!scheduled.length)panel.append(link('subjects','Choose a question in Library ›','revisionLink'));
       const legacy=reviews.filter(q=>marked.has(q.id)&&!q.review);
       for(const [title,items] of [['Due now',due],['Upcoming',scheduled.slice(due.length)],['Previously marked · choose a difficulty',legacy]]){
@@ -519,7 +521,7 @@ globalThis.study=(()=>{
         panel.append(el('h2',title));
         for(const q of items){
           const left=Number(q.review?.[1])-today;
-          const when=!q.review?'':left<0?'Overdue':left===0?'Today':left===1?'Tomorrow':shortDate(+q.review?.[1]);
+          const when=!q.review?'':left<0?(-left)+' day'+(left===-1?'':'s')+' overdue':left===0?'Today':left===1?'Tomorrow':shortDate(+q.review?.[1]);
           card(q.key,q.title,(q.review?grades[q.review[0]]+' · '+when+' · ':'')+q.detail);
         }
       }
@@ -809,6 +811,7 @@ function founderDashboard(panel,api,bank){
     open.textContent='Founder dashboard';open.setAttribute('aria-expanded','false');
     document.removeEventListener('visibilitychange',close);
     window.removeEventListener('pagehide',close);
+    window.removeEventListener('blur',close);
   }
   function group(title,items){
     const grid=el('div','','founderGrid');
@@ -828,9 +831,10 @@ function founderDashboard(panel,api,bank){
     open.textContent='Close dashboard';open.setAttribute('aria-expanded','true');
     document.addEventListener('visibilitychange',close);
     window.addEventListener('pagehide',close);
+    window.addEventListener('blur',close);
     try{
       const s=await api.call('overview');
-      if(token!==sequence||!out.isConnected)return;
+      if(token!==sequence||!out.isConnected||document.hidden)return;
       const again=el('button','Refresh','studyBtn');again.onclick=refresh;
       out.replaceChildren(el('h2','Founder dashboard'),el('small','Updated '+new Date().toLocaleTimeString()+' · Hides after 1 minute'),again);
       const resources=el('details');
@@ -849,6 +853,15 @@ function founderDashboard(panel,api,bank){
       out.append(el('small','Distinct accounts with a current 90-second lease or a linked browser. Registration totals are in Firebase. A dash hides groups under five.'));
       group('Cloud sync',[['Synced profiles',s.profiles],['Synced in 7 days',s.weekly],['Questions completed',s.finished],['Cloud notebooks',s.notebooks]]);
       if(s.flags){
+        const coverage=el('details');
+        coverage.append(el('summary','Surgery library coverage'));
+        for(const paper of [1,2]){
+          const chapters=catalog.chapters.filter(c=>c.paper===paper);
+          const count=chapters.reduce((sum,c)=>sum+c.groups.reduce((n,g)=>n+g.count,0),0);
+          coverage.append(el('p',paperName(paper)+' · '+chapters.length+' chapters · '+count+' entries'));
+        }
+        coverage.append(el('small','Inventory only. Medical review is pending.'));
+        out.append(coverage);
         out.append(el('h3','Answers to review · 30 days'),el('small','Up to 20 questions flagged by at least five different accounts. Reports do not change answers.'));
         if(!s.flags.length)out.append(el('p','No questions reached the reporting threshold.'));
         for(const flag of s.flags){
@@ -865,6 +878,12 @@ function founderDashboard(panel,api,bank){
       if(r.returning&&r.weekly)ratios.push(['Returning share of weekly readers',Math.round(100*r.returning/r.weekly)+'%']);
       if(ratios.length)group('Engagement · opted in',ratios);
       if(r.days?.length){
+        // Compare only reported complete days, without inferring hidden groups.
+        const completedDays=r.days.slice(0,-1).filter(d=>Number.isFinite(d[1]));
+        if(completedDays.length){
+          const best=completedDays.reduce((a,b)=>b[1]>a[1]?b:a);
+          group('Busiest reported full day · IST',[['Readers · '+best[0],best[1]],['Sampled minutes',best[2]]]);
+        }
         const chart=el('div','','founderTrend');
         chart.setAttribute('aria-hidden','true');
         const peak=Math.max(1,...r.days.map(d=>d[1]||0));
