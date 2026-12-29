@@ -605,3 +605,17 @@ body.dark #bar .toolbar :is(#jumpWrap,#pen,#draw,#type,#theme){
 #account-factor #account-otp{font:600 22px/1.4 ui-monospace,monospace;letter-spacing:.24em;text-align:center;padding-inline:4px}
 #account-factor button{border-radius:14px;background:var(--tint);color:var(--blue)}
 #account-factor button[value=verify]{background:#0763c7;color:white}
+
+.columnSetting{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin:8px 0 12px}
+.columnSetting select{min-height:44px;font-size:16px;border-radius:12px;background:var(--bg);border:1px solid var(--rule);padding:8px;color:var(--ink)}
+.compactColumn .reading{max-width:650px}
+.wideColumn .reading{max-width:1040px}
+.examPlan details details{margin:8px 0;padding-inline-start:10px;border-inline-start:2px solid var(--rule)}
+.examPlan details details summary{padding-block:12px}
+.bookSearch{margin:4px 0 12px}
+.bookSearch summary{padding:12px 0;color:var(--blue);font-weight:600;cursor:pointer}
+.bookSearch form{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.bookSearch input{min-width:0;font-size:16px}
+.bookSearch form button{width:auto;min-width:72px}
+.bookSearch>div{max-height:38dvh;overflow-y:auto}
+.bookSearch>div button{text-align:left;overflow-wrap:anywhere;margin:4px 0}

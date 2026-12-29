@@ -568,6 +568,21 @@ async function reader(r,where,version){
     if(revision===version)console.debug('Reader '+(warmPage?'warm':'first')+' render '+Math.round(performance.now()-started)+' ms');
   }));
 }
+function bookletMatches(pages,term){
+  const clean=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+  const words=clean(term).split(' ').filter(Boolean);
+  if(!words.length)return [];
+  const results=[];
+  pages.forEach((page,n)=>{
+    if(!page)return;
+    const original=page[1].map(line=>line[0]).join(' ');
+    const text=clean(original);
+    if(!words.every(w=>text.includes(w)))return;
+    const start=Math.max(0,original.toLowerCase().indexOf(words[0])-28);
+    results.push([n,(start?'…':'')+original.slice(start,start+105)+(start+105<original.length?'…':'')]);
+  });
+  return results;
+}
 async function showPyqs(i,version){
   const destination=i===0?pendingBooklet:null;pendingBooklet=null;
   const doc=catalog.pyqs[i],status=el('p','Opening questions…');
@@ -599,7 +614,7 @@ async function showPyqs(i,version){
     return slot;
   });
   let pages=[doc.first],frame=0,top=0;
-  const sizeOfPart=doc.chunkSize||doc.count,pending=new Set(),failed=new Set();
+  const sizeOfPart=doc.chunkSize||doc.count,pending=new Map(),failed=new Set();
   function draw(n){
       const slot=slots[n];
       if(!pages[n]){
@@ -679,8 +694,11 @@ async function showPyqs(i,version){
     if(offset>0)scrollBy(0,stack.getBoundingClientRect().top+offset*(slots[0].getBoundingClientRect().height+12)-top);
     queue();
   };
-  async function load(part){
-    pending.add(part);
+  function load(part){
+    if(!pending.has(part))pending.set(part,fetchPart(part));
+    return pending.get(part);
+  }
+  async function fetchPart(part){
     const start=part*sizeOfPart;
     try{
       const data=await (await globalThis.readCategory(doc.keys?.[part]||doc.key)).json();
@@ -706,6 +724,42 @@ async function showPyqs(i,version){
       retry.onclick=()=>{retry.remove();failed.delete(part);load(part)};
     }finally{pending.delete(part)}
   }
+  const search=el('details','','bookSearch'),form=el('form'),field=el('input'),submit=el('button','Find','studyBtn');
+  const message=el('small'),results=el('div');
+  message.setAttribute('role','status');
+  field.type='search';field.required=true;field.maxLength=80;
+  field.placeholder='Topic or keywords';field.setAttribute('aria-label','Search this booklet');
+  form.append(field,submit);
+  search.append(el('summary','Search this booklet'),form,message,results);
+  controls.before(search);
+  message.textContent='Search loads the remaining pages on this device.';
+  form.onsubmit=async e=>{
+    e.preventDefault();
+    const term=field.value.trim();
+    if(!term||submit.disabled)return;
+    submit.disabled=true;results.replaceChildren();
+    try{
+      for(let part=0;part<Math.ceil(doc.count/sizeOfPart);part++){
+        if(revision!==version||!search.open)return;
+        const end=Math.min((part+1)*sizeOfPart,doc.count)-1;
+        if(pages[end]||failed.has(part))continue;
+        message.textContent='Searching pages '+(part*sizeOfPart+1)+'–'+(end+1)+'…';
+        await load(part);
+      }
+      if(revision!==version||!search.open)return;
+      if(field.value.trim()!==term){message.textContent='Tap Find to search the new keywords.';return}
+      const matches=bookletMatches(pages,term);
+      message.textContent=matches.length+' matching pages.'+(failed.size?' Some pages failed to load. Retry them below and search again.':'');
+      for(const [n,snippet] of matches){
+        const hit=el('button','Page '+(n+1)+' · '+snippet,'studyBtn');
+        hit.onclick=()=>{search.open=false;pick.selectedIndex=n;pick.onchange()};
+        results.append(hit);
+      }
+    }finally{
+      submit.disabled=false;
+      if(!search.open)message.textContent='Search stopped. Tap Find to resume.';
+    }
+  };
   if(doc.first){status.remove();void load(0)}
   if(destination&&slots[destination.n])draw(destination.n);
 }
@@ -758,6 +812,19 @@ $('relaxed').onclick=()=>{
   const pos=active&&position();
   spacing(next);write('roomy',next?'1':'0');
   if(pos)requestAnimationFrame(()=>restore(pos));
+};
+function setColumn(value){
+  const width=['compact','wide'].includes(value)?value:'default';
+  document.body.classList.toggle('compactColumn',width==='compact');
+  document.body.classList.toggle('wideColumn',width==='wide');
+  $('columnWidth').value=width;
+}
+setColumn(read('column'));
+$('columnWidth').onchange=()=>{
+  const pos=active&&position(),key=current;
+  setColumn($('columnWidth').value);
+  write('column',$('columnWidth').value);
+  requestAnimationFrame(()=>{if(pos&&current===key){restore(pos);remember()}});
 };
 initNotes();
 history.scrollRestoration='manual';
