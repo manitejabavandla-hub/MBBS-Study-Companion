@@ -352,7 +352,9 @@ test('founder reports shield small groups, deduplicate readings and restrict cat
   db.exec("INSERT INTO reader_samples SELECT owner,minute-12000,chapter,'large' FROM reader_samples");
   const stats=await report();
   assert.equal(stats.active,5);assert.equal(stats.linked,5);
-  const {days,...reading}=stats.reading;
+  const {days,peakHours,...reading}=stats.reading;
+  assert.equal(peakHours.length,2);
+  assert.ok(peakHours.every(([h,n,m])=>h>=0&&h<24&&n===5&&m===5));
   assert.deepEqual(reading,{daily:5,weekly:5,monthly:5,returning:5,average:2,sampledMinutes:10,chapters:[['Demo',5]],screens:[['large',5],['small',5]]});
   assert.equal(days.length,7);
   assert.deepEqual(days.at(-1).slice(1),[5,5]);
@@ -365,6 +367,7 @@ test('founder reports shield small groups, deduplicate readings and restrict cat
   assert.deepEqual((await report()).reading.days.at(-2).slice(1),[5,5]);
   db.exec("DELETE FROM reader_samples WHERE owner='private0'");
   assert.equal((await report()).reading.monthly,null);
+  assert.equal((await report()).reading.peakHours,undefined);
 });
 
 test('production-style founder pin matches verified UID and email, requires fresh MFA and never leaks roles',async()=>{

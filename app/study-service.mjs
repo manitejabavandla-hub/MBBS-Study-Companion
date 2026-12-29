@@ -126,6 +126,10 @@ async function readingStats(db,catalog,safe){
     returning:safe(totals.repeat_count),average:totals.monthly>=5?totals.average:null,
     sampledMinutes:totals.monthly>=5?totals.sampled_minutes:null,days:[],chapters:[],screens:[]};
   if(!output.monthly)return output;
+  // Same voluntary, recent samples as the existing trends. Suppress small cohorts.
+  const {results:hours}=await db.prepare('SELECT ((minute+330)/60)%24 AS hour,count(DISTINCT owner) AS readers,count(*) AS minutes'+window+
+    ' GROUP BY hour HAVING count(DISTINCT owner)>=5 ORDER BY minutes DESC, hour LIMIT 3').all();
+  output.peakHours=hours.map(({hour,readers,minutes})=>[hour,readers,minutes]);
   // Seven calendar days in India time, including today. Never reveal a day's
   // counts or minutes for cohorts smaller than five distinct readers.
   const {results:days}=await db.prepare(`WITH RECURSIVE days(day) AS (

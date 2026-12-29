@@ -239,6 +239,7 @@ globalThis.study=(()=>{
     },true);
   }
   function nav(r){
+    reconnectJobs.clear();
     stop();stop=()=>{};
     if(!bar){
       bank=catalog.chapters.flatMap(c=>c.groups.flatMap(g=>g.ids.map((id,i)=>({
@@ -579,8 +580,8 @@ globalThis.study=(()=>{
       queue.sort((a,b)=>Number(b.tags.includes('Last day'))-Number(a.tags.includes('Last day'))||b.marks-a.marks);
       plan.replaceChildren();
       if(!queue.length){plan.append(el('small',matches.length?'Finished this selection. Use Last night to revisit it.':'No matching questions.'));return}
-      const count=Math.ceil(queue.length/nights);
-      const batch=queue.slice(0,count);
+      const batches=examBatches(queue,nights);
+      const batch=batches[0],count=batch.length;
       plan.append(el('strong','Today · '+count+' questions · '+batch.reduce((sum,q)=>sum+q.marks,0)+' marks'),
         el('small',queue.length+' questions over '+nights+(final?' day, including completed questions.':' days, excluding completed questions.')+' Marked, hard and due questions come first, then higher marks. Filters below apply.'));
       const list=el('details');
@@ -595,6 +596,20 @@ globalThis.study=(()=>{
         if(cursor<batch.length)list.append(button('More planned questions',e=>{e.currentTarget.remove();more()}));
       }
       more();plan.append(list);
+      if(batches.length>1){
+        const later=el('details');
+        later.append(el('summary','Next study days · recalculated as you finish'));
+        batches.slice(1).forEach((items,i)=>{
+          const section=el('details');
+          section.append(el('summary',shortDate(today+i+1)+' · '+items.length+' questions · '+items.reduce((sum,q)=>sum+q.marks,0)+' marks'));
+          section.ontoggle=()=>{
+            if(!section.open||section.childElementCount>1)return;
+            for(const q of items)section.append(row(q.key,q.title,q.detail+' · '+q.marks+' marks'));
+          };
+          later.append(section);
+        });
+        plan.append(later);
+      }
     }
     function refresh(){
       const parts=state.query.trim().toLowerCase().split(/\s+/);
@@ -632,6 +647,19 @@ globalThis.study=(()=>{
 
 // Three-way merge against the last successful sync on this browser.
 // Stop on concurrent changes to the same schedule, never guess which wins.
+// A failed automatic sync gets one retry on reconnect while its menu is still open.
+const reconnectJobs=new Map();
+function retryOnline(kind,panel,action){
+  reconnectJobs.set(kind,()=>{
+    if(panel.isConnected&&!active&&!document.hidden&&read('journal-opt')==='1'&&
+       document.documentElement.dataset.ended===undefined)action();
+  });
+}
+addEventListener('online',()=>{
+  const jobs=[...reconnectJobs.values()];
+  reconnectJobs.clear();
+  for(const run of jobs)run();
+});
 function studyCloud(panel,bank,auto=false,refresh=()=>{}){
   const api=globalThis.studyApi;
   if(!api){panel.append(el('small','Saved on this device · Cloud sync unavailable'));return}
@@ -651,6 +679,7 @@ function studyCloud(panel,bank,auto=false,refresh=()=>{}){
     const automatic=auto||read('journal-opt')==='1';
     const valid=()=>panel.isConnected&&!active&&document.documentElement.dataset.ended===undefined&&(!automatic||read('journal-opt')==='1');
     if(!valid())return;
+    reconnectJobs.delete('progress');
     sync.disabled=true;info.textContent='Checking both copies…';
     try{
       const base=JSON.parse(localStorage.getItem(readerPrefix+'sync-base')||'{}');
@@ -695,6 +724,7 @@ function studyCloud(panel,bank,auto=false,refresh=()=>{}){
       if(!valid())return;
       loadProgress();info.textContent='Sync incomplete. Check storage and connection, then retry.';
       sync.hidden=false;sync.textContent='Retry progress sync';
+      if(automatic&&!navigator.onLine)retryOnline('progress',panel,()=>sync.click());
     }
     finally{sync.disabled=false}
   };
@@ -728,6 +758,7 @@ function studyCloud(panel,bank,auto=false,refresh=()=>{}){
 let syncingJournal=false;
 async function syncJournal(panel,bank,api){
   if(syncingJournal)return;
+  reconnectJobs.delete('journal');
   syncingJournal=true;
   const info=el('small','Checking notebook…');info.setAttribute('role','status');panel.append(info);
   const keys=new Set(['reading',...bank.flatMap(q=>['ink-v1-'+q.id,'page-ink-v1-'+q.id])]);
@@ -794,6 +825,7 @@ async function syncJournal(panel,bank,api){
     if(!allowed())return;
     const retry=el('button','Retry notebook sync','studyBtn');
     retry.onclick=()=>{if(allowed()&&!syncingJournal){info.remove();syncJournal(panel,bank,api)}};
+    if(!navigator.onLine)retryOnline('journal',panel,()=>retry.click());
     info.replaceChildren('Notebook sync incomplete. Check storage and connection. ',retry);
   }
   finally{syncingJournal=false}
@@ -904,6 +936,11 @@ function founderDashboard(panel,api,bank){
         }
         out.append(el('h3','Reading activity · 7 days'),table,el('small','Today is partial. A dash means fewer than five readers or no data.'));
       }
+      if(r.peakHours?.length){
+        const hour=n=>String(n%24).padStart(2,'0')+':00';
+        group('Peak study hours · IST',r.peakHours.map(([h,n,m])=>[hour(h)+'–'+hour(h+1)+' · '+n+' readers',m+' min']));
+        out.append(el('small','Ranked by sampled reading minutes over 30 days. Each hour includes at least five participating readers.'));
+      }
       if(r.chapters.length)group('Top chapters · 30 days',r.chapters);
       if(r.screens.length)group('Readers by screen width · 30 days',r.screens);
     }catch{
@@ -980,4 +1017,16 @@ function surgeryPriorities(panel){
     }finally{loading=false}
   }
   box.ontoggle=()=>{if(box.open)load()};
+}
+
+// Distribute every filtered question exactly once. Earlier days take the remainder.
+function examBatches(queue,nights){
+  const days=Math.min(queue.length,Math.max(1,Math.floor(nights)||1));
+  const result=[];
+  for(let start=0;start<queue.length;){
+    const size=Math.ceil((queue.length-start)/(days-result.length));
+    result.push(queue.slice(start,start+size));
+    start+=size;
+  }
+  return result;
 }
