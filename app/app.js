@@ -614,7 +614,7 @@ async function showPyqs(i,version){
     return slot;
   });
   let pages=[doc.first],frame=0,top=0;
-  const sizeOfPart=doc.chunkSize||doc.count,pending=new Map(),failed=new Set();
+  const sizeOfPart=doc.chunkSize||doc.count,pending=new Map(),failed=new Set(),retryButtons=new Map();
   function draw(n){
       const slot=slots[n];
       if(!pages[n]){
@@ -695,7 +695,11 @@ async function showPyqs(i,version){
     queue();
   };
   function load(part){
-    if(!pending.has(part))pending.set(part,fetchPart(part));
+    if(!pending.has(part)){
+      failed.delete(part);
+      retryButtons.get(part)?.remove();retryButtons.delete(part);
+      pending.set(part,fetchPart(part));
+    }
     return pending.get(part);
   }
   async function fetchPart(part){
@@ -721,7 +725,8 @@ async function showPyqs(i,version){
       failed.add(part);
       const retry=el('button','Retry pages '+(start+1)+'–'+Math.min(start+sizeOfPart,doc.count),'studyBtn');
       controls.after(retry);
-      retry.onclick=()=>{retry.remove();failed.delete(part);load(part)};
+      retryButtons.set(part,retry);
+      retry.onclick=()=>load(part);
     }finally{pending.delete(part)}
   }
   const search=el('details','','bookSearch'),form=el('form'),field=el('input'),submit=el('button','Find','studyBtn');
@@ -733,23 +738,30 @@ async function showPyqs(i,version){
   search.append(el('summary','Search this booklet'),form,message,results);
   controls.before(search);
   message.textContent='Search loads the remaining pages on this device.';
+  let queryVersion=0;
+  field.oninput=()=>{
+    queryVersion++;results.replaceChildren();
+    message.textContent='Tap Find to search these keywords.';
+  };
   form.onsubmit=async e=>{
     e.preventDefault();
     const term=field.value.trim();
     if(!term||submit.disabled)return;
+    const query=++queryVersion;
+    const current=()=>revision===version&&search.open&&query===queryVersion;
     submit.disabled=true;results.replaceChildren();
     try{
       for(let part=0;part<Math.ceil(doc.count/sizeOfPart);part++){
-        if(revision!==version||!search.open)return;
+        if(!current())return;
         const end=Math.min((part+1)*sizeOfPart,doc.count)-1;
-        if(pages[end]||failed.has(part))continue;
+        if(pages[end])continue;
         message.textContent='Searching pages '+(part*sizeOfPart+1)+'–'+(end+1)+'…';
         await load(part);
       }
-      if(revision!==version||!search.open)return;
+      if(!current())return;
       if(field.value.trim()!==term){message.textContent='Tap Find to search the new keywords.';return}
       const matches=bookletMatches(pages,term);
-      message.textContent=matches.length+' matching pages.'+(failed.size?' Some pages failed to load. Retry them below and search again.':'');
+      message.textContent=matches.length+' matching pages.'+(failed.size?' Some pages failed to load. Tap Find again to retry, or retry pages below.':'');
       for(const [n,snippet] of matches){
         const hit=el('button','Page '+(n+1)+' · '+snippet,'studyBtn');
         hit.onclick=()=>{search.open=false;pick.selectedIndex=n;pick.onchange()};

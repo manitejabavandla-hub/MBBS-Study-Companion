@@ -40,3 +40,52 @@ test('all 14 booklet inventories round trip, including short final parts',()=>{
    assert.deepEqual(Array.from(d.keys).flatMap(k=>JSON.parse(ctx.extra[k])),docs[ids[i]]);
  });
 });
+
+test('booklet search retries failed chunks and clears stale results when keywords change',async()=>{
+  const nodes=[],requests=[],retries=new Map();
+  function el(tag,text){
+    const obj={tag,text,dataset:{},style:{},children:[],append(...items){this.children.push(...items)},before(){},after(){},setAttribute(){},remove(){this.removed=true},
+      replaceChildren(...items){this.children=items},offsetHeight:0,getBoundingClientRect(){return {height:100,top:0}}};
+    nodes.push(obj);return obj;
+  }
+  const doc={key:'book',keys:['a','b','c'],count:23,chunkSize:10};
+  let hold,release;
+  const ctx={el,view:el(),subjectNames:['','test'],catalog:{pyqs:[null,doc]},revision:1,
+    Option:class{},document:{createElementNS:()=>el()},readingTop:()=>0,innerHeight:180,
+    IntersectionObserver:class{observe(){}unobserve(){}disconnect(){}},read:()=>null,write(){},
+    addEventListener(){},removeEventListener(){},requestAnimationFrame:()=>1,cancelAnimationFrame(){},scrollBy(){},
+    readCategory:async k=>{
+      requests.push(k);const count=(retries.get(k)||0)+1;retries.set(k,count);
+      if(k==='b'&&count===1)throw Error('temporary network failure');
+      if(k==='b'&&hold)await new Promise(r=>release=r);
+      return {json:async()=>Array(k==='c'?3:10).fill([[],[[k==='b'?'shock':'wound']]])};
+    }};
+  const src=fs.readFileSync(__dirname+'/app.js','utf8');
+  vm.runInNewContext(src.slice(src.indexOf('function bookletMatches('),src.indexOf('let closePyqs,pendingBooklet'))+';let closePyqs,pendingBooklet;',ctx);
+  await ctx.showPyqs(1,1);
+  await new Promise(setImmediate);
+  const details=nodes.find(n=>n.tag==='details'),form=nodes.find(n=>n.tag==='form'),field=nodes.find(n=>n.tag==='input');
+  const message=details.children[2],results=details.children[3],submit=nodes.find(n=>n.text==='Find');
+  const find=()=>form.onsubmit({preventDefault(){}});
+  details.open=true;field.value='shock';
+  await find();
+  assert.match(message.textContent,/Some pages failed/);
+  assert.equal(results.children.length,0);
+  const retry=nodes.find(n=>n.text==='Retry pages 11–20');
+  hold=true;
+  const old=find();await new Promise(setImmediate);
+  field.value='wound';field.oninput();
+  release();await old;
+  assert.equal(retry.removed,true);
+  assert.equal(results.children.length,0);
+  assert.match(message.textContent,/Tap Find/);
+  hold=false;field.value='shock';field.oninput();await find();
+  assert.equal(results.children.length,10);
+  assert.deepEqual(requests,['a','b','c','b']);
+  field.value='wound';field.oninput();
+  assert.equal(results.children.length,0);
+  assert.match(message.textContent,/Tap Find/);
+  await find();
+  assert.equal(results.children.length,13);
+  assert.equal(submit.disabled,false);
+});
