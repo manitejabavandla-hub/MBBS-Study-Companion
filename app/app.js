@@ -186,7 +186,7 @@ function subjectsView(){
       for(const name of names){
         if(!(name+' '+(aliases[name]||'')).toLowerCase().includes(term))continue;
         const i=subjectNames.indexOf(name);
-        const a=row(i===0&&!catalog.planner?'surgery':catalog.pyqs?.[i]?'pyqs/'+i:'',name,i===0&&!catalog.planner?(catalog.pyqs?'Paper I · Paper II · PYQs':'Paper I & Paper II'):catalog.pyqs?.[i]?'PYQs':'Notes coming soon');
+        const a=row(i===0&&!catalog.planner?'surgery':catalog.pyqs?.[i]?'pyqs/'+i:'',name,i===0&&!catalog.planner?(catalog.pyqs?'Paper I · Paper II · PYQs':'Paper I & Paper II'):catalog.pyqs?.[i]?'PYQs · '+catalog.pyqs[i].count+' pages':'Notes coming soon');
         a.prepend(subjectIcon(i));grid.append(a);
       }
       if(grid.childElementCount)list.append(el('h2',year),grid);
@@ -578,7 +578,17 @@ async function showPyqs(i,version){
   paper.append(stack);
   pick.setAttribute('aria-label','Page');
   controls.append(pick,zoom);
-  status.before(controls,paper);
+  status.setAttribute('role','status');
+  status.before(controls);
+  status.after(paper);
+  const bookmark='booklet-page-'+doc.key;
+  const saved=Number(read(bookmark));
+  let last=-1;
+  if(!destination&&Number.isInteger(saved)&&saved>0&&saved<doc.count){
+    const resume=el('button','Resume page '+(saved+1),'studyBtn');
+    controls.before(resume);
+    resume.onclick=()=>{pick.selectedIndex=saved;pick.onchange();resume.remove()};
+  }
   const slots=Array.from({length:doc.count},(_,n)=>{
     pick.append(new Option('Page '+(n+1)+' of '+doc.count,n));
     const slot=el('div','','pyqSlot');
@@ -589,8 +599,14 @@ async function showPyqs(i,version){
     return slot;
   });
   let pages=[doc.first],frame=0,top=0;
+  const sizeOfPart=doc.chunkSize||doc.count,pending=new Set(),failed=new Set();
   function draw(n){
       const slot=slots[n];
+      if(!pages[n]){
+        const part=Math.floor(n/sizeOfPart);
+        if(!pending.has(part)&&!failed.has(part))void load(part);
+        return;
+      }
       if(!pages[n]||slot.firstChild)return;
       const [art,lines]=pages[n],ns='http://www.w3.org/2000/svg';
       const svg=document.createElementNS(ns,'svg');
@@ -621,6 +637,10 @@ async function showPyqs(i,version){
     const box=stack.getBoundingClientRect(),step=slots[0].getBoundingClientRect().height+12;
     const index=Math.max(0,Math.min(doc.count-1,Math.floor((top+innerHeight*.32-box.top)/step)));
     pick.selectedIndex=index;
+    if(pages[index]&&last!==index){
+      if(last!==-1||index>0)write(bookmark,String(index));
+      last=index;
+    }
     for(let n=Math.max(0,index-1);n<=Math.min(index+2,doc.count-1);n++)draw(n);
   }
   function queue(){if(!frame)frame=requestAnimationFrame(track)}
@@ -659,29 +679,35 @@ async function showPyqs(i,version){
     if(offset>0)scrollBy(0,stack.getBoundingClientRect().top+offset*(slots[0].getBoundingClientRect().height+12)-top);
     queue();
   };
-  status.remove();
-  async function load(){
+  async function load(part){
+    pending.add(part);
+    const start=part*sizeOfPart;
     try{
-      const data=await (await globalThis.readCategory(doc.key)).json();
+      const data=await (await globalThis.readCategory(doc.keys?.[part]||doc.key)).json();
       if(revision!==version)return;
-      if(data.length!==doc.count)throw Error();
-      pages=data;
-      if(destination&&slots[destination.n]){
+      if(!Array.isArray(data)||data.length!==Math.min(sizeOfPart,doc.count-start))throw Error();
+      data.forEach((page,i)=>pages[start+i]=page);
+      if(!part)status.remove();
+      if(destination&&destination.n>=start&&destination.n<start+data.length){
         const slot=slots[destination.n];draw(destination.n);
         const rect=slot.getBoundingClientRect();
         scrollBy(0,rect.top-top+rect.height*(destination.y-22)/841.89);
       }
-      track();
-      observer.disconnect();
-      slots.forEach(slot=>observer.observe(slot));
+      for(const slot of slots.slice(start,start+data.length)){
+        observer.unobserve(slot);observer.observe(slot);
+      }
+      queue();
     }catch{
       if(version!==revision)return;
-      const retry=el('button','Retry loading pages');
+      if(!part)status.remove();
+      failed.add(part);
+      const retry=el('button','Retry pages '+(start+1)+'–'+Math.min(start+sizeOfPart,doc.count),'studyBtn');
       controls.after(retry);
-      retry.onclick=()=>{retry.remove();load()};
-    }
+      retry.onclick=()=>{retry.remove();failed.delete(part);load(part)};
+    }finally{pending.delete(part)}
   }
-  load();
+  if(doc.first){status.remove();void load(0)}
+  if(destination&&slots[destination.n])draw(destination.n);
 }
 let closePyqs,pendingBooklet;
 function render(r,where){

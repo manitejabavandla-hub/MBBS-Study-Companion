@@ -445,3 +445,15 @@ test('answer review requests are limited, private, deduplicated and erased with 
   assert.equal(db.prepare('SELECT count(*) AS n FROM answer_flags').get().n,1);
   db.close();
 });
+
+test('booklet parts and legacy full books share account checks and preserve page order',async()=>{
+  const full='pages/pyq-test.json',keys=['pages/pyq-test-0.json','pages/pyq-test-10.json'];
+  const source={...pack,pages:{[full]:keys,[keys[0]]:'[["first"],["middle"]]',[keys[1]]:'[["last"]]'}};
+  for(const key of [full,...keys]){
+    for(const denied of [{anonymous:true},{user:{disabled:true}},{user:{emailVerified:false}}]){
+      assert.equal((await read(key,{pack:source,...denied})).ok,false);
+    }
+  }
+  assert.deepEqual(await (await read(full,{pack:source})).json(),[['first'],['middle'],['last']]);
+  assert.deepEqual(await (await read(keys[1],{pack:source})).json(),[['last']]);
+});

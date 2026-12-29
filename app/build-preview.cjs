@@ -67,6 +67,7 @@ function emit(catalog,assets,out){
       ids.push(id);
       docs[id]=juniorDocs[id];
     }
+    let totalBytes=0,firstBytes=0;
     catalog.pyqs=ids.map((id,i)=>{
       if(docs[id]?.length!==[60,49,54,25,42,50,43,34,39,34,29,35,35,32][i])throw Error('Incomplete PYQ source');
       const key='pages/pyq-'+id+'.json';
@@ -80,9 +81,22 @@ function emit(catalog,assets,out){
         page[1]=lines.filter((row,n)=>!number(row)||!lines.slice(n+1).some(other=>
           number(other)&&Math.abs(row[2]-other[2])<1&&Number(other[0])===Number(row[0])+1));
       }
-      extra[key]=JSON.stringify(docs[id]);
-      return {key,count:docs[id].length,first:i<6?docs[id][0]:undefined};
+      const chunkSize=10,keys=[];
+      for(let n=0;n<docs[id].length;n+=chunkSize){
+        const part=key.replace('.json','-'+n+'.json');
+        extra[part]=JSON.stringify(docs[id].slice(n,n+chunkSize));
+        keys.push(part);
+      }
+      // Preserve full-book requests from existing sessions and the Surgery index.
+      const original=JSON.stringify(docs[id]);
+      if(keys.some(k=>assets.has(k))||'['+keys.map(k=>extra[k].slice(1,-1)).join(',')+']'!==original)
+        throw Error('Booklet packaging mismatch: '+id);
+      totalBytes+=Buffer.byteLength(original);
+      firstBytes+=Buffer.byteLength(extra[keys[0]]);
+      extra[key]=keys;
+      return {key,keys,chunkSize,count:docs[id].length,first:i===0?docs[id][0]:undefined};
     });
+    console.log('Protected booklets',ids.length,'pages',catalog.pyqs.reduce((sum,d)=>sum+d.count,0),'first parts bytes',firstBytes,'full bytes',totalBytes);
   }
   const version=digest(shell.map(k=>digest(assets.get(k))).join('')+text('sw.js')+JSON.stringify(catalog));
   assets.set('sw.js',text('sw.js'));

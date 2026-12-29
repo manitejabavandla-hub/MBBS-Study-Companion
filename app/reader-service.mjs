@@ -153,6 +153,11 @@ export async function serve(request,env,pack,transport=fetch){
       if(env.STUDY_DB&&env.STUDY_PILOT==='enabled')response.headers.set('X-Study',founder(env,identity)?'founder':env.FOUNDER_DIGEST&&identity.uid===env.FOUNDER_UID?'founder-locked':'student');
       return response;
     }
-    return reply(200,pack.pages[key]);
+    const page=pack.pages[key];
+    if(Array.isArray(page)){
+      // Reassemble pre-serialized arrays only after the same account and lease checks.
+      return reply(200,'['+page.map(k=>pack.pages[k].slice(1,-1)).join(',')+']');
+    }
+    return reply(200,page);
   }catch{return reject(503,step)}
 }
