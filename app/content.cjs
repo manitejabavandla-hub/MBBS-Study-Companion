@@ -42,6 +42,12 @@ async function sources(local,ref){
       return {file,paper:2,html:await read(file)};
     })));
   }
+  // An edition opts in only after review, using the same immutable source as Surgery.
+  const edition=require('./notes-release.json');
+  if(edition.ent && ref===edition.ref){
+    const file='ent/theory.html';
+    pages.push({file,paper:'ent',html:await read(file)});
+  }
   return {pages,ref:ref||'local',directory};
 }
 
@@ -160,6 +166,10 @@ function parsePage({file,paper,html}){
       const prior=paper===1&&Object.hasOwn(paper1Aliases,anchor)?paper1Aliases[anchor]:null;
       if(prior)check(prior.chapter===id,'Historical question moved to another chapter '+anchor);
       const uid=prior?'p1-'+id+'-'+prior.anchor:answer.match(/ data-question-id="([\w-]+)"/)?.[1]||'p'+paper+'-'+id+'-'+anchor;
+      if(paper==='ent'){
+        check(/^ent-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(uid)&&anchor===uid,'ENT requires a matching permanent anchor and data-question-id');
+        check(answer.includes(' data-answer-marks="'),'Missing ENT marks');
+      }
       chapter.questions.push({id:anchor,uid,order:chapter.questions.length+1,label,title,type,marks:points,stars,answer,
         legacy:digest([file,chapter.title,type,title].join('|')),...(prior?{previousAnchor:prior.anchor,previousLegacy:prior.legacy}:{})});
       articles+=(answer.match(/<article>/g)||[]).length;
@@ -175,7 +185,7 @@ function compile({pages,ref}){
   const chapters=pages.flatMap(parsePage);
   const ids=chapters.flatMap(c=>c.questions.map(q=>q.uid));
   check(new Set(ids).size===ids.length,'Duplicate content IDs');
-  const route=c=>'surgery/'+c.paper+'/'+c.id;
+  const route=c=>c.paper==='ent'?'ent/1/'+c.id:'surgery/'+c.paper+'/'+c.id;
   check(new Set(chapters.map(route)).size===chapters.length,'Duplicate chapters');
   const assets=new Map();
   const font=Buffer.from(check(pages[0].html.match(/data:font\/ttf;base64,([A-Za-z0-9+/=]+)/),'Missing handwriting font')[1],'base64');

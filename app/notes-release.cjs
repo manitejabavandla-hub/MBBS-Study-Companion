@@ -18,6 +18,9 @@ function verifyRelease(input,catalog,expected=release){
     check(chapters.length===expected.papers[paper].chapters,'incomplete Paper '+paper+' chapter inventory');
     check(chapters.reduce((n,c)=>n+c.groups.reduce((m,g)=>m+g.count,0),0)===expected.papers[paper].entries,'incomplete Paper '+paper+' entry inventory');
   }
+  const ent=catalog.chapters.filter(c=>c.paper==='ent');
+  const inventory=ent.map(c=>[c.id,...c.groups.flatMap(g=>g.ids)]);
+  check(JSON.stringify(inventory)===JSON.stringify(expected.ent||[]),'unreviewed ENT inventory');
   const chapters=catalog.chapters.filter(c=>c.paper===2);
   // Every published index link must resolve to the real native question anchor.
   // Reused links must not produce extra copied answers or new storage IDs.

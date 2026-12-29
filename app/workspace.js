@@ -537,7 +537,7 @@ globalThis.study=(()=>{
       values.forEach((v,i)=>s.append(new Option(v,i?v:'')));s.value=state[k];
       s.onchange=()=>{state[k]=s.value;refresh()};choices.append(s);
     }
-    choose('paper',['Both papers','Paper I','Paper II']);choose('type',['All types','LAQ','SAQ','VSAQ']);
+    choose('paper',hasEnt()?['All papers','Paper I','Paper II',paperName('ent')]:['Both papers','Paper I','Paper II']);choose('type',['All types','LAQ','SAQ','VSAQ']);
     choose('list',['All questions','Bookmarked','Marked','Incomplete','Completed','Hard','Medium','Easy','Notes',...(key==='exam'?['Last day']:['Drawings'])]);
     const index=reviews.map(q=>{
       const notes=(annotations(q.id)||[]).map(n=>[n.quote,n.body].filter(Boolean).join(' — ')).join(' · ');
@@ -887,7 +887,7 @@ function founderDashboard(panel,api,bank){
       if(s.flags){
         const coverage=el('details');
         coverage.append(el('summary','Surgery library coverage'));
-        for(const paper of [1,2]){
+        for(const paper of new Set(catalog.chapters.map(c=>c.paper))){
           const chapters=catalog.chapters.filter(c=>c.paper===paper);
           const count=chapters.reduce((sum,c)=>sum+c.groups.reduce((n,g)=>n+g.count,0),0);
           coverage.append(el('p',paperName(paper)+' · '+chapters.length+' chapters · '+count+' entries'));
