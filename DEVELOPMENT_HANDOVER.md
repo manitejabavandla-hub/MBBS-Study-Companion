@@ -1,4 +1,11 @@
 # Development handover — 24 December 2026 IST
+
+## ENT theory student-edition release · 30 December 2026 IST
+
+- Production reader commit `72c618b7bd5352cf7a54e6a352eb22b21e2c548d`, Cloudflare build `c9b1d99f-e224-48a9-a6b3-8c0c68302a1f`, Worker version `ebc9aea2` Ready at 100% traffic. Live /app/ returned the expected login shell and reader scripts app-8a10a017d5a8fa5c.js and workspace-a6e15d038f6bbef0.js, matching local SHA-256.
+- Independent immutable ENT source `08ca93d371b6a9bcb94cbc801d4818cb1fcc323c` on content/ent-theory: Anatomy of the ear (8 answers), Hearing and balance (7), 4 SVGs, permanent question IDs. Faculty and commercial review pending. ENT appears under Library > Otorhinolaryngology (ENT) > ENT Theory alongside existing ENT PYQs. Secure reading, search, revision, analytics and notebook keys now recognize ENT routes. Surgery pin `ee22459f613809544fcd1c1b967fc8fe381895a0` unchanged. Hosted build checked explicit question inventory: 57 chapters, 105 reading pages and 14 booklets / 561 pages. Total 558 theory answers. 44 local Node tests passed; real signed-in and physical device test remains pending. Sign-in subtitle still describes Surgery only; update in a future UI release.
+- No main, database, auth credentials, secrets, billing or paid plans altered. Rollback Worker version f84572d6. For next content publication, verify source diff and medical draft status, update ENT source pin and expected ordered permanent ID inventory in app/notes-release.json; keep Surgery pin intact; test and deploy through the same pinned reader branch procedure. No automatic publication configured.
+
 ## Library-first reader release · 29 December 2026
 
 - Owner requested Library as the first page on a fresh app opening. Reader commit `375fb77cdf9956ebf1f4867f108be5ed2306d21f` defaults empty hashes to `subjects` after verified login and on browser back navigation. Explicit Home, History, Revision, Profile, PYQ and direct note links still work; the existing Library Continue studying card and stored positions stay intact. Authentication, tab styling, sync settings, content and storage unchanged. Automatic opted-in sync remains in Home/Profile as before.
