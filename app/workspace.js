@@ -418,6 +418,7 @@ globalThis.study=(()=>{
       }
       if((catalog.personalCopy||catalog.studentEdition)){
         const papers=[1,2].map(n=>link('surgery/'+n,paperName(n)+' · '+bank.filter(q=>q.paper===n).length+' questions ›','revisionLink'));
+        if(hasEnt())papers.push(link('ent/1','ENT · '+bank.filter(q=>q.paper==='ent').length+' questions ›','revisionLink'));
         panel.prepend(link('surgery','General Surgery ›','revisionLink'),...papers,el('small','Student notes · Medical review pending'));
       }
       if(catalog.planner||(catalog.personalCopy||catalog.studentEdition)){
@@ -886,7 +887,7 @@ function founderDashboard(panel,api,bank){
       group('Cloud sync',[['Synced profiles',s.profiles],['Synced in 7 days',s.weekly],['Questions completed',s.finished],['Cloud notebooks',s.notebooks]]);
       if(s.flags){
         const coverage=el('details');
-        coverage.append(el('summary','Surgery library coverage'));
+        coverage.append(el('summary','Library coverage'));
         for(const paper of new Set(catalog.chapters.map(c=>c.paper))){
           const chapters=catalog.chapters.filter(c=>c.paper===paper);
           const count=chapters.reduce((sum,c)=>sum+c.groups.reduce((n,g)=>n+g.count,0),0);

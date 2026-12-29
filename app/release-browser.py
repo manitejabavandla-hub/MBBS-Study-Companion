@@ -42,6 +42,10 @@ with sync_playwright() as pw:
                 if i==0:
                     p.locator('#view a[href="#surgery"]').click()
                     for n in [1,2]:expect(p.locator(f'#view a[href="#surgery/{n}"]')).to_be_visible()
+                if i==5 and any(c['paper']=='ent' for c in pack['catalog']['chapters']):
+                    p.locator('#view a[href="#ent/1"]').click()
+                    for c in pack['catalog']['chapters']:
+                        if c['paper']=='ent': expect(p.locator('#view a[href="#ent/1/'+c['id']+'"]')).to_be_visible()
                 p.locator(f'#view a[href="#pyqs/{i}"]').click()
                 paper=p.locator('.pyqPaper')
                 expect(paper).to_be_visible()
@@ -78,7 +82,7 @@ with sync_playwright() as pw:
             assert p.locator('#view[data-stamp],#viewer[data-stamp]').count()==0
             assert p.locator('#view').evaluate("v=>getComputedStyle(v,'::after').content")== 'none'
             questions+=len(expected)
-        assert questions==543 and not errors,errors
+        assert questions==sum(g['count'] for c in pack['catalog']['chapters'] for g in c['groups']) and not errors,errors
         print('PASS',width,questions,len(pack['pages']))
         p.close()
     print('Local mocked median ms',statistics.median(times))

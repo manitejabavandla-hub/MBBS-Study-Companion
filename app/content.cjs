@@ -42,13 +42,16 @@ async function sources(local,ref){
       return {file,paper:2,html:await read(file)};
     })));
   }
-  // An edition opts in only after review, using the same immutable source as Surgery.
+  // ENT student drafts use an independent immutable source; never advance Surgery implicitly.
   const edition=require('./notes-release.json');
+  let entRef;
   if(edition.ent && ref===edition.ref){
+    entRef=edition.entRef;
+    check(/^[a-f0-9]{40}$/.test(entRef||''),'Expected ENT source commit');
     const file='ent/theory.html';
-    pages.push({file,paper:'ent',html:await read(file)});
+    pages.push({file,paper:'ent',html:local?await read(file):await download('https://raw.githubusercontent.com/'+repo+'/'+entRef+'/'+file)});
   }
-  return {pages,ref:ref||'local',directory};
+  return {pages,ref:ref||'local',directory,...(entRef?{entRef}:{})};
 }
 
 // Exact author HTML is allowed only for the vocabulary used by the notes.
@@ -181,7 +184,7 @@ function parsePage({file,paper,html}){
   check(chapters.length&&total===(html.match(/class="entry"/g)||[]).length&&articles===(html.match(/<article>/g)||[]).length,'Incomplete import '+file);
   return chapters;
 }
-function compile({pages,ref}){
+function compile({pages,ref,entRef}){
   const chapters=pages.flatMap(parsePage);
   const ids=chapters.flatMap(c=>c.questions.map(q=>q.uid));
   check(new Set(ids).size===ids.length,'Duplicate content IDs');
@@ -193,7 +196,7 @@ function compile({pages,ref}){
   const fontName='notes-'+digest(font)+'.ttf';
   assets.set(fontName,font);
   assets.set('font-license.txt',license);
-  const catalog={subject:'General Surgery',ref,font:fontName,chapters:[]};
+  const catalog={subject:'General Surgery',ref,...(entRef?{entRef}:{}),font:fontName,chapters:[]};
   for(const c of chapters){
     const {questions,references,...meta}=c;
     const groups=[];

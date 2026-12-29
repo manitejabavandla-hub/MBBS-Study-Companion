@@ -1,7 +1,39 @@
 {
   "ref": "ee22459f613809544fcd1c1b967fc8fe381895a0",
   "papers": {
-    "1": {"chapters": 23, "entries": 176},
-    "2": {"chapters": 32, "entries": 367, "indexLinks": 367, "distinctTargets": 363}
-  }
+    "1": {
+      "chapters": 23,
+      "entries": 176
+    },
+    "2": {
+      "chapters": 32,
+      "entries": 367,
+      "indexLinks": 367,
+      "distinctTargets": 363
+    }
+  },
+  "entRef": "08ca93d371b6a9bcb94cbc801d4818cb1fcc323c",
+  "ent": [
+    [
+      "ear-anatomy",
+      "ent-ear-drum",
+      "ent-ear-cavity",
+      "ent-ear-aditus",
+      "ent-ear-muscles",
+      "ent-ear-labyrinth",
+      "ent-ear-cleft",
+      "ent-ear-triangle",
+      "ent-ear-cells"
+    ],
+    [
+      "ear-physiology",
+      "ent-ear-sound-path",
+      "ent-ear-pitch",
+      "ent-ear-corti",
+      "ent-ear-transformer",
+      "ent-ear-vestibular-receptors",
+      "ent-ear-barany-mask",
+      "ent-ear-otoconia"
+    ]
+  ]
 }
