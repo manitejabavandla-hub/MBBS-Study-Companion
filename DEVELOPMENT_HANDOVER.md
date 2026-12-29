@@ -1,4 +1,8 @@
 # Development handover — 24 December 2026 IST
+## Booklet and dashboard release · 29 December 2026
+
+Reader 83b4857 then ddae252393c94a17abafaff45ae89bfec03a7e13 deployed on mbbs-reader version fdd5fcd9-03ab-4e57-8511-2bd3bf6ed26a. Existing QR sign-in verified. 74 Node tests passed. Protected ten-page parts with compatibility join for full Surgery index and older clients. Production verified 14 booklets, 561 pages, 1446800 bytes combined first parts vs 5791681 full uncompressed. Account-specific local page resume, due shortcut, account guard, founder blur close, peak reported full day and inventory. Pinned Surgery unchanged, 55 chapters. Chromium missing locally. Authenticated browser UI, iOS timing, MFA, real device sync and recovery still need verification. Medical accuracy review, new subject answers and remaining roadmap work pending. Do not infer medical approval from structural checks.
+
 ## Account screen refinements · 185e8a0
 
 Reader 185e8a0c5e7e76d381505f5372454897243eab82 live on mbbs-reader f2a5770b-3394-4ea4-8fed-7c13c192e89c. Original QR URL refreshed and Show password label verified. 15-second reveal timeout, clear password and OTP on pagehide, spaced OTP paste, larger controls. No session or backend changes. Node 71/71 passed with local fixtures. Production built 55 chapters, 101 reading pages. Physical iOS and real MFA flow unverified.
