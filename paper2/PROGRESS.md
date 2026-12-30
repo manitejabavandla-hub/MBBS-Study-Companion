@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**30 December 2026 · content/surgery-paper-ii · Parathyroid and adrenals first pass complete**
+**30 December 2026 · content/surgery-paper-ii · Breast first pass complete**
+
+[Breast answers 0693922de4355591db29fe160bdde0a0775d287c](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/0693922de4355591db29fe160bdde0a0775d287c) follows ledger 1d974324561da381a1259e0d58ef673d02b39947.
 
 [Parathyroid and adrenal answers 441d8d6532b88ebca9d44b47d51bb6d264748d22](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/441d8d6532b88ebca9d44b47d51bb6d264748d22) follows thyroid ledger 35ca0a7a43be114b24d4ddbb2efc205c6fb2a61a.
 
@@ -10,21 +12,21 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|2 of 32|
-|Imported entries|367|6|19 of 367|
-|Distinct answer targets|363|6|19 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 6 / 0|2 / 17 / 0|
+|Chapters|32|1|3 of 32|
+|Imported entries|367|21|40 of 367|
+|Distinct answer targets|363|21|40 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|1 / 20 / 0|3 / 37 / 0|
 |Reuse entries within Paper II|4|0|0 of 4 independently rewritten|
-|Answer SVGs|132|2 replacements|6|
-|Classification trees / flow blocks|240 / 214|4 / 2|10 / 4|
-|Tables|0|1|2|
-|Imported chapter reference sections|32|1 updated|19 answers mapped in 2 chapters|
+|Answer SVGs|132|7 replacements|13|
+|Classification trees / flow blocks|240 / 214|8 / 1|18 / 5|
+|Tables|0|1|3|
+|Imported chapter reference sections|32|1 updated|40 answers mapped in 3 chapters|
 
-**Remaining** — 30 unfinished chapters. 344 primary targets (16/315/13) and four linked SAQ entries still require redevelopment, 348 reader entries in all. Reassess each linked prompt and any additional material without duplicating its primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 29 unfinished chapters. 323 primary targets (15/295/13) and four linked SAQ entries remain, 327 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Parathyroid and adrenals](parathyroid.html), 6/6 first drafts after [Thyroid](thyroid.html), 13/13. All 19 await retrospective and faculty review. One three-hourly task. Check current head, ledger, activity, actual files and sources before each run.
+**Last completed chapter** — [Breast](breast.html) 21/21, following [Parathyroid and adrenals](parathyroid.html) 6/6 and [Thyroid](thyroid.html) 13/13. All 40 await retrospective and faculty review. Check head, ledger, activity and sources before each batch.
 
-**Next** — Source chapter 26, PDF 26, [breast L1](breast.html#L1), p2-03-L1, reader position 20. Keep the sequence of applied anatomy, tumour classification, then carcinoma risk factors, aetiopathology, presentation, TNM staging, management and prognosis. Verify the current staging system and treatment guidance. Reconcile 15 source rows with 21 reader entries including repeats. Finish retrospective checking and developer handover after the entire paper.
+**Next** — Chapter 27, PDF 28, [upper gastrointestinal L1](uppergi.html#L1), p2-04-L1, reader position 41. First enumerate causes and differential diagnosis of dysphagia. Then cover lower-third oesophageal cancer aetiopathogenesis, clinical presentation, investigations and treatment. Reconcile the chapter’s 23 rows and addition with 30 reader entries. Finish independent retrospective review and developer handover after the full paper.
 
 ## Source concordance · thyroid
 
@@ -102,6 +104,70 @@ Both editions above rechecked. Printed folios precede PDF pages in parentheses. 
 |S4B|490–493 (502–505)|876 (897)|Volume depletion flow and PTH decision tree. [Society for Endocrinology 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5314807/), [Endocrine Society 2022 recommendation 3](https://www.endocrine.org/clinical-practice-guidelines/hypercalcemia). Avoid historical routine forced diuresis. Limit calcitonin duration in severe malignant hypercalcaemia.|
 |S5|500 (512)|893–894 (914–915)|Paired symptom and sign table, ACTH decision tree. Endocrine Society [testing 2008](https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome), [treatment 2015](https://www.endocrine.org/clinical-practice-guidelines/treatment-of-cushing-syndrome) and [joint withdrawal guidance 2024](https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency). Distinguish exogenous exposure and avoid abrupt withdrawal.|
 
+## Breast · source chapter 26
+
+The 15 source positions on PDF 26–28 map to 21 primary entries, preserving both runs of 9 and 10. No row numbered 11. The second 9 and 10 keep their published -r suffixes. No separate CQ, OR, mark split or independent VSAQ route here. S5A/B, first S9A/B, first S10C, second S9A, second S10B and S12 have explicit 3 marks. The other short entries use 7 as a study target and open with an extractable core. L1 retains 15. Historical stars remain in the reader. Dates are checklist evidence only, not independent verification against original papers.
+
+**MCQ only** — Jan 2024 KNRUHS, axillary node levels. This accounts for one of the eight aggregate cancer sessions. Do not infer eight repetitions of L1.
+
+The anchor links join to the permanent register below for reader position, group, marks, alias and UID. Textbook pages are printed folios followed by PDF pages. SRB 6th ed. chapter 8 and Bailey & Love 28th ed. chapter 58 unless indicated. The opening 914 is identified from the surrounding pagination. Source numbers link to the dated clinical references below.
+
+|Position / tier|Entry|Requirements|Checklist evidence|SRB|Bailey & Love|Checks|
+|---|---|---|---|---|---|---|
+|1 / T1|[L1](breast.html#L1)|Anatomy, tumour tree, risk, aetiopathology, features, TNM, stage-led care and prognosis|Long cluster Jul 2016 and Jul 2019 NTRUHS, May 2022 KNRUHS. Short Jan 2018 and Jan 2020 NTRUHS, Apr 2021 and Apr 2026 KNRUHS. Classification included. See MCQ below.|505–507 (517–519), 523–525 (535–537), 527 (539), 532–534 (544–546), 536 (548), 539 (551), 549–551 (561–563)|914–918 (935–939), 930–937 (951–958), 939–942 (960–963)|1, 2, 3, 4, 5, 6, 22|
+|2 / T2|[S2](breast.html#S2)|Bacterial mastitis and abscess, pathogenesis, presentation, treatment and complications|NTRUHS abscess short Aug 2015 and very short Jan 2019. Mastitis bundled.|515–517 (527–529)|927–929 (948–950)|8, 9, 10|
+|3 / T3|[S3](breast.html#S3)|Explain developmental, cyclical and involutional changes|Component of Jul 2017 NTRUHS benign disease very short. No separate occurrence.|508–510 (520–522)|919 (940), 921–922 (942–943)|11|
+|4 / T2|[S4](breast.html#S4)|Fibroadenoma, recognition and excision selection|NTRUHS Jul 2016 very short and Jan 2017 short.|508–510 (520–522)|916 (937), 922 (943)|11, 16|
+|5 / T2|[S5A](breast.html#S5A)|Galactocele recognition and care|NTRUHS Jan 2016 and Jan 2018 very short.|514–515 (526–527)|921–922 (942–943)|8|
+|5 / T2|[S5B](breast.html#S5B)|Discharge causes, assessment and action|NTRUHS Jan 2016 causes only. Do not transfer A’s Jan 2018 date.|517 (529), 519 (531), 521–522 (533–534)|924–925 (945–946)|13|
+|6 / T2|[S6](breast.html#S6)|Gynaecomastia causes, features and treatment|NTRUHS Jul 2018 and Jan 2020 very short.|519–521 (531–533)|Ch. 6, 78 and 80 (99, 101), secondary cause only. Ch. 58, 942 (963), malignant differential.|14|
+|7 / T3|[S7](breast.html#S7)|Phyllodes types, features, diagnosis and treatment|NTRUHS Aug 2015 very short.|512–513 (524–525)|922–923 (943–944)|11, 12|
+|8 / T3|[S8](breast.html#S8)|Mammary Paget disease, biopsy and treatment|NTRUHS Sep 2020 very short ambiguous between nipple and bone. No confirmed nipple occurrence.|524–526 (536–538)|924–925 (945–946), 934 (955)|15, 4|
+|9 / T3|[S9A](breast.html#S9A)|Triple assessment and discordance|Bundled cancer component. No standalone date.|533–534 (545–546), 536 (548)|915–918 (936–939)|16|
+|9 / T3|[S9B](breast.html#S9B)|Mammography technique, findings and limitations|KNRUHS May 2022 very short.|507–508 (519–520), 534 (546)|915–917 (936–938)|16, 17, 18|
+|10 / T3|[S10A](breast.html#S10A)|Modified radical mastectomy, selection, steps and aftercare|Cancer component only.|538–542 (550–554)|935–938 (956–959)|4, 22|
+|10 / T3|[S10B](breast.html#S10B)|Conservation, margins and adjuvant treatment|Cancer component only.|539–541 (551–553), 549–550 (561–562)|935–936 (956–957), 939–940 (960–961)|4, 6, 7|
+|10 / T3|[S10C](breast.html#S10C)|TRAM flap variants, transfer and complications|KNRUHS Apr 2021 very short.|552–554 (564–566)|938–940 (959–961)|19, 20|
+|11 / T3|[S9A-r](breast.html#S9A-r)|Second 9A, sentinel mapping, indications and interpretation|KNRUHS May 2022 parent cancer essay only.|506–507 (518–519), 536–537 (548–549)|936–937 (957–958), 939 (960)|5, 4|
+|11 / T3|[S9B-r](breast.html#S9B-r)|Second 9B, peau d’orange mechanism and significance|Same parent essay, no standalone date.|525 (537), 527–528 (539–540)|932 (953)|21, 22|
+|12 / T3|[S10A-r](breast.html#S10A-r)|Second 10A, male cancer including genetics and therapy|KNRUHS May 2022 parent topic only. No male-specific occurrence established.|551–552 (563–564)|942 (963)|23, 24|
+|12 / T3|[S10B-r](breast.html#S10B-r)|Second 10B, Mondor disease recognition and care|Parent association only. No disease-specific date.|506 (518), 517 (529)|930 (951)|25, 26|
+|13 / T3|[S12](breast.html#S12)|Antibioma, persistent mass assessment and drainage|Jan 2018 NTRUHS Paper I very short. Retained in this sequence.|516–517 (528–529)|921 (942) differential, 927–929 (948–950) infection assessment|10|
+|14 / T3|[S13](breast.html#S13)|Duct ectasia and suspicious discharge|Jul 2017 NTRUHS benign disease component only.|517 (529), 521–522 (533–534)|924–925 (945–946), 929–930 (950–951)|13, 27|
+|15 / T3|[S14](breast.html#S14)|Benign disease classification, assessment and management|Jul 2017 NTRUHS very short. Parent for S3 and S13.|508–517 (520–529), 519–522 (531–534), 534 (546)|919 (940), 921–925 (942–946), 927–930 (948–951)|10, 11, 13, 16|
+
+### Breast clinical references and review holds
+
+1. [L1 · National Cancer Institute (NCI), breast cancer treatment and staging](https://www.cancer.gov/types/breast/hp/breast-treatment-pdq)
+2. [L1 · AJCC breast version 9 applies to diagnoses from 1 January 2027. Check the applicable edition before staging a new case.](https://www.facs.org/for-medical-professionals/news-publications/news-and-articles/cancer-programs-news/121726/)
+3. [L1 and breast operations · Pan-Asian adapted ESMO early breast cancer guidelines, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11145753/)
+4. [L1, S8 and breast surgery · NICE NG101, early and locally advanced breast cancer](https://www.nice.org.uk/guidance/ng101/chapter/Recommendations)
+5. [L1 and second S9A · ASCO sentinel node update, 2025](https://pubmed.ncbi.nlm.nih.gov/40209128/)
+6. [L1 and first S10B · Ontario Health ductal carcinoma in situ guideline, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11675061/)
+7. [First S10B · American Society of Breast Surgeons, breast conservation, 2026](https://www.breastsurgeons.org/docs/statements/asbrs-breast-conserving-surgery-2026-02-24.pdf)
+8. [S2 and S5A · Academy of Breastfeeding Medicine protocol 36, 2022](https://www.bfmed.org/assets/ABM%20Protocol%20%2336.pdf)
+9. [S2 · CDC, breastfeeding with staphylococcal infection](https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/mrsa.html)
+10. [S2 and S12 · Breast infection diagnosis and management review, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6092150/)
+11. [S3, S4, S7 and S14 · American Society of Breast Surgeons and Society of Breast Imaging, fibroepithelial lesions, 2025](https://pubmed.ncbi.nlm.nih.gov/41123921/)
+12. [S7 · UK Association of Breast Surgery, phyllodes recommendations, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12374188/)
+13. [S5B · American College of Radiology, nipple discharge evaluation](https://www.radiologyinfo.org/en/info/acs-eval-nipple-discharge)
+14. [S6 · European Academy of Andrology guideline, 2019](https://pubmed.ncbi.nlm.nih.gov/31099174/)
+15. [S8 · NCI, mammary Paget disease](https://www.cancer.gov/types/breast/breast-cancer-types/paget-disease-breast)
+16. [First S9A and S9B · American College of Radiology, palpable masses](https://acsearch.acr.org/list/TopicNarrativePdf?topicId=153)
+17. [First S9B · NCI, mammography](https://www.cancer.gov/types/breast/screening/mammograms)
+18. [First S9B · American Cancer Society, mammography reporting](https://www.cancer.org/cancer/types/breast-cancer/screening-tests-and-early-detection/mammograms/understanding-your-mammogram-report.html)
+19. [First S10C · NCI, TRAM flap](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/tram-flap)
+20. [First S10C · Autologous reconstruction and vascular anatomy](https://pmc.ncbi.nlm.nih.gov/articles/PMC2464250/)
+21. [Second S9B · NCI, inflammatory breast cancer](https://www.cancer.gov/types/breast/breast-cancer-types/inflammatory)
+22. [Second S9B · NCI, inflammatory cancer treatment](https://www.cancer.gov/types/breast/treatment/inflammatory-breast-cancer)
+23. [Second S10A · NCI, male breast cancer](https://www.cancer.gov/types/breast/hp/male-breast-treatment-pdq)
+24. [Second S10A · ASCO male breast cancer guideline, 2020](https://pubmed.ncbi.nlm.nih.gov/32058842/)
+25. [Second S10B · Superficial breast lesions on ultrasound](https://pmc.ncbi.nlm.nih.gov/articles/PMC9705641/)
+26. [Second S10B · Mondor disease review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6191595/)
+27. [S13 · Mayo Clinic, mammary duct ectasia](https://www.mayoclinic.org/diseases-conditions/mammary-duct-ectasia/diagnosis-treatment/drc-20374806)
+
+**Release hold** — Breast L1 teaches AJCC 8 for diagnoses through December 2026. The 17 December 2026 ACS notice specifies version 9 for new diagnoses from 1 January 2027. Recheck L1 against the applicable protocol before publication. No assertion that a new stage table has been verified. Retain the audit flags for staging, imaging terminology, society guidance and the checklist compilation. Faculty and commercial review remain pending. Check local antibiotic policy, axillary de-escalation criteria and phyllodes margin decisions during retrospective review.
+
 ## Revisions and scope
 
 |Input|Commit|Use|
@@ -111,23 +177,23 @@ Both editions above rechecked. Printed folios precede PDF pages in parentheses. 
 |Surgery manifest pin|ee22459f613809544fcd1c1b967fc8fe381895a0|Release baseline. Main is 149 commits ahead with 23 changed files outside Paper II.|
 |dev/firebase-auth|66ade15ea89283dd7376823d4484a58cad904def|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|6ceb78516ecfa00611cf1543b525e5987fa25955|Markup and tracking example only. 3 chapters and 25 parsed entries. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|f7f921ca17b5756b4e338f652a897d74d535c006|Markup and tracking example only. Newer checkpoint reports 28 drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
-Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. Latest reader retains the surgery pin. Baseline uses the manifest ENT revision above and ophthalmology 657f89b0ceab45c93ef7c7644b251585d6e05eb3. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
+Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. Latest reader retains the surgery pin. Baseline uses the manifest ENT pin 6ceb78516ecfa00611cf1543b525e5987fa25955 and ophthalmology 657f89b0ceab45c93ef7c7644b251585d6e05eb3. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
 ## Evidence and release holds
 
 - Both textbooks and the checklist were available for this batch. Reopen the relevant material for every subsequent entry. Retain the older chapter references for untouched entries until verified.
 
 - Per-ID source fields below are pending unless explicitly marked as assignment leads. For each match record PDF page, source sequence, original number and part, assigned group and marks, commands and subparts, CQ setting, alternatives, importance, actual verified years, printed references and guideline version. Keep identifiers and factual locators only. No question bank, private links, extracts or scans. Topic occurrence counts cannot establish years. Keep unmatched reader items separately placed and retain numbered gaps and separate VSAQs.
-- The source map is partial beyond parathyroid and adrenals. The technical inventory stays in reader order. Map additions in place even where a new entry or unsupported category requires developer action. The importer accepts LAQ, SAQ and VSAQ only.
+- The source map is partial beyond breast. The technical inventory stays in reader order. Map additions in place even where a new entry or unsupported category requires developer action. The importer accepts LAQ, SAQ and VSAQ only.
 - Retrospective review, unverified entries, annotation regression, faculty review, commercial permissions for selection, sequence and wording, and publication approval remain open. No integration clearance.
 
 ## Reader contract and developer requests
 
 1. Discovery follows first file occurrence. Keep the 32 paths below and the original index. All 367 legacy anchors differ from their explicit UIDs. Preserve both, every title-derived legacy digest and all aliases. For new entries only use equal entry id and data-question-id with the surg2- prefix. Retain a literal article opening and put explicit marks and UID inside the article. Changing a title or text can affect identity or annotation placement. No annotations tested.
 2. The compiler stores source order on each item but filters to LAQ, SAQ and VSAQ pages. Only biliary differs between current HTML and concatenated groups, at index positions 149–163. The HTML order there is V4B, S4C, V5, S6, S7A, S7B, S7C, S8A, V8B, S9, S10, V11A, S11B, V12, S13. The reader order appears in the register. Request an ordered cross-category view that retains group routes, UIDs and annotations. Verify source position separately before using it for the view.
-3. All seven biliary VSAQs import as 6–7 despite legacy 3M labels. Of 47 legacy SAQs with a 3m label, thyroid S2B and S7 now carry explicit 3 marks. A second search found another 26 SAQ labels spelling out “3 marks”. The register now flags both forms. Check the remaining 71 against the source. No additional category or mark edits made. Reconcile each with the new source before changing any marks or category. Preserve second-number suffixes in breast and fractures and the unusual hernia S8F label. Keep each combined short answer and its extractable core distinct from a separate VSAQ.
+3. All seven biliary VSAQs import as 6–7 despite legacy 3M labels. Of 47 legacy SAQs with a 3m label, thyroid S2B and S7 now carry explicit 3 marks. A second search found another 26 SAQ labels spelling out “3 marks”. The register now flags both forms. Breast has eight more explicit three-mark answers on existing SAQ routes. Check the remaining 63 against the source and request an identity-preserving three-mark view. Reconcile each with the new source before changing any marks or category. Preserve second-number suffixes in breast and fractures and the unusual hernia S8F label. Keep each combined short answer and its extractable core distinct from a separate VSAQ.
 4. Request a Paper II route to the existing shared urology entries and mapping for any unmatched source rows. Do not copy or modify Paper I. Resolve the unrelated main Paper I validator failure separately before considering any whole-repository repin.
 
 ### Reused destinations
@@ -196,7 +262,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |---|---|---|---|---:|---:|---:|---|
 |01|[thyroid.html](thyroid.html)|1–13|2/11/0|13|3|13|24 / 25|
 |02|[parathyroid.html](parathyroid.html)|14–19|0/6/0|6|2|6|25 / 26|
-|03|[breast.html](breast.html)|20–40|1/20/0|21|7|0|26 / 26|
+|03|[breast.html](breast.html)|20–40|1/20/0|21|7|21|26 / 26|
 |04|[uppergi.html](uppergi.html)|41–70|3/27/0|30|12|0|27 / 28|
 |05|[intestine.html](intestine.html)|71–81|0/11/0|11|5|0|28 / 31|
 |06|[obstruction.html](obstruction.html)|82–93|1/11/0|12|6|0|29 / 32|
@@ -266,27 +332,27 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|20|1|1|L1|p2-03-L1|5573212ecd18ec60|LAQ|15|—|P|
-|21|2|2|S2|p2-03-S2|df1f09961fdbc260|SAQ|6–7|—|P|
-|22|3|3|S3|p2-03-S3|0909a97268a3abb9|SAQ|6–7|—|P|
-|23|4|4|S4|p2-03-S4|88c3e287a1cfb6fa|SAQ|6–7|—|P|
-|24|5|5|S5A|p2-03-S5A|919e388c94497471|SAQ|6–7|—|P 3m|
-|25|6|6|S5B|p2-03-S5B|4823a738927d9777|SAQ|6–7|—|P 3m|
-|26|7|7|S6|p2-03-S6|3283ecb6d9c5057b|SAQ|6–7|—|P|
-|27|8|8|S7|p2-03-S7|cf17bb7357a25b7d|SAQ|6–7|—|P|
-|28|9|9|S8|p2-03-S8|483a1b0d6d63dd81|SAQ|6–7|—|P|
-|29|10|10|S9A|p2-03-S9A|5a836ae5b5cf5075|SAQ|6–7|—|P 3m|
-|30|11|11|S9B|p2-03-S9B|9c5bf045f7001bae|SAQ|6–7|—|P 3m|
-|31|12|12|S10A|p2-03-S10A|1cc8f59dd179c555|SAQ|6–7|—|P|
-|32|13|13|S10B|p2-03-S10B|f8cbda4812050bd6|SAQ|6–7|—|P|
-|33|14|14|S10C|p2-03-S10C|9de23999be1ab19a|SAQ|6–7|—|P 3m|
-|34|15|15|S9A-r|p2-03-S9A-r|3b4618dc05777502|SAQ|6–7|—|P 3m repeat|
-|35|16|16|S9B-r|p2-03-S9B-r|fb36d56ba10e2215|SAQ|6–7|—|P repeat|
-|36|17|17|S10A-r|p2-03-S10A-r|7380479a8bd7ddca|SAQ|6–7|—|P repeat|
-|37|18|18|S10B-r|p2-03-S10B-r|6e63d982cc03768a|SAQ|6–7|—|P 3m repeat|
-|38|19|19|S12|p2-03-S12|4eb9248b9e7015ca|SAQ|6–7|—|P 3m|
-|39|20|20|S13|p2-03-S13|ce47e140e851ad1f|SAQ|6–7|—|P|
-|40|21|21|S14|p2-03-S14|29d0a7d9a7a74a7f|SAQ|6–7|—|P|
+|20|1|1|L1|p2-03-L1|5573212ecd18ec60|LAQ|15|26 / 1 / L1|D|
+|21|2|2|S2|p2-03-S2|df1f09961fdbc260|SAQ|7|27 / 2 / S2|D|
+|22|3|3|S3|p2-03-S3|0909a97268a3abb9|SAQ|7|27 / 3 / S3|D|
+|23|4|4|S4|p2-03-S4|88c3e287a1cfb6fa|SAQ|7|27 / 4 / S4|D|
+|24|5|5|S5A|p2-03-S5A|919e388c94497471|SAQ|3|27 / 5 / S5A|D|
+|25|6|6|S5B|p2-03-S5B|4823a738927d9777|SAQ|3|27 / 5 / S5B|D|
+|26|7|7|S6|p2-03-S6|3283ecb6d9c5057b|SAQ|7|27 / 6 / S6|D|
+|27|8|8|S7|p2-03-S7|cf17bb7357a25b7d|SAQ|7|27 / 7 / S7|D|
+|28|9|9|S8|p2-03-S8|483a1b0d6d63dd81|SAQ|7|27 / 8 / S8|D|
+|29|10|10|S9A|p2-03-S9A|5a836ae5b5cf5075|SAQ|3|27 / 9 / S9A first|D|
+|30|11|11|S9B|p2-03-S9B|9c5bf045f7001bae|SAQ|3|27 / 9 / S9B first|D|
+|31|12|12|S10A|p2-03-S10A|1cc8f59dd179c555|SAQ|7|27 / 10 / S10A first|D|
+|32|13|13|S10B|p2-03-S10B|f8cbda4812050bd6|SAQ|7|27 / 10 / S10B first|D|
+|33|14|14|S10C|p2-03-S10C|9de23999be1ab19a|SAQ|3|27 / 10 / S10C first|D|
+|34|15|15|S9A-r|p2-03-S9A-r|3b4618dc05777502|SAQ|3|27 / 11 / S9A second|D|
+|35|16|16|S9B-r|p2-03-S9B-r|fb36d56ba10e2215|SAQ|7|27 / 11 / S9B second|D|
+|36|17|17|S10A-r|p2-03-S10A-r|7380479a8bd7ddca|SAQ|7|28 / 12 / S10A second|D|
+|37|18|18|S10B-r|p2-03-S10B-r|6e63d982cc03768a|SAQ|3|28 / 12 / S10B second|D|
+|38|19|19|S12|p2-03-S12|4eb9248b9e7015ca|SAQ|3|28 / 13 / S12|D|
+|39|20|20|S13|p2-03-S13|ce47e140e851ad1f|SAQ|7|28 / 14 / S13|D|
+|40|21|21|S14|p2-03-S14|29d0a7d9a7a74a7f|SAQ|7|28 / 15 / S14|D|
 
 ### 04 · uppergi.html
 
@@ -760,7 +826,24 @@ The source column holds the PDF page, sequence and original number when verified
 |366|7|7|V3|p2-32-V3|48d42ac9d5c2b6c1|VSAQ|3|—|A|
 |367|8|8|V4|p2-32-V4|8cdf933dc5019b81|VSAQ|3|—|A|
 
-## Validation · parathyroid and adrenals · 30 December 2026
+## Validation · breast · 30 December 2026
+
+The preceding chapter file and index matched main and the release pin. Checked recent heads, handovers, audit findings, model changes, open activity and the ledger. No competing content change observed. Verified all three private checksums, extracted requirements and read the relevant sections before drafting. Checked new content against old answers and selected source passages, including safety and omission checks. Some online checks used excerpts.
+
+```sh
+NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 NOTES_ROOT=$PWD/baseline node --test reader/app/{content,ent,notes-release}.test.cjs
+for d in candidate br/before br/after; do NOTES_ROOT=$PWD/$d node --test reader/app/content.test.cjs; done
+(cd br && python3 review.py && python3 draw.py && python3 narrow.py)
+node br-check.cjs
+node br.cjs
+```
+
+- Release fixtures passed 12/12. Unmodified main (candidate) still failed 5/5 on the Paper I font-weight attribute. Isolated before and after with pinned Paper I each passed 5/5.
+- Local comparison scripts checked parsePage, compile, decoded assets, 367 register entries, 47 groups, all 367 index links, 363 targets, four reuse entries and 786 internal links. All breast answers and one references article retained intact. Only breast HTML and this ledger changed. No UID, title digest, question order, anchor or category changed. Twenty explicit short-mark assignments.
+- Checked HTML nesting, links, classification trees, subparts, new figures and overlap. Revisited matching nine-word runs against the former chapter and selected textbook text. This cannot establish originality or permissions.
+- MuPDF text bounds at 320 units and separate SVG renders at 320 and 660 px using surrogate font and ink. Inspected all seven narrow figures and the comparison table. Revised diagram leaders. Actual reader styles, chart connectors, devices, Liquid Glass, themes, adjustable text and stylus remain untested. Recheck highlights, ink and underlining for all 21 articles and references. No integration or publication approval.
+
+## Historical validation · parathyroid and adrenals · 30 December 2026
 
 Rechecked the revisions above. The chapter and index at the preceding content head matched the Surgery release pin and main byte for byte. No newer content assignment or overlapping branch change observed. Reopened all three private sources and verified checksums. Reviewed source requirements before drafting and checked old content afterwards. Web verification included targeted excerpts. No faculty or commercial clearance.
 
