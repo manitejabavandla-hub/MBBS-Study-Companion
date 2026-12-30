@@ -1,5 +1,11 @@
 # Development handover — 24 December 2026 IST
 
+## ENT and Ophthalmology update · 31 December 2026 IST
+
+Reader 4816b1938ba6304e0da15f3a55d1275d233905fa on dev/reader-login. Cloudflare build dbb7adab-3906-43fc-8f5f-cebf65a7592e, Worker 56f06458 Ready 100%, prior 9c2b4c09. Reader 6893ac02fcdbfa61 has 66 chapters, 124 reading pages, 660 theory entries, 14 protected booklets and 561 PYQ pages.
+ENT 50892c08776aaa302b6020da09c58f35f3752609 has 45 answers through chapter 7 (2 of 13 external ear). Ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382 has 72 through chapter 4 (17 of 29 cornea). Prior 80 answer bodies and IDs unchanged. Surgery edition ee22459 retained by owner request. No Surgery redevelopment included. 45 local tests passed and public login page opened. Signed-in checks and faculty review pending.
+
+
 ## ENT and Ophthalmology release · 30 December 2026 IST
 
 Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9 supersedes the ENT withdrawal acfc9aa. Worker 9c2b4c09 Ready 100%, Cloudflare build bf8727d3-6a0e-4b1a-a8d4-27c5181e5a08. Live /app/ showed both subjects after propagation and matched app-f6486435ee33202f.js and workspace-3390942bb0430c2d.js. Prior version da75ec3d.
