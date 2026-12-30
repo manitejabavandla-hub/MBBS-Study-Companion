@@ -2,7 +2,36 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 30 December 2026 · Chapter 01
+## Current checkpoint · 30 December 2026 · Chapter 02
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 72396cdd33084b5e4188f4d6e99fc167d9c2e580. Verified remote blob ffcda8149c43ebc27b852520214ce3f6f0986d83. Parent 1565d27ff1f90d2aa77f416b1efe612c0fd2a4b5.
+
+Blood transfusion complete in draft. Batch 1 chapter, 0 LAQ, 4 SAQ, 1 VSAQ, 1 SVG, 2 HTML branching figures and 3 tables. Cumulative 2/23 chapters, 14/176 reader entries (2/15 LAQ, 11/115 SAQ, 1/46 VSAQ), 4 inline SVG instances across three designs, 7 HTML-only figures and 8 tables. 21 chapters and 162 legacy entries remain. Fourteen additional HAQ locators separately tracked. Self-checked drafts 14, faculty approvals 0. Medical sign-off, commercial review and final integration pending. No deployment.
+
+Next chapter 03 Nutrition and acid–base balance, p1-03-saq1, HAQ PDF 7. Hyponatraemia causes, clinical features and treatment. Preserve the distinct potassium and acid–base entries.
+
+### Chapter 02 requirements and source checks
+
+HAQ PDF p. 6 has 1, 2, 3, 5, 6. No missing fourth answer inferred. The original mixed group maps to four reader SAQs (explicit 7 under current brief) then VSAQ 6 (3). Both articles of SAQ 1 rewritten. The acute reaction three-mark subpart remains extractable. No verified individual years or clinical vignettes claimed.
+
+Books consulted: SRB’s Manual of Surgery 6th ed., H, printed 115–118 (PDF 127–130), plus G p. 111 (PDF 123). Bailey & Love 28th ed., chapter 2 pp. 20–23 (PDF 41–44), plus pp. 457 and 644 (PDF 478 and 665). Drive metadata matched the private PDF checksum. Below are printed pages. Web checks 30 December 2026.
+
+- p1-02-saq1 · SRB 115–118 and Bailey 20–23. Principles, indications and complications. [NICE NG24](https://www.nice.org.uk/guidance/ng24/resources/blood-transfusion-pdf-1837331897029) for restricted use of haemoglobin thresholds. Lifeblood [observations](https://www.lifeblood.com.au/health-professionals/clinical-practice/transfusion-process/monitoring-observation) and [reaction management](https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions). Separated urgent safety steps from definitive evaluation.
+- p1-02-saq2 · SRB 117, Bailey 21 and 23. Matched comparison of plasma and cryoprecipitate. NG24 non-major bleeding context for fibrinogen. Specific concentrate preferred where appropriate.
+- p1-02-saq3 · SRB 115, 118 and Bailey 20–23. [Lifeblood massive transfusion](https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/massive-transfusion-complications). Distinguished retrospective volume criteria and rapid adult definition from the clinical trigger. Follow local packs and targeted reassessment.
+- p1-02-saq5 · SRB 115, 117–118 for sampling and incompatibility, Bailey 21–22 for grouping and matching. [Indian NBTC Transfusion Medicine Technical Manual, third edition 2023](https://dghs.mohfw.gov.in/uploads/assets/QxrLHZs7kH7VIBtakQ3Xxt7xjy4rfUdzffPWNnam.pdf), antibody investigation and antigen-negative selection. [Canadian Blood Services](https://profedu.blood.ca/en/transfusion/clinical-guide/pre-transfusion-testing) for forward and reverse testing, screening and compatibility.
+- p1-02-vsaq6 · SRB 111 and Bailey 457, 644 for adjunctive surgical context. [Hyperbaric patient selection](https://www.ncbi.nlm.nih.gov/books/NBK499820/) and [contraindications](https://www.ncbi.nlm.nih.gov/books/NBK557661/). No delay to operative care. No local protocol endorsement.
+
+### Checks executed for Chapter 02
+
+Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9, handovers 66ade15ea89283dd7376823d4484a58cad904def. ENT model head 99703c7db1b0b78cbec293e11f7d98646ca71d74 checked separately from pinned dependencies. Release and main unchanged.
+
+- NOTES_ROOT="$PWD" NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- python build3.py and node v3.cjs. Initial pin comparison exposed the seven known label differences. Asserted that exact list and full label equality with parent. All 176 identities and 12 aliases preserved, four planned marks changes, all existing href values retained. Other 22 chapters unchanged. Verified six article blocks, five imported answers, reference section and all four ABO reaction patterns. No identical nine-word window detected against each corresponding old answer in final local comparison. This is a limited editorial check only.
+- Fixed a clipped label on the plasma figure and visually checked final PyMuPDF rendering at 316 × 147 with test foreground colour. Browser layouts, full themes, device/Pencil behaviour, external link reachability and annotation offsets for all five entries remain untested. No approval for release.
+
+## Historical checkpoint · 30 December 2026 · Chapter 01
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 4a587612bd17f90be90400999a2a46383af75fb3 verified remotely, blob a5f2ddea178f7d60fef2b28aca31907ea987b544. Parent 6984abe5bec98fc486cdca0f7a2933eb3ba721d1.
 
@@ -112,11 +141,11 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-02-saq1|p1-ch2-p1-02-saq1|54f6b2001064ca6d|SAQ 6–7|6 · 1 · SV|T1 / 4|Blood transfusion principles, indications and complications — Principles, indications, complications including acute reaction 3m|H
-2|p1-02-saq2|p1-ch2-p1-02-saq2|243ea05496a28453|SAQ 6–7|6 · 2 · SV|T3 / 3|Fresh frozen plasma and cryoprecipitate — Plasma and cryoprecipitate|H
-3|p1-02-saq3|p1-ch2-p1-02-saq3|bcda2192b9e8f536|SAQ 6–7|6 · 3 · SV|T1 / 4|Massive blood transfusion and complications — Include complications|H
-4|p1-02-saq5|p1-ch2-p1-02-saq5|ef5351f45d63245c|SAQ 6–7|6 · 5 · SV|T3 / 0|Blood grouping and crossmatching|H
-5|p1-02-vsaq6|p1-ch2-p1-02-vsaq6|e50233fc5b0479dc|VSAQ 3|6 · 6 · SV|N / 0|Hyperbaric oxygen therapy|H
+1|p1-02-saq1|p1-ch2-p1-02-saq1|54f6b2001064ca6d|SAQ 6–7|6 · 1 · SV|T1 / 4|Blood transfusion principles, indications and complications — Principles, indications, complications including acute reaction 3m|D
+2|p1-02-saq2|p1-ch2-p1-02-saq2|243ea05496a28453|SAQ 6–7|6 · 2 · SV|T3 / 3|Fresh frozen plasma and cryoprecipitate — Plasma and cryoprecipitate|D
+3|p1-02-saq3|p1-ch2-p1-02-saq3|bcda2192b9e8f536|SAQ 6–7|6 · 3 · SV|T1 / 4|Massive blood transfusion and complications — Include complications|D
+4|p1-02-saq5|p1-ch2-p1-02-saq5|ef5351f45d63245c|SAQ 6–7|6 · 5 · SV|T3 / 0|Blood grouping and crossmatching|D
+5|p1-02-vsaq6|p1-ch2-p1-02-vsaq6|e50233fc5b0479dc|VSAQ 3|6 · 6 · SV|N / 0|Hyperbaric oxygen therapy|D
 
 ### 03 · Nutrition and acid–base balance (8)
 
