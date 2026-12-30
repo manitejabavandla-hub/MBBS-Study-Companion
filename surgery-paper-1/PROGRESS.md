@@ -2,7 +2,38 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 04
+## Current checkpoint · 31 December 2026 · Chapter 05
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 2eb1e433a94e2bfbb5bd2c244b97142af18c478f verified by full remote readback. Parent 3b8bff617c564b92c336a6367ff1394dbc04fa48.
+
+Wound healing and wound care complete in draft. Batch 1 chapter, 1 LAQ, 1 SAQ, 1 VSAQ, 2 SVG, 2 HTML-only figures and 2 tables. Cumulative 5/23 chapters, 35/176 entries (3/15 LAQ, 19/115 SAQ, 13/46 VSAQ), 7 SVG instances, 19 HTML-only figures and 12 tables. 18 chapters and 141 legacy entries remain. Keep 14 additional HAQ locators tracked separately. All 35 self-checked. Faculty approvals 0. Medical sign-off, commercial rights review and integration pending. No deployment.
+
+Next 06 Surgical infections · HAQ PDF 9 item 1 · p1-06-laq1 · tetanus. Check the 15/6 variant before drafting.
+
+### Chapter 05 source map
+
+Surgery HAQ 12 Year PDF 9, mixed SAQ/VSAQ heading. Preserve printed 4+5+6 as LAQ, reader SAQ at explicit 7 and printed 3-mark comparison in that order. Historical aggregate counts do not verify individual exam wording or years. Legacy summary suffix C on item 1 retained for identity. All three parts appear in the answer.
+
+SRB’s Manual of Surgery 6th ed., Wounds and Wound Healing, and Bailey & Love’s Short Practice of Surgery 28th ed., CRC Press 2023, chapter 3. Printed pages followed by PDF pages in parentheses.
+
+- p1-05-laq1 · SRB 1–9 (13–21), Bailey 24–29 (45–50). Classification branches including operative contamination checked against NICE NG125. Early haemostasis separated within overlapping stages. Local and systemic mechanisms checked against Principles of Wound Healing. Original granulation section.
+- p1-05-saq2 · SRB 10 (22), Bailey 33 (54). Acute limb presentation as in reader. BOAST September 2025 used for serial reassessment, pressure interpretation, immediate release and re-exploration. Pressure criteria support assessment in doubt and must not delay decompression of a clear case.
+- p1-05-vsaq3 · SRB 12–14 (24–26), Bailey 35–37 (56–58), DermNet. Matched features and original outline comparison.
+
+- <a href="https://www.nice.org.uk/guidance/ng125/resources/surgical-site-infections-preventionand-treatment-pdf-66141660564421">NICE NG125 · operative wound classes</a>
+- <a href="https://www.ncbi.nlm.nih.gov/books/NBK534261/?report=reader">Mechanisms of Vascular Disease · Principles of Wound Healing</a>
+- <a href="https://www.boa.ac.uk/static/d0432d40-5d99-4b64-9952f6eb1b60c166/BOASTCompartmentSyndromeSeptember-2025.pdf">British Orthopaedic Association · BOAST compartment syndrome, 2025</a>
+- <a href="https://dermnetnz.org/topics/keloid-and-hypertrophic-scar">DermNet · keloids and hypertrophic scars</a>
+
+
+Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9, main d02f6489b676979e8aa37f87a232336c9beba363 and audit 87efba8f9b5d4ca19610f25c72b2119911b863a8 unchanged. ENT model 463a8f04d1ef8dd3f2de0c5c9875391416fed339. Reader manifest pin only, no production verification.
+
+- NOTES_ROOT="$PWD" NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 node --test content.test.cjs ent.test.cjs notes-release.test.cjs — 12/12 passed.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs — 9/9 passed on final isolated candidate.
+- python build6.py and node v6.cjs — prior articles and href targets retained, 176 imported identities, aliases, titles and order unchanged. Seven inherited pin label differences unchanged. First shock heading preserved. Other 22 parsed chapters identical to parent. Explicit 15/7/3, references, figures and tables retained after compilation. No identical nine-word runs against corresponding old answers in this limited check.
+- Both SVGs inspected separately using PyMuPDF at 310 and 300 px with currentColor resolved to black. Replaced unsupported preview dash styling with separate strokes and checked again. Full browser, themes, devices, Pencil and annotation offsets for all three rewrites untested. Question wording and compilation rights require review.
+
+## Historical checkpoint · 31 December 2026 · Chapter 04
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · c62cc5b45aefda1ad6b20cd1f387d130f1d1f8d5 verified by reading back the entire file. Parent ad04c53ba1804efd848b7b844dbf22c7f9548804.
 
@@ -259,9 +290,9 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-05-laq1|p1-ch5-p1-05-laq1|4c68769aad67fdbf|LAQ 15|9 · 1 · SV|T1 / 6|Classify wounds, describe the stages of healing and discuss factors affecting wound healing — Classification 4, phases 5, modifiers 6|H
-2|p1-05-saq2|p1-ch5-p1-05-saq2|64c0d3997dcfc6dd|SAQ 6–7|9 · 2 · SV|T2 / 3|Acute compartment syndrome|H
-3|p1-05-vsaq3|p1-ch5-p1-05-vsaq3|fffe8a0019bf7e39|VSAQ 3|9 · 3 · SV|T2 / 3|Keloid versus hypertrophic scar — Paired comparison|H
+1|p1-05-laq1|p1-ch5-p1-05-laq1|4c68769aad67fdbf|LAQ 15|9 · 1 · SV|T1 / 6|Classify wounds, describe the stages of healing and discuss factors affecting wound healing — Classification 4, phases 5, modifiers 6|D
+2|p1-05-saq2|p1-ch5-p1-05-saq2|64c0d3997dcfc6dd|SAQ 6–7|9 · 2 · SV|T2 / 3|Acute compartment syndrome|D
+3|p1-05-vsaq3|p1-ch5-p1-05-vsaq3|fffe8a0019bf7e39|VSAQ 3|9 · 3 · SV|T2 / 3|Keloid versus hypertrophic scar — Paired comparison|D
 
 ### 06 · Surgical infections (20)
 
