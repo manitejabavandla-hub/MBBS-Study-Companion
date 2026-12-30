@@ -1,6 +1,14 @@
 # ENT theory • content/ent-theory
 
-5/60 chapters complete as drafts. 40/317 theory (0 L, 14 S, 26 V), 277 left. 2/9 embedded facts, 9 SVGs. Next 06 S1 BPPV and management, PDF p10 T1 ****. No approvals.
+6/60 chapters complete as drafts. 43/317 theory (0 L, 15 S, 28 V), 274 left. 2/9 embedded facts, 9 SVGs. Next 07 V1 auricular haematoma PDF p11 T3 ** NTRUHS Feb 2016. No approvals.
+
+## 31 Dec 2026 • 06 ent-vestibular-disorders 3/3
+Base 4c6220413f08003545925c23248e4fc82a1be720 → 73cc1f5e424943719792c179e73f9abfdc79d490 verified by exact readback. +1 SAQ and +2 VSAQs, no new diagrams or MCQs. ENT-HAQ-12Year(3) PDF p10, checklist provenance only. Dhingra 7 ch7 and Logan Turner 11 ch49 pages print/PDF.
+- S1 ent-vest-bppv 7 T1 **** KNRUHS Jul 2021 and Jun 2025 Suppl SAQ, Apr 2026 II VSAQ aggregated, core included. D BPPV and repositioning 47–48/62–63, L BPPV history and management 464–466/485–487. [AAO-HNSF 2017](https://pubmed.ncbi.nlm.nih.gov/28248609/) and [GRACE-3 2023](https://www.saem.org/publications/grace/grace-3).
+- V1 ent-vest-enumeration 3 T3 KNRUHS Apr 2026 II component only, zero named, cluster 7. D peripheral and central disorders 47–50/62–65, L balance differential 461/482 and examples 464–466/485–487. Classification only, [GRACE-3 2023](https://www.saem.org/publications/grace/grace-3) diagnostic context.
+- V2 ent-vest-neuronitis 3 T0 no appearance. D neuronitis 47–48/62–63, L acute peripheral vestibular loss 466/487. [GRACE-3 2023](https://www.saem.org/publications/grace/grace-3) stroke assessment and very uncertain steroid benefit. No Indian protocol verified. NHS page unavailable.
+- Clinical self-check 3/3 including laterality, stroke escalation and treatment limits. Second accuracy and editorial self-check 3/3 for scope, wording and overlap. Original prose. Faculty, independent safety and rights review pending.
+- Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9 isolated node check.cjs parsePage + compile with fixture font/licence 08ca93d 15 → release 6ceb785 25 → base 40 → candidate 43 unique. Prior five parsed chapters deeply equal. New IDs match, marks 7/3/3, references parsed, both new links opened. No annotation shifts expected or new importer requirements. node --test app/ent.test.cjs 4/4 baseline and candidate. Chromium exit 127 missing /usr/lib/chromium/chromium, narrow clipping and device views untested. Root AGENTS.md and HANDOVER.md 404 on content. Release unchanged, integration pending.
 
 ## 31 Dec 2026 • 05 ent-vestibular-tests 5/5
 Base 5b9d2a1829fd3332e31a80d4baed9e17ee5ad270 → V1–3 d431840c1ca6386be62dcc2335b47df19e6cffd6 → V4–5 beab0faba30aad2625ea33747ebac6a6428c4a70. Both contents read back exactly. +5 VSAQs at 3 marks each, +0 SVG, +0 MCQ. HAQ (3) PDF p10 layout order, checklist only, exam papers unverified. Prefix ent-vest-. Print/PDF pages D7 ch6, L11 ch41 unless stated.
