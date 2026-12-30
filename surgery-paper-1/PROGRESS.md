@@ -2,7 +2,36 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 05
+## Current checkpoint · 31 December 2026 · Chapter 06 items 1–2
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 919fd383529a2d54d1f00d998d3a8ea8d37e929e verified by full remote readback. Parent c6a00a3b5d296cef1a737981f927b833d7ef9280.
+
+Surgical infections in progress, 2/20 reader entries. Batch 0 complete chapters, 1 LAQ including its 6-mark variant, 0 SAQ, 1 VSAQ, 2 HTML figures and 1 table. Cumulative 5/23 chapters, 37/176 entries (4/15 LAQ, 19/115 SAQ, 14/46 VSAQ), 7 SVG instances, 21 HTML-only figures and 13 tables. 18 chapters unfinished and 139 legacy entries remain. Track 14 additional HAQ locators separately. Self-checked 37, faculty approvals 0. Clinical sign-off, commercial review and integration pending. No deployment.
+
+Last full chapter 05. Next 06 Surgical infections · HAQ PDF 9 item 3A · p1-06-saq3a · pyogenic abscess, followed by cold abscess, three-mark antibioma and Hilton’s method. Keep these four distinct and move 3C ahead of 3D in source. Preserve existing references when extending this chapter.
+
+### Chapter 06 source map and decisions
+
+Surgery HAQ 12 Year PDF 9, mixed SAQ/VSAQ heading. No additional years verified from independent exam papers. Printed pages followed by PDF pages in parentheses. SRB’s Manual of Surgery 6th ed., Surgical Infection. Bailey & Love’s Short Practice of Surgery 28th ed., CRC Press 2023, chapters 5 and 33.
+
+- p1-06-laq1 · SRB 47–49 (59–61), Bailey 454–456 (475–477). Preserved 15 / 6 as one LAQ, including a compact six-mark answer. Covered both route of infection and toxin mechanism. Bailey p. 455 gives a higher antitoxin range. Adopted ICMR 2025 and CDC treatment guidance for human TIG instead, with a separately labelled CDC wound prophylaxis example. Adult metronidazole route, interval and duration checked against ICMR.
+- p1-06-vsaq2 · SRB 34–36 (46–48), Bailey 56–57 (77–78). Explicit 3 marks. Recognition, distinction from collection, antibiotic principles and escalation checked against NICE NG141.
+
+- <a href="https://amrtg.icmr.org.in/section-info/13/3">ICMR 2025 · tetanus treatment</a>
+- <a href="https://www.cdc.gov/tetanus/hcp/clinical-care/index.html">CDC · clinical care of tetanus</a>
+- <a href="https://www.cdc.gov/tetanus/hcp/clinical-guidance/">CDC · wound prophylaxis</a>
+- <a href="https://www.who.int/news-room/fact-sheets/detail/tetanus">WHO · tetanus recognition</a>
+- <a href="https://www.nice.org.uk/guidance/ng141/resources/cellulitis-and-erysipelas-antimicrobial-prescribing-pdf-66141774778309">NICE NG141 · cellulitis</a>
+
+
+Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9, main d02f6489b676979e8aa37f87a232336c9beba363 and audit 87efba8f9b5d4ca19610f25c72b2119911b863a8 unchanged. ENT model 3c8721f3579821c804ebaeb8537ea8e5efef5e6c. Reader pin only, no production verification.
+
+- NOTES_ROOT="$PWD" NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 node --test content.test.cjs ent.test.cjs notes-release.test.cjs — 12/12 passed.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs — 9/9 passed on final candidate.
+- python build7.py and node v7.cjs — compared 176 identities including aliases, legacy keys and titles against pin and parent. All parent labels and links retained. First shock title unchanged. Only order change is cellulitis from position 14 to 2, shifting former positions 2–13 down one. Ledger pin positions remain historical. All 18 untouched chapter entries match parent apart from order, other 22 chapters unchanged. Compiled marks, answers, figures and references checked. No matching nine-word runs against the two corresponding old answers in limited comparison.
+- Developer handoff — HTML begins 1 then 2. Reader groups by category so cellulitis remains first among VSAQs after SAQs. Within-category order unchanged. Test both rewritten answers for annotation offsets and check order-dependent bookmarks. No browser, device, theme or stylus testing. Question wording and compilation rights still pending review.
+
+## Historical checkpoint · 31 December 2026 · Chapter 05
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 2eb1e433a94e2bfbb5bd2c244b97142af18c478f verified by full remote readback. Parent 3b8bff617c564b92c336a6367ff1394dbc04fa48.
 
@@ -298,8 +327,8 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-06-laq1|p1-ch6-p1-06-laq1|7a59d57273854e38|LAQ 15 / 6|9 · 1 · SV|T1 / 4|Tetanus — Cause, MOI, presentation, care, complications|H
-14|p1-06-vsaq2|p1-ch6-p1-06-vsaq2|6248b4376b43276d|VSAQ 3|9 · 2 · SV|T2 / 2|Cellulitis|H
+1|p1-06-laq1|p1-ch6-p1-06-laq1|7a59d57273854e38|LAQ 15 / 6|9 · 1 · SV|T1 / 4|Tetanus — Cause, MOI, presentation, care, complications|D
+14|p1-06-vsaq2|p1-ch6-p1-06-vsaq2|6248b4376b43276d|VSAQ 3|9 · 2 · SV|T2 / 2|Cellulitis|D
 2|p1-06-saq3a|p1-ch6-p1-06-saq3a|2074b0a802963577|SAQ 6–7|9 · 3 · SV|T1 / 5|Pyogenic abscess — A/B/C/D split, C 3m, D technique|H
 3|p1-06-saq3b|p1-ch6-p1-06-saq3b|1e99600e579b6ec8|SAQ 6–7|9 · 3 · SV|T1 / 5|Cold abscess — A/B/C/D split, C 3m, D technique|H
 15|p1-06-vsaq3c|p1-ch6-p1-06-vsaq3c|f98498ad5baf7bd0|VSAQ 3|9 · 3 · SV|T1 / 5|Antibioma — A/B/C/D split, C 3m, D technique|H
