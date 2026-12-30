@@ -4,17 +4,18 @@ AI-assisted student revision notes — faculty review pending
 
 ## 30 December 2026 IST · current checkpoint
 
-This entry supersedes the historical counts and release assumptions below. Source file `ophthalmology/theory.html`. Baseline 4275b28cddacf4523a46175cf200897ddf0b64ca. Chapter 1 content 689c74427c494302e63ab96d2c2742ce82343d1b. Chapter 2 content 4512b94d558883d4585b392f355e86f1e8a81307.
+This entry supersedes the historical counts and release assumptions below. Source file `ophthalmology/theory.html`. Chapter 3 baseline 9a8b1691247cdb4bad1f66769da02c0a0375839f. Chapter 1 content 689c74427c494302e63ab96d2c2742ce82343d1b. Chapter 2 content 4512b94d558883d4585b392f355e86f1e8a81307. Chapter 3 content 2063a4c1cef1323402e14bc6dc39b0361e85f8b2. Verified by remote readback.
 
 | Scope | Chapters drafted | LAQ | SAQ | VSAQ group | Answers | SVG instances | Tables |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Inherited | 1 | 0 | 13 | 3 | 16 | 10 | 6 |
-| New, refraction and accommodation | 1 | 2 | 7 | 10 | 19 | 9 | 2 |
-| Cumulative | 2 | 2 | 20 | 13 | 35 | 19 | 8 |
+| Prior, refraction and accommodation | 1 | 2 | 7 | 10 | 19 | 9 | 2 |
+| New, conjunctiva | 1 | 1 | 7 | 12 | 20 | 7 | 5 |
+| Cumulative | 3 | 3 | 27 | 25 | 55 | 26 | 13 |
 | Planned | 24 | 14 | 137 | 188 | 339 | — | — |
-| Remaining | 22 | 12 | 117 | 175 | 304 | — | — |
+| Remaining | 21 | 11 | 110 | 163 | 284 | — | — |
 
-Last drafted 02. Next 03 Diseases of conjunctiva, LAQ 1 `oph-surface-acute-conjunctivitis`, PDF leaf 6. Read the complete stem and subparts before outlining. No unattended work, integration sign-off, publication or deployment. Compare current head, inventory and actual imports on resume.
+Last drafted 03. Next 04 Diseases of cornea, LAQ 1 `oph-cornea-bacterial-ulcer`, PDF leaf 8. Cover definition and stages before causes, clinical features, diagnosis, complications and management of complicated bacterial keratitis. Read the complete stem and subparts before outlining. No unattended work, integration sign-off, publication or deployment. Compare current head, inventory and actual imports on resume.
 
 ## Reconciliation and evidence
 
@@ -23,12 +24,12 @@ The supplied 42-leaf 12-year prioritised Ophthalmology HAQ has 332 base items an
 - Printed sections contain 14 LAQs, 116 SAQs, 185 VSAQs and 23 mixed prompts. One mixed choice has two answers. Mixed prompts use 7 with an extractable 3 unless explicitly short or designated short in the register. The 13 MCQ-only source flags are evidence labels, never extra theory questions or proof of a theory appearance.
 - 44 shared targets in the previous mapping. Retain the first ID for each, reserve 47 additional IDs below for 43 separately listed VSAQs and four SAQs. Repeated topics remain related via their original CSV target. No existing entry renamed or relocated. New suffixes are permanent reservations. Never regenerate from a later list position.
 - Retain the source SAQ heading for the printed 3-mark penetrating injury in the private record. The legacy register groups by marks. This ledger instead counts that entry as SAQ with explicit 3 marks to preserve the printed heading. Steroids under VSAQs explicitly asks 5 and the separate eye bank VSAQ 3/5. Keep both original variants, including a 3-mark core for the latter. Do not silently force 3 or 7. Reader accepts marks strings but has only three group types. Developer to test historical display, filtering and mixed shortcuts. Preserve CQ and MCQ evidence separately from category.
-- Private ledger reconstruction per occurrence: join the CSV in order to numbered blocks on PDF leaves 3–40 by leaf, section and item. Keep verb, subparts, variants, stars, tier badge, session text and MCQ/component qualifiers with the full private block. Use the ID lists below, marking Chapter 1 legacy, 2 new, others pending. Do not distribute this crosswalk, question compilation or books. Leaf 4 records hypermetropia as a long study prompt with shorter question history. The myopia drawing relates to a long question. Keep the independent three-eye drawing. Lens comparison interpreted as spectacle lenses per the annotation. No clinical vignette in the 19 Chapter 2 stems. The contact-lens MCQ context is separate. Case/subpart audit pending for unworked chapters.
+- Private ledger reconstruction per occurrence: join the CSV in order to numbered blocks on PDF leaves 3–40 by leaf, section and item. Keep verb, subparts, variants, stars, tier badge, session text and MCQ/component qualifiers with the full private block. Use the ID lists below, marking Chapters 1–2 inherited, 3 new, others pending. Do not distribute this crosswalk, question compilation or books. Leaf 4 records hypermetropia as a long study prompt with shorter question history. The myopia drawing relates to a long question. Keep the independent three-eye drawing. Lens comparison interpreted as spectacle lenses per the annotation. No clinical vignette in the 19 Chapter 2 stems. The contact-lens MCQ context is separate. Case/subpart audit pending from Chapter 4.
 - No original session papers verified in this pass. HAQ clusters and floor tiers cannot authenticate an exact stem, year, printed split or question format. Original papers requested. The HAQ credit notice restricts commercial use and rebranding. Hold wording, selection, organisation, figures and compilation for separate rights review. No clearance asserted.
 
 ## ID ledger by chapter
 
-Only the first two lists exist in HTML. They show actual import order. Subsequent lists are reservations in source order. L, S and V denote planned answer groups, including historical mark exceptions above. Existing Chapter 1 reading order is retained even where source order differs.
+Only the first three lists exist in HTML. They show actual import order. Subsequent lists are reservations in source order. L, S and V denote planned answer groups, including historical mark exceptions above. Existing Chapter 1 reading order is retained even where source order differs.
 
 **01 · 15 prompts · 16 targets**
 
@@ -152,6 +153,44 @@ Only the first two lists exist in HTML. They show actual import order. Subsequen
 
 - S oph-clinical-apex, oph-clinical-sebaceous, oph-clinical-hutchinson, oph-clinical-limbal-nodules, oph-clinical-convex
 
+## Chapter 3 · conjunctiva · 30 December 2026 IST
+
+All 20 listed prompts drafted in order. No printed submark split or patient vignette in this chapter. L, S and V use project depths 15, 7 and 3. No MCQ-only question added. All three private HAQ copies, including the newest (2), match the recorded digest. No independently verified university sessions. The private ledger retains stars, tier, question text, source annotations and session claims. Preserve these separately from content. Topic clusters and MCQ options do not verify an exact theory stem. Do not publish the compilation or treat its ratings as commercial metadata.
+
+K = A. K. Khurana and colleagues, Comprehensive Ophthalmology, 6th ed., ch. 5, printed pages. P = Sihota and Tandon, editors, Parsons’ Diseases of the Eye, 23rd ed., ch. 11, PDF leaves. Numbers below identify this branch’s answer labels. Links to additional sources are in the chapter reference article. All new answers have an AI academic and overlap self-check, pending faculty, independent rights and integration reviews.
+
+| Label | Permanent ID | K | P | Coverage and additional checks |
+|---|---|---|---|---|
+| L1 | oph-surface-acute-conjunctivitis | 61–65, 73–76, 79 | 368–382, 399–401 | Classification, causes, features, urgent differential, tests and management. AAO 2023, CDC, Indian guidelines and MSD. |
+| S1 | oph-surface-angular | 66 | 374–376 | Canthal features and treatment. P provides bacterial context only. Columbia confirms specific signs and ointment. |
+| S2 | oph-surface-trachoma | 67–72 | 383–389 | Definition, five WHO signs, complications, treatment, SAFE and control history. WHO and Indian government 2024. |
+| S3 | oph-surface-pannus | 69–70 | 385–386 | Definition, causes, activity and management. Contact lens complications review 2017. |
+| S4 | oph-surface-neonatal | 76–78 | 394–399 | Onset, testing, systemic care, prevention and follow-up. See safety note below. |
+| S5 | oph-surface-vernal | 79–82 | 399–403 | Symptoms, patterns, shield ulcer and stepped care. Asian recommendations 2022. |
+| S6 | oph-surface-phlyctenular | 83–84 | 405–406 | Presentation, corneal risk and cause-specific care. MSD 2026. |
+| S7 | oph-surface-pterygium | 87–89 | 412–414 | Definition, risks, examination, recurrent disease and surgery indications. ASCRS review. |
+| V1 | oph-surface-membranes | 64–65 | 372–376, 380 | Matched attachment, separation and examples. EyeWiki. |
+| V2 | oph-surface-pannus-vsaq-1 | 69–70 | 385–386 | Separate short definition and superior vessels. Related to S3. |
+| V3 | oph-surface-phlycten | 83–84 | 405–406 | Nodule and clinical significance. Related to S6. |
+| V4 | oph-surface-herbert-pits | 69–70 | 385–389 | Healed limbal follicles. Related to S2. |
+| V5 | oph-surface-trachoma-vsaq-1 | 69–72 | 385–389 | Sequelae and therapy, distinct from S2. WHO. |
+| V6 | oph-surface-viral-causes | 73–76 | 380–382 | Viral causes and clinical associations. |
+| V7 | oph-surface-neonatal-vsaq-1 | 76–78 | 394–399 | Emergency core separate from S4 despite longer formats in cluster annotations. |
+| V8 | oph-surface-vernal-vsaq-1 | 79–82 | 399–403 | Types, signs and treatment separate from S5. |
+| V9 | oph-surface-pinguecula | 86–87 | 411–412 | Conjunctival site and conservative care. |
+| V10 | oph-surface-pseudopterygium | 88–89 | 413–414 | Definition and causes of adhesion. |
+| V11 | oph-surface-subconjunctival-bleed | 89–90 | 370–372 | Causes and management. Keep V11 despite causes-only SAQ history in cluster. College of Optometrists. |
+| V12 | oph-surface-swelling | 89–90 | 370–373 | Tissue fluid versus extravasated blood. |
+
+### Medical and technical handover
+
+- Checked 30 December 2026. Older neonatal schedules in K p. 78 and P leaf 399 differ. Used Government of India National Treatment Guidelines for Antimicrobial Use in Infectious Disease Syndromes v2.0 (November 2025), ocular infection table, plus CDC STI Treatment Guidelines 2021, DailyMed and MSD. The Indian table gives a single intramuscular ceftriaxone dose for eligible gonococcal disease. The US ceiling and chlamydial erythromycin course are labelled separately. The Indian azithromycin alternative was not turned into an inferred route. Local neonatal protocol and prescribing review required before release. Topical prophylaxis cannot be relied on to prevent chlamydial disease. Applied current WHO grading and elimination terminology. Do not infer eradication.
+- Second check covered all 20 prompts, red eye triage, antimicrobial stewardship, steroid cautions, label contraindications, time-sensitive corneal signs and recurrent surgery risks. No faculty sign-off. No alterations to prior articles, references, IDs or routes. New content needs annotation and device tests.
+- Compared remote hashes for assigned content, inventory, README, reader source, tests, handover and ENT models. Same reader acfc9aac6aa0729df6611087bcb14d49ee776e22, ENT 6ceb78516ecfa00611cf1543b525e5987fa25955, historical ENT 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c, development handover 5be28b5963f8ca2af0c706f0b933b5b030997e50 and Surgery pin ee22459f613809544fcd1c1b967fc8fe381895a0. Main d02f6489b676979e8aa37f87a232336c9beba363 read only. No root AGENTS.md retrieved.
+- Ran `NOTES_ROOT="$PWD/pin" NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 node --test app/ent.test.cjs app/notes-release.test.cjs` in isolation, 6/6 passed. Local temporary scripts `node verify3.cjs` and `node compare3.cjs` checked exact imported baseline objects for all 35 previous answers, 55 unique effective IDs, 20 new entries in ledger order, matching anchors, labels and marks, intact article and reference markup. Current ENT parses 25 vs historical 15. All 103 pinned assets and 55 original chapter objects unchanged in a 58-chapter synthetic build. No release override committed.
+- `python audit3.py` passed tag balance and 58 unique HTML IDs. No normalised ten-word match to the extracted books in the new answers. This limited screen gives no legal assurance. Only ordinary HTTPS reference links, no new internal links. `python svg3.py` and montage rendered six distinct drawings in seven placements with librsvg at 320 units. Reviewed the proofs and corrected vessel boundaries. Chromium executable unavailable. No browser theme, physical device, print or saved annotation checks.
+- **Blocked for integration.** The manual compile still generates surgery/ophthalmology/oph-surface/LAQ. Implement the independent source, ordered gate, namespace and Library routes described below. No production verification, app edits, merge or deployment.
+
 ## Chapter 2 medical evidence
 
 Both books available. K = Comprehensive Ophthalmology, A. K. Khurana and colleagues, 6th ed., chapter 4, printed pages. P = Parsons’ Diseases of the Eye, Sihota and Tandon, 23rd ed., chapters 5–6, PDF leaves from first leaf. Chapter 1 evidence remains in REFERENCES.md. No third book required. External sources linked in the chapter reference article, checked 30 December 2026 IST.
@@ -181,7 +220,7 @@ Both books available. K = Comprehensive Ophthalmology, A. K. Khurana and colleag
 
 Self-check of 19 stems, emphasis, classifications, optics, emergency advice and overlap completed. No dosing schedule supplied. Used modern progression control options and structural criteria for pathological myopia. Radial keratotomy described as historical. Confirm selection, diagrams, counselling and local protocols with faculty. No faculty reviews or commercial approvals. Inherited Chapter 1 has a prior self-check only. Its answer bytes are unchanged. Updated review label in references. No substantial legacy rewrite. Test annotations and links before integration.
 
-## Reader and validation log
+## Chapter 2 reader and validation log
 
 - Read dev/reader-login acfc9aac6aa0729df6611087bcb14d49ee776e22 content.cjs, notes-release.cjs, notes-release.json, ent.test.cjs, notes-release.test.cjs and app.js. Current manifest pins only Surgery ee22459f613809544fcd1c1b967fc8fe381895a0. No Ophthalmology or ENT theory pin. The reader head explicitly withdrew ENT theory. DEVELOPMENT_HANDOVER.md at dev/firebase-auth 5be28b5963f8ca2af0c706f0b933b5b030997e50 records an earlier reader 72c618b7bd5352cf7a54e6a352eb22b21e2c548d using ENT 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. This is historical evidence only. Production not checked.
 - Compared historical ENT markup and progress to content/ent-theory 84051390e493ee74d289a0a1c2fb1d0ae113dcea (same 15 UIDs), then read updated 6ceb78516ecfa00611cf1543b525e5987fa25955 (25 parsed). No historical reset. app.js subject index 4 maps to pyqs/4 when available. The handover lists 42 pages, matching supplied length only. Encrypted app booklet not compared byte-for-byte. No theory registration.
