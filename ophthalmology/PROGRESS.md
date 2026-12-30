@@ -2,9 +2,19 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Chapter 4 SAQ 2
+
+Current checkpoint. 60/339 draft answers, 279 remaining. 6 LAQs, 29 SAQs, 25 VSAQ group entries. 31 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 5/29. Baseline ca4e15d3661c1e94b7a04e182ae952473cdcdc2f.
+
+- `oph-cornea-hypopyon-care` · HAQ (3) leaf 9, SAQ 2, three stars, Tier 3. Short note on hypopyon corneal ulcer, 7 marks. CSV index 58. HAQ associates ulcus serpens with February 2016 NTRUHS by synonym only. Preserved LAQ 2 and the separate VSAQ reservation.
+- Academic self-check against Khurana 6th ed. ch. 6 pp. 101–105 and Parsons 23rd ed. ch. 12 PDF leaves 446–447, 453–455. Distinguished the classical pneumococcal pattern from the nonspecific chamber sign. Checked ICMR ocular antimicrobial guidance and AAO bacterial keratitis benchmarks linked in the chapter for intensive topical therapy and close review. Fortified combination example from [PMID 26509763](https://pubmed.ncbi.nlm.nih.gov/26509763/). Perforation options checked against [RML ophthalmology manual](https://rmlh.mohfw.gov.in/WriteReadData/LINKS/Ophthalmology_Manual4e00aa70-c0fc-4dde-a80f-393299298d1d.pdf#page=144). Faculty review pending.
+- Commercial review pending. Original prose and left-eye schematic. No clearance claimed.
+- Technical checks in scratch with dev/reader-login 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. 60 unique importer IDs, SAQ 2 at 7 marks, prior 59 imported objects identical. 64 unique HTML IDs, one reference block per chapter. Inspected librsvg rendering at 340 px. ENT model 5b9d2a1829fd3332e31a80d4baed9e17ee5ad270 imported 35. Device and release integration pending.
+- Next **Chapter 4 SAQ 3 — Complications of corneal ulcer and sequelae of its perforation** (`oph-cornea-perforation`, HAQ leaf 9). Continue inside the existing SAQ group.
+
 ## 30 December 2026 IST · Chapter 4 SAQ 1
 
-Current checkpoint superseding earlier totals. 59/339 draft answers from 338 source questions in 24 chapters, 280 remaining. 6 LAQs, 28 SAQs and 25 VSAQ group entries. 30 inline SVGs and 15 tables. Chapters 1–3 drafted. Cornea 4/29. Previous head 8080d3aa51a1117cdc5ae305d0ca4c4278f5af38.
+Earlier checkpoint. 59/339 draft answers from 338 source questions in 24 chapters, 280 remaining. 6 LAQs, 28 SAQs and 25 VSAQ group entries. 30 inline SVGs and 15 tables. Chapters 1–3 drafted. Cornea 4/29. Previous head 8080d3aa51a1117cdc5ae305d0ca4c4278f5af38.
 
 - Added `oph-foundation-cornea-saq-1`, gross anatomy and layers, 7 marks. HAQ (3) PDF leaf 9, SAQs 1, three stars, Tier 3, MCQ evidence only. No historical SAQ appearance inferred. CSV index 57 shares the Chapter 1 stem. Retained its separate reserved ID here and preserved the later VSAQ.
 - Academic self-check against Khurana 6th ed. ch. 6 pp. 95–97 (PDF leaves 104–106) for dimensions, microscopic structure and six-layer convention, Parsons 23rd ed. ch. 12 PDF leaves 433–435 for shape, five classical layers, nutrition and innervation. Original section diagram. Faculty review pending.
