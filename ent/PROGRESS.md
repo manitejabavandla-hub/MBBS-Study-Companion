@@ -1,12 +1,19 @@
 # ENT theory • content/ent-theory
 
-3/60 chapters drafted and self-checked. 57 pending. 25/317 theory drafts (0 LAQ, 8 SAQ, 17 VSAQ), 292 pending. 2/9 embedded MCQ facts, 8 SVGs. No faculty, commercial or release approvals. Last completed draft 03. Next 04 Hearing loss S1 classification, PDF p. 8. Do not conflate S1 with S2 management.
+3/60 chapters complete as drafts, 04 partial (2/10), 56 untouched. 27/317 theory (0 L, 10 S, 17 V), 290 left. 2/9 embedded facts, 9 SVGs. Next 04 S3 tympanoplasty PDF p9. No approvals.
+
+04 ent-hearing-loss • a1de59862086184ba11eb3c756364e1ee85712db after 6ceb78516ecfa00611cf1543b525e5987fa25955. +2 SAQ at 7 each, +1 SVG. Same 50-page master SHA256 below verified, p8. Years checklist only.
+- S1 ent-loss-classification T2 component Jan 2024 and Apr 2026 II. D7 ch5 Classification and conductive loss print 31–32/PDF 46–47, L11 ch40 Clinical tests and pure tone audiometry 377–378/PDF 398–399. No numeric severity cutoffs.
+- S2 ent-loss-conductive T1 *** Feb 2016 case and Jan 2024/Apr 2026 II components. Same D5 and L40 sections plus L11 ch46 Treatment/Surgery 437–438/PDF 458–459. [NICE NG98 2018](https://www.nice.org.uk/guidance/ng98) sudden referral and wax, [NG233 2023](https://www.nice.org.uk/guidance/ng233) childhood effusion. NICE indexed PDFs checked, direct recommendations fetch failed. Indian protocol confirmation and external link testing pending.
+- Self-check 1 both items scope, thresholds, gap example, referral and cause-specific treatment. Self-check 2 expression, rights and omissions, no ten-word exact runs found against normalised book text. Faculty and rights clearance pending.
+- Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9 now pins 6ceb785 (25). Earlier withdrawal below historical. Root AGENTS.md and HANDOVER.md returned 404 on both refs. Isolated node --test app/ent.test.cjs 4/4 twice after fetching app.js. node check.js temporary parsePage/compile harness with fixture font/licence on historical 08ca93d, baseline and candidate 15/25/27. Historical ID prefix retained, all 25 previous parsed objects unchanged, 27 distinct IDs, 4 refs, 9 SVGs. Append only, no prior annotation shifts expected. No new category required. Release inventory and pin need developer review. Chromium launch exit 127 missing /usr/lib/chromium/chromium, narrow views, clipping and live reader untested.
 
 |Chapter|S|V|Embedded|SVG|State|
 |---|---:|---:|---:|---:|---|
 |01 Ear anatomy|2|6|1|3|Legacy reviewed|
 |02 Hearing and balance|4|3|0|2|Legacy reviewed|
 |03 Assessment of hearing|2|8|1|3|New draft|
+|04 Hearing loss|2|0|0|1|Partial|
 
 03 content 29414d81acaeb866e6dd6b7bc2fa7f335d3a1af9 follows ledger fc52178cd8391f105464b7499b4087a2f96bb937. New answers independently checked against the test sections below. S2 uses ASHA symbols (1990) and threshold method (2005), V7 ASHA Newborn Hearing Screening (online), V6/V8 Onusko 2004, links in chapter. No drug regimens. Historical bedside tests are qualitative. Check masking, graph keys and tympanogram interpretation at faculty review. No substantive medical conflict identified in 01–03. Tuning fork SAQs Feb 2017 and Nov 2025 are distinct from Feb 2019 Gellé VSAQ. Bing is a component. Drum diagram has VSAQ history but remains S1. These are checklist reports only.
 
