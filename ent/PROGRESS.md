@@ -1,6 +1,20 @@
 # ENT theory • content/ent-theory
 
-3/60 chapters complete as drafts, 04 partial (3/10), 56 untouched. 28/317 theory (0 L, 11 S, 17 V), 289 left. 2/9 embedded facts, 9 SVGs. Next 04 S4 sensorineural hearing loss PDF p9. No approvals.
+4/60 chapters complete as drafts. 35/317 theory (0 L, 14 S, 21 V), 282 left. 2/9 embedded facts, 9 SVGs. Next 05 V1 fistula test and significance, PDF p10 including Hennebert sign. No approvals.
+
+## 30 Dec 2026 • 04 ent-hearing-loss 10/10
+From f7f921ca17b5756b4e338f652a897d74d535c006, +3 SAQ (7 each) d096ab11020c62a177e681c250368b301b438e23 then +4 VSAQ (3 each) 0e298fd6dd21521c0fc7cd300a994f109692459b. No new figures or embedded facts. Both read back. HAQ (3) SHA256 02b51c1b7917f3c48715236580ad2e9ef07db1a0a09c8f92f9b951283973b8de p9. Checklist only, no independent paper verification. IDs below prefixed ent-loss-. Pages print/PDF. D7 ch5, L11 ch47 unless specified.
+- S4 snhl T3 **** Apr 2026 Suppl I component only. D SNHL 34–35/49–50, L audiometric patterns and adult SNHL 444,448–449/465,469–470. [NICE NG98 2018 updated 2023](https://www.nice.org.uk/guidance/ng98) adult urgency.
+- S5 presbycusis T2 *** Feb 2017 V and Jul 2019 S aggregate NTRUHS. D classical types 39/54, L presbyacusis 444,448/465,469. NG98 above for rehabilitation.
+- Added SAQ A1 amikacin T3 Apr 2026 Suppl I KNRUHS, three case tasks retained, no printed split. D ototoxicity 35–36/50–51, L toxicity 449–450/470–471. [DailyMed boxed warning set f260ff2a](https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=f260ff2a-76a0-4672-9516-91c344b67890&type=display), revision date unconfirmed. No dosing recommended.
+- V1 ototoxic-drugs T1 **** Feb 2016, Feb 2018, Jan 2024 only. Apr 2026 belongs to case cluster. D drug groups 36/51, L drug toxicity 450/471, same label as A1.
+- V2 noise T3 Jan 2015 PTA emphasis. D noise injury 37/52, L occupational loss 450/471. [CDC 2017 notch](https://archive.cdc.gov/www_cdc_gov/grand-rounds/pp/2017/20170620-presentation-hearing-health-H_1722283356.pdf).
+- V3 impairment T0 D definitions 40/55, L ch40 speech tests 378–380/399–401 context. [WHO ICF 2001](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf).
+- V4 malingering T0 *** D nonorganic loss 39/54, L ch40 reliability and objective tests 378,381/399,402. [Audiogram Interpretation](https://www.ncbi.nlm.nih.gov/sites/books/NBK578179/) indexed excerpt, version unverified.
+- Clinical self-check 1 covered localisation, urgency, toxicity, renal monitoring and preserved infection cover. Editorial self-check 2 covered marks, scope, intent cautions and original phrasing. Zero normalised ten-word matches for new text against extracted books. Faculty, Indian protocol and rights review pending.
+- Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Root AGENTS.md, HANDOVER.md and ent/AGENTS.md missing (404) on content. Isolated node check.cjs parsePage + compile with fixture font/licence 08ca93d 15 → pinned 6ceb785 25 → baseline 28 → 31 → 35. Prefix IDs preserved, prior parsed question objects identical each step. Four reference blocks, 39 unique HTML IDs, no unresolved internal href. node --test app/ent.test.cjs 4/4 baseline and each batch. No prior answer annotation shift expected. New case uses SAQ A1. No importer change identified. Developer inventory and pin update outstanding. Chromium failed exit 127 missing /usr/lib/chromium/chromium. Narrow screen, clipping, live routes and exhaustive external link checks pending.
+
+### Earlier checkpoints
 
 04 ent-hearing-loss • 704439fee3eccb825ad0e5cf66c287bc51413be9 from 99703c7db1b0b78cbec293e11f7d98646ca71d74. +1 SAQ 7 marks ent-loss-tympanoplasty, no new SVG. Master checksum unchanged. S3 p9 T3 **** Feb 2018 NTRUHS component only, Apr 2026 II option excluded, no standalone verified paper.
 - D7 ch5 Types of tympanoplasty print 32–33/PDF 47–48 and ch83 Myringoplasty 463/478. L11 ch44 combined approach and reconstruction 417/438. [Apollo selection](https://www.apollohospitals.com/procedures/tympanoplasty), [West Suffolk NHS leaflet 6387-2](https://www.wsh.nhs.uk/CMS-Documents/Patient-leaflets/DaySurgeryUnit/6387-2Major-ear-procedures.pdf) aftercare, indexed excerpts checked 30 Dec 2026. No national guideline version verified.
