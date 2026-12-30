@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**31 December 2026 · content/surgery-paper-ii · Upper gastrointestinal S4–S6 complete**
+**31 December 2026 · content/surgery-paper-ii · Upper gastrointestinal S7A–C complete**
+
+[Webs, achalasia and contrast study 0e0bc3d756e0cf88befa2d95d9a421fc6d05e2aa](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/0e0bc3d756e0cf88befa2d95d9a421fc6d05e2aa) follows ledger 2f02e027583f7e9ade19d4425816930fe7a6937a.
 
 [Reflux group fc1bd69e6822fad777a7d19d4fdc23efccb91921](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/fc1bd69e6822fad777a7d19d4fdc23efccb91921) follows ledger 6ecf2ac83c420b9c328bacb3db6cf5e50f3d0382.
 
@@ -17,20 +19,20 @@ AI-assisted student revision notes — faculty review pending
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
 |Chapters|32|0|3 of 32|
-|Imported entries|367|3|46 of 367|
-|Distinct answer targets|363|3|46 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 3 / 0|6 / 40 / 0|
+|Imported entries|367|3|49 of 367|
+|Distinct answer targets|363|3|49 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 3 / 0|6 / 43 / 0|
 |Reuse entries within Paper II|4|0|0 of 4 independently rewritten|
-|Answer SVGs|132|2 new drawings|18|
-|Classification trees / flow blocks|240 / 214|2 / 1|23 / 8|
+|Answer SVGs|132|3 new drawings|21|
+|Classification trees / flow blocks|240 / 214|1 / 0|24 / 8|
 |Tables|0|0|4|
-|Imported chapter reference sections|32|1 updated|46 answers mapped in 4 chapters|
+|Imported chapter reference sections|32|1 updated|49 answers mapped in 4 chapters|
 
-**Remaining** — 29 unfinished chapters. 317 primary targets (12/292/13) and four linked SAQ entries remain, 321 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 29 unfinished chapters. 314 primary targets (12/289/13) and four linked SAQ entries remain, 318 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Breast](breast.html) 21/21, following [Parathyroid and adrenals](parathyroid.html) 6/6 and [Thyroid](thyroid.html) 13/13. Upper GI has 6/30 drafted. All 46 await retrospective and faculty review. Check head, ledger, activity and sources before each batch.
+**Last completed chapter** — [Breast](breast.html) 21/21, following [Parathyroid and adrenals](parathyroid.html) 6/6 and [Thyroid](thyroid.html) 13/13. Upper GI has 9/30 drafted. All 49 await retrospective and faculty review. Check head, ledger, activity and sources before each batch.
 
-**Next** — Chapter 27 PDF 29, [Plummer–Vinson syndrome S7A](uppergi.html#S7A), p2-04-S7A, reader 47. Keep 7B achalasia and 7C barium swallow (3 marks) separate. The tier 1 achalasia dates do not establish appearances of A or C. Complete reconciliation of 23 rows and addition to 30 entries, then continue in order. Final retrospective pass and handover outstanding.
+**Next** — Chapter 27 PDF 29, [oesophageal strictures S8A](uppergi.html#S8A), p2-04-S8A, reader 50, then oesophageal atresia S8B. Tier 3. The Aug 2015 NTRUHS VSAQ belongs to atresia, with strictures bundled. Complete the chapter concordance of 23 rows and addition to 30 entries. Final retrospective review and developer handover remain due.
 
 ## Upper gastrointestinal tract · chapter 27 · PDF 28
 
@@ -60,7 +62,30 @@ These three primary questions follow L3 without a change of order. No clinical v
 |[S5](uppergi.html#S5) p2-04-S5|5, hiatus hernia short account with type chart, operative indications and anatomy. No appearance identified in checklist window. No year assigned.|SRB ch 19 pp 785–787 (797–799), Bailey ch 66 pp 1117–1119 (1138–1140). [SAGES hiatal hernia guideline, 2024](https://www.sages.org/publications/guidelines/guidelines-for-the-surgical-treatment-of-hiatal-hernias/), [Acute gastric volvulus, emergency management](https://pmc.ncbi.nlm.nih.gov/articles/PMC8756554/). Emergency obstruction separated from elective repair and asymptomatic discussion.|
 |[S6](uppergi.html#S6) p2-04-S6|6, tier 1 ★★★★. Barrett short note with extractable 3-mark core, landmarks and dysplasia pathway. Aggregate includes NTRUHS Jan 2015 ulcer VSAQ, Jul 2018 SAQ and KNRUHS supplementary Jun 2025 VSAQ.|SRB ch 19 p 787 (799), Bailey ch 66 pp 1119–1120 (1140–1141). [Updated American College of Gastroenterology Barrett guideline, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/), [American Gastroenterological Association surveillance guideline, 2025](https://pubmed.ncbi.nlm.nih.gov/41125322/). Explicit US diagnostic criteria and length-based intervals. Endoscopic treatment for appropriate mucosal disease supersedes routine surgical excision for high-grade dysplasia.|
 
-## Validation · upper GI S4–S6 · 31 December 2026
+### Upper GI · PDF 29 · position 7
+
+Three separate primary entries in A/B/C order. No clinical vignette or OR. A and B use assigned SAQ depth (7 marks), C explicitly asks for 3. The legacy SAQ route remains for all three. Developer request — allow the 3-mark view to surface S7C without moving its anchor or changing its UID. The dates below are checklist associations pending original-paper confirmation. Printed pages precede PDF locations in parentheses. Editions as in L1–L3 above.
+
+|Reader / anchor and UID|Coverage and exam evidence|Checked references|
+|---|---|---|
+|47 [S7A](uppergi.html#S7A) p2-04-S7A|7A Plummer–Vinson syndrome. Triad, lateral web sketch, cause of iron loss, dilation and malignancy warning signs. No independent appearance or tier confirmed.|SRB ch 19 p 791 (803). Bailey ch 66 p 1136 (1157) for cancer risk only. [Goel et al., Iron deficiency anemia and Plummer–Vinson syndrome, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5655134/). No fixed screening schedule claimed.|
+|48 [S7B](uppergi.html#S7B) p2-04-S7B|7B Achalasia. Separate 3-mark core, contrast sketch, manometric types, exclusion of pseudoachalasia, choice of treatment, complications and follow-up. Tier 1 ★★★★★★. NTRUHS Jan 2016, Jul 2019 and Sep 2020 VSAQs, KNRUHS supplementary Jun 2025 SAQ, aggregate across forms.|SRB ch 19 pp 790–791 (802–803), contrast image PDF 801 with printed number unclear. Bailey ch 66 pp 1121–1125 (1142–1146). [American College of Gastroenterology achalasia guideline, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC9896940/), [Chicago Classification v4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC8034247/), [SAGES myotomy guideline, 2024 update](https://www.sages.org/publications/guidelines/update-to-guidelines-for-the-use-of-poem-for-achalasia/). Modern choice by subtype and fitness, with rescue capacity for pneumatic dilatation.|
+|49 [S7C](uppergi.html#S7C) p2-04-S7C|7C Barium swallow. Method, uses, contrast outlines, limitations and leak precaution. No separate year or priority confirmed. Retained swallow fragment.|SRB ch 19 p 780 (792). Bailey ch 66 pp 1108 (1129), 1122–1123 (1143–1144), 1136 (1157). [American College of Radiology Appropriateness Criteria, Dysphagia](https://acsearch.acr.org/list/TopicNarrativePdf?topicId=129), [RadiologyInfo, Dysphagia](https://www.radiologyinfo.org/en/info/acs-dysphagia) accessed 31 December 2026.|
+
+## Validation · upper GI S7A–C · 31 December 2026
+
+Remote head, prior two commits, index, chapter and ledger matched the working input. Checked handovers, reader, audit findings and model. No competing change or open branch PR observed. All three private checksums matched. Extracted source requirements before drafting, then reviewed old entries and selected book pages for safety, omissions and overlap. Some web checks used indexed passages. No normalised nine-word matches detected in new bodies against the old chapter and selected book text. This cannot determine rights.
+
+~~~sh
+NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 NOTES_ROOT=$PWD/baseline node --test reader/app/{content,ent,notes-release}.test.cjs
+for d in candidate mot/before mot/after; do NOTES_ROOT=$PWD/$d node --test reader/app/content.test.cjs; done
+(cd mot && python3 review.py && python3 narrow.py && python3 draw.py)
+node mot.cjs
+~~~
+
+Scratch scripts and fixtures. Release baseline 12/12. Current main fixture 0/5 due to unrelated Paper I font-weight attribute. Isolated pinned Paper I before and after 5/5 each. Parsed and compiled comparisons checked all 367 ledger entries, 32 chapters, 47 groups, 367 index links, 363 destinations, 4 reuses and 795 internal answer links. Changes confined to S7A–C bodies, explicit marks from 6–7 to 7, 7 and 3, and chapter references. All 31 chapter articles survived import intact. Inspected three 320-wide diagrams after rendering at 320 and 660. Surrogate text bounds checked at 320. Actual themes, devices, adjustable text, stylus, annotation offsets and highlights untested. Recheck all three rewritten IDs. Faculty, commercial, integration and publication approval pending.
+
+## Historical validation · upper GI S4–S6 · 31 December 2026
 
 Previous upload matched head and local input. No competing branch change or open pull request detected. Checked handovers, reader, model and audit findings. All three private checksums matched. Reviewed source requirements first, then checked drafts against older entries and references for omissions and safety. Some online checks used indexed passages. No nine-word matches in normalised answer bodies against sampled book pages or old chapter. This limited check cannot resolve commercial rights.
 
@@ -235,7 +260,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|ee22459f613809544fcd1c1b967fc8fe381895a0|Release baseline. Main is 149 commits ahead with 23 changed files outside Paper II.|
 |dev/firebase-auth|66ade15ea89283dd7376823d4484a58cad904def|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|4c6220413f08003545925c23248e4fc82a1be720|Markup and tracking example only. Newer checkpoint reports 40 drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|463a8f04d1ef8dd3f2de0c5c9875391416fed339|Markup and tracking example only. Newer checkpoint reports 43 drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. Latest reader retains the surgery pin. Baseline uses the manifest ENT pin 6ceb78516ecfa00611cf1543b525e5987fa25955 and ophthalmology 657f89b0ceab45c93ef7c7644b251585d6e05eb3. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -321,7 +346,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |01|[thyroid.html](thyroid.html)|1–13|2/11/0|13|3|13|24 / 25|
 |02|[parathyroid.html](parathyroid.html)|14–19|0/6/0|6|2|6|25 / 26|
 |03|[breast.html](breast.html)|20–40|1/20/0|21|7|21|26 / 26|
-|04|[uppergi.html](uppergi.html)|41–70|3/27/0|30|12|6|27 / 28|
+|04|[uppergi.html](uppergi.html)|41–70|3/27/0|30|12|9|27 / 28|
 |05|[intestine.html](intestine.html)|71–81|0/11/0|11|5|0|28 / 31|
 |06|[obstruction.html](obstruction.html)|82–93|1/11/0|12|6|0|29 / 32|
 |07|[appendix.html](appendix.html)|94–97|1/3/0|4|4|0|30 / 33|
@@ -422,9 +447,9 @@ The source column holds the PDF page, sequence and original number when verified
 |44|4|4|S4|p2-04-S4|0d17cf71317571e2|SAQ|7|29 / 4 / S4|D|
 |45|5|5|S5|p2-04-S5|bcf7165707c4a529|SAQ|7|29 / 5 / S5|D|
 |46|6|6|S6|p2-04-S6|b2caee3bb98acf24|SAQ|7|29 / 6 / S6|D|
-|47|7|7|S7A|p2-04-S7A|6b2e3fb362073d6d|SAQ|6–7|—|P|
-|48|8|8|S7B|p2-04-S7B|c550194c0caa234f|SAQ|6–7|—|P|
-|49|9|9|S7C|p2-04-S7C|eb380b976677f981|SAQ|6–7|—|P 3m|
+|47|7|7|S7A|p2-04-S7A|6b2e3fb362073d6d|SAQ|7|29 / 7 / S7A|D|
+|48|8|8|S7B|p2-04-S7B|c550194c0caa234f|SAQ|7|29 / 7 / S7B|D|
+|49|9|9|S7C|p2-04-S7C|eb380b976677f981|SAQ|3|29 / 7 / S7C|D|
 |50|10|10|S8A|p2-04-S8A|475b96e1882007e7|SAQ|6–7|—|P|
 |51|11|11|S8B|p2-04-S8B|ef2ffb5699fd17a1|SAQ|6–7|—|P|
 |52|12|12|S9|p2-04-S9|f3dc907a0a3efb53|SAQ|6–7|—|P 3m|
