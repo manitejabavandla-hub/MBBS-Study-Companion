@@ -1,4 +1,197 @@
-# Ophthalmology progress
+# Ophthalmology theory · content/ophthalmology-theory
+
+AI-assisted student revision notes — faculty review pending
+
+## 30 December 2026 IST · current checkpoint
+
+This entry supersedes the historical counts and release assumptions below. Source file `ophthalmology/theory.html`. Baseline 4275b28cddacf4523a46175cf200897ddf0b64ca. Chapter 1 content 689c74427c494302e63ab96d2c2742ce82343d1b. Chapter 2 content 4512b94d558883d4585b392f355e86f1e8a81307.
+
+| Scope | Chapters drafted | LAQ | SAQ | VSAQ group | Answers | SVG instances | Tables |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Inherited | 1 | 0 | 13 | 3 | 16 | 10 | 6 |
+| New, refraction and accommodation | 1 | 2 | 7 | 10 | 19 | 9 | 2 |
+| Cumulative | 2 | 2 | 20 | 13 | 35 | 19 | 8 |
+| Planned | 24 | 14 | 137 | 188 | 339 | — | — |
+| Remaining | 22 | 12 | 117 | 175 | 304 | — | — |
+
+Last drafted 02. Next 03 Diseases of conjunctiva, LAQ 1 `oph-surface-acute-conjunctivitis`, PDF leaf 6. Read the complete stem and subparts before outlining. No unattended work, integration sign-off, publication or deployment. Compare current head, inventory and actual imports on resume.
+
+## Reconciliation and evidence
+
+The supplied 42-leaf 12-year prioritised Ophthalmology HAQ has 332 base items and six additions. Both HAQ copies have SHA-256 8fd12941dc9b5c3c0aa589c66588a72dd97c838a9165208d858fd21a07fb130a. Private Ophthalmology-Coverage.csv SHA-256 f27ae57cab9f52923e50cf01e366fbea2c58e64605a879102ca6bd23e935c98e. All 338 sequential PDF page/item pairs match the CSV. All 292 old IDs and their multiplicities match INVENTORY.md. The permanent register is retained unchanged. Read this supplement with it.
+
+- Printed sections contain 14 LAQs, 116 SAQs, 185 VSAQs and 23 mixed prompts. One mixed choice has two answers. Mixed prompts use 7 with an extractable 3 unless explicitly short or designated short in the register. The 13 MCQ-only source flags are evidence labels, never extra theory questions or proof of a theory appearance.
+- 44 shared targets in the previous mapping. Retain the first ID for each, reserve 47 additional IDs below for 43 separately listed VSAQs and four SAQs. Repeated topics remain related via their original CSV target. No existing entry renamed or relocated. New suffixes are permanent reservations. Never regenerate from a later list position.
+- Retain the source SAQ heading for the printed 3-mark penetrating injury in the private record. The legacy register groups by marks. This ledger instead counts that entry as SAQ with explicit 3 marks to preserve the printed heading. Steroids under VSAQs explicitly asks 5 and the separate eye bank VSAQ 3/5. Keep both original variants, including a 3-mark core for the latter. Do not silently force 3 or 7. Reader accepts marks strings but has only three group types. Developer to test historical display, filtering and mixed shortcuts. Preserve CQ and MCQ evidence separately from category.
+- Private ledger reconstruction per occurrence: join the CSV in order to numbered blocks on PDF leaves 3–40 by leaf, section and item. Keep verb, subparts, variants, stars, tier badge, session text and MCQ/component qualifiers with the full private block. Use the ID lists below, marking Chapter 1 legacy, 2 new, others pending. Do not distribute this crosswalk, question compilation or books. Leaf 4 records hypermetropia as a long study prompt with shorter question history. The myopia drawing relates to a long question. Keep the independent three-eye drawing. Lens comparison interpreted as spectacle lenses per the annotation. No clinical vignette in the 19 Chapter 2 stems. The contact-lens MCQ context is separate. Case/subpart audit pending for unworked chapters.
+- No original session papers verified in this pass. HAQ clusters and floor tiers cannot authenticate an exact stem, year, printed split or question format. Original papers requested. The HAQ credit notice restricts commercial use and rebranding. Hold wording, selection, organisation, figures and compilation for separate rights review. No clearance asserted.
+
+## ID ledger by chapter
+
+Only the first two lists exist in HTML. They show actual import order. Subsequent lists are reservations in source order. L, S and V denote planned answer groups, including historical mark exceptions above. Existing Chapter 1 reading order is retained even where source order differs.
+
+**01 · 15 prompts · 16 targets**
+
+- S oph-foundation-coats, oph-foundation-cornea, oph-foundation-ciliary, oph-foundation-aqueous, oph-foundation-retina, oph-foundation-development, oph-foundation-muscles, oph-foundation-ganglion, oph-foundation-vision, oph-foundation-pathway, oph-foundation-colour, oph-foundation-dyschromatopsia, oph-foundation-scotoma
+- V oph-foundation-receptors, oph-foundation-acuity, oph-foundation-vep
+
+**02 · 19 prompts · 19 targets**
+
+- L oph-optics-hypermetropia, oph-optics-myopia
+- S oph-optics-astigmatism, oph-optics-errors, oph-optics-aphakia, oph-optics-pseudophakia, oph-optics-myopia-care, oph-optics-degenerative-myopia, oph-optics-presbyopia
+- V oph-optics-accommodation, oph-optics-anisometropia, oph-optics-lenses, oph-optics-sturm, oph-optics-rays, oph-optics-bifocals, oph-optics-myopia-surgery, oph-optics-contacts, oph-optics-radial-keratotomy, oph-optics-lasik
+
+**03 · 20 prompts · 20 targets**
+
+- L oph-surface-acute-conjunctivitis
+- S oph-surface-angular, oph-surface-trachoma, oph-surface-pannus, oph-surface-neonatal, oph-surface-vernal, oph-surface-phlyctenular, oph-surface-pterygium
+- V oph-surface-membranes, oph-surface-pannus-vsaq-1, oph-surface-phlycten, oph-surface-herbert-pits, oph-surface-trachoma-vsaq-1, oph-surface-viral-causes, oph-surface-neonatal-vsaq-1, oph-surface-vernal-vsaq-1, oph-surface-pinguecula, oph-surface-pseudopterygium, oph-surface-subconjunctival-bleed, oph-surface-swelling
+
+**04 · 29 prompts · 29 targets**
+
+- L oph-cornea-bacterial-ulcer, oph-cornea-hypopyon-ulcer, oph-cornea-fungal-ulcer
+- S oph-foundation-cornea-saq-1, oph-cornea-hypopyon-care, oph-cornea-perforation, oph-cornea-fungal-care, oph-cornea-hsv, oph-cornea-hsv-saq-1, oph-cornea-zoster, oph-cornea-acanthamoeba, oph-cornea-interstitial, oph-cornea-eye-bank
+- V oph-foundation-cornea-vsaq-2, oph-cornea-stages, oph-cornea-hypopyon, oph-cornea-scars, oph-cornea-atropine, oph-cornea-hsv-vsaq-2, oph-cornea-zoster-vsaq-1, oph-cornea-exposure, oph-cornea-keratoconus, oph-cornea-scars-vsaq-1, oph-cornea-oedema, oph-cornea-graft, oph-cornea-tap, oph-cornea-punctate, oph-cornea-leucoma, oph-cornea-invasion
+
+**05 · 7 prompts · 7 targets**
+
+- S oph-sclera-episcleritis, oph-sclera-scleritis, oph-sclera-staphyloma
+- V oph-sclera-differentiation, oph-sclera-posterior-staphyloma, oph-sclera-scleromalacia, oph-sclera-staphyloma-vsaq-1
+
+**06 · 23 prompts · 23 targets**
+
+- L oph-uvea-red-eye
+- S oph-uvea-classification, oph-uvea-granulomatous, oph-uvea-anterior, oph-uvea-precipitates, oph-uvea-occlusio, oph-uvea-glaucoma, oph-uvea-panophthalmitis, oph-uvea-bombe, oph-uvea-endophthalmitis, oph-uvea-evisceration
+- V oph-uvea-removal, oph-uvea-iris-coloboma, oph-uvea-flare, oph-uvea-pupillary-block, oph-uvea-rubeosis, oph-uvea-redness, oph-uvea-festoon, oph-uvea-phthisis, oph-uvea-vkh, oph-uvea-evisceration-vsaq-1, oph-uvea-atropine, oph-uvea-granulomatous-comparison
+
+**07 · 30 prompts · 30 targets**
+
+- L oph-lens-age-related, oph-lens-congenital
+- S oph-lens-congenital-summary, oph-lens-zonular, oph-lens-hypermature, oph-lens-complicated, oph-lens-implants, oph-lens-postoperative, oph-lens-hyphaema, oph-lens-pco, oph-lens-immature, oph-lens-cortical, oph-lens-macular-tests
+- V oph-lens-anatomy, oph-lens-nuclear, oph-lens-immature-vsaq-1, oph-lens-morgagnian, oph-lens-second-sight, oph-lens-metabolic, oph-lens-complicated-vsaq-1, oph-lens-phaco, oph-lens-ecce, oph-lens-sics, oph-lens-materials, oph-lens-hyphaema-vsaq-1, oph-lens-pco-vsaq-1, oph-lens-subluxation, oph-lens-capsulotomy, oph-lens-lenticonus, oph-lens-trauma
+
+**08 · 24 prompts · 24 targets**
+
+- L oph-glaucoma-poag, oph-glaucoma-acute-closure
+- S oph-glaucoma-closure-mechanisms, oph-glaucoma-congenital, oph-glaucoma-poag-care, oph-glaucoma-angle-closure, oph-glaucoma-acute-care, oph-glaucoma-chronic-closure, oph-glaucoma-lens-induced, oph-glaucoma-iridectomy, oph-glaucoma-trabeculectomy
+- V oph-glaucoma-phacolytic, oph-glaucoma-neovascular, oph-glaucoma-pseudoexfoliation, oph-glaucoma-optical-iridectomy, oph-glaucoma-disc, oph-glaucoma-fields, oph-uvea-bombe-vsaq-1, oph-glaucoma-flecks, oph-glaucoma-steroid, oph-glaucoma-mitomycin, oph-glaucoma-drugs, oph-foundation-aqueous-vsaq-1, oph-glaucoma-deep-chamber
+
+**09 · 6 prompts · 6 targets**
+
+- S oph-vitreous-haemorrhage, oph-vitreous-pars-planitis
+- V oph-vitreous-opacities, oph-vitreous-asteroid, oph-vitreous-synchysis, oph-vitreous-haemorrhage-vsaq-1
+
+**10 · 24 prompts · 24 targets**
+
+- L oph-retina-diabetic, oph-retina-hypertensive
+- S oph-retina-crao, oph-retina-crvo, oph-retina-occlusions, oph-retina-hypertension-grades, oph-retina-pdr, oph-retina-pigmentosa, oph-retina-detachment, oph-retina-retinoblastoma, oph-retina-leukocoria, oph-retina-enucleation, oph-foundation-retina-saq-1, oph-retina-pregnancy, oph-retina-angiography, oph-retina-rop
+- V oph-retina-hypertension-grades-vsaq-1, oph-retina-pdr-vsaq-1, oph-retina-pigmentosa-associations, oph-retina-photic, oph-retina-detachment-vsaq-1, oph-retina-retinoblastoma-vsaq-1, oph-retina-sturge-weber, oph-retina-enucleation-vsaq-1
+
+**11 · 21 prompts · 21 targets**
+
+- S oph-foundation-pathway-saq-1, oph-neuro-neuritis, oph-neuro-retrobulbar, oph-neuro-papilloedema, oph-neuro-atrophy, oph-neuro-toxic
+- V oph-neuro-tubular, oph-neuro-rapd, oph-neuro-argyll, oph-neuro-adie, oph-neuro-chronic-retrobulbar, oph-neuro-neuritis-vsaq-1, oph-neuro-toxic-vsaq-1, oph-neuro-primary-atrophy, oph-neuro-secondary-atrophy, oph-neuro-consecutive-atrophy, oph-neuro-nyctalopia, oph-foundation-dyschromatopsia-vsaq-1, oph-neuro-snow, oph-neuro-demyelination, oph-neuro-reflex
+
+**12 · 12 prompts · 12 targets**
+
+- S oph-motility-amblyopia, oph-motility-concomitant, oph-motility-paralytic, oph-motility-comparison
+- V oph-foundation-muscles-vsaq-1, oph-motility-amblyopia-vsaq-1, oph-motility-squint, oph-motility-pseudo, oph-motility-paralytic-vsaq-1, oph-motility-weakening, oph-motility-alignment, oph-motility-terminology
+
+**13 · 14 prompts · 14 targets**
+
+- S oph-lid-blepharitis, oph-lid-stye, oph-lid-chalazion, oph-lid-entropion, oph-lid-trichiasis, oph-lid-lagophthalmos, oph-lid-ptosis
+- V oph-lid-stye-vsaq-1, oph-lid-internal, oph-lid-trichiasis-vsaq-1, oph-lid-symblepharon, oph-lid-lagophthalmos-vsaq-1, oph-lid-ptosis-vsaq-1, oph-lid-horner
+
+**14 · 11 prompts · 11 targets**
+
+- L oph-lacrimal-chronic
+- S oph-lacrimal-anatomy, oph-lacrimal-dry-eye, oph-lacrimal-schirmer, oph-lacrimal-congenital, oph-lacrimal-acute
+- V oph-lacrimal-dct, oph-lacrimal-tear-film, oph-lacrimal-epiphora, oph-lacrimal-comparison, oph-lacrimal-dcr
+
+**15 · 10 prompts · 10 targets**
+
+- S oph-orbit-proptosis, oph-orbit-cellulitis, oph-orbit-thyroid, oph-orbit-blowout
+- V oph-orbit-medial-wall, oph-orbit-proptosis-vsaq-1, oph-orbit-displacement, oph-orbit-cellulitis-vsaq-1, oph-orbit-lid-signs, oph-orbit-blowout-vsaq-1
+
+**16 · 14 prompts · 14 targets**
+
+- S oph-trauma-blunt, oph-trauma-hyphaema, oph-trauma-commotio, oph-trauma-penetrating, oph-trauma-siderosis, oph-trauma-sympathetic, oph-trauma-chemical, oph-trauma-globe
+- V oph-trauma-foreign-body, oph-trauma-rosette, oph-trauma-commotio-vsaq-1, oph-trauma-chalcosis, oph-trauma-sympathetic-vsaq-1, oph-trauma-chemical-vsaq-1
+
+**17 · 13 prompts · 13 targets**
+
+- V oph-drugs-routes, oph-drugs-antimicrobials, oph-glaucoma-drugs-vsaq-1, oph-drugs-prostaglandins, oph-drugs-pilocarpine, oph-drugs-timolol, oph-drugs-steroids, oph-drugs-cycloplegics, oph-drugs-mydriatics, oph-uvea-atropine-vsaq-1, oph-drugs-miotics, oph-drugs-fluorescein, oph-uvea-atropine-vsaq-2
+
+**18 · 3 prompts · 3 targets**
+
+- V oph-energy-laser, oph-energy-yag, oph-energy-cryotherapy
+
+**19 · 5 prompts · 5 targets**
+
+- S oph-systemic-xerophthalmia
+- V oph-systemic-hiv, oph-systemic-xerophthalmia-vsaq-1, oph-systemic-bitot, oph-systemic-prophylaxis
+
+**20 · 9 prompts · 9 targets**
+
+- V oph-public-blindness, oph-public-vision-2020, oph-cornea-eye-bank-vsaq-1, oph-public-permanent, oph-public-preventable, oph-public-trachoma, oph-public-npcbvi, oph-public-childhood, oph-public-donation
+
+**21 · 17 prompts · 17 targets**
+
+- S oph-exam-loss, oph-exam-leukocoria, oph-exam-tonometry, oph-exam-perimetry
+- V oph-exam-imbert-fick, oph-exam-sudden, oph-exam-halos, oph-exam-diplopia, oph-exam-snellen, oph-exam-follicles, oph-exam-nodules, oph-exam-pupils, oph-exam-mydriasis, oph-exam-cherry-red, oph-exam-cotton-wool, oph-exam-tonometers, oph-exam-ultrasound
+
+**22 · 4 prompts · 4 targets**
+
+- S oph-tests-gonioscopy, oph-tests-retinoscopy, oph-tests-pinhole, oph-tests-ophthalmoscopy
+
+**23 · 3 prompts · 3 targets**
+
+- S oph-operative-iridotomy, oph-operative-anaesthesia, oph-operative-anaesthetic-complications
+
+**24 · 5 prompts · 5 targets**
+
+- S oph-clinical-apex, oph-clinical-sebaceous, oph-clinical-hutchinson, oph-clinical-limbal-nodules, oph-clinical-convex
+
+## Chapter 2 medical evidence
+
+Both books available. K = Comprehensive Ophthalmology, A. K. Khurana and colleagues, 6th ed., chapter 4, printed pages. P = Parsons’ Diseases of the Eye, Sihota and Tandon, 23rd ed., chapters 5–6, PDF leaves from first leaf. Chapter 1 evidence remains in REFERENCES.md. No third book required. External sources linked in the chapter reference article, checked 30 December 2026 IST.
+
+| Permanent ID | K pp. | P leaves | Focus or additional source |
+|---|---|---|---|
+| oph-optics-hypermetropia | 34–37 | 133–139, 165–166, 186–188 | Cycloplegia and accommodative esotropia, AAO |
+| oph-optics-myopia | 38–42, 52–54 | 177–186 | Indian consensus 2023, IMI 2019, 2021 and 2025, NEI |
+| oph-optics-astigmatism | 42–44 | 135–137, 188–189 | Meridians and cylinder |
+| oph-optics-errors | 34–37, 42–44 | 132–139, 186–189 | AAO alignment |
+| oph-optics-aphakia | 37–38 | 190–192 | Image size and rehabilitation |
+| oph-optics-pseudophakia | 37–38 | 191–192, 205 | Implant optics |
+| oph-optics-myopia-care | 38–42 | 177–186 | Indian consensus, IMI 2025 |
+| oph-optics-degenerative-myopia | 39–41 | 179–185 | IMI 2021 and NEI |
+| oph-optics-presbyopia | 46–48 | 145–151, 194–196 | Near addition |
+| oph-optics-accommodation | 46–47 | 144–147 | Near response |
+| oph-optics-anisometropia | 44–45 | 192–193 | Image disparity |
+| oph-optics-lenses | 49–50 | 195–199 | Spectacle choices |
+| oph-optics-sturm | 42–43 | 135–137 | Focal lines |
+| oph-optics-rays | 34–35, 38–39 | 132–139 | Focal plane |
+| oph-optics-bifocals | 48–50 | 195–196 | Segment and near power |
+| oph-optics-myopia-surgery | 52–54 | 185–186, 202–204 | Surgical options and FDA risks |
+| oph-optics-contacts | 51–52 | 199–202 | CDC keratitis |
+| oph-optics-radial-keratotomy | 52–53 | 202–203 | NEI ten-year radial keratotomy results |
+| oph-optics-lasik | 52–54 | 202–203 | FDA risks |
+
+
+Self-check of 19 stems, emphasis, classifications, optics, emergency advice and overlap completed. No dosing schedule supplied. Used modern progression control options and structural criteria for pathological myopia. Radial keratotomy described as historical. Confirm selection, diagrams, counselling and local protocols with faculty. No faculty reviews or commercial approvals. Inherited Chapter 1 has a prior self-check only. Its answer bytes are unchanged. Updated review label in references. No substantial legacy rewrite. Test annotations and links before integration.
+
+## Reader and validation log
+
+- Read dev/reader-login acfc9aac6aa0729df6611087bcb14d49ee776e22 content.cjs, notes-release.cjs, notes-release.json, ent.test.cjs, notes-release.test.cjs and app.js. Current manifest pins only Surgery ee22459f613809544fcd1c1b967fc8fe381895a0. No Ophthalmology or ENT theory pin. The reader head explicitly withdrew ENT theory. DEVELOPMENT_HANDOVER.md at dev/firebase-auth 5be28b5963f8ca2af0c706f0b933b5b030997e50 records an earlier reader 72c618b7bd5352cf7a54e6a352eb22b21e2c548d using ENT 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. This is historical evidence only. Production not checked.
+- Compared historical ENT markup and progress to content/ent-theory 84051390e493ee74d289a0a1c2fb1d0ae113dcea (same 15 UIDs), then read updated 6ceb78516ecfa00611cf1543b525e5987fa25955 (25 parsed). No historical reset. app.js subject index 4 maps to pyqs/4 when available. The handover lists 42 pages, matching supplied length only. Encrypted app booklet not compared byte-for-byte. No theory registration.
+- Isolated Node 24 scratch copy, unchanged reader tests. Ran `NOTES_ROOT="$PWD/pin" NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 node --test app/ent.test.cjs app/notes-release.test.cjs`. All six passed with Paper I, Paper II index and all 32 source files. This includes the gated release test.
+- Temporary local checks (not repository scripts): `python ledger.py`, `python plan.py`, `node check.cjs`, `node compare.cjs`, `python audit.py`. Matched source locators, unique IDs and marks. parsePage preserved Chapter 1 question objects, all 19 new IDs in order, articles and both reference articles without stripping. Balanced markup, 37 distinct chapter and entry IDs. No internal links to resolve. External references are ordinary links. Compared normalised ten-word runs against both book extractions, no exact matches for Chapter 2. This cannot establish originality or rights.
+- Verified pinned baseline (55 chapters, 543 answers) before manually adding the draft page in memory. All 103 baseline assets and original catalogue chapters stayed identical in the candidate. The 57-chapter trial routes to surgery/ophthalmology/oph-optics/LAQ. This is an incorrect route. Generic parsing passes, integration blocked. No manifest or app edits.
+- `python view.py` failed before rendering because the Chromium launcher lacks /usr/lib/chromium/chromium. `python inspectsvg.py` and `python svg.py` rendered six distinct Chapter 2 drawings (nine placements) in MuPDF and librsvg. Inspected 320-unit proofs, moved focus and axis labels, simplified tables. New diagrams use currentColor. Full narrow layout, actual theme contrast, inherited Chapter 1 colours, handwriting, adjustable sizes, print, Liquid Glass, iPhone, iPad, Android, Pencil, highlights, underlining, bookmarks and live journeys remain unverified.
+- Developer needs an independent source pin, ordered inventory gate, oph- namespace and marks checks, loader, dedicated subject route and catalogue, Library alongside pyqs/4, secure page access, search, revision, analytics and notebook integration. Preserve prior pins, UID/anchor, aliases, routes and saved selections. Test cross-category resolution and annotation offsets. No independent release.
+
+## Historical checkpoint · superseded
 
 Student revision notes. Faculty review pending.
 
