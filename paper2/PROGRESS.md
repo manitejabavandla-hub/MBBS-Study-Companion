@@ -1,0 +1,691 @@
+# General Surgery Paper II · Redevelopment register
+
+AI-assisted student revision notes — faculty review pending
+
+**30 December 2026 · content/surgery-paper-ii · Technical inventory only**
+
+No chapter has been independently rewritten. The original [tracker](PAPER2.md) describes an earlier edition. Its completion flags, pagination and mapped references do not verify the 12-year source. The separate audit contributes findings only. There is no medical content commit in this batch.
+
+|Measure|Legacy baseline|This batch|Redeveloped to date|
+|---|---:|---:|---:|
+|Chapters|32|0|0 of 32|
+|Imported entries|367|0|0 of 367|
+|Distinct answer targets|363|0|0 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 0 / 0|0 / 0 / 0|
+|Shared links within Paper II|4|0|0 of 4 checked academically|
+|Answer SVGs|132|0|0|
+|Classification trees / flow blocks|240 / 214|0 / 0|0 / 0|
+|Tables|0|0|0|
+|Imported chapter reference sections|32|0 new|0 independently verified|
+
+**Remaining** — 32 chapters, 363 primary targets (18/332/13) plus four separate linked SAQ entries. Reassess the four prompts, any unique material and target coverage without duplicating primary bodies. Final source-question total awaits reconciliation. 367 is an importer count. The 33 shared urology entries below are outside it.
+
+**Last completed chapter** — None. No writer holds a chapter. No Paper II task, open issue, related pull request or competing content branch was visible at initial check. Check again before each batch, including the remote head immediately before writing. Stop and reconcile a changed head. Never overwrite a concurrent edit.
+
+**Resume** — First verify the 12-year source and map earlier shared rows, Paper II and Part B. First dedicated candidate per assignment is chapter 24, PDF 25, LAQ 1, [thyroid L1](thyroid.html#L1), UID `p2-01-L1`. Confirm page, marks, subparts and variant against the actual source before drafting. The legacy page 15 is a different locator. Keep A applied anatomy, B goitre definition and classification, then C causes, presentation, work-up and care of thyrotoxicosis including the Graves variant. Plan a new labelled anatomy figure and classification tree. Printed split unverified. No earlier audit answers carry over, including S1A–C. Keep the exam walkthrough in chat.
+
+## Revisions and scope
+
+|Input|Commit|Use|
+|---|---|---|
+|Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Base. The index and all 32 discovered chapter files are byte-identical to the pin.|
+|dev/reader-login|acfc9aac6aa0729df6611087bcb14d49ee776e22|Reader, source discovery, validator, release manifest, tests and route inspection only.|
+|Surgery manifest pin|ee22459f613809544fcd1c1b967fc8fe381895a0|Release baseline. Main is 149 commits ahead with 23 changed files outside Paper II.|
+|dev/firebase-auth|5be28b5963f8ca2af0c706f0b933b5b030997e50|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
+|audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
+|content/ent-theory|6ceb78516ecfa00611cf1543b525e5987fa25955|Markup and tracking example only. 3 chapters and 25 parsed entries. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+
+The handover records reader 72c618b7bd5352cf7a54e6a352eb22b21e2c548d. The next reader commit changed the manifest. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
+
+## Evidence and release holds
+
+- Source access pending for the 12-year checklist, Sriram Bhat M, *SRB’s Manual of Surgery*, 6th ed., and O’Connell, McCaskie and Sayers (eds.), *Bailey & Love’s Short Practice of Surgery*, 28th ed., CRC Press, 2023. No pages or guidelines claimed as verified. Verify printed folios separately from PDF positions. No medical writing until both books and original requirements are available.
+- Per-ID source fields below are pending unless explicitly marked as assignment leads. For each match record PDF page, source sequence, original number and part, assigned group and marks, commands and subparts, CQ setting, alternatives, importance, actual verified years, printed references and guideline version. Keep identifiers and factual locators only. No question bank, private links, extracts or scans. Topic occurrence counts cannot establish years. Keep unmatched reader items separately placed and retain numbered gaps and separate VSAQs.
+- Source order is unresolved. These tables are the technical inventory, ordered by reader position until the private checklist is verified. Add the source-order mapping without altering file discovery or links. No MCQ-only fact has been verified. Track such facts separately. The importer accepts only LAQ, SAQ and VSAQ. Ask the developer for an ordered view and explicit support for other categories.
+- Independent authoring, both textbook checks, current guidance review, clinical and overlap recheck, annotation regression, faculty review, commercial permissions for selection, sequence and wording, and publication approval are all pending. Zero new entries, zero rewritten answers, zero faculty approvals. No integration clearance.
+
+## Reader contract and developer requests
+
+1. Discovery follows first file occurrence. Keep the 32 paths below and the original index. All 367 legacy anchors differ from their explicit UIDs. Preserve both, every title-derived legacy digest and all aliases. For new entries only use equal entry id and data-question-id with the surg2- prefix. Retain a literal article opening and put explicit marks and UID inside the article. Changing a title or text can affect identity or annotation placement. No annotations tested.
+2. The compiler stores source order on each item but filters to LAQ, SAQ and VSAQ pages. Only biliary differs between current HTML and concatenated groups, at index positions 149–163. The HTML order there is V4B, S4C, V5, S6, S7A, S7B, S7C, S8A, V8B, S9, S10, V11A, S11B, V12, S13. The reader order appears in the register. Request an ordered cross-category view that retains group routes, UIDs and annotations. Verify source position separately before using it for the view.
+3. All seven biliary VSAQs import as 6–7 despite legacy 3M labels. Another 47 SAQs have a 3m label. Reconcile each with the new source before changing any marks or category. Preserve second-number suffixes in breast and fractures and the unusual hernia S8F label. Keep each combined short answer and its extractable core distinct from a separate VSAQ.
+4. Request a Paper II route to the existing shared urology entries and mapping for any unmatched source rows. Do not copy or modify Paper I. Resolve the unrelated main Paper I validator failure separately before considering any whole-repository repin.
+
+### Reused destinations
+
+The index generator resolves the reuse link before building each href. The importer also retains the local question. Each pair below has two different UIDs. Keep the four local entries and the primary targets, including the additional local material at metabolic S4.
+
+|Index position|Local entry|Actual index destination|
+|---:|---|---|
+|107|rectum.html#S8|rectum.html#S7|
+|112|rectum.html#S13|obstruction.html#S7D|
+|261|lowerlimb.html#S3B|upperlimb.html#S2A|
+|303|metabolic.html#S4|parathyroid.html#S1|
+
+## Shared urology routing inventory
+
+Pinned theory.html entries, checked against the audit anchor list and current main entry anchors. The Paper II index discovers none of these files as dedicated chapters. This is a route map, not a verified 12-year concordance. U means read-only, awaiting source match. Recheck procedure subparts, alternatives and repeated numbers before assigning rows.
+
+|Chapter|Local order|Anchor in theory.html|Pinned UID|Group|Reader marks|Source / review|
+|---|---:|---|---|---|---|---|
+|ch18|1|p1-18-laq3|p1-ch18-p1-18-laq3|LAQ|15 / 6|U|
+|ch18|2|p1-18-laq4|p1-ch18-p1-18-laq4|LAQ|15 / 6|U|
+|ch18|3|p1-18-saq1|p1-ch18-p1-18-saq1|SAQ|6–7|U|
+|ch18|4|p1-18-saq2|p1-ch18-p1-18-saq2|SAQ|6–7|U|
+|ch18|5|p1-18-saq5|p1-ch18-p1-18-saq5|SAQ|6–7|U|
+|ch18|6|p1-18-saq6|p1-ch18-p1-18-saq6|SAQ|6–7|U|
+|ch18|7|p1-18-saq7|p1-ch18-p1-18-saq7|SAQ|6–7|U|
+|ch18|8|p1-18-saq8|p1-ch18-p1-18-saq8|SAQ|6–7|U|
+|ch19|1|p1-19-saq1|p1-ch19-p1-19-saq1|SAQ|6–7|U|
+|ch19|2|p1-19-saq2|p1-ch19-p1-19-saq2|SAQ|6–7|U|
+|ch19|3|p1-19-saq3b|p1-ch19-p1-19-saq3b|SAQ|6–7|U|
+|ch19|4|p1-19-saq4a|p1-ch19-p1-19-saq4a|SAQ|6–7|U|
+|ch19|5|p1-19-saq4b|p1-ch19-p1-19-saq4b|SAQ|6–7|U|
+|ch19|6|p1-19-saq5|p1-ch19-p1-19-saq5|SAQ|6–7|U|
+|ch19|7|p1-19-vsaq3a|p1-ch19-p1-19-vsaq3a|VSAQ|3|U|
+|ch19|8|p1-19-vsaq6|p1-ch19-p1-19-vsaq6|VSAQ|3|U|
+|ch20|1|p1-20-saq1a|p1-ch20-p1-20-saq1a|SAQ|6–7|U|
+|ch20|2|p1-20-saq1b|p1-ch20-p1-20-saq1b|SAQ|6–7|U|
+|ch20|3|p1-20-saq2|p1-ch20-p1-20-saq2|SAQ|6–7|U|
+|ch20|4|p1-20-vsaq3|p1-ch20-p1-20-vsaq3|VSAQ|3|U|
+|ch21|1|p1-21-laq8|p1-ch21-p1-21-laq8|LAQ|15 / 6|U|
+|ch21|2|p1-21-saq1|p1-ch21-p1-21-saq1|SAQ|6–7|U|
+|ch21|3|p1-21-saq2a|p1-ch21-p1-21-saq2a|SAQ|6–7|U|
+|ch21|4|p1-21-saq2b|p1-ch21-p1-21-saq2b|SAQ|6–7|U|
+|ch21|5|p1-21-saq3|p1-ch21-p1-21-saq3|SAQ|6–7|U|
+|ch21|6|p1-21-saq4|p1-ch21-p1-21-saq4|SAQ|6–7|U|
+|ch21|7|p1-21-saq5b|p1-ch21-p1-21-saq5b|SAQ|6–7|U|
+|ch21|8|p1-21-saq6|p1-ch21-p1-21-saq6|SAQ|6–7|U|
+|ch21|9|p1-21-saq7|p1-ch21-p1-21-saq7|SAQ|6–7|U|
+|ch21|10|p1-21-saq9|p1-ch21-p1-21-saq9|SAQ|6–7|U|
+|ch21|11|p1-21-saq10|p1-ch21-p1-21-saq10|SAQ|6–7|U|
+|ch21|12|p1-21-vsaq5a|p1-ch21-p1-21-vsaq5a|VSAQ|3|U|
+|ch21|13|p1-21-vsaq11|p1-ch21-p1-21-vsaq11|VSAQ|3|U|
+
+## Dedicated chapters
+
+L/S/V counts are imported entries. Each chapter is blocked for independent writing and has one parsed legacy reference section. All are pending source and academic review. Chapters 16–28 include orthopaedics, 29–31 allied topics and 32 the eight legacy AETCOM practice entries. Keep that supplement after chapter 31 unless a verified match gives it a source position.
+
+|Chapter|Relative file|Index range|L/S/V|Targets|Legacy SVG|Rewritten|
+|---|---|---|---|---:|---:|---:|
+|01|[thyroid.html](thyroid.html)|1–13|2/11/0|13|3|0|
+|02|[parathyroid.html](parathyroid.html)|14–19|0/6/0|6|2|0|
+|03|[breast.html](breast.html)|20–40|1/20/0|21|7|0|
+|04|[uppergi.html](uppergi.html)|41–70|3/27/0|30|12|0|
+|05|[intestine.html](intestine.html)|71–81|0/11/0|11|5|0|
+|06|[obstruction.html](obstruction.html)|82–93|1/11/0|12|6|0|
+|07|[appendix.html](appendix.html)|94–97|1/3/0|4|4|0|
+|08|[rectum.html](rectum.html)|98–114|1/16/0|15|9|0|
+|09|[hernia.html](hernia.html)|115–135|1/20/0|21|9|0|
+|10|[peritoneum.html](peritoneum.html)|136–144|0/7/2|9|2|0|
+|11|[biliary.html](biliary.html)|145–165|2/12/7|21|7|0|
+|12|[liver.html](liver.html)|166–177|0/12/0|12|3|0|
+|13|[spleen.html](spleen.html)|178–183|0/6/0|6|1|0|
+|14|[miscellaneous.html](miscellaneous.html)|184–192|0/9/0|9|2|0|
+|15|[operative.html](operative.html)|193–206|0/14/0|14|5|0|
+|16|[fractures.html](fractures.html)|207–228|0/22/0|22|9|0|
+|17|[nerves.html](nerves.html)|229–240|0/12/0|12|4|0|
+|18|[upperlimb.html](upperlimb.html)|241–256|2/14/0|16|8|0|
+|19|[lowerlimb.html](lowerlimb.html)|257–266|1/9/0|9|5|0|
+|20|[congenital.html](congenital.html)|267–270|0/4/0|4|3|0|
+|21|[boneinfection.html](boneinfection.html)|271–281|2/9/0|11|4|0|
+|22|[bonetumours.html](bonetumours.html)|282–287|1/5/0|6|4|0|
+|23|[arthritis.html](arthritis.html)|288–293|0/6/0|6|2|0|
+|24|[softtissue.html](softtissue.html)|294–299|0/6/0|6|2|0|
+|25|[metabolic.html](metabolic.html)|300–304|0/5/0|4|2|0|
+|26|[amputations.html](amputations.html)|305–312|0/8/0|8|2|0|
+|27|[regional.html](regional.html)|313–323|0/11/0|11|2|0|
+|28|[orthomisc.html](orthomisc.html)|324–341|0/18/0|18|3|0|
+|29|[anaesthesia.html](anaesthesia.html)|342–348|0/7/0|7|1|0|
+|30|[oncology.html](oncology.html)|349–353|0/5/0|5|2|0|
+|31|[radiology.html](radiology.html)|354–359|0/6/0|6|2|0|
+|32|[aetcom.html](aetcom.html)|360–367|0/4/4|8|0|0|
+
+## Permanent entry register
+
+Each row joins to the chapter file above. Index is the 1-based link position and the flattened reader position. HTML and reader positions are local to the chapter. The index href is the file plus the native anchor except for the four explicit reuse destinations above. Digest means the existing title-based legacy identifier. Marks and categories reflect actual parser output only.
+
+The source column holds the PDF page, sequence and original number when verified. A dash means all source fields, including CQ, importance, exam years, subparts, source marks and reference verification, are pending for that ID. Existing labels remain in the unchanged HTML. P means legacy and blocked, R means linked entry awaiting scope check, A means separately retained app practice pending reconciliation. A 3m flag is a legacy label only. No entry has passed independent medical or commercial review.
+
+### 01 · thyroid.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|1|1|1|L1|p2-01-L1|f0b2be74bd9bbe91|LAQ|15|25 / 24 L1 unverified|P|
+|2|2|2|L2|p2-01-L2|48feaf5e35c8fa51|LAQ|15|—|P|
+|3|3|3|S1A|p2-01-S1A|51079c2a5887ebd9|SAQ|6–7|—|P|
+|4|4|4|S1B|p2-01-S1B|e6d34b91eb433dd2|SAQ|6–7|—|P|
+|5|5|5|S1C|p2-01-S1C|282272f59a0c4544|SAQ|6–7|—|P|
+|6|6|6|S2A|p2-01-S2A|92ee9e64f43a6220|SAQ|6–7|—|P|
+|7|7|7|S2B|p2-01-S2B|565ede8aac6f220f|SAQ|6–7|—|P 3m|
+|8|8|8|S3|p2-01-S3|307f8fd1ec66e101|SAQ|6–7|—|P|
+|9|9|9|S4|p2-01-S4|af7cb52d4f98ba17|SAQ|6–7|—|P|
+|10|10|10|S5|p2-01-S5|9ebe383511f860f6|SAQ|6–7|—|P|
+|11|11|11|S6A|p2-01-S6A|eeb318bc7a30bafa|SAQ|6–7|—|P|
+|12|12|12|S6B|p2-01-S6B|89f71326659ff435|SAQ|6–7|—|P|
+|13|13|13|S7|p2-01-S7|5720dfc1e70f90d7|SAQ|6–7|—|P 3m|
+
+### 02 · parathyroid.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|14|1|1|S1|p2-02-S1|20374d68bd65d57a|SAQ|6–7|—|P|
+|15|2|2|S2|p2-02-S2|91c1771302e8f397|SAQ|6–7|—|P|
+|16|3|3|S3|p2-02-S3|cc44b4983014491d|SAQ|6–7|—|P|
+|17|4|4|S4A|p2-02-S4A|f6d3fa24d55f6837|SAQ|6–7|—|P|
+|18|5|5|S4B|p2-02-S4B|7f0f34c7cc858629|SAQ|6–7|—|P|
+|19|6|6|S5|p2-02-S5|88c6b3e4d9780ace|SAQ|6–7|—|P|
+
+### 03 · breast.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|20|1|1|L1|p2-03-L1|5573212ecd18ec60|LAQ|15|—|P|
+|21|2|2|S2|p2-03-S2|df1f09961fdbc260|SAQ|6–7|—|P|
+|22|3|3|S3|p2-03-S3|0909a97268a3abb9|SAQ|6–7|—|P|
+|23|4|4|S4|p2-03-S4|88c3e287a1cfb6fa|SAQ|6–7|—|P|
+|24|5|5|S5A|p2-03-S5A|919e388c94497471|SAQ|6–7|—|P 3m|
+|25|6|6|S5B|p2-03-S5B|4823a738927d9777|SAQ|6–7|—|P 3m|
+|26|7|7|S6|p2-03-S6|3283ecb6d9c5057b|SAQ|6–7|—|P|
+|27|8|8|S7|p2-03-S7|cf17bb7357a25b7d|SAQ|6–7|—|P|
+|28|9|9|S8|p2-03-S8|483a1b0d6d63dd81|SAQ|6–7|—|P|
+|29|10|10|S9A|p2-03-S9A|5a836ae5b5cf5075|SAQ|6–7|—|P 3m|
+|30|11|11|S9B|p2-03-S9B|9c5bf045f7001bae|SAQ|6–7|—|P 3m|
+|31|12|12|S10A|p2-03-S10A|1cc8f59dd179c555|SAQ|6–7|—|P|
+|32|13|13|S10B|p2-03-S10B|f8cbda4812050bd6|SAQ|6–7|—|P|
+|33|14|14|S10C|p2-03-S10C|9de23999be1ab19a|SAQ|6–7|—|P 3m|
+|34|15|15|S9A-r|p2-03-S9A-r|3b4618dc05777502|SAQ|6–7|—|P 3m repeat|
+|35|16|16|S9B-r|p2-03-S9B-r|fb36d56ba10e2215|SAQ|6–7|—|P repeat|
+|36|17|17|S10A-r|p2-03-S10A-r|7380479a8bd7ddca|SAQ|6–7|—|P repeat|
+|37|18|18|S10B-r|p2-03-S10B-r|6e63d982cc03768a|SAQ|6–7|—|P 3m repeat|
+|38|19|19|S12|p2-03-S12|4eb9248b9e7015ca|SAQ|6–7|—|P 3m|
+|39|20|20|S13|p2-03-S13|ce47e140e851ad1f|SAQ|6–7|—|P|
+|40|21|21|S14|p2-03-S14|29d0a7d9a7a74a7f|SAQ|6–7|—|P|
+
+### 04 · uppergi.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|41|1|1|L1|p2-04-L1|fd814a3c32d56179|LAQ|15|—|P|
+|42|2|2|L2|p2-04-L2|0b71aa851fa2cf44|LAQ|15|—|P|
+|43|3|3|L3|p2-04-L3|bf33582dc7efc6ec|LAQ|15|—|P|
+|44|4|4|S4|p2-04-S4|0d17cf71317571e2|SAQ|6–7|—|P|
+|45|5|5|S5|p2-04-S5|bcf7165707c4a529|SAQ|6–7|—|P|
+|46|6|6|S6|p2-04-S6|b2caee3bb98acf24|SAQ|6–7|—|P|
+|47|7|7|S7A|p2-04-S7A|6b2e3fb362073d6d|SAQ|6–7|—|P|
+|48|8|8|S7B|p2-04-S7B|c550194c0caa234f|SAQ|6–7|—|P|
+|49|9|9|S7C|p2-04-S7C|eb380b976677f981|SAQ|6–7|—|P 3m|
+|50|10|10|S8A|p2-04-S8A|475b96e1882007e7|SAQ|6–7|—|P|
+|51|11|11|S8B|p2-04-S8B|ef2ffb5699fd17a1|SAQ|6–7|—|P|
+|52|12|12|S9|p2-04-S9|f3dc907a0a3efb53|SAQ|6–7|—|P 3m|
+|53|13|13|S10|p2-04-S10|7d5a34931dd57e86|SAQ|6–7|—|P 3m|
+|54|14|14|S11|p2-04-S11|b4e4919364c17aad|SAQ|6–7|—|P|
+|55|15|15|S12|p2-04-S12|593ae5825165024c|SAQ|6–7|—|P|
+|56|16|16|S13A|p2-04-S13A|86157db766c7c6b4|SAQ|6–7|—|P 3m|
+|57|17|17|S13B|p2-04-S13B|43c28a7d497b989b|SAQ|6–7|—|P|
+|58|18|18|S14|p2-04-S14|07420f48dc9afdb3|SAQ|6–7|—|P 3m|
+|59|19|19|S15|p2-04-S15|8bb25d00b63f5e69|SAQ|6–7|—|P 3m|
+|60|20|20|S16A|p2-04-S16A|a94057df09e94c0e|SAQ|6–7|—|P|
+|61|21|21|S16B|p2-04-S16B|99c6d358463bf75d|SAQ|6–7|—|P 3m|
+|62|22|22|S17|p2-04-S17|4675261a19b5d1f8|SAQ|6–7|—|P 3m|
+|63|23|23|S18|p2-04-S18|a94ba78c20f17b80|SAQ|6–7|—|P|
+|64|24|24|S19|p2-04-S19|4464644c50ca205f|SAQ|6–7|—|P|
+|65|25|25|S20|p2-04-S20|36fecfcf3f85ae82|SAQ|6–7|—|P|
+|66|26|26|S21|p2-04-S21|13c2f36af2db1f5f|SAQ|6–7|—|P 3m|
+|67|27|27|S22A|p2-04-S22A|055572546b075c97|SAQ|6–7|—|P|
+|68|28|28|S22B|p2-04-S22B|018402db308030c0|SAQ|6–7|—|P|
+|69|29|29|S22C|p2-04-S22C|ea75a41c0f822eea|SAQ|6–7|—|P|
+|70|30|30|S23|p2-04-S23|f3577c038cae98d0|SAQ|6–7|—|P|
+
+### 05 · intestine.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|71|1|1|S1|p2-05-S1|de829377f65d3ee3|SAQ|6–7|—|P|
+|72|2|2|S2A|p2-05-S2A|8053bd6a18e76af5|SAQ|6–7|—|P|
+|73|3|3|S2B|p2-05-S2B|e9e416b39f2e9bc8|SAQ|6–7|—|P|
+|74|4|4|S3|p2-05-S3|7ffb971732b326a7|SAQ|6–7|—|P 3m|
+|75|5|5|S4|p2-05-S4|63fb3a21ec2f294b|SAQ|6–7|—|P 3m|
+|76|6|6|S5|p2-05-S5|576d0a1a66343eb5|SAQ|6–7|—|P|
+|77|7|7|S6|p2-05-S6|e1ca179fb6d18dbb|SAQ|6–7|—|P|
+|78|8|8|S7|p2-05-S7|58c1ace8b525fa15|SAQ|6–7|—|P|
+|79|9|9|S8|p2-05-S8|74be6cc81ab0b268|SAQ|6–7|—|P|
+|80|10|10|S9|p2-05-S9|f3a5bedee3d31fff|SAQ|6–7|—|P 3m|
+|81|11|11|S10|p2-05-S10|1977f0de50cf91d4|SAQ|6–7|—|P 3m|
+
+### 06 · obstruction.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|82|1|1|L1|p2-06-L1|79d587b7d2859711|LAQ|15|—|P|
+|83|2|2|S2|p2-06-S2|4083ac66ba7ac9ee|SAQ|6–7|—|P|
+|84|3|3|S3|p2-06-S3|4033e84ff9aa90d3|SAQ|6–7|—|P|
+|85|4|4|S4|p2-06-S4|00a52ae537431909|SAQ|6–7|—|P 3m|
+|86|5|5|S5|p2-06-S5|f37b9290474ec251|SAQ|6–7|—|P|
+|87|6|6|S6|p2-06-S6|d9e6ea60a1a14a10|SAQ|6–7|—|P 3m|
+|88|7|7|S7A|p2-06-S7A|54137b3fae7fa3a0|SAQ|6–7|—|P 3m|
+|89|8|8|S7B|p2-06-S7B|25a8430c2b97f786|SAQ|6–7|—|P 3m|
+|90|9|9|S7C|p2-06-S7C|9cb1c8bdb8ca8642|SAQ|6–7|—|P 3m|
+|91|10|10|S7D|p2-06-S7D|27cad1f6217b4007|SAQ|6–7|—|P 3m|
+|92|11|11|S8|p2-06-S8|0181560ee7c4393d|SAQ|6–7|—|P|
+|93|12|12|S9|p2-06-S9|5c8ed9fe4d4f1c17|SAQ|6–7|—|P 3m|
+
+### 07 · appendix.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|94|1|1|L1|p2-07-L1|197cf09c74a943fa|LAQ|15|—|P|
+|95|2|2|S2|p2-07-S2|8f075fd6c7436dca|SAQ|6–7|—|P|
+|96|3|3|S3|p2-07-S3|b68ebd1c89755150|SAQ|6–7|—|P 3m|
+|97|4|4|S4|p2-07-S4|1441c30f8a36ee1b|SAQ|6–7|—|P 3m|
+
+### 08 · rectum.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|98|1|1|L1|p2-08-L1|6918898a8a45bb9f|LAQ|15|—|P|
+|99|2|2|S1|p2-08-S1|5d85f964e0d35ebb|SAQ|6–7|—|P 3m|
+|100|3|3|S2|p2-08-S2|cfa6b2f8d3ba3eb5|SAQ|6–7|—|P|
+|101|4|4|S3|p2-08-S3|5533e32de574a426|SAQ|6–7|—|P|
+|102|5|5|S4|p2-08-S4|c499b89792f6bb8c|SAQ|6–7|—|P|
+|103|6|6|S5A|p2-08-S5A|22725356c4626513|SAQ|6–7|—|P|
+|104|7|7|S5B|p2-08-S5B|fe25e7190ce22b88|SAQ|6–7|—|P|
+|105|8|8|S6|p2-08-S6|de8ba71eb5acdee3|SAQ|6–7|—|P 3m|
+|106|9|9|S7|p2-08-S7|f289c08f6e6cf145|SAQ|6–7|—|P 3m|
+|107|10|10|S8|p2-08-S8|f7d4d98b2664ced6|SAQ|6–7|—|R|
+|108|11|11|S9|p2-08-S9|2aedc94fe801da7f|SAQ|6–7|—|P|
+|109|12|12|S10|p2-08-S10|6db3399cb371d7c7|SAQ|6–7|—|P|
+|110|13|13|S11|p2-08-S11|de53d23b85b7d249|SAQ|6–7|—|P 3m|
+|111|14|14|S12|p2-08-S12|971e8318c21277c2|SAQ|6–7|—|P 3m|
+|112|15|15|S13|p2-08-S13|951c82df6fb4db1f|SAQ|6–7|—|R 3m|
+|113|16|16|S14|p2-08-S14|976b556078783d42|SAQ|6–7|—|P|
+|114|17|17|S15|p2-08-S15|e5725ba442b5a751|SAQ|6–7|—|P|
+
+### 09 · hernia.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|115|1|1|L1|p2-09-L1|2108edfe41910325|LAQ|15|—|P|
+|116|2|2|S2A|p2-09-S2A|7c21f3b66e7b2089|SAQ|6–7|—|P|
+|117|3|3|S2B|p2-09-S2B|cc51627b26930cf5|SAQ|6–7|—|P|
+|118|4|4|S3|p2-09-S3|c0c292991cf167b7|SAQ|6–7|—|P 3m|
+|119|5|5|S4A|p2-09-S4A|f78d8a3efdf1f42d|SAQ|6–7|—|P|
+|120|6|6|S4B|p2-09-S4B|a50f9b3f5a639f62|SAQ|6–7|—|P|
+|121|7|7|S5A|p2-09-S5A|35746b100f02f454|SAQ|6–7|—|P|
+|122|8|8|S5B|p2-09-S5B|70dec70e93c5fcdd|SAQ|6–7|—|P|
+|123|9|9|S7|p2-09-S7|c1ea8b37f5fa7ce9|SAQ|6–7|—|P 3m|
+|124|10|10|S8A|p2-09-S8A|5cfab227e5110a36|SAQ|6–7|—|P 3m|
+|125|11|11|S8B|p2-09-S8B|b8ee4b5239b7478e|SAQ|6–7|—|P 3m|
+|126|12|12|S8C|p2-09-S8C|d92512fad07b1371|SAQ|6–7|—|P 3m|
+|127|13|13|S8D|p2-09-S8D|7bcb4f14c1affcd9|SAQ|6–7|—|P 3m|
+|128|14|14|S8E|p2-09-S8E|47dfcfe2188ce2d6|SAQ|6–7|—|P 3m|
+|129|15|15|S8F|p2-09-S8F|916b4b20f5d48377|SAQ|6–7|—|P 3m|
+|130|16|16|S9A|p2-09-S9A|e64e97e082f93d84|SAQ|6–7|—|P|
+|131|17|17|S9B|p2-09-S9B|1269e3167a030bc1|SAQ|6–7|—|P|
+|132|18|18|S10A|p2-09-S10A|e2d20bebca16cd59|SAQ|6–7|—|P|
+|133|19|19|S10B|p2-09-S10B|906044f594430fba|SAQ|6–7|—|P|
+|134|20|20|S10C|p2-09-S10C|a9574b4883085127|SAQ|6–7|—|P|
+|135|21|21|S11|p2-09-S11|c6c5eb55034cab09|SAQ|6–7|—|P|
+
+### 10 · peritoneum.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|136|1|1|S1|p2-10-S1|6540e24e332bf1d8|SAQ|6–7|—|P|
+|137|2|2|S2|p2-10-S2|ba01144234d8d9e5|SAQ|6–7|—|P|
+|138|3|3|S3A|p2-10-S3A|56d45504098f18ad|SAQ|6–7|—|P|
+|139|4|4|S3B|p2-10-S3B|1cbea27f9a01a2ba|SAQ|6–7|—|P|
+|140|5|5|S4|p2-10-S4|f287f046b7525401|SAQ|6–7|—|P|
+|141|6|6|S6A|p2-10-S6A|0a07bd6ad27920ef|SAQ|6–7|—|P|
+|142|7|7|S6B|p2-10-S6B|00caffd561771fd1|SAQ|6–7|—|P|
+|143|8|8|V1|p2-10-V1|da3fe8511f3143e2|VSAQ|3|—|P|
+|144|9|9|V5|p2-10-V5|e7be4160aa4e9948|VSAQ|3|—|P|
+
+### 11 · biliary.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|145|1|1|L1|p2-11-L1|2c5199b151992131|LAQ|15|—|P|
+|146|2|2|L2|p2-11-L2|0c4a28025547ec62|LAQ|15|—|P|
+|147|3|3|S3|p2-11-S3|374efa5c380578a0|SAQ|6–7|—|P 3m|
+|148|4|4|S4A|p2-11-S4A|db9111c62b12a6a1|SAQ|6–7|—|P|
+|149|6|5|S4C|p2-11-S4C|c56b6d660ea1f563|SAQ|6–7|—|P|
+|150|8|6|S6|p2-11-S6|594816387aca7b27|SAQ|6–7|—|P|
+|151|9|7|S7A|p2-11-S7A|6fe92b94c33aaa1b|SAQ|6–7|—|P|
+|152|10|8|S7B|p2-11-S7B|3601c53645d160d1|SAQ|6–7|—|P|
+|153|11|9|S7C|p2-11-S7C|ffcd4cb22f89bb39|SAQ|6–7|—|P|
+|154|12|10|S8A|p2-11-S8A|1a5ae380a1b044c1|SAQ|6–7|—|P|
+|155|14|11|S9|p2-11-S9|08eeef4217116d33|SAQ|6–7|—|P|
+|156|15|12|S10|p2-11-S10|bf3f89462d05bd1b|SAQ|6–7|—|P|
+|157|17|13|S11B|p2-11-S11B|01896e9dd08aa069|SAQ|6–7|—|P|
+|158|19|14|S13|p2-11-S13|f3ea72c1d17135b1|SAQ|6–7|—|P|
+|159|5|15|V4B|p2-11-V4B|cc11c8fe7071cabd|VSAQ|6–7|—|P 3m|
+|160|7|16|V5|p2-11-V5|a82a6e752aac0f26|VSAQ|6–7|—|P 3m|
+|161|13|17|V8B|p2-11-V8B|30165a8f28a30edd|VSAQ|6–7|—|P 3m|
+|162|16|18|V11A|p2-11-V11A|746efc10266cc94e|VSAQ|6–7|—|P 3m|
+|163|18|19|V12|p2-11-V12|933e3d9789350855|VSAQ|6–7|—|P 3m|
+|164|20|20|V14|p2-11-V14|55e6b8b4bbcde624|VSAQ|6–7|—|P 3m|
+|165|21|21|V15|p2-11-V15|e86cf3aec536cb4a|VSAQ|6–7|—|P 3m|
+
+### 12 · liver.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|166|1|1|S1A|p2-12-S1A|cf2bc7b51bf02e6a|SAQ|6–7|—|P|
+|167|2|2|S1B|p2-12-S1B|39b383e45f8757ce|SAQ|6–7|—|P|
+|168|3|3|S2|p2-12-S2|3d99a7520b53fe71|SAQ|6–7|—|P|
+|169|4|4|S3|p2-12-S3|045ad52f3184d6fa|SAQ|6–7|—|P|
+|170|5|5|S4|p2-12-S4|6957922f9f6c6ed8|SAQ|6–7|—|P|
+|171|6|6|S5|p2-12-S5|6377005ebd4416fd|SAQ|6–7|—|P|
+|172|7|7|S6|p2-12-S6|3b9042637f057054|SAQ|6–7|—|P|
+|173|8|8|S7|p2-12-S7|0dc8dba2a611b289|SAQ|6–7|—|P|
+|174|9|9|S8|p2-12-S8|c0356d8ae548bfb4|SAQ|6–7|—|P|
+|175|10|10|S9A|p2-12-S9A|7f55bb54f43300e4|SAQ|6–7|—|P|
+|176|11|11|S9B|p2-12-S9B|e8a73b0b53f06a26|SAQ|6–7|—|P|
+|177|12|12|S10|p2-12-S10|71de83cb5b6ba28a|SAQ|6–7|—|P|
+
+### 13 · spleen.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|178|1|1|S1|p2-13-S1|3ddcec09fce964dc|SAQ|6–7|—|P|
+|179|2|2|S1K|p2-13-S1K|57dec515857af8cd|SAQ|6–7|—|P|
+|180|3|3|S2|p2-13-S2|44974673b4fccb70|SAQ|6–7|—|P|
+|181|4|4|S3|p2-13-S3|2c9d680713913892|SAQ|6–7|—|P|
+|182|5|5|S4|p2-13-S4|fef831347543ed02|SAQ|6–7|—|P|
+|183|6|6|S5|p2-13-S5|e86b48445fcc626b|SAQ|6–7|—|P|
+
+### 14 · miscellaneous.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|184|1|1|S1|p2-14-S1|8034d7d9828354d3|SAQ|6–7|—|P|
+|185|2|2|S2A|p2-14-S2A|7423008b9bb1280d|SAQ|6–7|—|P|
+|186|3|3|S2B|p2-14-S2B|00039717c8bef420|SAQ|6–7|—|P|
+|187|4|4|S3|p2-14-S3|8596a86f5494e8c0|SAQ|6–7|—|P|
+|188|5|5|S4A|p2-14-S4A|ade9c93e1b938d19|SAQ|6–7|—|P|
+|189|6|6|S4B|p2-14-S4B|bcfa9fdca2faf2ba|SAQ|6–7|—|P|
+|190|7|7|S5|p2-14-S5|9b8315680fd0cffd|SAQ|6–7|—|P|
+|191|8|8|S6|p2-14-S6|73104cd8cb659425|SAQ|6–7|—|P|
+|192|9|9|S7|p2-14-S7|640153074c1b7e07|SAQ|6–7|—|P|
+
+### 15 · operative.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|193|1|1|S1|p2-15-S1|41ef5c6055a8061a|SAQ|6–7|—|P|
+|194|2|2|S2|p2-15-S2|6a27d5ce0f7adf22|SAQ|6–7|—|P|
+|195|3|3|S3|p2-15-S3|d145c87d70a1319b|SAQ|6–7|—|P|
+|196|4|4|S4|p2-15-S4|f203235ecf12b051|SAQ|6–7|—|P|
+|197|5|5|S5|p2-15-S5|c4cd47ed6d08a3d4|SAQ|6–7|—|P|
+|198|6|6|S6|p2-15-S6|4aef6c798b7b20ea|SAQ|6–7|—|P|
+|199|7|7|S7|p2-15-S7|04ba205b22b1bf7b|SAQ|6–7|—|P|
+|200|8|8|S8|p2-15-S8|8636048dd06b4412|SAQ|6–7|—|P|
+|201|9|9|S9|p2-15-S9|d320d2c25811da70|SAQ|6–7|—|P|
+|202|10|10|S10|p2-15-S10|4f70da70ccdad52d|SAQ|6–7|—|P|
+|203|11|11|S11|p2-15-S11|f95348e64a2b2cb3|SAQ|6–7|—|P|
+|204|12|12|S12|p2-15-S12|70a1ba3a86af25e4|SAQ|6–7|—|P|
+|205|13|13|S13|p2-15-S13|64e48d380865491d|SAQ|6–7|—|P|
+|206|14|14|S14|p2-15-S14|8640c551e3ad494d|SAQ|6–7|—|P|
+
+### 16 · fractures.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|207|1|1|S1|p2-16-S1|2f816aa493a3b73a|SAQ|6–7|—|P|
+|208|2|2|S2A|p2-16-S2A|723d139ea0b3a2bf|SAQ|6–7|—|P|
+|209|3|3|S2B|p2-16-S2B|8b0062f86fb26316|SAQ|6–7|—|P|
+|210|4|4|S3|p2-16-S3|483cb6d989166aee|SAQ|6–7|—|P|
+|211|5|5|S4|p2-16-S4|63c94612873688ff|SAQ|6–7|—|P|
+|212|6|6|S5|p2-16-S5|894de5138aa46071|SAQ|6–7|—|P|
+|213|7|7|S6A|p2-16-S6A|de9cdd4dfe754784|SAQ|6–7|—|P|
+|214|8|8|S6B|p2-16-S6B|70796c2c19ad45de|SAQ|6–7|—|P|
+|215|9|9|S7A|p2-16-S7A|aa8c97a4a20a26a9|SAQ|6–7|—|P|
+|216|10|10|S7B|p2-16-S7B|606a3518422a95b4|SAQ|6–7|—|P|
+|217|11|11|S7C|p2-16-S7C|a54492c5154f2307|SAQ|6–7|—|P|
+|218|12|12|S8A|p2-16-S8A|9b0ce3809b5f6beb|SAQ|6–7|—|P|
+|219|13|13|S8B|p2-16-S8B|a885ef487b300e76|SAQ|6–7|—|P|
+|220|14|14|S10|p2-16-S10|0890b6b57e5a2ca1|SAQ|6–7|—|P|
+|221|15|15|S11|p2-16-S11|fb8698a77a8932b7|SAQ|6–7|—|P|
+|222|16|16|S11-r|p2-16-S11-r|7e3c078f3f8567cf|SAQ|6–7|—|P repeat|
+|223|17|17|S12|p2-16-S12|132ecf08cc5c1940|SAQ|6–7|—|P|
+|224|18|18|S13A|p2-16-S13A|a8b47f3e0ff1bc51|SAQ|6–7|—|P|
+|225|19|19|S13B|p2-16-S13B|4a3510224575c9fd|SAQ|6–7|—|P|
+|226|20|20|S13B-r|p2-16-S13B-r|d92c0b27a6507822|SAQ|6–7|—|P repeat|
+|227|21|21|S14|p2-16-S14|b10c669792515fb9|SAQ|6–7|—|P|
+|228|22|22|S15|p2-16-S15|91df68f0100ff045|SAQ|6–7|—|P|
+
+### 17 · nerves.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|229|1|1|S1|p2-17-S1|38ce5c091ca0894c|SAQ|6–7|—|P|
+|230|2|2|S2A|p2-17-S2A|cf367f653f43b2b0|SAQ|6–7|—|P|
+|231|3|3|S2B|p2-17-S2B|78f2b931e70c9926|SAQ|6–7|—|P|
+|232|4|4|S3|p2-17-S3|f910577fc9a33b58|SAQ|6–7|—|P|
+|233|5|5|S4|p2-17-S4|60801a092ca522f7|SAQ|6–7|—|P|
+|234|6|6|S5|p2-17-S5|0002ece01ee7d666|SAQ|6–7|—|P|
+|235|7|7|S6A|p2-17-S6A|5eee2dd229985489|SAQ|6–7|—|P|
+|236|8|8|S6B|p2-17-S6B|4e8b48c97f3167b3|SAQ|6–7|—|P|
+|237|9|9|S7|p2-17-S7|8d03b7582aac4fda|SAQ|6–7|—|P|
+|238|10|10|S8|p2-17-S8|05c53186afdb25ca|SAQ|6–7|—|P|
+|239|11|11|S9A|p2-17-S9A|dfa46a02eeaa07f2|SAQ|6–7|—|P|
+|240|12|12|S9B|p2-17-S9B|722befeb8f5c96bf|SAQ|6–7|—|P|
+
+### 18 · upperlimb.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|241|1|1|L1|p2-18-L1|d004c166418f7c51|LAQ|15|—|P|
+|242|2|2|L2|p2-18-L2|268cff89fa3b1a77|LAQ|15|—|P|
+|243|3|3|S1A|p2-18-S1A|03afa23a4bd02862|SAQ|6–7|—|P|
+|244|4|4|S1B|p2-18-S1B|682c979c5fbb9fc1|SAQ|6–7|—|P|
+|245|5|5|S1C|p2-18-S1C|4d665f2ccfe61bd9|SAQ|6–7|—|P|
+|246|6|6|S1D|p2-18-S1D|18b644c1cb05a339|SAQ|6–7|—|P|
+|247|7|7|S2A|p2-18-S2A|b3c9332bf37376a8|SAQ|6–7|—|P|
+|248|8|8|S2B|p2-18-S2B|a6429a0de192983a|SAQ|6–7|—|P|
+|249|9|9|S3A|p2-18-S3A|a35c2936704d63aa|SAQ|6–7|—|P|
+|250|10|10|S3B|p2-18-S3B|bb375ff40c626c08|SAQ|6–7|—|P|
+|251|11|11|S3C|p2-18-S3C|cf1f3d6f4241f7d5|SAQ|6–7|—|P|
+|252|12|12|S3D|p2-18-S3D|522991a65b4e4b3d|SAQ|6–7|—|P|
+|253|13|13|S3E|p2-18-S3E|ab1a26c5b3311a78|SAQ|6–7|—|P|
+|254|14|14|S4|p2-18-S4|dded1dcde98d5a66|SAQ|6–7|—|P|
+|255|15|15|S5A|p2-18-S5A|653c95340ad13c22|SAQ|6–7|—|P|
+|256|16|16|S5B|p2-18-S5B|b1cedd7f2e62bdb1|SAQ|6–7|—|P|
+
+### 19 · lowerlimb.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|257|1|1|L1|p2-19-L1|f1bdc9ecec72af70|LAQ|15|—|P|
+|258|2|2|S1|p2-19-S1|2ef9abdf5d12c98d|SAQ|6–7|—|P|
+|259|3|3|S2|p2-19-S2|16a1aa7718bfca37|SAQ|6–7|—|P|
+|260|4|4|S3A|p2-19-S3A|197598e660041707|SAQ|6–7|—|P|
+|261|5|5|S3B|p2-19-S3B|2242a78998d1417f|SAQ|6–7|—|R|
+|262|6|6|S3C|p2-19-S3C|ddb3ef0f0640d168|SAQ|6–7|—|P|
+|263|7|7|S3D|p2-19-S3D|efaf23448df22756|SAQ|6–7|—|P|
+|264|8|8|S3E|p2-19-S3E|7de8fd14411616e5|SAQ|6–7|—|P|
+|265|9|9|S4A|p2-19-S4A|5df933389c8c77bd|SAQ|6–7|—|P|
+|266|10|10|S4B|p2-19-S4B|2c2673a9065fe5fc|SAQ|6–7|—|P|
+
+### 20 · congenital.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|267|1|1|S1|p2-20-S1|196b74e24858667b|SAQ|6–7|—|P|
+|268|2|2|S2|p2-20-S2|706cb9f5d8309f86|SAQ|6–7|—|P|
+|269|3|3|S3|p2-20-S3|37e1770c8244537f|SAQ|6–7|—|P|
+|270|4|4|S4|p2-20-S4|9b7412677c6f1de8|SAQ|6–7|—|P|
+
+### 21 · boneinfection.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|271|1|1|L1|p2-21-L1|09dad3fc2e64f360|LAQ|15|—|P|
+|272|2|2|L2|p2-21-L2|e8eda3dd58ec3f30|LAQ|15|—|P|
+|273|3|3|S1|p2-21-S1|c8bc0bff703bd6ad|SAQ|6–7|—|P|
+|274|4|4|S2|p2-21-S2|ec44f2216a4c9a93|SAQ|6–7|—|P|
+|275|5|5|S3A|p2-21-S3A|5d7dc319993b823c|SAQ|6–7|—|P|
+|276|6|6|S3B|p2-21-S3B|1f6a13ab5924df4e|SAQ|6–7|—|P|
+|277|7|7|S4|p2-21-S4|c9ac09f91c62c6a2|SAQ|6–7|—|P|
+|278|8|8|S5|p2-21-S5|759ba1b08a8e7d6a|SAQ|6–7|—|P|
+|279|9|9|S6A|p2-21-S6A|48b9155c76e7336b|SAQ|6–7|—|P|
+|280|10|10|S6B|p2-21-S6B|4d139002de042622|SAQ|6–7|—|P|
+|281|11|11|S7|p2-21-S7|ac31fdaaece61c4d|SAQ|6–7|—|P|
+
+### 22 · bonetumours.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|282|1|1|L1|p2-22-L1|a979ffff90e490e7|LAQ|15|—|P|
+|283|2|2|S2|p2-22-S2|fd35360efd6f5419|SAQ|6–7|—|P|
+|284|3|3|S3|p2-22-S3|1673b629623231a9|SAQ|6–7|—|P|
+|285|4|4|S4|p2-22-S4|2510c7b9f3054d3d|SAQ|6–7|—|P|
+|286|5|5|S5|p2-22-S5|dd0b59e7fd85d043|SAQ|6–7|—|P|
+|287|6|6|S6|p2-22-S6|936fa87bb77c0979|SAQ|6–7|—|P|
+
+### 23 · arthritis.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|288|1|1|S1|p2-23-S1|1c647adbef4d5944|SAQ|6–7|—|P|
+|289|2|2|S2|p2-23-S2|e12efba3e2504096|SAQ|6–7|—|P|
+|290|3|3|S3|p2-23-S3|84f6bb05ab193a7b|SAQ|6–7|—|P|
+|291|4|4|S4A|p2-23-S4A|2305df7a7e965ed6|SAQ|6–7|—|P|
+|292|5|5|S4B|p2-23-S4B|321e186b32dd8b86|SAQ|6–7|—|P|
+|293|6|6|S5|p2-23-S5|3052e0a9a6af68a7|SAQ|6–7|—|P|
+
+### 24 · softtissue.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|294|1|1|S1|p2-24-S1|035b8d80b1e0fb9b|SAQ|6–7|—|P|
+|295|2|2|S2|p2-24-S2|53ba5979d09cc9e2|SAQ|6–7|—|P|
+|296|3|3|S3|p2-24-S3|9fed338ee6c50438|SAQ|6–7|—|P|
+|297|4|4|S4|p2-24-S4|2f6a1b4d968477fa|SAQ|6–7|—|P|
+|298|5|5|S5|p2-24-S5|18f34aab3f2fa41e|SAQ|6–7|—|P|
+|299|6|6|S6|p2-24-S6|0d6fb241ab38ae2b|SAQ|6–7|—|P|
+
+### 25 · metabolic.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|300|1|1|S1|p2-25-S1|2494c1607c916fde|SAQ|6–7|—|P|
+|301|2|2|S2|p2-25-S2|a3e0de27e9d0de6d|SAQ|6–7|—|P|
+|302|3|3|S3|p2-25-S3|b2e2743c3f216f42|SAQ|6–7|—|P|
+|303|4|4|S4|p2-25-S4|7686278c5d352f00|SAQ|6–7|—|R|
+|304|5|5|S5|p2-25-S5|0297c4b125cea947|SAQ|6–7|—|P|
+
+### 26 · amputations.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|305|1|1|S1A|p2-26-S1A|f47c311f772cd7d4|SAQ|6–7|—|P|
+|306|2|2|S1B|p2-26-S1B|44ff58f789d0fbee|SAQ|6–7|—|P|
+|307|3|3|S2|p2-26-S2|f9a71a07e3271906|SAQ|6–7|—|P|
+|308|4|4|S3|p2-26-S3|ac222114f69db75b|SAQ|6–7|—|P|
+|309|5|5|S4|p2-26-S4|08c380e9eac83b68|SAQ|6–7|—|P|
+|310|6|6|S5|p2-26-S5|c2c2d605089e825d|SAQ|6–7|—|P|
+|311|7|7|S6|p2-26-S6|a1f1166bbb025848|SAQ|6–7|—|P|
+|312|8|8|S7|p2-26-S7|d94d52f70282235e|SAQ|6–7|—|P|
+
+### 27 · regional.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|313|1|1|S1|p2-27-S1|aafcf3a468a7c6bb|SAQ|6–7|—|P|
+|314|2|2|S2|p2-27-S2|5a792e897f0ae866|SAQ|6–7|—|P|
+|315|3|3|S3|p2-27-S3|d60ac737bc80a191|SAQ|6–7|—|P|
+|316|4|4|S4|p2-27-S4|07143f8a74badc5f|SAQ|6–7|—|P|
+|317|5|5|S5|p2-27-S5|7013bba55c718e7c|SAQ|6–7|—|P|
+|318|6|6|S6|p2-27-S6|7ed7d9e5cce0edcd|SAQ|6–7|—|P|
+|319|7|7|S7|p2-27-S7|4174ca9bb638691e|SAQ|6–7|—|P|
+|320|8|8|S8|p2-27-S8|a6b942c7b53a2c64|SAQ|6–7|—|P|
+|321|9|9|S9A|p2-27-S9A|c4e8a9188d01472d|SAQ|6–7|—|P|
+|322|10|10|S9B|p2-27-S9B|6f0b7689be0cc701|SAQ|6–7|—|P|
+|323|11|11|S10|p2-27-S10|23c6fa52c3f10ed0|SAQ|6–7|—|P|
+
+### 28 · orthomisc.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|324|1|1|S1|p2-28-S1|3d6579d577b41096|SAQ|6–7|—|P|
+|325|2|2|S2A|p2-28-S2A|3766ce1a8e003eac|SAQ|6–7|—|P|
+|326|3|3|S2B|p2-28-S2B|4b9f56777d61874c|SAQ|6–7|—|P|
+|327|4|4|S2C|p2-28-S2C|ad40453077c4a469|SAQ|6–7|—|P|
+|328|5|5|S2D|p2-28-S2D|0301033bf88f2a8c|SAQ|6–7|—|P|
+|329|6|6|S3A|p2-28-S3A|d002121e4e776a1d|SAQ|6–7|—|P|
+|330|7|7|S3B|p2-28-S3B|1850434ff031699d|SAQ|6–7|—|P|
+|331|8|8|S4|p2-28-S4|b2b90b2a5bcbea30|SAQ|6–7|—|P|
+|332|9|9|S5A|p2-28-S5A|767701656ec76fec|SAQ|6–7|—|P|
+|333|10|10|S5B|p2-28-S5B|4e0c6cb285fce9d4|SAQ|6–7|—|P|
+|334|11|11|S6|p2-28-S6|adc5881e841ddf23|SAQ|6–7|—|P|
+|335|12|12|S7|p2-28-S7|3d1a55f40e2b20fb|SAQ|6–7|—|P|
+|336|13|13|S8|p2-28-S8|3ba8125261d4488c|SAQ|6–7|—|P|
+|337|14|14|S9|p2-28-S9|ce715ffe9edeee0d|SAQ|6–7|—|P|
+|338|15|15|S10|p2-28-S10|32763452ed5be374|SAQ|6–7|—|P|
+|339|16|16|S11|p2-28-S11|d030030dbf1eef2e|SAQ|6–7|—|P|
+|340|17|17|S12|p2-28-S12|b43378f4de769eea|SAQ|6–7|—|P|
+|341|18|18|S13|p2-28-S13|268537fe11a10ba4|SAQ|6–7|—|P|
+
+### 29 · anaesthesia.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|342|1|1|S1|p2-29-S1|3e8b4bb01784de10|SAQ|6–7|—|P|
+|343|2|2|S2|p2-29-S2|826dc9c5a659491b|SAQ|6–7|—|P|
+|344|3|3|S3|p2-29-S3|00f9ba637a0be010|SAQ|6–7|—|P|
+|345|4|4|S4A|p2-29-S4A|fe704a9db043c4a0|SAQ|6–7|—|P|
+|346|5|5|S4B|p2-29-S4B|258fe9c938019c4e|SAQ|6–7|—|P|
+|347|6|6|S5|p2-29-S5|4780299e3325ee7d|SAQ|6–7|—|P|
+|348|7|7|S6|p2-29-S6|a30b65fcf7d53e7f|SAQ|6–7|—|P|
+
+### 30 · oncology.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|349|1|1|S1|p2-30-S1|8d6686ac2a06d9b2|SAQ|6–7|—|P|
+|350|2|2|S2|p2-30-S2|84e54a346266e8ab|SAQ|6–7|—|P|
+|351|3|3|S3|p2-30-S3|1f2fca06ea9dea64|SAQ|6–7|—|P|
+|352|4|4|S4|p2-30-S4|ee376ac691b902f7|SAQ|6–7|—|P|
+|353|5|5|S5|p2-30-S5|52da392a9071ef31|SAQ|6–7|—|P|
+
+### 31 · radiology.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|354|1|1|S1|p2-31-S1|2ab8aabf02db97ac|SAQ|6–7|—|P|
+|355|2|2|S2|p2-31-S2|304ba6543c58c9c0|SAQ|6–7|—|P|
+|356|3|3|S3|p2-31-S3|a06bbe86a984fd55|SAQ|6–7|—|P|
+|357|4|4|S4|p2-31-S4|78ce3ac8d16017e8|SAQ|6–7|—|P|
+|358|5|5|S5|p2-31-S5|fa71684882fe1c3d|SAQ|6–7|—|P|
+|359|6|6|S6|p2-31-S6|00c2e679e36bea7a|SAQ|6–7|—|P|
+
+### 32 · aetcom.html
+
+|Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
+|---:|---:|---:|---|---|---|---|---|---|---|
+|360|1|1|S1|p2-32-S1|aa45bf427d2279b8|SAQ|6–7|—|A|
+|361|2|2|S2|p2-32-S2|478eb426d4954117|SAQ|6–7|—|A|
+|362|3|3|S3|p2-32-S3|6392d5df353dba56|SAQ|6–7|—|A|
+|363|4|4|S4|p2-32-S4|cdb7430d3915b110|SAQ|6–7|—|A|
+|364|5|5|V1|p2-32-V1|f97abb6432876c36|VSAQ|3|—|A|
+|365|6|6|V2|p2-32-V2|7afbfdf35a403885|VSAQ|3|—|A|
+|366|7|7|V3|p2-32-V3|48d42ac9d5c2b6c1|VSAQ|3|—|A|
+|367|8|8|V4|p2-32-V4|8cdf933dc5019b81|VSAQ|3|—|A|
+
+## Validation log · 30 December 2026
+
+Run in private scratch with Node v24.24.0 and the unmodified reader code. The baseline contains the pin. Candidate contains main at branch creation. Isolate contains candidate Paper II plus pinned theory.html. The sole proposed change is this register, which the importer does not read.
+
+```sh
+diff -qr baseline/paper2 candidate/paper2
+NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 NOTES_ROOT=$PWD/baseline node --test reader/app/{content,notes-release,ent}.test.cjs
+NOTES_ROOT=$PWD/candidate node --test reader/app/content.test.cjs
+NOTES_ROOT=$PWD/isolate node --test reader/app/content.test.cjs
+node check.cjs
+```
+
+- All 33 HTML files match. Baseline passed 11/11 including the exact manifest gate. Unmodified main failed 5/5 with unsupported font-weight in the Paper I input. Direct parsePage isolated it to theory.html. No validation rules were changed. The isolated Paper II run passed 5/5.
+- Temporary check.cjs used sources, parsePage, compile and verifyRelease. It compared the baseline and isolated chapter metadata and asset bytes, then sorted parsed group payloads by stored order to compare every question and reference with parsePage. No UID, legacy digest, mark, title, route, article, reference, category or SVG change. 32 chapters, 47 group pages, 367 nonempty imported articles, 367 unique UIDs, 367 index links, 363 distinct targets. All index links match the expected primary or reused entry at their exact positions. 746 local href occurrences passed static destination checks. 324 HTTPS occurrences were counted, not fetched.
+- No rendered, browser, device, theme, reading preference, Liquid Glass, pencil, highlight, annotation migration or live deployment checks. No medical changes to test. Future rewrites require new checks, especially for annotation offsets. The developer owns integration, release and live verification.
