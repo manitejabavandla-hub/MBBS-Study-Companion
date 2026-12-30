@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-6/60 chapters complete as drafts. 43/317 theory (0 L, 15 S, 28 V), 274 left. 2/9 embedded facts, 9 SVGs. Next 07 V1 auricular haematoma PDF p11 T3 ** NTRUHS Feb 2016. No approvals.
+6/60 chapters complete as drafts, 07 in progress. 44/317 theory (0 L, 15 S, 29 V), 273 left. 2/9 embedded facts, 9 SVGs. Next 07 V2 ear canal furuncle PDF p11 T0. No approvals.
+
+## 31 Dec 2026 • 07 ent-external-ear partial
+Base 463a8f04d1ef8dd3f2de0c5c9875391416fed339 → 266de94e3bbf3ef504d900f7769d703a51d039a9 verified exact readback. +1 VSAQ, no new diagrams or facts.
+- V1 ent-external-auricular-haematoma 3 marks, ENT-HAQ-12Year(3) PDF p11 T3 ** NTRUHS Feb 2016 once per checklist only. Dhingra 7 ch8 Haematoma of the auricle print 52/PDF 67, Logan Turner 11 Otological trauma drainage and compression 484/505. [MSD Professional May 2025](https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/how-to-do-ear-procedures/how-to-drain-an-auricular-hematoma) favours incision over aspiration alone. No Indian protocol verified.
+- Clinical self-check 1/1 mechanism, urgency, drainage and recurrence. Second editorial and safety check 1/1 scope, original wording and overlap. Independent medical, rights and faculty review pending.
+- Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9 node check.cjs parsePage and compile with fixture font/licence 08ca93d 15 → release 6ceb785 25 → base 43 → candidate 44 unique. Six earlier chapters deep equal. Matching ID, marks and reference checked, no annotation shifts expected. node --test app/ent.test.cjs 4/4 both runs (fixture tests). Chromium executable missing /usr/lib/chromium/chromium, narrow clipping and device views untested. Root AGENTS.md and HANDOVER.md returned 404. Release unchanged.
 
 ## 31 Dec 2026 • 06 ent-vestibular-disorders 3/3
 Base 4c6220413f08003545925c23248e4fc82a1be720 → 73cc1f5e424943719792c179e73f9abfdc79d490 verified by exact readback. +1 SAQ and +2 VSAQs, no new diagrams or MCQs. ENT-HAQ-12Year(3) PDF p10, checklist provenance only. Dhingra 7 ch7 and Logan Turner 11 ch49 pages print/PDF.
