@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**30 December 2026 · content/surgery-paper-ii · Breast first pass complete**
+**31 December 2026 · content/surgery-paper-ii · Upper gastrointestinal essays complete**
+
+[Upper GI answers 6cce4a3e70f9d80d5fc2a20fd66886d50963be5d](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/6cce4a3e70f9d80d5fc2a20fd66886d50963be5d) follows ledger 0c5cbb00b936d8011158f5161649e7cea1a40a7d.
 
 [Breast answers 0693922de4355591db29fe160bdde0a0775d287c](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/0693922de4355591db29fe160bdde0a0775d287c) follows ledger 1d974324561da381a1259e0d58ef673d02b39947.
 
@@ -12,21 +14,52 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|3 of 32|
-|Imported entries|367|21|40 of 367|
-|Distinct answer targets|363|21|40 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|1 / 20 / 0|3 / 37 / 0|
+|Chapters|32|0|3 of 32|
+|Imported entries|367|3|43 of 367|
+|Distinct answer targets|363|3|43 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|3 / 0 / 0|6 / 37 / 0|
 |Reuse entries within Paper II|4|0|0 of 4 independently rewritten|
-|Answer SVGs|132|7 replacements|13|
-|Classification trees / flow blocks|240 / 214|8 / 1|18 / 5|
-|Tables|0|1|3|
-|Imported chapter reference sections|32|1 updated|40 answers mapped in 3 chapters|
+|Answer SVGs|132|3 new drawings|16|
+|Classification trees / flow blocks|240 / 214|3 / 2|21 / 7|
+|Tables|0|1|4|
+|Imported chapter reference sections|32|1 updated|43 answers mapped in 4 chapters|
 
-**Remaining** — 29 unfinished chapters. 323 primary targets (15/295/13) and four linked SAQ entries remain, 327 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 29 unfinished chapters. 320 primary targets (12/295/13) and four linked SAQ entries remain, 324 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Breast](breast.html) 21/21, following [Parathyroid and adrenals](parathyroid.html) 6/6 and [Thyroid](thyroid.html) 13/13. All 40 await retrospective and faculty review. Check head, ledger, activity and sources before each batch.
+**Last completed chapter** — [Breast](breast.html) 21/21, following [Parathyroid and adrenals](parathyroid.html) 6/6 and [Thyroid](thyroid.html) 13/13. Upper GI has 3/30 drafted. All 43 await retrospective and faculty review. Check head, ledger, activity and sources before each batch.
 
-**Next** — Chapter 27, PDF 28, [upper gastrointestinal L1](uppergi.html#L1), p2-04-L1, reader position 41. First enumerate causes and differential diagnosis of dysphagia. Then cover lower-third oesophageal cancer aetiopathogenesis, clinical presentation, investigations and treatment. Reconcile the chapter’s 23 rows and addition with 30 reader entries. Finish independent retrospective review and developer handover after the full paper.
+**Next** — Chapter 27, PDF 29, [reflux S4](uppergi.html#S4), p2-04-S4, reader 44. Pathogenesis, features, treatment and complications. Tier 3. Check the Barrett component separately (KNRUHS supplementary Jun 2025). Reconcile 23 source rows and addition with 30 entries. Retrospective pass and handover remain due after all chapters.
+
+## Upper gastrointestinal tract · chapter 27 · PDF 28
+
+Source positions 1–3 match local reader positions 1–3. Primary essays, 15 reader marks each. No vignette, OR or official essay split identified. NTRUHS dates are checklist associations awaiting original paper verification.
+
+|Position and UID|Parts checked in sequence|Priority and provenance|
+|---|---|---|
+|1 [p2-04-L1](uppergi.html#L1)|A causes and matched differentials of dysphagia, B lower-third cancer mechanism, presentation, tests and management. Distal narrowing sketch.|Tier 3, ★★★, Jul 2017 LAQ cluster. Dysphagia bundled.|
+|2 [p2-04-L2](uppergi.html#L2)|Perforation mechanism, clinical evolution, stabilisation, diagnostic and operative decisions, recovery and complications. Anterior bulb sketch.|Tier 3, ★★★. Jan 2018 component. Jan 2016 and Jan 2018 bleeding-ulcer parent dates do not establish separate perforation essays.|
+|3 [p2-04-L3](uppergi.html#L3)|A risks and precursors, B mechanisms, C features with separate 3-mark Sister Mary Joseph core, D staging and spread, E work-up and treatment. Invasion depth sketch.|Tier 1, ★★★★★, nodule label ★★★★. Aggregate Jan 2015 SAQ, Jan 2017, Jul 2018 and Jan 2020 LAQ. No independent year assigned to umbilical or ovarian deposits.|
+
+### Sources checked by UID
+
+Printed folios followed by PDF locations in parentheses. Sriram Bhat M, SRB’s Manual of Surgery, 6th ed. O’Connell PR, McCaskie AW and Sayers RD, editors, Bailey & Love’s Short Practice of Surgery, 28th ed., CRC Press, 2023. Living pages consulted 31 December 2026. Some online checks used indexed excerpts.
+
+- p2-04-L1 — dysphagia and oesophageal cancer. SRB ch 19, 779–780 (791–792), 795–796 (807–808), 798–801 (810–813). Bailey ch 66, 1107 (1128), 1122 (1143), 1136–1139 (1157–1160), 1143 (1164), 1146 (1167). [NICE NG83](https://www.nice.org.uk/guidance/ng83/chapter/Recommendations), [adenocarcinoma](https://www.esmo.org/guidelines/living-guidelines/esmo-living-guideline-gastric-and-oesophageal-cancer/management-of-local-and-locoregional-disease/management-of-local-and-locoregional-disease-goac), [squamous carcinoma](https://www.esmo.org/guidelines/living-guidelines/esmo-living-guideline-gastric-and-oesophageal-cancer/management-of-local-and-locoregional-disease/management-of-local-and-locoregional-disease-oscc).
+- p2-04-L2 — ulcer disease and perforation. SRB ch 20, 816 (828), 820 (832), 822–824 (834–836). Bailey ch 67, 1157 (1178), 1159 (1180), 1164–1165 (1185–1186). [World Society of Emergency Surgery ulcer guidelines, 2020](https://doi.org/10.1186/s13017-019-0283-9), [American College of Gastroenterology, H. pylori, 2024](https://gi.org/wp-content/uploads/2025/01/ACG-Hpylori-Guidelines-Highlights-2024-FINAL.pdf.pdf). Selective patch and strict criteria for observation.
+- p2-04-L3 — gastric cancer. SRB ch 20, 836–837 (848–849), 839–843 (851–855), 845 (857). Bailey ch 67, 1169–1171 (1190–1192), 1174–1177 (1195–1198). [NICE NG83](https://www.nice.org.uk/guidance/ng83/chapter/Recommendations), [adenocarcinoma](https://www.esmo.org/guidelines/living-guidelines/esmo-living-guideline-gastric-and-oesophageal-cancer/management-of-local-and-locoregional-disease/management-of-local-and-locoregional-disease-goac), [Pan-Asian adapted gastric cancer guidelines, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10937212/), [National Cancer Institute gastric cancer PDQ, staging](https://www.cancer.gov/types/stomach/hp/stomach-treatment-pdq), [Umbilical metastasis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4022570/), [US FDA, perioperative durvalumab, 2025](https://www.fda.gov/drugs/cancer-approvals/fda-approves-durvalumab-resectable-gastric-or-gastroesophageal-junction-adenocarcinoma). AJCC 8 pathological examples apply after upfront surgery. Confirm local drug availability and eligibility before release. US approval does not establish Indian indications.
+
+## Validation · upper gastrointestinal essays · 31 December 2026
+
+Checked branch and revision table, recent activity, handovers, reader, model and audit findings. No competing edit visible. All three private digests matched. Checked source scope first, then independently drafted and reviewed against previous answers and selected book pages. No matching normalised nine-word windows detected in essay bodies against sampled passages or legacy chapter in final scan. This limited check cannot establish rights.
+
+~~~sh
+NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 NOTES_ROOT=$PWD/baseline node --test reader/app/{content,ent,notes-release}.test.cjs
+for d in candidate ug/before ug/after; do NOTES_ROOT=$PWD/$d node --test reader/app/content.test.cjs; done
+(cd ug && python3 review.py && python3 draw.py && python3 narrow.py)
+node ug.cjs
+~~~
+
+Temporary fixtures and comparison scripts only. Manifest baseline 12/12. Main fixture 0/5 from the existing Paper I font-weight issue. With pinned Paper I, before and after each passed 5/5. Import comparison checked all 367 ledger identities, labels, marks, groups, order, compiled bodies and references, 367 index links, 363 distinct destinations, four reuses and 789 internal answer links. Only L1–L3 and chapter references changed in reader content. All 31 upper GI articles retained their markup. Checked nesting, anchors and selectable alternatives. Rendered surrogate SVGs at 320 and 660, inspected 320, checked text bounds at 320. Actual app themes, adjustable text, hand writing, device layouts and stylus untested. Retest highlights and offsets for all three UIDs. Faculty, commercial, publication and integration review pending.
 
 ## Source concordance · thyroid
 
@@ -177,7 +210,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|ee22459f613809544fcd1c1b967fc8fe381895a0|Release baseline. Main is 149 commits ahead with 23 changed files outside Paper II.|
 |dev/firebase-auth|66ade15ea89283dd7376823d4484a58cad904def|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|f7f921ca17b5756b4e338f652a897d74d535c006|Markup and tracking example only. Newer checkpoint reports 28 drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|5b9d2a1829fd3332e31a80d4baed9e17ee5ad270|Markup and tracking example only. Newer checkpoint reports 35 drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. Latest reader retains the surgery pin. Baseline uses the manifest ENT pin 6ceb78516ecfa00611cf1543b525e5987fa25955 and ophthalmology 657f89b0ceab45c93ef7c7644b251585d6e05eb3. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -263,7 +296,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |01|[thyroid.html](thyroid.html)|1–13|2/11/0|13|3|13|24 / 25|
 |02|[parathyroid.html](parathyroid.html)|14–19|0/6/0|6|2|6|25 / 26|
 |03|[breast.html](breast.html)|20–40|1/20/0|21|7|21|26 / 26|
-|04|[uppergi.html](uppergi.html)|41–70|3/27/0|30|12|0|27 / 28|
+|04|[uppergi.html](uppergi.html)|41–70|3/27/0|30|12|3|27 / 28|
 |05|[intestine.html](intestine.html)|71–81|0/11/0|11|5|0|28 / 31|
 |06|[obstruction.html](obstruction.html)|82–93|1/11/0|12|6|0|29 / 32|
 |07|[appendix.html](appendix.html)|94–97|1/3/0|4|4|0|30 / 33|
@@ -358,9 +391,9 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|41|1|1|L1|p2-04-L1|fd814a3c32d56179|LAQ|15|—|P|
-|42|2|2|L2|p2-04-L2|0b71aa851fa2cf44|LAQ|15|—|P|
-|43|3|3|L3|p2-04-L3|bf33582dc7efc6ec|LAQ|15|—|P|
+|41|1|1|L1|p2-04-L1|fd814a3c32d56179|LAQ|15|28 / 1 / L1|D|
+|42|2|2|L2|p2-04-L2|0b71aa851fa2cf44|LAQ|15|28 / 2 / L2|D|
+|43|3|3|L3|p2-04-L3|bf33582dc7efc6ec|LAQ|15|28 / 3 / L3|D|
 |44|4|4|S4|p2-04-S4|0d17cf71317571e2|SAQ|6–7|—|P|
 |45|5|5|S5|p2-04-S5|bcf7165707c4a529|SAQ|6–7|—|P|
 |46|6|6|S6|p2-04-S6|b2caee3bb98acf24|SAQ|6–7|—|P|
@@ -826,7 +859,7 @@ The source column holds the PDF page, sequence and original number when verified
 |366|7|7|V3|p2-32-V3|48d42ac9d5c2b6c1|VSAQ|3|—|A|
 |367|8|8|V4|p2-32-V4|8cdf933dc5019b81|VSAQ|3|—|A|
 
-## Validation · breast · 30 December 2026
+## Historical validation · breast · 30 December 2026
 
 The preceding chapter file and index matched main and the release pin. Checked recent heads, handovers, audit findings, model changes, open activity and the ledger. No competing content change observed. Verified all three private checksums, extracted requirements and read the relevant sections before drafting. Checked new content against old answers and selected source passages, including safety and omission checks. Some online checks used excerpts.
 
