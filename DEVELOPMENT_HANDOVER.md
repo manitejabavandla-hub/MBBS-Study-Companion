@@ -1,5 +1,11 @@
 # Development handover — 24 December 2026 IST
 
+## Surgery replacements · 31 December 2026 IST
+
+Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, Worker 7b0e976a Ready at 100%, Cloudflare build c55767da-76cd-4c92-8c44-46e1ba1184c5, reader 7e69e8dc3f3d3501. Previous Worker 56f06458. Set STUDENT_EDITION to c89b568e0f3d387128fe0fa22debcb6db17fc8aa (release/surgery-2026-12-31-102), matching notes-release.json. Keep this release as the baseline for further changes.
+Paper I selected 41 rewrites from 6d09e94d8d6053c145c358b15f1def52f1f87c15 (ch1–5 plus six entries in ch6 through 3D). Paper II selected 61 from a2db1db0ed88ca2f5696fc0190c4793bf409b0d9 (thyroid, parathyroid, breast, upper GI through S16B). Published only these rewrites and corresponding references, keeping original identifiers and order. 441 other Surgery answers, 45 ENT, 72 Ophthalmology unchanged. Verified 660 entry comparison and 45 local tests, hosted 66 chapters and 14 booklets / 561 pages, public login page. Signed-in annotation alignment after reflow and faculty review still pending. No changes to main, author branches or student data.
+
+
 ## ENT and Ophthalmology update · 31 December 2026 IST
 
 Reader 4816b1938ba6304e0da15f3a55d1275d233905fa on dev/reader-login. Cloudflare build dbb7adab-3906-43fc-8f5f-cebf65a7592e, Worker 56f06458 Ready 100%, prior 9c2b4c09. Reader 6893ac02fcdbfa61 has 66 chapters, 124 reading pages, 660 theory entries, 14 protected booklets and 561 PYQ pages.
