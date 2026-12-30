@@ -1,6 +1,14 @@
 # ENT theory • content/ent-theory
 
-2/60 chapters self-reviewed, 58 pending. 15/317 theory drafts (0 LAQ, 6 SAQ, 9 VSAQ), 302 pending. 1/9 embedded MCQ facts, 5 SVGs. Chapter 01 has 2 S, 6 V, 1 M, 3 figures. Chapter 02 has 4 S, 3 V, 2 figures. No faculty or commercial approvals. Next 03 Assessment of Hearing S1 tuning fork tests and significance.
+3/60 chapters drafted and self-checked. 57 pending. 25/317 theory drafts (0 LAQ, 8 SAQ, 17 VSAQ), 292 pending. 2/9 embedded MCQ facts, 8 SVGs. No faculty, commercial or release approvals. Last completed draft 03. Next 04 Hearing loss S1 classification, PDF p. 8. Do not conflate S1 with S2 management.
+
+|Chapter|S|V|Embedded|SVG|State|
+|---|---:|---:|---:|---:|---|
+|01 Ear anatomy|2|6|1|3|Legacy reviewed|
+|02 Hearing and balance|4|3|0|2|Legacy reviewed|
+|03 Assessment of hearing|2|8|1|3|New draft|
+
+03 content 29414d81acaeb866e6dd6b7bc2fa7f335d3a1af9 follows ledger fc52178cd8391f105464b7499b4087a2f96bb937. New answers independently checked against the test sections below. S2 uses ASHA symbols (1990) and threshold method (2005), V7 ASHA Newborn Hearing Screening (online), V6/V8 Onusko 2004, links in chapter. No drug regimens. Historical bedside tests are qualitative. Check masking, graph keys and tympanogram interpretation at faculty review. No substantive medical conflict identified in 01–03. Tuning fork SAQs Feb 2017 and Nov 2025 are distinct from Feb 2019 Gellé VSAQ. Bing is a component. Drum diagram has VSAQ history but remains S1. These are checklist reports only.
 
 ## Review history
 Initial 01 fd496542b3e9f25dcffee1c97ceef13c190e5264 and 02 9b5b9423933102df6a5b0489a48c8cd266bd244b. Prior retrospective d0b179346f87d40068caf450b64909cff120041a and notes 84051390e493ee74d289a0a1c2fb1d0ae113dcea retained in history. See STANDARDS.md and REFERENCES.md (old pagination, masking is D ch. 4 p. 24).
@@ -11,6 +19,8 @@ Reader acfc9aac6aa0729df6611087bcb14d49ee776e22 withdrew ENT theory. Manifest ee
 
 Local node --test app/ent.test.cjs passed 3/3. node check.cjs used actual parsePage and compile with temporary font fixture, checked imported identities, marks, references and unchanged article bytes through serialisation. python svg.py rendered isolated SVGs at 330/660 px with MuPDF. Narrow montage inspected. Chromium executable absent. Full release build, theme/device, print, stylus, navigation and annotation tests pending. Not integration approved.
 
+After 03 same commands passed for 25 unique answers with 3 reference sections and eight SVGs. python audit.py checked nesting and compared normalised ten-word sequences with extracted ear sections (D PDF 18–45, L 382–402). No matches detected in that limited check. Manual comparison still needed for publication. Test helpers temporary, outside repository. Reproduce with parsePage and compile on ENT paper, same file path, using a separate test font marker as in ent.test.cjs. Compare UID, anchor, route, marks, legacy and exact article/reference bytes across compiled JSON.
+
 ## Question ledger • 50-page PDF
 Private locator per item = chapter + PDF page + group and printed number. A denotes added. Refer to that exact stem for wording, variants and unabridged subparts. No third-party stems reproduced here. PDF pages in the 49-page file are one less for the opening chapters. L/S/V target 15/7/3 unless a printed value follows =. M is a separate fact without marks. LS, LSV and SV retain mixed headings pending individual resolution. SV needs a 7-mark answer with a 3-mark core. Reader only accepts one theory type per entry. Independent mixed filters or MCQs need developer metadata and routing support. Do not create duplicate answers.
  
@@ -19,10 +29,10 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 
 ### 01
 
-- p5 S1 T2*4 20,25 · ent-ear-drum [3–5+17/364–365]
-- p5 S2 T3*4 18 · ent-ear-cavity [5–7/365–367]
+- p5 S1 T2*4 20,25 · anatomy + labelled sketch · ent-ear-drum [3–5+17/364–365]
+- p5 S2 T3*4 18 · anatomy + medial wall surgery + sketch · ent-ear-cavity [5–7/365–367]
 - p5 V1 T3 18 · ent-ear-aditus [6–7/366]
-- p5 V2 T3 20 · ent-ear-muscles [8–9/366–367]
+- p5 V2 T3 20 · muscles/actions · ent-ear-muscles [8–9/366–367]
 - p5 V3 T3*3 24 · ent-ear-labyrinth [10–12/368]
 - p5 V4 T3 26 · ent-ear-cleft [5–10/365–367]
 - p5 V5 T3 25 · ent-ear-triangle [7/365–367]
@@ -35,35 +45,35 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 - p6 S2 T3 15 · ent-ear-pitch [17/370–372+NYU]
 - p6 S3 T2*3 19,26 · ent-ear-corti [15–17/370–372]
 - p6 S4 T2*3 19,26 · ent-ear-transformer [16–17/366–370]
-- p6 V1 T3 26 · ent-ear-vestibular-receptors [18–19/372–374]
+- p6 V1 T3 26 · both tests or structures · ent-ear-vestibular-receptors [18–19/372–374]
 - p6 V2 T3 17,25 · ent-ear-barany-mask [24/376–378]
 - p7 V3 T3 26 · ent-ear-otoconia [18–19/372–374]
 
 ### 03
 
-- p7 S1 T1*4 17,19,25
-- p7 S2 T3*3 20
-- p7 V1 T3 17,25
-- p7 V2 T3*2 17,25
-- p7 V3 T3*4 17,25
-- p7 V4 T2 19,25
-- p8 V5 T3*4 25
-- p8 V6 T3*4 25,26
-- p8 V7 T0 —
-- p8 V8 T3 25
-- p8 MA1 T3 25
+- p7 S1 T1*4 17,19,25 · method + significance · ent-hearing-fork-tests [23–25/376–377]
+- p7 S2 T3*3 20 · method + uses · ent-hearing-pure-tone [25–26/377–378]
+- p7 V1 T3 17,25 · ent-hearing-absolute-bone [24/376–378]
+- p7 V2 T3*2 17,25 · ent-hearing-weber [24/376–377]
+- p7 V3 T3*4 17,25 · ent-hearing-rinne [23–24/376–377]
+- p7 V4 T2 19,25 · both tests or structures · ent-hearing-gelle-bing [24–25/376–377]
+- p8 V5 T3*4 25 · ent-hearing-immittance [26–28/380–381]
+- p8 V6 T3*4 25,26 · ent-hearing-tympanometry [26–27/380–381]
+- p8 V7 T0 — · ent-hearing-oae [29–30/380–381]
+- p8 V8 T3 25 · ent-hearing-tympanograms [27–28/380–381]
+- p8 MA1 T3 25 · → ent-hearing-gelle-bing [427+430/435]
 
 ### 04
 
-- p8 S1 T2 24,26
-- p8 S2 T1*3 16,24,26
+- p8 S1 T2 24,26 · classification tree
+- p8 S2 T1*3 16,24,26 · account + treatment
 - p9 S3 T3*4 18,26
 - p9 S4 T3*4 26
 - p9 S5 T2*3 17,19
 - p9 SA1 T3 26 · CQ 56M amikacin, tinnitus, hearing loss, raised creatinine → cause/test/management
 - p9 V1 T1*4 16,18,24,26
 - p9 V2 T3 15
-- p9 V3 T0 —
+- p9 V3 T0 — · three definitions
 - p9 V4 T0*3 —
 
 ### 05
@@ -76,7 +86,7 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 
 ### 06
 
-- p10 S1 T1*4 21,25,26
+- p10 S1 T1*4 21,25,26 · account + treatment
 - p10 V1 T3 21,25,26
 - p10 V2 T0 —
 
@@ -85,12 +95,12 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 - p11 V1 T3*2 16
 - p11 V2 T0 —
 - p11 V3 T0*4 —
-- p11 V4 T3*4 17
-- p11 V5 T0*3 —
+- p11 V4 T3*4 17 · account + treatment
+- p11 V5 T0*3 — · account + treatment
 - p11 V6 T0 —
 - p11 V7 T0*4 —
 - p11 V8 T0 —
-- p11 V9 T3*3 24,26
+- p11 V9 T3*3 24,26 · management only
 - p11 V10 T3*2 26
 - p11 VA1 T3 21
 - p12 MA1 T3 25
@@ -100,22 +110,22 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 
 - p12 L1=3+3+3+3+3 T3*4 15,18 · cause/routes+risk/pathology/features+diagnosis/treatment
 - p12 L2 T1*3 17,20,24 · cause/mechanism/features/hearing tests/treatment
-- p12 V1 T1 17,20,24
+- p12 V1 T1 17,20,24 · management only
 - p12 VA1 T2 17,25
 
 ### 09
 
 - p13 L1 T3*4 18,25 · tubotympanic cause/mechanism/features/tests+treatment
 - p13 L2 T3*7 18 · atticoantral cause/mechanism/signs and symptoms/tests+treatment
-- p13 S1 T2 20,25
-- p13 S2 T3 20,25
-- p13 S3 T0*3 —
-- p13 V1 T3 25
+- p13 S1 T2 20,25 · definition + formation theories
+- p13 S2 T3 20,25 · classification tree
+- p13 S3 T0*3 — · account + treatment
+- p13 V1 T3 25 · types + significance
 
 ### 10
 
-- p14 S1 T3 20,26
-- p14 S2 T3*3 15,18,19,25
+- p14 S1 T3 20,26 · classification tree
+- p14 S2 T3*3 15,18,19,25 · cause or pathogenesis/features/management
 - p14 S3 T1*3 15,18,21
 - p14 V1 T3*3 20
 - p14 V2 T3*3 19
@@ -125,7 +135,7 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 ### 11
 
 - p15 LS1 T1*7 16,17,20,24,25,26 · cause/types/mechanism/features/differential+tests/treatment
-- p15 V1 T1 16,17,20,24,25,26
+- p15 V1 T1 16,17,20,24,25,26 · definition/signs/symptoms
 - p15 V2 T3 26
 - p15 V3 T3*3 26
 - p15 V4 T1*4 15,16,21,24,25
@@ -133,7 +143,7 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 ### 12
 
 - p15 S1 T3 25
-- p16 S2 T2*4 19,20,24,26
+- p16 S2 T2*4 19,20,24,26 · cause/features/diagnosis/management
 - p16 S3 T0*3 —
 - p16 V1 T3*3 18
 - p16 V2 T3 19,20,25
@@ -145,7 +155,7 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 
 - p16 LS1=3+3+3+3+3 T1*7 19,21,25 · cause/features/tests/diagnosis+treatment/acute vs chronic
 - p17 V1 T3 19,21,25
-- p17 V2 T1 19,21,25
+- p17 V2 T1 19,21,25 · management only
 
 ### 14
 
@@ -169,13 +179,13 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 
 ### 17
 
-- p18 S1 T3*3 25,26
-- p18 S2 T3*4 25,26
-- p18 S2 T3 24,26
+- p18 S1 T3*3 25,26 · causes
+- p18 S2 T3*4 25,26 · three referred causes
+- p18 S2 T3 24,26 · definition/types/causes
 
 ### 18
 
-- p19 S1 T3*3 15,24,26
+- p19 S1 T3*3 15,24,26 · anatomy + labelled sketch
 - p19 S2 T2*2 24,25
 - p19 S3=3/5 T3*4 24,26
 - p19 MA1 T3 25,26
@@ -192,20 +202,20 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 ### 20
 
 - p20 V1 T3*3 26
-- p20 V2 T0*2 —
+- p20 V2 T0*2 — · management only
 - p20 V3 T3*3 20
 
 ### 21
 
 - p20 L1 T2*4/3 26 · cause/types/features/management
 - p21 S1 T3 24,26
-- p21 S2 T0*3 —
+- p21 S2 T0*3 — · cause or pathogenesis/features/management
 - p21 S3 T3*4 17
-- p21 S4 T3*3 17
-- p21 V1 T2*4 24,25
-- p21 V2 T3*3 17
-- p21 V3 T3*3 17
-- p21 V4 T0*3 —
+- p21 S4 T3*3 17 · causes/treatment
+- p21 V1 T2*4 24,25 · verify Little area vs facial danger triangle
+- p21 V2 T3*3 17 · management only
+- p21 V3 T3*3 17 · management only
+- p21 V4 T0*3 — · management only
 
 ### 22
 
@@ -224,38 +234,38 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 
 - p23 S1 T2*3 18,21
 - p23 S2 T1*3 20,24,25
-- p23 S3=5 T1*4 19,20,25,26
+- p23 S3=5 T1*4 19,20,25,26 · cause or pathogenesis/features/management
 - p23 VA1 T1 16,25
 
 ### 25
 
-- p23 S1 T2*4 21,26
+- p23 S1 T2*4 21,26 · cause or pathogenesis/features/management
 - p23 S2 T3 25,26
-- p23 S3 T2 21,26
+- p23 S3 T2 21,26 · management only
 
 ### 26
 
-- p24 S1 T2*4 26
+- p24 S1 T2*4 26 · cause or pathogenesis/features/management
 - p24 S2 T3*4 26
 
 ### 27
 
 - p24 L1=5+5+5 T2*4 20,25,26 · causal mechanism/features/management
 - p24 L2=3+3+4+5 T2*3/4 20,25,26 · unilateral mass differential then ethmoidal mechanism/features/tests+management
-- p24 S1 T2*3 20,25,26
-- p25 S2 T3*4 25
-- p25 S3 T1*3 26
-- p25 S4=5/3 T2*4 20,25,26
-- p25 V1 T1 26
-- p25 V2 T1*4 26
+- p24 S1 T2*3 20,25,26 · causes/treatment
+- p25 S2 T3*4 25 · features/treatment
+- p25 S3 T1*3 26 · unilateral vs bilateral differential
+- p25 S4=5/3 T2*4 20,25,26 · paired comparison
+- p25 V1 T1 26 · causes
+- p25 V2 T1*4 26 · six causes
 - p25 V3 T0 —
 - p25 VA1 T3 20
 
 ### 28
 
 - p25 L1 T1*8 15,24,25 · 15/42/60 male variants → causes/mechanism/features/tests+management
-- p26 S1 T2*4 24,25
-- p26 S2 T1*3 15,24,25
+- p26 S1 T2*4 24,25 · sketch + clinical importance
+- p26 S2 T1*3 15,24,25 · tests + management
 - p26 V1 T2*4 24,25
 - p26 V2 T3 15
 - p26 V3 T3*2 24
@@ -263,40 +273,40 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 
 ### 29
 
-- p26 S1 T0*4 —
+- p26 S1 T0*4 — · types/causes/management
 - p26 S2 T3*3 24
 - p27 V1 T0 —
-- p27 V2 T0 —
+- p27 V2 T0 — · causes
 
 ### 30
 
-- p27 V1=5 T3 19
+- p27 V1=5 T3 19 · anatomy/functions
 - p27 V2=3 T3 19
 
 ### 31
 
-- p27 S1 T3 17
-- p27 S2 T1 17,26
+- p27 S1 T3 17 · pathogenesis/features/tests/treatment
+- p27 S2 T1 17,26 · cause or pathogenesis/features/management
 - p27 S3 T3*4 16,26
-- p27 S4 T2*4 17,24
-- p28 V1 T1 17,26
-- p28 V2 T2 17,24
-- p28 V3 T2 16,18,19
+- p27 S4 T2*4 17,24 · indications/complications
+- p28 V1 T1 17,26 · management only
+- p28 V2 T2 17,24 · principles/indications
+- p28 V3 T2 16,18,19 · complications only
 - p28 V4 T3*3 25
-- p28 V5 T3 19
-- p28 V6 T3 16,18,19
+- p28 V5 T3 19 · complications only
+- p28 V6 T3 16,18,19 · complications only
 - p28 V7 T3*3 18
 
 ### 32
 
-- p28 V1 T2*4 19,25
+- p28 V1 T2*4 19,25 · cause or pathogenesis/features/management
 - p28 V2 T0 —
-- p29 V3 T3*4 19
-- p29 VA1 T3 26
+- p29 V3 T3*4 19 · causes
+- p29 VA1 T3 26 · classification tree
 
 ### 33
 
-- p29 S1 T1*8 19,25
+- p29 S1 T1*8 19,25 · cause or pathogenesis/features/management
 - p29 S2=3 T3*2 20
 - p29 S3=3 T3*3 24
 
@@ -304,13 +314,13 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 
 - p29 V1 T3*4 21,24
 - p29 V2 T3*4 21,24
-- p29 V3 T0 —
+- p29 V3 T0 — · causes
 - p30 V4 T3*4 15
 
 ### 35
 
 - p30 V1 T0 —
-- p30 V2 T3*3 25
+- p30 V2 T3*3 25 · account + treatment
 
 ### 36
 
@@ -318,7 +328,7 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 
 ### 37
 
-- p30 S1 T2*3 25,26
+- p30 S1 T2*3 25,26 · anatomy + significance
 - p30 SA1 T3 25
 - p30 V1 T3*3 25
 - p31 V2 T2*3 25,26
@@ -328,14 +338,14 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 
 ### 38
 
-- p31 S1 T3*4 26
+- p31 S1 T3*4 26 · cause or pathogenesis/features/management
 - p31 S2=5/3 T1*4 17,21,24
 
 ### 39
 
 - p31 L1 T1*4 16,18,19,21,26 · aetiopathology/features/diagnosis+management
-- p32 S1 T1*3 16,18,19,21,26
-- p32 S2 T1 17,24,25,26
+- p32 S1 T1*3 16,18,19,21,26 · cause/features/diagnosis/management
+- p32 S2 T1 17,24,25,26 · cause or pathogenesis/features/management
 - p32 VA1 T3 26
 
 ### 40
@@ -346,8 +356,8 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 ### 41
 
 - p33 S1 T3 26
-- p33 S2 T3 24
-- p33 S3 T3*4 24
+- p33 S2 T3 24 · features/treatment
+- p33 S3 T3*4 24 · OR white membrane differential
 - p33 S4 T3*3 19
 - p33 S5 T3*4 26 · types/cardinal signs/complications
 - p33 V1 T3 26
@@ -360,8 +370,8 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 - p34 L1 T1 15,16,24,25 · trismus causes then quinsy mechanism/features/management
 - p34 L2 T3 15 · space anatomy then abscess mechanism/features/management
 - p34 S1 T3*4 26
-- p34 S2 T1*4 15,16,24,25
-- p34 S3 T3*4 15
+- p34 S2 T1*4 15,16,24,25 · definition/mechanism/features/management
+- p34 S3 T3*4 15 · cause/management/features
 - p34 S4 T3 18
 - p34 V1 T3 26
 - p35 V2 T1 15,16,24,25
@@ -372,7 +382,7 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 
 ### 43
 
-- p35 S1 T0 —
+- p35 S1 T0 — · causes
 - p35 S2=3/5 T0*3 —
 
 ### 44
@@ -383,7 +393,7 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 ### 45
 
 - p36 S1 T3 26
-- p36 S2 T3*3 25
+- p36 S2 T3*3 25 · paired comparison
 - p36 S3 T3*3 26
 - p36 S4 T0 —
 - p36 V1 T3 24,25
@@ -392,32 +402,32 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 
 ### 46
 
-- p37 S1 T3*4 20
+- p37 S1 T3*4 20 · features/treatment
 - p37 S2 T3 15,19
 - p37 S3=3/5 T3*4 18
-- p37 S4 T3 19
-- p37 SA1 T2 16,17
+- p37 S4 T3 19 · features only
+- p37 SA1 T2 16,17 · cause or pathogenesis/features/management
 - p37 VA1 T2 19,26
 - p37 MA1 T3 26
 
 ### 47
 
-- p38 S1 T2*7 15,25
+- p38 S1 T2*7 15,25 · definition/causes/features/management
 - p38 V1 T2*4 16,25
-- p38 V2 T2*3 15,25
+- p38 V2 T2*3 15,25 · definition/causes
 - p38 V3 T3 15,19
 - p38 V4 T3*4 15,25
 
 ### 48
 
 - p38 V1 T3 19,26
-- p38 V2 T3 16,19,26
+- p38 V2 T3 16,19,26 · causes
 - p39 V3 T3 19,26
 
 ### 49
 
-- p39 V1 T3*4 26
-- p39 V2 T2*3 16,25,26
+- p39 V1 T3*4 26 · pathogenesis/features/management/complications
+- p39 V2 T2*3 16,25,26 · pathology/management
 - p39 V3=3 T3 26
 - p39 V4=3 T3*4 26
 
@@ -425,8 +435,8 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 
 - p39 L1=15/5 T1 17,18,24 · cause/features/tests/treatment
 - p39 L2=3/5 T3 24
-- p40 L3 T2 17,18
-- p40 L4 T3 17,18
+- p40 L3 T2 17,18 · classification tree
+- p40 L4 T3 17,18 · management only
 - p40 L5 T2 17,18,24
 - p40 L6 T3*4 24
 
@@ -439,13 +449,13 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 ### 52
 
 - p41 L1 T1 15,16,17,18,20,25,26 · definition/types/indications/procedure+complications
-- p41 S1 T2 16,25
-- p41 S2 T1*4 15,17,18,20,26
+- p41 S1 T2 16,25 · postoperative care
+- p41 S2 T1*4 15,17,18,20,26 · indications/complications
 - p41 S3 T3*3 25
 
 ### 53
 
-- p41 S1 T3*3 16
+- p41 S1 T3*3 16 · account + treatment
 - p41 S2 T3*3 26
 
 ### 54
@@ -455,35 +465,35 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 - p42 V2 T3*4 15
 - p42 V3 T3 26
 - p42 V4 T0*4 —
-- p42 V5 T3*4 15
+- p42 V5 T3*4 15 · causes
 - p42 V6 T3 15
 - p42 V7 T2 24,25,26
 - p42 MA1 T3 25
 
 ### 55
 
-- p43 S1 T3*3 15
+- p43 S1 T3*3 15 · causes/treatment
 - p43 S2 T3 15
 
 ### 56
 
 - p43 S1 T2 15,19 · cricopharynx/oesophagus
-- p43 S2 T2*3 15,19
+- p43 S2 T2*3 15,19 · management only
 
 ### 57
 
-- p43 V1 T0*3 —
+- p43 V1 T0*3 — · definition/types/applications
 - p43 V2 T0 —
-- p43 V3 T3 24
+- p43 V3 T3 24 · complications only
 - p43 V4 T0 —
 - p44 V5 T0*4 —
 - p44 MA1 T3 26
 
 ### 58
 
-- p44 S1 T3*3 26
-- p44 S2=3 T3*2 25
-- p44 S3 T3*4 15,26
+- p44 S1 T3*3 26 · both views + drawings
+- p44 S2=3 T3*2 25 · causes
+- p44 S3 T3*4 15,26 · labelled view
 - p44 V1 T2*3/3 15,17 · midline/lateral
 - p44 V2 T3*4 17
 - p44 V3 T3*3 15
@@ -491,30 +501,30 @@ Each item gives T priority (0 = no appearance reported), * star count where pres
 
 ### 59
 
-- p45 S1 T3*4 16
+- p45 S1 T3*4 16 · indications/procedure/complications
 - p45 S2=3 T3*3 16,24
-- p45 S3 T2*4 15,18,19
-- p45 S4 T3*3 15,19
+- p45 S3 T2*4 15,18,19 · definition + cortical operation
+- p45 S4 T3*3 15,19 · complications only
 - p45 S5 T3*3 26
 - p45 S6 T3 18
 - p45 S7=3 T0*4 —
-- p45 S8 T3*4 20
-- p46 S9=3/5 T3*4 26
+- p45 S8 T3*4 20 · indications/procedure/complications
+- p46 S9=3/5 T3*4 26 · paired comparison
 - p46 S10 T3*3 15
 - p46 S11 T2 17,24
-- p46 S12 T3*4 24,26
-- p46 S13 T3*4 16
-- p46 S14 T3*3 15
-- p46 S15 T1*4 15,17,21,26
-- p46 S16 T2*3 21,25,26
-- p46 S17 T3*6 15
+- p46 S12 T3*4 24,26 · indications/contraindications
+- p46 S13 T3*4 16 · indications/contraindications/complications
+- p46 S14 T3*3 15 · indications/contraindications/complications
+- p46 S15 T1*4 15,17,21,26 · indications/complications
+- p46 S16 T2*3 21,25,26 · secondary vs reactionary + management
+- p46 S17 T3*6 15 · indications/complications
 
 ### 60
 
-- p47 SV1 T3 25
+- p47 SV1 T3 25 · types/advantages/disadvantages
 - p47 SV2 T3 24
 - p47 SV3 T2 17,18
-- p47 SV4 T3 21,24
+- p47 SV4 T3 21,24 · both unrelated topics
 - p47 SV5 T0 —
 - p47 SV6 T3*6 26
 - p47 SV7 T3 20
