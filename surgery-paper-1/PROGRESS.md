@@ -2,7 +2,49 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 30 December 2026 · Chapter 02
+## Current checkpoint · 31 December 2026 · Chapter 03
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 4b02a93c460284d9867bacc85fd5ec8734e97a4a. Remote blob 94065db31ccbb709ea10dc31f5c9a212637362ec verified byte for byte. Parent abc9e63f17a79437138881c790d5d29472ddfcee.
+
+Nutrition and acid–base balance complete in draft. Batch 1 chapter, 8 answers (0 LAQ, 7 SAQ, 1 VSAQ), 1 SVG and 4 HTML decision or classification figures, 2 tables. Cumulative 3/23 chapters, 22/176 reader entries (2/15 LAQ, 18/115 SAQ, 2/46 VSAQ), 5 inline SVG instances, 11 HTML-only figures and 10 tables. 20 chapters and 154 legacy entries remain. Keep the 14 additional HAQ locators separately tracked. Self-checked drafts 22. No faculty approvals or commercial clearance. Review question wording and compilation rights separately before publication. No integration or live release sign-off.
+
+Next is 04 Miscellaneous, HAQ PDF 7 item 1, p1-04-vsaq1, surgical audit cycle and steps.
+
+### Chapter 03 coverage and clinical checks
+
+Surgery HAQ 12 Year PDF 7 items 1, 2A, 2B, 3, 4A, 4B, 5, 6 in source order. No new exam years asserted. Retained mixed group provenance and legacy 6–7 labels in the inventory and visible summaries. Explicit reader answer depth 7 except 2A at 3. Category filtering can separate 2A from 2B. Keep the source sequence when presenting all questions. All eight entries require annotation regression checks.
+
+SRB’s Manual of Surgery 6th ed. printed 87–93 and 96–99 correspond to PDF 99–105 and 108–111. Bailey & Love’s Short Practice of Surgery 28th ed. CRC Press 2023 printed 11–13, 22, 329–340 and 891 correspond to PDF 32–34, 43, 350–361 and 912. Numbers below are printed. Bailey provides surgical context, including shock, nutritional losses and adrenal disease. Emergency regimens use the clinical sources below.
+
+- p1-03-saq1 · SRB 88, Bailey 334. Causes, clinical evolution and adult rescue. Use the Society threshold below 135 mmol/L in place of the narrower SRB threshold. ICMR 2022 describes weight-based infusion. The answer uses the Society 2022 monitored bolus pathway alone for severe symptoms. High-risk correction cap checked separately.
+- p1-03-vsaq2a · SRB 89, Bailey 334 and 891. Three-point core including safe replacement, NHS SPS.
+- p1-03-saq2b · SRB 89, Bailey 11–13 and 22. UK Kidney Association July 2026 adult pathway. Separated cardiac protection, shift, elimination and glucose surveillance. Calcium dose restricted to non-arrest, non-peri-arrest.
+- p1-03-saq3 · SRB 98–99, Bailey 338–340. NICE CG32, line safety, refeeding risk and transition.
+- p1-03-saq4a · SRB 91, Bailey 11–13. MSD Manual, gap, expected respiratory response and source control.
+- p1-03-saq4b · SRB 90, Bailey 891. MSD Manual, chloride depletion versus renal loss and endocrine causes.
+- p1-03-saq5 · SRB 97–98, Bailey 336–338. NICE CG32. New anterior schematic and paired comparison, Stamm and Witzel principles.
+- p1-03-saq6 · SRB 87–93, Bailey 22 and 329–334. NICE CG174. Site-specific losses and perioperative reassessment.
+
+- [ICMR 2022 · volume assessment](https://www.icmr.gov.in/icmrobject/custom_data/pdf/downloadable-books/STW_Vol_3_2022.pdf)
+- [Society for Endocrinology 2022 · emergency bolus pathway](https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf)
+- [UK Kidney Association July 2026 · adult hyperkalaemia](https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf)
+- [NHS SPS · acute hypokalaemia](https://sps.nhs.uk/articles/hypokalaemia/)
+- [NICE CG32 · nutrition support](https://www.nice.org.uk/guidance/cg32/resources/nutrition-supportfor-adults-oral-nutrition-support-enteral-tube-feeding-and-parenteralnutrition-pdf-975383198917)
+- [MSD Manual · metabolic acidosis](https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-acidosis)
+- [MSD Manual · metabolic alkalosis](https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-alkalosis?media=print)
+- [NICE CG174 · intravenous fluids](https://www.nice.org.uk/guidance/cg174/resources/intravenous-fluid-therapy-in-over-16s-in-hospital-35109752233669)
+- [Sodium correction limits in high-risk patients](https://pmc.ncbi.nlm.nih.gov/articles/PMC6297575/)
+
+### Validation for chapter 03
+
+Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Main d02f6489b676979e8aa37f87a232336c9beba363. ENT model 5b9d2a1829fd3332e31a80d4baed9e17ee5ad270. Audit findings only 87efba8f9b5d4ca19610f25c72b2119911b863a8. Handovers and manifest checked. Pin below is a reader reference, not evidence of production state.
+
+- NOTES_ROOT="$PWD" NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 node --test content.test.cjs ent.test.cjs notes-release.test.cjs — 12/12 on pin.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs — 9/9 unchanged reader tests on isolated candidate.
+- python build4.py and node v4.cjs — checked article counts, links, 176 imported identities including aliases, keys, titles, order and categories. Seven existing pin label differences unchanged. First shock title retained. All 22 other chapter objects unchanged. Compiled marks, answers and chapter references checked. No identical nine-word runs against corresponding prior answers after revision. This is a limited comparison, not rights clearance.
+- python render4.py — inspected isolated SVG at 310 px with currentColor resolved to black. No obvious clipping. Full browser, devices, reading modes, dark theme and annotation offsets untested. App team to review grouping and legacy 6–7 summary versus explicit 7 marks. No reader changes.
+
+## Historical checkpoint · 30 December 2026 · Chapter 02
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 72396cdd33084b5e4188f4d6e99fc167d9c2e580. Verified remote blob ffcda8149c43ebc27b852520214ce3f6f0986d83. Parent 1565d27ff1f90d2aa77f416b1efe612c0fd2a4b5.
 
@@ -151,14 +193,14 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-03-saq1|p1-ch3-p1-03-saq1|0fae6c882e83b058|SAQ 6–7|7 · 1 · SV|T3 / 3|Hyponatraemia — Causes, presentation, treatment|H
-2|p1-03-vsaq2a|p1-ch3-p1-03-vsaq2a|f4f50530583a22d2|VSAQ 3|7 · 2 · SV|T2 / 3|Hypokalaemia — A 3m, B separate|H
-3|p1-03-saq2b|p1-ch3-p1-03-saq2b|26d59a6e018b277d|SAQ 6–7|7 · 2 · SV|T2 / 3|Hyperkalaemia — A 3m, B separate|H
-4|p1-03-saq3|p1-ch3-p1-03-saq3|996044fd915908a7|SAQ 6–7|7 · 3 · SV|T1 / 4|Total parenteral nutrition|H
-5|p1-03-saq4a|p1-ch3-p1-03-saq4a|0d05dd8442e7c068|SAQ 6–7|7 · 4 · SV|T1 / 4|Metabolic acidosis — Separate A and B|H
-6|p1-03-saq4b|p1-ch3-p1-03-saq4b|c957058a27227ae6|SAQ 6–7|7 · 4 · SV|T1 / 4|Metabolic alkalosis — Separate A and B|H
-7|p1-03-saq5|p1-ch3-p1-03-saq5|de87cfebcc44a5f3|SAQ 6–7|7 · 5 · SV|N / 0|Feeding gastrostomy versus jejunostomy|H
-8|p1-03-saq6|p1-ch3-p1-03-saq6|b4b08aa8ba0b2491|SAQ 6–7|7 · 6 · SV|T1 / 4|Role of electrolyte balance in surgical practice|H
+1|p1-03-saq1|p1-ch3-p1-03-saq1|0fae6c882e83b058|SAQ 6–7|7 · 1 · SV|T3 / 3|Hyponatraemia — Causes, presentation, treatment|D
+2|p1-03-vsaq2a|p1-ch3-p1-03-vsaq2a|f4f50530583a22d2|VSAQ 3|7 · 2 · SV|T2 / 3|Hypokalaemia — A 3m, B separate|D
+3|p1-03-saq2b|p1-ch3-p1-03-saq2b|26d59a6e018b277d|SAQ 6–7|7 · 2 · SV|T2 / 3|Hyperkalaemia — A 3m, B separate|D
+4|p1-03-saq3|p1-ch3-p1-03-saq3|996044fd915908a7|SAQ 6–7|7 · 3 · SV|T1 / 4|Total parenteral nutrition|D
+5|p1-03-saq4a|p1-ch3-p1-03-saq4a|0d05dd8442e7c068|SAQ 6–7|7 · 4 · SV|T1 / 4|Metabolic acidosis — Separate A and B|D
+6|p1-03-saq4b|p1-ch3-p1-03-saq4b|c957058a27227ae6|SAQ 6–7|7 · 4 · SV|T1 / 4|Metabolic alkalosis — Separate A and B|D
+7|p1-03-saq5|p1-ch3-p1-03-saq5|de87cfebcc44a5f3|SAQ 6–7|7 · 5 · SV|N / 0|Feeding gastrostomy versus jejunostomy|D
+8|p1-03-saq6|p1-ch3-p1-03-saq6|b4b08aa8ba0b2491|SAQ 6–7|7 · 6 · SV|T1 / 4|Role of electrolyte balance in surgical practice|D
 
 ### 04 · Miscellaneous (10)
 
