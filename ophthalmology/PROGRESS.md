@@ -2,7 +2,17 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## 30 December 2026 IST · current checkpoint
+## 30 December 2026 IST · Chapter 4 SAQ 1
+
+Current checkpoint superseding earlier totals. 59/339 draft answers from 338 source questions in 24 chapters, 280 remaining. 6 LAQs, 28 SAQs and 25 VSAQ group entries. 30 inline SVGs and 15 tables. Chapters 1–3 drafted. Cornea 4/29. Previous head 8080d3aa51a1117cdc5ae305d0ca4c4278f5af38.
+
+- Added `oph-foundation-cornea-saq-1`, gross anatomy and layers, 7 marks. HAQ (3) PDF leaf 9, SAQs 1, three stars, Tier 3, MCQ evidence only. No historical SAQ appearance inferred. CSV index 57 shares the Chapter 1 stem. Retained its separate reserved ID here and preserved the later VSAQ.
+- Academic self-check against Khurana 6th ed. ch. 6 pp. 95–97 (PDF leaves 104–106) for dimensions, microscopic structure and six-layer convention, Parsons 23rd ed. ch. 12 PDF leaves 433–435 for shape, five classical layers, nutrition and innervation. Original section diagram. Faculty review pending.
+- Commercial review pending. Independently written and drawn. No clearance claimed.
+- Technical check with unchanged dev/reader-login 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9 parsePage in scratch. 59 unique question identities, last SAQ 7 marks. ENT model parsed 28. Four chapter containers with one reference section each. Earlier entries unchanged. SVG rendered with librsvg at 340 px. Chromium executable missing, device and live integration pending. No release change.
+- Next **Chapter 4 SAQ 2 — Add a note on hypopyon corneal ulcer** (`oph-cornea-hypopyon-care`, HAQ leaf 9). Append within the existing SAQ group, distinct from LAQ 2.
+
+## 30 December 2026 IST · earlier checkpoint
 
 This entry supersedes the historical counts and release assumptions below. Source file `ophthalmology/theory.html`. Chapter 4 batch baseline 657f89b0ceab45c93ef7c7644b251585d6e05eb3. Chapter 4 LAQs 1–3 ed878bf91450277f1e86f35a4f0506175302d2bc, verified by remote readback. Chapter 3 baseline 9a8b1691247cdb4bad1f66769da02c0a0375839f. Chapter 1 content 689c74427c494302e63ab96d2c2742ce82343d1b. Chapter 2 content 4512b94d558883d4585b392f355e86f1e8a81307. Chapter 3 content 2063a4c1cef1323402e14bc6dc39b0361e85f8b2. Verified by remote readback.
 
