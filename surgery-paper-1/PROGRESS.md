@@ -6,7 +6,15 @@ AI-assisted student revision notes — faculty review pending
 
 Branch `content/surgery-paper-i` · root `theory.html`. Documentation only. No new medical content commit. All 23 chapters remain open, 0 completed. Legacy inventory 176 entries (15 LAQ, 115 SAQ, 46 VSAQ by reader group). New answers 0, new figures 0, self-checked rewrites 0, faculty approvals 0. No integration, publication or commercial approval. No production verification. No annotations tested.
 
-Next is chapter 01, p1-01-laq1a, then the independent alternative p1-01-laq1b. Last completed chapter none. Hold substantive writing until both designated references are available. SRB’s Manual of Surgery, 6th edition searchable. No paired section review or guideline review yet for any ID. Obtain the designated second text. Check each command and subpart directly at its locator before drafting. Keep the exam walkthrough outside HTML.
+Next is chapter 01, p1-01-laq1a, then the independent alternative p1-01-laq1b. Last completed chapter none. Hold substantive writing until both designated references are available. SRB’s Manual of Surgery, 6th edition searchable. No paired section review or guideline review yet for any ID. Bailey & Love’s Short Practice of Surgery is the designated second text. Verify the supplied copy and edition before drafting. Check each command and subpart directly at its locator before drafting. Keep the exam walkthrough outside HTML.
+
+## Authoring order · 30 December 2026
+
+Use the 12-year Surgery HAQ for chapter sequence and the order of every question and its answer, including additions and variants. Do not sort by rating or exam frequency. Rechecked against Surgery-HAQ-12Year(4).pdf, byte-identical to the indexed (1) PDF. Use the HAQ for scope and sequence only. Verify facts independently with SRB and Bailey & Love. Use original phrasing and original diagrams.
+
+The intake ledger at 04f6fba137f05032af2b5b6e55bba8d2c971566d has been reordered. Chapter tables differing from the intake order are 06, 07, 08, 12, 14, 15, 16, 17, 18, 19, 21, 22, 23. Preserve split parts in letter order, including chapter 06 item 3 A, B, C, D. Keep both entries at chapter 22 item 1. Keep each additional item at its source position even if its category needs review. Python comparison against PDF text and pinned parsePage output verified all 174 ordered source coordinates, 176 existing IDs and their original positions, and all 14 additions. No answer or reader changes.
+
+For each chapter compare the authored HTML sequence with this ledger. The current reader compiles separate LAQ, SAQ and VSAQ groups. It retains question order within groups. Mixed-category interleaving will require an ordered view from the app developer using source order. Do not mislabel, collapse or renumber questions to simulate a combined view. Preserve all legacy keys and record moved entries for annotation checks.
 
 ## Baseline decisions
 
@@ -30,310 +38,310 @@ Private source Surgery-HAQ-12Year(1).pdf, SHA-256 a44a43549bfb2789c8f55d7b7e958c
 
 - H means legacy only, on hold for paired references. U means added source topic without a dedicated mapped entry, pending overlap, category, scope and marks checks. No new IDs allocated. All rows have unverified individual exam years, pending CQ verification, no paired medical citations, medical review pending and commercial clearance pending. No clear standalone CQ label identified. Never infer an exam year from a cluster. Retain original sessions in the private PDF until checked against original papers.
 - 160 numbered items across chapters 01–23 map to 176 IDs through alternatives and splits. 14 additional locators include 13 possible written topics and one MCQ-only fact. No claim of 190 separate theory questions. MCQ needs a separate importer type and route if exposed independently. Reader accepts only LAQ, SAQ and VSAQ. Do not convert MCQ to VSAQ.
-- Tables follow imported order. Group letters L/S/V identify the printed group, including mixed groups. Type and marks reflect the pinned reader. Generic SAQs target 7, historical splits retained. Combined 6/3 needs an extractable core. Review chapter 01 SAQ 6 (3 marks), chapter 05 item 1 (4+5+6 despite mixed header) and printed dual categories before edits. Preserve separate VSAQs and duplicate topics including 07/11 Marjolin and 06/21 Fournier. Chapters 18–21 shared with II, only Paper I targets in scope.
+- Tables follow the 12-year HAQ in printed sequence. Pin pos. records the original within-chapter reader position. Group letters L/S/V identify the printed group, including mixed groups. Type and marks reflect the pinned reader. Generic SAQs target 7, historical splits retained. Combined 6/3 needs an extractable core. Review chapter 01 SAQ 6 (3 marks), chapter 05 item 1 (4+5+6 despite mixed header) and printed dual categories before edits. Preserve separate VSAQs and duplicate topics including 07/11 Marjolin and 06/21 Fournier. Chapters 18–21 shared with II, only Paper I targets in scope.
 - Repeated source coordinates indicate split targets. L1 distinguishes first shock item from short 1. Chapter 02 skips 4. In 08 repeated 1 and 2 take suffix b on second occurrence. In 21 repeated 2 uses a then b. Suffixes distinguish occurrences only. A numbers are additions. Priority is source topic tier and star count, N means absent in the available survey, never proof of absence. Star counts apply to the source row, not necessarily every split. No estimated mark allocations.
 
 ### 01 · Shock and haemorrhage (9)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-01-laq1a|p1-ch1-p1-01-laq1a|1cdbe351899ff637|LAQ 15|5 · L1 · L|T1 / 4|Hypovolaemic shock — Definition and mechanism tree then mechanism, presentation, testing for volume loss and cause-specific care. Keep both options independent|H
-p1-01-laq1b|p1-ch1-p1-01-laq1b|f29217778ba0c23a|LAQ 15|5 · L1 · L|T1 / 4|Septic shock — Definition and mechanism tree then mechanism, presentation, cause-specific care for sepsis. Keep both options independent|H
-p1-01-saq1|p1-ch1-p1-01-saq1|e94920b2543ef787|SAQ 6–7|5 · 1 · SV|T2 / 0|Describe shock syndrome|H
-p1-01-saq2|p1-ch1-p1-01-saq2|607e0c0a2df0ad3e|SAQ 6–7|5 · 2 · SV|T2 / 4|Short note on septic shock|H
-p1-01-saq3|p1-ch1-p1-01-saq3|44152ac92296e830|SAQ 6–7|5 · 3 · SV|T1 / 4|Haemorrhage and haemorrhagic shock — Bleeding categories then mechanism and treatment|H
-p1-01-saq4|p1-ch1-p1-01-saq4|0ab481bda879f70b|SAQ 6–7|5 · 4 · SV|T3 / 0|Measuring central venous pressure — Measurement technique|H
-p1-01-saq5a|p1-ch1-p1-01-saq5a|c47ae3002d11215f|SAQ 6–7|5 · 5 · SV|T3 / 3|Systemic inflammatory response syndrome — Separate A and B|H
-p1-01-saq5b|p1-ch1-p1-01-saq5b|cced94ad9f5e9edf|SAQ 6–7|5 · 5 · SV|T3 / 3|Multiple organ dysfunction — Separate A and B|H
-p1-01-saq6|p1-ch1-p1-01-saq6|4ad9dc8b781dc917|SAQ 3|5 · 6 · SV|T1 / 3|Reactionary and secondary haemorrhage — A and B, 3m in SAQ group, preserve and flag|H
-—|—|—|MCQ|6 · A1 · MCQs — added topics|TIER 3-MCQ|Trauma airway priority|U
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-01-laq1a|p1-ch1-p1-01-laq1a|1cdbe351899ff637|LAQ 15|5 · L1 · L|T1 / 4|Hypovolaemic shock — Definition and mechanism tree then mechanism, presentation, testing for volume loss and cause-specific care. Keep both options independent|H
+2|p1-01-laq1b|p1-ch1-p1-01-laq1b|f29217778ba0c23a|LAQ 15|5 · L1 · L|T1 / 4|Septic shock — Definition and mechanism tree then mechanism, presentation, cause-specific care for sepsis. Keep both options independent|H
+3|p1-01-saq1|p1-ch1-p1-01-saq1|e94920b2543ef787|SAQ 6–7|5 · 1 · SV|T2 / 0|Describe shock syndrome|H
+4|p1-01-saq2|p1-ch1-p1-01-saq2|607e0c0a2df0ad3e|SAQ 6–7|5 · 2 · SV|T2 / 4|Short note on septic shock|H
+5|p1-01-saq3|p1-ch1-p1-01-saq3|44152ac92296e830|SAQ 6–7|5 · 3 · SV|T1 / 4|Haemorrhage and haemorrhagic shock — Bleeding categories then mechanism and treatment|H
+6|p1-01-saq4|p1-ch1-p1-01-saq4|0ab481bda879f70b|SAQ 6–7|5 · 4 · SV|T3 / 0|Measuring central venous pressure — Measurement technique|H
+7|p1-01-saq5a|p1-ch1-p1-01-saq5a|c47ae3002d11215f|SAQ 6–7|5 · 5 · SV|T3 / 3|Systemic inflammatory response syndrome — Separate A and B|H
+8|p1-01-saq5b|p1-ch1-p1-01-saq5b|cced94ad9f5e9edf|SAQ 6–7|5 · 5 · SV|T3 / 3|Multiple organ dysfunction — Separate A and B|H
+9|p1-01-saq6|p1-ch1-p1-01-saq6|4ad9dc8b781dc917|SAQ 3|5 · 6 · SV|T1 / 3|Reactionary and secondary haemorrhage — A and B, 3m in SAQ group, preserve and flag|H
+—|—|—|—|MCQ|6 · A1 · MCQs — added topics|TIER 3-MCQ|Trauma airway priority|U
 
 ### 02 · Blood transfusion (5)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-02-saq1|p1-ch2-p1-02-saq1|54f6b2001064ca6d|SAQ 6–7|6 · 1 · SV|T1 / 4|Blood transfusion principles, indications and complications — Principles, indications, complications including acute reaction 3m|H
-p1-02-saq2|p1-ch2-p1-02-saq2|243ea05496a28453|SAQ 6–7|6 · 2 · SV|T3 / 3|Fresh frozen plasma and cryoprecipitate — Plasma and cryoprecipitate|H
-p1-02-saq3|p1-ch2-p1-02-saq3|bcda2192b9e8f536|SAQ 6–7|6 · 3 · SV|T1 / 4|Massive blood transfusion and complications — Include complications|H
-p1-02-saq5|p1-ch2-p1-02-saq5|ef5351f45d63245c|SAQ 6–7|6 · 5 · SV|T3 / 0|Blood grouping and crossmatching|H
-p1-02-vsaq6|p1-ch2-p1-02-vsaq6|e50233fc5b0479dc|VSAQ 3|6 · 6 · SV|N / 0|Hyperbaric oxygen therapy|H
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-02-saq1|p1-ch2-p1-02-saq1|54f6b2001064ca6d|SAQ 6–7|6 · 1 · SV|T1 / 4|Blood transfusion principles, indications and complications — Principles, indications, complications including acute reaction 3m|H
+2|p1-02-saq2|p1-ch2-p1-02-saq2|243ea05496a28453|SAQ 6–7|6 · 2 · SV|T3 / 3|Fresh frozen plasma and cryoprecipitate — Plasma and cryoprecipitate|H
+3|p1-02-saq3|p1-ch2-p1-02-saq3|bcda2192b9e8f536|SAQ 6–7|6 · 3 · SV|T1 / 4|Massive blood transfusion and complications — Include complications|H
+4|p1-02-saq5|p1-ch2-p1-02-saq5|ef5351f45d63245c|SAQ 6–7|6 · 5 · SV|T3 / 0|Blood grouping and crossmatching|H
+5|p1-02-vsaq6|p1-ch2-p1-02-vsaq6|e50233fc5b0479dc|VSAQ 3|6 · 6 · SV|N / 0|Hyperbaric oxygen therapy|H
 
 ### 03 · Nutrition and acid–base balance (8)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-03-saq1|p1-ch3-p1-03-saq1|0fae6c882e83b058|SAQ 6–7|7 · 1 · SV|T3 / 3|Hyponatraemia — Causes, presentation, treatment|H
-p1-03-vsaq2a|p1-ch3-p1-03-vsaq2a|f4f50530583a22d2|VSAQ 3|7 · 2 · SV|T2 / 3|Hypokalaemia — A 3m, B separate|H
-p1-03-saq2b|p1-ch3-p1-03-saq2b|26d59a6e018b277d|SAQ 6–7|7 · 2 · SV|T2 / 3|Hyperkalaemia — A 3m, B separate|H
-p1-03-saq3|p1-ch3-p1-03-saq3|996044fd915908a7|SAQ 6–7|7 · 3 · SV|T1 / 4|Total parenteral nutrition|H
-p1-03-saq4a|p1-ch3-p1-03-saq4a|0d05dd8442e7c068|SAQ 6–7|7 · 4 · SV|T1 / 4|Metabolic acidosis — Separate A and B|H
-p1-03-saq4b|p1-ch3-p1-03-saq4b|c957058a27227ae6|SAQ 6–7|7 · 4 · SV|T1 / 4|Metabolic alkalosis — Separate A and B|H
-p1-03-saq5|p1-ch3-p1-03-saq5|de87cfebcc44a5f3|SAQ 6–7|7 · 5 · SV|N / 0|Feeding gastrostomy versus jejunostomy|H
-p1-03-saq6|p1-ch3-p1-03-saq6|b4b08aa8ba0b2491|SAQ 6–7|7 · 6 · SV|T1 / 4|Role of electrolyte balance in surgical practice|H
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-03-saq1|p1-ch3-p1-03-saq1|0fae6c882e83b058|SAQ 6–7|7 · 1 · SV|T3 / 3|Hyponatraemia — Causes, presentation, treatment|H
+2|p1-03-vsaq2a|p1-ch3-p1-03-vsaq2a|f4f50530583a22d2|VSAQ 3|7 · 2 · SV|T2 / 3|Hypokalaemia — A 3m, B separate|H
+3|p1-03-saq2b|p1-ch3-p1-03-saq2b|26d59a6e018b277d|SAQ 6–7|7 · 2 · SV|T2 / 3|Hyperkalaemia — A 3m, B separate|H
+4|p1-03-saq3|p1-ch3-p1-03-saq3|996044fd915908a7|SAQ 6–7|7 · 3 · SV|T1 / 4|Total parenteral nutrition|H
+5|p1-03-saq4a|p1-ch3-p1-03-saq4a|0d05dd8442e7c068|SAQ 6–7|7 · 4 · SV|T1 / 4|Metabolic acidosis — Separate A and B|H
+6|p1-03-saq4b|p1-ch3-p1-03-saq4b|c957058a27227ae6|SAQ 6–7|7 · 4 · SV|T1 / 4|Metabolic alkalosis — Separate A and B|H
+7|p1-03-saq5|p1-ch3-p1-03-saq5|de87cfebcc44a5f3|SAQ 6–7|7 · 5 · SV|N / 0|Feeding gastrostomy versus jejunostomy|H
+8|p1-03-saq6|p1-ch3-p1-03-saq6|b4b08aa8ba0b2491|SAQ 6–7|7 · 6 · SV|T1 / 4|Role of electrolyte balance in surgical practice|H
 
 ### 04 · Miscellaneous (10)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-04-vsaq1|p1-ch4-p1-04-vsaq1|a6c87c6988ad81c2|VSAQ 3|7 · 1 · V|T3 / 3|Surgical audit — Cycle and steps|H
-p1-04-vsaq2|p1-ch4-p1-04-vsaq2|a55c56039c0513c0|VSAQ 3|7 · 2 · V|T2 / 4|Perioperative care — Before, during and after operation|H
-p1-04-vsaq3|p1-ch4-p1-04-vsaq3|787f5ddcf808aea3|VSAQ 3|8 · 3 · V|T3 / 0|Analgesics in pain management|H
-p1-04-vsaq4|p1-ch4-p1-04-vsaq4|8ddd69f52d980394|VSAQ 3|8 · 4 · V|N / 0|Biomedical waste segregation|H
-p1-04-vsaq5|p1-ch4-p1-04-vsaq5|93579cfa73ee8307|VSAQ 3|8 · 5 · V|T3 / 0|Asepsis, antisepsis, sterilisation and disinfection — Both pairs of terms|H
-p1-04-vsaq6|p1-ch4-p1-04-vsaq6|688c86aa820e0656|VSAQ 3|8 · 6 · V|T1 / 3|Routes of nutritional support — Enteral routes including tube and both stomas, parenteral route|H
-p1-04-vsaq7|p1-ch4-p1-04-vsaq7|864a440cf8849195|VSAQ 3|8 · 7 · V|T2 / 0|Day care surgery — Definition, uses, types, eligibility, assessment, care and discharge|H
-p1-04-vsaq8|p1-ch4-p1-04-vsaq8|1811dcf6f55316fa|VSAQ 3|8 · 8 · V|T1 / 4|Triage|H
-p1-04-vsaq9|p1-ch4-p1-04-vsaq9|3eed56467bee7f64|VSAQ 3|8 · 9 · V|T1 / 3|Minimally invasive general surgery|H
-p1-04-vsaq10|p1-ch4-p1-04-vsaq10|3cae253e4758668e|VSAQ 3|8 · 10 · V|T2 / 4|Tissue typing and HLA|H
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-04-vsaq1|p1-ch4-p1-04-vsaq1|a6c87c6988ad81c2|VSAQ 3|7 · 1 · V|T3 / 3|Surgical audit — Cycle and steps|H
+2|p1-04-vsaq2|p1-ch4-p1-04-vsaq2|a55c56039c0513c0|VSAQ 3|7 · 2 · V|T2 / 4|Perioperative care — Before, during and after operation|H
+3|p1-04-vsaq3|p1-ch4-p1-04-vsaq3|787f5ddcf808aea3|VSAQ 3|8 · 3 · V|T3 / 0|Analgesics in pain management|H
+4|p1-04-vsaq4|p1-ch4-p1-04-vsaq4|8ddd69f52d980394|VSAQ 3|8 · 4 · V|N / 0|Biomedical waste segregation|H
+5|p1-04-vsaq5|p1-ch4-p1-04-vsaq5|93579cfa73ee8307|VSAQ 3|8 · 5 · V|T3 / 0|Asepsis, antisepsis, sterilisation and disinfection — Both pairs of terms|H
+6|p1-04-vsaq6|p1-ch4-p1-04-vsaq6|688c86aa820e0656|VSAQ 3|8 · 6 · V|T1 / 3|Routes of nutritional support — Enteral routes including tube and both stomas, parenteral route|H
+7|p1-04-vsaq7|p1-ch4-p1-04-vsaq7|864a440cf8849195|VSAQ 3|8 · 7 · V|T2 / 0|Day care surgery — Definition, uses, types, eligibility, assessment, care and discharge|H
+8|p1-04-vsaq8|p1-ch4-p1-04-vsaq8|1811dcf6f55316fa|VSAQ 3|8 · 8 · V|T1 / 4|Triage|H
+9|p1-04-vsaq9|p1-ch4-p1-04-vsaq9|3eed56467bee7f64|VSAQ 3|8 · 9 · V|T1 / 3|Minimally invasive general surgery|H
+10|p1-04-vsaq10|p1-ch4-p1-04-vsaq10|3cae253e4758668e|VSAQ 3|8 · 10 · V|T2 / 4|Tissue typing and HLA|H
 
 ### 05 · Wound healing and wound care (3)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-05-laq1|p1-ch5-p1-05-laq1|4c68769aad67fdbf|LAQ 15|9 · 1 · SV|T1 / 6|Classify wounds, describe the stages of healing and discuss factors affecting wound healing — Classification 4, phases 5, modifiers 6|H
-p1-05-saq2|p1-ch5-p1-05-saq2|64c0d3997dcfc6dd|SAQ 6–7|9 · 2 · SV|T2 / 3|Acute compartment syndrome|H
-p1-05-vsaq3|p1-ch5-p1-05-vsaq3|fffe8a0019bf7e39|VSAQ 3|9 · 3 · SV|T2 / 3|Keloid versus hypertrophic scar — Paired comparison|H
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-05-laq1|p1-ch5-p1-05-laq1|4c68769aad67fdbf|LAQ 15|9 · 1 · SV|T1 / 6|Classify wounds, describe the stages of healing and discuss factors affecting wound healing — Classification 4, phases 5, modifiers 6|H
+2|p1-05-saq2|p1-ch5-p1-05-saq2|64c0d3997dcfc6dd|SAQ 6–7|9 · 2 · SV|T2 / 3|Acute compartment syndrome|H
+3|p1-05-vsaq3|p1-ch5-p1-05-vsaq3|fffe8a0019bf7e39|VSAQ 3|9 · 3 · SV|T2 / 3|Keloid versus hypertrophic scar — Paired comparison|H
 
 ### 06 · Surgical infections (20)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-06-laq1|p1-ch6-p1-06-laq1|7a59d57273854e38|LAQ 15 / 6|9 · 1 · SV|T1 / 4|Tetanus — Cause, MOI, presentation, care, complications|H
-p1-06-saq3a|p1-ch6-p1-06-saq3a|2074b0a802963577|SAQ 6–7|9 · 3 · SV|T1 / 5|Pyogenic abscess — A/B/C/D split, C 3m, D technique|H
-p1-06-saq3b|p1-ch6-p1-06-saq3b|1e99600e579b6ec8|SAQ 6–7|9 · 3 · SV|T1 / 5|Cold abscess — A/B/C/D split, C 3m, D technique|H
-p1-06-saq3d|p1-ch6-p1-06-saq3d|e2a4021954c54440|SAQ 6–7|9 · 3 · SV|T1 / 5|Hilton’s method of abscess drainage — A/B/C/D split, C 3m, D technique|H
-p1-06-saq4|p1-ch6-p1-06-saq4|559196809f1ae962|SAQ 6–7|9 · 4 · SV|T1 / 6|Carbuncle — Cause and mechanism, findings, treatment|H
-p1-06-saq6|p1-ch6-p1-06-saq6|c13d009ac4730c83|SAQ 6 / 3|10 · 6 · SV|T3 / 3|Necrotising fasciitis|H
-p1-06-saq7|p1-ch6-p1-06-saq7|6f0021ecf4985c0b|SAQ 6–7|10 · 7 · SV|T3 / 2|Surgical site infection and PIRO — Verify requested PIRO attribution|H
-p1-06-saq8|p1-ch6-p1-06-saq8|2f0c423203644d07|SAQ 6–7|10 · 8 · SV|T2 / 3|Gas gangrene — Definition, causes, types, process, findings, diagnosis, care|H
-p1-06-saq11|p1-ch6-p1-06-saq11|e626a10e1f80e96e|SAQ 6–7|10 · 11 · SV|N / 4|Mycetoma foot|H
-p1-06-saq12|p1-ch6-p1-06-saq12|b89086082b639a83|SAQ 6–7|10 · 12 · SV|N / 0|Onychocryptosis|H
-p1-06-saq14|p1-ch6-p1-06-saq14|5c19b40309f14270|SAQ 6–7|10 · 14 · SV|T2 / 4|Fournier’s gangrene|H
-p1-06-saq15|p1-ch6-p1-06-saq15|d57ba8ee4fcaf225|SAQ 6–7|10 · 15 · SV|T2 / 0|Direct and indirect traumatic gangrene|H
-p1-06-saq16|p1-ch6-p1-06-saq16|6c53ab085811d537|SAQ 6–7|10 · 16 · SV|N / 0|Hidradenitis suppurativa|H
-p1-06-vsaq2|p1-ch6-p1-06-vsaq2|6248b4376b43276d|VSAQ 3|9 · 2 · SV|T2 / 2|Cellulitis|H
-p1-06-vsaq3c|p1-ch6-p1-06-vsaq3c|f98498ad5baf7bd0|VSAQ 3|9 · 3 · SV|T1 / 5|Antibioma — A/B/C/D split, C 3m, D technique|H
-p1-06-vsaq5|p1-ch6-p1-06-vsaq5|e9813d0a8c91c663|VSAQ 3|9 · 5 · SV|T3 / 0|Erysipelas|H
-p1-06-vsaq9|p1-ch6-p1-06-vsaq9|688c6d95aa83898d|VSAQ 3|10 · 9 · SV|T3 / 3|Acute and chronic paronychia|H
-p1-06-vsaq10|p1-ch6-p1-06-vsaq10|39c280580d8555f7|VSAQ 3|10 · 10 · SV|T3 / 4|Felon|H
-p1-06-vsaq13|p1-ch6-p1-06-vsaq13|211f406a2e583b9b|VSAQ 3|10 · 13 · SV|T3 / 0|Standard precautions during surgery and HIV|H
-p1-06-vsaq17|p1-ch6-p1-06-vsaq17|ff67144385b5dfb3|VSAQ 3|10 · 17 · SV|T3 / 0|MRSA|H
-—|—|—|Unassigned|10 · A1 · SAQs & VSAQs|TIER 2|Cutaneous tuberculosis variant|U
-—|—|—|Unassigned|10 · A2 · SAQs & VSAQs|TIER 3|Collar-stud abscess|U
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-06-laq1|p1-ch6-p1-06-laq1|7a59d57273854e38|LAQ 15 / 6|9 · 1 · SV|T1 / 4|Tetanus — Cause, MOI, presentation, care, complications|H
+14|p1-06-vsaq2|p1-ch6-p1-06-vsaq2|6248b4376b43276d|VSAQ 3|9 · 2 · SV|T2 / 2|Cellulitis|H
+2|p1-06-saq3a|p1-ch6-p1-06-saq3a|2074b0a802963577|SAQ 6–7|9 · 3 · SV|T1 / 5|Pyogenic abscess — A/B/C/D split, C 3m, D technique|H
+3|p1-06-saq3b|p1-ch6-p1-06-saq3b|1e99600e579b6ec8|SAQ 6–7|9 · 3 · SV|T1 / 5|Cold abscess — A/B/C/D split, C 3m, D technique|H
+15|p1-06-vsaq3c|p1-ch6-p1-06-vsaq3c|f98498ad5baf7bd0|VSAQ 3|9 · 3 · SV|T1 / 5|Antibioma — A/B/C/D split, C 3m, D technique|H
+4|p1-06-saq3d|p1-ch6-p1-06-saq3d|e2a4021954c54440|SAQ 6–7|9 · 3 · SV|T1 / 5|Hilton’s method of abscess drainage — A/B/C/D split, C 3m, D technique|H
+5|p1-06-saq4|p1-ch6-p1-06-saq4|559196809f1ae962|SAQ 6–7|9 · 4 · SV|T1 / 6|Carbuncle — Cause and mechanism, findings, treatment|H
+16|p1-06-vsaq5|p1-ch6-p1-06-vsaq5|e9813d0a8c91c663|VSAQ 3|9 · 5 · SV|T3 / 0|Erysipelas|H
+6|p1-06-saq6|p1-ch6-p1-06-saq6|c13d009ac4730c83|SAQ 6 / 3|10 · 6 · SV|T3 / 3|Necrotising fasciitis|H
+7|p1-06-saq7|p1-ch6-p1-06-saq7|6f0021ecf4985c0b|SAQ 6–7|10 · 7 · SV|T3 / 2|Surgical site infection and PIRO — Verify requested PIRO attribution|H
+8|p1-06-saq8|p1-ch6-p1-06-saq8|2f0c423203644d07|SAQ 6–7|10 · 8 · SV|T2 / 3|Gas gangrene — Definition, causes, types, process, findings, diagnosis, care|H
+17|p1-06-vsaq9|p1-ch6-p1-06-vsaq9|688c6d95aa83898d|VSAQ 3|10 · 9 · SV|T3 / 3|Acute and chronic paronychia|H
+18|p1-06-vsaq10|p1-ch6-p1-06-vsaq10|39c280580d8555f7|VSAQ 3|10 · 10 · SV|T3 / 4|Felon|H
+9|p1-06-saq11|p1-ch6-p1-06-saq11|e626a10e1f80e96e|SAQ 6–7|10 · 11 · SV|N / 4|Mycetoma foot|H
+10|p1-06-saq12|p1-ch6-p1-06-saq12|b89086082b639a83|SAQ 6–7|10 · 12 · SV|N / 0|Onychocryptosis|H
+19|p1-06-vsaq13|p1-ch6-p1-06-vsaq13|211f406a2e583b9b|VSAQ 3|10 · 13 · SV|T3 / 0|Standard precautions during surgery and HIV|H
+11|p1-06-saq14|p1-ch6-p1-06-saq14|5c19b40309f14270|SAQ 6–7|10 · 14 · SV|T2 / 4|Fournier’s gangrene|H
+12|p1-06-saq15|p1-ch6-p1-06-saq15|d57ba8ee4fcaf225|SAQ 6–7|10 · 15 · SV|T2 / 0|Direct and indirect traumatic gangrene|H
+13|p1-06-saq16|p1-ch6-p1-06-saq16|6c53ab085811d537|SAQ 6–7|10 · 16 · SV|N / 0|Hidradenitis suppurativa|H
+20|p1-06-vsaq17|p1-ch6-p1-06-vsaq17|ff67144385b5dfb3|VSAQ 3|10 · 17 · SV|T3 / 0|MRSA|H
+—|—|—|—|Unassigned|10 · A1 · SAQs & VSAQs|TIER 2|Cutaneous tuberculosis variant|U
+—|—|—|—|Unassigned|10 · A2 · SAQs & VSAQs|TIER 3|Collar-stud abscess|U
 
 ### 07 · Ulcer (5)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-07-laq1|p1-ch7-p1-07-laq1|991cbe2af1e5f33c|LAQ 15|11 · 1 · LSV|T2 / 4|Ulcer classification, diabetic foot and Amit Jain’s classification — Definition and types, diabetic foot mechanism, presentation, tests, care, Amit Jain classification 3m|H
-p1-07-saq3|p1-ch7-p1-07-saq3|e18ad7615afc715c|SAQ 6–7|11 · 3 · LSV|T3 / 0|Pressure sore and skin care|H
-p1-07-saq4|p1-ch7-p1-07-saq4|8eb50d67b07c29cf|SAQ 6–7|11 · 4 · LSV|T3 / 5|Marjolin’s ulcer|H
-p1-07-saq5|p1-ch7-p1-07-saq5|d613067c54bb8c79|SAQ 6–7|11 · 5 · LSV|N / 0|Maggot therapy|H
-p1-07-vsaq2|p1-ch7-p1-07-vsaq2|affd101ff41c8a38|VSAQ 3|11 · 2 · LSV|T1 / 0|Trophic ulcer|H
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-07-laq1|p1-ch7-p1-07-laq1|991cbe2af1e5f33c|LAQ 15|11 · 1 · LSV|T2 / 4|Ulcer classification, diabetic foot and Amit Jain’s classification — Definition and types, diabetic foot mechanism, presentation, tests, care, Amit Jain classification 3m|H
+5|p1-07-vsaq2|p1-ch7-p1-07-vsaq2|affd101ff41c8a38|VSAQ 3|11 · 2 · LSV|T1 / 0|Trophic ulcer|H
+2|p1-07-saq3|p1-ch7-p1-07-saq3|e18ad7615afc715c|SAQ 6–7|11 · 3 · LSV|T3 / 0|Pressure sore and skin care|H
+3|p1-07-saq4|p1-ch7-p1-07-saq4|8eb50d67b07c29cf|SAQ 6–7|11 · 4 · LSV|T3 / 5|Marjolin’s ulcer|H
+4|p1-07-saq5|p1-ch7-p1-07-saq5|d613067c54bb8c79|SAQ 6–7|11 · 5 · LSV|N / 0|Maggot therapy|H
 
 ### 08 · Arterial diseases and vascular lesions (11)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-08-laq1|p1-ch8-p1-08-laq1|804ad4805fe78a74|LAQ 15 / 6|11 · 1 · SV|T2 / 6|Thromboangiitis obliterans — Cause, features, process, workup, treatment|H
-p1-08-saq2|p1-ch8-p1-08-saq2|438510d6dbfe7001|SAQ 6–7|11 · 2 · SV|N / 3|Acute lower limb ischaemia — Causes, findings, tests, treatment|H
-p1-08-saq1b|p1-ch8-p1-08-saq1b|fb126f11ff9b42db|SAQ 6–7|12 · 1b · SV|T1 / 0|Intermittent claudication|H
-p1-08-saq2b|p1-ch8-p1-08-saq2b|e091ce400f165303|SAQ 6–7|12 · 2b · SV|T3 / 0|Thoracic outlet syndrome|H
-p1-08-saq3|p1-ch8-p1-08-saq3|c2dec1d63b963049|SAQ 6–7|12 · 3 · SV|N / 0|Digital subtraction angiography|H
-p1-08-saq4|p1-ch8-p1-08-saq4|6767791b72efcf55|SAQ 6–7|12 · 4 · SV|T2 / 4|Raynaud phenomenon|H
-p1-08-saq5|p1-ch8-p1-08-saq5|00195c988bce5ba3|SAQ 6–7|12 · 5 · SV|T2 / 3|Aneurysms and abdominal aortic aneurysm — Types, causes and mechanism, abdominal aortic features and care, complications|H
-p1-08-saq7|p1-ch8-p1-08-saq7|14cb05ab5c95b48d|SAQ 6–7|12 · 7 · SV|T2 / 2|Haemangioma — Types, distinction, treatment, paired capillary vs cavernous|H
-p1-08-saq9|p1-ch8-p1-08-saq9|740970eb3a8c25ac|SAQ 6–7|12 · 9 · SV|T3 / 0|Branham’s sign|H
-p1-08-vsaq6|p1-ch8-p1-08-vsaq6|c165479f67e86be1|VSAQ 3|12 · 6 · SV|N / 5|Ainhum|H
-p1-08-vsaq8|p1-ch8-p1-08-vsaq8|547b05b8481c540a|VSAQ 3|12 · 8 · SV|N / 0|Hamartoma|H
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-08-laq1|p1-ch8-p1-08-laq1|804ad4805fe78a74|LAQ 15 / 6|11 · 1 · SV|T2 / 6|Thromboangiitis obliterans — Cause, features, process, workup, treatment|H
+2|p1-08-saq2|p1-ch8-p1-08-saq2|438510d6dbfe7001|SAQ 6–7|11 · 2 · SV|N / 3|Acute lower limb ischaemia — Causes, findings, tests, treatment|H
+3|p1-08-saq1b|p1-ch8-p1-08-saq1b|fb126f11ff9b42db|SAQ 6–7|12 · 1b · SV|T1 / 0|Intermittent claudication|H
+4|p1-08-saq2b|p1-ch8-p1-08-saq2b|e091ce400f165303|SAQ 6–7|12 · 2b · SV|T3 / 0|Thoracic outlet syndrome|H
+5|p1-08-saq3|p1-ch8-p1-08-saq3|c2dec1d63b963049|SAQ 6–7|12 · 3 · SV|N / 0|Digital subtraction angiography|H
+6|p1-08-saq4|p1-ch8-p1-08-saq4|6767791b72efcf55|SAQ 6–7|12 · 4 · SV|T2 / 4|Raynaud phenomenon|H
+7|p1-08-saq5|p1-ch8-p1-08-saq5|00195c988bce5ba3|SAQ 6–7|12 · 5 · SV|T2 / 3|Aneurysms and abdominal aortic aneurysm — Types, causes and mechanism, abdominal aortic features and care, complications|H
+10|p1-08-vsaq6|p1-ch8-p1-08-vsaq6|c165479f67e86be1|VSAQ 3|12 · 6 · SV|N / 5|Ainhum|H
+8|p1-08-saq7|p1-ch8-p1-08-saq7|14cb05ab5c95b48d|SAQ 6–7|12 · 7 · SV|T2 / 2|Haemangioma — Types, distinction, treatment, paired capillary vs cavernous|H
+11|p1-08-vsaq8|p1-ch8-p1-08-vsaq8|547b05b8481c540a|VSAQ 3|12 · 8 · SV|N / 0|Hamartoma|H
+9|p1-08-saq9|p1-ch8-p1-08-saq9|740970eb3a8c25ac|SAQ 6–7|12 · 9 · SV|T3 / 0|Branham’s sign|H
 
 ### 09 · Venous diseases (5)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-09-laq1|p1-ch9-p1-09-laq1|39a9253ed7207748|LAQ 15|13 · 1 · LS|T1 / 6|Varicose veins of the lower limb — Definition and full CEAP, anatomy, mechanism, presentation, tests and care, complications|H
-p1-09-saq2|p1-ch9-p1-09-saq2|e0ba5cc734b33185|SAQ 6–7|13 · 2 · LS|T2 / 4|Deep vein thrombosis — Features, therapy, prevention|H
-p1-09-saq3|p1-ch9-p1-09-saq3|55432382a5a61aec|SAQ 6–7|13 · 3 · LS|T3 / 0|Venous ulcer|H
-p1-09-vsaq4|p1-ch9-p1-09-vsaq4|de7ebe18b9c2344a|VSAQ 3|13 · 4 · LS|T3 / 0|Bisgaard’s method for venous ulcer|H
-p1-09-vsaq5|p1-ch9-p1-09-vsaq5|cc456d8cd741aa2b|VSAQ 3|13 · 5 · LS|T3 / 3|Venesection|H
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-09-laq1|p1-ch9-p1-09-laq1|39a9253ed7207748|LAQ 15|13 · 1 · LS|T1 / 6|Varicose veins of the lower limb — Definition and full CEAP, anatomy, mechanism, presentation, tests and care, complications|H
+2|p1-09-saq2|p1-ch9-p1-09-saq2|e0ba5cc734b33185|SAQ 6–7|13 · 2 · LS|T2 / 4|Deep vein thrombosis — Features, therapy, prevention|H
+3|p1-09-saq3|p1-ch9-p1-09-saq3|55432382a5a61aec|SAQ 6–7|13 · 3 · LS|T3 / 0|Venous ulcer|H
+4|p1-09-vsaq4|p1-ch9-p1-09-vsaq4|de7ebe18b9c2344a|VSAQ 3|13 · 4 · LS|T3 / 0|Bisgaard’s method for venous ulcer|H
+5|p1-09-vsaq5|p1-ch9-p1-09-vsaq5|cc456d8cd741aa2b|VSAQ 3|13 · 5 · LS|T3 / 3|Venesection|H
 
 ### 10 · Lymphatics (5)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-10-saq1|p1-ch10-p1-10-saq1|b0ac246eb6cde465|SAQ 6–7|13 · 1 · SV|T3 / 4|Lymphoedema — Types, causes, findings, treatment|H
-p1-10-saq2|p1-ch10-p1-10-saq2|1ecc6bfc955da4e4|SAQ 6–7|13 · 2 · SV|T3 / 5|Hodgkin lymphoma|H
-p1-10-saq3|p1-ch10-p1-10-saq3|fd1cbb700e5d2db6|SAQ 6–7|13 · 3 · SV|T3 / 0|Non-Hodgkin lymphoma|H
-p1-10-saq4|p1-ch10-p1-10-saq4|cd0b8309e332315a|SAQ 6–7|14 · 4 · SV|T3 / 0|Endemic elephantiasis — Surgical focus|H
-p1-10-vsaq5|p1-ch10-p1-10-vsaq5|156faf34735e370a|VSAQ 3|14 · 5 · SV|N / 0|Chyluria|H
-—|—|—|Unassigned|14 · A1 · SAQs & VSAQs|TIER 3|Enlarged nodes|U
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-10-saq1|p1-ch10-p1-10-saq1|b0ac246eb6cde465|SAQ 6–7|13 · 1 · SV|T3 / 4|Lymphoedema — Types, causes, findings, treatment|H
+2|p1-10-saq2|p1-ch10-p1-10-saq2|1ecc6bfc955da4e4|SAQ 6–7|13 · 2 · SV|T3 / 5|Hodgkin lymphoma|H
+3|p1-10-saq3|p1-ch10-p1-10-saq3|fd1cbb700e5d2db6|SAQ 6–7|13 · 3 · SV|T3 / 0|Non-Hodgkin lymphoma|H
+4|p1-10-saq4|p1-ch10-p1-10-saq4|cd0b8309e332315a|SAQ 6–7|14 · 4 · SV|T3 / 0|Endemic elephantiasis — Surgical focus|H
+5|p1-10-vsaq5|p1-ch10-p1-10-vsaq5|156faf34735e370a|VSAQ 3|14 · 5 · SV|N / 0|Chyluria|H
+—|—|—|—|Unassigned|14 · A1 · SAQs & VSAQs|TIER 3|Enlarged nodes|U
 
 ### 11 · Skin tumours (5)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-11-laq1|p1-ch11-p1-11-laq1|a26428cddeca3d32|LAQ 15|14 · 1 · SV|T1 / 4|Malignant melanoma — Causes, presentation, management|H
-p1-11-saq2|p1-ch11-p1-11-saq2|6fbfdf81e34d90e0|SAQ 6 / 3|14 · 2 · SV|T3 / 3|Marjolin’s ulcer|H
-p1-11-saq3|p1-ch11-p1-11-saq3|e6040df29ac29657|SAQ 6 / 3|14 · 3 · SV|T1 / 4|Basal cell carcinoma|H
-p1-11-saq4|p1-ch11-p1-11-saq4|f2d7d3cd387c08f7|SAQ 6–7|14 · 4 · SV|T3 / 0|Premalignant conditions of skin|H
-p1-11-saq5|p1-ch11-p1-11-saq5|fc6f86c8e711997c|SAQ 6–7|14 · 5 · SV|T2 / 3|Cutaneous squamous cell carcinoma|H
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-11-laq1|p1-ch11-p1-11-laq1|a26428cddeca3d32|LAQ 15|14 · 1 · SV|T1 / 4|Malignant melanoma — Causes, presentation, management|H
+2|p1-11-saq2|p1-ch11-p1-11-saq2|6fbfdf81e34d90e0|SAQ 6 / 3|14 · 2 · SV|T3 / 3|Marjolin’s ulcer|H
+3|p1-11-saq3|p1-ch11-p1-11-saq3|e6040df29ac29657|SAQ 6 / 3|14 · 3 · SV|T1 / 4|Basal cell carcinoma|H
+4|p1-11-saq4|p1-ch11-p1-11-saq4|f2d7d3cd387c08f7|SAQ 6–7|14 · 4 · SV|T3 / 0|Premalignant conditions of skin|H
+5|p1-11-saq5|p1-ch11-p1-11-saq5|fc6f86c8e711997c|SAQ 6–7|14 · 5 · SV|T2 / 3|Cutaneous squamous cell carcinoma|H
 
 ### 12 · Burns and skin grafting (7)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-12-laq1 ← q-74a50875b67c70c4|p1-ch12-q-74a50875b67c70c4|b0260ba88adbc1be ← b0260ba88adbc1be|LAQ 15|15 · 1 · LSV|T1 / 6|Burns — Definition and types, process and immediate care, depth, Wallace area, presentation, treatment, late effects|H
-p1-12-saq3 ← q-3f05160cf8fe5663|p1-ch12-q-3f05160cf8fe5663|847ab120b4c06279 ← 847ab120b4c06279|SAQ 6–7|15 · 3 · LSV|T2 / 0|Complications of burns|H
-p1-12-saq4 ← q-3a83c0529a6b001f|p1-ch12-q-3a83c0529a6b001f|5dee7fc4aa974d93 ← 5dee7fc4aa974d93|SAQ 6–7|15 · 4 · LSV|T2 / 0|Electrical and acid burns — Both injury mechanisms|H
-p1-12-saq5 ← q-9043d6b918df3af5|p1-ch12-q-9043d6b918df3af5|74f4cbf8e90b840a ← 74f4cbf8e90b840a|SAQ 6–7|15 · 5 · LSV|T1 / 0|Second-degree burns|H
-p1-12-saq6 ← q-06cc9f8be00f2d84|p1-ch12-q-06cc9f8be00f2d84|f1162c57c86ca65c ← f1162c57c86ca65c|SAQ 6–7|15 · 6 · LSV|T2 / 3|Skin grafting and Thiersch graft — Definition, types, indications, uses and split graft|H
-p1-12-saq7 ← q-64b308fbb43cfbeb|p1-ch12-q-64b308fbb43cfbeb|352cb9980765214d ← 352cb9980765214d|SAQ 6–7|15 · 7 · LSV|T3 / 4|Autograft and graft rejection — Both graft and rejection|H
-p1-12-vsaq2 ← q-2080983582c8f9bd|p1-ch12-q-2080983582c8f9bd|c856f35dac9f7358 ← 7af6fb6dd3900825|VSAQ 3|15 · 2 · LSV|T1 / 3|Parkland formula — Calculation|H
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-12-laq1 ← q-74a50875b67c70c4|p1-ch12-q-74a50875b67c70c4|b0260ba88adbc1be ← b0260ba88adbc1be|LAQ 15|15 · 1 · LSV|T1 / 6|Burns — Definition and types, process and immediate care, depth, Wallace area, presentation, treatment, late effects|H
+7|p1-12-vsaq2 ← q-2080983582c8f9bd|p1-ch12-q-2080983582c8f9bd|c856f35dac9f7358 ← 7af6fb6dd3900825|VSAQ 3|15 · 2 · LSV|T1 / 3|Parkland formula — Calculation|H
+2|p1-12-saq3 ← q-3f05160cf8fe5663|p1-ch12-q-3f05160cf8fe5663|847ab120b4c06279 ← 847ab120b4c06279|SAQ 6–7|15 · 3 · LSV|T2 / 0|Complications of burns|H
+3|p1-12-saq4 ← q-3a83c0529a6b001f|p1-ch12-q-3a83c0529a6b001f|5dee7fc4aa974d93 ← 5dee7fc4aa974d93|SAQ 6–7|15 · 4 · LSV|T2 / 0|Electrical and acid burns — Both injury mechanisms|H
+4|p1-12-saq5 ← q-9043d6b918df3af5|p1-ch12-q-9043d6b918df3af5|74f4cbf8e90b840a ← 74f4cbf8e90b840a|SAQ 6–7|15 · 5 · LSV|T1 / 0|Second-degree burns|H
+5|p1-12-saq6 ← q-06cc9f8be00f2d84|p1-ch12-q-06cc9f8be00f2d84|f1162c57c86ca65c ← f1162c57c86ca65c|SAQ 6–7|15 · 6 · LSV|T2 / 3|Skin grafting and Thiersch graft — Definition, types, indications, uses and split graft|H
+6|p1-12-saq7 ← q-64b308fbb43cfbeb|p1-ch12-q-64b308fbb43cfbeb|352cb9980765214d ← 352cb9980765214d|SAQ 6–7|15 · 7 · LSV|T3 / 4|Autograft and graft rejection — Both graft and rejection|H
 
 ### 13 · Neoplasms (5)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-13-saq1 ← q-98a26e3b33d78ae0|p1-ch13-q-98a26e3b33d78ae0|93d3a0bfdc90382c ← 93d3a0bfdc90382c|SAQ 6–7|16 · 1 · SV|T3 / 0|TNM classification|H
-p1-13-saq2 ← q-28e3bc0b5997a808|p1-ch13-q-28e3bc0b5997a808|4bf879b14f9366db ← 4bf879b14f9366db|SAQ 6–7|16 · 2 · SV|T3 / 0|Tru-Cut core biopsy|H
-p1-13-saq3 ← q-2dd2034559f565e4|p1-ch13-q-2dd2034559f565e4|c307644080f5cc18 ← c307644080f5cc18|SAQ 6–7|16 · 3 · SV|T3 / 0|Fine needle aspiration cytology|H
-p1-13-saq4 ← q-d75767edffcec4ea|p1-ch13-q-d75767edffcec4ea|e1dc85fd8e21ebd7 ← e1dc85fd8e21ebd7|SAQ 6–7|16 · 4 · SV|T1 / 4|Tumour markers|H
-p1-13-vsaq5 ← q-42452a0762a7458b|p1-ch13-q-42452a0762a7458b|e62a6bdfbf6786a5 ← 88f3bfb81b7c5d04|VSAQ 3|16 · 5 · SV|T3 / 0|Oncogenes|H
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-13-saq1 ← q-98a26e3b33d78ae0|p1-ch13-q-98a26e3b33d78ae0|93d3a0bfdc90382c ← 93d3a0bfdc90382c|SAQ 6–7|16 · 1 · SV|T3 / 0|TNM classification|H
+2|p1-13-saq2 ← q-28e3bc0b5997a808|p1-ch13-q-28e3bc0b5997a808|4bf879b14f9366db ← 4bf879b14f9366db|SAQ 6–7|16 · 2 · SV|T3 / 0|Tru-Cut core biopsy|H
+3|p1-13-saq3 ← q-2dd2034559f565e4|p1-ch13-q-2dd2034559f565e4|c307644080f5cc18 ← c307644080f5cc18|SAQ 6–7|16 · 3 · SV|T3 / 0|Fine needle aspiration cytology|H
+4|p1-13-saq4 ← q-d75767edffcec4ea|p1-ch13-q-d75767edffcec4ea|e1dc85fd8e21ebd7 ← e1dc85fd8e21ebd7|SAQ 6–7|16 · 4 · SV|T1 / 4|Tumour markers|H
+5|p1-13-vsaq5 ← q-42452a0762a7458b|p1-ch13-q-42452a0762a7458b|e62a6bdfbf6786a5 ← 88f3bfb81b7c5d04|VSAQ 3|16 · 5 · SV|T3 / 0|Oncogenes|H
 
 ### 14 · Swellings (7)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-14-laq1|p1-ch14-p1-14-laq1|c4c3d0ed8dca2001|LAQ 15 / 6|16 · 1 · SV|T2 / 4|Classify cysts. Describe the features, complications and management of a sebaceous cyst. — Cyst groups then findings, complications, care|H
-p1-14-saq2a|p1-ch14-p1-14-saq2a|4cbcdc9e37184d0d|SAQ 6–7|16 · 2 · SV|T3 / 4|Lipoma — B 3m separate|H
-p1-14-saq3|p1-ch14-p1-14-saq3|26a28e27e98f2a83|SAQ 6–7|16 · 3 · SV|T3 / 4|Dermoid cyst — Types, findings, complications|H
-p1-14-saq4|p1-ch14-p1-14-saq4|a8e028eab359c272|SAQ 6–7|16 · 4 · SV|T2 / 3|Ganglion|H
-p1-14-vsaq2b|p1-ch14-p1-14-vsaq2b|63960537008035aa|VSAQ 3|16 · 2 · SV|T3 / 4|Dercum’s disease — B 3m separate|H
-p1-14-vsaq5|p1-ch14-p1-14-vsaq5|f5a508d5942ae1f3|VSAQ 3|17 · 5 · SV|N / 3|Glomus tumour|H
-p1-14-vsaq6|p1-ch14-p1-14-vsaq6|8d811e1d05028897|VSAQ 3|17 · 6 · SV|T3 / 0|Transilluminant swellings in the body — Enumerate|H
-—|—|—|Unassigned|17 · A1 · SAQs & VSAQs|TIER 3|Neurofibroma|U
-—|—|—|Unassigned|17 · A2 · SAQs & VSAQs|TIER 2|Cock tumour|U
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-14-laq1|p1-ch14-p1-14-laq1|c4c3d0ed8dca2001|LAQ 15 / 6|16 · 1 · SV|T2 / 4|Classify cysts. Describe the features, complications and management of a sebaceous cyst. — Cyst groups then findings, complications, care|H
+2|p1-14-saq2a|p1-ch14-p1-14-saq2a|4cbcdc9e37184d0d|SAQ 6–7|16 · 2 · SV|T3 / 4|Lipoma — B 3m separate|H
+5|p1-14-vsaq2b|p1-ch14-p1-14-vsaq2b|63960537008035aa|VSAQ 3|16 · 2 · SV|T3 / 4|Dercum’s disease — B 3m separate|H
+3|p1-14-saq3|p1-ch14-p1-14-saq3|26a28e27e98f2a83|SAQ 6–7|16 · 3 · SV|T3 / 4|Dermoid cyst — Types, findings, complications|H
+4|p1-14-saq4|p1-ch14-p1-14-saq4|a8e028eab359c272|SAQ 6–7|16 · 4 · SV|T2 / 3|Ganglion|H
+6|p1-14-vsaq5|p1-ch14-p1-14-vsaq5|f5a508d5942ae1f3|VSAQ 3|17 · 5 · SV|N / 3|Glomus tumour|H
+7|p1-14-vsaq6|p1-ch14-p1-14-vsaq6|8d811e1d05028897|VSAQ 3|17 · 6 · SV|T3 / 0|Transilluminant swellings in the body — Enumerate|H
+—|—|—|—|Unassigned|17 · A1 · SAQs & VSAQs|TIER 3|Neurofibroma|U
+—|—|—|—|Unassigned|17 · A2 · SAQs & VSAQs|TIER 2|Cock tumour|U
 
 ### 15 · Oral cavity and faciomaxillary diseases (10)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-15-laq4|p1-ch15-p1-15-laq4|f75cd000ab76cb96|LAQ 15 / 6|17 · 4 · SV|T2 / 4|Define erythroplakia. Carcinoma tongue — aetiology, clinical features, investigations and treatment — Definition then tongue cancer causes, findings, tests and treatment|H
-p1-15-saq1|p1-ch15-p1-15-saq1|ea2913a8676c6823|SAQ 6–7|17 · 1 · SV|T2 / 6|Ranula|H
-p1-15-saq2|p1-ch15-p1-15-saq2|337095a1b73e4f66|SAQ 6–7|17 · 2 · SV|T2 / 4|Leukoplakia — aetiology, clinical features and management — Causes, presentation, treatment|H
-p1-15-saq3|p1-ch15-p1-15-saq3|0ea2db8e2b3931a7|SAQ 6–7|17 · 3 · SV|T2 / 0|Premalignant conditions of the oral cavity|H
-p1-15-saq5|p1-ch15-p1-15-saq5|ff949b5639508d47|SAQ 6–7|17 · 5 · SV|T1 / 3|Cleft lip and cleft palate — types and repair — Types and repair of both defects|H
-p1-15-saq6|p1-ch15-p1-15-saq6|4f9733ea55f73513|SAQ 6–7|17 · 6 · SV|T3 / 3|Epulis — classification and management — Classification and treatment|H
-p1-15-saq7|p1-ch15-p1-15-saq7|d872b05226ac028b|SAQ 6–7|17 · 7 · SV|T3 / 0|Ameloblastoma of the mandible / adamantinoma of the mandible — Verify synonym and anatomical context|H
-p1-15-saq8|p1-ch15-p1-15-saq8|4bc1cffdb39076f4|SAQ 6–7|18 · 8 · SV|N / 3|Dentigerous cyst|H
-p1-15-saq9|p1-ch15-p1-15-saq9|ae63f741ff6d1c93|SAQ 6–7|18 · 9 · SV|N / 0|Ankyloglossia|H
-p1-15-saq10|p1-ch15-p1-15-saq10|c689d1b4e136989a|SAQ 6–7|18 · 10 · SV|T3 / 0|Cancrum oris (noma)|H
-—|—|—|Unassigned|18 · A1 · SAQs & VSAQs|TIER 3|Mandibular fracture care|U
-—|—|—|Unassigned|18 · A2 · SAQs & VSAQs|TIER 3|Diet and caries|U
-—|—|—|Unassigned|18 · A3 · SAQs & VSAQs|TIER 3|Oral and systemic health|U
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+2|p1-15-saq1|p1-ch15-p1-15-saq1|ea2913a8676c6823|SAQ 6–7|17 · 1 · SV|T2 / 6|Ranula|H
+3|p1-15-saq2|p1-ch15-p1-15-saq2|337095a1b73e4f66|SAQ 6–7|17 · 2 · SV|T2 / 4|Leukoplakia — aetiology, clinical features and management — Causes, presentation, treatment|H
+4|p1-15-saq3|p1-ch15-p1-15-saq3|0ea2db8e2b3931a7|SAQ 6–7|17 · 3 · SV|T2 / 0|Premalignant conditions of the oral cavity|H
+1|p1-15-laq4|p1-ch15-p1-15-laq4|f75cd000ab76cb96|LAQ 15 / 6|17 · 4 · SV|T2 / 4|Define erythroplakia. Carcinoma tongue — aetiology, clinical features, investigations and treatment — Definition then tongue cancer causes, findings, tests and treatment|H
+5|p1-15-saq5|p1-ch15-p1-15-saq5|ff949b5639508d47|SAQ 6–7|17 · 5 · SV|T1 / 3|Cleft lip and cleft palate — types and repair — Types and repair of both defects|H
+6|p1-15-saq6|p1-ch15-p1-15-saq6|4f9733ea55f73513|SAQ 6–7|17 · 6 · SV|T3 / 3|Epulis — classification and management — Classification and treatment|H
+7|p1-15-saq7|p1-ch15-p1-15-saq7|d872b05226ac028b|SAQ 6–7|17 · 7 · SV|T3 / 0|Ameloblastoma of the mandible / adamantinoma of the mandible — Verify synonym and anatomical context|H
+8|p1-15-saq8|p1-ch15-p1-15-saq8|4bc1cffdb39076f4|SAQ 6–7|18 · 8 · SV|N / 3|Dentigerous cyst|H
+9|p1-15-saq9|p1-ch15-p1-15-saq9|ae63f741ff6d1c93|SAQ 6–7|18 · 9 · SV|N / 0|Ankyloglossia|H
+10|p1-15-saq10|p1-ch15-p1-15-saq10|c689d1b4e136989a|SAQ 6–7|18 · 10 · SV|T3 / 0|Cancrum oris (noma)|H
+—|—|—|—|Unassigned|18 · A1 · SAQs & VSAQs|TIER 3|Mandibular fracture care|U
+—|—|—|—|Unassigned|18 · A2 · SAQs & VSAQs|TIER 3|Diet and caries|U
+—|—|—|—|Unassigned|18 · A3 · SAQs & VSAQs|TIER 3|Oral and systemic health|U
 
 ### 16 · Salivary glands (4)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-16-laq1|p1-ch16-p1-16-laq1|065504efbea69f74|LAQ 15 / 6|18 · 1 · SV|T1 / 5|Parotid anatomy, salivary tumours, pleomorphic adenoma and complications of surgery — Anatomy, tumour types, adenoma pathogenesis, findings, diagnosis and treatment, surgical complications|H
-p1-16-saq3|p1-ch16-p1-16-saq3|7273738126821273|SAQ 6–7|18 · 3 · SV|T1 / 4|Warthin’s tumour (adenolymphoma)|H
-p1-16-vsaq2|p1-ch16-p1-16-vsaq2|31931424eac6cec8|VSAQ 3|18 · 2 · SV|T3 / 0|Submandibular gland calculus|H
-p1-16-vsaq4|p1-ch16-p1-16-vsaq4|638df30c0f4b3430|VSAQ 3|18 · 4 · SV|T3 / 0|Frey’s syndrome|H
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-16-laq1|p1-ch16-p1-16-laq1|065504efbea69f74|LAQ 15 / 6|18 · 1 · SV|T1 / 5|Parotid anatomy, salivary tumours, pleomorphic adenoma and complications of surgery — Anatomy, tumour types, adenoma pathogenesis, findings, diagnosis and treatment, surgical complications|H
+3|p1-16-vsaq2|p1-ch16-p1-16-vsaq2|31931424eac6cec8|VSAQ 3|18 · 2 · SV|T3 / 0|Submandibular gland calculus|H
+2|p1-16-saq3|p1-ch16-p1-16-saq3|7273738126821273|SAQ 6–7|18 · 3 · SV|T1 / 4|Warthin’s tumour (adenolymphoma)|H
+4|p1-16-vsaq4|p1-ch16-p1-16-vsaq4|638df30c0f4b3430|VSAQ 3|18 · 4 · SV|T3 / 0|Frey’s syndrome|H
 
 ### 17 · Neck (9)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-17-saq1|p1-ch17-p1-17-saq1|985ce0b113ae5a1c|SAQ 6–7|19 · 1 · SV|T1 / 4|Tuberculous lymphadenitis — aetiopathogenesis, features, diagnosis and management — Cause and mechanism, presentation, diagnosis, therapy|H
-p1-17-saq3a|p1-ch17-p1-17-saq3a|a975fabf1327b9a7|SAQ 6–7|19 · 3 · SV|T3 / 4|Branchial cyst — Separate A and B|H
-p1-17-saq3b|p1-ch17-p1-17-saq3b|9a6f3c8e325a2174|SAQ 6–7|19 · 3 · SV|T3 / 4|Branchial fistula — Separate A and B|H
-p1-17-saq4|p1-ch17-p1-17-saq4|dd336722a77b5442|SAQ 6–7|19 · 4 · SV|T3 / 4|Cystic hygroma|H
-p1-17-saq5|p1-ch17-p1-17-saq5|20c3b9e4dff5da12|SAQ 6–7|19 · 5 · SV|N / 4|Ludwig’s angina|H
-p1-17-saq6a|p1-ch17-p1-17-saq6a|96be77499ddefe15|SAQ 6–7|19 · 6 · SV|N / 0|Carotid body tumour — Separate A and B|H
-p1-17-saq6b|p1-ch17-p1-17-saq6b|3ee1dc990a318664|SAQ 6–7|19 · 6 · SV|N / 0|Sternomastoid tumour of infancy — Separate A and B|H
-p1-17-saq7|p1-ch17-p1-17-saq7|16f7837b73bf70ef|SAQ 6–7|19 · 7 · SV|T3 / 0|Enumerate midline swellings of the neck — Enumerate|H
-p1-17-vsaq2|p1-ch17-p1-17-vsaq2|066f2200fa6b98db|VSAQ 3|19 · 2 · SV|T3 / 0|Adson’s test|H
-—|—|—|Unassigned|19 · A1 · SAQs & VSAQs|TIER 2|Horner syndrome|U
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-17-saq1|p1-ch17-p1-17-saq1|985ce0b113ae5a1c|SAQ 6–7|19 · 1 · SV|T1 / 4|Tuberculous lymphadenitis — aetiopathogenesis, features, diagnosis and management — Cause and mechanism, presentation, diagnosis, therapy|H
+9|p1-17-vsaq2|p1-ch17-p1-17-vsaq2|066f2200fa6b98db|VSAQ 3|19 · 2 · SV|T3 / 0|Adson’s test|H
+2|p1-17-saq3a|p1-ch17-p1-17-saq3a|a975fabf1327b9a7|SAQ 6–7|19 · 3 · SV|T3 / 4|Branchial cyst — Separate A and B|H
+3|p1-17-saq3b|p1-ch17-p1-17-saq3b|9a6f3c8e325a2174|SAQ 6–7|19 · 3 · SV|T3 / 4|Branchial fistula — Separate A and B|H
+4|p1-17-saq4|p1-ch17-p1-17-saq4|dd336722a77b5442|SAQ 6–7|19 · 4 · SV|T3 / 4|Cystic hygroma|H
+5|p1-17-saq5|p1-ch17-p1-17-saq5|20c3b9e4dff5da12|SAQ 6–7|19 · 5 · SV|N / 4|Ludwig’s angina|H
+6|p1-17-saq6a|p1-ch17-p1-17-saq6a|96be77499ddefe15|SAQ 6–7|19 · 6 · SV|N / 0|Carotid body tumour — Separate A and B|H
+7|p1-17-saq6b|p1-ch17-p1-17-saq6b|3ee1dc990a318664|SAQ 6–7|19 · 6 · SV|N / 0|Sternomastoid tumour of infancy — Separate A and B|H
+8|p1-17-saq7|p1-ch17-p1-17-saq7|16f7837b73bf70ef|SAQ 6–7|19 · 7 · SV|T3 / 0|Enumerate midline swellings of the neck — Enumerate|H
+—|—|—|—|Unassigned|19 · A1 · SAQs & VSAQs|TIER 2|Horner syndrome|U
 
 ### 18 · Kidneys and ureter · Urology shared I/II (8)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-18-laq3|p1-ch18-p1-18-laq3|11fae27ca1359c1f|LAQ 15 / 6|20 · 3 · LSV|T1 / 4|Renal stone — aetiopathogenesis, types, features, complications and treatment — Mechanism, types, symptoms and complications, treatment with ESWL 3m and PCNL|H
-p1-18-laq4|p1-ch18-p1-18-laq4|f28eb9bea06aa475|LAQ 15 / 6|20 · 4 · LSV|T1 / 4|Hydronephrosis and pyelography — intravenous and retrograde — Definition, causes, mechanism, findings, workup and care, both pyelography routes|H
-p1-18-saq1|p1-ch18-p1-18-saq1|85f18320e7e9ffb1|SAQ 6–7|19 · 1 · LSV|T3 / 3|Polycystic kidney disease (PCKD)|H
-p1-18-saq2|p1-ch18-p1-18-saq2|ff042d4c4f258369|SAQ 6–7|20 · 2 · LSV|N / 0|Horseshoe kidney|H
-p1-18-saq5|p1-ch18-p1-18-saq5|24e6e07ad34742eb|SAQ 6–7|20 · 5 · LSV|T3 / 0|Renal tuberculosis and its clinical features — Include presentation|H
-p1-18-saq6|p1-ch18-p1-18-saq6|a49a045003421a5c|SAQ 6–7|20 · 6 · LSV|T3 / 4|Wilms tumour (nephroblastoma) — features, diagnosis, differential, spread and treatment — Features, tests, clarify d/, spread, treatment|H
-p1-18-saq7|p1-ch18-p1-18-saq7|7ea76078aedcc17c|SAQ 6–7|20 · 7 · LSV|T2 / 0|Renal cell carcinoma (RCC)|H
-p1-18-saq8|p1-ch18-p1-18-saq8|61d9a0b0d7fd4248|SAQ 6–7|20 · 8 · LSV|T3 / 0|Dietl’s crisis|H
-—|—|—|Unassigned|20 · A1 · LAQs, SAQs & VSAQs|TIER 3|Transplant waiting-list family counselling|U
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+3|p1-18-saq1|p1-ch18-p1-18-saq1|85f18320e7e9ffb1|SAQ 6–7|19 · 1 · LSV|T3 / 3|Polycystic kidney disease (PCKD)|H
+4|p1-18-saq2|p1-ch18-p1-18-saq2|ff042d4c4f258369|SAQ 6–7|20 · 2 · LSV|N / 0|Horseshoe kidney|H
+1|p1-18-laq3|p1-ch18-p1-18-laq3|11fae27ca1359c1f|LAQ 15 / 6|20 · 3 · LSV|T1 / 4|Renal stone — aetiopathogenesis, types, features, complications and treatment — Mechanism, types, symptoms and complications, treatment with ESWL 3m and PCNL|H
+2|p1-18-laq4|p1-ch18-p1-18-laq4|f28eb9bea06aa475|LAQ 15 / 6|20 · 4 · LSV|T1 / 4|Hydronephrosis and pyelography — intravenous and retrograde — Definition, causes, mechanism, findings, workup and care, both pyelography routes|H
+5|p1-18-saq5|p1-ch18-p1-18-saq5|24e6e07ad34742eb|SAQ 6–7|20 · 5 · LSV|T3 / 0|Renal tuberculosis and its clinical features — Include presentation|H
+6|p1-18-saq6|p1-ch18-p1-18-saq6|a49a045003421a5c|SAQ 6–7|20 · 6 · LSV|T3 / 4|Wilms tumour (nephroblastoma) — features, diagnosis, differential, spread and treatment — Features, tests, clarify d/, spread, treatment|H
+7|p1-18-saq7|p1-ch18-p1-18-saq7|7ea76078aedcc17c|SAQ 6–7|20 · 7 · LSV|T2 / 0|Renal cell carcinoma (RCC)|H
+8|p1-18-saq8|p1-ch18-p1-18-saq8|61d9a0b0d7fd4248|SAQ 6–7|20 · 8 · LSV|T3 / 0|Dietl’s crisis|H
+—|—|—|—|Unassigned|20 · A1 · LAQs, SAQs & VSAQs|TIER 3|Transplant waiting-list family counselling|U
 
 ### 19 · Urinary bladder and urethra · Urology shared I/II (8)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-19-saq1|p1-ch19-p1-19-saq1|834f6f7928328168|SAQ 6–7|21 · 1 · SV|T1 / 2|Vesical calculus — types, clinical features, investigations and treatment — Types, findings, testing, management|H
-p1-19-saq2|p1-ch19-p1-19-saq2|2d52bab760f5e7f0|SAQ 6–7|21 · 2 · SV|T2 / 0|Carcinoma of the urinary bladder|H
-p1-19-saq3b|p1-ch19-p1-19-saq3b|cf3728f728202418|SAQ 6–7|21 · 3 · SV|N / 4|Interstitial cystitis / bladder pain syndrome — A 3m separate|H
-p1-19-saq4a|p1-ch19-p1-19-saq4a|f2c4185a2e632042|SAQ 6–7|21 · 4 · SV|T3 / 0|Rupture of the urinary bladder — Separate bladder and urethra|H
-p1-19-saq4b|p1-ch19-p1-19-saq4b|937a66e346269810|SAQ 6–7|21 · 4 · SV|T3 / 0|Traumatic rupture of the urethra — Separate bladder and urethra|H
-p1-19-saq5|p1-ch19-p1-19-saq5|e729debe3e229fdd|SAQ 6–7|21 · 5 · SV|T2 / 4|Urethral stricture — causes, clinical features, treatment and complications — Causes, findings, therapy, complications|H
-p1-19-vsaq3a|p1-ch19-p1-19-vsaq3a|33c380cda142b5ed|VSAQ 3|21 · 3 · SV|N / 4|Bladder diverticulum — A 3m separate|H
-p1-19-vsaq6|p1-ch19-p1-19-vsaq6|5f959060fd2f62d8|VSAQ 3|21 · 6 · SV|N / 0|Hypospadias — types — Types|H
-—|—|—|Unassigned|21 · A1 · SAQs & VSAQs|TIER 2|Bladder exstrophy findings|U
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-19-saq1|p1-ch19-p1-19-saq1|834f6f7928328168|SAQ 6–7|21 · 1 · SV|T1 / 2|Vesical calculus — types, clinical features, investigations and treatment — Types, findings, testing, management|H
+2|p1-19-saq2|p1-ch19-p1-19-saq2|2d52bab760f5e7f0|SAQ 6–7|21 · 2 · SV|T2 / 0|Carcinoma of the urinary bladder|H
+7|p1-19-vsaq3a|p1-ch19-p1-19-vsaq3a|33c380cda142b5ed|VSAQ 3|21 · 3 · SV|N / 4|Bladder diverticulum — A 3m separate|H
+3|p1-19-saq3b|p1-ch19-p1-19-saq3b|cf3728f728202418|SAQ 6–7|21 · 3 · SV|N / 4|Interstitial cystitis / bladder pain syndrome — A 3m separate|H
+4|p1-19-saq4a|p1-ch19-p1-19-saq4a|f2c4185a2e632042|SAQ 6–7|21 · 4 · SV|T3 / 0|Rupture of the urinary bladder — Separate bladder and urethra|H
+5|p1-19-saq4b|p1-ch19-p1-19-saq4b|937a66e346269810|SAQ 6–7|21 · 4 · SV|T3 / 0|Traumatic rupture of the urethra — Separate bladder and urethra|H
+6|p1-19-saq5|p1-ch19-p1-19-saq5|e729debe3e229fdd|SAQ 6–7|21 · 5 · SV|T2 / 4|Urethral stricture — causes, clinical features, treatment and complications — Causes, findings, therapy, complications|H
+8|p1-19-vsaq6|p1-ch19-p1-19-vsaq6|5f959060fd2f62d8|VSAQ 3|21 · 6 · SV|N / 0|Hypospadias — types — Types|H
+—|—|—|—|Unassigned|21 · A1 · SAQs & VSAQs|TIER 2|Bladder exstrophy findings|U
 
 ### 20 · Prostate and seminal vesicle · Urology shared I/II (4)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-20-saq1a|p1-ch20-p1-20-saq1a|500f6feec817311c|SAQ 6–7|21 · 1 · SV|T1 / 6|Enumerate the causes of acute urinary retention — A causes, B mechanism, presentation, complications, diagnosis, tests and care|H
-p1-20-saq1b|p1-ch20-p1-20-saq1b|dbd63b5a062bd93e|SAQ 6–7|21 · 1 · SV|T1 / 6|Benign prostatic hyperplasia — pathogenesis, features, complications, diagnosis and treatment — A causes, B mechanism, presentation, complications, diagnosis, tests and care|H
-p1-20-saq2|p1-ch20-p1-20-saq2|1e8d4122a9257c28|SAQ 6–7|22 · 2 · SV|T1 / 0|Management of benign prostatic hyperplasia — Management only|H
-p1-20-vsaq3|p1-ch20-p1-20-vsaq3|8787aad6b2d8f11a|VSAQ 3|22 · 3 · SV|T3 / 0|Prostate-specific antigen (PSA)|H
-—|—|—|Unassigned|22 · A1 · SAQs & VSAQs|TIER 3|Prostate cancer TNM|U
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-20-saq1a|p1-ch20-p1-20-saq1a|500f6feec817311c|SAQ 6–7|21 · 1 · SV|T1 / 6|Enumerate the causes of acute urinary retention — A causes, B mechanism, presentation, complications, diagnosis, tests and care|H
+2|p1-20-saq1b|p1-ch20-p1-20-saq1b|dbd63b5a062bd93e|SAQ 6–7|21 · 1 · SV|T1 / 6|Benign prostatic hyperplasia — pathogenesis, features, complications, diagnosis and treatment — A causes, B mechanism, presentation, complications, diagnosis, tests and care|H
+3|p1-20-saq2|p1-ch20-p1-20-saq2|1e8d4122a9257c28|SAQ 6–7|22 · 2 · SV|T1 / 0|Management of benign prostatic hyperplasia — Management only|H
+4|p1-20-vsaq3|p1-ch20-p1-20-vsaq3|8787aad6b2d8f11a|VSAQ 3|22 · 3 · SV|T3 / 0|Prostate-specific antigen (PSA)|H
+—|—|—|—|Unassigned|22 · A1 · SAQs & VSAQs|TIER 3|Prostate cancer TNM|U
 
 ### 21 · Penis, testis and scrotum · Urology shared I/II (13)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-21-laq8|p1-ch21-p1-21-laq8|4a13ded632727495|LAQ 15 / 6|23 · 8 · SV|T3 / 4|Classify testicular tumours. Seminoma — aetiopathology, features, diagnosis and treatment — Groups then seminoma pathology, findings, diagnosis and care|H
-p1-21-saq1|p1-ch21-p1-21-saq1|4bc843e7b961e09a|SAQ 6–7|22 · 1 · SV|T1 / 4|Phimosis|H
-p1-21-saq2a|p1-ch21-p1-21-saq2a|b6444cd81c75f3b5|SAQ 6–7|22 · 2a · SV|T1 / 0|Paraphimosis|H
-p1-21-saq2b|p1-ch21-p1-21-saq2b|8aceda452f7a70ce|SAQ 6–7|22 · 2b · SV|T2 / 0|Carcinoma penis — premalignant conditions, aetiology, features and management — Precursors, causes, findings, treatment|H
-p1-21-saq3|p1-ch21-p1-21-saq3|3e0878c6a7918590|SAQ 6–7|22 · 3 · SV|N / 0|Differential diagnosis of a penile ulcer — Comparison|H
-p1-21-saq4|p1-ch21-p1-21-saq4|7945e1ee2ea8c599|SAQ 6–7|22 · 4 · SV|T1 / 0|Hydrocele|H
-p1-21-saq5b|p1-ch21-p1-21-saq5b|5ef2f774cba46aac|SAQ 6–7|22 · 5 · SV|T2 / 3|Ectopic testis — A complications 3m, B separate|H
-p1-21-saq6|p1-ch21-p1-21-saq6|53ae1a6d54f8c39f|SAQ 6–7|22 · 6 · SV|N / 4|Varicocele|H
-p1-21-saq7|p1-ch21-p1-21-saq7|964b6a37e187cad4|SAQ 6–7|23 · 7 · SV|T2 / 4|Torsion testis|H
-p1-21-saq9|p1-ch21-p1-21-saq9|4db6cca7715399a6|SAQ 6–7|23 · 9 · SV|T2 / 0|Fournier’s gangrene|H
-p1-21-saq10|p1-ch21-p1-21-saq10|053af2a705ae13e3|SAQ 6–7|23 · 10 · SV|T3 / 4|Acute epididymo-orchitis|H
-p1-21-vsaq5a|p1-ch21-p1-21-vsaq5a|be1a8708121cee8c|VSAQ 3|22 · 5 · SV|T2 / 3|Undescended testis — complications ★★★ — A complications 3m, B separate|H
-p1-21-vsaq11|p1-ch21-p1-21-vsaq11|b24f7ccd54b5bd0a|VSAQ 3|23 · 11 · SV|T3 / 3|Circumcision — indications — Indications|H
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+2|p1-21-saq1|p1-ch21-p1-21-saq1|4bc843e7b961e09a|SAQ 6–7|22 · 1 · SV|T1 / 4|Phimosis|H
+3|p1-21-saq2a|p1-ch21-p1-21-saq2a|b6444cd81c75f3b5|SAQ 6–7|22 · 2a · SV|T1 / 0|Paraphimosis|H
+4|p1-21-saq2b|p1-ch21-p1-21-saq2b|8aceda452f7a70ce|SAQ 6–7|22 · 2b · SV|T2 / 0|Carcinoma penis — premalignant conditions, aetiology, features and management — Precursors, causes, findings, treatment|H
+5|p1-21-saq3|p1-ch21-p1-21-saq3|3e0878c6a7918590|SAQ 6–7|22 · 3 · SV|N / 0|Differential diagnosis of a penile ulcer — Comparison|H
+6|p1-21-saq4|p1-ch21-p1-21-saq4|7945e1ee2ea8c599|SAQ 6–7|22 · 4 · SV|T1 / 0|Hydrocele|H
+12|p1-21-vsaq5a|p1-ch21-p1-21-vsaq5a|be1a8708121cee8c|VSAQ 3|22 · 5 · SV|T2 / 3|Undescended testis — complications ★★★ — A complications 3m, B separate|H
+7|p1-21-saq5b|p1-ch21-p1-21-saq5b|5ef2f774cba46aac|SAQ 6–7|22 · 5 · SV|T2 / 3|Ectopic testis — A complications 3m, B separate|H
+8|p1-21-saq6|p1-ch21-p1-21-saq6|53ae1a6d54f8c39f|SAQ 6–7|22 · 6 · SV|N / 4|Varicocele|H
+9|p1-21-saq7|p1-ch21-p1-21-saq7|964b6a37e187cad4|SAQ 6–7|23 · 7 · SV|T2 / 4|Torsion testis|H
+1|p1-21-laq8|p1-ch21-p1-21-laq8|4a13ded632727495|LAQ 15 / 6|23 · 8 · SV|T3 / 4|Classify testicular tumours. Seminoma — aetiopathology, features, diagnosis and treatment — Groups then seminoma pathology, findings, diagnosis and care|H
+10|p1-21-saq9|p1-ch21-p1-21-saq9|4db6cca7715399a6|SAQ 6–7|23 · 9 · SV|T2 / 0|Fournier’s gangrene|H
+11|p1-21-saq10|p1-ch21-p1-21-saq10|053af2a705ae13e3|SAQ 6–7|23 · 10 · SV|T3 / 4|Acute epididymo-orchitis|H
+13|p1-21-vsaq11|p1-ch21-p1-21-vsaq11|b24f7ccd54b5bd0a|VSAQ 3|23 · 11 · SV|T3 / 3|Circumcision — indications — Indications|H
 
 ### 22 · Thoracic surgery (8)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-22-saq1|p1-ch22-p1-22-saq1|909ed24ff46ec7f9|SAQ 6–7|23 · 1 · SV|T1 / 4|Flail chest — Separate 3m variant|H
-p1-22-saq2|p1-ch22-p1-22-saq2|375c61613bdb4251|SAQ 6–7|23 · 2 · SV|T3 / 3|Tension pneumothorax|H
-p1-22-saq5|p1-ch22-p1-22-saq5|8ee6f169a9547912|SAQ 6–7|23 · 5 · SV|N / 4|Empyema thoracis|H
-p1-22-vsaq1|p1-ch22-p1-22-vsaq1|e07f7216a42b7c2f|VSAQ 3|23 · 1 · SV|T1 / 4|Stove-in chest — Separate 3m variant|H
-p1-22-vsaq3|p1-ch22-p1-22-vsaq3|e0c493d1833a5958|VSAQ 3|23 · 3 · SV|T3 / 0|Haemothorax|H
-p1-22-vsaq4|p1-ch22-p1-22-vsaq4|077589cce3071d7d|VSAQ 3|23 · 4 · SV|N / 0|Shock lung|H
-p1-22-vsaq6|p1-ch22-p1-22-vsaq6|5271abd965eb93d6|VSAQ 3|24 · 6 · SV|N / 3|Coronary artery bypass grafting (CABG)|H
-p1-22-vsaq7|p1-ch22-p1-22-vsaq7|34fe9f9082acb61f|VSAQ 3|24 · 7 · SV|T3 / 0|Pancoast tumour|H
-—|—|—|Unassigned|24 · A1 · SAQs & VSAQs|TIER 3|Thoracic trauma imaging|U
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-22-saq1|p1-ch22-p1-22-saq1|909ed24ff46ec7f9|SAQ 6–7|23 · 1 · SV|T1 / 4|Flail chest — Separate 3m variant|H
+4|p1-22-vsaq1|p1-ch22-p1-22-vsaq1|e07f7216a42b7c2f|VSAQ 3|23 · 1 · SV|T1 / 4|Stove-in chest — Separate 3m variant|H
+2|p1-22-saq2|p1-ch22-p1-22-saq2|375c61613bdb4251|SAQ 6–7|23 · 2 · SV|T3 / 3|Tension pneumothorax|H
+5|p1-22-vsaq3|p1-ch22-p1-22-vsaq3|e0c493d1833a5958|VSAQ 3|23 · 3 · SV|T3 / 0|Haemothorax|H
+6|p1-22-vsaq4|p1-ch22-p1-22-vsaq4|077589cce3071d7d|VSAQ 3|23 · 4 · SV|N / 0|Shock lung|H
+3|p1-22-saq5|p1-ch22-p1-22-saq5|8ee6f169a9547912|SAQ 6–7|23 · 5 · SV|N / 4|Empyema thoracis|H
+7|p1-22-vsaq6|p1-ch22-p1-22-vsaq6|5271abd965eb93d6|VSAQ 3|24 · 6 · SV|N / 3|Coronary artery bypass grafting (CABG)|H
+8|p1-22-vsaq7|p1-ch22-p1-22-vsaq7|34fe9f9082acb61f|VSAQ 3|24 · 7 · SV|T3 / 0|Pancoast tumour|H
+—|—|—|—|Unassigned|24 · A1 · SAQs & VSAQs|TIER 3|Thoracic trauma imaging|U
 
 ### 23 · Neurosurgery (7)
 
-Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
----|---|---|---|---|---|---|---
-p1-23-saq1a|p1-ch23-p1-23-saq1a|3298df24f0f90daf|SAQ 6–7|24 · 1 · SV|T2 / 3|Extradural haematoma — Separate A and B|H
-p1-23-saq1b|p1-ch23-p1-23-saq1b|6e2c4da1157fae06|SAQ 6–7|24 · 1 · SV|T2 / 3|Subdural haematoma — Separate A and B|H
-p1-23-saq4|p1-ch23-p1-23-saq4|286bb82c447a3c49|SAQ 6 / 3|24 · 4 · SV|T2 / 4|Glasgow Coma Scale (GCS)|H
-p1-23-saq5|p1-ch23-p1-23-saq5|c9d9e9b12f69b6b9|SAQ 6–7|24 · 5 · SV|T3 / 0|Lucid interval|H
-p1-23-saq6|p1-ch23-p1-23-saq6|7b56b7a0104c9a0f|SAQ 6–7|24 · 6 · SV|T2 / 0|Complications of head injury|H
-p1-23-vsaq2|p1-ch23-p1-23-vsaq2|89d5d2c0b7efe615|VSAQ 3|24 · 2 · SV|T3 / 0|Depressed skull fracture|H
-p1-23-vsaq3|p1-ch23-p1-23-vsaq3|8ad8661cdd7f48f4|VSAQ 3|24 · 3 · SV|N / 0|Pott’s puffy tumour|H
+Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
+---|---|---|---|---|---|---|---|---
+1|p1-23-saq1a|p1-ch23-p1-23-saq1a|3298df24f0f90daf|SAQ 6–7|24 · 1 · SV|T2 / 3|Extradural haematoma — Separate A and B|H
+2|p1-23-saq1b|p1-ch23-p1-23-saq1b|6e2c4da1157fae06|SAQ 6–7|24 · 1 · SV|T2 / 3|Subdural haematoma — Separate A and B|H
+6|p1-23-vsaq2|p1-ch23-p1-23-vsaq2|89d5d2c0b7efe615|VSAQ 3|24 · 2 · SV|T3 / 0|Depressed skull fracture|H
+7|p1-23-vsaq3|p1-ch23-p1-23-vsaq3|8ad8661cdd7f48f4|VSAQ 3|24 · 3 · SV|N / 0|Pott’s puffy tumour|H
+3|p1-23-saq4|p1-ch23-p1-23-saq4|286bb82c447a3c49|SAQ 6 / 3|24 · 4 · SV|T2 / 4|Glasgow Coma Scale (GCS)|H
+4|p1-23-saq5|p1-ch23-p1-23-saq5|c9d9e9b12f69b6b9|SAQ 6–7|24 · 5 · SV|T3 / 0|Lucid interval|H
+5|p1-23-saq6|p1-ch23-p1-23-saq6|7b56b7a0104c9a0f|SAQ 6–7|24 · 6 · SV|T2 / 0|Complications of head injury|H
