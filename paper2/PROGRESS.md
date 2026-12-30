@@ -2,27 +2,27 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**30 December 2026 · content/surgery-paper-ii · Thyroid essays**
+**30 December 2026 · content/surgery-paper-ii · Thyroid first pass complete**
 
-[Content commit 927506d046ccbc60b1d2413e1f95b2841bc4e286](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/927506d046ccbc60b1d2413e1f95b2841bc4e286) follows inventory 33cec255285780127ad1148a568943ab81e59531. L1 and L2 have new drafts and first-pass self-checks. The historical [tracker](PAPER2.md) and separate audit do not count towards completion. Legacy assets below are baseline counts, not additions to this batch.
+[Thyroid short answers cb01e68c8c1dc082552fa9f6718b2a6b30d1bcaf](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/cb01e68c8c1dc082552fa9f6718b2a6b30d1bcaf) follows ledger dd3781138746344e5f7917226e4a1f175978c8d4. [Essays 927506d046ccbc60b1d2413e1f95b2841bc4e286](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/927506d046ccbc60b1d2413e1f95b2841bc4e286) followed inventory 33cec255285780127ad1148a568943ab81e59531. First pass includes independent drafting and a second factual and safety check of each new answer. The historical [tracker](PAPER2.md) and audit receive no completion credit.
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|0|0 of 32|
-|Imported entries|367|2|2 of 367|
-|Distinct answer targets|363|2|2 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|2 / 0 / 0|2 / 0 / 0|
-|Shared links within Paper II|4|0|0 of 4 checked academically|
-|Answer SVGs|132|1 replacement|1|
-|Classification trees / flow blocks|240 / 214|2 / 1|2 / 1|
-|Tables|0|0|0|
-|Imported chapter reference sections|32|1 updated|2 answers mapped, 0 chapters fully checked|
+|Chapters|32|1|1 of 32|
+|Imported entries|367|11|13 of 367|
+|Distinct answer targets|363|11|13 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 11 / 0|2 / 11 / 0|
+|Reuse entries within Paper II|4|0|0 of 4 checked academically|
+|Answer SVGs|132|3|4|
+|Classification trees / flow blocks|240 / 214|4 / 1|6 / 2|
+|Tables|0|1|1|
+|Imported chapter reference sections|32|1 updated|13 answers mapped in 1 chapter|
 
-**Remaining** — 32 unfinished chapters, 361 primary targets (16/332/13) plus four separate linked SAQ entries. Reassess the four prompts, any unique material and target coverage without duplicating primary bodies. Final source-question total awaits reconciliation. 367 is an importer count. The 33 shared urology entries below are outside it.
+**Remaining** — 31 unfinished chapters. 350 primary targets (16/321/13) and four linked SAQ entries still require redevelopment, 354 reader entries in all. Reassess each linked prompt and any additional material without duplicating its primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — None. Thyroid has two new answers and eleven legacy short entries. One three-hourly Paper II task. Recheck active work, actual files, latest head and source availability before resuming. Never overwrite concurrent edits.
+**Last completed chapter** — [Thyroid](thyroid.html), 13/13 first drafts, none faculty approved. All 13 await the retrospective review after the full paper. One three-hourly task. Recheck current head, progress, activity, actual files and sources on each run.
 
-**Next** — HAQ chapter 24, PDF 25, combined short row 1, [S1A](thyroid.html#S1A) ectopic thyroid, followed by S1B and S1C as distinct entries. No audit carry-over. Preserve a separate three-mark core in each combined short answer. After S7 on PDF 26, start chapter 25, parathyroid and adrenals. Finish retrospective checking and developer handover after the entire paper.
+**Next** — Chapter 25, PDF 26, parathyroid and adrenals. Begin with combined short row 1, [hyperparathyroidism](parathyroid.html#S1), p2-02-S1, reader position 14. Inspect the reuse at metabolic S4 without duplicating the answer. Reconcile five source rows with six entries. Finish the independent retrospective pass and developer handover after the whole paper.
 
 ## Source concordance · thyroid
 
@@ -33,12 +33,12 @@ The 60-page 12-year file matched the specified digest. Source order 1–9 maps t
 |1 · 25|L1 → L1|A applied anatomy, B definition and goitre classification, C causes, clinical findings, diagnostic decisions and treatment of thyrotoxicosis with Graves variant. Tier 1.|Diffuse toxic goitre cluster, Jan 2017 NTRUHS, May 2022 and Jun 2025 supplementary KNRUHS. Exact three-part repetition unverified. Exclude secondary thyrotoxicosis SAQ.|
 |2 · 25|L2 → L2|Causes, presentation and management including evaluation. Tier 2.|NTRUHS combined cluster across papers. Jul 2016 short, Jan 2019 and Jan 2020 long.|
 |3 · 25|S1 → S1A, S1B, S1C|Ectopic gland, duct cyst and fistula respectively. Tier 3.|Jan 2015 NTRUHS fistula short answer only.|
-|4 · 25|S2 → S2A, S2B|Function tests and scan. Tier 3. B explicitly 3 marks.|Sep 2020 NTRUHS uptake scan VSAQ. Preserve B separately and flag conflict with SAQ 6–7 importer metadata.|
+|4 · 25|S2 → S2A, S2B|Function tests and scan. Tier 3. B explicitly 3 marks.|Sep 2020 NTRUHS uptake scan VSAQ. B retains its own SAQ route with explicit 3 marks. Request a VSAQ view with existing identity.|
 |5 · 25|S3 → S3|Solitary nodule causes, features, diagnosis and care. Tier 2.|Jan 2016 and Jan 2018 NTRUHS short answers.|
 |6 · 25|S4 → S4|Papillary carcinoma. Tier 2 cluster.|Jul 2017 NTRUHS papillary short answer. Exclude Jul 2018 medullary and May 2024 supplementary Hürthle-cell MCQ from that count.|
 |7 · 25|S5 → S5|Autoimmune thyroiditis. Tier 3.|Classification component, not a proven standalone question.|
 |8 · 25|S6 → S6A, S6B|Postoperative complications and hemithyroidectomy respectively. Tier 3.|Jul 2017 NTRUHS complications short answer. B bundled.|
-|9 · 26|S7 → S7|Thyroid storm, explicit 3 marks. Tier 3.|Jun 2025 supplementary KNRUHS component of Graves essay. Retain own entry, resolve historical SAQ 6–7 metadata.|
+|9 · 26|S7 → S7|Thyroid storm, explicit 3 marks. Tier 3.|Jun 2025 supplementary KNRUHS component of Graves essay. Own entry with explicit 3 marks in the historical SAQ route. Request a three-mark view.|
 
 **MCQ register** — The May 2024 supplementary Hürthle-cell item is a separate MCQ signal. Shared renal stone MCQ signals in Jun 2025 supplementary and Apr 2026 are separate from descriptive occurrences. The shared Jan 2024 undescended-testis tumour MCQ is a single signal across 21.5 and 21.8. No additional long-answer occurrence inferred.
 
@@ -50,18 +50,38 @@ Both books opened. Printed pages first, PDF folios in parentheses. Verified edit
 - **p2-01-L2** — SRB ch. 6 nodular enlargement and retrosternal disease 450–453 (462–465), 458 (470). Bailey & Love ch. 55 enlargement, cytology, imaging and toxic nodules 855–859 (876–880), 861–866 (882–887). New mechanism flow and treatment decision tree. Select a nodule for sampling by ultrasound risk and size. Dominance alone is insufficient.
 - **Both** — SRB thyroidectomy and complications 481–485 (493–497). [Indian Thyroid Society, Management of Hyperthyroidism in Adults in India, 2025](https://www.indianthyroidsociety.in/assets/img/guidelines/Management_of_Hyperthyroidism%20in%20Adults%20in%20India_Abridged.pdf), sections 2–5. [ETA thyroid nodules 2023](https://doi.org/10.1530/ETJ-23-0067), [DAS/BAETS/ENT-UK haematoma guideline 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9291554/). L1 also [NICE NG145 1.6.21–22](https://www.nice.org.uk/guidance/ng145), [ATA pregnancy](https://www.thyroid.org/hyperthyroidism-in-pregnancy/), [ATA surgery](https://www.thyroid.org/surgical-management-graves-disease/), [Endotext thyroid storm](https://www.ncbi.nlm.nih.gov/books/NBK278927/). Some web checks used targeted excerpts. Faculty and rights review still required.
 
+### Thyroid short answers · source and decision log
+
+All 11 entries are primary, non-vignette short topics, in the source order above. There are no printed OR alternatives here. Nine combined entries use 7 as a reader study target and a distinct 3-mark core. Only S2B and S7 have explicit 3-mark requirements. Their extra paragraphs support the combined group. The legacy broad marks of 6–7 changed only for these eleven entries. Keep historical title, label, star and route information separate from verified occurrence data.
+
+Printed folios precede PDF pages in parentheses. SRB refers to chapter 6 of the sixth edition above. Bailey & Love refers to chapter 55 of the 28th edition unless otherwise indicated. The references in the chapter are shared by both groups.
+
+|UID suffix after p2-01-|SRB|Bailey & Love|Focus checked and additional sources|
+|---|---|---|---|
+|[S1A](thyroid.html#S1A)|445–448 (457–460)|ch. 52, 806–807 (827–828), 850 (871)|Ectopic sites tree, airway and sole functioning gland before intervention. [Lingual thyroid review](https://pubmed.ncbi.nlm.nih.gov/35201391/).|
+|[S1B](thyroid.html#S1B)|445–448 (457–460)|ch. 52, 806–807 (827–828), 850 (871)|Midline swelling, infection and extent of excision. Original tract and hyoid SVG. [Sistrunk operation](https://pubmed.ncbi.nlm.nih.gov/26725753/).|
+|[S1C](thyroid.html#S1C)|445–448 (457–460)|ch. 52, 806–807 (827–828)|Sinus versus true fistula, mechanism flow and recurrence prevention. Sistrunk reference as S1B.|
+|[S2A](thyroid.html#S2A)|449, 453–455 (461, 465–467)|852–855 (873–876)|Adult testing sequence, pituitary exception and interpretation table. [NICE NG145 §1.2](https://www.nice.org.uk/guidance/ng145/chapter/Recommendations).|
+|[S2B](thyroid.html#S2B)|453–455, 463 (465–467, 475)|852–855 (873–876)|Scan versus uptake measurement, tracer precautions, original uptake pattern SVG. [EANM/SNMMI 2019](https://doi.org/10.1007/s00259-019-04472-8).|
+|[S3](thyroid.html#S3)|454–457 (466–469)|858–860 (879–881)|Causes tree, red flags, functional status, imaging, cytology and treatment. [ETA 2023](https://doi.org/10.1530/ETJ-23-0067), [ATA toxic nodules](https://www.thyroid.org/toxic-nodule-multinodular-goiter/).|
+|[S4](thyroid.html#S4)|468–470, 472 (480–482, 484)|867–870 (888–891)|Confirmation, extent, adult surgery tree, nodes, selective radioiodine and surveillance. [ATA 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/), [operative extent summary](https://www.thyroid.org/patient-thyroid-information/ct-for-patients/december-2025/vol-18-issue-12-p-4-5/). Avoid routine total removal in low-risk unilateral disease.|
+|[S5](thyroid.html#S5)|478, 485 (490, 497)|871–872 (892–893)|Autoimmune disease, functional assessment and rapid enlargement. [ATA Hashimoto thyroiditis](https://www.thyroid.org/hashimotos-thyroiditis/), NG145.|
+|[S6A](thyroid.html#S6A)|479, 482–485 (491, 494–497)|863–866 (884–887)|Timing tree, bedside decompression for airway compromise per 2022 consensus above, nerve injury and [adult acute hypocalcaemia guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC5314808/).|
+|[S6B](thyroid.html#S6B)|479, 482–485 (491, 494–497)|863–866, 867–870 (884–887, 888–891)|Lobectomy selection and preservation steps, original extent SVG. ATA 2025 as S4, [laryngeal assessment](https://pubmed.ncbi.nlm.nih.gov/26970554/), NG145 §1.7 follow-up.|
+|[S7](thyroid.html#S7)|464, 483–484 (476, 495–496)|866 (887)|Recognition, intensive support, cardiac precautions, iodide after thionamide in Graves storm. Indian Thyroid Society 2025 §5 and [Endotext table 3](https://www.ncbi.nlm.nih.gov/books/NBK278927/).|
+
 ## Revisions and scope
 
 |Input|Commit|Use|
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Base. The index and all 32 discovered chapter files are byte-identical to the pin.|
-|dev/reader-login|acfc9aac6aa0729df6611087bcb14d49ee776e22|Reader, source discovery, validator, release manifest, tests and route inspection only.|
+|dev/reader-login|0c48ed3ae8639bc37ead0b5b22241a3afa021fc9|Reader, source discovery, validator, release manifest, tests and route inspection only.|
 |Surgery manifest pin|ee22459f613809544fcd1c1b967fc8fe381895a0|Release baseline. Main is 149 commits ahead with 23 changed files outside Paper II.|
-|dev/firebase-auth|5be28b5963f8ca2af0c706f0b933b5b030997e50|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
+|dev/firebase-auth|66ade15ea89283dd7376823d4484a58cad904def|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
 |content/ent-theory|6ceb78516ecfa00611cf1543b525e5987fa25955|Markup and tracking example only. 3 chapters and 25 parsed entries. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
-The handover records reader 72c618b7bd5352cf7a54e6a352eb22b21e2c548d. The next reader commit changed the manifest. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
+Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. Latest reader retains the surgery pin. Baseline uses the manifest ENT revision above and ophthalmology 657f89b0ceab45c93ef7c7644b251585d6e05eb3. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
 ## Evidence and release holds
 
@@ -75,7 +95,7 @@ The handover records reader 72c618b7bd5352cf7a54e6a352eb22b21e2c548d. The next r
 
 1. Discovery follows first file occurrence. Keep the 32 paths below and the original index. All 367 legacy anchors differ from their explicit UIDs. Preserve both, every title-derived legacy digest and all aliases. For new entries only use equal entry id and data-question-id with the surg2- prefix. Retain a literal article opening and put explicit marks and UID inside the article. Changing a title or text can affect identity or annotation placement. No annotations tested.
 2. The compiler stores source order on each item but filters to LAQ, SAQ and VSAQ pages. Only biliary differs between current HTML and concatenated groups, at index positions 149–163. The HTML order there is V4B, S4C, V5, S6, S7A, S7B, S7C, S8A, V8B, S9, S10, V11A, S11B, V12, S13. The reader order appears in the register. Request an ordered cross-category view that retains group routes, UIDs and annotations. Verify source position separately before using it for the view.
-3. All seven biliary VSAQs import as 6–7 despite legacy 3M labels. Another 47 SAQs have a 3m label. Reconcile each with the new source before changing any marks or category. Preserve second-number suffixes in breast and fractures and the unusual hernia S8F label. Keep each combined short answer and its extractable core distinct from a separate VSAQ.
+3. All seven biliary VSAQs import as 6–7 despite legacy 3M labels. Of 47 legacy SAQs with a 3m label, thyroid S2B and S7 now carry explicit 3 marks. A second search found another 26 SAQ labels spelling out “3 marks”. The register now flags both forms. Check the remaining 71 against the source. No additional category or mark edits made. Reconcile each with the new source before changing any marks or category. Preserve second-number suffixes in breast and fractures and the unusual hernia S8F label. Keep each combined short answer and its extractable core distinct from a separate VSAQ.
 4. Request a Paper II route to the existing shared urology entries and mapping for any unmatched source rows. Do not copy or modify Paper I. Resolve the unrelated main Paper I validator failure separately before considering any whole-repository repin.
 
 ### Reused destinations
@@ -142,7 +162,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 
 |Chapter|Relative file|Index range|L/S/V|Targets|Legacy SVG|Rewritten|HAQ chapter / start PDF|
 |---|---|---|---|---:|---:|---:|---|
-|01|[thyroid.html](thyroid.html)|1–13|2/11/0|13|3|2|24 / 25|
+|01|[thyroid.html](thyroid.html)|1–13|2/11/0|13|3|13|24 / 25|
 |02|[parathyroid.html](parathyroid.html)|14–19|0/6/0|6|2|0|25 / 26|
 |03|[breast.html](breast.html)|20–40|1/20/0|21|7|0|26 / 26|
 |04|[uppergi.html](uppergi.html)|41–70|3/27/0|30|12|0|27 / 28|
@@ -179,7 +199,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 
 Each row joins to the chapter file above. Index is the 1-based link position and the flattened reader position. HTML and reader positions are local to the chapter. The index href is the file plus the native anchor except for the four explicit reuse destinations above. Digest means the existing title-based legacy identifier. Marks and categories reflect actual parser output only.
 
-The source column holds the PDF page, sequence and original number when verified. A dash means all source fields, including CQ, importance, exam years, subparts, source marks and reference verification, are pending for that ID. Existing labels remain in the unchanged HTML. P means legacy and blocked, R means linked entry awaiting scope check, A means separately retained app practice pending reconciliation. A 3m flag is a legacy label only. D means independently drafted and self-checked with faculty and commercial approval pending. No entry is cleared for publication.
+The source column holds the PDF page, sequence and original number when verified. A dash means all source fields, including CQ, importance, exam years, subparts, source marks and reference verification, are pending for that ID. Legacy labels remain attached to the entries. P means legacy and blocked, R means linked entry awaiting scope check, A means separately retained app practice pending reconciliation. A 3m flag is a legacy label only. D means independently drafted and self-checked with faculty and commercial approval pending. No entry is cleared for publication.
 
 ### 01 · thyroid.html
 
@@ -187,17 +207,17 @@ The source column holds the PDF page, sequence and original number when verified
 |---:|---:|---:|---|---|---|---|---|---|---|
 |1|1|1|L1|p2-01-L1|f0b2be74bd9bbe91|LAQ|15|25 / 1 / L1|D|
 |2|2|2|L2|p2-01-L2|48feaf5e35c8fa51|LAQ|15|25 / 2 / L2|D|
-|3|3|3|S1A|p2-01-S1A|51079c2a5887ebd9|SAQ|6–7|25 / 3 / S1A|P|
-|4|4|4|S1B|p2-01-S1B|e6d34b91eb433dd2|SAQ|6–7|25 / 3 / S1B|P|
-|5|5|5|S1C|p2-01-S1C|282272f59a0c4544|SAQ|6–7|25 / 3 / S1C|P|
-|6|6|6|S2A|p2-01-S2A|92ee9e64f43a6220|SAQ|6–7|25 / 4 / S2A|P|
-|7|7|7|S2B|p2-01-S2B|565ede8aac6f220f|SAQ|6–7|25 / 4 / S2B|P 3m|
-|8|8|8|S3|p2-01-S3|307f8fd1ec66e101|SAQ|6–7|25 / 5 / S3|P|
-|9|9|9|S4|p2-01-S4|af7cb52d4f98ba17|SAQ|6–7|25 / 6 / S4|P|
-|10|10|10|S5|p2-01-S5|9ebe383511f860f6|SAQ|6–7|25 / 7 / S5|P|
-|11|11|11|S6A|p2-01-S6A|eeb318bc7a30bafa|SAQ|6–7|25 / 8 / S6A|P|
-|12|12|12|S6B|p2-01-S6B|89f71326659ff435|SAQ|6–7|25 / 8 / S6B|P|
-|13|13|13|S7|p2-01-S7|5720dfc1e70f90d7|SAQ|6–7|26 / 9 / S7|P 3m|
+|3|3|3|S1A|p2-01-S1A|51079c2a5887ebd9|SAQ|7|25 / 3 / S1A|D|
+|4|4|4|S1B|p2-01-S1B|e6d34b91eb433dd2|SAQ|7|25 / 3 / S1B|D|
+|5|5|5|S1C|p2-01-S1C|282272f59a0c4544|SAQ|7|25 / 3 / S1C|D|
+|6|6|6|S2A|p2-01-S2A|92ee9e64f43a6220|SAQ|7|25 / 4 / S2A|D|
+|7|7|7|S2B|p2-01-S2B|565ede8aac6f220f|SAQ|3|25 / 4 / S2B|D|
+|8|8|8|S3|p2-01-S3|307f8fd1ec66e101|SAQ|7|25 / 5 / S3|D|
+|9|9|9|S4|p2-01-S4|af7cb52d4f98ba17|SAQ|7|25 / 6 / S4|D|
+|10|10|10|S5|p2-01-S5|9ebe383511f860f6|SAQ|7|25 / 7 / S5|D|
+|11|11|11|S6A|p2-01-S6A|eeb318bc7a30bafa|SAQ|7|25 / 8 / S6A|D|
+|12|12|12|S6B|p2-01-S6B|89f71326659ff435|SAQ|7|25 / 8 / S6B|D|
+|13|13|13|S7|p2-01-S7|5720dfc1e70f90d7|SAQ|3|26 / 9 / S7|D|
 
 ### 02 · parathyroid.html
 
@@ -411,23 +431,23 @@ The source column holds the PDF page, sequence and original number when verified
 |169|4|4|S3|p2-12-S3|045ad52f3184d6fa|SAQ|6–7|—|P|
 |170|5|5|S4|p2-12-S4|6957922f9f6c6ed8|SAQ|6–7|—|P|
 |171|6|6|S5|p2-12-S5|6377005ebd4416fd|SAQ|6–7|—|P|
-|172|7|7|S6|p2-12-S6|3b9042637f057054|SAQ|6–7|—|P|
-|173|8|8|S7|p2-12-S7|0dc8dba2a611b289|SAQ|6–7|—|P|
-|174|9|9|S8|p2-12-S8|c0356d8ae548bfb4|SAQ|6–7|—|P|
+|172|7|7|S6|p2-12-S6|3b9042637f057054|SAQ|6–7|—|P 3m|
+|173|8|8|S7|p2-12-S7|0dc8dba2a611b289|SAQ|6–7|—|P 3m|
+|174|9|9|S8|p2-12-S8|c0356d8ae548bfb4|SAQ|6–7|—|P 3m|
 |175|10|10|S9A|p2-12-S9A|7f55bb54f43300e4|SAQ|6–7|—|P|
 |176|11|11|S9B|p2-12-S9B|e8a73b0b53f06a26|SAQ|6–7|—|P|
-|177|12|12|S10|p2-12-S10|71de83cb5b6ba28a|SAQ|6–7|—|P|
+|177|12|12|S10|p2-12-S10|71de83cb5b6ba28a|SAQ|6–7|—|P 3m|
 
 ### 13 · spleen.html
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
 |178|1|1|S1|p2-13-S1|3ddcec09fce964dc|SAQ|6–7|—|P|
-|179|2|2|S1K|p2-13-S1K|57dec515857af8cd|SAQ|6–7|—|P|
+|179|2|2|S1K|p2-13-S1K|57dec515857af8cd|SAQ|6–7|—|P 3m|
 |180|3|3|S2|p2-13-S2|44974673b4fccb70|SAQ|6–7|—|P|
-|181|4|4|S3|p2-13-S3|2c9d680713913892|SAQ|6–7|—|P|
+|181|4|4|S3|p2-13-S3|2c9d680713913892|SAQ|6–7|—|P 3m|
 |182|5|5|S4|p2-13-S4|fef831347543ed02|SAQ|6–7|—|P|
-|183|6|6|S5|p2-13-S5|e86b48445fcc626b|SAQ|6–7|—|P|
+|183|6|6|S5|p2-13-S5|e86b48445fcc626b|SAQ|6–7|—|P 3m|
 
 ### 14 · miscellaneous.html
 
@@ -451,8 +471,8 @@ The source column holds the PDF page, sequence and original number when verified
 |194|2|2|S2|p2-15-S2|6a27d5ce0f7adf22|SAQ|6–7|—|P|
 |195|3|3|S3|p2-15-S3|d145c87d70a1319b|SAQ|6–7|—|P|
 |196|4|4|S4|p2-15-S4|f203235ecf12b051|SAQ|6–7|—|P|
-|197|5|5|S5|p2-15-S5|c4cd47ed6d08a3d4|SAQ|6–7|—|P|
-|198|6|6|S6|p2-15-S6|4aef6c798b7b20ea|SAQ|6–7|—|P|
+|197|5|5|S5|p2-15-S5|c4cd47ed6d08a3d4|SAQ|6–7|—|P 3m|
+|198|6|6|S6|p2-15-S6|4aef6c798b7b20ea|SAQ|6–7|—|P 3m|
 |199|7|7|S7|p2-15-S7|04ba205b22b1bf7b|SAQ|6–7|—|P|
 |200|8|8|S8|p2-15-S8|8636048dd06b4412|SAQ|6–7|—|P|
 |201|9|9|S9|p2-15-S9|d320d2c25811da70|SAQ|6–7|—|P|
@@ -467,8 +487,8 @@ The source column holds the PDF page, sequence and original number when verified
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
 |207|1|1|S1|p2-16-S1|2f816aa493a3b73a|SAQ|6–7|—|P|
-|208|2|2|S2A|p2-16-S2A|723d139ea0b3a2bf|SAQ|6–7|—|P|
-|209|3|3|S2B|p2-16-S2B|8b0062f86fb26316|SAQ|6–7|—|P|
+|208|2|2|S2A|p2-16-S2A|723d139ea0b3a2bf|SAQ|6–7|—|P 3m|
+|209|3|3|S2B|p2-16-S2B|8b0062f86fb26316|SAQ|6–7|—|P 3m|
 |210|4|4|S3|p2-16-S3|483cb6d989166aee|SAQ|6–7|—|P|
 |211|5|5|S4|p2-16-S4|63c94612873688ff|SAQ|6–7|—|P|
 |212|6|6|S5|p2-16-S5|894de5138aa46071|SAQ|6–7|—|P|
@@ -477,7 +497,7 @@ The source column holds the PDF page, sequence and original number when verified
 |215|9|9|S7A|p2-16-S7A|aa8c97a4a20a26a9|SAQ|6–7|—|P|
 |216|10|10|S7B|p2-16-S7B|606a3518422a95b4|SAQ|6–7|—|P|
 |217|11|11|S7C|p2-16-S7C|a54492c5154f2307|SAQ|6–7|—|P|
-|218|12|12|S8A|p2-16-S8A|9b0ce3809b5f6beb|SAQ|6–7|—|P|
+|218|12|12|S8A|p2-16-S8A|9b0ce3809b5f6beb|SAQ|6–7|—|P 3m|
 |219|13|13|S8B|p2-16-S8B|a885ef487b300e76|SAQ|6–7|—|P|
 |220|14|14|S10|p2-16-S10|0890b6b57e5a2ca1|SAQ|6–7|—|P|
 |221|15|15|S11|p2-16-S11|fb8698a77a8932b7|SAQ|6–7|—|P|
@@ -486,7 +506,7 @@ The source column holds the PDF page, sequence and original number when verified
 |224|18|18|S13A|p2-16-S13A|a8b47f3e0ff1bc51|SAQ|6–7|—|P|
 |225|19|19|S13B|p2-16-S13B|4a3510224575c9fd|SAQ|6–7|—|P|
 |226|20|20|S13B-r|p2-16-S13B-r|d92c0b27a6507822|SAQ|6–7|—|P repeat|
-|227|21|21|S14|p2-16-S14|b10c669792515fb9|SAQ|6–7|—|P|
+|227|21|21|S14|p2-16-S14|b10c669792515fb9|SAQ|6–7|—|P 3m|
 |228|22|22|S15|p2-16-S15|91df68f0100ff045|SAQ|6–7|—|P|
 
 ### 17 · nerves.html
@@ -513,19 +533,19 @@ The source column holds the PDF page, sequence and original number when verified
 |241|1|1|L1|p2-18-L1|d004c166418f7c51|LAQ|15|—|P|
 |242|2|2|L2|p2-18-L2|268cff89fa3b1a77|LAQ|15|—|P|
 |243|3|3|S1A|p2-18-S1A|03afa23a4bd02862|SAQ|6–7|—|P|
-|244|4|4|S1B|p2-18-S1B|682c979c5fbb9fc1|SAQ|6–7|—|P|
-|245|5|5|S1C|p2-18-S1C|4d665f2ccfe61bd9|SAQ|6–7|—|P|
-|246|6|6|S1D|p2-18-S1D|18b644c1cb05a339|SAQ|6–7|—|P|
-|247|7|7|S2A|p2-18-S2A|b3c9332bf37376a8|SAQ|6–7|—|P|
+|244|4|4|S1B|p2-18-S1B|682c979c5fbb9fc1|SAQ|6–7|—|P 3m|
+|245|5|5|S1C|p2-18-S1C|4d665f2ccfe61bd9|SAQ|6–7|—|P 3m|
+|246|6|6|S1D|p2-18-S1D|18b644c1cb05a339|SAQ|6–7|—|P 3m|
+|247|7|7|S2A|p2-18-S2A|b3c9332bf37376a8|SAQ|6–7|—|P 3m|
 |248|8|8|S2B|p2-18-S2B|a6429a0de192983a|SAQ|6–7|—|P|
 |249|9|9|S3A|p2-18-S3A|a35c2936704d63aa|SAQ|6–7|—|P|
 |250|10|10|S3B|p2-18-S3B|bb375ff40c626c08|SAQ|6–7|—|P|
 |251|11|11|S3C|p2-18-S3C|cf1f3d6f4241f7d5|SAQ|6–7|—|P|
-|252|12|12|S3D|p2-18-S3D|522991a65b4e4b3d|SAQ|6–7|—|P|
-|253|13|13|S3E|p2-18-S3E|ab1a26c5b3311a78|SAQ|6–7|—|P|
-|254|14|14|S4|p2-18-S4|dded1dcde98d5a66|SAQ|6–7|—|P|
+|252|12|12|S3D|p2-18-S3D|522991a65b4e4b3d|SAQ|6–7|—|P 3m|
+|253|13|13|S3E|p2-18-S3E|ab1a26c5b3311a78|SAQ|6–7|—|P 3m|
+|254|14|14|S4|p2-18-S4|dded1dcde98d5a66|SAQ|6–7|—|P 3m|
 |255|15|15|S5A|p2-18-S5A|653c95340ad13c22|SAQ|6–7|—|P|
-|256|16|16|S5B|p2-18-S5B|b1cedd7f2e62bdb1|SAQ|6–7|—|P|
+|256|16|16|S5B|p2-18-S5B|b1cedd7f2e62bdb1|SAQ|6–7|—|P 3m|
 
 ### 19 · lowerlimb.html
 
@@ -563,7 +583,7 @@ The source column holds the PDF page, sequence and original number when verified
 |276|6|6|S3B|p2-21-S3B|1f6a13ab5924df4e|SAQ|6–7|—|P|
 |277|7|7|S4|p2-21-S4|c9ac09f91c62c6a2|SAQ|6–7|—|P|
 |278|8|8|S5|p2-21-S5|759ba1b08a8e7d6a|SAQ|6–7|—|P|
-|279|9|9|S6A|p2-21-S6A|48b9155c76e7336b|SAQ|6–7|—|P|
+|279|9|9|S6A|p2-21-S6A|48b9155c76e7336b|SAQ|6–7|—|P 3m|
 |280|10|10|S6B|p2-21-S6B|4d139002de042622|SAQ|6–7|—|P|
 |281|11|11|S7|p2-21-S7|ac31fdaaece61c4d|SAQ|6–7|—|P|
 
@@ -572,10 +592,10 @@ The source column holds the PDF page, sequence and original number when verified
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
 |282|1|1|L1|p2-22-L1|a979ffff90e490e7|LAQ|15|—|P|
-|283|2|2|S2|p2-22-S2|fd35360efd6f5419|SAQ|6–7|—|P|
+|283|2|2|S2|p2-22-S2|fd35360efd6f5419|SAQ|6–7|—|P 3m|
 |284|3|3|S3|p2-22-S3|1673b629623231a9|SAQ|6–7|—|P|
 |285|4|4|S4|p2-22-S4|2510c7b9f3054d3d|SAQ|6–7|—|P|
-|286|5|5|S5|p2-22-S5|dd0b59e7fd85d043|SAQ|6–7|—|P|
+|286|5|5|S5|p2-22-S5|dd0b59e7fd85d043|SAQ|6–7|—|P 3m|
 |287|6|6|S6|p2-22-S6|936fa87bb77c0979|SAQ|6–7|—|P|
 
 ### 23 · arthritis.html
@@ -584,9 +604,9 @@ The source column holds the PDF page, sequence and original number when verified
 |---:|---:|---:|---|---|---|---|---|---|---|
 |288|1|1|S1|p2-23-S1|1c647adbef4d5944|SAQ|6–7|—|P|
 |289|2|2|S2|p2-23-S2|e12efba3e2504096|SAQ|6–7|—|P|
-|290|3|3|S3|p2-23-S3|84f6bb05ab193a7b|SAQ|6–7|—|P|
+|290|3|3|S3|p2-23-S3|84f6bb05ab193a7b|SAQ|6–7|—|P 3m|
 |291|4|4|S4A|p2-23-S4A|2305df7a7e965ed6|SAQ|6–7|—|P|
-|292|5|5|S4B|p2-23-S4B|321e186b32dd8b86|SAQ|6–7|—|P|
+|292|5|5|S4B|p2-23-S4B|321e186b32dd8b86|SAQ|6–7|—|P 3m|
 |293|6|6|S5|p2-23-S5|3052e0a9a6af68a7|SAQ|6–7|—|P|
 
 ### 24 · softtissue.html
@@ -708,9 +728,29 @@ The source column holds the PDF page, sequence and original number when verified
 |366|7|7|V3|p2-32-V3|48d42ac9d5c2b6c1|VSAQ|3|—|A|
 |367|8|8|V4|p2-32-V4|8cdf933dc5019b81|VSAQ|3|—|A|
 
-## Validation · thyroid essays · 30 December 2026
+## Validation · thyroid short answers · 30 December 2026
 
-Temporary scratch checks using the reader revision above. Reproduction commands below. In isolate, use pinned Paper I with the updated Paper II files. No manifest substitutions or weakened tests.
+Read the current branch and release inputs before drafting. All three source file digests matched. Checked PDF 25–26 against the chapter and reviewed both textbooks by section. Compared fresh answers with legacy material after drafting, including a second check of the operative indications, airway response, calcium treatment and storm sequence. Web checks included targeted excerpts and society summaries. Faculty review remains essential.
+
+Executed in disposable working copies using the current reader. Baseline uses the release pins. Candidate is unmodified main. Before and after isolate the content branch with the pinned Paper I file. Temporary scripts are local checks only.
+
+```sh
+NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 NOTES_ROOT=$PWD/baseline node --test reader/app/{content,ent,notes-release}.test.cjs
+NOTES_ROOT=$PWD/candidate node --test reader/app/content.test.cjs
+for d in run/before run/after; do NOTES_ROOT=$PWD/$d node --test reader/app/content.test.cjs; done
+node batch.cjs
+(cd run && python3 review.py && python3 draw.py && python3 narrow.py)
+```
+
+- Release fixtures passed 12/12. Unmodified main failed 5/5 on the existing unsupported font-weight in Paper I. Isolated before and after each passed 5/5. No release file or test changed.
+- Compared parsePage, compile and decoded assets. Checked 367 ledger identities, digests, groups and marks, 47 compiled Paper II groups, chapter and question order, 367 index links to 363 destinations, 4 reuse entries and 759 internal answer links. All 13 thyroid articles and one references article survive the importer intact. Only S1A through S7 changed answer content and marks. Updated the short group heading, hint and references. Essays unchanged.
+- Checked balanced article tags, old link and fragment retention, visuals, subparts and review labels. Screened normalised nine-word runs against the old chapter and selected textbook text, revising repeated wording. Extraction and matching have limits. Commercial permissions remain unresolved.
+- Rendered the three new SVGs with MuPDF at 320 and 660 px using surrogate ink and font. Inspected labels and leaders at 320 px. Checked text bounds for 11 short answers at 320 units separately from the SVGs and inspected the two-column test table. Chromium unavailable. Reader CSS, tree connectors, device layouts, light/dark and Liquid Glass, adjustable text, handwriting and Apple Pencil remain untested. Recheck highlights, underlining and ink offsets on all 13 rewritten articles and the references before release.
+- Ready for developer review only. Faculty sign-off, retrospective review, annotation regression, source rights and publication approval outstanding. No change to deployment or manifest.
+
+## Historical validation · thyroid essays · 30 December 2026
+
+Temporary scratch checks using reader acfc9aac6aa0729df6611087bcb14d49ee776e22. Reproduction commands below. In isolate, use pinned Paper I with the updated Paper II files. No manifest substitutions or weakened tests.
 
 ```sh
 NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 NOTES_ROOT=$PWD/baseline node --test reader/app/{content,notes-release,ent}.test.cjs
