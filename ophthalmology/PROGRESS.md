@@ -2,9 +2,27 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Chapter 4 VSAQs 2–4
+
+Current checkpoint. 72/339 draft answers from 338 source questions, 267 remaining. 6 LAQs, 37 SAQs, 29 VSAQ group entries. 43 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 17/29 (3 LAQs, 10 SAQs and 4 VSAQs). Baseline ee808f2012841b0db3c81db0c2b1fc8f9908e455.
+
+Academic self-check · HAQ (3) leaf 10, VSAQs 2–4, three marks each, Tier 3. CSV indices 68–70 used only for crosswalk. K = Khurana 6th ed. chapter 6 printed pages. P = Parsons 23rd ed. chapter 12 PDF leaves. Faculty review pending.
+
+| Item | K | P | Scope and evidence |
+|---|---|---|---|
+| 2 · oph-cornea-stages | 99–100 | 454–456 | Four stages of an uncomplicated healing ulcer. HAQ historical match is a long-answer component. |
+| 3 · oph-cornea-hypopyon | 99, 101–102 | 446–447, 454–455 | Definition and exactly three bacterial causes. Cross-checked [Bacterial keratitis](https://www.ncbi.nlm.nih.gov/books/NBK574509/). Synonym evidence only. Kept separate from LAQ 2 and SAQ 2. |
+| 4 · oph-cornea-scars | 134–135 | 441–443 | Density, underlying iris visibility, adherent leucoma and effect on vision. Subtopic and MCQ associations only. Retain later opacity question separately. |
+
+Commercial review pending. Independent text and original diagrams. No clearance claimed.
+
+Technical checks · isolated dev/reader-login 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9 parsePage, 69 prior objects unchanged, new VSAQs in order at 3 marks. 72 unique question IDs, 76 unique HTML IDs and one reference block per chapter. Inspected three 350 px librsvg renders. Read-only ENT model 50892c08776aaa302b6020da09c58f35f3752609 imported 45. Device and release integration pending.
+
+Next **Chapter 4 VSAQ 5 — Rationale behind use of atropine sulphate 1% in corneal ulcer** (`oph-cornea-atropine`, HAQ leaf 10, four stars). Continue inside the existing VSAQ group.
+
 ## 31 December 2026 IST · Chapter 4 SAQs 9–10 and VSAQ 1
 
-Current checkpoint. 69/339 draft answers from 338 source questions, 270 remaining. 6 LAQs, 37 SAQs, 26 VSAQ group entries. 40 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 14/29 (3 LAQs, 10 SAQs and 1 VSAQ). Baseline 03aa457b5bad895f2d675742f4ccc1d8aba8fcea.
+Earlier checkpoint. 69/339 draft answers from 338 source questions, 270 remaining. 6 LAQs, 37 SAQs, 26 VSAQ group entries. 40 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 14/29 (3 LAQs, 10 SAQs and 1 VSAQ). Baseline 03aa457b5bad895f2d675742f4ccc1d8aba8fcea.
 
 Academic self-check · HAQ (3) PDF order, CSV indices 65–67 for crosswalk only. No printed mark splits. K = Khurana 6th ed. chapter and printed pages. P = Parsons 23rd ed. chapter 12 PDF leaves. Faculty review pending.
 
