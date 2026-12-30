@@ -2,9 +2,27 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Chapter 4 SAQs 6–8
+
+Current checkpoint. 66/339 draft answers from 338 source questions, 273 remaining. 6 LAQs, 35 SAQs, 25 VSAQ group entries. 37 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 11/29. Baseline c4f477393e92b5dc5e9d1ef32a8f742628abc16e.
+
+Academic self-check · HAQ (3) PDF leaf 9, SAQs 6–8 in order, 7 marks each, no printed splits. CSV indices 62–64 used only for crosswalk. K = Khurana 6th ed. ch. 6 printed pages. P = Parsons 23rd ed. ch. 12 PDF leaves. Faculty review pending.
+
+| Item | K | P | Scope and verification |
+|---|---|---|---|
+| 6 · oph-cornea-hsv-saq-1 | 108–110 | 466–469 | Four stars, no reported exam match. Separate from SAQ 5 despite shared CSV stem. Dendrite morphology, surface staining, management and review. [Ophthalmic aciclovir SmPC](https://www.medicines.org.uk/emc/product/12988/smpc) and [AAO epithelial steroid caution](https://aao.org/education/topic-detail/herpes-simplex-keratitis--europe). |
+| 7 · oph-cornea-zoster | 110–113 | 469–473 | Tier 2, three stars. Ocular manifestations, complications and management. [HZO review](https://pmc.ncbi.nlm.nih.gov/articles/PMC11219696/) and [oral aciclovir SmPC](https://www.medicines.org.uk/emc/product/11674/smpc) for timing, dosing and renal precautions. |
+| 8 · oph-cornea-acanthamoeba | 112–114 | 473–474 | Two stars, Tier 3 from MCQ context only. [Indian Journal of Ophthalmology review](https://pmc.ncbi.nlm.nih.gov/articles/PMC11149514/) and [CDC clinical overview](https://www.cdc.gov/acanthamoeba/hcp/clinical-overview-acanthamoeba-keratitis/) for recognition, testing, topical combination and prolonged therapy. |
+
+Commercial review pending. Independently written text and three original figures. No clearance claimed.
+
+Technical checks · isolated dev/reader-login 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9 parsePage, 63 prior objects identical, three SAQs appended in order. 66 unique question IDs, 70 unique HTML IDs, one reference block per chapter. Inspected three librsvg renders at 350 px. Read-only ENT model 463a8f04d1ef8dd3f2de0c5c9875391416fed339 imported 43. Device and release integration pending.
+
+Next **Chapter 4 SAQ 9 — Causes of deep keratitis and stages, clinical features and management of interstitial keratitis** (`oph-cornea-interstitial`, HAQ leaf 9, three stars). Continue in the same SAQ group.
+
 ## 31 December 2026 IST · Chapter 4 SAQs 3–5
 
-Current checkpoint. 63/339 draft answers from 338 source questions, 276 remaining. 6 LAQs, 32 SAQs, 25 VSAQ group entries. 34 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 8/29. Baseline 09a3196628a8c3b2bb9f43bf86ae0744f1640023. Both preceding completed scheduled runs matched distinct answer commits ca4e15d and 09a3196.
+Earlier checkpoint. 63/339 draft answers from 338 source questions, 276 remaining. 6 LAQs, 32 SAQs, 25 VSAQ group entries. 34 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 8/29. Baseline 09a3196628a8c3b2bb9f43bf86ae0744f1640023. Both preceding completed scheduled runs matched distinct answer commits ca4e15d and 09a3196.
 
 Academic self-check · HAQ (3) PDF leaf 9, SAQs in printed order, 7 marks each. No explicit splits. CSV indices 59–61 for crosswalk only. K = Khurana 6th ed. ch. 6 printed pages. P = Parsons 23rd ed. ch. 12 PDF leaves. Faculty review pending.
 
