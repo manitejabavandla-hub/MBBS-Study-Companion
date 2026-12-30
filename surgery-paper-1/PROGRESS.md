@@ -2,7 +2,45 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 03
+## Current checkpoint · 31 December 2026 · Chapter 04
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · c62cc5b45aefda1ad6b20cd1f387d130f1d1f8d5 verified by reading back the entire file. Parent ad04c53ba1804efd848b7b844dbf22c7f9548804.
+
+Miscellaneous complete in draft. Batch 1 chapter, 0 LAQ, 0 SAQ, 10 VSAQ, 6 selectable HTML figures, no new SVG or tables. Cumulative 4/23 chapters, 32/176 entries (2/15 LAQ, 18/115 SAQ, 12/46 VSAQ), 5 SVG instances, 17 HTML figures and 10 tables. 19 chapters and 144 legacy entries remain, with 14 additional HAQ locators tracked separately. All 32 self-checked. Faculty approvals 0. Commercial rights, clinical sign-off and integration pending. No deployment.
+
+Next 05 Wound healing and wound care · p1-05-laq1 · HAQ PDF 9 item 1 · classification 4, healing phases 5, factors 6.
+
+### Chapter 04 source map
+
+HAQ PDF 7 items 1–2 and PDF 8 items 3–10. Preserve the VSAQ list even where historical topic clusters mention other categories. No original papers verified for new year claims. Q6 inherited summary shows A only. Both routes explicitly labelled in the answer, with the heading unchanged for identity. No mixed group order issue here.
+
+SRB’s Manual of Surgery 6th ed. and Bailey & Love’s Short Practice of Surgery 28th ed. CRC Press 2023. Each pair gives printed pages followed by PDF pages.
+
+- p1-04-vsaq1 · audit cycle and repeat measurement · SRB 1166/1178, Bailey 218–219/239–240.
+- p1-04-vsaq2 · perioperative sequence · SRB 1132–1133,1135/1144–1145,1147, Bailey 290,321/311,342 and NICE.
+- p1-04-vsaq3 · pain relief · SRB 337/349, Bailey 312–314/333–335. NICE acute adult guidance takes precedence over older pain ladder examples.
+- p1-04-vsaq4 · waste · SRB 1144/1156 and Bailey 61/82 for infection control background only. Indian segregation categories from pollution control guidance below.
+- p1-04-vsaq5 · infection control terms · SRB 34,1144–1145/46,1156–1157, Bailey 61/82 and CDC. Disinfection does not guarantee spore destruction.
+- p1-04-vsaq6 · feeding routes · SRB 96–98/108–110, Bailey 336–339/357–360.
+- p1-04-vsaq7 · day care selection and discharge · SRB 1165/1177, Bailey 299–302/320–323.
+- p1-04-vsaq8 · triage · SRB 133/145, Bailey 449–450/470–471. Named WHO facility scheme to avoid mixing colour systems.
+- p1-04-vsaq9 · laparoscopic approach · SRB 1161–1162/1173–1174, Bailey 103/124.
+- p1-04-vsaq10 · HLA · SRB 327/339, Bailey 1599/1620. Normalised OCR for B and DQ. Distinguished typing from antibody crossmatch.
+
+- <a href="https://www.mpcb.gov.in/sites/default/files/biomedical-waste/ManagementofHealthcareWaste03032020.pdf">Indian biomedical waste rules 2016 · segregation guidance</a>
+- <a href="https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/csy/mcm-triage_guidance-note.pdf">WHO · facility mass casualty triage</a>
+- <a href="https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397">NICE NG180 · adult perioperative care and analgesia</a>
+- <a href="https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/introduction-methods-definition-of-terms.html">CDC · disinfection and sterilisation definitions</a>
+
+
+Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9, main d02f6489b676979e8aa37f87a232336c9beba363 and audit 87efba8f9b5d4ca19610f25c72b2119911b863a8 unchanged. ENT model 4c6220413f08003545925c23248e4fc82a1be720. Manifest pin is not proof of production.
+
+- NOTES_ROOT="$PWD" NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 node --test content.test.cjs ent.test.cjs notes-release.test.cjs — 12/12 passed.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs — 9/9 passed unchanged.
+- python build5.py and node v5.cjs — prior article counts and href targets preserved, 176 identities with legacy keys and aliases unchanged, seven previously recorded label differences from pin, first shock title retained. Other 22 parsed chapters identical to parent. Ten explicit 3-mark answers and chapter references survived compilation. Six HTML figures retained. No matching nine-word runs against corresponding old answers in final comparison. Limited check only.
+- All ten rewrites require annotation testing. No device, theme, browser or stylus tests. Publication and wording rights remain open.
+
+## Historical checkpoint · 31 December 2026 · Chapter 03
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 4b02a93c460284d9867bacc85fd5ec8734e97a4a. Remote blob 94065db31ccbb709ea10dc31f5c9a212637362ec verified byte for byte. Parent abc9e63f17a79437138881c790d5d29472ddfcee.
 
@@ -206,16 +244,16 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-04-vsaq1|p1-ch4-p1-04-vsaq1|a6c87c6988ad81c2|VSAQ 3|7 · 1 · V|T3 / 3|Surgical audit — Cycle and steps|H
-2|p1-04-vsaq2|p1-ch4-p1-04-vsaq2|a55c56039c0513c0|VSAQ 3|7 · 2 · V|T2 / 4|Perioperative care — Before, during and after operation|H
-3|p1-04-vsaq3|p1-ch4-p1-04-vsaq3|787f5ddcf808aea3|VSAQ 3|8 · 3 · V|T3 / 0|Analgesics in pain management|H
-4|p1-04-vsaq4|p1-ch4-p1-04-vsaq4|8ddd69f52d980394|VSAQ 3|8 · 4 · V|N / 0|Biomedical waste segregation|H
-5|p1-04-vsaq5|p1-ch4-p1-04-vsaq5|93579cfa73ee8307|VSAQ 3|8 · 5 · V|T3 / 0|Asepsis, antisepsis, sterilisation and disinfection — Both pairs of terms|H
-6|p1-04-vsaq6|p1-ch4-p1-04-vsaq6|688c86aa820e0656|VSAQ 3|8 · 6 · V|T1 / 3|Routes of nutritional support — Enteral routes including tube and both stomas, parenteral route|H
-7|p1-04-vsaq7|p1-ch4-p1-04-vsaq7|864a440cf8849195|VSAQ 3|8 · 7 · V|T2 / 0|Day care surgery — Definition, uses, types, eligibility, assessment, care and discharge|H
-8|p1-04-vsaq8|p1-ch4-p1-04-vsaq8|1811dcf6f55316fa|VSAQ 3|8 · 8 · V|T1 / 4|Triage|H
-9|p1-04-vsaq9|p1-ch4-p1-04-vsaq9|3eed56467bee7f64|VSAQ 3|8 · 9 · V|T1 / 3|Minimally invasive general surgery|H
-10|p1-04-vsaq10|p1-ch4-p1-04-vsaq10|3cae253e4758668e|VSAQ 3|8 · 10 · V|T2 / 4|Tissue typing and HLA|H
+1|p1-04-vsaq1|p1-ch4-p1-04-vsaq1|a6c87c6988ad81c2|VSAQ 3|7 · 1 · V|T3 / 3|Surgical audit — Cycle and steps|D
+2|p1-04-vsaq2|p1-ch4-p1-04-vsaq2|a55c56039c0513c0|VSAQ 3|7 · 2 · V|T2 / 4|Perioperative care — Before, during and after operation|D
+3|p1-04-vsaq3|p1-ch4-p1-04-vsaq3|787f5ddcf808aea3|VSAQ 3|8 · 3 · V|T3 / 0|Analgesics in pain management|D
+4|p1-04-vsaq4|p1-ch4-p1-04-vsaq4|8ddd69f52d980394|VSAQ 3|8 · 4 · V|N / 0|Biomedical waste segregation|D
+5|p1-04-vsaq5|p1-ch4-p1-04-vsaq5|93579cfa73ee8307|VSAQ 3|8 · 5 · V|T3 / 0|Asepsis, antisepsis, sterilisation and disinfection — Both pairs of terms|D
+6|p1-04-vsaq6|p1-ch4-p1-04-vsaq6|688c86aa820e0656|VSAQ 3|8 · 6 · V|T1 / 3|Routes of nutritional support — Enteral routes including tube and both stomas, parenteral route|D
+7|p1-04-vsaq7|p1-ch4-p1-04-vsaq7|864a440cf8849195|VSAQ 3|8 · 7 · V|T2 / 0|Day care surgery — Definition, uses, types, eligibility, assessment, care and discharge|D
+8|p1-04-vsaq8|p1-ch4-p1-04-vsaq8|1811dcf6f55316fa|VSAQ 3|8 · 8 · V|T1 / 4|Triage|D
+9|p1-04-vsaq9|p1-ch4-p1-04-vsaq9|3eed56467bee7f64|VSAQ 3|8 · 9 · V|T1 / 3|Minimally invasive general surgery|D
+10|p1-04-vsaq10|p1-ch4-p1-04-vsaq10|3cae253e4758668e|VSAQ 3|8 · 10 · V|T2 / 4|Tissue typing and HLA|D
 
 ### 05 · Wound healing and wound care (3)
 
