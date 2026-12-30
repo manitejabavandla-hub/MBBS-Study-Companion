@@ -17,6 +17,39 @@ This entry supersedes the historical counts and release assumptions below. Sourc
 
 Last drafted 03. Next 04 Diseases of cornea, LAQ 1 `oph-cornea-bacterial-ulcer`, PDF leaf 8. Cover definition and stages before causes, clinical features, diagnosis, complications and management of complicated bacterial keratitis. Read the complete stem and subparts before outlining. No unattended work, integration sign-off, publication or deployment. Compare current head, inventory and actual imports on resume.
 
+## Authoritative question source and order · 30 December 2026 IST
+
+Use the user-supplied `Ophthalmology-HAQ-12Year(3).pdf` for both question selection and sequence throughout. It matches the digest below. Use the numbered chapter lists on leaves 3–40, including additions where printed. The later revision checklists are not additional questions. Do not sort by importance, textbook sequence, mark depth or alphabetical ID. The coverage CSV is a crosswalk only. Preserve the source tasks and separate variants in independent language. The books inform answers only. Do not upload the compilation.
+
+Baseline 3ba3649931a85eeea658bb44a0b4e4a4eba3993a. Verified corrected HTML at 5384d30f9c7a31ed983bd7e60227721f1961bddf. This batch adds zero chapters, questions or figures. Counts below are unchanged. Matched all 338 PDF page and item pairs against the private index and checked 339 IDs in order across 24 chapter lists. The difference is Chapter 1 item 9 with two existing answer anchors. Keep the printed OR, the label 9 on each, and A1 after 14. Item 7 means visual acuity per the PDF annotation. Retain the existing three-mark categories for 7, 14 and A1. All 55 existing entries now follow the source in HTML. The next entry remains Chapter 4 LAQ 1.
+
+Ran `pdftotext -layout` on the new attachment, `cmp currentHAQ h`, `python audit3.py`, `python orderlog.py`, `node order.cjs` and the pinned six-test Node command recorded below. Exact extraction match. Balanced tags, 55 unchanged article bodies, IDs, anchors, categories, marks and route/UID pairs, three unchanged reference articles, all six tests passed and all 103 existing release assets unchanged. No new medical review or device rendering in this ordering pass.
+
+**Developer handover.** Use the original chapter question order from parsePage for a combined SAQ and VSAQ section. Current compile separates the 13 SAQs and three VSAQs, moving item 7. Preserve group routes for saved links while presenting mixed order. Mark the two alternatives under one printed number without merging UIDs. Existing theory registration blocker remains. The reader also derives a secondary legacy hash from chapter and question titles. Preserve these prior lookup keys as aliases if any prior draft was consumed. Verify resume, selections and ink after reordering. No app edits, live release or faculty or rights approval.
+
+| Permanent ID | Prior legacy key | Current legacy key |
+|---|---|---|
+| oph-foundation-coats | ff6bbd901c87d74e | 29753337c14bb2f2 |
+| oph-foundation-cornea | 89eafa7b6ad0f206 | 0a733bc6a30f00c4 |
+| oph-foundation-ciliary | 7570e59673c2cae6 | 1a02ae2490498704 |
+| oph-foundation-retina | 7a17683c88a511eb | 20251fd62302b323 |
+| oph-foundation-muscles | bc4b3869201c75f5 | c941a61d12cc4c36 |
+| oph-foundation-development | d4da43ac7d8a8edf | 431ce31939a2097d |
+| oph-foundation-acuity | 748a0b3a6a47e61c | 73c1f77e00362b6f |
+| oph-foundation-aqueous | 554a324368739517 | 7759d524e3395887 |
+| oph-foundation-vision | ea6fee202dab00b8 | 2d171df45dfe419a |
+| oph-foundation-pathway | 3969868268ff5c36 | c21ee09c4dfba3b4 |
+| oph-foundation-ganglion | 76621b6d95dba2e3 | 2058e814b74d0ff2 |
+| oph-foundation-colour | deb18a71ab65ffaf | 640ca02b4d93781d |
+| oph-foundation-dyschromatopsia | 3df2f2d001cac19a | 184f6156f4f88f8d |
+| oph-foundation-scotoma | 961417676a716c54 | 4efdd44890b2b21f |
+| oph-foundation-vep | 6989f84bf2fe4439 | 33d46b33210a3a4d |
+| oph-foundation-receptors | 5cbeffdd0155edfb | 1c40ad9d1372ffa5 |
+| oph-optics-anisometropia | 2e3a320d270480f8 | 30dd96a9c10c9e9e |
+| oph-optics-lenses | 9ffad665f8e80972 | 525b74ea7af5b596 |
+| oph-optics-lasik | 8fd25a1373ebeae5 | 50a7eefe9a4900aa |
+| oph-surface-trachoma | 0e554501a945f693 | f5cf39bb051506b6 |
+
 ## Reconciliation and evidence
 
 The supplied 42-leaf 12-year prioritised Ophthalmology HAQ has 332 base items and six additions. Both HAQ copies have SHA-256 8fd12941dc9b5c3c0aa589c66588a72dd97c838a9165208d858fd21a07fb130a. Private Ophthalmology-Coverage.csv SHA-256 f27ae57cab9f52923e50cf01e366fbea2c58e64605a879102ca6bd23e935c98e. All 338 sequential PDF page/item pairs match the CSV. All 292 old IDs and their multiplicities match INVENTORY.md. The permanent register is retained unchanged. Read this supplement with it.
@@ -29,12 +62,12 @@ The supplied 42-leaf 12-year prioritised Ophthalmology HAQ has 332 base items an
 
 ## ID ledger by chapter
 
-Only the first three lists exist in HTML. They show actual import order. Subsequent lists are reservations in source order. L, S and V denote planned answer groups, including historical mark exceptions above. Existing Chapter 1 reading order is retained even where source order differs.
+Only the first three lists exist in HTML. They show actual import order. Subsequent lists are reservations in source order. L, S and V denote planned answer groups, including historical mark exceptions above. Chapter 1 uses the combined heading. Its list below follows the PDF and parsePage order, before the compiler separates categories.
 
 **01 · 15 prompts · 16 targets**
 
-- S oph-foundation-coats, oph-foundation-cornea, oph-foundation-ciliary, oph-foundation-aqueous, oph-foundation-retina, oph-foundation-development, oph-foundation-muscles, oph-foundation-ganglion, oph-foundation-vision, oph-foundation-pathway, oph-foundation-colour, oph-foundation-dyschromatopsia, oph-foundation-scotoma
-- V oph-foundation-receptors, oph-foundation-acuity, oph-foundation-vep
+- Mixed, 1–8 in order, followed by both alternatives of 9, then 10–14 and A1
+- oph-foundation-coats, oph-foundation-cornea, oph-foundation-ciliary, oph-foundation-retina, oph-foundation-muscles, oph-foundation-development, oph-foundation-acuity, oph-foundation-aqueous, oph-foundation-vision, oph-foundation-pathway, oph-foundation-ganglion, oph-foundation-colour, oph-foundation-dyschromatopsia, oph-foundation-scotoma, oph-foundation-vep, oph-foundation-receptors
 
 **02 · 19 prompts · 19 targets**
 
@@ -155,7 +188,7 @@ Only the first three lists exist in HTML. They show actual import order. Subsequ
 
 ## Chapter 3 · conjunctiva · 30 December 2026 IST
 
-All 20 listed prompts drafted in order. No printed submark split or patient vignette in this chapter. L, S and V use project depths 15, 7 and 3. No MCQ-only question added. All three private HAQ copies, including the newest (2), match the recorded digest. No independently verified university sessions. The private ledger retains stars, tier, question text, source annotations and session claims. Preserve these separately from content. Topic clusters and MCQ options do not verify an exact theory stem. Do not publish the compilation or treat its ratings as commercial metadata.
+All 20 listed prompts drafted in order. No printed submark split or patient vignette in this chapter. L, S and V use project depths 15, 7 and 3. No MCQ-only question added. The three HAQ copies checked at the Chapter 3 drafting checkpoint match the recorded digest. No independently verified university sessions. The private ledger retains stars, tier, question text, source annotations and session claims. Preserve these separately from content. Topic clusters and MCQ options do not verify an exact theory stem. Do not publish the compilation or treat its ratings as commercial metadata.
 
 K = A. K. Khurana and colleagues, Comprehensive Ophthalmology, 6th ed., ch. 5, printed pages. P = Sihota and Tandon, editors, Parsons’ Diseases of the Eye, 23rd ed., ch. 11, PDF leaves. Numbers below identify this branch’s answer labels. Links to additional sources are in the chapter reference article. All new answers have an AI academic and overlap self-check, pending faculty, independent rights and integration reviews.
 
