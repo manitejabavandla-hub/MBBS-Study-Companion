@@ -2,7 +2,40 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 06 items 1–2
+## Current checkpoint · 31 December 2026 · Chapter 06 item 3
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 2221a220c23cd550aae553438fabcac22705c17d verified by full remote readback. Parent 3dc0201be4963abf71dda3107452cf0f3f6a7c31.
+
+Surgical infections in progress, 6/20 reader entries. Batch 0 complete chapters, 0 LAQ, 3 SAQ, 1 VSAQ, 2 SVG and 1 HTML figure, no new tables. Cumulative 5/23 chapters, 41/176 entries (4/15 LAQ, 22/115 SAQ, 15/46 VSAQ), 9 SVG instances, 22 HTML-only figures and 13 tables. 18 chapters unfinished and 135 legacy entries remain. Track 14 additional HAQ locators separately. Self-checked 41, faculty approvals 0. Medical sign-off, commercial review and integration pending. No deployment.
+
+Last full chapter 05. Next 06 Surgical infections · HAQ PDF 9 item 4 · p1-06-saq4 · carbuncle, aetiopathology, features and treatment. Then item 5 erysipelas. Preserve references for earlier batches.
+
+### Chapter 06 item 3 source map
+
+Surgery HAQ 12 Year PDF 9 mixed group. Four distinct entries in A–D order, C explicitly 3 marks. Retained legacy 6–7 summaries for A, B and D with explicit 7-mark answers. The HAQ aggregate history concerns cold abscess and cannot establish individual exam years for all four. No new exam year claims.
+
+Printed pages followed by PDF pages in parentheses. SRB’s Manual of Surgery 6th ed., Surgical Infection and breast chapter. Bailey & Love’s Short Practice of Surgery 28th ed., CRC Press 2023, surgical infection, cervical lymphadenitis and imaging sections.
+
+- p1-06-saq3a · SRB 38–42 (50–54), Bailey 56, 62, 139 (77, 83, 160). Drainage decision figure. IDSA severe disease indications separated from BMJ shared decision guidance for uncomplicated skin abscess.
+- p1-06-saq3b · SRB 40–41 (52–53), Bailey 87 (108). Cervical variant, original collar-stud diagram. India INDEX-TB used for extrapulmonary assessment and WHO guidance for lymph node testing. No fixed drug schedule inferred.
+- p1-06-vsaq3c · SRB 40, 517 (52, 529), Bailey 56 (77). Distinguish a residual cavity from a persistent solid lesion. Do not presume sterility or benign pathology.
+- p1-06-saq3d · SRB 41–42 (53–54) for named technique, Bailey 56, 62 (77, 83) for drainage principles only. MSD procedural cautions. Original closed-entry and open-withdrawal diagram.
+
+- <a href="https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/">IDSA 2014 · purulent skin infections</a>
+- <a href="https://www.bmj.com/content/360/bmj.k243.long">BMJ 2018 · antibiotics after drainage</a>
+- <a href="https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/5585665076Index-TB-Guidelines.pdf">India · INDEX-TB extrapulmonary guidelines</a>
+- <a href="https://iris.who.int/bitstream/handle/10665/382121/9789240110991-eng.pdf?sequence=1">WHO · tuberculosis diagnosis handbook</a>
+- <a href="https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-skin-soft-tissue-and-minor-surgical-procedures/how-to-incise-and-drain-an-abscess">MSD Manual · incision and drainage</a>
+
+
+Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9, main d02f6489b676979e8aa37f87a232336c9beba363 and audit 87efba8f9b5d4ca19610f25c72b2119911b863a8 unchanged. ENT model 50892c08776aaa302b6020da09c58f35f3752609. Pin from reader manifest, production unverified.
+
+- NOTES_ROOT="$PWD" NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 node --test content.test.cjs ent.test.cjs notes-release.test.cjs — 12/12 passed.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs — 9/9 passed on final candidate.
+- python build8.py and node v8.cjs — 176 identities including prior keys, aliases and titles matched pin and parent. Parent labels and link targets preserved. First shock heading unchanged. Only order change from parent is 3C from position 15 to 5, shifting former 5–14 down one. Historical pin positions remain in ledger. Other 16 chapter entries identical apart from order, all 22 other chapters unchanged. Compiled marks, answers, figures and references checked. No matching nine-word runs against corresponding previous answers in limited comparison.
+- HTML follows A–D. Reader groups 3C with VSAQs separately from 3A/B/D. Category order within each group unchanged. Both SVGs inspected separately at 310 px in PyMuPDF with currentColor resolved to black. Adjusted tract outline and checked again. Device, browser, theme, Pencil, bookmarks and annotation offsets untested. Test all four rewrites and shifted orders. Wording and compilation rights still require review.
+
+## Historical checkpoint · 31 December 2026 · Chapter 06 items 1–2
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 919fd383529a2d54d1f00d998d3a8ea8d37e929e verified by full remote readback. Parent c6a00a3b5d296cef1a737981f927b833d7ef9280.
 
@@ -329,10 +362,10 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 ---|---|---|---|---|---|---|---|---
 1|p1-06-laq1|p1-ch6-p1-06-laq1|7a59d57273854e38|LAQ 15 / 6|9 · 1 · SV|T1 / 4|Tetanus — Cause, MOI, presentation, care, complications|D
 14|p1-06-vsaq2|p1-ch6-p1-06-vsaq2|6248b4376b43276d|VSAQ 3|9 · 2 · SV|T2 / 2|Cellulitis|D
-2|p1-06-saq3a|p1-ch6-p1-06-saq3a|2074b0a802963577|SAQ 6–7|9 · 3 · SV|T1 / 5|Pyogenic abscess — A/B/C/D split, C 3m, D technique|H
-3|p1-06-saq3b|p1-ch6-p1-06-saq3b|1e99600e579b6ec8|SAQ 6–7|9 · 3 · SV|T1 / 5|Cold abscess — A/B/C/D split, C 3m, D technique|H
-15|p1-06-vsaq3c|p1-ch6-p1-06-vsaq3c|f98498ad5baf7bd0|VSAQ 3|9 · 3 · SV|T1 / 5|Antibioma — A/B/C/D split, C 3m, D technique|H
-4|p1-06-saq3d|p1-ch6-p1-06-saq3d|e2a4021954c54440|SAQ 6–7|9 · 3 · SV|T1 / 5|Hilton’s method of abscess drainage — A/B/C/D split, C 3m, D technique|H
+2|p1-06-saq3a|p1-ch6-p1-06-saq3a|2074b0a802963577|SAQ 6–7|9 · 3 · SV|T1 / 5|Pyogenic abscess — A/B/C/D split, C 3m, D technique|D
+3|p1-06-saq3b|p1-ch6-p1-06-saq3b|1e99600e579b6ec8|SAQ 6–7|9 · 3 · SV|T1 / 5|Cold abscess — A/B/C/D split, C 3m, D technique|D
+15|p1-06-vsaq3c|p1-ch6-p1-06-vsaq3c|f98498ad5baf7bd0|VSAQ 3|9 · 3 · SV|T1 / 5|Antibioma — A/B/C/D split, C 3m, D technique|D
+4|p1-06-saq3d|p1-ch6-p1-06-saq3d|e2a4021954c54440|SAQ 6–7|9 · 3 · SV|T1 / 5|Hilton’s method of abscess drainage — A/B/C/D split, C 3m, D technique|D
 5|p1-06-saq4|p1-ch6-p1-06-saq4|559196809f1ae962|SAQ 6–7|9 · 4 · SV|T1 / 6|Carbuncle — Cause and mechanism, findings, treatment|H
 16|p1-06-vsaq5|p1-ch6-p1-06-vsaq5|e9813d0a8c91c663|VSAQ 3|9 · 5 · SV|T3 / 0|Erysipelas|H
 6|p1-06-saq6|p1-ch6-p1-06-saq6|c13d009ac4730c83|SAQ 6 / 3|10 · 6 · SV|T3 / 3|Necrotising fasciitis|H
