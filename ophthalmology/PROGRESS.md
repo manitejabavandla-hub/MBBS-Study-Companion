@@ -2,9 +2,27 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Chapter 4 SAQs 3–5
+
+Current checkpoint. 63/339 draft answers from 338 source questions, 276 remaining. 6 LAQs, 32 SAQs, 25 VSAQ group entries. 34 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 8/29. Baseline 09a3196628a8c3b2bb9f43bf86ae0744f1640023. Both preceding completed scheduled runs matched distinct answer commits ca4e15d and 09a3196.
+
+Academic self-check · HAQ (3) PDF leaf 9, SAQs in printed order, 7 marks each. No explicit splits. CSV indices 59–61 for crosswalk only. K = Khurana 6th ed. ch. 6 printed pages. P = Parsons 23rd ed. ch. 12 PDF leaves. Faculty review pending.
+
+| Item | K | P | Scope and verification |
+|---|---|---|---|
+| 3 · oph-cornea-perforation | 99–103 | 458–461 | Tier 2. Ulcer complications and both immediate and late effects of perforation. Shield and urgent referral checked against [NHS Greater Glasgow and Clyde anterior segment guidance](https://www.rightdecisions.scot.nhs.uk/media/rohbtdxg/anterior-segment-ladder-v3-942.pdf#page=8). |
+| 4 · oph-cornea-fungal-care | 105–107 | 456–457, 462–463 | Tier 1, three stars. Organisms, clinical features and therapy. Separate from LAQ 3. [ICMR ocular guidance](https://amrtg.icmr.org.in/section-info/11/1) for intensive natamycin and Candida treatment. [Fungal review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10788054/) for response and surgery. |
+| 5 · oph-cornea-hsv | 107–111 | 466–469 | General HSV question retained despite absence of an exam match. Layer-based findings, steroids and prophylaxis checked against [HSV clinical review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9600940/), dose against [ophthalmic SmPC](https://www.medicines.org.uk/emc/product/12988/smpc). |
+
+Commercial review pending. Independent text and original figures. No clearance claimed.
+
+Technical checks · isolated dev/reader-login 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9 parsePage, all 60 prior question objects identical, three SAQs appended in order. 63 unique question IDs, 67 unique HTML IDs, four chapter containers with one reference block each. Visually inspected three librsvg renders at 350 px. Read-only ENT model 4c6220413f08003545925c23248e4fc82a1be720 imported 40. Device and release integration pending.
+
+Next **Chapter 4 SAQ 6 — Dendritic ulcer, clinical features and management** (`oph-cornea-hsv-saq-1`, HAQ leaf 9, four stars). Preserve as a separate entry within the existing SAQ group.
+
 ## 31 December 2026 IST · Chapter 4 SAQ 2
 
-Current checkpoint. 60/339 draft answers, 279 remaining. 6 LAQs, 29 SAQs, 25 VSAQ group entries. 31 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 5/29. Baseline ca4e15d3661c1e94b7a04e182ae952473cdcdc2f.
+Earlier checkpoint. 60/339 draft answers, 279 remaining. 6 LAQs, 29 SAQs, 25 VSAQ group entries. 31 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 5/29. Baseline ca4e15d3661c1e94b7a04e182ae952473cdcdc2f.
 
 - `oph-cornea-hypopyon-care` · HAQ (3) leaf 9, SAQ 2, three stars, Tier 3. Short note on hypopyon corneal ulcer, 7 marks. CSV index 58. HAQ associates ulcus serpens with February 2016 NTRUHS by synonym only. Preserved LAQ 2 and the separate VSAQ reservation.
 - Academic self-check against Khurana 6th ed. ch. 6 pp. 101–105 and Parsons 23rd ed. ch. 12 PDF leaves 446–447, 453–455. Distinguished the classical pneumococcal pattern from the nonspecific chamber sign. Checked ICMR ocular antimicrobial guidance and AAO bacterial keratitis benchmarks linked in the chapter for intensive topical therapy and close review. Fortified combination example from [PMID 26509763](https://pubmed.ncbi.nlm.nih.gov/26509763/). Perforation options checked against [RML ophthalmology manual](https://rmlh.mohfw.gov.in/WriteReadData/LINKS/Ophthalmology_Manual4e00aa70-c0fc-4dde-a80f-393299298d1d.pdf#page=144). Faculty review pending.
