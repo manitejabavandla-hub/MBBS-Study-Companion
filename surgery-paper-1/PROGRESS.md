@@ -2,11 +2,27 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Intake · 30 December 2026
+## Current checkpoint · 30 December 2026
 
-Branch `content/surgery-paper-i` · root `theory.html`. Documentation only. No new medical content commit. All 23 chapters remain open, 0 completed. Legacy inventory 176 entries (15 LAQ, 115 SAQ, 46 VSAQ by reader group). New answers 0, new figures 0, self-checked rewrites 0, faculty approvals 0. No integration, publication or commercial approval. No production verification. No annotations tested.
+General Surgery Paper I · content/surgery-paper-i · theory.html · content commit 86bbb78e41dc3d1b23dad135ecb46a4b80b58861. Verified remote blob f505554e4fc0e2a8de5c5164938a75fa0db51598. Parent 9ace28b99c6862a7d82030849e18868b27e4d23b.
 
-Next is chapter 01, p1-01-laq1a, then the independent alternative p1-01-laq1b. Last completed chapter none. Both designated textbooks are available for drafting. No paired section review or guideline review yet for any ID. Check each command and subpart directly at its locator before drafting. Keep the exam walkthrough outside HTML.
+Batch and cumulative 2 LAQs, 0 SAQs, 0 VSAQs. Two inline SVG instances of one original classification tree, two HTML decision figures and two tables. Chapter 01 in progress, 2/9 existing entries rewritten. No completed chapter yet, 23 remain. Of 176 imported entries (15/115/46), 174 remain legacy (13/115/46). Fourteen supplementary locators still open. Next p1-01-saq1, shock syndrome, HAQ PDF 5. Preserve the separate septic shock SAQ. First-pass academic and coverage checks for two drafts, zero faculty approvals. Commercial clearance, final clinical review, annotation checks and integration pending.
+
+### LAQ 1 · source checks and decisions
+
+Both alternatives independently answer definition and physiological classification, followed by their own B section. Private HAQ PDF 5, years unverified. Shared classification intentionally repeated for independent retrieval. Bailey & Love 28th ed., ch. 2 shock, compensation and resuscitation, pp. 11–20 (PDF 32–41). SRB 6th ed., G Shock, printed 104–109 (PDF 116–121), plus organ dysfunction p. 111 (PDF 123). No extension of these checks to other rows.
+
+- p1-01-laq1a · reviewed volume loss, compensated signs, tests, resuscitation and haemostasis. [NICE NG39](https://www.nice.org.uk/guidance/ng39/chapter/Recommendations) and [European trauma bleeding guideline, sixth edition 2023](https://link.springer.com/article/10.1186/s13054-023-04327-7), including adult trauma tranexamic acid timing, infusion and calcium. Distinguished ongoing haemorrhage from other losses.
+- p1-01-laq1b · reviewed vasoplegia, capillary leak, organ dysfunction, recognition and adult treatment. [Sepsis-3, 2016](https://pubmed.ncbi.nlm.nih.gov/26903338/) and [SSC adult 2026](https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026). Prioritised noradrenaline over older dopamine advice. Rechecked conditional fluids, immediate antibiotics and early source control. Guidance checked 30 December 2026. No local formulary or Indian-specific protocol validation.
+- Compared final drafts to corresponding pre-edit answers using normalised nine-word windows. No matches in that limited screen. Source comparison limited to consulted passages. No rights or independent clinical clearance.
+
+### Current validation · supersedes intake diagnostics below
+
+Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9, handovers 66ade15ea89283dd7376823d4484a58cad904def. Surgery pin unchanged. Current reader also pins ENT 6ceb78516ecfa00611cf1543b525e5987fa25955 and ophthalmology 657f89b0ceab45c93ef7c7644b251585d6e05eb3. No other subjects edited.
+
+- Applied the diagnostic corrections below to the branch HTML, restoring the first pinned legacy title and limiting other edits to inherited unsupported SVG attributes/styles. Old heading alias assessment still pending for developer.
+- Isolated unchanged tests: NOTES_ROOT="$PWD" NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12. NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9. Candidate is not a release pin.
+- node verify.cjs compared ordered parsePage tuples of anchor, effective UID, legacy, previous legacy and anchor, marks, type and title. 176/176 matched including 12 historical mappings. Both essays require offset testing. python view.py could not launch Chromium (missing /usr/lib/chromium/chromium). Browser layout, SVG clipping and contrast, reader modes, actual devices and Pencil remain unverified. No deployment.
 
 ## Reference access verified · 30 December 2026
 
@@ -30,7 +46,7 @@ For each chapter compare the authored HTML sequence with this ledger. The curren
 - All 176 anchors explicit. Never substitute the anchor for a different effective UID. The twelve ch12/ch13 mappings retain old anchors and legacy values shown after ←. Legacy hashes depend on file, chapter title, type and question title. The fallback anchor depends on type and title. New entries only use matching surg1- IDs. Use explicit data-answer-marks, one reference article per chapter and validate the entire article. Test annotation offsets on every rewrite.
 - Seven labels differ in main versus pin (01 laq1a, laq1b, saq3, 04 vsaq6, 07 laq1, 08 saq5, 12 laq1). In particular the stars in the first main title produce legacy 38d733697cf2f352 instead of 1cdbe351899ff637. Preserve the pinned title and retain priority in label. Developer to check whether the later key also needs an alias before release. No change made here.
 
-## Executed checks
+## Historical intake checks before the first content commit
 
 Isolated reader code with unmodified pinned sources including the read-only Paper II dependency. No shared file edits.
 
@@ -42,7 +58,7 @@ Isolated reader code with unmodified pinned sources including the read-only Pape
 
 Private source Surgery-HAQ-12Year(1).pdf, SHA-256 a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f. PDF page numbers only. Use chapter, PDF page, group and original item for private lookup. This ledger contains no source scans or full stems. Rights review required for question wording, selection, order, ratings and legacy assets. The compilation restricts commercial reuse. Do not distribute it.
 
-- H means legacy only, awaiting independent drafting and per-question source checks. U means added source topic without a dedicated mapped entry, pending overlap, category, scope and marks checks. No new IDs allocated. All rows have unverified individual exam years, pending CQ verification, no paired medical citations, medical review pending and commercial clearance pending. No clear standalone CQ label identified. Never infer an exam year from a cluster. Retain original sessions in the private PDF until checked against original papers.
+- D means independently drafted and self-checked, faculty pending. H means legacy only, awaiting independent drafting and per-question source checks. U means added source topic without a dedicated mapped entry, pending overlap, category, scope and marks checks. No new IDs allocated. All rows have unverified individual exam years, pending CQ verification, no paired medical citations, medical review pending and commercial clearance pending. No clear standalone CQ label identified. Never infer an exam year from a cluster. Retain original sessions in the private PDF until checked against original papers.
 - 160 numbered items across chapters 01–23 map to 176 IDs through alternatives and splits. 14 additional locators include 13 possible written topics and one MCQ-only fact. No claim of 190 separate theory questions. MCQ needs a separate importer type and route if exposed independently. Reader accepts only LAQ, SAQ and VSAQ. Do not convert MCQ to VSAQ.
 - Tables follow the 12-year HAQ in printed sequence. Pin pos. records the original within-chapter reader position. Group letters L/S/V identify the printed group, including mixed groups. Type and marks reflect the pinned reader. Generic SAQs target 7, historical splits retained. Combined 6/3 needs an extractable core. Review chapter 01 SAQ 6 (3 marks), chapter 05 item 1 (4+5+6 despite mixed header) and printed dual categories before edits. Preserve separate VSAQs and duplicate topics including 07/11 Marjolin and 06/21 Fournier. Chapters 18–21 shared with II, only Paper I targets in scope.
 - Repeated source coordinates indicate split targets. L1 distinguishes first shock item from short 1. Chapter 02 skips 4. In 08 repeated 1 and 2 take suffix b on second occurrence. In 21 repeated 2 uses a then b. Suffixes distinguish occurrences only. A numbers are additions. Priority is source topic tier and star count, N means absent in the available survey, never proof of absence. Star counts apply to the source row, not necessarily every split. No estimated mark allocations.
@@ -51,8 +67,8 @@ Private source Surgery-HAQ-12Year(1).pdf, SHA-256 a44a43549bfb2789c8f55d7b7e958c
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-01-laq1a|p1-ch1-p1-01-laq1a|1cdbe351899ff637|LAQ 15|5 · L1 · L|T1 / 4|Hypovolaemic shock — Definition and mechanism tree then mechanism, presentation, testing for volume loss and cause-specific care. Keep both options independent|H
-2|p1-01-laq1b|p1-ch1-p1-01-laq1b|f29217778ba0c23a|LAQ 15|5 · L1 · L|T1 / 4|Septic shock — Definition and mechanism tree then mechanism, presentation, cause-specific care for sepsis. Keep both options independent|H
+1|p1-01-laq1a|p1-ch1-p1-01-laq1a|1cdbe351899ff637|LAQ 15|5 · L1 · L|T1 / 4|Hypovolaemic shock — Definition and mechanism tree then mechanism, presentation, testing for volume loss and cause-specific care. Keep both options independent|D
+2|p1-01-laq1b|p1-ch1-p1-01-laq1b|f29217778ba0c23a|LAQ 15|5 · L1 · L|T1 / 4|Septic shock — Definition and mechanism tree then mechanism, presentation, cause-specific care for sepsis. Keep both options independent|D
 3|p1-01-saq1|p1-ch1-p1-01-saq1|e94920b2543ef787|SAQ 6–7|5 · 1 · SV|T2 / 0|Describe shock syndrome|H
 4|p1-01-saq2|p1-ch1-p1-01-saq2|607e0c0a2df0ad3e|SAQ 6–7|5 · 2 · SV|T2 / 4|Short note on septic shock|H
 5|p1-01-saq3|p1-ch1-p1-01-saq3|44152ac92296e830|SAQ 6–7|5 · 3 · SV|T1 / 4|Haemorrhage and haemorrhagic shock — Bleeding categories then mechanism and treatment|H
