@@ -1,0 +1,54 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function verified() {
+      return request.auth != null
+        && request.auth.token.email_verified == true
+        && request.auth.token.firebase.sign_in_provider in ['google.com', 'password'];
+    }
+    function admin() {
+      return verified()
+        && request.auth.token.mbbsDirectoryAdmin == true
+        && get(/databases/$(database)/documents/mbbsAdmins/$(request.auth.uid)).data.enabled == true;
+    }
+    match /mbbsAdmins/{uid} {
+      allow get: if verified() && request.auth.uid == uid;
+      // Directory access requires both a trusted claim and this revocable grant.
+    }
+    match /mbbsTestProfiles/{uid} {
+      allow get: if verified() && (request.auth.uid == uid || admin());
+      allow list: if admin() && request.query.limit <= 25;
+      allow create, update: if verified() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['name', 'updatedAt'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0
+        && request.resource.data.name.size() <= 100
+        && request.resource.data.updatedAt == request.time;
+      allow delete: if verified() && request.auth.uid == uid;
+    }
+    // Cloud transfer is private even from the profile directory administrator.
+    match /mbbsAnnotationBackups/{uid} {
+      function owner() { return verified() && request.auth.uid == uid; }
+      function validBackup() {
+        return request.resource.data.keys().hasOnly(['format','payload','version','updatedAt'])
+          && request.resource.data.format == 'mbbs-annotations-v1'
+          && request.resource.data.payload is string
+          && request.resource.data.payload.size() > 0
+          && request.resource.data.payload.size() <= 200000
+          && request.resource.data.version is int
+          && request.resource.data.version > 0
+          && request.resource.data.version <= 2147483647
+          && request.resource.data.updatedAt == request.time;
+      }
+      allow get: if owner();
+      allow create: if owner() && validBackup() && request.resource.data.version == 1;
+      allow update: if owner() && validBackup()
+        && request.resource.data.version == resource.data.version + 1;
+      allow delete: if owner();
+    }
+    // No web client access to any other path, including notes and leases.
+    match /{path=**} {
+      allow read, write: if false;
+    }
+  }
+}
