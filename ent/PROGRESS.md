@@ -1,6 +1,16 @@
 # ENT theory • content/ent-theory
 
-4/60 chapters complete as drafts. 35/317 theory (0 L, 14 S, 21 V), 282 left. 2/9 embedded facts, 9 SVGs. Next 05 V1 fistula test and significance, PDF p10 including Hennebert sign. No approvals.
+5/60 chapters complete as drafts. 40/317 theory (0 L, 14 S, 26 V), 277 left. 2/9 embedded facts, 9 SVGs. Next 06 S1 BPPV and management, PDF p10 T1 ****. No approvals.
+
+## 31 Dec 2026 • 05 ent-vestibular-tests 5/5
+Base 5b9d2a1829fd3332e31a80d4baed9e17ee5ad270 → V1–3 d431840c1ca6386be62dcc2335b47df19e6cffd6 → V4–5 beab0faba30aad2625ea33747ebac6a6428c4a70. Both contents read back exactly. +5 VSAQs at 3 marks each, +0 SVG, +0 MCQ. HAQ (3) PDF p10 layout order, checklist only, exam papers unverified. Prefix ent-vest-. Print/PDF pages D7 ch6, L11 ch41 unless stated.
+- V1 fistula T2 *** NTRUHS Jan 2015 (V4 component), Feb 2017 and Feb 2018. D fistula test 43/58, L pressure examination 386/407 and otosclerosis fistula test 435/456. [Pressure tests 1976](https://pubmed.ncbi.nlm.nih.gov/965273/) historical context only.
+- V2 dix-hallpike T3 KNRUHS Nov 2020 Suppl. D positional test 44–45/59–60, L positional testing 388/409. [AAO-HNSF 2017 update](https://pubmed.ncbi.nlm.nih.gov/28248609/) 20° extension preferred to D 30°, Academy summary checked, PubMed direct page challenged.
+- V3 caloric T3 *** KNRUHS Apr 2026 II. D calorics 45–46/60–61, L calorics 389–390/410–411. [VNG/ENG Testing 2024](https://www.ncbi.nlm.nih.gov/books/NBK599515/).
+- V4 hennebert T3 NTRUHS Jan 2015 shared with V1, separate answer. D false positive 43/58, L pressure response 386/407. [Historical context](https://pubmed.ncbi.nlm.nih.gov/965273/). Classical and broader usages distinguished.
+- V5 eng T0 no appearance. D ENG 46/61, L ENG/VNG 389/410. [VNG/ENG Testing 2024](https://www.ncbi.nlm.nih.gov/books/NBK599515/).
+- Clinical self-review 5/5 checked test selection, safety, laterality, fast vs slow phase, limitations. Editorial and second accuracy review 5/5 checked scope, separate prompts, wording and overlap. No reproduced figures. Faculty, independent safety, rights and approval pending. No Indian protocol verified.
+- Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. node check.cjs (isolated parsePage/compile with fixture font and licence) 08ca93d 15 → release 6ceb785 25 → base 35 → 38 → 40 unique IDs, ordered prefixes and unchanged baseline parsed questions. No expected annotation shifts or new importer needs. node --test app/ent.test.cjs 4/4 before and after with app.js. References parsed, external reachability partial. New content flowing paragraphs only. Narrow clipping unverified, Playwright exit 127 missing /usr/lib/chromium/chromium, WeasyPrint absent. Full app, device and deployment untested. Pin unchanged.
 
 ## 30 Dec 2026 • 04 ent-hearing-loss 10/10
 From f7f921ca17b5756b4e338f652a897d74d535c006, +3 SAQ (7 each) d096ab11020c62a177e681c250368b301b438e23 then +4 VSAQ (3 each) 0e298fd6dd21521c0fc7cd300a994f109692459b. No new figures or embedded facts. Both read back. HAQ (3) SHA256 02b51c1b7917f3c48715236580ad2e9ef07db1a0a09c8f92f9b951283973b8de p9. Checklist only, no independent paper verification. IDs below prefixed ent-loss-. Pages print/PDF. D7 ch5, L11 ch47 unless specified.
