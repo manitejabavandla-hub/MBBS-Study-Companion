@@ -1,19 +1,524 @@
-# ENT content progress
+# ENT theory • content/ent-theory
 
-2 of 60 chapters drafted. 16 of 326 topics covered by 15 theory answers and one embedded MCQ fact. Four original SVGs. Next chapter is Assessment of Hearing.
+2/60 chapters self-reviewed, 58 pending. 15/317 theory drafts (0 LAQ, 6 SAQ, 9 VSAQ), 302 pending. 1/9 embedded MCQ facts, 5 SVGs. Chapter 01 has 2 S, 6 V, 1 M, 3 figures. Chapter 02 has 4 S, 3 V, 2 figures. No faculty or commercial approvals. Next 03 Assessment of Hearing S1 tuning fork tests and significance.
 
-| Chapter | LAQ | SAQ | VSAQ | Extra MCQ | SVG | Content commit |
-|---|---:|---:|---:|---:|---:|---|
-| 01 Anatomy of the ear | 0 | 2 | 6 | 1 | 2 | fd496542b3e9f25dcffee1c97ceef13c190e5264 |
-| 02 Hearing and balance | 0 | 4 | 3 | 0 | 2 | 9b5b9423933102df6a5b0489a48c8cd266bd244b |
+## Review history
+Initial 01 fd496542b3e9f25dcffee1c97ceef13c190e5264 and 02 9b5b9423933102df6a5b0489a48c8cd266bd244b. Prior retrospective d0b179346f87d40068caf450b64909cff120041a and notes 84051390e493ee74d289a0a1c2fb1d0ae113dcea retained in history. See STANDARDS.md and REFERENCES.md (old pagination, masking is D ch. 4 p. 24).
+ 
+Review addc772707ddcf1e380c52f9797aa0575ce3f3bb. Updated anatomy, neural terms, masking, axis description, review notices and MacEwen figure. Recheck annotation offsets across both chapters. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c has the same 15 IDs, but six SAQs formerly labelled 6 now carry 7 per latest source. Prior title change ent-ear-cells altered legacy digest c9fcb878b75b1b35 to b2a875a444a8e7ed. Developer to assess alias migration. No identity or title changed in this pass.
 
-## Retrospective review • content/ent-theory
+Reader acfc9aac6aa0729df6611087bcb14d49ee776e22 withdrew ENT theory. Manifest ee22459f613809544fcd1c1b967fc8fe381895a0 has no ENT pin. Protected PYQ index 5 expects 50 pages. ENT-HAQ-12Year(3).pdf SHA256 02b51c1b7917f3c48715236580ad2e9ef07db1a0a09c8f92f9b951283973b8de matches expected length only. 326 numbered first lines match 49-page copy after space normalisation. Original 34-page HAQ opening chapters also checked. Source headings 18 L, 128 S, 155 V, 2 LS, 3 LSV, 11 SV and 9 M. Ch 50 broad LAQ heading conflicts with smaller printed marks and original missing heading. Hold category decisions. Preserve all. Rights review required for wording, selection, order and ratings. Checklist carries noncommercial restrictions. No live verification or deployment.
 
-Latest answer commit d0b179346f87d40068caf450b64909cff120041a. The table above preserves initial chapter commits. See [standards](STANDARDS.md) and [question references](REFERENCES.md).
+Local node --test app/ent.test.cjs passed 3/3. node check.cjs used actual parsePage and compile with temporary font fixture, checked imported identities, marks, references and unchanged article bytes through serialisation. python svg.py rendered isolated SVGs at 330/660 px with MuPDF. Narrow montage inspected. Chromium executable absent. Full release build, theme/device, print, stylus, navigation and annotation tests pending. Not integration approved.
 
-- 2 chapters drafted and self-reviewed, 58 yet to draft. 310 topics remain. No chapters signed off for publication.
-- Checklist heading counts across 326 entries: LAQ only 18, SAQ only 128, VSAQ only 155, mixed groups 16, added MCQ-only 9. Mixed headings include 2 LAQ/SAQ, 11 SAQ/VSAQ and 3 under an all-category heading. Resolve each by its stem before finalising category totals. Do not double-count.
-- Written: 0 LAQs, 6 SAQs, 9 VSAQs and 1 embedded MCQ fact. Current target marks 15/7/3. All 15 answers received an academic and originality self-check. No independent faculty or legal review yet.
-- Changes: refined drum and middle ear anatomy, numbered the mastoid groups, distinguished two textbook pressure estimates and adjusted SVG spacing. Parser preserved all 15 IDs, anchors, chapters, categories and marks.
-- No known blocking medical correction identified in this pass. Verify diagrams visually on phone, tablet and print, test navigation in integrated reader and obtain human review. Confirm publication rights for question selection and organisation before commercial release. No external images imported.
-- App integration and deployment belong to the primary developer. Next chapter: Assessment of Hearing.
+## Question ledger • 50-page PDF
+Private locator per item = chapter + PDF page + group and printed number. A denotes added. Refer to that exact stem for wording, variants and unabridged subparts. No third-party stems reproduced here. PDF pages in the 49-page file are one less for the opening chapters. L/S/V target 15/7/3 unless a printed value follows =. M is a separate fact without marks. LS, LSV and SV retain mixed headings pending individual resolution. SV needs a 7-mark answer with a 3-mark core. Reader only accepts one theory type per entry. Independent mixed filters or MCQs need developer metadata and routing support. Do not create duplicate answers.
+ 
+Each item gives T priority (0 = no appearance reported), * star count where present, then session years mentioned in source notes (two digits, including component, cluster, comparison and MCQ mentions, never verified standalone exam years). No original scripts checked. Exact session and university remain at the private locator. Each bare locator is pending with no assigned ID or confirmed shared target. Explicit ID means self-reviewed draft, arrow means embedded. Brackets give D/L printed pages. L may only give regional or general test context, especially for triangle, air cells, ABC, Gellé and masking. D = Dhingra & Dhingra, Diseases of Ear, Nose and Throat & Head and Neck Surgery, 7th ed., chs 1, 2, 4, 76. L = Logan Turner’s Diseases of the Nose, Throat and Ear, 11th ed., chs 39–40 and fistula test p. 435. PDF offsets checked in these sections D +15, L +21. NYU link in chapter 2.
+
+
+### 01
+
+- p5 S1 T2*4 20,25 · ent-ear-drum [3–5+17/364–365]
+- p5 S2 T3*4 18 · ent-ear-cavity [5–7/365–367]
+- p5 V1 T3 18 · ent-ear-aditus [6–7/366]
+- p5 V2 T3 20 · ent-ear-muscles [8–9/366–367]
+- p5 V3 T3*3 24 · ent-ear-labyrinth [10–12/368]
+- p5 V4 T3 26 · ent-ear-cleft [5–10/365–367]
+- p5 V5 T3 25 · ent-ear-triangle [7/365–367]
+- p5 V6 T3 26 · ent-ear-cells [7–8/365–367]
+- p6 MA1 T3 26 · → ent-ear-drum [17/364–365]
+
+### 02
+
+- p6 S1 T2*4 19,26 · ent-ear-sound-path [15–18/369–372]
+- p6 S2 T3 15 · ent-ear-pitch [17/370–372+NYU]
+- p6 S3 T2*3 19,26 · ent-ear-corti [15–17/370–372]
+- p6 S4 T2*3 19,26 · ent-ear-transformer [16–17/366–370]
+- p6 V1 T3 26 · ent-ear-vestibular-receptors [18–19/372–374]
+- p6 V2 T3 17,25 · ent-ear-barany-mask [24/376–378]
+- p7 V3 T3 26 · ent-ear-otoconia [18–19/372–374]
+
+### 03
+
+- p7 S1 T1*4 17,19,25
+- p7 S2 T3*3 20
+- p7 V1 T3 17,25
+- p7 V2 T3*2 17,25
+- p7 V3 T3*4 17,25
+- p7 V4 T2 19,25
+- p8 V5 T3*4 25
+- p8 V6 T3*4 25,26
+- p8 V7 T0 —
+- p8 V8 T3 25
+- p8 MA1 T3 25
+
+### 04
+
+- p8 S1 T2 24,26
+- p8 S2 T1*3 16,24,26
+- p9 S3 T3*4 18,26
+- p9 S4 T3*4 26
+- p9 S5 T2*3 17,19
+- p9 SA1 T3 26 · CQ 56M amikacin, tinnitus, hearing loss, raised creatinine → cause/test/management
+- p9 V1 T1*4 16,18,24,26
+- p9 V2 T3 15
+- p9 V3 T0 —
+- p9 V4 T0*3 —
+
+### 05
+
+- p10 V1 T2*3 15,17,18
+- p10 V2 T3 20
+- p10 V3 T3*3 26
+- p10 V4 T3 15
+- p10 V5 T0 —
+
+### 06
+
+- p10 S1 T1*4 21,25,26
+- p10 V1 T3 21,25,26
+- p10 V2 T0 —
+
+### 07
+
+- p11 V1 T3*2 16
+- p11 V2 T0 —
+- p11 V3 T0*4 —
+- p11 V4 T3*4 17
+- p11 V5 T0*3 —
+- p11 V6 T0 —
+- p11 V7 T0*4 —
+- p11 V8 T0 —
+- p11 V9 T3*3 24,26
+- p11 V10 T3*2 26
+- p11 VA1 T3 21
+- p12 MA1 T3 25
+- p12 MA2 T3 26
+
+### 08
+
+- p12 L1=3+3+3+3+3 T3*4 15,18 · cause/routes+risk/pathology/features+diagnosis/treatment
+- p12 L2 T1*3 17,20,24 · cause/mechanism/features/hearing tests/treatment
+- p12 V1 T1 17,20,24
+- p12 VA1 T2 17,25
+
+### 09
+
+- p13 L1 T3*4 18,25 · tubotympanic cause/mechanism/features/tests+treatment
+- p13 L2 T3*7 18 · atticoantral cause/mechanism/signs and symptoms/tests+treatment
+- p13 S1 T2 20,25
+- p13 S2 T3 20,25
+- p13 S3 T0*3 —
+- p13 V1 T3 25
+
+### 10
+
+- p14 S1 T3 20,26
+- p14 S2 T3*3 15,18,19,25
+- p14 S3 T1*3 15,18,21
+- p14 V1 T3*3 20
+- p14 V2 T3*3 19
+- p14 V3 T2*3 16,18
+- p14 V4 T3 26
+
+### 11
+
+- p15 LS1 T1*7 16,17,20,24,25,26 · cause/types/mechanism/features/differential+tests/treatment
+- p15 V1 T1 16,17,20,24,25,26
+- p15 V2 T3 26
+- p15 V3 T3*3 26
+- p15 V4 T1*4 15,16,21,24,25
+
+### 12
+
+- p15 S1 T3 25
+- p16 S2 T2*4 19,20,24,26
+- p16 S3 T0*3 —
+- p16 V1 T3*3 18
+- p16 V2 T3 19,20,25
+- p16 V3 T2*2 18,25,26
+- p16 V4 T2 25,26
+- p16 V5 T3*3 25,26
+
+### 13
+
+- p16 LS1=3+3+3+3+3 T1*7 19,21,25 · cause/features/tests/diagnosis+treatment/acute vs chronic
+- p17 V1 T3 19,21,25
+- p17 V2 T1 19,21,25
+
+### 14
+
+- p17 V1 T0 —
+- p17 V2 T0 —
+- p17 V3 T3*4 18
+- p17 V4 T0 —
+- p17 V5 T0 —
+- p17 V6 T0 —
+
+### 15
+
+- p18 S1 T0 —
+- p18 S2 T0 —
+
+### 16
+
+- p18 S1 T3 19,26
+- p18 S2 T3*4 19,26
+- p18 S3 T3*4 26
+
+### 17
+
+- p18 S1 T3*3 25,26
+- p18 S2 T3*4 25,26
+- p18 S2 T3 24,26
+
+### 18
+
+- p19 S1 T3*3 15,24,26
+- p19 S2 T2*2 24,25
+- p19 S3=3/5 T3*4 24,26
+- p19 MA1 T3 25,26
+- p19 MA2 T3 26
+
+### 19
+
+- p19 S1 T3*3 17
+- p19 S2 T2*3 15,18
+- p20 V1 T3*3 26
+- p20 V2 T3*3 17
+- p20 V3 T2 15,18
+
+### 20
+
+- p20 V1 T3*3 26
+- p20 V2 T0*2 —
+- p20 V3 T3*3 20
+
+### 21
+
+- p20 L1 T2*4/3 26 · cause/types/features/management
+- p21 S1 T3 24,26
+- p21 S2 T0*3 —
+- p21 S3 T3*4 17
+- p21 S4 T3*3 17
+- p21 V1 T2*4 24,25
+- p21 V2 T3*3 17
+- p21 V3 T3*3 17
+- p21 V4 T0*3 —
+
+### 22
+
+- p22 LSV1=15/5 T1*4 16,17,20,24,25 · cause/features/management incl surgery
+- p22 LSV2=5/3 T0*4 —
+- p22 LSV3=3 T0*4 —
+
+### 23
+
+- p22 S1 T2*3 18,19
+- p22 S2 T3*3 16,26
+- p22 S3 T1*3 16,25
+- p22 VA1 T3 20
+
+### 24
+
+- p23 S1 T2*3 18,21
+- p23 S2 T1*3 20,24,25
+- p23 S3=5 T1*4 19,20,25,26
+- p23 VA1 T1 16,25
+
+### 25
+
+- p23 S1 T2*4 21,26
+- p23 S2 T3 25,26
+- p23 S3 T2 21,26
+
+### 26
+
+- p24 S1 T2*4 26
+- p24 S2 T3*4 26
+
+### 27
+
+- p24 L1=5+5+5 T2*4 20,25,26 · causal mechanism/features/management
+- p24 L2=3+3+4+5 T2*3/4 20,25,26 · unilateral mass differential then ethmoidal mechanism/features/tests+management
+- p24 S1 T2*3 20,25,26
+- p25 S2 T3*4 25
+- p25 S3 T1*3 26
+- p25 S4=5/3 T2*4 20,25,26
+- p25 V1 T1 26
+- p25 V2 T1*4 26
+- p25 V3 T0 —
+- p25 VA1 T3 20
+
+### 28
+
+- p25 L1 T1*8 15,24,25 · 15/42/60 male variants → causes/mechanism/features/tests+management
+- p26 S1 T2*4 24,25
+- p26 S2 T1*3 15,24,25
+- p26 V1 T2*4 24,25
+- p26 V2 T3 15
+- p26 V3 T3*2 24
+- p26 V4 T3*3 15
+
+### 29
+
+- p26 S1 T0*4 —
+- p26 S2 T3*3 24
+- p27 V1 T0 —
+- p27 V2 T0 —
+
+### 30
+
+- p27 V1=5 T3 19
+- p27 V2=3 T3 19
+
+### 31
+
+- p27 S1 T3 17
+- p27 S2 T1 17,26
+- p27 S3 T3*4 16,26
+- p27 S4 T2*4 17,24
+- p28 V1 T1 17,26
+- p28 V2 T2 17,24
+- p28 V3 T2 16,18,19
+- p28 V4 T3*3 25
+- p28 V5 T3 19
+- p28 V6 T3 16,18,19
+- p28 V7 T3*3 18
+
+### 32
+
+- p28 V1 T2*4 19,25
+- p28 V2 T0 —
+- p29 V3 T3*4 19
+- p29 VA1 T3 26
+
+### 33
+
+- p29 S1 T1*8 19,25
+- p29 S2=3 T3*2 20
+- p29 S3=3 T3*3 24
+
+### 34
+
+- p29 V1 T3*4 21,24
+- p29 V2 T3*4 21,24
+- p29 V3 T0 —
+- p30 V4 T3*4 15
+
+### 35
+
+- p30 V1 T0 —
+- p30 V2 T3*3 25
+
+### 36
+
+- p30 V1 T0*3 —
+
+### 37
+
+- p30 S1 T2*3 25,26
+- p30 SA1 T3 25
+- p30 V1 T3*3 25
+- p31 V2 T2*3 25,26
+- p31 V3 T3*2 25
+- p31 V4 T0*3 —
+- p31 V5 T0*4 —
+
+### 38
+
+- p31 S1 T3*4 26
+- p31 S2=5/3 T1*4 17,21,24
+
+### 39
+
+- p31 L1 T1*4 16,18,19,21,26 · aetiopathology/features/diagnosis+management
+- p32 S1 T1*3 16,18,19,21,26
+- p32 S2 T1 17,24,25,26
+- p32 VA1 T3 26
+
+### 40
+
+- p32 V1 T3 17
+- p32 V2 T3 17
+
+### 41
+
+- p33 S1 T3 26
+- p33 S2 T3 24
+- p33 S3 T3*4 24
+- p33 S4 T3*3 19
+- p33 S5 T3*4 26 · types/cardinal signs/complications
+- p33 V1 T3 26
+- p33 V2 T3 24
+- p33 V3 T3*3 17
+- p33 V4 T0 —
+
+### 42
+
+- p34 L1 T1 15,16,24,25 · trismus causes then quinsy mechanism/features/management
+- p34 L2 T3 15 · space anatomy then abscess mechanism/features/management
+- p34 S1 T3*4 26
+- p34 S2 T1*4 15,16,24,25
+- p34 S3 T3*4 15
+- p34 S4 T3 18
+- p34 V1 T3 26
+- p35 V2 T1 15,16,24,25
+- p35 V3 T0 —
+- p35 V4 T3 15
+- p35 V4 T0 —
+- p35 V5 T3 18
+
+### 43
+
+- p35 S1 T0 —
+- p35 S2=3/5 T0*3 —
+
+### 44
+
+- p35 S1 T3 26
+- p35 S2 T3*4 26
+
+### 45
+
+- p36 S1 T3 26
+- p36 S2 T3*3 25
+- p36 S3 T3*3 26
+- p36 S4 T0 —
+- p36 V1 T3 24,25
+- p36 V2 T3 24,25
+- p36 V3 T3 24,25,26
+
+### 46
+
+- p37 S1 T3*4 20
+- p37 S2 T3 15,19
+- p37 S3=3/5 T3*4 18
+- p37 S4 T3 19
+- p37 SA1 T2 16,17
+- p37 VA1 T2 19,26
+- p37 MA1 T3 26
+
+### 47
+
+- p38 S1 T2*7 15,25
+- p38 V1 T2*4 16,25
+- p38 V2 T2*3 15,25
+- p38 V3 T3 15,19
+- p38 V4 T3*4 15,25
+
+### 48
+
+- p38 V1 T3 19,26
+- p38 V2 T3 16,19,26
+- p39 V3 T3 19,26
+
+### 49
+
+- p39 V1 T3*4 26
+- p39 V2 T2*3 16,25,26
+- p39 V3=3 T3 26
+- p39 V4=3 T3*4 26
+
+### 50
+
+- p39 L1=15/5 T1 17,18,24 · cause/features/tests/treatment
+- p39 L2=3/5 T3 24
+- p40 L3 T2 17,18
+- p40 L4 T3 17,18
+- p40 L5 T2 17,18,24
+- p40 L6 T3*4 24
+
+### 51
+
+- p40 S1=3 T3*3 15,25 · 50M causes only
+- p40 S2 T3*4 20
+- p40 S3 T3*4 25
+
+### 52
+
+- p41 L1 T1 15,16,17,18,20,25,26 · definition/types/indications/procedure+complications
+- p41 S1 T2 16,25
+- p41 S2 T1*4 15,17,18,20,26
+- p41 S3 T3*3 25
+
+### 53
+
+- p41 S1 T3*3 16
+- p41 S2 T3*3 26
+
+### 54
+
+- p42 V1 T3 15
+- p42 V2=3/5 T2*4 18,25,26
+- p42 V2 T3*4 15
+- p42 V3 T3 26
+- p42 V4 T0*4 —
+- p42 V5 T3*4 15
+- p42 V6 T3 15
+- p42 V7 T2 24,25,26
+- p42 MA1 T3 25
+
+### 55
+
+- p43 S1 T3*3 15
+- p43 S2 T3 15
+
+### 56
+
+- p43 S1 T2 15,19 · cricopharynx/oesophagus
+- p43 S2 T2*3 15,19
+
+### 57
+
+- p43 V1 T0*3 —
+- p43 V2 T0 —
+- p43 V3 T3 24
+- p43 V4 T0 —
+- p44 V5 T0*4 —
+- p44 MA1 T3 26
+
+### 58
+
+- p44 S1 T3*3 26
+- p44 S2=3 T3*2 25
+- p44 S3 T3*4 15,26
+- p44 V1 T2*3/3 15,17 · midline/lateral
+- p44 V2 T3*4 17
+- p44 V3 T3*3 15
+- p45 V4 T3 15
+
+### 59
+
+- p45 S1 T3*4 16
+- p45 S2=3 T3*3 16,24
+- p45 S3 T2*4 15,18,19
+- p45 S4 T3*3 15,19
+- p45 S5 T3*3 26
+- p45 S6 T3 18
+- p45 S7=3 T0*4 —
+- p45 S8 T3*4 20
+- p46 S9=3/5 T3*4 26
+- p46 S10 T3*3 15
+- p46 S11 T2 17,24
+- p46 S12 T3*4 24,26
+- p46 S13 T3*4 16
+- p46 S14 T3*3 15
+- p46 S15 T1*4 15,17,21,26
+- p46 S16 T2*3 21,25,26
+- p46 S17 T3*6 15
+
+### 60
+
+- p47 SV1 T3 25
+- p47 SV2 T3 24
+- p47 SV3 T2 17,18
+- p47 SV4 T3 21,24
+- p47 SV5 T0 —
+- p47 SV6 T3*6 26
+- p47 SV7 T3 20
+- p47 SV8 T3 26
+- p48 SV9 T3*3 26
+- p48 SV10 T2 26
+- p48 SV11 T0 —
