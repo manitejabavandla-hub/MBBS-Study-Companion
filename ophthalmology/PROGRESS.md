@@ -4,28 +4,51 @@ AI-assisted student revision notes — faculty review pending
 
 ## 30 December 2026 IST · current checkpoint
 
-This entry supersedes the historical counts and release assumptions below. Source file `ophthalmology/theory.html`. Chapter 3 baseline 9a8b1691247cdb4bad1f66769da02c0a0375839f. Chapter 1 content 689c74427c494302e63ab96d2c2742ce82343d1b. Chapter 2 content 4512b94d558883d4585b392f355e86f1e8a81307. Chapter 3 content 2063a4c1cef1323402e14bc6dc39b0361e85f8b2. Verified by remote readback.
+This entry supersedes the historical counts and release assumptions below. Source file `ophthalmology/theory.html`. Chapter 4 batch baseline 657f89b0ceab45c93ef7c7644b251585d6e05eb3. Chapter 4 LAQs 1–3 ed878bf91450277f1e86f35a4f0506175302d2bc, verified by remote readback. Chapter 3 baseline 9a8b1691247cdb4bad1f66769da02c0a0375839f. Chapter 1 content 689c74427c494302e63ab96d2c2742ce82343d1b. Chapter 2 content 4512b94d558883d4585b392f355e86f1e8a81307. Chapter 3 content 2063a4c1cef1323402e14bc6dc39b0361e85f8b2. Verified by remote readback.
 
 | Scope | Chapters drafted | LAQ | SAQ | VSAQ group | Answers | SVG instances | Tables |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Inherited | 1 | 0 | 13 | 3 | 16 | 10 | 6 |
 | Prior, refraction and accommodation | 1 | 2 | 7 | 10 | 19 | 9 | 2 |
-| New, conjunctiva | 1 | 1 | 7 | 12 | 20 | 7 | 5 |
-| Cumulative | 3 | 3 | 27 | 25 | 55 | 26 | 13 |
+| Prior, conjunctiva | 1 | 1 | 7 | 12 | 20 | 7 | 5 |
+| New, cornea LAQs 1–3 | 0 complete, 1 partial | 3 | 0 | 0 | 3 | 3 | 2 |
+| Cumulative | 3 complete, 1 partial | 6 | 27 | 25 | 58 | 29 | 15 |
 | Planned | 24 | 14 | 137 | 188 | 339 | — | — |
-| Remaining | 21 | 11 | 110 | 163 | 284 | — | — |
+| Remaining | 21 to finish | 8 | 110 | 163 | 281 | — | — |
 
-Last drafted 03. Next 04 Diseases of cornea, LAQ 1 `oph-cornea-bacterial-ulcer`, PDF leaf 8. Cover definition and stages before causes, clinical features, diagnosis, complications and management of complicated bacterial keratitis. Read the complete stem and subparts before outlining. No unattended work, integration sign-off, publication or deployment. Compare current head, inventory and actual imports on resume.
+Last complete draft 03. Chapter 04 has 3/29 answers, all its LAQs. Next is Chapter 04 SAQ 1, anatomy and layers of the cornea, `oph-foundation-cornea-saq-1`, HAQ PDF leaf 9. Keep this separate from the Chapter 1 mixed item and Chapter 4 standalone VSAQ. Continue INSIDE `oph-cornea` before its single reference section, expanding that section as needed. Do not append a second Chapter 4. Recheck the remote head, actual HTML and ledger first.
+
+## Chapter 4 · first batch · 30 December 2026 IST
+
+Initial smaller-batch run executed interactively. This verifies the content workflow only. No independent background success inferred. Three new 15-mark long questions with no printed split or clinical vignette. Private HAQ (3) leaves 8–9 match the recorded digest. No verified primary exam years added. No MCQ-only item promoted. The first cluster bundles general and bacterial ulcer questions. The second remains a study LAQ despite a shorter historical synonym match. The fungal non-healing subpart is retained without attributing separate exam appearances. Keep priority and exact session wording in the private source ledger.
+
+K = A. K. Khurana and colleagues, Comprehensive Ophthalmology, 6th ed., ch. 6, printed pages. P = Sihota and Tandon, editors, Parsons’ Diseases of the Eye, 23rd ed., ch. 12, PDF leaves. Each row has an AI self-check and a second review for subparts, treatment ambiguity and originality. Faculty and commercial rights reviews remain outstanding. No earlier article changed.
+
+| ID | K pp. | P leaves | Scope and evidence |
+|---|---|---|---|
+| oph-cornea-bacterial-ulcer | 98–105 | 438–441, 449–455, 457–463 | Definition, four stages, causes, symptoms and signs, diagnosis, complications, urgent management and rehabilitation. American Academy of Ophthalmology 2024 practice benchmarks and EyeWiki bacterial keratitis. |
+| oph-cornea-hypopyon-ulcer | 101–105 | 446–447, 453–455, 458–463 | Classical spreading ulcer and differential, ocular findings, presentation, investigations, complications and management. Same bacterial guidance. Avoid assuming a sterile hypopyon or a specific organism. |
+| oph-cornea-fungal-ulcer | 105–107 | 456–457, 461–463 | Causes, signs, management and non-healing differential. Mycotic Ulcer Treatment Trials I (2013) and II (2016), fungal keratitis review (2024), epithelial defects review (2019). |
+
+Guidance links are in the reference article. Checked on 30 December 2026. Trial evidence supports topical natamycin for filamentous disease and does not justify routine adjunct oral voriconazole. Kept yeast treatment distinct. Do not generalise a severe bacterial regimen to all ulcers. Indian NCDC antimicrobial PDF could not be reopened during this batch. Verify current local antimicrobial protocol, resistance, drug schedules, illustrations and scoring with faculty before release. No independent medical, publication or integration approval.
+
+### Current reader status supersedes older registration notes
+
+Reader dev/reader-login 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9 now supports paper `oph`, including `oph/1` and separate PYQ index 4. Manifest pins Ophthalmology 657f89b0ceab45c93ef7c7644b251585d6e05eb3 (55 answers), ENT 6ceb78516ecfa00611cf1543b525e5987fa25955 (25) and Surgery ee22459f613809544fcd1c1b967fc8fe381895a0. Reviewed historical ENT 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c and developer handover dev/firebase-auth 66ade15ea89283dd7376823d4484a58cad904def. The handover reports the earlier release. No independent production check. New LAQs are branch drafts only. Developer must review the future pin and inventory and test partial-chapter updates, mixed ordering and annotations. Chapter 1 item 7 still moves in the grouped build. No app changes.
+
+- Isolated scratch checks with unchanged reader files. Ran `NOTES_ROOT="$PWD/audit4" NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 node --test audit4/app/ent.test.cjs audit4/app/notes-release.test.cjs`, 7/7 passed including the pinned release.
+- Temporary `node trial/check.cjs` verified baseline and compiled a separate candidate. All 117 existing assets, prior chapter objects and 55 published answers were identical. 58 ordered IDs and three complete new articles passed, matching marks, labels, anchors and references. New key `oph/1/oph-cornea/LAQ`. Current release gate rejected the extra inventory as expected. No manifest edits.
+- `python trial/audit.py` checked balanced tags, 62 distinct chapter and entry IDs and no exact normalised ten-word matches in new answers against the two extracted books. This screen is limited. `python trial/render.py` with librsvg and montage rendered the three drawings at 320 units. Inspected leaders, orientation and bounds. Reference links use HTTPS. Full reader rendering, theme contrast, handwriting, print, annotation offsets and physical devices untested.
 
 ## Authoritative question source and order · 30 December 2026 IST
 
 Use the user-supplied `Ophthalmology-HAQ-12Year(3).pdf` for both question selection and sequence throughout. It matches the digest below. Use the numbered chapter lists on leaves 3–40, including additions where printed. The later revision checklists are not additional questions. Do not sort by importance, textbook sequence, mark depth or alphabetical ID. The coverage CSV is a crosswalk only. Preserve the source tasks and separate variants in independent language. The books inform answers only. Do not upload the compilation.
 
-Baseline 3ba3649931a85eeea658bb44a0b4e4a4eba3993a. Verified corrected HTML at 5384d30f9c7a31ed983bd7e60227721f1961bddf. This batch adds zero chapters, questions or figures. Counts below are unchanged. Matched all 338 PDF page and item pairs against the private index and checked 339 IDs in order across 24 chapter lists. The difference is Chapter 1 item 9 with two existing answer anchors. Keep the printed OR, the label 9 on each, and A1 after 14. Item 7 means visual acuity per the PDF annotation. Retain the existing three-mark categories for 7, 14 and A1. All 55 existing entries now follow the source in HTML. The next entry remains Chapter 4 LAQ 1.
+Baseline 3ba3649931a85eeea658bb44a0b4e4a4eba3993a. Verified corrected HTML at 5384d30f9c7a31ed983bd7e60227721f1961bddf. This batch adds zero chapters, questions or figures. Counts below are unchanged. Matched all 338 PDF page and item pairs against the private index and checked 339 IDs in order across 24 chapter lists. The difference is Chapter 1 item 9 with two existing answer anchors. Keep the printed OR, the label 9 on each, and A1 after 14. Item 7 means visual acuity per the PDF annotation. Retain the existing three-mark categories for 7, 14 and A1. All 55 existing entries now follow the source in HTML. That ordering checkpoint preceded Chapter 4.
 
 Ran `pdftotext -layout` on the new attachment, `cmp currentHAQ h`, `python audit3.py`, `python orderlog.py`, `node order.cjs` and the pinned six-test Node command recorded below. Exact extraction match. Balanced tags, 55 unchanged article bodies, IDs, anchors, categories, marks and route/UID pairs, three unchanged reference articles, all six tests passed and all 103 existing release assets unchanged. No new medical review or device rendering in this ordering pass.
 
-**Developer handover.** Use the original chapter question order from parsePage for a combined SAQ and VSAQ section. Current compile separates the 13 SAQs and three VSAQs, moving item 7. Preserve group routes for saved links while presenting mixed order. Mark the two alternatives under one printed number without merging UIDs. Existing theory registration blocker remains. The reader also derives a secondary legacy hash from chapter and question titles. Preserve these prior lookup keys as aliases if any prior draft was consumed. Verify resume, selections and ink after reordering. No app edits, live release or faculty or rights approval.
+**Developer handover.** Use the original chapter question order from parsePage for a combined SAQ and VSAQ section. Current compile separates the 13 SAQs and three VSAQs, moving item 7. Preserve group routes for saved links while presenting mixed order. Mark the two alternatives under one printed number without merging UIDs. Registration later landed, as noted above. The reader also derives a secondary legacy hash from chapter and question titles. Preserve these prior lookup keys as aliases if any prior draft was consumed. Verify resume, selections and ink after reordering. No app edits, live release or faculty or rights approval.
 
 | Permanent ID | Prior legacy key | Current legacy key |
 |---|---|---|
@@ -62,7 +85,7 @@ The supplied 42-leaf 12-year prioritised Ophthalmology HAQ has 332 base items an
 
 ## ID ledger by chapter
 
-Only the first three lists exist in HTML. They show actual import order. Subsequent lists are reservations in source order. L, S and V denote planned answer groups, including historical mark exceptions above. Chapter 1 uses the combined heading. Its list below follows the PDF and parsePage order, before the compiler separates categories.
+Chapters 1–3 and the first three entries of Chapter 4 exist in HTML. They show actual import order. Subsequent lists are reservations in source order. L, S and V denote planned answer groups, including historical mark exceptions above. Chapter 1 uses the combined heading. Its list below follows the PDF and parsePage order, before the compiler separates categories.
 
 **01 · 15 prompts · 16 targets**
 
