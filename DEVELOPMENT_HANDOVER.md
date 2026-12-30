@@ -1,5 +1,12 @@
 # Development handover — 24 December 2026 IST
 
+## ENT and Ophthalmology release · 30 December 2026 IST
+
+Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9 supersedes the ENT withdrawal acfc9aa. Worker 9c2b4c09 Ready 100%, Cloudflare build bf8727d3-6a0e-4b1a-a8d4-27c5181e5a08. Live /app/ showed both subjects after propagation and matched app-f6486435ee33202f.js and workspace-3390942bb0430c2d.js. Prior version da75ec3d.
+
+ENT 6ceb78516ecfa00611cf1543b525e5987fa25955 chapters 1–3 (25 answers) and Ophthalmology 657f89b0ceab45c93ef7c7644b251585d6e05eb3 chapters 1–3 (55 answers) are pinned independently in app/notes-release.json. Routes #ent/1 and #oph/1, PYQs #pyqs/5 and #pyqs/4. Existing Surgery ee22459 unchanged. 61 chapters, 623 theory entries, 14 booklets, 561 PYQ pages. 45 local Node tests passed. Medical faculty review, signed-in browser and physical-device checks remain pending. No Surgery rewrites deployed. Paper I reference hold cleared at 9ace28b.
+
+
 ## ENT theory student-edition release · 30 December 2026 IST
 
 - Production reader commit `72c618b7bd5352cf7a54e6a352eb22b21e2c548d`, Cloudflare build `c9b1d99f-e224-48a9-a6b3-8c0c68302a1f`, Worker version `ebc9aea2` Ready at 100% traffic. Live /app/ returned the expected login shell and reader scripts app-8a10a017d5a8fa5c.js and workspace-a6e15d038f6bbef0.js, matching local SHA-256.
