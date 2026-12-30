@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-6/60 chapters complete as drafts, 07 in progress. 44/317 theory (0 L, 15 S, 29 V), 273 left. 2/9 embedded facts, 9 SVGs. Next 07 V2 ear canal furuncle PDF p11 T0. No approvals.
+6/60 chapters complete as drafts, 07 in progress. 45/317 theory (0 L, 15 S, 30 V), 272 left. 2/9 embedded facts, 9 SVGs. Next 07 V3 necrotising (malignant) otitis externa PDF p11 T0 ****. No approvals.
+
+## 31 Dec 2026 • 07 ent-external-ear 2/13
+3c8721f3579821c804ebaeb8537ea8e5efef5e6c → 869bacf47a7935eed2af5960332d13e979417597 exact content readback. +1 V, +0 facts, +0 SVG. 47/326 covered.
+- V2 ent-external-furuncle 3 marks. Master PDF p11 T0 (Foruncle corrected, ear only). No PYQ claim. Dhingra 7 ch8 Localized acute otitis externa print 54/PDF 69. Logan Turner 11 Otitis externa print 508/PDF 529. [MSD Professional acute external otitis, online version checked 31 Dec 2026](https://www.msdmanuals.com/professional/ear%2C-nose%2C-and-throat-disorders/external-ear-disorders/external-otitis-acute?media=print) pointing vs early lesion and oral therapy. Indian protocol not verified.
+- Clinical self-check 1/1 localisation, examination, antibiotic route, drainage timing and recurrence. Editorial/safety self-check 1/1 original prose, scope and omissions. Faculty, independent clinical and rights approval pending.
+- Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9 node check.cjs parsePage + compile (fixture font and licence) historical 08ca93d 15, release 6ceb785 25, baseline 44, candidate 45 unique. Six parsed chapters identical, 44 entry blocks unchanged, anchors match, 7 reference groups, new 3-mark entry and source link checked. No expected annotation shifts. node --test app/ent.test.cjs 4/4 twice. Chromium missing /usr/lib/chromium/chromium, narrow clipping and device views untested. bs4 unavailable, compared raw markup instead. Root AGENTS.md and HANDOVER.md 404. Release unchanged.
 
 ## 31 Dec 2026 • 07 ent-external-ear partial
 Base 463a8f04d1ef8dd3f2de0c5c9875391416fed339 → 266de94e3bbf3ef504d900f7769d703a51d039a9 verified exact readback. +1 VSAQ, no new diagrams or facts.
