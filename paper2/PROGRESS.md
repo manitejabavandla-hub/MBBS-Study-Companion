@@ -2,27 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**30 December 2026 · content/surgery-paper-ii · Thyroid first pass complete**
+**30 December 2026 · content/surgery-paper-ii · Parathyroid and adrenals first pass complete**
+
+[Parathyroid and adrenal answers 441d8d6532b88ebca9d44b47d51bb6d264748d22](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/441d8d6532b88ebca9d44b47d51bb6d264748d22) follows thyroid ledger 35ca0a7a43be114b24d4ddbb2efc205c6fb2a61a.
 
 [Thyroid short answers cb01e68c8c1dc082552fa9f6718b2a6b30d1bcaf](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/cb01e68c8c1dc082552fa9f6718b2a6b30d1bcaf) follows ledger dd3781138746344e5f7917226e4a1f175978c8d4. [Essays 927506d046ccbc60b1d2413e1f95b2841bc4e286](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/927506d046ccbc60b1d2413e1f95b2841bc4e286) followed inventory 33cec255285780127ad1148a568943ab81e59531. First pass includes independent drafting and a second factual and safety check of each new answer. The historical [tracker](PAPER2.md) and audit receive no completion credit.
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|1 of 32|
-|Imported entries|367|11|13 of 367|
-|Distinct answer targets|363|11|13 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 11 / 0|2 / 11 / 0|
-|Reuse entries within Paper II|4|0|0 of 4 checked academically|
-|Answer SVGs|132|3|4|
-|Classification trees / flow blocks|240 / 214|4 / 1|6 / 2|
-|Tables|0|1|1|
-|Imported chapter reference sections|32|1 updated|13 answers mapped in 1 chapter|
+|Chapters|32|1|2 of 32|
+|Imported entries|367|6|19 of 367|
+|Distinct answer targets|363|6|19 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 6 / 0|2 / 17 / 0|
+|Reuse entries within Paper II|4|0|0 of 4 independently rewritten|
+|Answer SVGs|132|2 replacements|6|
+|Classification trees / flow blocks|240 / 214|4 / 2|10 / 4|
+|Tables|0|1|2|
+|Imported chapter reference sections|32|1 updated|19 answers mapped in 2 chapters|
 
-**Remaining** — 31 unfinished chapters. 350 primary targets (16/321/13) and four linked SAQ entries still require redevelopment, 354 reader entries in all. Reassess each linked prompt and any additional material without duplicating its primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 30 unfinished chapters. 344 primary targets (16/315/13) and four linked SAQ entries still require redevelopment, 348 reader entries in all. Reassess each linked prompt and any additional material without duplicating its primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Thyroid](thyroid.html), 13/13 first drafts, none faculty approved. All 13 await the retrospective review after the full paper. One three-hourly task. Recheck current head, progress, activity, actual files and sources on each run.
+**Last completed chapter** — [Parathyroid and adrenals](parathyroid.html), 6/6 first drafts after [Thyroid](thyroid.html), 13/13. All 19 await retrospective and faculty review. One three-hourly task. Check current head, ledger, activity, actual files and sources before each run.
 
-**Next** — Chapter 25, PDF 26, parathyroid and adrenals. Begin with combined short row 1, [hyperparathyroidism](parathyroid.html#S1), p2-02-S1, reader position 14. Inspect the reuse at metabolic S4 without duplicating the answer. Reconcile five source rows with six entries. Finish the independent retrospective pass and developer handover after the whole paper.
+**Next** — Source chapter 26, PDF 26, [breast L1](breast.html#L1), p2-03-L1, reader position 20. Keep the sequence of applied anatomy, tumour classification, then carcinoma risk factors, aetiopathology, presentation, TNM staging, management and prognosis. Verify the current staging system and treatment guidance. Reconcile 15 source rows with 21 reader entries including repeats. Finish retrospective checking and developer handover after the entire paper.
 
 ## Source concordance · thyroid
 
@@ -70,6 +72,36 @@ Printed folios precede PDF pages in parentheses. SRB refers to chapter 6 of the 
 |[S6B](thyroid.html#S6B)|479, 482–485 (491, 494–497)|863–866, 867–870 (884–887, 888–891)|Lobectomy selection and preservation steps, original extent SVG. ATA 2025 as S4, [laryngeal assessment](https://pubmed.ncbi.nlm.nih.gov/26970554/), NG145 §1.7 follow-up.|
 |[S7](thyroid.html#S7)|464, 483–484 (476, 495–496)|866 (887)|Recognition, intensive support, cardiac precautions, iodide after thionamide in Graves storm. Indian Thyroid Society 2025 §5 and [Endotext table 3](https://www.ncbi.nlm.nih.gov/books/NBK278927/).|
 
+## Source concordance · parathyroid and adrenals
+
+Source chapter 25, PDF 26. Five combined short rows, six primary answers, six separate SAQ routes in the same sequence. No CQ vignette, official mark split, separately numbered VSAQ or OR alternative here. Seven marks is a study target, replacing the generic 6–7 reader value. Every entry has an extractable three-mark core. Dates below describe the checklist evidence across papers and universities. Original exam papers and exact wording remain unverified.
+
+|Position / part|Reader / UID|Command and coverage|Priority and occurrence evidence|
+|---|---|---|---|
+|1|14 · [p2-02-S1](parathyroid.html#S1)|Short account, forms, primary work-up, indications, operative selection and follow-up|Tier 2 · NTRUHS aggregate over three sessions. Adenoma short Aug 2015 and long Sep 2020. Jan 2020 combines crisis short and recurrence very short. Do not count those as separate full-topic repetitions.|
+|2|15 · [p2-02-S2](parathyroid.html#S2)|Syndromes, recognition, screening, family and operative priorities|Tier 2 · NTRUHS Jan 2020 very short and KNRUHS Jun 2025 supplementary short.|
+|3|16 · [p2-02-S3](parathyroid.html#S3)|Short note with explicit management, preparation, excision and aftercare|Tier 2 · very short Sep 2020 NTRUHS and Apr 2026 KNRUHS. Separate MCQ below.|
+|4A|17 · [p2-02-S4A](parathyroid.html#S4A)|Low calcium, tetany, signs, immediate treatment and cause correction|Tier 2 combined row · May 2022 KNRUHS very short applies to A.|
+|4B|18 · [p2-02-S4B](parathyroid.html#S4B)|Crisis, resuscitation, PTH-directed investigation and definitive treatment|Tier 2 combined row · Jan 2020 NTRUHS short applies to B. Same occurrence as the crisis in row 1.|
+|5|19 · [p2-02-S5](parathyroid.html#S5)|Symptoms, signs and management of cortisol excess|No identified exam occurrence in the checklist window. Retained in position.|
+
+**MCQ only** — May 2024 supplementary KNRUHS, syndrome associations of phaeochromocytoma. Separate from descriptive evidence for S3. No added reader entry.
+
+**Reuse** — Index 303, [metabolic S4](metabolic.html#S4), p2-25-S4, still points to S1 while retaining a local skeletal note. S1 includes bone changes. Independently review the local material in the orthopaedics sequence. Do not award a second draft or remove that UID.
+
+### Source and safety checks · chapter 02
+
+Both editions above rechecked. Printed folios precede PDF pages in parentheses. SRB chapter 7 and Bailey & Love chapters 55–57. The opening anatomy section of chapter 56 is PDF 894, with the next page numbered 874. Additional source links are in the [chapter reference section](parathyroid.html#sources).
+
+|ID|SRB|Bailey & Love|Additional check|
+|---|---|---|---|
+|S1|490–495 (502–507)|874–878 (895–899), 880–883 (901–904), 885–886 (906–907)|Original posterior sketch and mechanisms tree. [Fifth Workshop 2022](https://doi.org/10.1002/jbmr.4677), [2023 criteria summary](https://pmc.ncbi.nlm.nih.gov/articles/PMC10515122/), [PARAT 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8789028/), [KDIGO 2017 §4.2](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2017-CKD-MBD-Guideline.pdf). Biochemical diagnosis before localisation.|
+|S2|496 (508)|882 (903), 899–900 (920–921)|Syndrome tree with rare MEN4 separately explained. [MEN1 surveillance 2025](https://doi.org/10.1158/1078-0432.CCR-24-3860), [NCI MEN2](https://www.cancer.gov/publications/pdq/information-summaries/genetics/men2-hp-pdq), [GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1257/). Adrenal priority before neck surgery.|
+|S3|502–503 (514–515)|889 (910), 899–902 (920–923), 904 (925)|Crisis sequence and original adrenal venous diagram. [Endocrine Society 2014](https://doi.org/10.1210/jc.2014-1498), [Japan Endocrine Society 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/). Alpha blockade before any beta blocker.|
+|S4A|497–498 (509–510)|866 (887), 881 (902)|[Society for Endocrinology 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5314808/) and [2019 dosing addendum](https://pubmed.ncbi.nlm.nih.gov/32022081/). Rechecked adult gluconate concentration, volume, dilution, intravenous route, timing, cardiac monitoring and renal caution.|
+|S4B|490–493 (502–505)|876 (897)|Volume depletion flow and PTH decision tree. [Society for Endocrinology 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5314807/), [Endocrine Society 2022 recommendation 3](https://www.endocrine.org/clinical-practice-guidelines/hypercalcemia). Avoid historical routine forced diuresis. Limit calcitonin duration in severe malignant hypercalcaemia.|
+|S5|500 (512)|893–894 (914–915)|Paired symptom and sign table, ACTH decision tree. Endocrine Society [testing 2008](https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome), [treatment 2015](https://www.endocrine.org/clinical-practice-guidelines/treatment-of-cushing-syndrome) and [joint withdrawal guidance 2024](https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency). Distinguish exogenous exposure and avoid abrupt withdrawal.|
+
 ## Revisions and scope
 
 |Input|Commit|Use|
@@ -88,7 +120,7 @@ Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 an
 - Both textbooks and the checklist were available for this batch. Reopen the relevant material for every subsequent entry. Retain the older chapter references for untouched entries until verified.
 
 - Per-ID source fields below are pending unless explicitly marked as assignment leads. For each match record PDF page, source sequence, original number and part, assigned group and marks, commands and subparts, CQ setting, alternatives, importance, actual verified years, printed references and guideline version. Keep identifiers and factual locators only. No question bank, private links, extracts or scans. Topic occurrence counts cannot establish years. Keep unmatched reader items separately placed and retain numbered gaps and separate VSAQs.
-- The source map is partial beyond thyroid. The technical inventory stays in reader order. Map additions in place even where a new entry or unsupported category requires developer action. The importer accepts LAQ, SAQ and VSAQ only.
+- The source map is partial beyond parathyroid and adrenals. The technical inventory stays in reader order. Map additions in place even where a new entry or unsupported category requires developer action. The importer accepts LAQ, SAQ and VSAQ only.
 - Retrospective review, unverified entries, annotation regression, faculty review, commercial permissions for selection, sequence and wording, and publication approval remain open. No integration clearance.
 
 ## Reader contract and developer requests
@@ -163,7 +195,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |Chapter|Relative file|Index range|L/S/V|Targets|Legacy SVG|Rewritten|HAQ chapter / start PDF|
 |---|---|---|---|---:|---:|---:|---|
 |01|[thyroid.html](thyroid.html)|1–13|2/11/0|13|3|13|24 / 25|
-|02|[parathyroid.html](parathyroid.html)|14–19|0/6/0|6|2|0|25 / 26|
+|02|[parathyroid.html](parathyroid.html)|14–19|0/6/0|6|2|6|25 / 26|
 |03|[breast.html](breast.html)|20–40|1/20/0|21|7|0|26 / 26|
 |04|[uppergi.html](uppergi.html)|41–70|3/27/0|30|12|0|27 / 28|
 |05|[intestine.html](intestine.html)|71–81|0/11/0|11|5|0|28 / 31|
@@ -223,12 +255,12 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|14|1|1|S1|p2-02-S1|20374d68bd65d57a|SAQ|6–7|—|P|
-|15|2|2|S2|p2-02-S2|91c1771302e8f397|SAQ|6–7|—|P|
-|16|3|3|S3|p2-02-S3|cc44b4983014491d|SAQ|6–7|—|P|
-|17|4|4|S4A|p2-02-S4A|f6d3fa24d55f6837|SAQ|6–7|—|P|
-|18|5|5|S4B|p2-02-S4B|7f0f34c7cc858629|SAQ|6–7|—|P|
-|19|6|6|S5|p2-02-S5|88c6b3e4d9780ace|SAQ|6–7|—|P|
+|14|1|1|S1|p2-02-S1|20374d68bd65d57a|SAQ|7|26 / 1 / S1|D|
+|15|2|2|S2|p2-02-S2|91c1771302e8f397|SAQ|7|26 / 2 / S2|D|
+|16|3|3|S3|p2-02-S3|cc44b4983014491d|SAQ|7|26 / 3 / S3|D|
+|17|4|4|S4A|p2-02-S4A|f6d3fa24d55f6837|SAQ|7|26 / 4 / S4A|D|
+|18|5|5|S4B|p2-02-S4B|7f0f34c7cc858629|SAQ|7|26 / 4 / S4B|D|
+|19|6|6|S5|p2-02-S5|88c6b3e4d9780ace|SAQ|7|26 / 5 / S5|D|
 
 ### 03 · breast.html
 
@@ -728,7 +760,26 @@ The source column holds the PDF page, sequence and original number when verified
 |366|7|7|V3|p2-32-V3|48d42ac9d5c2b6c1|VSAQ|3|—|A|
 |367|8|8|V4|p2-32-V4|8cdf933dc5019b81|VSAQ|3|—|A|
 
-## Validation · thyroid short answers · 30 December 2026
+## Validation · parathyroid and adrenals · 30 December 2026
+
+Rechecked the revisions above. The chapter and index at the preceding content head matched the Surgery release pin and main byte for byte. No newer content assignment or overlapping branch change observed. Reopened all three private sources and verified checksums. Reviewed source requirements before drafting and checked old content afterwards. Web verification included targeted excerpts. No faculty or commercial clearance.
+
+Executed with unmodified reader code in isolated scratch. The temporary comparison scripts were used locally only.
+
+```sh
+NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 NOTES_ROOT=$PWD/baseline node --test reader/app/{content,ent,notes-release}.test.cjs
+for d in candidate para/before para/after; do NOTES_ROOT=$PWD/$d node --test reader/app/content.test.cjs; done
+(cd para && python3 review.py && python3 draw.py && python3 narrow.py)
+node quick.cjs
+node para.cjs
+```
+
+- Pinned release 12/12. Unmodified main (candidate) failed 5/5 on the outstanding Paper I font-weight problem. Before and after with pinned Paper I each passed 5/5.
+- Compared parsed and compiled output with the register. All 367 UIDs, legacy digests, categories and positions retained. Six explicit mark updates. Only the six intended answers, group heading and hint and one reference section changed in the HTML. The importer retained the article markup. Checked 32 chapters, 47 groups, 367 links, 363 distinct destinations, four reuse entries and 765 internal answer links.
+- Checked subparts, HTML nesting, old links, SVG IDs, review labels and selectable captions. Revised wording after a nine-word sequence screen against selected book text and the old chapter. Extraction errors and visual similarity limit such checks.
+- MuPDF text bounds at 320 units and separate SVG renders at 320 and 660 px with surrogate type and ink. Inspected the narrow table and diagrams and corrected venous connections. Browser, actual reader themes and chart styling, variable text, Liquid Glass, device and stylus tests pending. Recheck annotation offsets in S1–S5 including both S4 parts and references. No live verification, integration or publication approval.
+
+## Historical validation · thyroid short answers · 30 December 2026
 
 Read the current branch and release inputs before drafting. All three source file digests matched. Checked PDF 25–26 against the chapter and reviewed both textbooks by section. Compared fresh answers with legacy material after drafting, including a second check of the operative indications, airway response, calcium treatment and storm sequence. Web checks included targeted excerpts and society summaries. Faculty review remains essential.
 
