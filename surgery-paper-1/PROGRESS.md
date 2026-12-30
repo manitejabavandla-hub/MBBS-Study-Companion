@@ -2,8 +2,38 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 30 December 2026
+## Current checkpoint · 30 December 2026 · Chapter 01
 
+General Surgery Paper I · content/surgery-paper-i · theory.html · 4a587612bd17f90be90400999a2a46383af75fb3 verified remotely, blob a5f2ddea178f7d60fef2b28aca31907ea987b544. Parent 6984abe5bec98fc486cdca0f7a2933eb3ba721d1.
+
+Chapter 01 Shock and haemorrhage complete as a draft. Batch 1 chapter, 7 newly written reader SAQs (six at 7 marks, one at 3 marks), 0 new LAQs or VSAQs. Both LAQs corrected without double counting. Batch 1 new SVG, 3 HTML branching figures and 3 tables. Cumulative 1/23 chapters, 9/176 entries (2/15 LAQ, 7/115 SAQ, 0/46 VSAQ), 22 chapters and 167 legacy entries remain. Cumulative 3 SVG instances (two designs), 5 HTML-only figures, 5 tables. First-pass self-check 9, faculty review 0. No commercial, medical release or integration approval. No deployment.
+
+Next chapter 02 Blood transfusion, p1-02-saq1, HAQ PDF 6. Preserve principles, indications and complications including the acute reaction core. Check every article block in each entry, not just the first.
+
+### Reconciliation and sources
+
+- The earlier LAQ upload left two old continuation articles in each essay. Its initial overlap check missed those blocks. Removed the duplicate content while retaining three articles per essay. The old leak illustration was part of the retired continuation. Both LAQs and all seven short entries require annotation-offset review.
+- HAQ PDF 5 items 1–6 mapped below. Split 5A/5B, retain 6A/B in the existing 3-mark SAQ entry. Six default 6–7 reader values now explicitly 7 per current writing brief, without declaring any historical split official. No separate VSAQ listed. PDF 6 A1 is an MCQ-only trauma priority topic. It stays outside theory counts, pending an MCQ route. Remaining supplementary locators in later chapters 13. No individual exam years verified.
+- SRB 6th ed. G Shock, printed 104–111 = PDF 116–123, H Haemorrhage and Blood Transfusion, printed 113–115 = PDF 125–127. Bailey & Love 28th ed. ch. 2, printed 11–20 = PDF 32–41. Folios below are printed pages. All short entries remain pending independent clinical review.
+- saq1 · SRB 104–109, Bailey 11–19. General hypoperfusion and mechanism-directed care, separate from septic shock.
+- saq2 · SRB 107–109, 111, Bailey 12–13 and 18–20. Sepsis-3 and 2026 SSC links below. Prioritise noradrenaline and early source control.
+- saq3 · SRB 113–115 and 106–109, Bailey 15–19. Five axes including intervention, then haemorrhagic shock. NICE and European trauma sources below.
+- saq4 · SRB 109–110, Bailey 18 for monitoring context. [CVP review 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12283750/), [LHSC monitoring](https://www.lhsc.on.ca/critical-care-trauma-centre/central-venous-monitoring), [MSD pressure range](https://www.msdmanuals.com/professional/multimedia/table/normal-pressures-in-the-heart-and-great-vessels). Modern atrial levelling, units and waveform interpretation replace reliance on fixed fluid cutoffs.
+- saq5a · SRB 105, 111 and Bailey 13. [Sepsis-3 historical criteria](https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/). Retain classical thresholds without diagnosing sepsis by SIRS.
+- saq5b · SRB 111, Bailey 13. Organ dysfunction can improve. Use serial clinical assessment and organ support.
+- saq6 · SRB 113, Bailey 15. Compare early loss of haemostasis with delayed erosion. Day ranges are typical.
+- Web guidance rechecked 30 December 2026. International guidance, no verified local policy. Legacy external links retained, availability of all destinations untested.
+
+### Current validation
+
+Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9 and source pins unchanged from the checkpoint below. GitHub blobs matched local inputs. Unchanged tests in scratch with read-only dependencies.
+
+- NOTES_ROOT="$PWD" NOTES_REF=ee22459f613809544fcd1c1b967fc8fe381895a0 node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9. No release override.
+- python build2.py and node v2.cjs passed. Compared all ordered IDs, UIDs, types, titles, legacy and alias keys with pin and parent. 176 matched including 12 historical aliases. Six intentional mark changes above. Other 167 parsed entries unchanged. All prior href values present. Parsed article fidelity, new reference, nine draft labels, single clinical and management headings and three article blocks per LAQ checked. No shared normalised nine-word sequence detected for each new short answer against its prior article or either rewritten essay against its discarded continuations. Limited check only.
+- Rendered the new transducer figure with PyMuPDF at 320 × 155 using a test foreground colour. Labels and lines clear. No full browser, device, theme, Pencil or annotation test. No live checks.
+
+## Historical checkpoint · LAQ batch
 General Surgery Paper I · content/surgery-paper-i · theory.html · content commit 86bbb78e41dc3d1b23dad135ecb46a4b80b58861. Verified remote blob f505554e4fc0e2a8de5c5164938a75fa0db51598. Parent 9ace28b99c6862a7d82030849e18868b27e4d23b.
 
 Batch and cumulative 2 LAQs, 0 SAQs, 0 VSAQs. Two inline SVG instances of one original classification tree, two HTML decision figures and two tables. Chapter 01 in progress, 2/9 existing entries rewritten. No completed chapter yet, 23 remain. Of 176 imported entries (15/115/46), 174 remain legacy (13/115/46). Fourteen supplementary locators still open. Next p1-01-saq1, shock syndrome, HAQ PDF 5. Preserve the separate septic shock SAQ. First-pass academic and coverage checks for two drafts, zero faculty approvals. Commercial clearance, final clinical review, annotation checks and integration pending.
@@ -16,7 +46,7 @@ Both alternatives independently answer definition and physiological classificati
 - p1-01-laq1b · reviewed vasoplegia, capillary leak, organ dysfunction, recognition and adult treatment. [Sepsis-3, 2016](https://pubmed.ncbi.nlm.nih.gov/26903338/) and [SSC adult 2026](https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026). Prioritised noradrenaline over older dopamine advice. Rechecked conditional fluids, immediate antibiotics and early source control. Guidance checked 30 December 2026. No local formulary or Indian-specific protocol validation.
 - Compared final drafts to corresponding pre-edit answers using normalised nine-word windows. No matches in that limited screen. Source comparison limited to consulted passages. No rights or independent clinical clearance.
 
-### Current validation · supersedes intake diagnostics below
+### Historical LAQ validation
 
 Reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9, handovers 66ade15ea89283dd7376823d4484a58cad904def. Surgery pin unchanged. Current reader also pins ENT 6ceb78516ecfa00611cf1543b525e5987fa25955 and ophthalmology 657f89b0ceab45c93ef7c7644b251585d6e05eb3. No other subjects edited.
 
@@ -58,7 +88,7 @@ Isolated reader code with unmodified pinned sources including the read-only Pape
 
 Private source Surgery-HAQ-12Year(1).pdf, SHA-256 a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f. PDF page numbers only. Use chapter, PDF page, group and original item for private lookup. This ledger contains no source scans or full stems. Rights review required for question wording, selection, order, ratings and legacy assets. The compilation restricts commercial reuse. Do not distribute it.
 
-- D means independently drafted and self-checked, faculty pending. H means legacy only, awaiting independent drafting and per-question source checks. U means added source topic without a dedicated mapped entry, pending overlap, category, scope and marks checks. No new IDs allocated. All rows have unverified individual exam years, pending CQ verification, no paired medical citations, medical review pending and commercial clearance pending. No clear standalone CQ label identified. Never infer an exam year from a cluster. Retain original sessions in the private PDF until checked against original papers.
+- D means independently drafted and self-checked, faculty pending. H means legacy only, awaiting independent drafting and per-question source checks. U means added source topic without a dedicated mapped entry, pending overlap, category, scope and marks checks. No new IDs allocated. Individual exam years, faculty review and commercial clearance remain pending. See checkpoint mappings for verified reference coverage. No clear standalone CQ label identified. Never infer an exam year from a cluster. Retain original sessions in the private PDF until checked against original papers.
 - 160 numbered items across chapters 01–23 map to 176 IDs through alternatives and splits. 14 additional locators include 13 possible written topics and one MCQ-only fact. No claim of 190 separate theory questions. MCQ needs a separate importer type and route if exposed independently. Reader accepts only LAQ, SAQ and VSAQ. Do not convert MCQ to VSAQ.
 - Tables follow the 12-year HAQ in printed sequence. Pin pos. records the original within-chapter reader position. Group letters L/S/V identify the printed group, including mixed groups. Type and marks reflect the pinned reader. Generic SAQs target 7, historical splits retained. Combined 6/3 needs an extractable core. Review chapter 01 SAQ 6 (3 marks), chapter 05 item 1 (4+5+6 despite mixed header) and printed dual categories before edits. Preserve separate VSAQs and duplicate topics including 07/11 Marjolin and 06/21 Fournier. Chapters 18–21 shared with II, only Paper I targets in scope.
 - Repeated source coordinates indicate split targets. L1 distinguishes first shock item from short 1. Chapter 02 skips 4. In 08 repeated 1 and 2 take suffix b on second occurrence. In 21 repeated 2 uses a then b. Suffixes distinguish occurrences only. A numbers are additions. Priority is source topic tier and star count, N means absent in the available survey, never proof of absence. Star counts apply to the source row, not necessarily every split. No estimated mark allocations.
@@ -69,13 +99,13 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 ---|---|---|---|---|---|---|---|---
 1|p1-01-laq1a|p1-ch1-p1-01-laq1a|1cdbe351899ff637|LAQ 15|5 · L1 · L|T1 / 4|Hypovolaemic shock — Definition and mechanism tree then mechanism, presentation, testing for volume loss and cause-specific care. Keep both options independent|D
 2|p1-01-laq1b|p1-ch1-p1-01-laq1b|f29217778ba0c23a|LAQ 15|5 · L1 · L|T1 / 4|Septic shock — Definition and mechanism tree then mechanism, presentation, cause-specific care for sepsis. Keep both options independent|D
-3|p1-01-saq1|p1-ch1-p1-01-saq1|e94920b2543ef787|SAQ 6–7|5 · 1 · SV|T2 / 0|Describe shock syndrome|H
-4|p1-01-saq2|p1-ch1-p1-01-saq2|607e0c0a2df0ad3e|SAQ 6–7|5 · 2 · SV|T2 / 4|Short note on septic shock|H
-5|p1-01-saq3|p1-ch1-p1-01-saq3|44152ac92296e830|SAQ 6–7|5 · 3 · SV|T1 / 4|Haemorrhage and haemorrhagic shock — Bleeding categories then mechanism and treatment|H
-6|p1-01-saq4|p1-ch1-p1-01-saq4|0ab481bda879f70b|SAQ 6–7|5 · 4 · SV|T3 / 0|Measuring central venous pressure — Measurement technique|H
-7|p1-01-saq5a|p1-ch1-p1-01-saq5a|c47ae3002d11215f|SAQ 6–7|5 · 5 · SV|T3 / 3|Systemic inflammatory response syndrome — Separate A and B|H
-8|p1-01-saq5b|p1-ch1-p1-01-saq5b|cced94ad9f5e9edf|SAQ 6–7|5 · 5 · SV|T3 / 3|Multiple organ dysfunction — Separate A and B|H
-9|p1-01-saq6|p1-ch1-p1-01-saq6|4ad9dc8b781dc917|SAQ 3|5 · 6 · SV|T1 / 3|Reactionary and secondary haemorrhage — A and B, 3m in SAQ group, preserve and flag|H
+3|p1-01-saq1|p1-ch1-p1-01-saq1|e94920b2543ef787|SAQ 6–7|5 · 1 · SV|T2 / 0|Describe shock syndrome|D
+4|p1-01-saq2|p1-ch1-p1-01-saq2|607e0c0a2df0ad3e|SAQ 6–7|5 · 2 · SV|T2 / 4|Short note on septic shock|D
+5|p1-01-saq3|p1-ch1-p1-01-saq3|44152ac92296e830|SAQ 6–7|5 · 3 · SV|T1 / 4|Haemorrhage and haemorrhagic shock — Bleeding categories then mechanism and treatment|D
+6|p1-01-saq4|p1-ch1-p1-01-saq4|0ab481bda879f70b|SAQ 6–7|5 · 4 · SV|T3 / 0|Measuring central venous pressure — Measurement technique|D
+7|p1-01-saq5a|p1-ch1-p1-01-saq5a|c47ae3002d11215f|SAQ 6–7|5 · 5 · SV|T3 / 3|Systemic inflammatory response syndrome — Separate A and B|D
+8|p1-01-saq5b|p1-ch1-p1-01-saq5b|cced94ad9f5e9edf|SAQ 6–7|5 · 5 · SV|T3 / 3|Multiple organ dysfunction — Separate A and B|D
+9|p1-01-saq6|p1-ch1-p1-01-saq6|4ad9dc8b781dc917|SAQ 3|5 · 6 · SV|T1 / 3|Reactionary and secondary haemorrhage — A and B, 3m in SAQ group, preserve and flag|D
 —|—|—|—|MCQ|6 · A1 · MCQs — added topics|TIER 3-MCQ|Trauma airway priority|U
 
 ### 02 · Blood transfusion (5)
