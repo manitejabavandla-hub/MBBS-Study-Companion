@@ -40,3 +40,22 @@ test('Library routes resolve across categories and preserve the original PYQ rou
   assert.equal(resolve('ent/1').key,'subjects');
   assert.equal(resolve('pyqs/5').pyq,5);
 });
+test('Ophthalmology keeps its own question routes and PYQ booklet',()=>{
+  const oph=fixture('oph','oph-unit-sample');
+  const {catalog,assets}=build(surgery,ent,oph);
+  const group=catalog.chapters[2].groups[0];
+  assert.equal(JSON.parse(assets.get(group.asset)).key,'oph/1/unit/SAQ');
+  assert.throws(()=>build(surgery,fixture('oph','ent-unit-sample')),/Ophthalmology/);
+  catalog.pyqs=Array(6).fill({count:1});
+  const js=require('node:fs').readFileSync(__dirname+'/app.js','utf8');
+  const resolve=require('node:vm').runInNewContext(
+    js.slice(js.indexOf('const hasEnt='),js.indexOf('const read='))+
+    js.slice(js.indexOf('function resolveKey('),js.indexOf('function lastReading('))+';resolveKey',{catalog});
+  assert.equal(resolve('oph/1/unit/SAQ/oph-unit-sample').anchor,'oph-unit-sample');
+  assert.equal(resolve('oph/1').paper,'oph');
+  assert.equal(resolve('ent/1').paper,'ent');
+  assert.equal(resolve('oph/2').key,'subjects');
+  catalog.chapters.pop();
+  assert.equal(resolve('oph/1').key,'subjects');
+  assert.equal(resolve('pyqs/4').pyq,4);
+});

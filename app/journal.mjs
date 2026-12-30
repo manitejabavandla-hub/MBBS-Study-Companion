@@ -31,7 +31,7 @@ function valid(data,catalog){
       if(!only(v,'key subject paper chapter category uid id offset ratio height')||
         ![v.offset,v.ratio,v.height].every(x=>Number.isFinite(x)&&Math.abs(x)<1e7)||v.height<=0||
         !text(v.subject,100)||!catalog.chapters.some(c=>c.paper===v.paper&&c.id===v.chapter&&
-          c.groups.some(g=>g.type===v.category&&v.key===(c.paper==='ent'?'ent/1/':'surgery/'+c.paper+'/')+c.id+'/'+g.type&&
+          c.groups.some(g=>g.type===v.category&&v.key===(['ent','oph'].includes(c.paper)?c.paper+'/1/':'surgery/'+c.paper+'/')+c.id+'/'+g.type&&
             g.ids.includes(v.uid)&&g.anchors[g.ids.indexOf(v.uid)]===v.id)))return false;
       continue;
     }

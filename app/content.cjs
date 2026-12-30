@@ -44,14 +44,20 @@ async function sources(local,ref){
   }
   // ENT student drafts use an independent immutable source; never advance Surgery implicitly.
   const edition=require('./notes-release.json');
-  let entRef;
+  let entRef,ophRef;
   if(edition.ent && ref===edition.ref){
     entRef=edition.entRef;
     check(/^[a-f0-9]{40}$/.test(entRef||''),'Expected ENT source commit');
     const file='ent/theory.html';
     pages.push({file,paper:'ent',html:local?await read(file):await download('https://raw.githubusercontent.com/'+repo+'/'+entRef+'/'+file)});
   }
-  return {pages,ref:ref||'local',directory,...(entRef?{entRef}:{})};
+  if(edition.oph && ref===edition.ref){
+    ophRef=edition.ophRef;
+    check(/^[a-f0-9]{40}$/.test(ophRef||''),'Expected Ophthalmology source commit');
+    const file='ophthalmology/theory.html';
+    pages.push({file,paper:'oph',html:local?await read(file):await download('https://raw.githubusercontent.com/'+repo+'/'+ophRef+'/'+file)});
+  }
+  return {pages,ref:ref||'local',directory,...(entRef?{entRef}:{}),...(ophRef?{ophRef}:{})};
 }
 
 // Exact author HTML is allowed only for the vocabulary used by the notes.
@@ -169,6 +175,10 @@ function parsePage({file,paper,html}){
       const prior=paper===1&&Object.hasOwn(paper1Aliases,anchor)?paper1Aliases[anchor]:null;
       if(prior)check(prior.chapter===id,'Historical question moved to another chapter '+anchor);
       const uid=prior?'p1-'+id+'-'+prior.anchor:answer.match(/ data-question-id="([\w-]+)"/)?.[1]||'p'+paper+'-'+id+'-'+anchor;
+      if(paper==='oph'){
+        check(/^oph-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(uid)&&anchor===uid,'Ophthalmology identity mismatch');
+        check(answer.includes(' data-answer-marks="'),'Missing Ophthalmology marks');
+      }
       if(paper==='ent'){
         check(/^ent-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(uid)&&anchor===uid,'ENT requires a matching permanent anchor and data-question-id');
         check(answer.includes(' data-answer-marks="'),'Missing ENT marks');
@@ -184,11 +194,11 @@ function parsePage({file,paper,html}){
   check(chapters.length&&total===(html.match(/class="entry"/g)||[]).length&&articles===(html.match(/<article>/g)||[]).length,'Incomplete import '+file);
   return chapters;
 }
-function compile({pages,ref,entRef}){
+function compile({pages,ref,entRef,ophRef}){
   const chapters=pages.flatMap(parsePage);
   const ids=chapters.flatMap(c=>c.questions.map(q=>q.uid));
   check(new Set(ids).size===ids.length,'Duplicate content IDs');
-  const route=c=>c.paper==='ent'?'ent/1/'+c.id:'surgery/'+c.paper+'/'+c.id;
+  const route=c=>['ent','oph'].includes(c.paper)?c.paper+'/1/'+c.id:'surgery/'+c.paper+'/'+c.id;
   check(new Set(chapters.map(route)).size===chapters.length,'Duplicate chapters');
   const assets=new Map();
   const font=Buffer.from(check(pages[0].html.match(/data:font\/ttf;base64,([A-Za-z0-9+/=]+)/),'Missing handwriting font')[1],'base64');
@@ -196,7 +206,7 @@ function compile({pages,ref,entRef}){
   const fontName='notes-'+digest(font)+'.ttf';
   assets.set(fontName,font);
   assets.set('font-license.txt',license);
-  const catalog={subject:'General Surgery',ref,...(entRef?{entRef}:{}),font:fontName,chapters:[]};
+  const catalog={subject:'General Surgery',ref,...(entRef?{entRef}:{}),...(ophRef?{ophRef}:{}),font:fontName,chapters:[]};
   for(const c of chapters){
     const {questions,references,...meta}=c;
     const groups=[];

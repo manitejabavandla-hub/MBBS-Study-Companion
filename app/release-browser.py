@@ -42,10 +42,11 @@ with sync_playwright() as pw:
                 if i==0:
                     p.locator('#view a[href="#surgery"]').click()
                     for n in [1,2]:expect(p.locator(f'#view a[href="#surgery/{n}"]')).to_be_visible()
-                if i==5 and any(c['paper']=='ent' for c in pack['catalog']['chapters']):
-                    p.locator('#view a[href="#ent/1"]').click()
+                subject={4:'oph',5:'ent'}.get(i)
+                if subject and any(c['paper']==subject for c in pack['catalog']['chapters']):
+                    p.locator('#view a[href="#'+subject+'/1"]').click()
                     for c in pack['catalog']['chapters']:
-                        if c['paper']=='ent': expect(p.locator('#view a[href="#ent/1/'+c['id']+'"]')).to_be_visible()
+                        if c['paper']==subject: expect(p.locator('#view a[href="#'+subject+'/1/'+c['id']+'"]')).to_be_visible()
                 p.locator(f'#view a[href="#pyqs/{i}"]').click()
                 paper=p.locator('.pyqPaper')
                 expect(paper).to_be_visible()

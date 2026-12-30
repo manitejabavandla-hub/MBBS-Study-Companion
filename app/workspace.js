@@ -418,6 +418,7 @@ globalThis.study=(()=>{
       }
       if((catalog.personalCopy||catalog.studentEdition)){
         const papers=[1,2].map(n=>link('surgery/'+n,paperName(n)+' · '+bank.filter(q=>q.paper===n).length+' questions ›','revisionLink'));
+        if(hasOph())papers.push(link('oph/1','Ophthalmology · '+bank.filter(q=>q.paper==='oph').length+' questions ›','revisionLink'));
         if(hasEnt())papers.push(link('ent/1','ENT · '+bank.filter(q=>q.paper==='ent').length+' questions ›','revisionLink'));
         panel.prepend(link('surgery','General Surgery ›','revisionLink'),...papers,el('small','Student notes · Medical review pending'));
       }
@@ -538,7 +539,7 @@ globalThis.study=(()=>{
       values.forEach((v,i)=>s.append(new Option(v,i?v:'')));s.value=state[k];
       s.onchange=()=>{state[k]=s.value;refresh()};choices.append(s);
     }
-    choose('paper',hasEnt()?['All papers','Paper I','Paper II',paperName('ent')]:['Both papers','Paper I','Paper II']);choose('type',['All types','LAQ','SAQ','VSAQ']);
+    choose('paper',extraPapers().length?['All papers','Paper I','Paper II',...extraPapers().map(paperName)]:['Both papers','Paper I','Paper II']);choose('type',['All types','LAQ','SAQ','VSAQ']);
     choose('list',['All questions','Bookmarked','Marked','Incomplete','Completed','Hard','Medium','Easy','Notes',...(key==='exam'?['Last day']:['Drawings'])]);
     const index=reviews.map(q=>{
       const notes=(annotations(q.id)||[]).map(n=>[n.quote,n.body].filter(Boolean).join(' — ')).join(' · ');

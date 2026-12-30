@@ -109,7 +109,7 @@ export async function sampleReading(db,owner,catalog,header){
   if(!header||header.length>160)return;
   const [width,key,...extra]=header.split('|');
   if(extra.length||!['small','medium','large'].includes(width)||
-    !catalog.chapters.some(c=>(c.paper==='ent'?'ent/1/':'surgery/'+c.paper+'/')+c.id===key))return;
+    !catalog.chapters.some(c=>(['ent','oph'].includes(c.paper)?c.paper+'/1/':'surgery/'+c.paper+'/')+c.id===key))return;
   await db.batch([
     db.prepare('DELETE FROM reader_samples WHERE minute<=unixepoch()/60-43200'),
     db.prepare('INSERT OR IGNORE INTO reader_samples VALUES (?,unixepoch()/60,?,?)').bind(owner,key,width)
@@ -148,7 +148,7 @@ async function readingStats(db,catalog,safe){
       ' GROUP BY '+field+' HAVING count(DISTINCT owner)>=5 ORDER BY readers DESC,category LIMIT 5').all();
     for(const {category,readers} of results){
       if(field==='chapter'){
-        const c=catalog.chapters.find(c=>(c.paper==='ent'?'ent/1/':'surgery/'+c.paper+'/')+c.id===category);
+        const c=catalog.chapters.find(c=>(['ent','oph'].includes(c.paper)?c.paper+'/1/':'surgery/'+c.paper+'/')+c.id===category);
         if(c)output.chapters.push([c.title,readers]);
       }else if(['small','medium','large'].includes(category))output.screens.push([category,readers]);
     }

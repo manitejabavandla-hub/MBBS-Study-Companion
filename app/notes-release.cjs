@@ -19,6 +19,9 @@ function verifyRelease(input,catalog,expected=release){
     check(chapters.reduce((n,c)=>n+c.groups.reduce((m,g)=>m+g.count,0),0)===expected.papers[paper].entries,'incomplete Paper '+paper+' entry inventory');
   }
   check(input.entRef===expected.entRef&&catalog.entRef===expected.entRef,'wrong ENT source revision');
+  check(input.ophRef===expected.ophRef&&catalog.ophRef===expected.ophRef,'wrong Ophthalmology source revision');
+  const oph=catalog.chapters.filter(c=>c.paper==='oph').map(c=>[c.id,...c.groups.flatMap(g=>g.ids)]);
+  check(JSON.stringify(oph)===JSON.stringify(expected.oph||[]),'unexpected Ophthalmology inventory');
   const ent=catalog.chapters.filter(c=>c.paper==='ent');
   const inventory=ent.map(c=>[c.id,...c.groups.flatMap(g=>g.ids)]);
   check(JSON.stringify(inventory)===JSON.stringify(expected.ent||[]),'unreviewed ENT inventory');

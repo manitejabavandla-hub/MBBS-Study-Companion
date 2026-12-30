@@ -39,9 +39,11 @@ const view=$('view'),catalog=globalThis.notesCatalog;
 const readerPrefix=globalThis.readerPrefix;
 const pages=new Map(),readyPages=new Set(),positions=new Map();
 const hasEnt=()=>!catalog.planner&&catalog.chapters.some(c=>c.paper==='ent');
-const subjectFor=p=>p==='ent'?subjectNames[5]:surgery;
-const paperName=p=>p==='ent'?'ENT Theory':p===1?'Paper I':'Paper II';
-const chapterKey=c=>c.paper==='ent'?'ent/1/'+c.id:'surgery/'+c.paper+'/'+c.id;
+const hasOph=()=>!catalog.planner&&catalog.chapters.some(c=>c.paper==='oph');
+const extraPapers=()=>[...(hasEnt()?['ent']:[]),...(hasOph()?['oph']:[])];
+const subjectFor=p=>p==='ent'?subjectNames[5]:p==='oph'?subjectNames[4]:surgery;
+const paperName=p=>p==='oph'?'Ophthalmology Theory':p==='ent'?'ENT Theory':p===1?'Paper I':'Paper II';
+const chapterKey=c=>['ent','oph'].includes(c.paper)?c.paper+'/1/'+c.id:'surgery/'+c.paper+'/'+c.id;
 const readingKey=(c,g)=>chapterKey(c)+'/'+g.type;
 const read=key=>{try{return localStorage.getItem(readerPrefix+key)}catch{return null}};
 function write(key,value){try{localStorage.setItem(readerPrefix+key,value)}catch{}}
@@ -102,13 +104,13 @@ function resolveKey(path){
   if(name==='pyqs'&&/^(?:[0-9]|1[0-3])$/.test(p)&&catalog.pyqs?.[p]&&id===undefined)return {key:path,pyq:Number(p)};
   if(name==='revision'&&['marked','todo','done'].includes(p)&&id===undefined)return {key:path,filter:p};
   if(name==='answer')return legacy(p);
-  const ent=name==='ent'&&hasEnt();
-  if(catalog.planner||(!ent&&name!=='surgery')||more.length)return {key:'subjects'};
-  if(!p&&!ent)return {key:'surgery'};
-  if(ent?p!=='1':p!=='1'&&p!=='2')return {key:'subjects'};
-  const paper=ent?'ent':Number(p);
+  const extra=extraPapers().includes(name);
+  if(catalog.planner||(!extra&&name!=='surgery')||more.length)return {key:'subjects'};
+  if(!p&&!extra)return {key:'surgery'};
+  if(extra?p!=='1':p!=='1'&&p!=='2')return {key:'subjects'};
+  const paper=extra?name:Number(p);
   const c=catalog.chapters.find(ch=>ch.paper===paper&&ch.id===id);
-  if(!c)return {paper,key:ent?'ent/1':'surgery/'+paper};
+  if(!c)return {paper,key:extra?name+'/1':'surgery/'+paper};
   // A published question can move to another category without losing old links.
   if(anchor){
     for(const group of c.groups){
@@ -189,8 +191,8 @@ function subjectsView(){
       for(const name of names){
         if(!(name+' '+(aliases[name]||'')).toLowerCase().includes(term))continue;
         const i=subjectNames.indexOf(name);
-        if(i===5&&hasEnt()){
-          const ent=row('ent/1',name,catalog.pyqs?.[5]?'Theory · PYQs':'Theory');
+        if((i===5&&hasEnt())||(i===4&&hasOph())){
+          const ent=row(i===5?'ent/1':'oph/1',name,catalog.pyqs?.[i]?'Theory · PYQs':'Theory');
           ent.prepend(subjectIcon(i));grid.append(ent);continue;
         }
         const a=row(i===0&&!catalog.planner?'surgery':catalog.pyqs?.[i]?'pyqs/'+i:'',name,i===0&&!catalog.planner?(catalog.pyqs?'Paper I · Paper II · PYQs':'Paper I & Paper II'):catalog.pyqs?.[i]?'PYQs · '+catalog.pyqs[i].count+' pages':'Notes coming soon');
@@ -304,7 +306,7 @@ addEventListener('storage',e=>{
 });
 let revisionPaper='',revisionType='';
 function revisionView(r){
-  view.append(el('small',hasEnt()?'All subjects':surgery,'context'),el('h1','Revision mode'));
+  view.append(el('small',extraPapers().length?'All subjects':surgery,'context'),el('h1','Revision mode'));
   const filters=el('div','','revisionFilters'),tabs=el('nav','','revisionTabs');
   tabs.setAttribute('aria-label','Revision lists');
   const list=el('div','','grid'),status=el('p','','revisionStatus');
@@ -322,7 +324,7 @@ function revisionView(r){
     field.value=value;field.onchange=()=>{change(field.value);refresh()};
     filters.append(field);
   }
-  select('Paper',[['',hasEnt()?'All papers':'Both papers'],['1','Paper I'],['2','Paper II'],...(hasEnt()?[['ent',paperName('ent')]]:[])],revisionPaper,v=>revisionPaper=v);
+  select('Paper',[['',extraPapers().length?'All papers':'Both papers'],['1','Paper I'],['2','Paper II'],...extraPapers().map(p=>[p,paperName(p)])],revisionPaper,v=>revisionPaper=v);
   select('Question type',[['','All types'],['LAQ','LAQs'],['SAQ','SAQs'],['VSAQ','VSAQs']],revisionType,v=>revisionType=v);
   function refresh(){
     const matches={marked:[],todo:[],done:[]};
@@ -363,9 +365,10 @@ function menu(r){
     if(catalog.pyqs)grid.append(row('pyqs/0','PYQs','12-year priority · 2015–2026'));
   }else if(!r.c){
     view.append(el('small',subjectFor(r.paper),'context'),el('h1',paperName(r.paper)));
-    if(r.paper==='ent'){
+    if(extraPapers().includes(r.paper)){
+      const pyqIndex=r.paper==='oph'?4:5;
       view.append(el('small','Student notes · Medical review pending','context'));
-      if(catalog.pyqs?.[5])grid.append(row('pyqs/5','PYQs','Previous university questions'));
+      if(catalog.pyqs?.[pyqIndex])grid.append(row('pyqs/'+pyqIndex,'PYQs','Previous university questions'));
     }
     for(const c of catalog.chapters.filter(ch=>ch.paper===r.paper))grid.append(progressRow(row(chapterKey(c),c.title,'',c.number),c.groups));
   }else{
@@ -597,6 +600,7 @@ function bookletMatches(pages,term){
 async function showPyqs(i,version){
   const destination=i===0?pendingBooklet:null;pendingBooklet=null;
   const doc=catalog.pyqs[i],status=el('p','Opening questions…');
+  if(i===4&&hasOph()){$('back').href='#oph/1';$('backLabel').textContent=paperName('oph')}
   if(i===5&&hasEnt()){$('back').href='#ent/1';$('backLabel').textContent=paperName('ent')}
   if(i===0){$('back').href='#surgery';$('backLabel').textContent=surgery}
   view.append(el('small',subjectNames[i],'context'),el('h1','PYQs'),status);
@@ -803,8 +807,8 @@ function render(r,where){
   $('brand').hidden=!home;$('back').hidden=home;
   $('type').hidden=!r.group;$('jumpWrap').hidden=true;
   const fromRevision=r.group&&(globalThis.study?.names[history.state?.from]||/^revision\/(marked|done|todo)$/.test(history.state?.from));
-  $('back').href='#'+(fromRevision?history.state.from:r.filter?'surgery':r.group?chapterKey(r.c):r.c?(r.paper==='ent'?'ent/1':'surgery/'+r.paper):r.paper&&r.paper!=='ent'?'surgery':'subjects');
-  $('backLabel').textContent=fromRevision?(globalThis.study?.names[history.state.from]||'Revision mode'):r.filter?surgery:r.group?r.c.title:r.c?paperName(r.paper):r.paper&&r.paper!=='ent'?surgery:'Subjects';
+  $('back').href='#'+(fromRevision?history.state.from:r.filter?'surgery':r.group?chapterKey(r.c):r.c?(extraPapers().includes(r.paper)?r.paper+'/1':'surgery/'+r.paper):r.paper&&!extraPapers().includes(r.paper)?'surgery':'subjects');
+  $('backLabel').textContent=fromRevision?(globalThis.study?.names[history.state.from]||'Revision mode'):r.filter?surgery:r.group?r.c.title:r.c?paperName(r.paper):r.paper&&!extraPapers().includes(r.paper)?surgery:'Subjects';
   view.className=r.group?'reading':'';
   view.replaceChildren();
   if(r.pyq!==undefined)showPyqs(r.pyq,version);

@@ -16,7 +16,7 @@ function emit(catalog,assets,out){
   let index=text('index.html');
   if(catalog.studentEdition){
     index=index.replace('Test reader · 23 December 2026','MBBS Companion')
-      .replace('<section id="mbbs-account"','<p>General Surgery · Paper I &amp; Paper II</p><p>Student notes awaiting medical review. For exam study only.</p><section id="mbbs-account"')
+      .replace('<section id="mbbs-account"','<p>General Surgery · Paper I &amp; Paper II'+(catalog.ophRef?' · Ophthalmology':'')+(catalog.entRef?' · ENT':'')+'</p><p>Student notes awaiting medical review. For exam study only.</p><section id="mbbs-account"')
       .replace('your pilot organiser','the developer via @manitejaa.b');
   }
   if(process.env.PERSONAL_READER==='1'){
