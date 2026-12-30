@@ -2,9 +2,27 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Chapter 4 SAQs 9–10 and VSAQ 1
+
+Current checkpoint. 69/339 draft answers from 338 source questions, 270 remaining. 6 LAQs, 37 SAQs, 26 VSAQ group entries. 40 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 14/29 (3 LAQs, 10 SAQs and 1 VSAQ). Baseline 03aa457b5bad895f2d675742f4ccc1d8aba8fcea.
+
+Academic self-check · HAQ (3) PDF order, CSV indices 65–67 for crosswalk only. No printed mark splits. K = Khurana 6th ed. chapter and printed pages. P = Parsons 23rd ed. chapter 12 PDF leaves. Faculty review pending.
+
+| Item | HAQ leaf | K | P | Scope and verification |
+|---|---|---|---|---|
+| SAQ 9 · oph-cornea-interstitial | 9 | ch. 6 pp. 120–122 | 479–482 | 7 marks, Tier 2, three stars. Deep keratitis causes and forms, three classical stages, clinical features and management. [CDC ocular syphilis guidance](https://www.cdc.gov/std/treatment-guidelines/neurosyphilis.htm) and [Merck clinical review](https://www.merckmanuals.com/professional/eye-disorders/corneal-disorders/interstitial-keratitis). |
+| SAQ 10 · oph-cornea-eye-bank | 10 | ch. 22 pp. 487–488 | 515–516 | 7 marks, Tier 1, three stars. Functions, donation, preservation and traceability. [NOTTO manual](https://notto.mohfw.gov.in/WriteReadData/Portal/News/848_1_NOTTO_TRANSPLANT_MANUAL-final_version.pdf#page=105) for general 6–8 h timing, [DGHS standards](https://dghs.mohfw.gov.in/uploads/assets/Sf5GaoFgh4pc4i3X2eLF87WNsArN5NT2Z1jIaUfb.pdf#page=29) for quarantine and storage. |
+| VSAQ 1 · oph-foundation-cornea-vsaq-2 | 10 | ch. 6 pp. 95–96 | 433–434 | 3 marks, Tier 3 from MCQ context only. Original labelled section and separate pre-Descemet note. Retained both earlier SAQs unchanged despite shared CSV stem. |
+
+Commercial review pending. Independent text and original figures. No clearance claimed.
+
+Technical checks · isolated dev/reader-login 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9 parsePage, all 66 prior objects identical, new marks 7/7/3. 69 unique question IDs, 73 unique HTML IDs and one reference block per chapter. Visually inspected three librsvg renders at 350 px. Read-only ENT model 3c8721f3579821c804ebaeb8537ea8e5efef5e6c imported 44. Device and release integration pending.
+
+Next **Chapter 4 VSAQ 2 — What are the stages of corneal ulcer?** (`oph-cornea-stages`, HAQ leaf 10). Continue within the existing VSAQ group.
+
 ## 31 December 2026 IST · Chapter 4 SAQs 6–8
 
-Current checkpoint. 66/339 draft answers from 338 source questions, 273 remaining. 6 LAQs, 35 SAQs, 25 VSAQ group entries. 37 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 11/29. Baseline c4f477393e92b5dc5e9d1ef32a8f742628abc16e.
+Earlier checkpoint. 66/339 draft answers from 338 source questions, 273 remaining. 6 LAQs, 35 SAQs, 25 VSAQ group entries. 37 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 11/29. Baseline c4f477393e92b5dc5e9d1ef32a8f742628abc16e.
 
 Academic self-check · HAQ (3) PDF leaf 9, SAQs 6–8 in order, 7 marks each, no printed splits. CSV indices 62–64 used only for crosswalk. K = Khurana 6th ed. ch. 6 printed pages. P = Parsons 23rd ed. ch. 12 PDF leaves. Faculty review pending.
 
