@@ -12,7 +12,7 @@
       "distinctTargets": 363
     }
   },
-  "entRef": "6ceb78516ecfa00611cf1543b525e5987fa25955",
+  "entRef": "50892c08776aaa302b6020da09c58f35f3752609",
   "ent": [
     [
       "ear-anatomy",
@@ -47,9 +47,41 @@
       "ent-hearing-tympanometry",
       "ent-hearing-oae",
       "ent-hearing-tympanograms"
+    ],
+    [
+      "ent-hearing-loss",
+      "ent-loss-classification",
+      "ent-loss-conductive",
+      "ent-loss-tympanoplasty",
+      "ent-loss-snhl",
+      "ent-loss-presbycusis",
+      "ent-loss-amikacin",
+      "ent-loss-ototoxic-drugs",
+      "ent-loss-noise",
+      "ent-loss-impairment",
+      "ent-loss-malingering"
+    ],
+    [
+      "ent-vestibular-tests",
+      "ent-vest-fistula",
+      "ent-vest-dix-hallpike",
+      "ent-vest-caloric",
+      "ent-vest-hennebert",
+      "ent-vest-eng"
+    ],
+    [
+      "ent-vestibular-disorders",
+      "ent-vest-bppv",
+      "ent-vest-enumeration",
+      "ent-vest-neuronitis"
+    ],
+    [
+      "ent-external-ear",
+      "ent-external-auricular-haematoma",
+      "ent-external-furuncle"
     ]
   ],
-  "ophRef": "657f89b0ceab45c93ef7c7644b251585d6e05eb3",
+  "ophRef": "eb34b9e631011b628bc300e4b54c93f676b3f382",
   "oph": [
     [
       "oph-foundation",
@@ -114,6 +146,26 @@
       "oph-surface-pseudopterygium",
       "oph-surface-subconjunctival-bleed",
       "oph-surface-swelling"
+    ],
+    [
+      "oph-cornea",
+      "oph-cornea-bacterial-ulcer",
+      "oph-cornea-hypopyon-ulcer",
+      "oph-cornea-fungal-ulcer",
+      "oph-foundation-cornea-saq-1",
+      "oph-cornea-hypopyon-care",
+      "oph-cornea-perforation",
+      "oph-cornea-fungal-care",
+      "oph-cornea-hsv",
+      "oph-cornea-hsv-saq-1",
+      "oph-cornea-zoster",
+      "oph-cornea-acanthamoeba",
+      "oph-cornea-interstitial",
+      "oph-cornea-eye-bank",
+      "oph-foundation-cornea-vsaq-2",
+      "oph-cornea-stages",
+      "oph-cornea-hypopyon",
+      "oph-cornea-scars"
     ]
   ]
 }
