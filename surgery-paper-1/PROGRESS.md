@@ -2,7 +2,34 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 1 January 2027 · Chapter 18 numbered answers complete
+## Current checkpoint · 1 January 2027 · Chapter 19 numbered answers complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 1fdfa31fd0ee95ee509738f83fc34349e02e1ab5 verified remotely. Parent, reader, main, ENT and audit respectively f4743ee38feb2ce65af5e85e08c4a634a9cb48a6, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, ceffd6528f179629ed378d3f5a9cd32266a09f19, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production check.
+
+- 19/23 numbered chapters complete, four unfinished. +1 chapter, +6 SAQs and +2 VSAQs, five HTML charts. 145/177 (14/15 LAQ, 94/115 SAQ, 37/47 VSAQ), 144/176 originals replaced, 32 legacy left. 13 additions unresolved. 31 SVG and 80 HTML figures, 31 tables. Point-wise throughout this batch. Earlier 16 formatting passes excluded.
+- HAQ PDF 21 layout checked. Retained all eight IDs and categories. SAQ 7, VSAQ 3. Historical dates from compilation only, original papers unverified. S = SRB’s Manual of Surgery 6th, B = Bailey & Love’s Short Practice of Surgery 28th CRC 2023, printed (PDF).
+- p1-19-saq1 vesical calculus S1019–1020 (1031–1032), B1509–1510 (1530–1531). Jul 2019 and May 2024 supplementary VSAQs. Jan 2017 ureteric cluster excluded.
+- p1-19-saq2 bladder carcinoma S1023–1026 (1035–1038), B1515–1519 (1536–1540). Jan 2016 LAQ and Jul 2017 SAQ aggregate. Treatment by extent, no full TNM question.
+- p1-19-vsaq3a diverticulum explicit 3 S1029–1030 (1041–1042), B1491–1492 (1512–1513). p1-19-saq3b bladder pain S1022 (1034), B1513 (1534). No dates identified for either. Hunner lesions optional.
+- p1-19-saq4a bladder rupture S1027–1028 (1039–1040), B382 (403, cystography). No confirmed date. p1-19-saq4b urethral injury S1040–1042 (1052–1054), B1541–1542 (1562–1563). Jul 2016 Paper II VSAQ. Current EAU trauma guidance controls drainage and repair.
+- p1-19-saq5 urethral stricture S1042–1044 (1054–1056), B1543–1545 (1564–1566). Jan 2016 and Jul 2017 Paper II SAQs.
+- p1-19-vsaq6 hypospadias types explicit 3 S1044 (1056), B1539–1540 (1560–1561). EAU meatal groups. No confirmed date.
+- A1 exstrophy findings Aug 2015 and Jan 2018 remains U pending category and marks. Next chapter 20 p1-20-saq1a causes of acute retention PDF 21.
+- Clinical checks 1 January 2027, EAU online guidelines, AUA bladder pain and diverticulum literature
+https://uroweb.org/guidelines/urolithiasis/chapter/bladder-stones
+https://www.auanet.org/documents/education/clinical-guidance/ic-bladder-pain-syndrome-revised.pdf#page=32
+https://uroweb.org/guidelines/paediatric-urology/chapter/hypospadias
+https://pubmed.ncbi.nlm.nih.gov/17585552/
+https://uroweb.org/guidelines/urological-trauma/chapter/urogenital-trauma-guidelines
+https://uroweb.org/guidelines/urethral-strictures/chapter/disease-management-in-males
+https://uroweb.org/guidelines/non-muscle-invasive-bladder-cancer/chapter/disease-management
+https://uroweb.org/guidelines/muscle-invasive-and-metastatic-bladder-cancer/chapter/disease-management
+- python build32 and node v32.cjs passed. No shared nine-word sequence with corresponding legacy answers. 176 pin and 177 parent identities retained, 169 other answers unchanged, first shock heading identical, 493 href occurrences retained. References, marks and figures imported. HTML order 1,2,3A,3B,4A,4B,5,6. Reader groups 3A with 6, separating the pair. Developer review needed.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs 9/9.
+- Device and theme rendering and annotation offsets for all eight untested. AI-assisted student revision notes — faculty review pending. Commercial review and integration pending.
+
+## Historical checkpoint · 1 January 2027 · Chapter 18 numbered answers complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · d0ce99723cdc56dc4fbd33334d2199b7f3b24567 verified remotely. Parent, reader, main, ENT and audit respectively 34cefc5fcf3b5367d7674f500fb1b5db98f9eeed, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, ddf54f076d82284c0419e3f57bfe7f187a6542f6, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production check.
 
@@ -1102,14 +1129,14 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-19-saq1|p1-ch19-p1-19-saq1|834f6f7928328168|SAQ 6–7|21 · 1 · SV|T1 / 2|Vesical calculus — types, clinical features, investigations and treatment — Types, findings, testing, management|H
-2|p1-19-saq2|p1-ch19-p1-19-saq2|2d52bab760f5e7f0|SAQ 6–7|21 · 2 · SV|T2 / 0|Carcinoma of the urinary bladder|H
-7|p1-19-vsaq3a|p1-ch19-p1-19-vsaq3a|33c380cda142b5ed|VSAQ 3|21 · 3 · SV|N / 4|Bladder diverticulum — A 3m separate|H
-3|p1-19-saq3b|p1-ch19-p1-19-saq3b|cf3728f728202418|SAQ 6–7|21 · 3 · SV|N / 4|Interstitial cystitis / bladder pain syndrome — A 3m separate|H
-4|p1-19-saq4a|p1-ch19-p1-19-saq4a|f2c4185a2e632042|SAQ 6–7|21 · 4 · SV|T3 / 0|Rupture of the urinary bladder — Separate bladder and urethra|H
-5|p1-19-saq4b|p1-ch19-p1-19-saq4b|937a66e346269810|SAQ 6–7|21 · 4 · SV|T3 / 0|Traumatic rupture of the urethra — Separate bladder and urethra|H
-6|p1-19-saq5|p1-ch19-p1-19-saq5|e729debe3e229fdd|SAQ 6–7|21 · 5 · SV|T2 / 4|Urethral stricture — causes, clinical features, treatment and complications — Causes, findings, therapy, complications|H
-8|p1-19-vsaq6|p1-ch19-p1-19-vsaq6|5f959060fd2f62d8|VSAQ 3|21 · 6 · SV|N / 0|Hypospadias — types — Types|H
+1|p1-19-saq1|p1-ch19-p1-19-saq1|834f6f7928328168|SAQ 6–7|21 · 1 · SV|T1 / 2|Vesical calculus — types, clinical features, investigations and treatment — Types, findings, testing, management|D
+2|p1-19-saq2|p1-ch19-p1-19-saq2|2d52bab760f5e7f0|SAQ 6–7|21 · 2 · SV|T2 / 0|Carcinoma of the urinary bladder|D
+7|p1-19-vsaq3a|p1-ch19-p1-19-vsaq3a|33c380cda142b5ed|VSAQ 3|21 · 3 · SV|N / 4|Bladder diverticulum — A 3m separate|D
+3|p1-19-saq3b|p1-ch19-p1-19-saq3b|cf3728f728202418|SAQ 6–7|21 · 3 · SV|N / 4|Interstitial cystitis / bladder pain syndrome — A 3m separate|D
+4|p1-19-saq4a|p1-ch19-p1-19-saq4a|f2c4185a2e632042|SAQ 6–7|21 · 4 · SV|T3 / 0|Rupture of the urinary bladder — Separate bladder and urethra|D
+5|p1-19-saq4b|p1-ch19-p1-19-saq4b|937a66e346269810|SAQ 6–7|21 · 4 · SV|T3 / 0|Traumatic rupture of the urethra — Separate bladder and urethra|D
+6|p1-19-saq5|p1-ch19-p1-19-saq5|e729debe3e229fdd|SAQ 6–7|21 · 5 · SV|T2 / 4|Urethral stricture — causes, clinical features, treatment and complications — Causes, findings, therapy, complications|D
+8|p1-19-vsaq6|p1-ch19-p1-19-vsaq6|5f959060fd2f62d8|VSAQ 3|21 · 6 · SV|N / 0|Hypospadias — types — Types|D
 —|—|—|—|Unassigned|21 · A1 · SAQs & VSAQs|TIER 2|Bladder exstrophy findings|U
 
 ### 20 · Prostate and seminal vesicle · Urology shared I/II (4)
