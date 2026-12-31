@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-6/60 chapters complete as drafts, 07 in progress. 45/317 theory (0 L, 15 S, 30 V), 272 left. 2/9 embedded facts, 9 SVGs. Next 07 V3 necrotising (malignant) otitis externa PDF p11 T0 ****. No approvals.
+6/60 chapters complete as drafts, 07 ent-external-ear 3/13. 46/317 theory (0 L, 15 S, 31 V), 271 left. 2/9 embedded facts, 9 SVGs. 48/326 covered. Next 07 V4 foreign body in ear and management PDF p11 ***. No approvals.
+
+## 31 Dec 2026 • 07 V3 ent-external-necrotising
+50892c08776aaa302b6020da09c58f35f3752609 → 3af4eb8b76229aad52290e73421cee642aec2b28 verified by exact readback. +1 V (3 marks), +0 facts, +0 diagrams. Master PDF p11 T0 **** no verified PYQ.
+- Dhingra 7 ch8 Malignant (Necrotizing) Otitis Externa print 55/PDF 70. Logan Turner 11 Otitis externa Key definitions print 511/PDF 532. [Dutch guideline 29 Sep 2025](https://richtlijnendatabase.nl/richtlijn/necrotiserende_otitis_externa_osteomyelitis_schedelbasis/microbiology_and_histopathology.html), [OUH adult antimicrobial guide reviewed 1 Jun 2024](https://tac-int-qg-app-liv.azurewebsites.net/hospital-guidelines/adult-antimicrobial-guide/empiric-treatment/ent-and-orofacial/necrotising-malignant-otitis-externa/). Indian disease-specific protocol unverified.
+- Clinical self-review 1/1 risk, spread, cranial nerves, sampling and escalation. Editorial and safety self-review 1/1 original wording, scope, omissions and treatment route. Independent medical, faculty and rights review pending.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage/compile fixture font and licence historical 08ca93d 15, current pin 50892c0 45, candidate 46. Python comparison 45 unchanged entry blocks in order, 46 unique matching anchors, 7 refs groups, 9 SVG. New links checked against sources. No expected annotation shifts. node --test ent.test.cjs initially ENOENT app.js then 4/4 twice with reader app.js. Chromium missing /usr/lib/chromium/chromium so narrow clipping and device views untested. AGENTS.md, HANDOVER.md and ent/HANDOVER.md 404. Release unchanged.
 
 ## 31 Dec 2026 • 07 ent-external-ear 2/13
 3c8721f3579821c804ebaeb8537ea8e5efef5e6c → 869bacf47a7935eed2af5960332d13e979417597 exact content readback. +1 V, +0 facts, +0 SVG. 47/326 covered.
