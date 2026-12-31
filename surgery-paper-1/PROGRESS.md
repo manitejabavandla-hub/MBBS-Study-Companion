@@ -2,7 +2,34 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 08 complete
+## Current checkpoint · 31 December 2026 · Chapter 09 complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 41b59791301a9bf18f54edbe9216ff2ca9a520bb verified by remote readback. Parent 279cbdbe1a8adaae26d102b58db2a7fae1320837.
+Reader, main, ENT and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 7f84dbd620dbf44059496e9768fb028c3507e7d8, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Prior handover baseline retained.
+
+HAQ PDF 13 Q1–5, group LAQs & SAQs. Separate explicit 3-mark entries retained. Printed pages (PDF pages) in SRB’s Manual of Surgery 6th and Bailey & Love’s Short Practice of Surgery 28th (2023), chapter 62. Dates are HAQ attributions only, original exam papers unverified.
+
+- p1-09-laq1 A–F varicose veins 15. SRB 219–230 (231–242), Bailey 1025–1039 (1046–1060). CEAP 2020 four components with recurrent classes, secondary causes, symptom suffixes and basic versus advanced reporting. HAQ Jan 2016, May 2024 supplementary and Feb 2025 LAQs, Jan 2018 SAQ, Apr 2026 Doppler VSAQ component. NICE CG168 https://www.nice.org.uk/guidance/cg168/chapter/Recommendations
+- p1-09-saq2 DVT features, treatment and prophylaxis. SRB 216–218 and 236–238 (228–230 and 248–250), Bailey 1043–1047 (1064–1068). HAQ Jul 2017 SAQ and Jan 2019 VSAQ. Exclude Sep 2020 other paper. NICE NG158 https://www.nice.org.uk/guidance/ng158/chapter/Recommendations and NG89 https://www.nice.org.uk/guidance/ng89/chapter/Recommendations
+- p1-09-saq3 venous ulcer. SRB 233–235 (245–247), Bailey 1039–1041 (1060–1062). Apr 2021 historical LAQ differs from app SAQ. Both SAQs retain 6–7 summary and explicit 7-mark depth. 
+- p1-09-vsaq4 Bisgaard 3. SRB 234 (246) named method. Bailey 1039–1041 (1060–1062) ulcer care only. Historical massage distinguished from current management. No separate PYQ inferred from parent.
+- p1-09-vsaq5 venesection 3. HAQ May 2022 VSAQ. SRB 992 (1004) tourniquet mention only, Bailey 1025–1026 (1046–1047) saphenous anatomy only. No dedicated technique located in either. StatPearls for surgical access and UCLH for therapeutic usage.
+
+- <a href="https://pubmed.ncbi.nlm.nih.gov/32113854/">CEAP revision · 2020</a>
+- <a href="https://pubmed.ncbi.nlm.nih.gov/35027279/">European Society for Vascular Surgery · chronic venous disease, 2022</a>
+- <a href="https://pubmed.ncbi.nlm.nih.gov/29688123/">Early venous reflux ablation trial · 2018</a>
+- <a href="https://www.nice.org.uk/guidance/ng152/chapter/Recommendations">NICE NG152 · leg ulcer infection</a>
+- <a href="https://www.ncbi.nlm.nih.gov/books/NBK532880/">StatPearls · saphenous vein cutdown</a>
+- <a href="https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/venesection">UCLH · therapeutic venesection</a>
+
+Batch 1 chapter, 1 LAQ, 2 SAQ, 2 VSAQ, 1 SVG, 1 HTML figure and 1 table. Chapter 09 5/5. Cumulative 9/23 numbered chapters, 14 unfinished. 76/176 self-checked drafts (7/15 LAQ, 44/115 SAQ, 25/46 VSAQ), 100 legacy and 14 extra locators tracked separately. 17 SVG + 39 HTML figures, 21 tables. Earlier 16 formatting edits retained without recount. Next 10 Lymphatics HAQ PDF 13 Q1 p1-10-saq1 lymphoedema.
+
+- python b17.py and node v17.cjs passed. 176 identities and aliases retained, first shock title unchanged, chapter order and prior links retained. Parsed marks, references and figures checked. No shared nine-word sequence with corresponding legacy prose. Other 171 answers unchanged in normalised comparison.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- PyMuPDF isolated light SVG inspected. Device layouts, themes and annotation offsets untested. Prior alias concerns remain open. Faculty approvals 0. Medical, commercial and integration sign-off pending. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 08 complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · b3767aa4489404a958ae515320b52ce791d2a1eb verified by remote readback. Parent 1d75ec54ba8a0b58e02b8409ecc49acc257234f1.
 Reader, main, ENT and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 4f2981e0fc9e08e3ba5afe8a285dafdbecbf0ec7, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Previous handover baseline retained.
@@ -631,11 +658,11 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-09-laq1|p1-ch9-p1-09-laq1|39a9253ed7207748|LAQ 15|13 · 1 · LS|T1 / 6|Varicose veins of the lower limb — Definition and full CEAP, anatomy, mechanism, presentation, tests and care, complications|H
-2|p1-09-saq2|p1-ch9-p1-09-saq2|e0ba5cc734b33185|SAQ 6–7|13 · 2 · LS|T2 / 4|Deep vein thrombosis — Features, therapy, prevention|H
-3|p1-09-saq3|p1-ch9-p1-09-saq3|55432382a5a61aec|SAQ 6–7|13 · 3 · LS|T3 / 0|Venous ulcer|H
-4|p1-09-vsaq4|p1-ch9-p1-09-vsaq4|de7ebe18b9c2344a|VSAQ 3|13 · 4 · LS|T3 / 0|Bisgaard’s method for venous ulcer|H
-5|p1-09-vsaq5|p1-ch9-p1-09-vsaq5|cc456d8cd741aa2b|VSAQ 3|13 · 5 · LS|T3 / 3|Venesection|H
+1|p1-09-laq1|p1-ch9-p1-09-laq1|39a9253ed7207748|LAQ 15|13 · 1 · LS|T1 / 6|Varicose veins of the lower limb — Definition and full CEAP, anatomy, mechanism, presentation, tests and care, complications|D
+2|p1-09-saq2|p1-ch9-p1-09-saq2|e0ba5cc734b33185|SAQ 6–7|13 · 2 · LS|T2 / 4|Deep vein thrombosis — Features, therapy, prevention|D
+3|p1-09-saq3|p1-ch9-p1-09-saq3|55432382a5a61aec|SAQ 6–7|13 · 3 · LS|T3 / 0|Venous ulcer|D
+4|p1-09-vsaq4|p1-ch9-p1-09-vsaq4|de7ebe18b9c2344a|VSAQ 3|13 · 4 · LS|T3 / 0|Bisgaard’s method for venous ulcer|D
+5|p1-09-vsaq5|p1-ch9-p1-09-vsaq5|cc456d8cd741aa2b|VSAQ 3|13 · 5 · LS|T3 / 3|Venesection|D
 
 ### 10 · Lymphatics (5)
 
