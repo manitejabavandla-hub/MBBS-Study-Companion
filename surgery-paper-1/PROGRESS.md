@@ -2,7 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 1 January 2027 · Chapter 19 numbered answers complete
+## Current checkpoint · 1 January 2027 · Chapter 20 complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 67620661a3267e69c689c6c8fd0770b0844e0bfc verified remotely. Parent, reader, main, ENT and audit respectively cc814bf0fb01a194c1b8956b0099d5c4bf3ff4f5, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 310e92fbca2bbffb887711e55a10eccdad0db38d, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production check.
+
+- 20/23 numbered chapters complete, three unfinished. +1 chapter, +3 SAQs and +2 VSAQs including one addition, three HTML charts. 150/178 (14/15 LAQ, 97/115 SAQ, 39/48 VSAQ), 148/176 originals replaced, 28 legacy left. Two additions authored and 12 unresolved. 31 SVG and 83 HTML figures, 31 tables. All five point-wise. Earlier 16 formatting passes excluded.
+- HAQ PDF 21–22. Original papers unverified, dates from compilation only. S = SRB’s Manual of Surgery 6th, B = Bailey & Love’s Short Practice of Surgery 28th CRC 2023, printed (PDF).
+- p1-20-saq1a PDF 21 acute retention causes, grouped enumeration. Jul 2019 combined LAQ component, preserved SAQ 7. S1047–1048 (1059–1060), B1507–1508 (1528–1529).
+- p1-20-saq1b PDF 21 BPH pathogenesis, symptoms, complications, assessment and care. Jul 2017 SAQ and Jul 2019 combined LAQ. Retain hyperplasia heading for historical hypertrophy. S1032–1036 (1044–1048), B1524–1531 (1545–1552).
+- p1-20-saq2 PDF 22 management only, same BPH sections plus retention above. Jan 2016 and Jan 2019 medical management VSAQs, shared cluster with 1B. Both SAQs 7. Operative selection checked against EAU.
+- p1-20-vsaq3 PDF 22 PSA explicit 3. S1032–1033 (1044–1045), B1526 and 1532 (1547 and 1553). No named exam date. Jan 2024 and Apr 2026 bone metastasis MCQs excluded.
+- surg1-prostate-cancer-tnm A1 PDF 22. Adjacent Q3 note explicitly identifies May 2022 TNM VSAQ, allowing assignment as for Cock tumour. Three marks by project default, no printed split. S1037 (1049), B1532–1533 (1553–1554). Use EAU clinical UICC 8 categories, separate from pathological stage or risk groups.
+- Next chapter 21 PDF 22 p1-21-saq1 phimosis. Clinical checks 1 January 2027, NICE CG97, EAU male LUTS and prostate cancer, AFP adult retention review
+https://www.nice.org.uk/guidance/cg97/resources/lower-urinary-tract-symptoms-in-men-management-pdf-975754394053#page=16
+https://uroweb.org/guidelines/management-of-non-neurogenic-male-luts/chapter/disease-management?trk=public_post_comment-text
+https://uroweb.org/guidelines/prostate-cancer/chapter/classification-and-staging-systems
+https://uroweb.org/guidelines/prostatecancer/chapter/diagnostic-evaluation
+https://www.aafp.org/afp/2018/1015/p496
+- python build33 and node v33.cjs passed. No shared nine-word sequence with corresponding old answers. 176 pinned and 177 parent identities preserved. 173 other answers unchanged. First shock heading and all 493 href occurrences retained. Compiled references, marks, five entries in HAQ order and figures checked. New UID equals anchor. No new grouping conflict.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs 9/9.
+- Device, theme rendering and annotation offsets untested for Chapter 20. AI-assisted student revision notes — faculty review pending. Commercial clearance and integration pending.
+
+## Historical checkpoint · 1 January 2027 · Chapter 19 numbered answers complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 1fdfa31fd0ee95ee509738f83fc34349e02e1ab5 verified remotely. Parent, reader, main, ENT and audit respectively f4743ee38feb2ce65af5e85e08c4a634a9cb48a6, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, ceffd6528f179629ed378d3f5a9cd32266a09f19, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production check.
 
@@ -1143,11 +1165,11 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-20-saq1a|p1-ch20-p1-20-saq1a|500f6feec817311c|SAQ 6–7|21 · 1 · SV|T1 / 6|Enumerate the causes of acute urinary retention — A causes, B mechanism, presentation, complications, diagnosis, tests and care|H
-2|p1-20-saq1b|p1-ch20-p1-20-saq1b|dbd63b5a062bd93e|SAQ 6–7|21 · 1 · SV|T1 / 6|Benign prostatic hyperplasia — pathogenesis, features, complications, diagnosis and treatment — A causes, B mechanism, presentation, complications, diagnosis, tests and care|H
-3|p1-20-saq2|p1-ch20-p1-20-saq2|1e8d4122a9257c28|SAQ 6–7|22 · 2 · SV|T1 / 0|Management of benign prostatic hyperplasia — Management only|H
-4|p1-20-vsaq3|p1-ch20-p1-20-vsaq3|8787aad6b2d8f11a|VSAQ 3|22 · 3 · SV|T3 / 0|Prostate-specific antigen (PSA)|H
-—|—|—|—|Unassigned|22 · A1 · SAQs & VSAQs|TIER 3|Prostate cancer TNM|U
+1|p1-20-saq1a|p1-ch20-p1-20-saq1a|500f6feec817311c|SAQ 6–7|21 · 1 · SV|T1 / 6|Enumerate the causes of acute urinary retention — A causes, B mechanism, presentation, complications, diagnosis, tests and care|D
+2|p1-20-saq1b|p1-ch20-p1-20-saq1b|dbd63b5a062bd93e|SAQ 6–7|21 · 1 · SV|T1 / 6|Benign prostatic hyperplasia — pathogenesis, features, complications, diagnosis and treatment — A causes, B mechanism, presentation, complications, diagnosis, tests and care|D
+3|p1-20-saq2|p1-ch20-p1-20-saq2|1e8d4122a9257c28|SAQ 6–7|22 · 2 · SV|T1 / 0|Management of benign prostatic hyperplasia — Management only|D
+4|p1-20-vsaq3|p1-ch20-p1-20-vsaq3|8787aad6b2d8f11a|VSAQ 3|22 · 3 · SV|T3 / 0|Prostate-specific antigen (PSA)|D
+new|surg1-prostate-cancer-tnm|surg1-prostate-cancer-tnm|ba405773c61be3ac|VSAQ 3|22 · A1 · SAQs & VSAQs|TIER 3|Prostate cancer TNM|D
 
 ### 21 · Penis, testis and scrotum · Urology shared I/II (13)
 
