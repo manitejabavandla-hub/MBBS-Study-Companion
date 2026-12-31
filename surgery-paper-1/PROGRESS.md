@@ -2,7 +2,34 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 13 complete
+## Current checkpoint · 31 December 2026 · Chapter 14 numbered items complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · a173752c40f8b6f803f5bdb630d26dd54d6deb18 verified by remote readback. Parent, reader, main, ENT and audit respectively f3abafcba518b8e5a5fa3326b87d7d441a27181b, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, e91a75605419591b34f78031c38b2836fb5da5d3, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Prior handover baseline retained.
+- Batch 7 replacements and 1 addition (1 LAQ, 3 SAQ, 4 VSAQ), 1 SVG, 4 HTML figures and 2 tables. Point-wise throughout. Earlier 16 formatting-only edits excluded.
+- 14/23 numbered chapters complete, 9 unfinished. 105/176 original entries redeveloped, 71 legacy. Including A2 now 106/177 (10/15 LAQ, 64/115 SAQ, 32/47 VSAQ). 1 of 14 additional locators incorporated, 13 open including MCQ-only. 23 SVG + 59 HTML figures, 28 tables.
+- Last numbered chapter Swellings. A1 neurofibroma PDF 17 May 2022 remains U, no individual category or marks. Needs verified assignment or importer support for unassigned supplemental items without inferred marks. Next numbered PDF 17 Chapter 15 Q1 ranula p1-15-saq1.
+- HAQ PDF 16–17 compilation dates only. S = SRB’s Manual of Surgery 6th ed., B = Bailey & Love’s Short Practice of Surgery 28th ed. 2023. Printed pages (PDF).
+- p1-14-laq1 15/6 classification, findings, complications and treatment. S 71–77 (83–89), B 645–646 (666–667). Jul 2016 and Jul 2018 SAQs. Preserved traditional label but used epidermoid origin and keratin per Bailey and DermNet. IDSA 2014 for drainage.
+- p1-14-saq2a lipoma 7 and p1-14-vsaq2b Dercum 3. S 68–70 (80–82), B 589 (610) for lipoma and referral context only. No specific Dercum section located in Bailey. Disease-specific facts from SRB and DermNet. Jan 2024 applies to B only.
+- p1-14-saq3 dermoid types, features, complications 7. S 72–74 (84–86), B 725 (746). Jun 2025 supplementary VSAQ history. Traditional categories distinguished from histology.
+- p1-14-saq4 ganglion features, treatment and differentials 7. S 80 (92), B 548–549 (569–570). Jan 2015 orthopaedic VSAQ, Feb 2025 SAQ, compound palmar option separate.
+- p1-14-vsaq5 glomus 3. S 82 (94), B 661–662 (682–683). No exam date claimed.
+- p1-14-vsaq6 enumeration 3. S 71,1058 (83,1070), B 1565–1566 (1586–1587). Sep 2020 hydrocele parent only.
+- surg1-cock-peculiar-tumour A2. S 76 (88) for eponym, B 645–646 (666–667) for underlying lesion only. Jan 2016 explicitly VSAQ in HAQ commentary, therefore 3 by project default, no printed mark claimed. Apr 2026 MCQ kept separate.
+- https://dermnetnz.org/topics/epidermoid-cyst
+- https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/
+- https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer#sarcomas
+- https://dermnetnz.org/topics/dercum-disease
+- https://www.ncbi.nlm.nih.gov/books/NBK560573/
+- https://orthoinfo.aaos.org/en/diseases--conditions/ganglion-cyst-of-the-wrist-and-hand/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC12868718/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC3726821/
+- python build23 and node v23.cjs passed. 176 existing identities against pin and parent, one matching new anchor/UID, 169 unaffected answers, marks, order, references and links checked. First shock heading unchanged. HTML 1,2A,2B,3,4,5,6,A2. Reader groups by type moving 2B behind 4. Test offsets for all seven replacements. Future comparisons should exclude the new ID only when comparing with the old release pin.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- Isolated light cyst SVG inspected. Device, theme and annotation tests outstanding. Prior grouping and alias concerns remain. AI-assisted student revision notes — faculty review pending. Commercial clearance and integration pending. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 13 complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 3219b711bf557f6d6dae4edae4ba0c6e3d511d7b verified by readback. Parent, reader, main, ENT and audit respectively e1b5e2bda2f5693a981115d53c43c4a8f7f51031, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, ed6a6ebb04d2cc253922af24c7315ac389018480, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Prior handover baseline retained.
 - Batch 1 chapter, 0 LAQ, 4 SAQ (7 within 6–7 group), 1 VSAQ (3). 1 SVG, 3 HTML figures and 1 table. All five point-wise. Previous 16 formatting-only edits tracked separately.
@@ -826,15 +853,15 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-14-laq1|p1-ch14-p1-14-laq1|c4c3d0ed8dca2001|LAQ 15 / 6|16 · 1 · SV|T2 / 4|Classify cysts. Describe the features, complications and management of a sebaceous cyst. — Cyst groups then findings, complications, care|H
-2|p1-14-saq2a|p1-ch14-p1-14-saq2a|4cbcdc9e37184d0d|SAQ 6–7|16 · 2 · SV|T3 / 4|Lipoma — B 3m separate|H
-5|p1-14-vsaq2b|p1-ch14-p1-14-vsaq2b|63960537008035aa|VSAQ 3|16 · 2 · SV|T3 / 4|Dercum’s disease — B 3m separate|H
-3|p1-14-saq3|p1-ch14-p1-14-saq3|26a28e27e98f2a83|SAQ 6–7|16 · 3 · SV|T3 / 4|Dermoid cyst — Types, findings, complications|H
-4|p1-14-saq4|p1-ch14-p1-14-saq4|a8e028eab359c272|SAQ 6–7|16 · 4 · SV|T2 / 3|Ganglion|H
-6|p1-14-vsaq5|p1-ch14-p1-14-vsaq5|f5a508d5942ae1f3|VSAQ 3|17 · 5 · SV|N / 3|Glomus tumour|H
-7|p1-14-vsaq6|p1-ch14-p1-14-vsaq6|8d811e1d05028897|VSAQ 3|17 · 6 · SV|T3 / 0|Transilluminant swellings in the body — Enumerate|H
+1|p1-14-laq1|p1-ch14-p1-14-laq1|c4c3d0ed8dca2001|LAQ 15 / 6|16 · 1 · SV|T2 / 4|Classify cysts. Describe the features, complications and management of a sebaceous cyst. — Cyst groups then findings, complications, care|D
+2|p1-14-saq2a|p1-ch14-p1-14-saq2a|4cbcdc9e37184d0d|SAQ 6–7|16 · 2 · SV|T3 / 4|Lipoma — B 3m separate|D
+5|p1-14-vsaq2b|p1-ch14-p1-14-vsaq2b|63960537008035aa|VSAQ 3|16 · 2 · SV|T3 / 4|Dercum’s disease — B 3m separate|D
+3|p1-14-saq3|p1-ch14-p1-14-saq3|26a28e27e98f2a83|SAQ 6–7|16 · 3 · SV|T3 / 4|Dermoid cyst — Types, findings, complications|D
+4|p1-14-saq4|p1-ch14-p1-14-saq4|a8e028eab359c272|SAQ 6–7|16 · 4 · SV|T2 / 3|Ganglion|D
+6|p1-14-vsaq5|p1-ch14-p1-14-vsaq5|f5a508d5942ae1f3|VSAQ 3|17 · 5 · SV|N / 3|Glomus tumour|D
+7|p1-14-vsaq6|p1-ch14-p1-14-vsaq6|8d811e1d05028897|VSAQ 3|17 · 6 · SV|T3 / 0|Transilluminant swellings in the body — Enumerate|D
 —|—|—|—|Unassigned|17 · A1 · SAQs & VSAQs|TIER 3|Neurofibroma|U
-—|—|—|—|Unassigned|17 · A2 · SAQs & VSAQs|TIER 2|Cock tumour|U
+new|surg1-cock-peculiar-tumour|surg1-cock-peculiar-tumour|1525e534511e4460|VSAQ 3|17 · A2 · SAQs & VSAQs|TIER 2|Cock tumour|D
 
 ### 15 · Oral cavity and faciomaxillary diseases (10)
 
