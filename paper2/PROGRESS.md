@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**31 December 2026 · content/surgery-paper-ii · Rectum and anal canal · first pass complete**
+**31 December 2026 · content/surgery-paper-ii · Hernia · L1–S7**
+
+[Content d59af0b2f3a6cecb0438d20276b221585f80d2c5](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/d59af0b2f3a6cecb0438d20276b221585f80d2c5) follows ledger e824a0d3804764c8735331e03775c91a5862226a.
 
 [Content 6e09a24e2fd83738284d91cb2d2d3ecea719c9f2](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/6e09a24e2fd83738284d91cb2d2d3ecea719c9f2) follows ledger bb371f718659ad8886345871ea8ba2ecfed9f496.
 
@@ -40,23 +42,47 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|8 of 32|
-|Imported entries|367|7 replacements|116 of 369|
-|Distinct indexed targets|363|6|112 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 7 / 0|9 / 107 / 0|
-|Reuse entries within Paper II|4|1|2 of 4 independently rewritten|
-|Answer SVGs|132|1 new drawing|55|
-|Classification trees / flow blocks|240 / 214|0 / 0|55 / 14|
-|Tables|0|0|10|
-|Imported chapter reference sections|32|1 updated|116 answers mapped in 8 chapters|
+|Chapters|32|0|8 of 32|
+|Imported entries|367|9 replacements|125 of 369|
+|Distinct indexed targets|363|9|121 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|1 / 8 / 0|10 / 115 / 0|
+|Reuse entries within Paper II|4|0|2 of 4 independently rewritten|
+|Answer SVGs|132|4 new drawings|59|
+|Classification trees / flow blocks|240 / 214|6 / 1|61 / 15|
+|Tables|0|1|11|
+|Imported chapter reference sections|32|1 updated|125 answers mapped in 9 chapters|
 
-**Remaining** — 24 unfinished chapters. 251 primary targets (9/229/13) and two linked SAQ entries remain, 253 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 24 unfinished chapters. 242 primary targets (8/221/13) and two linked SAQ entries remain, 244 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
 **Last completed chapter** — [Rectum and anal canal](rectum.html) 17/17. Earlier chapters include appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 32 PDF 35, [inguinal canal anatomy and inguinal hernia L1](hernia.html#L1), p2-09-L1, index 115, reader 117. Preserve A then B. Carry forward both unindexed additions. During retrospective review apply short single-point lists and selective emphasis to every earlier answer, including the first 109.
+**Next** — Chapter 32 PDF 36, [pantaloon hernia S8A](hernia.html#S8A), p2-09-S8A, index 124, reader 126. Keep each special hernia separate. Carry forward both unindexed additions. Review every earlier answer for single-point bullets and selective emphasis in the retrospective pass.
 
 **Integration hold** — Release manifest expects 367. Candidate imports 369 (18 LAQ, 338 SAQ, 13 VSAQ), 365 primary and four reuse entries. Unchanged index has 367 links to 363 destinations. Developer to reconcile the two unindexed A1 routes (upper GI and intestine), mixed order and manifest before repinning. Global reader positions from obstruction onwards are index + 2. Local order and legacy identities remain unchanged.
+
+## Hernia · chapter 32 · PDF 35–36
+
+Nine primary drafts, local positions 1–9, index 115–123. No clinical vignette, OR or printed split. The reader assigns 15 and 7 for depth. S3 and S7 use the printed 3 within their legacy SAQ routes. Keep original summaries for digest stability. Dates are topic associations from the checklist pending independent paper verification. The July 2016 NTRUHS essay is a single parent occurrence, including related study components below.
+
+|Reader, anchor and UID|Scope and provenance|Printed SRB 6th ch 18 / Bailey & Love 28th ch 64 and guidance|
+|---|---|---|
+|117 [L1](hernia.html#L1) p2-09-L1|Tier 3, Jul 2016 LAQ. A applied anatomy, B ★★★★ causes, features, complications and treatment with investigation and procedure selection.|743–750, 751–758, 760–762 / 1059–1063, 1065–1070. A–F.|
+|118 [S2A](hernia.html#S2A) p2-09-S2A|Tier 3 parent component. Classify hernia by independent criteria.|740–746, 760–762 / 1059–1061, 1067. B, C.|
+|119 [S2B](hernia.html#S2B) p2-09-S2B|Tier 3 parent component. Matched direct and indirect routes, discriminators and examination limits.|743–749 / 1065–1067. A, B.|
+|120 [S3](hernia.html#S3) p2-09-S3|Tier 3 parent component. Groin swelling differential, 3 marks.|748–749 / 1061, 1067. A.|
+|121 [S4A](hernia.html#S4A) p2-09-S4A|Tier 3 parent component. Row 4 ★★★. Hernioplasty, selection and open repair principles.|750–758 / 1062–1064, 1068–1070. B–D.|
+|122 [S4B](hernia.html#S4B) p2-09-S4B|Same source row, no separate star claim. Operative, early and late complications.|752–753, 756–757 / 1064–1065, 1070. B–D.|
+|123 [S5A](hernia.html#S5A) p2-09-S5A|Tier 1 ★★★. Obstruction bundled with strangulation. Separate recognition, escalation and treatment.|742–743, 760–761 / 1060–1062, 1070. B, C, E.|
+|124 [S5B](hernia.html#S5B) p2-09-S5B|Tier 1 ★★★. Strangulation, emergency priorities and bowel viability. Three-mark core. Both papers combined, NTRUHS Jan 2015 VSAQ, Aug 2015, Jan 2018 and Jan 2020 SAQs.|742–743, 760–761 / 1060–1062, 1070. C, E.|
+|125 [S7](hernia.html#S7) p2-09-S7|Tier 3 parent component, recurrence causes only, printed 3. No source 6.|756–758 / 1062–1064, 1069–1070. B, D.|
+
+- A [Anatomy](https://www.ncbi.nlm.nih.gov/books/NBK470204/) and [clinical differential, 2020](https://www.aafp.org/afp/2020/1015/p487). B [HerniaSurge 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5809582/). C [HerniaSurge 2023 update](https://pmc.ncbi.nlm.nih.gov/articles/PMC10588975/). D [Lichtenstein review 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11297121/). E [WSES 2017](https://link.springer.com/article/10.1186/s13017-017-0149-y) and [EAST 2025](https://pubmed.ncbi.nlm.nih.gov/40671180/). F [American Academy of Pediatrics](https://www.healthychildren.org/English/health-issues/conditions/abdominal/Pages/Inguinal-Hernia.aspx).
+- Relevant PDF sections checked at SRB 752–770 and 772–774, Bailey 1080–1091. Canal length checked visually on SRB PDF 755, printed 743. Adult length approximate. Surface localisation distinguished from actual surgical anatomy. Rechecked elective observation, non-mesh alternative, cautious reduction and urgent exploration. Audit findings only. Guideline licences, compilation rights, retrospective and faculty review pending.
+- Remaining PDF 36 mapping in order, still legacy. Index 124–129 = 8A–E and rare Spigelian as S8F. Three marks each. Tier 1 cluster includes Jan 2016 sliding VSAQ, Jul 2018 pantaloon SAQ and May 2022 pantaloon VSAQ. Separate MCQ-only record for Apr 2026 Littre stem, no essay credit. Index 130–131 = 9A–B femoral anatomy and disease, tier 2. Index 132–134 = 10A–C infant umbilical, adult paraumbilical and Mayo repair, tier 3. Index 135 = 11 incisional, tier 3. Full IDs below. A1 epigastric hernia follows 11, tier 2 NTRUHS Jul 2016 and Jan 2019 associations, no dedicated chapter entry. Reconcile and author when reached. Developer to support ordered additions and mark display without changing the legacy index.
+- Reader, release, main, handover and audit unchanged in revision table. ENT model refreshed. No competing branch PR or intervening head change detected. Unpublished work is not visible.
+- python3 review.py, python3 narrow.py and python3 draw.py checked markup, overlap, point length, text bounds at 320 and separate SVG rendering at 320 and 660. Inspected narrow drawings and comparison layout. Reader styling, devices, handwriting, highlights and offsets for all nine rewrites remain untested.
+- node quick.cjs and node check.cjs compared baseline and candidate, including exact chapter article and reference preservation through sanitisation and strong tags in all nine. All 369 ledger identities, 47 groups, 367 links, 363 destinations and four reuses retained. No other chapter changed.
+- NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa NOTES_ROOT=$PWD/$d node --test reader/app/{content,ent,notes-release}.test.cjs passed 12/12 on pin and 11/12 each on parent and candidate, existing Paper II inventory failure only. NOTES_ROOT=$PWD/$d node --test reader/app/content.test.cjs passed 5/5 on both with pinned Paper I. Separate main fixture failed 0/5 on unsupported font-weight.
 
 ## Rectum and anal canal · chapter 31 · PDF 34–35 · positions 11–17
 
@@ -536,10 +562,10 @@ The anchor links join to the permanent register below for reader position, group
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
 |dev/reader-login|cdbb307df50dd9e1abfcffe7278a4c5e709bdc18|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix and rectum differ from this pin.|
+|Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix, rectum and hernia differ from this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|5ddf11ac474aba522313fe38292970714ba787d3|Markup and tracking example only. Newer checkpoint reports 71 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|d8dbfef5a6836c0031193aaabedcbf09ab1bc653|Markup and tracking example only. Newer checkpoint reports 76 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -630,7 +656,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |06|[obstruction.html](obstruction.html)|82–93|1/11/0|12|6|12|29 / 32|
 |07|[appendix.html](appendix.html)|94–97|1/3/0|4|4|4|30 / 33|
 |08|[rectum.html](rectum.html)|98–114|1/16/0|15|9|17|31 / 34|
-|09|[hernia.html](hernia.html)|115–135|1/20/0|21|9|0|32 / 35|
+|09|[hernia.html](hernia.html)|115–135|1/20/0|21|9|9|32 / 35–36|
 |10|[peritoneum.html](peritoneum.html)|136–144|0/7/2|9|2|0|33 / 37|
 |11|[biliary.html](biliary.html)|145–165|2/12/7|21|7|0|34 / 38|
 |12|[liver.html](liver.html)|166–177|0/12/0|12|3|0|35 / 40|
@@ -821,15 +847,15 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|115|1|1|L1|p2-09-L1|2108edfe41910325|LAQ|15|—|P|
-|116|2|2|S2A|p2-09-S2A|7c21f3b66e7b2089|SAQ|6–7|—|P|
-|117|3|3|S2B|p2-09-S2B|cc51627b26930cf5|SAQ|6–7|—|P|
-|118|4|4|S3|p2-09-S3|c0c292991cf167b7|SAQ|6–7|—|P 3m|
-|119|5|5|S4A|p2-09-S4A|f78d8a3efdf1f42d|SAQ|6–7|—|P|
-|120|6|6|S4B|p2-09-S4B|a50f9b3f5a639f62|SAQ|6–7|—|P|
-|121|7|7|S5A|p2-09-S5A|35746b100f02f454|SAQ|6–7|—|P|
-|122|8|8|S5B|p2-09-S5B|70dec70e93c5fcdd|SAQ|6–7|—|P|
-|123|9|9|S7|p2-09-S7|c1ea8b37f5fa7ce9|SAQ|6–7|—|P 3m|
+|115|1|1|L1|p2-09-L1|2108edfe41910325|LAQ|15|35 / 1 / L1|D|
+|116|2|2|S2A|p2-09-S2A|7c21f3b66e7b2089|SAQ|7|35 / 2 / S2A|D|
+|117|3|3|S2B|p2-09-S2B|cc51627b26930cf5|SAQ|7|35 / 3 / S2B|D|
+|118|4|4|S3|p2-09-S3|c0c292991cf167b7|SAQ|3|35 / 4 / S3|D|
+|119|5|5|S4A|p2-09-S4A|f78d8a3efdf1f42d|SAQ|7|36 / 5 / S4A|D|
+|120|6|6|S4B|p2-09-S4B|a50f9b3f5a639f62|SAQ|7|36 / 6 / S4B|D|
+|121|7|7|S5A|p2-09-S5A|35746b100f02f454|SAQ|7|36 / 7 / S5A|D|
+|122|8|8|S5B|p2-09-S5B|70dec70e93c5fcdd|SAQ|7|36 / 8 / S5B|D|
+|123|9|9|S7|p2-09-S7|c1ea8b37f5fa7ce9|SAQ|3|36 / 9 / S7|D|
 |124|10|10|S8A|p2-09-S8A|5cfab227e5110a36|SAQ|6–7|—|P 3m|
 |125|11|11|S8B|p2-09-S8B|b8ee4b5239b7478e|SAQ|6–7|—|P 3m|
 |126|12|12|S8C|p2-09-S8C|d92512fad07b1371|SAQ|6–7|—|P 3m|
