@@ -2,7 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 14 numbered items complete
+## Current checkpoint · 31 December 2026 · Chapter 15 Q1–4
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 4c466898f7836b2b0f65b8fe5d9ced71bf121d79 verified remotely. Parent, reader, main, ENT and audit respectively ad894bddf07bfac56d2fdff263eaca841205f81e, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, ae6caffe1a881182d7636d1aa2f440529c5532d3, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Development handover checked at b73e5d3be593abb945d00b5c95d2737ae91478a5. Release branch matches manifest pin below. No live verification.
+- Batch 0 chapters finished, 1 LAQ (15/6), 3 SAQs (7 within 6–7), 0 VSAQ. 1 SVG + 3 HTML figures, 1 table. Point-wise. Earlier 16 formatting-only edits excluded.
+- 14/23 numbered chapters complete, 9 unfinished. 109/176 original entries redeveloped, 67 legacy. Including Chapter 14 A2 now 110/177 (11/15 LAQ, 67/115 SAQ, 32/47 VSAQ). 13 supplemental locators open including MCQ-only. 24 SVG + 62 HTML figures, 29 tables. Last complete numbered chapter Swellings. Next PDF 17 p1-15-saq5 types and repair of cleft lip and palate. Q5–10 legacy.
+- PDF 17 HAQ dates are compilation metadata only. S = SRB’s Manual of Surgery 6th ed., B = Bailey & Love’s Short Practice of Surgery 28th ed. 2023. Printed pages (PDF).
+- p1-15-saq1 ranula. S 356–357 (368–369), B ch54 833–834 (854–855). Jul 2019 and May 2024 supplementary VSAQs, Jan 2024 management MCQ separate. Distinguish usual extravasation from textbook retention terminology.
+- p1-15-saq2 leukoplakia causes, features, management. S 359–360 (371–372), B ch53 815,818 (836,839). Apr 2021 VSAQ, Jan 2024 SAQ. AHNS review.
+- p1-15-saq3 oral potentially malignant disorders. S 360–361 (372–373), B ch53 815 (836). IARC Handbook 19 Box 1.1. Jan 2015 buccal SAQ, Jul 2018 LAQ component, related May 2022 definition.
+- p1-15-laq4 erythroplakia then tongue carcinoma causes, presentation, tests and treatment. S 360,382–386 (372,394–398), B ch53 815–816,818–829 (836–837,839–850). Jul 2018 and May 2022 LAQ cluster. ICMR background, NCI PDQ and ASCO neck guideline. Extent and margins guide resection, no automatic hemiglossectomy by diameter. FDA indication 12 June 2025 explicitly US only, Indian approval not established.
+- https://onlinelibrary.wiley.com/doi/epdf/10.1111/odi.70274
+- https://acsjournals.onlinelibrary.wiley.com/doi/full/10.1002/hed.28013
+- https://publications.iarc.who.int/_publications/media/download/7038/ae14b2b88895aad61c95d5df73ad127934da7ac8.pdf#page=15
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC7098829/
+- https://www.cancer.gov/types/head-and-neck/hp/adult/lip-mouth-treatment-pdq
+- https://www.fda.gov/drugs/cancer-approvals/fda-approves-neoadjuvant-and-adjuvant-pembrolizumab-resectable-locally-advanced-head-and-neck
+- https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/tongue.pdf#page=24
+- python build24 and node v24.cjs passed. Compared 176 pin identities and all 177 parent identities. 173 unaffected answers, marks, links, references and figures checked. First shock heading retained. HTML now Q1–10, reader category grouping puts Q4 first. Retest navigation and offsets on Q1–4.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- Isolated light ranula SVG inspected. Device, theme and annotation tests outstanding. AI-assisted student revision notes — faculty review pending. Commercial clearance and integration pending. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 14 numbered items complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · a173752c40f8b6f803f5bdb630d26dd54d6deb18 verified by remote readback. Parent, reader, main, ENT and audit respectively f3abafcba518b8e5a5fa3326b87d7d441a27181b, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, e91a75605419591b34f78031c38b2836fb5da5d3, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Prior handover baseline retained.
 - Batch 7 replacements and 1 addition (1 LAQ, 3 SAQ, 4 VSAQ), 1 SVG, 4 HTML figures and 2 tables. Point-wise throughout. Earlier 16 formatting-only edits excluded.
@@ -867,10 +889,10 @@ new|surg1-cock-peculiar-tumour|surg1-cock-peculiar-tumour|1525e534511e4460|VSAQ 
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-2|p1-15-saq1|p1-ch15-p1-15-saq1|ea2913a8676c6823|SAQ 6–7|17 · 1 · SV|T2 / 6|Ranula|H
-3|p1-15-saq2|p1-ch15-p1-15-saq2|337095a1b73e4f66|SAQ 6–7|17 · 2 · SV|T2 / 4|Leukoplakia — aetiology, clinical features and management — Causes, presentation, treatment|H
-4|p1-15-saq3|p1-ch15-p1-15-saq3|0ea2db8e2b3931a7|SAQ 6–7|17 · 3 · SV|T2 / 0|Premalignant conditions of the oral cavity|H
-1|p1-15-laq4|p1-ch15-p1-15-laq4|f75cd000ab76cb96|LAQ 15 / 6|17 · 4 · SV|T2 / 4|Define erythroplakia. Carcinoma tongue — aetiology, clinical features, investigations and treatment — Definition then tongue cancer causes, findings, tests and treatment|H
+2|p1-15-saq1|p1-ch15-p1-15-saq1|ea2913a8676c6823|SAQ 6–7|17 · 1 · SV|T2 / 6|Ranula|D
+3|p1-15-saq2|p1-ch15-p1-15-saq2|337095a1b73e4f66|SAQ 6–7|17 · 2 · SV|T2 / 4|Leukoplakia — aetiology, clinical features and management — Causes, presentation, treatment|D
+4|p1-15-saq3|p1-ch15-p1-15-saq3|0ea2db8e2b3931a7|SAQ 6–7|17 · 3 · SV|T2 / 0|Premalignant conditions of the oral cavity|D
+1|p1-15-laq4|p1-ch15-p1-15-laq4|f75cd000ab76cb96|LAQ 15 / 6|17 · 4 · SV|T2 / 4|Define erythroplakia. Carcinoma tongue — aetiology, clinical features, investigations and treatment — Definition then tongue cancer causes, findings, tests and treatment|D
 5|p1-15-saq5|p1-ch15-p1-15-saq5|ff949b5639508d47|SAQ 6–7|17 · 5 · SV|T1 / 3|Cleft lip and cleft palate — types and repair — Types and repair of both defects|H
 6|p1-15-saq6|p1-ch15-p1-15-saq6|4f9733ea55f73513|SAQ 6–7|17 · 6 · SV|T3 / 3|Epulis — classification and management — Classification and treatment|H
 7|p1-15-saq7|p1-ch15-p1-15-saq7|d872b05226ac028b|SAQ 6–7|17 · 7 · SV|T3 / 0|Ameloblastoma of the mandible / adamantinoma of the mandible — Verify synonym and anatomical context|H
