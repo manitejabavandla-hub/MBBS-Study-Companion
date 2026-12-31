@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**31 December 2026 · content/surgery-paper-ii · Upper gastrointestinal S12–S16B complete**
+**31 December 2026 · content/surgery-paper-ii · Upper gastrointestinal first pass complete**
+
+[Upper GI S17–A1 906da9b592c5e97adaed4c96cdab950c2be67135](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/906da9b592c5e97adaed4c96cdab950c2be67135) follows ledger a2db1db0ed88ca2f5696fc0190c4793bf409b0d9.
 
 [Stomach anatomy, haemorrhage and obstruction 4e9359802f018756ebc35712ad131109e82542bb](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/4e9359802f018756ebc35712ad131109e82542bb) follows ledger cc9a083e1955e7167ece90363ef9f9cbb7fef658.
 
@@ -22,21 +24,23 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|0|3 of 32|
-|Imported entries|367|7|61 of 367|
-|Distinct answer targets|363|7|61 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 7 / 0|6 / 55 / 0|
+|Chapters|32|1|4 of 32|
+|Imported entries|367|9 replacements + 1 addition|71 of 368|
+|Distinct indexed targets|363|9|70 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 10 / 0|6 / 65 / 0|
 |Reuse entries within Paper II|4|0|0 of 4 independently rewritten|
-|Answer SVGs|132|3 new drawings|27|
-|Classification trees / flow blocks|240 / 214|3 / 1|30 / 9|
-|Tables|0|1|5|
-|Imported chapter reference sections|32|1 updated|61 answers mapped in 4 chapters|
+|Answer SVGs|132|2 new drawings|29|
+|Classification trees / flow blocks|240 / 214|2 / 0|32 / 9|
+|Tables|0|1|6|
+|Imported chapter reference sections|32|1 updated|71 answers mapped in 4 chapters|
 
-**Remaining** — 29 unfinished chapters. 302 primary targets (12/277/13) and four linked SAQ entries remain, 306 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 28 unfinished chapters. 293 primary targets (12/268/13) and four linked SAQ entries remain, 297 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Breast](breast.html) 21/21, following [Parathyroid and adrenals](parathyroid.html) 6/6 and [Thyroid](thyroid.html) 13/13. Upper GI has 21/30 drafted. All 61 await retrospective and faculty review. Check head, ledger, activity and sources before each batch.
+**Last completed chapter** — [Oesophagus and stomach](uppergi.html) 31/31, including the new unindexed A1. Previous chapters comprise breast 21, parathyroid and adrenals 6, thyroid 13. All 71 are first-pass drafts awaiting retrospective and faculty review.
 
-**Next** — Chapter 27 PDF 30, [gastrointestinal stromal tumour S17](uppergi.html#S17), p2-04-S17, reader 62. Reconcile the explicit 3-mark prompt with the Feb 2025 KNRUHS SAQ association. Check S18 and remaining rows through the addition before closing this chapter. Retrospective review and final developer handover remain outstanding.
+**Next** — Chapter 28 PDF 31, [abdominal tuberculosis S1](intestine.html#S1), p2-05-S1, index 71, reader 72. Preserve 15/6 metadata and cover definition, classification, routes and pathogenesis, investigations and treatment in sequence. Check the obstruction-component provenance. Carry unindexed additions forward when comparing IDs. Review the first 61 drafts for the revised one-point-per-bullet requirement during the independent retrospective pass.
+
+**Integration hold** — The current manifest expects 367 entries. The new chapter addition produces 368 (18 LAQ, 337 SAQ, 13 VSAQ), 364 independent destinations including A1 and four reuse entries. Index still has 367 links and 363 destinations. Developer to review the A1 route and reconcile index and release counts before any repin. No release edits here.
 
 ## Upper gastrointestinal tract · chapter 27 · PDF 28
 
@@ -104,7 +108,41 @@ Printed pages followed by PDF locations. SRB ch 20 and Bailey ch 67 unless noted
 |60 [S16A](uppergi.html#S16A) p2-04-S16A|30/16A tier 3 ★★★★. Causes, features, electrolyte mechanism, correction and definitive treatment. Jan 2019 NTRUHS component, Jan 2017 mentioned in broader pyloric stenosis notes only.|SRB pp 818–820 (830–832), Bailey pp 1168–1169 (1189–1190). [Emergency General Surgery Algorithms Work Group, gastric outlet obstruction](https://pmc.ncbi.nlm.nih.gov/articles/PMC13496030/), [Endoscopic management review, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7288729/), [Palliation of malignant obstruction, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9395687/).|
 |61 [S16B](uppergi.html#S16B) p2-04-S16B|30/16B bundled, no independent date. Teapot sketch, post-ulcer shortening, retention and assessment.|SRB p 815 (827) specifically names the deformity. Bailey p 1158 (1179) covers related ulcer scarring, pp 1168–1169 (1189–1190) obstruction. Distinguish hourglass deformity. [Emergency General Surgery Algorithms Work Group, gastric outlet obstruction](https://pmc.ncbi.nlm.nih.gov/articles/PMC13496030/), [Endoscopic management review, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7288729/).|
 
-## Validation · upper GI S12–S16B · 31 December 2026
+### Upper GI · PDF 30 · positions 17–23 and A1
+
+The 23 numbered positions yield 30 old targets after expanding 7, 8, 13, 16 and 22. One further source addition follows 23. No old app-only entry, missing split or reuse in this chapter. No vignette or OR here. All ten use the short-answer route. Marks 7 are authoring depth when no number is printed. S17 and S21 keep explicit 3 marks despite SAQ provenance. S19 has a separate extractable core and six-mark expansion. Please include these short forms in an identity-preserving three-mark view. Dates below reflect the checklist, pending original paper verification.
+
+Printed pages followed by PDF locations. Same editions as L1–L3. Online guidance checked 31 December 2026.
+
+|Reader / anchor and UID|Source, priority and coverage|References|
+|---|---|---|
+|62 [S17](uppergi.html#S17) p2-04-S17|17 tier 3, Feb 2025 KNRUHS SAQ association. Stromal tumour, confirmation, excision and genotype-sensitive therapy.|SRB 848–849 (860–861), Bailey 1178–1179 (1199–1200). [GEIS stromal tumour guidelines, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10467260/).|
+|63 [S18](uppergi.html#S18) p2-04-S18|18 tier 3 ★★★★, Jan 2024 KNRUHS SAQ. Hair ingestion, bowel extension, extraction and recurrence prevention.|SRB 831–832 (843–844), Bailey 1180 (1201). [Gastrointestinal bezoars review, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4400622/).|
+|64 [S19](uppergi.html#S19) p2-04-S19|19 tier 1 ★★★, 6/3. Stenosis NTRUHS Jan 2017 and Jan 2019, operation KNRUHS May 2022, aggregate. Ultrasound, fluid and acid-base correction, Ramstedt sketch and aftercare.|SRB 811–812 (823–824), Bailey 259–260 (280–281). [Royal Children’s Hospital Melbourne, pyloric stenosis](https://www.rch.org.au/clinicalguide/guideline_index/Pyloric_stenosis/).|
+|65 [S20](uppergi.html#S20) p2-04-S20|20 ★★★, no dated occurrence. Types, indications, contraindications and complications. Current Indian selection criteria distinguished from older cut-offs.|SRB 100–103 (112–115), Bailey 1183, 1185–1186, 1188–1190 (1204, 1206–1207, 1209–1211). [Revised Indian metabolic surgery guidance, accessed December 2026](https://www.theossi.com/surgery-guidelines), [International indications, 2022](https://asmbs.org/wp-content/uploads/2022/10/ASMBS-IFSO-Guidelines-2022-PIIS1550728922006414.pdf).|
+|66 [S21](uppergi.html#S21) p2-04-S21|21 tier 3, Jul 2018 NTRUHS SAQ association. Early and late mechanisms and treatment.|SRB 830 (842), Bailey 1163–1164 (1184–1185). [International dumping syndrome consensus, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7351708/).|
+|67 [S22A](uppergi.html#S22A) p2-04-S22A|22A tier 1 gastric cancer component only, no separate year. Diffuse infiltration, deep sampling, staging and resection.|SRB 837 (849), Bailey 1172 (1193) and gastric cancer references at L3. [Pan-Asian gastric cancer guideline, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10937212/), [Deep sampling in linitis plastica](https://pmc.ncbi.nlm.nih.gov/articles/PMC6144711/).|
+|68 [S22B](uppergi.html#S22B) p2-04-S22B|22B same parent only. Supraclavicular examination, lymphatic route, differential and tissue diagnosis.|SRB 839, 841 (851, 853), Bailey 1108, 1171 (1129, 1192). [Pan-Asian gastric cancer guideline, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10937212/), [Virchow node](https://pubmed.ncbi.nlm.nih.gov/32310560/).|
+|69 [S22C](uppergi.html#S22C) p2-04-S22C|22C tier 2 NTRUHS VSAQs Jan 2015 and Jan 2020. Core plus ovarian pathology, primary search and individualised care.|SRB 839, 841 (851, 853), Bailey 1174 (1195). [Pan-Asian gastric cancer guideline, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10937212/), [Krukenberg tumour](https://www.ncbi.nlm.nih.gov/books/NBK482284/).|
+|70 [S23](uppergi.html#S23) p2-04-S23|23 no dated occurrence. Antral stripes, differential table and haemostasis. Banding preference is conditional with very low certainty.|SRB 827 (839), Bailey 150 (171). [Canadian Association of Gastroenterology guideline on nonpeptic bleeding, 2025](https://pubmed.ncbi.nlm.nih.gov/40778886/).|
+|71 [A1](uppergi.html#surg2-uppergi-endoscopy) surg2-uppergi-endoscopy|24th position, addition after 23. Tier 3, May 2024 supplementary KNRUHS. Short group, no printed split. Diagnostic and therapeutic uses, safety, technique and complications.|SRB oesophagoscopy 780–781 (792–793), Bailey upper endoscopy 149–151 (170–172). [British upper gastrointestinal endoscopy quality standards, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5739858/).|
+
+## Validation · upper GI S17–A1 · 31 December 2026
+
+Checked recent commits, index, chapter, handovers, model, audit findings and new reader pin. No competing branch update or open branch PR observed. All three private digests matched. Requirements first, then fresh drafts and comparison against previous answers and selected source pages. Some web checks used indexed passages. No matching normalised nine-word windows detected in final answer bodies against selected text and legacy chapter. This limited check does not establish commercial rights.
+
+~~~sh
+for d in pin after; do NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa NOTES_ROOT=$PWD/$d node --test reader/app/{content,ent,notes-release}.test.cjs; done
+for d in ../candidate before after; do NOTES_ROOT=$PWD/$d node --test reader/app/content.test.cjs; done
+python3 review.py && python3 narrow.py && python3 draw.py
+node check.cjs
+~~~
+
+Disposable fixtures. Release baseline 12/12, candidate 11/12 with only the Paper II count gate failing as described above. Standalone importer before and after 5/5. Unrelated main Paper I font-weight error 0/5. All 33 shared urology identities and marks retained on new pin. Search of both papers showed no existing dedicated upper GI endoscopy title. A1 has a matching new anchor and UID, separate from ERCP and endoscopic ultrasound.
+
+Parsed and compiled checks cover all 368 ledger rows, 32 chapters, 47 groups, 367 ordered links, 363 indexed destinations, four reuses, 819 internal links, nine changed bodies and one new body. All 32 upper GI articles retained markup. The ten new answers use short list items, no prose paragraphs and no multiple-sentence points. Surrogate text bounds checked at 320. Two diagrams rendered at 320 and 660 and inspected at 320. Real devices, themes, adjustable preferences, stylus and annotation offsets untested. Retest annotations for S17–S23 and navigation past A1. Faculty, retrospective, commercial and publication reviews pending.
+
+## Historical validation · upper GI S12–S16B · 31 December 2026
 
 Checked recent commits, ledger, chapter and index against the head. No competing branch change or open branch PR observed. Reviewed handovers, model, reader and audit findings. All three private source digests matched. Question and source scope extracted before drafting. Reviewed drafts against earlier answers and relevant book sections for safety, omissions and overlap. Some web checks used indexed excerpts. No matching normalised nine-word windows in final bodies against sampled pages or old chapter. This does not determine commercial rights.
 
@@ -313,21 +351,21 @@ The anchor links join to the permanent register below for reader position, group
 
 |Input|Commit|Use|
 |---|---|---|
-|Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Base. The index and all 32 discovered chapter files are byte-identical to the pin.|
-|dev/reader-login|0c48ed3ae8639bc37ead0b5b22241a3afa021fc9|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|ee22459f613809544fcd1c1b967fc8fe381895a0|Release baseline. Main is 149 commits ahead with 23 changed files outside Paper II.|
-|dev/firebase-auth|66ade15ea89283dd7376823d4484a58cad904def|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
+|Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
+|dev/reader-login|cdbb307df50dd9e1abfcffe7278a4c5e709bdc18|Reader, source discovery, validator, release manifest, tests and route inspection only.|
+|Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Current manifest. All 32 Paper II files and index matched the authoring parent. Includes 61 earlier drafts.|
+|dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|50892c08776aaa302b6020da09c58f35f3752609|Markup and tracking example only. Newer checkpoint reports 45 drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|5e297d72c5442cc7e1a18ad694acdebae21b02bf|Markup and tracking example only. Newer checkpoint reports 48 drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
-Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. Latest reader retains the surgery pin. Baseline uses the manifest ENT pin 6ceb78516ecfa00611cf1543b525e5987fa25955 and ophthalmology 657f89b0ceab45c93ef7c7644b251585d6e05eb3. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
+Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
 ## Evidence and release holds
 
 - Both textbooks and the checklist were available for this batch. Reopen the relevant material for every subsequent entry. Retain the older chapter references for untouched entries until verified.
 
 - Per-ID source fields below are pending unless explicitly marked as assignment leads. For each match record PDF page, source sequence, original number and part, assigned group and marks, commands and subparts, CQ setting, alternatives, importance, actual verified years, printed references and guideline version. Keep identifiers and factual locators only. No question bank, private links, extracts or scans. Topic occurrence counts cannot establish years. Keep unmatched reader items separately placed and retain numbered gaps and separate VSAQs.
-- The source map is partial beyond breast. The technical inventory stays in reader order. Map additions in place even where a new entry or unsupported category requires developer action. The importer accepts LAQ, SAQ and VSAQ only.
+- The source map is partial beyond upper GI. The technical inventory stays in reader order. Map additions in place even where a new entry or unsupported category requires developer action. The importer accepts LAQ, SAQ and VSAQ only.
 - Retrospective review, unverified entries, annotation regression, faculty review, commercial permissions for selection, sequence and wording, and publication approval remain open. No integration clearance.
 
 ## Reader contract and developer requests
@@ -404,7 +442,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |01|[thyroid.html](thyroid.html)|1–13|2/11/0|13|3|13|24 / 25|
 |02|[parathyroid.html](parathyroid.html)|14–19|0/6/0|6|2|6|25 / 26|
 |03|[breast.html](breast.html)|20–40|1/20/0|21|7|21|26 / 26|
-|04|[uppergi.html](uppergi.html)|41–70|3/27/0|30|12|21|27 / 28|
+|04|[uppergi.html](uppergi.html)|41–70 + unindexed A1|3/28/0|31|12|31|27 / 28|
 |05|[intestine.html](intestine.html)|71–81|0/11/0|11|5|0|28 / 31|
 |06|[obstruction.html](obstruction.html)|82–93|1/11/0|12|6|0|29 / 32|
 |07|[appendix.html](appendix.html)|94–97|1/3/0|4|4|0|30 / 33|
@@ -436,7 +474,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 
 ## Permanent entry register
 
-Each row joins to the chapter file above. Index is the 1-based link position and the flattened reader position. HTML and reader positions are local to the chapter. The index href is the file plus the native anchor except for the four explicit reuse destinations above. Digest means the existing title-based legacy identifier. Marks and categories reflect actual parser output only.
+Each row joins to the chapter file above. Index is the unchanged 1-based link position. Flattened reader position equals index through 70. A1 has no index position and occupies reader 71. For every later entry add one to the index for its reader position. HTML and reader positions are local to the chapter. The index href is the file plus the native anchor except for the four explicit reuse destinations above. Digest means the existing title-based legacy identifier. Marks and categories reflect actual parser output only.
 
 The source column holds the PDF page, sequence and original number when verified. A dash means all source fields, including CQ, importance, exam years, subparts, source marks and reference verification, are pending for that ID. Legacy labels remain attached to the entries. P means legacy and blocked, R means linked entry awaiting scope check, A means separately retained app practice pending reconciliation. A 3m flag is a legacy label only. D means independently drafted and self-checked with faculty and commercial approval pending. No entry is cleared for publication.
 
@@ -520,15 +558,16 @@ The source column holds the PDF page, sequence and original number when verified
 |59|19|19|S15|p2-04-S15|8bb25d00b63f5e69|SAQ|3|30 / 15 / S15|D|
 |60|20|20|S16A|p2-04-S16A|a94057df09e94c0e|SAQ|7|30 / 16 / S16A|D|
 |61|21|21|S16B|p2-04-S16B|99c6d358463bf75d|SAQ|3|30 / 16 / S16B|D|
-|62|22|22|S17|p2-04-S17|4675261a19b5d1f8|SAQ|6–7|—|P 3m|
-|63|23|23|S18|p2-04-S18|a94ba78c20f17b80|SAQ|6–7|—|P|
-|64|24|24|S19|p2-04-S19|4464644c50ca205f|SAQ|6–7|—|P|
-|65|25|25|S20|p2-04-S20|36fecfcf3f85ae82|SAQ|6–7|—|P|
-|66|26|26|S21|p2-04-S21|13c2f36af2db1f5f|SAQ|6–7|—|P 3m|
-|67|27|27|S22A|p2-04-S22A|055572546b075c97|SAQ|6–7|—|P|
-|68|28|28|S22B|p2-04-S22B|018402db308030c0|SAQ|6–7|—|P|
-|69|29|29|S22C|p2-04-S22C|ea75a41c0f822eea|SAQ|6–7|—|P|
-|70|30|30|S23|p2-04-S23|f3577c038cae98d0|SAQ|6–7|—|P|
+|62|22|22|S17|p2-04-S17|4675261a19b5d1f8|SAQ|3|30 / 17 / S17|D|
+|63|23|23|S18|p2-04-S18|a94ba78c20f17b80|SAQ|7|30 / 18 / S18|D|
+|64|24|24|S19|p2-04-S19|4464644c50ca205f|SAQ|6 / 3|30 / 19 / S19|D|
+|65|25|25|S20|p2-04-S20|36fecfcf3f85ae82|SAQ|7|30 / 20 / S20|D|
+|66|26|26|S21|p2-04-S21|13c2f36af2db1f5f|SAQ|3|30 / 21 / S21|D|
+|67|27|27|S22A|p2-04-S22A|055572546b075c97|SAQ|7|30 / 22 / S22A|D|
+|68|28|28|S22B|p2-04-S22B|018402db308030c0|SAQ|7|30 / 22 / S22B|D|
+|69|29|29|S22C|p2-04-S22C|ea75a41c0f822eea|SAQ|7|30 / 22 / S22C|D|
+|70|30|30|S23|p2-04-S23|f3577c038cae98d0|SAQ|7|30 / 23 / S23|D|
+|—|31|31|surg2-uppergi-endoscopy|surg2-uppergi-endoscopy|506373e57cc546e9|SAQ|7|30 / 24 / A1|D|
 
 ### 05 · intestine.html
 
