@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Uveal Tract VSAQs 11 and A1, Lens LAQs 1–2 and SAQ 1
+
+Current checkpoint. 117/339 draft answers from 338 source questions, 222 remaining. 9 LAQs, 51 SAQs, 57 VSAQ group entries. 96 SVGs and 21 tables. Chapters 1–6 drafted. Uveal Tract 23/23, Lens 3/30. Baseline a0a8cea64e0ca52093059329192ab5c9afcb4ec3.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 14–15. CSV indices 111–115 used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| HAQ leaf and item | K | P | Scope and evidence |
+|---|---|---|---|
+| 14 V11 `oph-uvea-atropine` | 8, 156, 159 and 25, 573 | 10, 351 and 14, 558 | Ocular effects and uses. DailyMed cross-check for cycloplegia, mydriasis and amblyopia penalisation. |
+| 14 V A1 `oph-uvea-granulomatous-comparison` | 8, 156, 159 | 14, 540–542 | Added January 2024 KNRUHS VSAQ. Three typical differences, separate from S2. |
+| 15 L1 `oph-lens-age-related` | 9, 182–183, 188–193, 196–205 | 15, 618–628, 647–662 | Definition, classification, A–E including cortical stages and phacoemulsification. NICE NG77 for functional indications and biometry. No direct written-paper match claimed. |
+| 15 L2 `oph-lens-congenital` | 9, 182–187 | 15, 635–642 | Congenital/developmental cataract a–e. The January 2024 match is an SAQ. Approximate timing individualised for dense congenital cases using PMC12399275. Infant optical correction checked against PMC10591921. |
+| 15 S1 `oph-lens-congenital-summary` | 9, 182–187 | 15, 635–642 | Independent 7-mark congenital cataract note. January 2024 KNRUHS SAQ. AIOS CME 26, PMC11146269 and PMC12399275 for assessment and rehabilitation. |
+
+Commercial review pending. Independent text, one comparison table and ten original figures. No clearance claimed.
+
+Technical checks · Chapter 6 HAQ leaves 12–14, 1 LAQ, 10 SAQs, 11 numbered VSAQs and A1. All 23 reserved IDs in order. Rendered 28 Uveal Tract and 9 Lens figures. One final reference block per chapter. Unmodified isolated dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 117 unique questions, prior 112 objects identical. 124 unique HTML IDs. Read-only ENT model 7f84dbd620dbf44059496e9768fb028c3507e7d8 imported 64 entries. Physical-device and release integration pending.
+
+Next **Chapter 7 SAQ 2 — Write about zonular cataract.** (`oph-lens-zonular`, HAQ leaf 15). Continue the existing SAQ group inside oph-lens.
+
 ## 31 December 2026 IST · Uveal Tract VSAQs 6–10
 
-Current checkpoint. 112/339 draft answers from 338 source questions, 227 remaining. 7 LAQs, 50 SAQs, 55 VSAQ group entries. 86 SVGs and 20 tables. Chapters 1–5 drafted. Uveal Tract 21/23. Baseline ba093d5423af2e03593098bd3079c7094ff46c15.
+Earlier checkpoint. 112/339 draft answers from 338 source questions, 227 remaining. 7 LAQs, 50 SAQs, 55 VSAQ group entries. 86 SVGs and 20 tables. Chapters 1–5 drafted. Uveal Tract 21/23. Baseline ba093d5423af2e03593098bd3079c7094ff46c15.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 14 controls all five 3-mark prompts. CSV indices 106–110 used only for crosswalk. K = Khurana 6th ed., chapter 8 printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
