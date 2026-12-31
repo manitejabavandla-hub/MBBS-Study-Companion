@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Retina SAQs 12, A1, A2 and VSAQs 1–2
+
+Current checkpoint. 192/339 draft answers from 338 source questions, 147 remaining. 13 LAQs, 86 SAQs, 93 VSAQ group entries. 202 SVGs and 34 tables. Chapters 1–9 drafted. Chapter 10 has 18/24. Baseline b49bfea857b9dcf24817a5fbf0a610cac7c4ea01.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 23 sets the three seven-mark SAQs and two three-mark VSAQs. CSV indices 186–190 (zero-based) crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and evidence |
+|---|---|---|---|
+| S12 `oph-retina-pregnancy` | 12, 274–276 | 17, 764–765 | Pregnancy retinopathy. NHM India CEmONC 2024, NICE NG133 and NBK576389. Birth timing based on obstetric assessment. No parent-topic exam date assigned. |
+| SAQ A1 `oph-retina-angiography` | 23, 517–518 | 9, 315–318 | Feb 2016 and Jul 2019 NTRUHS. Indications, technique and complications. Adult dose and hypersensitivity checked against DailyMed FLUORESCITE 10%. |
+| SAQ A2 `oph-retina-rop` | 12, 283–284 | 17, 760–764 | Apr 2026 Suppl Part-I KNRUHS. ICROP3 PMC10979521 for current zone, stage, vascular status and aggressive ROP terminology. |
+| V1 `oph-retina-hypertension-grades-vsaq-1` | 12, 274–275 | 17, 743–746 | Signs. Jan 2015 NTRUHS SAQ history. NICE NG136 urgent referral. Separate from S4. |
+| V2 `oph-retina-pdr-vsaq-1` | 12, 278–279 | 17, 749 and 755–756 | Fundus picture with three-mark core. Mixed DR cluster Feb 2016 and Feb 2019 NTRUHS, Jun 2025 Suppl and Apr 2026 Suppl Part-I and Part-II KNRUHS. Separate from S5 and L1. |
+
+Commercial review pending. Independent prose and seven new figures. No clearance claimed.
+
+Technical checks · Completed existing SAQ group and opened VSAQs inside Chapter 10. Checked order, marks, reserved IDs, annotations, references and HTML. Seven new SVGs rendered at 350 px. 202 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 192 distinct answers with all 187 previous objects unchanged. Read-only ENT model 310e92fbca2bbffb887711e55a10eccdad0db38d imported 116. Physical-device and release integration checks pending.
+
+Next **Chapter 10 VSAQ 3 — Retinitis Pigmentosa — Systemic Associations** (`oph-retina-pigmentosa-associations`, HAQ leaf 23). Continue the existing VSAQ group.
+
 ## 1 January 2027 IST · Retina SAQs 7–11
 
-Current checkpoint. 187/339 draft answers from 338 source questions, 152 remaining. 13 LAQs, 83 SAQs, 91 VSAQ group entries. 195 SVGs and 34 tables. Chapters 1–9 drafted. Chapter 10 has 13/24. Baseline 9c4e66d90a2b18b3ac08bfa28ff32eaaeda4938c.
+Earlier checkpoint. 187/339 draft answers from 338 source questions, 152 remaining. 13 LAQs, 83 SAQs, 91 VSAQ group entries. 195 SVGs and 34 tables. Chapters 1–9 drafted. Chapter 10 has 13/24. Baseline 9c4e66d90a2b18b3ac08bfa28ff32eaaeda4938c.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 22–23 set the five seven-mark SAQs. CSV indices 181–185 (zero-based) crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
