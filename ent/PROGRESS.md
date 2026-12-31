@@ -1,6 +1,11 @@
 # ENT theory • content/ent-theory
 
-20/60 draft chapters complete, 21 partial 2/9. 114/317 theory (5 L, 2 LS, 38 S, 69 V), 203 remaining. 6/9 facts, 120/326 covered, 13 SVG. Next 21 S2 septal perforation p21 *** T0 causes, clinical features and management.
+20/60 draft chapters complete, 21 partial 3/9. 115/317 theory (5 L, 2 LS, 39 S, 69 V), 202 remaining. 6/9 facts, 121/326 covered, 13 SVG. Next 21 S3 septal haematoma PDF 21 **** T3, brief note. Preserve S category despite checklist V provenance NTR Feb 2017.
+
+## 1 Jan 2027 • 21 ent-nasal-septum S2
+- content/ent-theory 0d96fcf97267e3b971e0a6ce2e58f464a0a8475d → 90cfb2480747f523ede8f29ea6be9ed7cf6f2a26 verified exact. ent-septal-perforation +1 SAQ 7, +0 SVG/facts. HAQ PDF 21 *** T0 no appearance listed 2015–26, no independent PYQ verification. Keep V4 separate. Same Library titles/IDs as S1, fresh copies. Dhingra 7 ch26 Perforation of nasal septum printed 169/PDF184, Logan Turner 11 ch7 The blocked nose history printed 64/PDF85.
+- [Merck Professional July 2025](https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/nose-and-paranasal-sinus-disorders/septal-deviation-and-perforation), [ARS June 2020](https://www.american-rhinologic.org/nosenews-june-2020), [StatPearls evaluation excerpt](https://www.ncbi.nlm.nih.gov/books/NBK537208/) via search, direct NCBI CAPTCHA. Clinical reviews, no Indian guideline verified. Self-check 1 causes, bleeding, destructive lesions and treatment selection. Self-check 2 scope, original wording and stable markup. Faculty, rights and approval pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18. node verify.cjs parsePage/compile with fixture font/licence historical 08ca93d3/current 50892c08/base/new 15/45/114/115. Prior questions deep equal, new ID/marks correct, fragments resolve, 21 refs. node --test app/ent.test.cjs 4/4 both isolated copies. No new fixed-width elements or expected annotation shift. Narrow clipping, print, live links and device rendering untested. No new importer requirement. Release remains pinned.
 
 ## 1 Jan 2027 • 21 ent-nasal-septum S1
 - content/ent-theory ddf54f076d82284c0419e3f57bfe7f187a6542f6 → 35f7d50b8820a3f09d6683de72f09bc30a2a2c63 exact readback. ent-septum-anatomy +1 SAQ 7, +1 original sagittal SVG, no facts. HAQ p21 T2 component KNR Apr 2026 II, zero standalone, Jan 2024 cartilage option only. Checklist, no paper verified.
