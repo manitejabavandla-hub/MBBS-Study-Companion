@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-20/60 draft chapters complete, 21 partial 1/9. 113/317 theory (5 L, 2 LS, 37 S, 69 V), 204 remaining. 6/9 facts, 119/326 covered, 12 SVG. Next 21 S1 anatomy of nasal septum p21 T2 component.
+20/60 draft chapters complete, 21 partial 2/9. 114/317 theory (5 L, 2 LS, 38 S, 69 V), 203 remaining. 6/9 facts, 120/326 covered, 13 SVG. Next 21 S2 septal perforation p21 *** T0 causes, clinical features and management.
+
+## 1 Jan 2027 • 21 ent-nasal-septum S1
+- content/ent-theory ddf54f076d82284c0419e3f57bfe7f187a6542f6 → 35f7d50b8820a3f09d6683de72f09bc30a2a2c63 exact readback. ent-septum-anatomy +1 SAQ 7, +1 original sagittal SVG, no facts. HAQ p21 T2 component KNR Apr 2026 II, zero standalone, Jan 2024 cartilage option only. Checklist, no paper verified.
+- Library HAQ/D/L revisions file_00000000e35892108974dfbf5f1126c2, file_00000000ca0c9210be8b5106ad165f9d, file_000000001c309211bbc0ad6adb7b3d99. Dhingra 7 ch26 anatomy printed 165/PDF180, Logan Turner 11 ch1 septum and supply 5–6/26–27. [StatPearls vascular anatomy](https://www.ncbi.nlm.nih.gov/books/NBK538304/) and [surgical anatomy review 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7349142/) accessed 1 Jan 2027. Anatomy only, no treatment guideline applied.
+- Self-review 1 anatomy, vascular territories, urgent haematoma escalation. Self-review 2 coverage, wording and original drawing. Faculty, rights and approval pending.
+- Same reader and pins as ch20. node check.cjs parsePage + compile fixture font/licence 15/45/113/114. Prior parsed answers deep equal, 21 refs, internal fragments resolve. Incorrect escaped-string test replaced by inspection of parsed SAQ 7 and matching markup. node --test app/ent.test.cjs 4/4 before and after. XML/Pillow horizontal bounds pass 280/320/360. Chromium binary absent, actual narrow clipping, print and full external links untested. Root and ent AGENTS.md and HANDOVER.md 404. No expected annotation shift or new importer gap. Release still pinned.
 
 ## 1 Jan 2027 • 21 ent-nasal-septum
 - content/ent-theory 90449dcb6c74b42290a427fe1a16f4de14b9df5c → 6603b00cda3a96ebab72de841040c0b3977570ef verified by exact readback. +1 LAQ 15, no new facts or SVG. Append S1 in new SAQs group before references.
