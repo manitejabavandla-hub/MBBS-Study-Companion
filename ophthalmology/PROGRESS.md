@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Glaucoma VSAQs 3, 4, 5, 6 and repeated 5
+
+Current checkpoint. 162/339 draft answers from 338 source questions, 177 remaining. 11 LAQs, 70 SAQs, 81 VSAQ group entries. 156 SVGs and 30 tables. Chapters 1–7 drafted. Glaucoma 18/24. Baseline 961a42ceb40e5a8882fd27baad31eddadb3db230.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 19–20 control all five three-mark items. CSV indices 156–160 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| HAQ leaf and item | K | P | Scope and evidence |
+|---|---|---|---|
+| 19 V3 `oph-glaucoma-pseudoexfoliation` | 10, 250–251 | 16, 715–716 | Syndrome and secondary glaucoma. PMC10442753. |
+| 19 V4 `oph-glaucoma-optical-iridectomy` | 6, 135 and 26, 607 | 12, 463 | Parsons for corneal scar context only. Optical aperture and patient selection from K and Vajpayee et al. PMID 10336025. |
+| 20 V5 `oph-glaucoma-disc` | 10, 230–232 | 16, 685–686, 696 | Read “Optical Disc” as optic disc. Feb 2017 NTRUHS SAQ extension. |
+| 20 V6 `oph-glaucoma-fields` | 10, 233–234 | 16, 686–687, 691 | Jul 2018 NTRUHS and Jun 2025 supplementary KNRUHS SAQ history. |
+| 20 V5 repeated `oph-uvea-bombe-vsaq-1` | 8, 156–157 and 10, 241, 249 | 14, 548 and 16, 708–709 | Iris bombé definition and causes. Nov 2020 supplementary NTRUHS SAQ history. Distinct from the Uvea SAQ. |
+
+Commercial review pending. Original prose and six new figures. No clearance claimed.
+
+Technical checks · Extended existing VSAQ group before references. Preserved repeated printed number 5 and unique reserved IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 162 unique questions, prior 157 objects identical. 170 distinct HTML IDs. Verified marks, order, annotation IDs, references and six rendered SVGs at 350 px. Read-only ENT model 1528b5c7ff06700e051d984d4f15941495f3bffb imported 101 entries. Physical-device and release integration checks pending.
+
+Next **Chapter 8 VSAQ 6 (second printed 6) — Glaukomflecken** (`oph-glaucoma-flecks`, HAQ leaf 20). Continue the existing VSAQ group.
+
 ## 31 December 2026 IST · Glaucoma SAQs 7–9 and VSAQs 1–2
 
-Current checkpoint. 157/339 draft answers from 338 source questions, 182 remaining. 11 LAQs, 70 SAQs, 76 VSAQ group entries. 150 SVGs and 30 tables. Chapters 1–7 drafted. Glaucoma 13/24. Baseline e2f7e48823689f68b61221fa474817bcc890e974.
+Earlier checkpoint. 157/339 draft answers from 338 source questions, 182 remaining. 11 LAQs, 70 SAQs, 76 VSAQ group entries. 150 SVGs and 30 tables. Chapters 1–7 drafted. Glaucoma 13/24. Baseline e2f7e48823689f68b61221fa474817bcc890e974.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 19 controls all five items. CSV indices 151–155 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
