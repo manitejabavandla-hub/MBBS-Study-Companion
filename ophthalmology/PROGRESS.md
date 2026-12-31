@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Glaucoma A1 and Diseases of Vitreous SAQs 1–2, VSAQs 1–2
+
+Current checkpoint. 172/339 draft answers from 338 source questions, 167 remaining. 11 LAQs, 72 SAQs, 89 VSAQ group entries. 166 SVGs and 30 tables. Chapters 1–8 drafted. Chapter 9 has 4/6. Baseline 6c43f4f4814a43540ce8c7aa85537986dd07db51.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 20–21 determine order and categories. CSV indices 166–170 (zero-based) crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| HAQ leaf and item | K | P | Scope and evidence |
+|---|---|---|---|
+| 20 V A1 `oph-glaucoma-deep-chamber` | 4, 40 and 9, 217 and 10, 226 and 23, 503 | 15, 645 and 16, 720 | Apr 2026 Suppl Part-I KNRUHS. Causes and open globe precautions (EyeWiki). |
+| 21 S1 `oph-vitreous-haemorrhage` | 11, 259–261 | 17, 822–827 | Feb 2016 NTRUHS. Causes and management. Indian J Ophthalmol PMID 36588205, AAO retinal breaks guidance and EyeWiki for urgent assessment and vitrectomy. |
+| 21 S2 `oph-vitreous-pars-planitis` | 8, 161 | 14, 553–554 | Jan 2024 KNRUHS. SUN criteria PMC8634775 distinguish idiopathic pars planitis from associated intermediate uveitis. EyeWiki for current management. |
+| 21 V1 `oph-vitreous-opacities` | 11, 259–260 | 17, 817–818 | Types and examples, urgent retinal warning. |
+| 21 V2 `oph-vitreous-asteroid` | 11, 260 | 17, 817–818 | Appearance, distinction from settling crystals and treatment. PMC10290459. |
+
+Commercial review pending. Six new original diagrams and independent prose. No clearance claimed.
+
+Technical checks · Glaucoma 24/24 (2 LAQs, 9 SAQs and 13 VSAQs) checked against HAQ leaves 18–20 including both repeated numbers and added A1. Verified Chapter 9 sequence, marks, reserved IDs, HTML structure, annotation identities and reference sections. Rendered all 33 Glaucoma SVGs and six Vitreous SVGs at 350 px. 181 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 172 unique answers with all 167 previous objects unchanged. Read-only ENT model 4a7fbda2b9739232e8e0e68a7b2a245ba31e0f45 imported 109. Physical-device and release integration checks pending.
+
+Next **Chapter 9 VSAQ 3 — Synchysis scintillans** (`oph-vitreous-synchysis`, HAQ leaf 21). Keep VSAQ 4 separate from SAQ 1 using `oph-vitreous-haemorrhage-vsaq-1`.
+
 ## 31 December 2026 IST · Glaucoma VSAQs 6 (second occurrence) to 10
 
-Current checkpoint. 167/339 draft answers from 338 source questions, 172 remaining. 11 LAQs, 70 SAQs, 86 VSAQ group entries. 160 SVGs and 30 tables. Chapters 1–7 drafted. Glaucoma 23/24. Baseline fea562373608c1fea0b54a65c31c978238f2723f.
+Earlier checkpoint. 167/339 draft answers from 338 source questions, 172 remaining. 11 LAQs, 70 SAQs, 86 VSAQ group entries. 160 SVGs and 30 tables. Chapters 1–7 drafted. Glaucoma 23/24. Baseline fea562373608c1fea0b54a65c31c978238f2723f.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 20 sets the order and VSAQ category. All five carry the standard 3 marks. No parent-topic exam dates assigned. CSV indices 161–165 (zero-based) crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
