@@ -2,7 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 08 first three entries
+## Current checkpoint · 31 December 2026 · Chapter 08 entries 4–6
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · cb702cf2150edb540b2d052fc7fae192ad874661 verified by remote readback. Parent f1a46ad4e19c42687ada8afdad10a791e23bf9e9.
+Reader, main, ENT and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 3dd455a1b9dbc1ac554deaa2b554b375e2968359, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Prior handover and release baseline retained.
+
+HAQ PDF 12 second numbering group 2–4. SAQ summaries 6–7 retained with explicit 7-mark answers. Printed pages (PDF pages) in SRB’s Manual of Surgery 6th and Bailey & Love’s Short Practice of Surgery 28th (2023). Historical details below are compilation attributions only, original papers unverified.
+
+- p1-08-saq2b thoracic outlet syndrome. SRB 415–417 (427–429), Bailey 1008–1009 (1029–1030) cervical rib and 1047–1048 (1068–1069) venous obstruction. May 2024 supplementary Paper I VSAQ concerns Adson’s test specifically. Separate 3-mark section. Exclude other-paper MCQ option.
+- p1-08-saq3 digital subtraction angiography. SRB 168 (180) arterial occlusion example, Bailey 1002–1003 (1023–1024) imaging technique. No named PYQ inferred from general imaging prompts.
+- p1-08-saq4 Raynaud phenomenon. SRB 176–177 (188–189), Bailey 1024 (1045). HAQ reports April 2021 VSAQ and February 2025 colour sequence MCQ across papers. One SAQ with 3-mark core, no extra answer credit for MCQ.
+
+- <a href="https://vascular.org/your-vascular-health/vascular-conditions/thoracic-outlet-syndrome">Society for Vascular Surgery · thoracic outlet syndrome</a>
+- <a href="https://www.radiologyinfo.org/en/info/angiocath">ACR and RSNA · catheter angiography</a>
+- <a href="https://www.eular.org/document/download/1021/cb11a479-9d7a-4b7e-8020-b8cc1dc69bb8/932">EULAR · systemic sclerosis recommendations, 2023 update</a>
+
+Batch 0 chapters, 0 LAQ, 3 SAQ, 0 VSAQ, 1 SVG, 2 HTML figures, 1 table. Chapter 08 6/11. Cumulative 7/23 numbered chapters, 16 unfinished. 66/176 self-checked drafts (6/15 LAQ, 39/115 SAQ, 21/46 VSAQ), 110 legacy and 14 extra locators separately tracked. 15 SVG + 36 HTML figures, 19 tables. Earlier 16 formatting edits retained without recount. Last complete 07. Next 08 PDF 12 Q5 p1-08-saq5 aneurysms. Q6 and Q8 must be interleaved in HTML despite reader grouping.
+
+- python b15.py and node v15.cjs passed. 176 identities and prior aliases matched, first shock title unchanged, parent order and link targets retained. Parsed marks, references and figures checked. No shared nine-word sequence with corresponding legacy prose. Other 173 answers unchanged in normalised comparison.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- PyMuPDF isolated 320 px light SVG reviewed. Device layouts, themes and annotation offsets untested. Historical alias concerns pending developer review. Faculty approvals 0. Medical, commercial and integration sign-off pending. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 08 first three entries
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 4203b7ee9f7efb7bc2c9233aa243b384c11f076c verified by remote readback. Parent b3279626fc420b2bd766071239a068d9b70dd99c.
 Reader, main, ENT and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 86721349030cb700f40d3b9abe6218112bde04c5, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Prior handover and release baseline retained.
@@ -569,9 +591,9 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 1|p1-08-laq1|p1-ch8-p1-08-laq1|804ad4805fe78a74|LAQ 15 / 6|11 · 1 · SV|T2 / 6|Thromboangiitis obliterans — Cause, features, process, workup, treatment|D
 2|p1-08-saq2|p1-ch8-p1-08-saq2|438510d6dbfe7001|SAQ 6–7|11 · 2 · SV|N / 3|Acute lower limb ischaemia — Causes, findings, tests, treatment|D
 3|p1-08-saq1b|p1-ch8-p1-08-saq1b|fb126f11ff9b42db|SAQ 6–7|12 · 1b · SV|T1 / 0|Intermittent claudication|D
-4|p1-08-saq2b|p1-ch8-p1-08-saq2b|e091ce400f165303|SAQ 6–7|12 · 2b · SV|T3 / 0|Thoracic outlet syndrome|H
-5|p1-08-saq3|p1-ch8-p1-08-saq3|c2dec1d63b963049|SAQ 6–7|12 · 3 · SV|N / 0|Digital subtraction angiography|H
-6|p1-08-saq4|p1-ch8-p1-08-saq4|6767791b72efcf55|SAQ 6–7|12 · 4 · SV|T2 / 4|Raynaud phenomenon|H
+4|p1-08-saq2b|p1-ch8-p1-08-saq2b|e091ce400f165303|SAQ 6–7|12 · 2b · SV|T3 / 0|Thoracic outlet syndrome|D
+5|p1-08-saq3|p1-ch8-p1-08-saq3|c2dec1d63b963049|SAQ 6–7|12 · 3 · SV|N / 0|Digital subtraction angiography|D
+6|p1-08-saq4|p1-ch8-p1-08-saq4|6767791b72efcf55|SAQ 6–7|12 · 4 · SV|T2 / 4|Raynaud phenomenon|D
 7|p1-08-saq5|p1-ch8-p1-08-saq5|00195c988bce5ba3|SAQ 6–7|12 · 5 · SV|T2 / 3|Aneurysms and abdominal aortic aneurysm — Types, causes and mechanism, abdominal aortic features and care, complications|H
 10|p1-08-vsaq6|p1-ch8-p1-08-vsaq6|c165479f67e86be1|VSAQ 3|12 · 6 · SV|N / 5|Ainhum|H
 8|p1-08-saq7|p1-ch8-p1-08-saq7|14cb05ab5c95b48d|SAQ 6–7|12 · 7 · SV|T2 / 2|Haemangioma — Types, distinction, treatment, paired capillary vs cavernous|H
