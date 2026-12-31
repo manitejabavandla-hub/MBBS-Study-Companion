@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Uveal Tract VSAQs 1–5
+
+Current checkpoint. 107/339 draft answers from 338 source questions, 232 remaining. 7 LAQs, 50 SAQs, 50 VSAQ group entries. 82 SVGs and 20 tables. Chapters 1–5 drafted. Uveal Tract 16/23. Baseline 7af63ba6b79c869e573df688a3acba1509f787d8.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 13–14, five separate 3-mark VSAQs. CSV indices 101–105 used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| HAQ leaf and item | K | P | Scope and evidence |
+|---|---|---|---|
+| 13 V1 `oph-uvea-removal` | 8, 173 and 12, 307–308 | 33, 1465–1467 | Compare conventional procedures. Tumour precaution checked against EyeWiki and PMC3277021. Distinct from SAQ 10. |
+| 14 V2 `oph-uvea-iris-coloboma` | 8, 149–150 | 14, 604–605 | Typical inferonasal gap and associated posterior defects. PMC8302742. Aniridia MCQ excluded from frequency. |
+| 14 V3 `oph-uvea-flare` | 8, 155 | 8, 273–274 and 14, 546 | Protein scatter, slit-lamp detection and distinction from cells. PMC9811932 and SUN grading. |
+| 14 V4 `oph-uvea-pupillary-block` | 8, 156–157 | 14, 548–549 and 16, 708–709 | HAQ “occlusive” retained with standard occlusio. August 2015 NTRUHS match applies to seclusio alone. Block mechanism checked against PMC3744777. |
+| 14 V5 `oph-uvea-rubeosis` | 8, 156 and 10, 250 | 14, 589 and 16, 710 | Causes and complications, November 2020 supplementary KNRUHS VSAQ. PMC9203485. |
+
+Commercial review pending. Independent text, two comparison tables and four original figures. No clearance claimed.
+
+Technical checks · VSAQs inserted inside oph-uvea before its single final reference block. Four new SVGs rendered at 350 px and inspected. Isolated unchanged dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 107 distinct entries, all 102 prior objects unchanged. 113 unique HTML IDs. Reserved order and marks confirmed. Read-only ENT model 3dd455a1b9dbc1ac554deaa2b554b375e2968359 imported 54 entries. Device and release integration pending.
+
+Next **Chapter 6 VSAQ 6 — Causes of Red Eye** (`oph-uvea-redness`, HAQ leaf 14). Continue the existing VSAQ group.
+
 ## 31 December 2026 IST · Uveal Tract SAQs 6–10
 
-Current checkpoint. 102/339 draft answers from 338 source questions, 237 remaining. 7 LAQs, 50 SAQs, 45 VSAQ group entries. 78 SVGs and 18 tables. Chapters 1–5 drafted. Uveal Tract 11/23 including all ten SAQs. Baseline 0b6cb54531cea926b16269f9f968ab1b612a6f55.
+Earlier checkpoint. 102/339 draft answers from 338 source questions, 237 remaining. 7 LAQs, 50 SAQs, 45 VSAQ group entries. 78 SVGs and 18 tables. Chapters 1–5 drafted. Uveal Tract 11/23 including all ten SAQs. Baseline 0b6cb54531cea926b16269f9f968ab1b612a6f55.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 13, five separate 7-mark SAQs. CSV indices 96–100 used only for crosswalk. K = Khurana 6th ed., chapter 8 printed pages. P = Parsons 23rd ed., chapter 14 PDF leaves unless specified. Faculty review pending.
 
