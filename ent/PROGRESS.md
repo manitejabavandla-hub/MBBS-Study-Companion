@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-6/60 draft chapters complete, 07 ent-external-ear 7/13. 50/317 theory (0 L, 15 S, 35 V), 267 remaining. 2/9 facts, 52/326 covered, 9 SVG. Next 07 V8 traumatic drum rupture p11, exclude unrelated CSOM MCQ. No approvals.
+6/60 draft chapters complete, 07 ent-external-ear 8/13. 51/317 theory (0 L, 15 S, 36 V), 266 remaining. 2/9 facts, 53/326 covered, 9 SVG. Next 07 V9 wax management only p11. No approvals.
+
+## 31 Dec 2026 • 07 V8
+content/ent-theory a209972a73926bfdb73241f7bd5f45cac1e7e051 → 0c5897bde35e5e4c98ffb6ed35269e4b530ba340 exact remote readback. +1 V × 3, ent-external-traumatic-rupture. ENT-HAQ-12Year(3) p11 T0, no verified PYQ, exclude CSOM MCQ. No diagram or fact added.
+- Dhingra 7 ch8 Traumatic Rupture print 59/PDF74. Logan Turner 11 ch51 Middle ear injury, tympanic membrane perforation 485/PDF506. [NHSRC MO ear disorders, 2022 upload, version unclear](https://nhsrcindia.org/sites/default/files/2022-09/ENT%20Care%20for%20MO-%20Management%20of%20Common%20Ear%20Disorders.pdf#page=18) causes. [CMAJ 2024 clinical review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10833100/) referral and drops.
+- Clinical self-check 2 passes including red flags, ototoxicity and follow-up. Editorial self-check 2 passes for scope, omissions and independent expression. Independent medical, rights and faculty approval pending.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage/compile fixture font licence 08ca93d 15, 50892c0 45, baseline 50, candidate 51 unique, prior parsed objects identical, 7 chapters, 9 SVG. node --test ent.test.cjs 4/4 twice after supplying missing app.js. No expected annotation shift or importer change. External click-through untested. chromium --version missing /usr/lib/chromium/chromium so clipping and narrow views untested. AGENTS.md, HANDOVER.md and ent/HANDOVER.md 404. Release remains behind.
 
 ## 31 Dec 2026 • 07 V6–7
 5e297d72c5442cc7e1a18ad694acdebae21b02bf → d0b8b8ded00c9f3e988993b74595fda524721b70 verified exact. +2 V × 3 marks, no facts or diagrams. Master ENT-HAQ-12Year(3) p11 both T0, no verified PYQ.
