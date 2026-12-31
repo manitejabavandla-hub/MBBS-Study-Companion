@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Uveal Tract SAQs 1–5
+
+Current checkpoint. 97/339 draft answers from 338 source questions, 242 remaining. 7 LAQs, 45 SAQs, 45 VSAQ group entries. 73 SVGs and 18 tables. Chapters 1–5 drafted. Uveal Tract 6/23. Baseline 11a803d9c823fbc58a3696c438678a443e5bc1ad.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 12–13, five separate 7-mark SAQs. CSV indices 91–95 for crosswalk only. K = Khurana 6th ed., chapter 8 printed pages. P = Parsons 23rd ed., chapter 14 PDF leaves. Faculty review pending.
+
+| HAQ leaf and item | K | P | Scope and external checks |
+|---|---|---|---|
+| 12 S1 `oph-uvea-classification` | 149–151, 159–161 | 540–542, 557–559 | Classification and acute iridocyclitis management principles. SUN PMC8935739, EyeWiki acute anterior uveitis. |
+| 12 S2 `oph-uvea-granulomatous` | 151–154, 156, 159–160 | 540–545, 557–559 | Granulomatous pattern, causes, nodules and treatment. BTS ocular TB statement PMC9021811. |
+| 13 S3 `oph-uvea-anterior` | 153–160 | 546–549, 557–559 | Acute signs, targeted investigations and management of recurrent attacks. PMC2841369, PMC2855658 and EyeWiki. |
+| 13 S4 `oph-uvea-precipitates` | 154 | 540–542, 546–547 | Definition, types and distribution of KPs. Morphology interpreted with activity and other signs. PMC2855658. |
+| 13 S5 `oph-uvea-occlusio` | 156–157 | 547–549, 559 | HAQ “Occlusive pupillae” retained with standard term occlusio. Distinguished from seclusio. PMC11283770 for presentation, PMC4628996 for block, PMC7690517 for selected surgical cases. |
+
+Commercial review pending. Independent answers and eight original figures. No clearance claimed.
+
+Technical checks · New SAQ group within oph-uvea before its single reference block. Reserved IDs and order verified. Eight figures rendered at 350 px and inspected. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 97 unique entries, prior 92 objects unchanged. 103 distinct HTML IDs. Read-only ENT model 07952e44627c1cd60c3ffd6d6814d0bd3bf3d627 imported 51 entries. Device and release integration pending.
+
+Next **Chapter 6 SAQ 6 — Glaucoma in a patient with uveitis.** (`oph-uvea-glaucoma`, HAQ leaf 13). Continue the existing SAQ group.
+
 ## 31 December 2026 IST · Sclera VSAQs 1–4 and Uveal Tract LAQ 1
 
-Current checkpoint. 92/339 draft answers from 338 source questions, 247 remaining. 7 LAQs, 40 SAQs, 45 VSAQ group entries. 65 SVGs and 18 tables. Chapters 1–5 drafted. Sclera 7/7, Uveal Tract 1/23. Baseline e98349648959455857baf0ceda0d39f3e1673e3a.
+Earlier checkpoint. 92/339 draft answers from 338 source questions, 247 remaining. 7 LAQs, 40 SAQs, 45 VSAQ group entries. 65 SVGs and 18 tables. Chapters 1–5 drafted. Sclera 7/7, Uveal Tract 1/23. Baseline e98349648959455857baf0ceda0d39f3e1673e3a.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 12 controls all five prompts. CSV indices 86–90 used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
