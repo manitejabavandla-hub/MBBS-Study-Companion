@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Retina SAQs 7–11
+
+Current checkpoint. 187/339 draft answers from 338 source questions, 152 remaining. 13 LAQs, 83 SAQs, 91 VSAQ group entries. 195 SVGs and 34 tables. Chapters 1–9 drafted. Chapter 10 has 13/24. Baseline 9c4e66d90a2b18b3ac08bfa28ff32eaaeda4938c.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 22–23 set the five seven-mark SAQs. CSV indices 181–185 (zero-based) crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| HAQ leaf and item | K | P | Scope and evidence |
+|---|---|---|---|
+| 22 S7 `oph-retina-detachment` | 12, 299–302 | 17, 791–805 | Definition, classification, findings and RRD management. Feb 2017 NTRUHS and Nov 2025 KNRUHS mixed SAQ/LAQ history. NEI surgery and RCOphth gas precautions. |
+| 22 S8 `oph-retina-retinoblastoma` | 12, 303–307 | 19, 909–917 | Classical clinical stages, histology, presentation and management. Aug 2015 NTRUHS stages VSAQ. ICMR and NCI PDQ for staging work-up and care. |
+| 22 S9 `oph-retina-leukocoria` | 12, 304–307 | 19, 911–917 | White reflex differential and retinoblastoma care. Jun 2025 Suppl, Nov 2025 and Apr 2026 Suppl Part-I KNRUHS refer to the leukocoria VSAQ cluster. AAPOS, ICMR and NCI PDQ. |
+| 22 S10 `oph-retina-enucleation` | 12, 307–308 and 26, 608 | 19, 916–917 and 33, 1465–1467 | Indications, contraindications, technique. Nov 2020 Suppl NTRUHS indications VSAQ. Parsons for tumour surgery and instruments. StatPearls, EyeWiki and open-globe meta-analysis for cautions. |
+| 23 S11 `oph-foundation-retina-saq-1` | 12, 264–266 | 1, 40–41 | Ten layers from choroid to vitreous. Separate reserved SAQ identity. No parent-cluster dates assigned. |
+
+Commercial review pending. Independent prose, eight original figures and one differential diagnosis table. No clearance claimed.
+
+Technical checks · Chapter 10 order, marks, reference section, reserved IDs, annotations and HTML checked. Eight new SVGs rendered at 350 px. 197 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 187 distinct answers with all 182 previous objects unchanged. Read-only ENT model ceffd6528f179629ed378d3f5a9cd32266a09f19 imported 115. Physical-device and release integration checks pending.
+
+Next **Chapter 10 SAQ 12 — Describe Retinopathy of toxemia in pregnancy** (`oph-retina-pregnancy`, HAQ leaf 23). Continue the existing SAQ group.
+
 ## 1 January 2027 IST · Retina SAQs 2–6
 
-Current checkpoint. 182/339 draft answers from 338 source questions, 157 remaining. 13 LAQs, 78 SAQs, 91 VSAQ group entries. 187 SVGs and 33 tables. Chapters 1–9 drafted. Chapter 10 has 8/24. Baseline 370347a0f08b33a4c102c75b856f91d0a81dc519.
+Earlier checkpoint. 182/339 draft answers from 338 source questions, 157 remaining. 13 LAQs, 78 SAQs, 91 VSAQ group entries. 187 SVGs and 33 tables. Chapters 1–9 drafted. Chapter 10 has 8/24. Baseline 370347a0f08b33a4c102c75b856f91d0a81dc519.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 22 sets all five seven-mark SAQs. CSV indices 176–180 (zero-based) crosswalk only. K = Khurana 6th ed., chapter 12 printed pages. P = Parsons 23rd ed., chapter 17 PDF leaves. Faculty review pending.
 
