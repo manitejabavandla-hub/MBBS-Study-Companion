@@ -2,7 +2,43 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 06 item 3
+## Current checkpoint · 31 December 2026 · Chapter 06 items 4–6
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 43b37312377a54b6f650cbf14752cc62fb49d849 verified by remote readback. Parent 6d09e94d8d6053c145c358b15f1def52f1f87c15.
+
+Surgical infections in progress, 9/20 reader entries. Batch 0 complete chapters, 0 LAQ, 2 SAQ, 1 VSAQ, 1 SVG and 1 HTML figure, no new tables. Cumulative 5/23 chapters, 44/176 entries (4/15 LAQ, 24/115 SAQ, 16/46 VSAQ), 10 SVG instances, 23 HTML-only figures and 13 tables. 18 chapters unfinished and 132 legacy entries remain. Track 14 additional HAQ locators separately. Self-checked drafts 44, faculty approvals 0. Medical sign-off, commercial rights review and integration pending.
+
+Last full chapter 05. Next 06 Surgical infections · HAQ PDF 10 item 7 · p1-06-saq7 · surgical site infection. Verify PIRO attribution and its relation to sepsis before drafting. Preserve previous references.
+
+### Chapter 06 source map
+
+Printed pages followed by PDF pages in parentheses. SRB’s Manual of Surgery 6th ed., Surgical Infection. Bailey & Love’s Short Practice of Surgery 28th ed., CRC Press 2023, chapter 5. HAQ history is compilation metadata only. No additional exam years independently verified.
+
+- p1-06-saq4 · HAQ PDF 9 item 4. SAQ depth 7 with extractable 3-mark core because the historical cluster reports VSAQ. SRB 45–46 (57–58), Bailey 52, 56, 62 (73, 77, 83) for staphylococcal infection and drainage principles only. Used SRB and IDSA for cutaneous carbuncle specifically. Original section through interconnected pockets.
+- p1-06-vsaq5 · HAQ PDF 9 item 5. Preserve printed 3 marks separately from cellulitis. SRB 37 (49), Bailey 56–57 (77–78) for related cellulitis and lymphangitis context. CDC and NICE for treatment and reassessment.
+- p1-06-saq6 · HAQ PDF 10 item 6. Preserve printed 6 / 3 as one answer. Historical MCQ-only tag is separate from this revision prompt. SRB 60–61 (72–73), Bailey 58 (79). ICMR and CDC checked for immediate surgery, empiric therapy and directed treatment. No laboratory score used to exclude disease.
+
+- <a href="https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/">IDSA 2014 · carbuncles</a>
+- <a href="https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/cellulitis.html">CDC · streptococcal skin infection</a>
+- <a href="https://www.nice.org.uk/guidance/ng141/resources/cellulitis-and-erysipelas-antimicrobial-prescribing-pdf-66141774778309">NICE NG141 · erysipelas</a>
+- <a href="https://amrtg.icmr.org.in/section-info/9/4">ICMR 2025 · necrotising fasciitis</a>
+- <a href="https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/necrotizing-fasciitis.html">CDC · group A streptococcal necrotising fasciitis</a>
+
+
+### Formatting and validation
+
+Screened 41 previous drafts. First point-wise pass converted multi-sentence plain paragraphs of at least 85 characters to lists in 28 entries, no extra answers counted. Inline markup, single sentences and existing lists were excluded from this mechanical pass. Review remaining dense list items and inline paragraphs in subsequent passes. Test annotations for these IDs and all three new drafts.
+
+p1-01-laq1a, p1-01-laq1b, p1-01-saq2, p1-01-saq3, p1-01-saq5a, p1-01-saq5b, p1-01-saq6, p1-02-saq1, p1-02-saq3, p1-02-saq5, p1-03-saq1, p1-03-saq2b, p1-03-saq3, p1-03-saq4a, p1-03-saq4b, p1-03-saq5, p1-03-saq6, p1-04-vsaq3, p1-04-vsaq4, p1-04-vsaq6, p1-04-vsaq8, p1-04-vsaq9, p1-04-vsaq10, p1-05-saq2, p1-06-laq1, p1-06-saq3a, p1-06-saq3b, p1-06-saq3d
+
+Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18. Handover b73e5d3be593abb945d00b5c95d2737ae91478a5 reports a release incorporating the prior 41 drafts. Their answer bodies matched the pin exactly before formatting. Production not independently verified. ENT model 50892c08776aaa302b6020da09c58f35f3752609. Main d02f6489b676979e8aa37f87a232336c9beba363 and audit 87efba8f9b5d4ca19610f25c72b2119911b863a8 unchanged.
+
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs — initial isolated fixture missing app.js. Added unchanged reader copy and reran, 12/12 passed.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs — 9/9 passed on final candidate.
+- python build9.py and node v9.cjs — 176 imported identities, aliases and title keys retained against pin and parent. Prior href targets and labels preserved. First shock title retained. Compared normalised answers and marks for all 173 entries outside the batch. No nine-word matches with corresponding prior drafts in limited comparison of new answers.
+- Erysipelas moved from parent position 16 to 8 after carbuncle. Other entries retain relative order. Reader category grouping separates item 5 from 4 and 6. Within-category order unchanged. Checked compiled answer markup and references. PyMuPDF preview of isolated SVG at 310 px legible. Browser, devices, themes, stylus, bookmarks and annotation offsets untested. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 06 item 3
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 2221a220c23cd550aae553438fabcac22705c17d verified by full remote readback. Parent 3dc0201be4963abf71dda3107452cf0f3f6a7c31.
 
@@ -366,9 +402,9 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 3|p1-06-saq3b|p1-ch6-p1-06-saq3b|1e99600e579b6ec8|SAQ 6–7|9 · 3 · SV|T1 / 5|Cold abscess — A/B/C/D split, C 3m, D technique|D
 15|p1-06-vsaq3c|p1-ch6-p1-06-vsaq3c|f98498ad5baf7bd0|VSAQ 3|9 · 3 · SV|T1 / 5|Antibioma — A/B/C/D split, C 3m, D technique|D
 4|p1-06-saq3d|p1-ch6-p1-06-saq3d|e2a4021954c54440|SAQ 6–7|9 · 3 · SV|T1 / 5|Hilton’s method of abscess drainage — A/B/C/D split, C 3m, D technique|D
-5|p1-06-saq4|p1-ch6-p1-06-saq4|559196809f1ae962|SAQ 6–7|9 · 4 · SV|T1 / 6|Carbuncle — Cause and mechanism, findings, treatment|H
-16|p1-06-vsaq5|p1-ch6-p1-06-vsaq5|e9813d0a8c91c663|VSAQ 3|9 · 5 · SV|T3 / 0|Erysipelas|H
-6|p1-06-saq6|p1-ch6-p1-06-saq6|c13d009ac4730c83|SAQ 6 / 3|10 · 6 · SV|T3 / 3|Necrotising fasciitis|H
+5|p1-06-saq4|p1-ch6-p1-06-saq4|559196809f1ae962|SAQ 6–7|9 · 4 · SV|T1 / 6|Carbuncle — Cause and mechanism, findings, treatment|D
+16|p1-06-vsaq5|p1-ch6-p1-06-vsaq5|e9813d0a8c91c663|VSAQ 3|9 · 5 · SV|T3 / 0|Erysipelas|D
+6|p1-06-saq6|p1-ch6-p1-06-saq6|c13d009ac4730c83|SAQ 6 / 3|10 · 6 · SV|T3 / 3|Necrotising fasciitis|D
 7|p1-06-saq7|p1-ch6-p1-06-saq7|6f0021ecf4985c0b|SAQ 6–7|10 · 7 · SV|T3 / 2|Surgical site infection and PIRO — Verify requested PIRO attribution|H
 8|p1-06-saq8|p1-ch6-p1-06-saq8|2f0c423203644d07|SAQ 6–7|10 · 8 · SV|T2 / 3|Gas gangrene — Definition, causes, types, process, findings, diagnosis, care|H
 17|p1-06-vsaq9|p1-ch6-p1-06-vsaq9|688c6d95aa83898d|VSAQ 3|10 · 9 · SV|T3 / 3|Acute and chronic paronychia|H
