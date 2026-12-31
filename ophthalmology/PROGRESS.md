@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Uveal Tract VSAQs 6–10
+
+Current checkpoint. 112/339 draft answers from 338 source questions, 227 remaining. 7 LAQs, 50 SAQs, 55 VSAQ group entries. 86 SVGs and 20 tables. Chapters 1–5 drafted. Uveal Tract 21/23. Baseline ba093d5423af2e03593098bd3079c7094ff46c15.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 14 controls all five 3-mark prompts. CSV indices 106–110 used only for crosswalk. K = Khurana 6th ed., chapter 8 printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| Item | K | P | Scope and evidence |
+|---|---|---|---|
+| V6 `oph-uvea-redness` | 158 | 29, 1324–1330 | Causes of red eye, April 2026 Part II KNRUHS. Urgency checked against College of Optometrists referral guidance. |
+| V7 `oph-uvea-festoon` | 156 | 14, 548–549 | Focal posterior synechiae and dilatation. Component of anterior uveitis, no separate paper claim. |
+| V8 `oph-uvea-phthisis` | 157–158 | 14, 552 | Phthisis bulbi, February 2019 NTRUHS. Comfort and rehabilitation checked against PMC8862627. |
+| V9 `oph-uvea-vkh` | 169–170 | 14, 582 | VKH retained despite no named paper match. Multisystem features and early treatment checked against PMC8727674. |
+| V10 `oph-uvea-evisceration-vsaq-1` | 173 | 33, 1467 | Definition and three indications, separate from SAQ 10. June 2025 supplementary KNRUHS MCQ stem only. EyeWiki, PMC4566484 and PMC3277021. |
+
+Commercial review pending. Independent answers and four original figures. No clearance claimed.
+
+Technical checks · Extended existing VSAQs before the single chapter reference block. Four SVGs rendered at 350 px and inspected. Isolated unchanged dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 112 distinct questions, all 107 previous objects unchanged. 118 unique HTML IDs. Reserved order and marks confirmed. Read-only ENT model 4f2981e0fc9e08e3ba5afe8a285dafdbecbf0ec7 imported 58 entries. Physical device and release integration pending.
+
+Next **Chapter 6 VSAQ 11 — Pharmacological effects of atropine in the eye. Mention its uses.** (`oph-uvea-atropine`, HAQ leaf 14). Then added VSAQ A1 on three differences between granulomatous and non-granulomatous uveitis.
+
 ## 31 December 2026 IST · Uveal Tract VSAQs 1–5
 
-Current checkpoint. 107/339 draft answers from 338 source questions, 232 remaining. 7 LAQs, 50 SAQs, 50 VSAQ group entries. 82 SVGs and 20 tables. Chapters 1–5 drafted. Uveal Tract 16/23. Baseline 7af63ba6b79c869e573df688a3acba1509f787d8.
+Earlier checkpoint. 107/339 draft answers from 338 source questions, 232 remaining. 7 LAQs, 50 SAQs, 50 VSAQ group entries. 82 SVGs and 20 tables. Chapters 1–5 drafted. Uveal Tract 16/23. Baseline 7af63ba6b79c869e573df688a3acba1509f787d8.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 13–14, five separate 3-mark VSAQs. CSV indices 101–105 used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
