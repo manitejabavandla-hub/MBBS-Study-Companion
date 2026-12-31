@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-6/60 chapters complete as drafts, 07 ent-external-ear 3/13. 46/317 theory (0 L, 15 S, 31 V), 271 left. 2/9 embedded facts, 9 SVGs. 48/326 covered. Next 07 V4 foreign body in ear and management PDF p11 ***. No approvals.
+6/60 draft chapters complete, 07 ent-external-ear 5/13. 48/317 theory (0 L, 15 S, 33 V), 269 remaining. 2/9 facts, 50/326 covered, 9 SVG. Next 07 V6 aural myiasis p11. No approvals.
+
+## 31 Dec 2026 • 07 V4–5
+d8ee31c2ad61d0d774568d317cd27248b41cd255 → de58a17dd384a435a623ea1c0455baa858dc6702 exact readback. +2 V (3 marks each), +0 facts or SVG. Master p11 pdftotext -layout corrects previous summary (plain extraction omitted V4). No original paper verification.
+- V4 ent-external-otomycosis T3 **** checklist Feb 2017 NTRUHS. Dhingra 7 ch8 Otomycosis print 55/PDF70, Logan Turner 11 Otitis externa examination and treatment 508,510/PDF529,531. [Canesten Solution SmPC revised 7 June 2022](https://www.medicines.org.uk/emc/product/2209/smpc).
+- V5 ent-external-foreign-body T0 ***. Dhingra 7 ch8 Foreign Bodies of Ear 57/PDF72, Logan Turner 11 TM trauma and canal injury 485,508/PDF506,529. [CHQ paediatric emergency guideline v4 effective 11 Sep 2025](https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/foreign-body-ear) supersedes older seed irrigation advice here.
+- Clinical self-check 2/2 drum integrity, urgent battery removal, referral and aftercare. Editorial/safety self-check 2/2 scope, omissions and original wording. Indian protocol unverified. Faculty, independent medical and rights review pending.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs old pin base then new (compile with fixture font/licence) 08ca93d 15, 50892c0 45, baseline 46, candidate 48 unique. Python regex comparison 46 previous entries identical in order, matching anchors, 7 reference groups. New source links opened. node --test ent.test.cjs 4/4 twice. No expected annotation shifts. Chromium missing /usr/lib/chromium/chromium so narrow rendering and clipping untested. Release inventory behind, unchanged. AGENTS.md and root and ENT HANDOVER.md returned 404.
 
 ## 31 Dec 2026 • 07 V3 ent-external-necrotising
 50892c08776aaa302b6020da09c58f35f3752609 → 3af4eb8b76229aad52290e73421cee642aec2b28 verified by exact readback. +1 V (3 marks), +0 facts, +0 diagrams. Master PDF p11 T0 **** no verified PYQ.
