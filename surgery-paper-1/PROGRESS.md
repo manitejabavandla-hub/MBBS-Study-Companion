@@ -2,7 +2,32 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 15 numbered items complete
+## Current checkpoint · 31 December 2026 · Chapter 16 complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · dcc0315ee1c8dd7983d4aa1f3d250d48029dddfc verified by remote readback. Parent, reader, main, ENT, audit and release respectively dd402e889672104dfd86c7d783500b4b4aa40b19, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 1528b5c7ff06700e051d984d4f15941495f3bffb, 87efba8f9b5d4ca19610f25c72b2119911b863a8, c89b568e0f3d387128fe0fa22debcb6db17fc8aa. Development handover checked at b73e5d3be593abb945d00b5c95d2737ae91478a5. No live verification.
+- Batch 1 chapter, 1 LAQ, 1 SAQ, 2 VSAQs. 1 SVG, 2 HTML figures and 1 table. All four point-wise. Previous 16 formatting-only edits excluded.
+- 16/23 numbered chapters complete, 7 unfinished. 119/176 original entries redeveloped, 57 legacy. Including Chapter 14 A2 now 120/177 (12/15 LAQ, 74/115 SAQ, 34/47 VSAQ). 13 supplemental locators open including MCQ-only. 27 SVG + 68 HTML figures, 30 tables. Last complete Salivary glands. Next PDF 19 p1-17-saq1 tuberculous lymphadenitis.
+- Surgery HAQ 12 Year PDF 18 compilation dates only, no original paper verification. S = SRB’s Manual of Surgery 6th ed., B = Bailey & Love’s Short Practice of Surgery 28th ed. 2023 chapter 54. Printed pages (PDF).
+- p1-16-laq1 15/6 A anatomy, B tumour classification, C pleomorphic adenoma pathogenesis, findings, diagnosis and treatment, D complications. S 393–394,400–404,410–412 (405–406,412–416,422–424). B 831–833,838–843,846–849 (852–854,859–864,867–870). WHO 5th edition terminology, ESMO–EURACAN 2022 diagnostic approach, 2025 extracapsular review. Jan 2016 SAQ, Jan 2018 component, Jul 2019 and Feb 2025 SAQs, Apr 2026 related case. May 2024 and Jun 2025 supplementary MCQs separate.
+- p1-16-vsaq2 explicit 3 retained despite Jan 2017 SAQ history. S 396–398 (408–410), B 836–838 (857–859), AAFP 2024. Gland-preserving options.
+- p1-16-saq3 7 within 6–7. S 400,403–404 (412,415–416), B 838–840 (859–861). Jul 2017 and May 2024 supplementary VSAQ, Jul 2018 SAQ aggregate. Selected concordant asymptomatic cases may be observed per 2021 review.
+- p1-16-vsaq4 explicit 3. S 411–412 (423–424), B 833,849 (854,870). Apr 2021 cross-paper VSAQ only.
+- https://whobluebooks.iarc.who.int/structures/head-and-neck-tumours/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC9808465/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC10645744/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC12372145/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC12893219/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC2639867/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC8391156/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC10225070/
+- https://www.aafp.org/afp/2024/0600/salivary-gland-disorders
+- https://www.ncbi.nlm.nih.gov/books/NBK562247/
+- python build26 and node v26.cjs passed. 176 pin and 177 parent identities compared, 173 other answers retained. Checked marks, references, order, figures and href retention. First shock heading unchanged. HTML 1–4, reader grouping moves 3 ahead of 2. Test annotation offsets for all four.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- Isolated light SVG inspected. Themes, devices and annotation offsets untested. AI-assisted student revision notes — faculty review pending. Commercial clearance and integration pending. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 15 numbered items complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 0932476f44d1a53bb131961d79b876158f65f25e verified remotely. Parent, reader, main, ENT, audit and release respectively 5a9be78a0d3fcc6e09e75f9df5b8009655888a9f, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 9ae1f315eeffb47840913a7f7c41a8e6950f89c1, 87efba8f9b5d4ca19610f25c72b2119911b863a8, c89b568e0f3d387128fe0fa22debcb6db17fc8aa. Development handover b73e5d3be593abb945d00b5c95d2737ae91478a5. No live verification.
 - Batch 1 numbered chapter finished, 0 LAQ, 6 SAQ (7 within 6–7), 0 VSAQ. 2 SVG and 4 HTML figures. Six point-wise replacements. Earlier 16 formatting-only edits excluded.
@@ -933,10 +958,10 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-16-laq1|p1-ch16-p1-16-laq1|065504efbea69f74|LAQ 15 / 6|18 · 1 · SV|T1 / 5|Parotid anatomy, salivary tumours, pleomorphic adenoma and complications of surgery — Anatomy, tumour types, adenoma pathogenesis, findings, diagnosis and treatment, surgical complications|H
-3|p1-16-vsaq2|p1-ch16-p1-16-vsaq2|31931424eac6cec8|VSAQ 3|18 · 2 · SV|T3 / 0|Submandibular gland calculus|H
-2|p1-16-saq3|p1-ch16-p1-16-saq3|7273738126821273|SAQ 6–7|18 · 3 · SV|T1 / 4|Warthin’s tumour (adenolymphoma)|H
-4|p1-16-vsaq4|p1-ch16-p1-16-vsaq4|638df30c0f4b3430|VSAQ 3|18 · 4 · SV|T3 / 0|Frey’s syndrome|H
+1|p1-16-laq1|p1-ch16-p1-16-laq1|065504efbea69f74|LAQ 15 / 6|18 · 1 · SV|T1 / 5|Parotid anatomy, salivary tumours, pleomorphic adenoma and complications of surgery — Anatomy, tumour types, adenoma pathogenesis, findings, diagnosis and treatment, surgical complications|D
+3|p1-16-vsaq2|p1-ch16-p1-16-vsaq2|31931424eac6cec8|VSAQ 3|18 · 2 · SV|T3 / 0|Submandibular gland calculus|D
+2|p1-16-saq3|p1-ch16-p1-16-saq3|7273738126821273|SAQ 6–7|18 · 3 · SV|T1 / 4|Warthin’s tumour (adenolymphoma)|D
+4|p1-16-vsaq4|p1-ch16-p1-16-vsaq4|638df30c0f4b3430|VSAQ 3|18 · 4 · SV|T3 / 0|Frey’s syndrome|D
 
 ### 17 · Neck (9)
 
