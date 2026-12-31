@@ -2,7 +2,35 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 09 complete
+## Current checkpoint · 31 December 2026 · Chapter 10 numbered entries complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · e56a4849402af6c3e83ec4053db732b251d6b356 verified by remote readback. Parent f7581c5d91f2528f5e1eaf7dc099dd60e6acc20d.
+Reader, main, ENT and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, f12043e0d838982adcdc5ad3db51846d33565ef8, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Prior handover baseline retained.
+
+HAQ PDF 13 Q1–3 and 14 Q4–5. Printed pages (PDF pages) in SRB’s Manual of Surgery 6th and Bailey & Love’s Short Practice of Surgery 28th (2023). Exam dates below are HAQ attributions, original papers unverified. All SAQ 6–7 labels preserved with explicit 7-mark answers.
+
+- p1-10-saq1 classification, causes, features and management. SRB 241–248 (253–260), Bailey 72–73 (93–94) filarial context and 699 (720) lymphaticovenous bypass. Feb 2025 MCQ-only occurrence, retain existing app SAQ.
+- p1-10-saq2 Hodgkin lymphoma. SRB 249–252 (261–264), Bailey 792 (813) neck presentation. NCI staging and therapy. Jul 2017 SAQ.
+- p1-10-saq3 non-Hodgkin lymphoma. SRB 253–256 (265–268), Bailey 792 (813) and 1310 (1331), nodal and gut disease. NICE biopsy guidance and NCI therapy. Jan 2024 SAQ.
+- p1-10-saq4 surgical focus. SRB 244 (256) podoconiosis and 247–248 (259–260) general lymphoedema surgery. Bailey 72–73 (93–94) filarial differential only, no dedicated podoconiosis section located. WHO and https://pmc.ncbi.nlm.nih.gov/articles/PMC7857577/ for selective nodulectomy. Jan 2018 historical VSAQ, preserve a 3-mark core in the app SAQ.
+- p1-10-vsaq5 chyluria 3. SRB 256–257 (268–269), Bailey 73 (94), 1448–1449 (1469–1470) and 1452 (1473). No named exam year.
+- Next source locator PDF 14 A1 lymphadenopathy, reported Feb 2025. No individual category or marks assigned. Retain U pending verified assignment or importer support for unassigned supplementary entries without inferred marks. No new category or credit.
+
+- <a href="https://pubmed.ncbi.nlm.nih.gov/39207406/">International Society of Lymphology · 2023 consensus</a>
+- <a href="https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq">National Cancer Institute · Hodgkin lymphoma</a>
+- <a href="https://www.cancer.gov/types/lymphoma/hp/aggressive-b-cell-lymphoma-treatment-pdq">National Cancer Institute · aggressive B-cell lymphoma</a>
+- <a href="https://www.nice.org.uk/guidance/ng52">NICE NG52 · non-Hodgkin lymphoma</a>
+- <a href="https://www.who.int/teams/control-of-neglected-tropical-diseases/lymphatic-filariasis/podoconiosis-endemic-non-filarial-elephantiasis">WHO · podoconiosis</a>
+- <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7366404/">Chyluria · clinical review, 2020</a>
+
+Batch 1 numbered chapter, 0 LAQ, 4 SAQ, 1 VSAQ, 1 SVG, 5 HTML figures and 0 tables. Chapter 10 5/5 reader entries. Cumulative 10/23 numbered chapters, 13 unfinished. 81/176 self-checked drafts (7/15 LAQ, 48/115 SAQ, 26/46 VSAQ), 95 legacy and 14 extra locators tracked separately. Recount 18 SVG + 44 HTML figures, 21 tables. Earlier 16 formatting edits retained without recount. No plain paragraph over 189 characters in the 81 drafts under the local regex scan. Next numbered entry 11 HAQ PDF 14 Q1 p1-11-laq1 malignant melanoma.
+
+- python b18.py and node v18.cjs passed. 176 identities and aliases retained, first shock title unchanged, chapter order and link targets retained. Parsed marks, references and figures checked. No matching nine-word run against corresponding legacy prose. Other 171 answers unchanged in normalised comparison.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- PyMuPDF isolated light SVG inspected at 315 px. Device layouts, themes and annotation offsets untested. Prior alias concerns remain open. Faculty approvals 0. Medical, commercial and integration sign-off pending. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 09 complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 41b59791301a9bf18f54edbe9216ff2ca9a520bb verified by remote readback. Parent 279cbdbe1a8adaae26d102b58db2a7fae1320837.
 Reader, main, ENT and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 7f84dbd620dbf44059496e9768fb028c3507e7d8, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Prior handover baseline retained.
@@ -668,11 +696,11 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-10-saq1|p1-ch10-p1-10-saq1|b0ac246eb6cde465|SAQ 6–7|13 · 1 · SV|T3 / 4|Lymphoedema — Types, causes, findings, treatment|H
-2|p1-10-saq2|p1-ch10-p1-10-saq2|1ecc6bfc955da4e4|SAQ 6–7|13 · 2 · SV|T3 / 5|Hodgkin lymphoma|H
-3|p1-10-saq3|p1-ch10-p1-10-saq3|fd1cbb700e5d2db6|SAQ 6–7|13 · 3 · SV|T3 / 0|Non-Hodgkin lymphoma|H
-4|p1-10-saq4|p1-ch10-p1-10-saq4|cd0b8309e332315a|SAQ 6–7|14 · 4 · SV|T3 / 0|Endemic elephantiasis — Surgical focus|H
-5|p1-10-vsaq5|p1-ch10-p1-10-vsaq5|156faf34735e370a|VSAQ 3|14 · 5 · SV|N / 0|Chyluria|H
+1|p1-10-saq1|p1-ch10-p1-10-saq1|b0ac246eb6cde465|SAQ 6–7|13 · 1 · SV|T3 / 4|Lymphoedema — Types, causes, findings, treatment|D
+2|p1-10-saq2|p1-ch10-p1-10-saq2|1ecc6bfc955da4e4|SAQ 6–7|13 · 2 · SV|T3 / 5|Hodgkin lymphoma|D
+3|p1-10-saq3|p1-ch10-p1-10-saq3|fd1cbb700e5d2db6|SAQ 6–7|13 · 3 · SV|T3 / 0|Non-Hodgkin lymphoma|D
+4|p1-10-saq4|p1-ch10-p1-10-saq4|cd0b8309e332315a|SAQ 6–7|14 · 4 · SV|T3 / 0|Endemic elephantiasis — Surgical focus|D
+5|p1-10-vsaq5|p1-ch10-p1-10-vsaq5|156faf34735e370a|VSAQ 3|14 · 5 · SV|N / 0|Chyluria|D
 —|—|—|—|Unassigned|14 · A1 · SAQs & VSAQs|TIER 3|Enlarged nodes|U
 
 ### 11 · Skin tumours (5)
