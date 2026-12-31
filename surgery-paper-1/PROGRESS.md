@@ -2,7 +2,44 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 16 complete
+## Current checkpoint · 31 December 2026 · Chapter 17 numbered items complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 0d7af6df7585da135674f0a9d4028431c50c574c verified by remote readback. Parent, reader, main, ENT, audit and release respectively 930160137f699cf9449e2d7c3318a25edcde0ccc, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 495774a968b968f167bb45f5bb304d1cb56cfdc4, 87efba8f9b5d4ca19610f25c72b2119911b863a8, c89b568e0f3d387128fe0fa22debcb6db17fc8aa. Development handover checked at b73e5d3be593abb945d00b5c95d2737ae91478a5. No live verification.
+
+- Neck +1 chapter, +9 answers (0/8/1 LAQ/SAQ/VSAQ), +1 SVG and 2 HTML charts. Numbered chapters 17/23, six left. 129/177 (12/15, 82/115, 35/47), 128/176 legacy replaced, 48 remaining. 13 additions unresolved. 28 SVG + 70 HTML figures, 30 tables. Prior 16 formatting passes excluded from new counts. All nine point-wise.
+- Next HAQ PDF 19 chapter 18 p1-18-saq1 polycystic kidney disease.
+- HAQ PDF 19 numbered order below. Dates reflect compilation only, original papers unverified. S = SRB’s Manual of Surgery 6th, B = Bailey & Love’s Short Practice of Surgery 28th CRC 2023. Printed pages (PDF). Prefix p1-17-. 7 marks unless specified.
+- 1 saq1 nodal TB S431–434(443–446) B808–809(829–830). Apr 2021 cross-paper SAQ, Feb 2025 stages VSAQ, Jun 2025 supplementary SAQ. India adult uncomplicated sensitive disease NTEP 2HRZE/4HRE, INDEX-TB and WHO diagnostic guidance.
+- 2 vsaq2 Adson 3 marks May 2024 supplementary S417(429) B995,1008–1009(1016,1029–1030) compression context only. Seated arm at side variant PMC3101069 vs SRB raised.
+- 3 saq3a cyst and saq3b fistula S419–421(431–433) B805–806(826–827). May 2024 supplementary cyst VSAQ only, fistula bundled.
+- 4 saq4 hygroma S424–425(436–437) B805–806(826–827) Jan 2019 VSAQ.
+- 5 saq5 Ludwig S425–426(437–438) B808(829). 6 saq6a carotid body S428–429(440–441) B809–810(830–831), saq6b sternomastoid S429–430(441–442) B630(651) torticollis. No confirmed dates for 5–6.
+- 7 saq7 midline S427–429(439–441) B806–807(827–828),850(871). Jan 2015 thyroglossal fistula parent only.
+- A1 Horner’s syndrome May 2022 and Jun 2025 supplementary held U pending category and marks.
+
+Additional checks for diagnosis, treatment and anatomy
+
+- https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/5585665076Index-TB-Guidelines.pdf#page=75
+- https://ntep.in/node/624/CP-dstb-treatment-phases
+- https://tbksp.who.int/en/node/3075
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC13060691/
+- https://www.entnet.org/resource/aao-hnsf-updated-cpg-neck-mass-press-release-fact-sheet/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC7405423/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC7232443/
+- https://www.ncbi.nlm.nih.gov/sites/books/NBK482354/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC9979593/
+- https://pubmed.ncbi.nlm.nih.gov/39356257/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC2844748/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC8395831/
+- https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/Index-TB%2520Guidelines%2520-%2520green%2520colour%25202594164.pdf#page=80
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC3101069/
+
+- python build27 and node v27.cjs passed. No nine-word legacy matches within corresponding rebuilt answers. 176 pin and 177 parent identities compared, 168 other answers retained. Checked marks, references, order, figures and href retention. First shock heading unchanged. Reader grouping moves 2 after 7. Test annotation offsets for all nine.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- Isolated light SVG inspected. Themes, devices and annotation offsets untested. AI-assisted student revision notes — faculty review pending. Commercial clearance and integration pending. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 16 complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · dcc0315ee1c8dd7983d4aa1f3d250d48029dddfc verified by remote readback. Parent, reader, main, ENT, audit and release respectively dd402e889672104dfd86c7d783500b4b4aa40b19, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 1528b5c7ff06700e051d984d4f15941495f3bffb, 87efba8f9b5d4ca19610f25c72b2119911b863a8, c89b568e0f3d387128fe0fa22debcb6db17fc8aa. Development handover checked at b73e5d3be593abb945d00b5c95d2737ae91478a5. No live verification.
 - Batch 1 chapter, 1 LAQ, 1 SAQ, 2 VSAQs. 1 SVG, 2 HTML figures and 1 table. All four point-wise. Previous 16 formatting-only edits excluded.
@@ -967,15 +1004,15 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-17-saq1|p1-ch17-p1-17-saq1|985ce0b113ae5a1c|SAQ 6–7|19 · 1 · SV|T1 / 4|Tuberculous lymphadenitis — aetiopathogenesis, features, diagnosis and management — Cause and mechanism, presentation, diagnosis, therapy|H
-9|p1-17-vsaq2|p1-ch17-p1-17-vsaq2|066f2200fa6b98db|VSAQ 3|19 · 2 · SV|T3 / 0|Adson’s test|H
-2|p1-17-saq3a|p1-ch17-p1-17-saq3a|a975fabf1327b9a7|SAQ 6–7|19 · 3 · SV|T3 / 4|Branchial cyst — Separate A and B|H
-3|p1-17-saq3b|p1-ch17-p1-17-saq3b|9a6f3c8e325a2174|SAQ 6–7|19 · 3 · SV|T3 / 4|Branchial fistula — Separate A and B|H
-4|p1-17-saq4|p1-ch17-p1-17-saq4|dd336722a77b5442|SAQ 6–7|19 · 4 · SV|T3 / 4|Cystic hygroma|H
-5|p1-17-saq5|p1-ch17-p1-17-saq5|20c3b9e4dff5da12|SAQ 6–7|19 · 5 · SV|N / 4|Ludwig’s angina|H
-6|p1-17-saq6a|p1-ch17-p1-17-saq6a|96be77499ddefe15|SAQ 6–7|19 · 6 · SV|N / 0|Carotid body tumour — Separate A and B|H
-7|p1-17-saq6b|p1-ch17-p1-17-saq6b|3ee1dc990a318664|SAQ 6–7|19 · 6 · SV|N / 0|Sternomastoid tumour of infancy — Separate A and B|H
-8|p1-17-saq7|p1-ch17-p1-17-saq7|16f7837b73bf70ef|SAQ 6–7|19 · 7 · SV|T3 / 0|Enumerate midline swellings of the neck — Enumerate|H
+1|p1-17-saq1|p1-ch17-p1-17-saq1|985ce0b113ae5a1c|SAQ 6–7|19 · 1 · SV|T1 / 4|Tuberculous lymphadenitis — aetiopathogenesis, features, diagnosis and management — Cause and mechanism, presentation, diagnosis, therapy|D
+9|p1-17-vsaq2|p1-ch17-p1-17-vsaq2|066f2200fa6b98db|VSAQ 3|19 · 2 · SV|T3 / 0|Adson’s test|D
+2|p1-17-saq3a|p1-ch17-p1-17-saq3a|a975fabf1327b9a7|SAQ 6–7|19 · 3 · SV|T3 / 4|Branchial cyst — Separate A and B|D
+3|p1-17-saq3b|p1-ch17-p1-17-saq3b|9a6f3c8e325a2174|SAQ 6–7|19 · 3 · SV|T3 / 4|Branchial fistula — Separate A and B|D
+4|p1-17-saq4|p1-ch17-p1-17-saq4|dd336722a77b5442|SAQ 6–7|19 · 4 · SV|T3 / 4|Cystic hygroma|D
+5|p1-17-saq5|p1-ch17-p1-17-saq5|20c3b9e4dff5da12|SAQ 6–7|19 · 5 · SV|N / 4|Ludwig’s angina|D
+6|p1-17-saq6a|p1-ch17-p1-17-saq6a|96be77499ddefe15|SAQ 6–7|19 · 6 · SV|N / 0|Carotid body tumour — Separate A and B|D
+7|p1-17-saq6b|p1-ch17-p1-17-saq6b|3ee1dc990a318664|SAQ 6–7|19 · 6 · SV|N / 0|Sternomastoid tumour of infancy — Separate A and B|D
+8|p1-17-saq7|p1-ch17-p1-17-saq7|16f7837b73bf70ef|SAQ 6–7|19 · 7 · SV|T3 / 0|Enumerate midline swellings of the neck — Enumerate|D
 —|—|—|—|Unassigned|19 · A1 · SAQs & VSAQs|TIER 2|Horner syndrome|U
 
 ### 18 · Kidneys and ureter · Urology shared I/II (8)
