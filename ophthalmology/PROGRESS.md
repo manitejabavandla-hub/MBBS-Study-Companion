@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Lens SAQs 7–11
+
+Current checkpoint. 127/339 draft answers from 338 source questions, 212 remaining. 9 LAQs, 61 SAQs, 57 VSAQ group entries. 109 SVGs and 23 tables. Chapters 1–6 drafted. Lens 13/30, LAQ and SAQ groups complete. Baseline 4d31fdc098c4c87d64f44de4eafa6185e26424b1.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 16 governs all five seven-mark SAQs. CSV indices 121–125 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and evidence |
+|---|---|---|---|
+| S7 `oph-lens-hyphaema` | 18, 429 | 28, 1292–1293 | Definition, causes, complications and management. Three-mark core for Jan 2024 KNRUHS VSAQ. June 2025 supplementary MCQ excluded from theory count. AAO EyeWiki Hyphema and [open globe precautions](https://www.cpd-umanitoba.com/wp-content/uploads/ED-Ophthalmology-Guidelines_2021.pdf#page=36). Keep V12 separate. |
+| S8 `oph-lens-pco` | 9, 214–215 | 15, 673–675 | After-cataract with three-mark core. NTRUHS Feb 2019 and Nov 2020 supplementary, SAQ/VSAQ cluster. Moorfields laser capsulotomy patient guidance. |
+| S9 `oph-lens-immature` | 9, 188–193, 196–197 | 15, 621–626, 647–649 | Aetiology, features and management. NICE NG77 recommendations on function and biometry. Keep V3 separate. |
+| S10 `oph-lens-cortical` | 9, 187–191 | 15, 621–626 | Aetiology, symptoms and maturation. April 2026 Part II causes of cataract is related material only for S9 and S10. |
+| S11 `oph-lens-macular-tests` | 9, 197 | 15, 648 | Jan 2024 KNRUHS SAQ. Methods, interpretation and limitations. PMID 17124240 for potential vision testing. |
+
+Commercial review pending. Original prose, five new figures and one table. No clearance claimed.
+
+Technical checks · Unmodified isolated dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 127 unique questions. All prior 122 objects identical. Verified 134 distinct HTML IDs, marks, reserved Lens order, chapter references and five rendered SVGs at 350 px. Read-only ENT model 5ddf11ac474aba522313fe38292970714ba787d3 imported 71 entries. Device and release integration checks pending.
+
+Next **Chapter 7 VSAQ 1 — Crystalline lens parts (with a labelled diagram)** (`oph-lens-anatomy`, HAQ leaf 16). Start the VSAQs group inside oph-lens before references. Preserve the April 2026 Part II SAQ overlap as history.
+
 ## 31 December 2026 IST · Lens SAQs 2–6
 
-Current checkpoint. 122/339 draft answers from 338 source questions, 217 remaining. 9 LAQs, 56 SAQs, 57 VSAQ group entries. 104 SVGs and 22 tables. Chapters 1–6 drafted. Lens 8/30. Baseline 9be6bba6028786a221da1bac5e63194ab2581790.
+Earlier checkpoint. 122/339 draft answers from 338 source questions, 217 remaining. 9 LAQs, 56 SAQs, 57 VSAQ group entries. 104 SVGs and 22 tables. Chapters 1–6 drafted. Lens 8/30. Baseline 9be6bba6028786a221da1bac5e63194ab2581790.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 15–16. CSV indices 116–120 used only for crosswalk. K = Khurana 6th ed., chapter 9 printed pages. P = Parsons 23rd ed., chapter 15 PDF leaves. Faculty review pending.
 
