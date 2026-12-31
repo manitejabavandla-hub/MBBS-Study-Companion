@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Lens VSAQs 6–10
+
+Current checkpoint. 137/339 draft answers from 338 source questions, 202 remaining. 9 LAQs, 61 SAQs, 67 VSAQ group entries. 118 SVGs and 23 tables. Chapters 1–6 drafted. Lens 23/30. Baseline 8c2d4ec69428749b24e24288b717d5d7465571ee.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 17 governs all five three-mark VSAQs. CSV indices 131–135 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter 9 printed pages. P = Parsons 23rd ed., chapter 15 PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and evidence |
+|---|---|---|---|
+| V6 `oph-lens-metabolic` | 193–194 | 630–632 | Metabolic causes and osmotic mechanism. |
+| V7 `oph-lens-complicated-vsaq-1` | 194 | 628–629 | Causes and clinical features only. Separate from SAQ 4. April 2026 Part II causes of cataract is related material only for V6–7. |
+| V8 `oph-lens-phaco` | 198–199, 203–205 | 655–657 | Advantages over conventional large-incision ECCE. April 2026 supplementary Part I KNRUHS energy MCQ is related only. No theory occurrence credited. |
+| V9 `oph-lens-ecce` | 187, 201, 205 | 642, 652, 659 | Adult techniques, laser assistance and paediatric variants. FLACS review PMC10875176. |
+| V10 `oph-lens-sics` | 198–199, 202–204 | 655–656, 659 | Manual SICS principle, steps and advantages. MSICS techniques PMC13148583. April 2026 supplementary Part I KNRUHS SAQ covered early complications only. |
+
+Commercial review pending. Original text and four new figures. No clearance claimed.
+
+Technical checks · Extended the existing VSAQ group. Removed unsupported SVG font-weight before upload. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 137 unique questions with all prior 132 objects unchanged. Verified reserved order, marks, 144 unique HTML IDs, references and four rendered SVGs at 350 px. Read-only ENT model 1e3e933eb1365fb33070ab0f270ac94dc9341c4c imported 84 entries. Physical-device and release integration checks pending.
+
+Next **Chapter 7 VSAQ 11 — Materials used in manufacturing of IOLs** (`oph-lens-materials`, HAQ leaf 17). Continue the existing VSAQ group.
+
 ## 31 December 2026 IST · Lens VSAQs 1–5
 
-Current checkpoint. 132/339 draft answers from 338 source questions, 207 remaining. 9 LAQs, 61 SAQs, 62 VSAQ group entries. 114 SVGs and 23 tables. Chapters 1–6 drafted. Lens 18/30. Baseline 85917fd3948d5771a9b88d93e1d7037cf4408035.
+Earlier checkpoint. 132/339 draft answers from 338 source questions, 207 remaining. 9 LAQs, 61 SAQs, 62 VSAQ group entries. 114 SVGs and 23 tables. Chapters 1–6 drafted. Lens 18/30. Baseline 85917fd3948d5771a9b88d93e1d7037cf4408035.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 16–17 govern these three-mark VSAQs. CSV indices 126–130 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter 9 printed pages. P = Parsons 23rd ed., chapter 15 PDF leaves. Faculty review pending.
 
