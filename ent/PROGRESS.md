@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-6/60 draft chapters complete, 07 ent-external-ear 8/13. 51/317 theory (0 L, 15 S, 36 V), 266 remaining. 2/9 facts, 53/326 covered, 9 SVG. Next 07 V9 wax management only p11. No approvals.
+6/60 draft chapters complete, 07 ent-external-ear 10/13 entries. 53/317 theory (0 L, 15 S, 38 V), 264 remaining. 2/9 facts, 55/326 covered, 9 SVG. Next 07 VA1 bullous myringitis p11 then separate MA1/2 p12. No approvals.
+
+## 31 Dec 2026 • 07 V9–10
+content/ent-theory 07952e44627c1cd60c3ffd6d6814d0bd3bf3d627 → 2bb14e53d7fca6d8cdf6fe3c952f34379fde8dc7 exact content readback. +2 V × 3, no new facts or diagrams. ENT-HAQ-12Year(3) PDF 11, checklist components only, neither verified nor standalone.
+- ent-external-wax V9 T3*** KNRUHS Jan 2024 conductive loss component only. Exclude April 2026 MCQ option. Dhingra 7 Impacted wax print 56/PDF71, Logan Turner 11 Ear wax 396/PDF417. [NICE NG98 2018 §1.2](https://www.nice.org.uk/guidance/ng98/chapter/recommendations) adult electronic irrigation supersedes manual syringe technique.
+- ent-external-tympanosclerosis V10 T3** KNRUHS Apr 2026 II intact drum conductive loss component. Dhingra 7 tympanic membrane and CSOM pathology 59/74 and 76/91, Logan Turner 11 CSOM 415/436. [Cleveland Clinic clinical overview, not guideline](https://my.clevelandclinic.org/health/diseases/24265-tympanosclerosis). No Indian protocol verified.
+- Both answers self-reviewed twice for clinical accuracy, contraindications, indications and omissions, twice for focus, expression and source overlap. Independent clinical, rights and faculty review pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage + compile fixture licence/font 08ca93d 15, 50892c0 45, baseline 51 → 53 across seven chapters, all earlier question objects deep equal. node --test ent.test.cjs 4/4 twice. References appended, no annotation shift or importer change expected. Release behind. External clicks and narrow clipping untested (chromium --version missing /usr/lib/chromium/chromium). No deployment.
 
 ## 31 Dec 2026 • 07 V8
 content/ent-theory a209972a73926bfdb73241f7bd5f45cac1e7e051 → 0c5897bde35e5e4c98ffb6ed35269e4b530ba340 exact remote readback. +1 V × 3, ent-external-traumatic-rupture. ENT-HAQ-12Year(3) p11 T0, no verified PYQ, exclude CSOM MCQ. No diagram or fact added.
