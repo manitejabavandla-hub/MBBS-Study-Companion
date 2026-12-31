@@ -1,6 +1,15 @@
 # ENT theory • content/ent-theory
 
-17/60 draft chapters complete. 101/317 theory (4 L, 2 LS, 32 S, 63 V), 216 remaining. 4/9 facts, 105/326 covered, 10 SVG. Next 18 S1 anatomy of lateral nasal wall with labelled sketch PDF 19 T3 ***.
+18/60 draft chapters complete. 104/317 theory (4 L, 2 LS, 35 S, 63 V), 213 remaining. 6/9 facts, 110/326 covered, 11 SVG. Next 19 S1 nasal mucociliary transport PDF 19 T3 *** (checklist VSAQ history, printed SAQ).
+
+## 31 Dec 2026 • 18 ent-nasal-anatomy 5/5
+1528b5c7ff06700e051d984d4f15941495f3bffb → 924490c241c0f51c63a414bed80ab2dc26425ecf exact remote readback. +3 SAQs, +2 facts, +1 original labelled SVG. Checklist ENT-HAQ-12Year(3) p19 file_00000000e35892108974dfbf5f1126c2. Years below checklist only, original papers unverified. Dhingra 7 file_000000001c309211bbc0ad6adb7b3d99 and Logan Turner 11 file_00000000ca0c9210be8b5106ad165f9d printed/PDF. Web cross-check 31 Dec 2026.
+- S1 ent-nasal-lateral-wall 7 T3 *** NTR Jan 2015, KNR Jan 2024 and Apr 2026 supplementary I MCQs contextual. D23 lateral wall 149–154/164–169, LT1 nasal wall and sinuses 4–8/25–29. [NCBI anatomy](https://www.ncbi.nlm.nih.gov/sites/books/NBK544232/).
+- S2 ent-nasal-blood-supply 7 T2 ** KNR Jan 2024 LAQ and Jun 2025 supplementary VSAQ components only. D33 epistaxis 197/212, LT1 external nose 4–6/25–27 and LT3 epistaxis 23–24/44–45. [NCBI lateral nasal artery](https://www.ncbi.nlm.nih.gov/books/NBK546681/).
+- S3 ent-nasal-ostiomeatal-unit 3 / 5 T3 **** printed SAQ with MCQ-only history, KNR Apr 2026 supplementary I Q2, Jan 2024 Q8 option excluded. D23 middle meatus 150–153/165–168, LT1 infundibulum 6–8/27–29. [AAO-HNSF adult CRS surgery 2025](https://www.entnet.org/wp-content/uploads/2025/09/V7_CPG-SurgCRS_Flowchart.pdf).
+- Added T3 MCQ A1 concha bullosa within S3, KNR Jun 2025 supplementary Q8 and Apr 2026 II Q7, D23 153/168 LT radiology 669/690. A2 independent inferior concha within S1, KNR Apr 2026 supplementary I Q1, D23 150/165 LT1 5–6/26–27. No extra theory routes.
+- Academic and safety self-review twice 3/3 + 2 facts (drainage variants, plexus, CT scope), originality and scope twice 3/3 + 2 facts. Faculty, Indian pathway confirmation, rights and approval pending.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage and compile with fixture font/licence historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c 15, release 50892c08776aaa302b6020da09c58f35f3752609 45, baseline 101 → 104 unique. Previous parsed chapters deep equal, marks/order checked, 18 reference groups, no broken fragments. node --test ent.test.cjs initially ENOENT app.js then 4/4 baseline and candidate with matching dependency. No new importer change or expected annotation shift. Python XML/Pillow label bounds at 280/320/340 px passed. Chromium executable /usr/lib/chromium/chromium missing, actual clipping, mobile/tablet/print and complete external link sweep untested. Root and ent AGENTS.md and HANDOVER.md 404. Release unchanged.
 
 ## 31 Dec 2026 • 17 ent-otalgia-tinnitus 3/3
 content/ent-theory 9ae1f315eeffb47840913a7f7c41a8e6950f89c1 → 97c02b6ed966c928e75396d15bf3e9f3f1fad192 exact readback. +3 SAQ at 7, +0 facts, +0 SVG. Library ENT-HAQ-12Year(3) PDF 18 T3, printed 1,2,2. Checklist only, papers unverified. Dhingra 7 and Logan Turner 11 printed/PDF, guidance checked 31 Dec 2026.
