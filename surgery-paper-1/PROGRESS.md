@@ -2,7 +2,31 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 07 items 1–2
+## Current checkpoint · 31 December 2026 · Chapter 07 complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 59dc16351c997e1e6de31a5b61cab92ab5827a9f verified by remote readback. Parent c1635ffd673097df3f463b37a3e4eb6a1ad78884.
+Reader, main, ENT and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 07952e44627c1cd60c3ffd6d6814d0bd3bf3d627, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Previous handover baseline retained.
+
+HAQ PDF 11 items 3–5. Retained SAQ 6–7 summaries with explicit 7-mark answer depth. Printed pages followed by PDF pages for SRB’s Manual of Surgery 6th and Bailey & Love’s Short Practice of Surgery 28th (2023).
+
+- p1-07-saq3 pressure sore and skin care. SRB 22–23 (34–35), Bailey 34–35 and 685–686 (55–56 and 706–707), staging and reconstruction. Parent ulcer classification occurrences do not establish standalone PYQs.
+- p1-07-saq4 Marjolin ulcer. SRB 24, 233–234, 283–284 (36, 245–246, 295–296), Bailey 652 and 1040 (673 and 1061), scar malignancy and chronic ulcer biopsy. HAQ reports Jan 2019 NTRUHS VSAQ, original paper unverified. Separate 3-mark core within SAQ.
+- p1-07-saq5 larval therapy. SRB 20 (32) biological debridement. Bailey 34–35 (55–56) general debridement only, no dedicated larval passage located. Procedure precautions and trial outcomes below. No exam year claimed.
+
+- <a href="https://npiap.com/resource/resmgr/online_store/npiap_pressure_injury_stages.pdf">National Pressure Injury Advisory Panel · staging</a>
+- <a href="https://www.nice.org.uk/guidance/cg179/chapter/Recommendations">NICE CG179 · pressure ulcer care</a>
+- <a href="https://dermnetnz.org/topics/marjolin-ulcer">DermNet · Marjolin ulcer</a>
+- <a href="https://wounds-uk.com/wp-content/uploads/2023/02/5009c7d84feb00461bf47406ec96cd65.pdf">Wounds UK · larval therapy precautions</a>
+- <a href="https://pubmed.ncbi.nlm.nih.gov/19304577/">VenUS II · 2009</a>
+
+Batch 1 chapter finished, 0 LAQ, 3 SAQ, 0 VSAQ, 1 branching HTML figure and 1 SVG. Cumulative 7/23 numbered chapters, 16 remaining. 60/176 self-checked drafts (5/15 LAQ, 34/115 SAQ, 21/46 VSAQ), 116 legacy and 14 extra locators separately tracked. 13 SVG + 33 HTML figures, 16 tables. Prior formatting pass 16 retained without recount. Next 08 PDF 11 item 1 p1-08-laq1 thromboangiitis obliterans 15/6.
+
+- Isolated python b13.py and node v13.cjs passed. All 176 identities, titles, prior aliases and existing links retained. All five chapter answers in HAQ order, parsed references and figures checked. Reader grouping may move Q2. Shock heading unchanged. No shared nine-word sequence found against matching legacy prose.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- PyMuPDF isolated light SVG render inspected. Device widths, dark mode, annotation offsets and live reader untested. Historical markup and alias concerns remain tracked below. Faculty approvals 0. Medical review, commercial clearance and technical integration pending.
+
+## Historical checkpoint · 31 December 2026 · Chapter 07 items 1–2
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 318871f2941416a081c3d9616d9a59171e390bac verified remote. Parent 58d2757af47dd4d20dc58a0565984d97971a8518.
 Reader, main, ENT model and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, a209972a73926bfdb73241f7bd5f45cac1e7e051, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Previous release and handover baseline retained.
@@ -512,9 +536,9 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 ---|---|---|---|---|---|---|---|---
 1|p1-07-laq1|p1-ch7-p1-07-laq1|991cbe2af1e5f33c|LAQ 15|11 · 1 · LSV|T2 / 4|Ulcer classification, diabetic foot and Amit Jain’s classification — Definition and types, diabetic foot mechanism, presentation, tests, care, Amit Jain classification 3m|D
 5|p1-07-vsaq2|p1-ch7-p1-07-vsaq2|affd101ff41c8a38|VSAQ 3|11 · 2 · LSV|T1 / 0|Trophic ulcer|D
-2|p1-07-saq3|p1-ch7-p1-07-saq3|e18ad7615afc715c|SAQ 6–7|11 · 3 · LSV|T3 / 0|Pressure sore and skin care|H
-3|p1-07-saq4|p1-ch7-p1-07-saq4|8eb50d67b07c29cf|SAQ 6–7|11 · 4 · LSV|T3 / 5|Marjolin’s ulcer|H
-4|p1-07-saq5|p1-ch7-p1-07-saq5|d613067c54bb8c79|SAQ 6–7|11 · 5 · LSV|N / 0|Maggot therapy|H
+2|p1-07-saq3|p1-ch7-p1-07-saq3|e18ad7615afc715c|SAQ 6–7|11 · 3 · LSV|T3 / 0|Pressure sore and skin care|D
+3|p1-07-saq4|p1-ch7-p1-07-saq4|8eb50d67b07c29cf|SAQ 6–7|11 · 4 · LSV|T3 / 5|Marjolin’s ulcer|D
+4|p1-07-saq5|p1-ch7-p1-07-saq5|d613067c54bb8c79|SAQ 6–7|11 · 5 · LSV|N / 0|Maggot therapy|D
 
 ### 08 · Arterial diseases and vascular lesions (11)
 
