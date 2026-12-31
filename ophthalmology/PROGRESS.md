@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Vitreous VSAQs 3–4 and Retina LAQs 1–2, SAQ 1
+
+Current checkpoint. 177/339 draft answers from 338 source questions, 162 remaining. 13 LAQs, 73 SAQs, 91 VSAQ group entries. 177 SVGs and 32 tables. Chapters 1–9 drafted. Chapter 10 has 3/24. Baseline 5f603123a946c872eb42544baef60dce2979adb9.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 21–22 determine order and categories. CSV indices 171–175 (zero-based) used for crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| HAQ leaf and item | K | P | Scope and evidence |
+|---|---|---|---|
+| 21 V3 `oph-vitreous-synchysis` | 11, 260 | 17, 818 | Synchysis scintillans, corrected spelling as in the HAQ heading. |
+| 21 V4 `oph-vitreous-haemorrhage-vsaq-1` | 11, 260–261 | 17, 822–824 | Causes and exactly three complications. Feb 2016 NTRUHS SAQ topic history. Separate from S1. Indian J Ophthalmol PMID 36588205. |
+| 21 L1 `oph-retina-diabetic` | 12, 277–282 | 17, 748–760 | Proliferative disease, all five subparts. HAQ “ETDR” interpreted as ETDRS. ASRS grading, AIOS and VRSI referral consensus, NICE NG242. HAQ cluster Feb 2016 and Feb 2019 NTRUHS, Jun 2025 Suppl and Apr 2026 Suppl Part-I and Part-II KNRUHS includes SAQ variants. |
+| 21 L2 `oph-retina-hypertensive` | 12, 273–276 | 17, 743–747 | All three subparts. Jan 2015 NTRUHS history was an SAQ. Retain HAQ LAQ placement. NICE NG136 and BIHS PMC10539169 distinguish referral from inpatient BP management. |
+| 22 S1 `oph-retina-crao` | 12, 269–270 | 17, 768–770 | Causes, features, differential and treatment. AHA stroke pathway, NHS giant cell arteritis guidance, THEIA PMID 41109232 and TenCRAOS PMID 41604638. No cherry-red spot cluster dates assigned. |
+
+Commercial review pending. Independent prose and eleven new diagrams. No clearance claimed.
+
+Technical checks · Vitreous 6/6 (2 SAQs, 4 VSAQs) checked against HAQ leaf 21. Retina sequence, marks, reserved IDs, HTML, annotation identities and reference sections checked. All 17 SVGs in these chapters rendered at 350 px. Corrected an unsupported opacity attribute before upload. 187 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 177 distinct questions with all 172 previous objects unchanged. Read-only ENT model 90449dcb6c74b42290a427fe1a16f4de14b9df5c imported 112. Physical-device and release integration checks pending.
+
+Next **Chapter 10 SAQ 2 — Describe central retinal vein occlusion (CRVO) — aetiology, pathogenesis, clinical features, differential diagnosis and treatment** (`oph-retina-crvo`, HAQ leaf 22). Continue the existing SAQ group.
+
 ## 1 January 2027 IST · Glaucoma A1 and Diseases of Vitreous SAQs 1–2, VSAQs 1–2
 
-Current checkpoint. 172/339 draft answers from 338 source questions, 167 remaining. 11 LAQs, 72 SAQs, 89 VSAQ group entries. 166 SVGs and 30 tables. Chapters 1–8 drafted. Chapter 9 has 4/6. Baseline 6c43f4f4814a43540ce8c7aa85537986dd07db51.
+Earlier checkpoint. 172/339 draft answers from 338 source questions, 167 remaining. 11 LAQs, 72 SAQs, 89 VSAQ group entries. 166 SVGs and 30 tables. Chapters 1–8 drafted. Chapter 9 has 4/6. Baseline 6c43f4f4814a43540ce8c7aa85537986dd07db51.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 20–21 determine order and categories. CSV indices 166–170 (zero-based) crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
