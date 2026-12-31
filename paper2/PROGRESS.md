@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**31 December 2026 · content/surgery-paper-ii · Liver · S1A and S1B**
+**1 January 2027 · content/surgery-paper-ii · Liver · S2 and S3**
+
+[Content 201a54e34969235b24561be19ced856ebb2f4d06](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/201a54e34969235b24561be19ced856ebb2f4d06) follows ledger 9800a6d3b8552fa1a159932fedc7a2131ebd551f.
 
 [Content 7f1ab134e4021cb990ef36640fc10496eeb21e86](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/7f1ab134e4021cb990ef36640fc10496eeb21e86) follows ledger 73194370e0701bb053e9f772ed3121a53c5dc7cd.
 
@@ -57,22 +59,45 @@ AI-assisted student revision notes — faculty review pending
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
 |Chapters|32|0|11 of 32|
-|Imported entries|367|2 replacements|171 of 371|
-|Distinct indexed targets|363|2|165 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 2 / 0|12 / 150 / 9|
+|Imported entries|367|2 replacements|173 of 371|
+|Distinct indexed targets|363|2|167 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 2 / 0|12 / 152 / 9|
 |Reuse entries within Paper II|4|0|2 of 4 independently rewritten|
-|Answer SVGs|132|1 new drawing|76|
-|Classification trees / flow blocks|240 / 214|4 / 1|74 / 20|
+|Answer SVGs|132|1 new drawing|77|
+|Classification trees / flow blocks|240 / 214|0 / 1|74 / 21|
 |Tables|0|0|13|
-|Imported chapter reference sections|32|1 updated|171 answers mapped in 12 chapters|
+|Imported chapter reference sections|32|1 updated|173 answers mapped in 12 chapters|
 
-**Remaining** — 21 unfinished chapters. 198 primary targets (6/188/4) and two linked SAQ entries remain, 200 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 21 unfinished chapters. 196 primary targets (6/186/4) and two linked SAQ entries remain, 198 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
 **Last completed chapter** — [Gallbladder and pancreas](biliary.html) 21/21. Earlier chapters include peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 35 PDF 40, [pyogenic liver abscess S2](liver.html#S2), p2-12-S2, index 168, reader 172. Cover causes, presentation, investigations and treatment, then S3 amoebic abscess including complications and 15/6 variants. Retrospective review must include short points and selective highlighting across all earlier answers.
+**Next** — Chapter 35 PDF 40 position 5, [hydatid cyst of the liver S4](liver.html#S4), p2-12-S4, index 170, reader 174. Check current stage-specific care and independent diagram design against the audit findings, then S5 hepatocellular carcinoma. Retrospective review must include concise points and selective highlighting for all earlier answers.
 
 **Integration hold** — The manifest expects 367. The candidate imports 371 (18 LAQ, 340 SAQ, 13 VSAQ), 367 primary and four reuse entries. The unchanged index has 367 links to 363 destinations. Developer to reconcile four unindexed A1 routes (upper GI, intestine, hernia and peritoneum), mixed order and the manifest before repinning. Preserve every existing route.
+
+## Liver · chapter 35 · PDF 40 · positions 3–4
+
+Four of twelve indexed liver entries now drafted. The additional A1 is pending outside that count. Both new drafts are primary SAQs without a printed vignette, CQ, OR or mark subdivision. Source and reader order agree. Rechecked the three SHA-256 values in the chapter 34 register. No new head or competing branch PR seen at comparison. Reader and source pins in the revisions table still apply. ENT model 4a7fbda2b9739232e8e0e68a7b2a245ba31e0f45 supersedes 495774a968b968f167bb45f5bb304d1cb56cfdc4 for comparison only.
+
+### 3 · [S2](liver.html#S2) · p2-12-S2 · index 168 · reader 172
+
+- Pyogenic liver abscess ★★★★. Lowest priority, no recorded 2015–26 appearance. Seven marks denote reader depth. Covered bacterial routes, findings, cultures, imaging, sepsis, antimicrobial selection, drainage and correction of biliary obstruction.
+- SRB 6th ch 11 pyogenic liver abscess pp 593–594 (PDF 605–606). Bailey & Love 28th ch 69 infective conditions p 1209 (PDF 1230). [Pyogenic liver abscess](https://pmc.ncbi.nlm.nih.gov/articles/PMC6490642/), [Indian critical care guidance 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11369928/), [management review 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8040501/) and [Surviving Sepsis Campaign 2026](https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026).
+- Hold fixed empirical duration and universal size thresholds. Local susceptibility, drainage adequacy and clinical response require review.
+
+### 4 · [S3](liver.html#S3) · p2-12-S3 · index 169 · reader 173
+
+- Amoebic liver abscess tier 1 ★★★★. Printed 15/6 variants retained. NTRUHS Jul 2019 amoebiasis SAQ association, KNRUHS May 2022 complications SAQ and Jun 2025 supplementary VSAQ. No inference that the essay itself appeared in those years. Six-mark core, distinct three-mark complications list and longer extension covering pathogenesis, presentation, investigation, treatment and rupture. Original anterior schematic and one causal flow.
+- SRB 6th ch 11 amoebic liver abscess pp 589–593 (PDF 601–605). Bailey & Love 28th ch 6 amoebiasis pp 66–68 (PDF 87–89, chapter opening confirmed from contents). [Indian guidance 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11369928/), [management review 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8040501/), [update 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10989314/), [intervention review 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9453321/), [metronidazole label](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=71f5ce2f-17f8-45fc-b27d-2bf982591ab3) and [paromomycin label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a725f022-ec3c-430d-8021-96c861b9893c).
+- Held the differing SRB p 591 regimen and routine drainage language. The uncomplicated adult example follows the published review and label ranges, with a ten-day tissue course within Indian guidance. Reassessment at 48–72 hours is not an automatic drainage order. Faculty to confirm local dosing, availability of luminal therapy and referral pathways.
+
+### Validation and remaining holds
+
+- python3 review.py found balanced articles, 36 and 70 single-sentence points, no nine-word matches in the sampled book sections or legacy chapter after revision. Limited comparison only. python3 narrow.py checked 320-wide text bounds. python3 draw.py rendered 320 and 660 widths. Adjusted arrow tips and checked narrow labels.
+- node quick.cjs and node check.cjs compare isolated source and compiled content, references, sanitisation, strong emphasis, metadata and ledger. 371 entries, 47 groups, 367 unchanged index links to 363 targets, 928 local links and four reuses. Two answer bodies and marks plus one reference article changed. All 371 ledger rows matched.
+- NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa NOTES_ROOT=$PWD/$d node --test reader/app/{content,ent,notes-release}.test.cjs passed 12/12 on ../bowel/pin, 11/12 before and after using pinned Paper I. Only the existing 371 versus 367 release inventory failure. NOTES_ROOT=$PWD/$d node --test reader/app/content.test.cjs passed 5/5 before and after. Separate ../candidate main fixture 0/5 on Paper I font-weight.
+- Ink may shift on reflow. Device, theme, Liquid Glass, handwriting, stylus, Android, enlarged text and sync checks outstanding. Technical integration held. Faculty and retrospective reviews pending for both IDs. Commercial rights unassessed. No deployment or final handover.
 
 ## Liver · chapter 35 · PDF 40–41
 
@@ -718,7 +743,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix, rectum, hernia, peritoneum, biliary and liver differ from this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|495774a968b968f167bb45f5bb304d1cb56cfdc4|Markup and tracking example only. Newer checkpoint reports 104 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|4a7fbda2b9739232e8e0e68a7b2a245ba31e0f45|Markup and tracking example only. Newer checkpoint reports 109 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -812,7 +837,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |09|[hernia.html](hernia.html)|115–135 + unindexed A1|1/21/0|22|9|22|32 / 35–36|
 |10|[peritoneum.html](peritoneum.html)|136–144 + unindexed A1|0/8/2|10|2|10|33 / 37|
 |11|[biliary.html](biliary.html)|145–165|2/12/7|21|7|21|34 / 38|
-|12|[liver.html](liver.html)|166–177|0/12/0|12|3|2|35 / 40|
+|12|[liver.html](liver.html)|166–177|0/12/0|12|3|4|35 / 40|
 |13|[spleen.html](spleen.html)|178–183|0/6/0|6|1|0|36 / 41|
 |14|[miscellaneous.html](miscellaneous.html)|184–192|0/9/0|9|2|0|37 / 41|
 |15|[operative.html](operative.html)|193–206|0/14/0|14|5|0|38 / 42|
@@ -1070,8 +1095,8 @@ The source column holds the PDF page, sequence and original number when verified
 |---:|---:|---:|---|---|---|---|---|---|---|
 |166|1|1|S1A|p2-12-S1A|cf2bc7b51bf02e6a|SAQ|7|40 / 1 / S1A|D|
 |167|2|2|S1B|p2-12-S1B|39b383e45f8757ce|SAQ|15 / 6|40 / 2 / S1B|D|
-|168|3|3|S2|p2-12-S2|3d99a7520b53fe71|SAQ|6–7|40 / 3 / S2|P|
-|169|4|4|S3|p2-12-S3|045ad52f3184d6fa|SAQ|6–7|40 / 4 / S3|P|
+|168|3|3|S2|p2-12-S2|3d99a7520b53fe71|SAQ|7|40 / 3 / S2|D|
+|169|4|4|S3|p2-12-S3|045ad52f3184d6fa|SAQ|15 / 6|40 / 4 / S3|D|
 |170|5|5|S4|p2-12-S4|6957922f9f6c6ed8|SAQ|6–7|40 / 5 / S4|P|
 |171|6|6|S5|p2-12-S5|6377005ebd4416fd|SAQ|6–7|40 / 6 / S5|P|
 |172|7|7|S6|p2-12-S6|3b9042637f057054|SAQ|6–7|40 / 7 / S6|P 3m|
