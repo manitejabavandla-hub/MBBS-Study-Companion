@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-14/60 draft chapters complete. 93/317 theory (4 L, 2 LS, 24 S, 63 V), 224 remaining. 4/9 facts, 97/326 covered, 10 SVG. Next 15 S1 evaluation of a deaf child PDF 18 T0.
+15/60 draft chapters complete. 95/317 theory (4 L, 2 LS, 26 S, 63 V), 222 remaining. 4/9 facts, 99/326 covered, 10 SVG. Next 16 S1 types of hearing aids PDF 18 T3. Distinguish MCQ provenance from SAQ target.
+
+## 31 Dec 2026 • 15 ent-deaf-child 2/2
+content/ent-theory e91a75605419591b34f78031c38b2836fb5da5d3 → 1e7226165bb79a96a02882f654f59cfa3908f55e verified exact readback. +2 SAQ (7 each), +0 facts, +0 SVG. ENT-HAQ-12Year(3) PDF 18 both T0, no verified paper attribution. Dhingra 7 and Logan Turner 11 printed/PDF. Guidance checked 31 Dec 2026.
+- S1 ent-child-hearing-evaluation D ch19 assessment 131–133/146–148, LT ch40 behavioural tests 383/404 and ch62 investigation 591–592/612–613. [ASHA hearing loss in children, living portal](https://www.asha.org/practice-portal/clinical-topics/hearing-loss-in-children).
+- S2 ent-neonatal-hearing-screen D ch19 infant testing 132–133/147–148, LT ch40 newborn screening 383/404 and ch62 screening 590/611. [IAP 2017](https://pubmed.ncbi.nlm.nih.gov/28607211/) and [ASHA with JCIH 2019](https://www.asha.org/practice-portal/professional-issues/newborn-hearing-screening/). Separate IAP immunisation timing from JCIH one-month aim.
+- Two editorial passes, academic and safety self-check 2/2, scope and original expression 2/2. No reproduced assets. Faculty, commercial rights and release review pending.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs candidate (parsePage + compile fixture font/licence) historical 08ca93d3 15, release 50892c08 45, baseline 93 → 95. First 14 parsed chapters deep equal, unique IDs, matched anchors, internal fragments checked, 15 references groups. No expected annotation shift. node --test ent.test.cjs 4/4 baseline and candidate after supplying missing reader app.js locally. Root and ent AGENTS.md and HANDOVER.md 404. chromium --version missing /usr/lib/chromium/chromium, Python weasyprint unavailable. Narrow clipping and full link sweep unverified. No new importer changes needed. Existing category caveats remain. Release pin and inventory unchanged.
 
 ## 31 Dec 2026 • 14 ent-ear-tumours 6/6
 ed6a6ebb04d2cc253922af24c7315ac389018480 → 104ef5c7dc0f970ab0d8a0fbdc21199a14100616 +3 V → d475970e81fc5a467e837de786d16296bc1ccdf0 +3 V. Exact remote readbacks. No new SVG or facts. ENT-HAQ-12Year(3) PDF 17, checklist only, no independent paper verification. Dhingra 7 and Logan Turner 11 printed/PDF pages. External checks 31 Dec 2026.
