@@ -2,9 +2,31 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Lens VSAQs 16–17 and Glaucoma LAQs 1–2, SAQ 1
+
+Current checkpoint. 147/339 draft answers from 338 source questions, 192 remaining. 11 LAQs, 62 SAQs, 74 VSAQ group entries. 136 SVGs and 26 tables. Chapters 1–7 drafted. Lens 30/30, Glaucoma 3/24. Baseline c41e885eafee3a55175416d405cd2d6dbc29f753.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 18 governs all five items. CSV indices 141–145 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and evidence |
+|---|---|---|---|
+| 7 V16 `oph-lens-lenticonus` | 9, 218 | 15, 644 | Both surfaces illustrated. For the differing textbook associations, GeneReviews NBK1207 supports anterior lenticonus as the characteristic Alport finding. No historical appearance attributed. |
+| 7 V17 `oph-lens-trauma` | 18, 430 | 28, 1294–1295 | Three-mark core and separate extension for November 2025 KNRUHS SAQ history. EyeWiki Ruptured Globe and PMC10506620 for open globe precautions and surgical timing. |
+| 8 L1 `oph-glaucoma-poag` | 10, 225, 229–239 | 16, 684–687, 691–699, 724–732 | A–E, including paired disc and field findings. Jul/Aug 2017 NTRUHS, April 2026 supplementary Part I and April 2026 Part II KNRUHS. ICMR glaucoma workflow, NICE NG81 and DailyMed timolol. |
+| 8 L2 `oph-glaucoma-acute-closure` | 10, 240–241, 244–246 | 16, 700–707 | A–D, acute attack. August 2015 and July 2019 NTRUHS. EGS 6th edition for pressure-dependent pilocarpine timing, PMC11672352 for adult acetazolamide initial dose, Royal College angle-closure guidance for definitive and fellow-eye care. DailyMed acetazolamide, timolol and mannitol safety checks. |
+| 8 S1 `oph-glaucoma-closure-mechanisms` | 10, 240–241, 248–253 | 16, 700–702, 708–717 | Primary and secondary mechanisms only. EyeWiki primary vs secondary closure and drug-associated effusions. No separate history inferred from L2. |
+
+Lens boundary check · Compared HAQ leaves 15–18 with 2 LAQs, 11 SAQs and 17 VSAQs. All 30 in order with reserved IDs, matching group marks, question-level source records and a single final reference section. Rendered all 40 Lens SVGs and checked the two tables structurally. Earlier answers unchanged.
+
+Commercial review pending. Original prose, eleven new figures and three tables. No clearance claimed.
+
+Technical checks · Started chapter oph-glaucoma. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 147 unique questions with all prior 142 objects unchanged. Verified 155 distinct HTML IDs, annotation IDs, marks, references and rendered new figures at 350 px. Read-only ENT model e91a75605419591b34f78031c38b2836fb5da5d3 imported 93 entries. Physical-device and release integration checks pending.
+
+Next **Chapter 8 SAQ 2 — Write about buphthalmos (congenital / infantile glaucoma) — clinical features and management** (`oph-glaucoma-congenital`, HAQ leaf 18). Continue the existing SAQ group.
+
 ## 31 December 2026 IST · Lens VSAQs 11–15
 
-Current checkpoint. 142/339 draft answers from 338 source questions, 197 remaining. 9 LAQs, 61 SAQs, 72 VSAQ group entries. 125 SVGs and 23 tables. Chapters 1–6 drafted. Lens 28/30. Baseline dac13fd02695a53e5bbe1b20d3e570fba5f5b53b.
+Earlier checkpoint. 142/339 draft answers from 338 source questions, 197 remaining. 9 LAQs, 61 SAQs, 72 VSAQ group entries. 125 SVGs and 23 tables. Chapters 1–6 drafted. Lens 28/30. Baseline dac13fd02695a53e5bbe1b20d3e570fba5f5b53b.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 17 governs all five three-mark VSAQs. CSV indices 136–140 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
