@@ -2,7 +2,22 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 11 complete
+## Current checkpoint · 31 December 2026 · Burns Q1–3
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · ea53105d8d91054cf1c7aba3bc920189dfaf7948 read back. Parent, reader, main, ENT and audit respectively 245c27ca80026d71afdff99b33f14ab215c9a39c, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, d8dbfef5a6836c0031193aaabedcbf09ab1bc653, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Retained prior handover findings.
+- Batch 0 chapters, 1 LAQ, 1 VSAQ, 1 SAQ. 1 SVG, 2 HTML figures and 1 table. All point-wise. Earlier 16 formatting-only edits unchanged.
+- Cumulative 11/23 numbered chapters complete, 12 unfinished. 89/176 answers (9/15 LAQ, 53/115 SAQ, 27/46 VSAQ), 87 legacy and 14 additions tracked separately. 20 SVG + 49 HTML figures, 24 tables.
+- Last complete chapter 11. Next PDF 15 Q4 p1-12-saq4 electrical and acid burns. Q4–7 still legacy. HTML order now 1–7. Reader groups by type so Q2 can appear last. Preserve all aliases and retest offsets for all three and navigation for the group move.
+- HAQ PDF 15 compilation dates only. No original exam papers confirmed. SRB’s Manual of Surgery 6th ed. burns printed 123–131 (PDF 135–143), Bailey & Love’s Short Practice of Surgery 28th ed. ch 46 printed 664–679 (PDF 685–700). Printed then PDF below.
+- p1-12-laq1 15 A–G including Wallace. Both ranges above. Aggregate Jul 2017, Jan 2018/2019/2020, May 2024 supplementary, Feb 2025 and Apr 2026 across formats. NSW first aid and ABA referral checked. https://aci.health.nsw.gov.au/networks/burn-injury/resources/patient-management/first-aid and https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral
+- p1-12-vsaq2 3 calculation. SRB 127 (139), Bailey 671 (692). Jan 2024 MCQ separate, May 2024 supplementary and Feb 2025 LAQ components, Apr 2026 SAQ. Q1–2 distinguish classic Parkland from ABA adult ≥20% starting estimate. https://pubmed.ncbi.nlm.nih.gov/38051821/ (2024) and historical https://www.nhm.gov.in/images/pdf/guidelines/nrhm-guidelines/stg/management-of-burns.pdf
+- p1-12-saq3 complications 7 from 6–7 group. SRB 124–126,130 (136–138,142), Bailey 665–667,673–679 (686–688,694–700). No standalone year claimed.
+- python build20 and node v20.cjs passed. 176 identities against pin and parent, 173 unaffected answers, references, marks and href retention checked. Wallace isolated light render inspected and label spacing corrected.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- Device layouts, themes, annotations untested. Prior alias issues remain. Medical faculty review, commercial clearance and integration pending. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 11 complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 31e76a4d816b8049a754029f79aa93cd78c31efc verified by remote readback. Parent 23bda572fc47d952e37ddfe7971c1dcde7b7e1f6.
 Reader, main, ENT and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 5ddf11ac474aba522313fe38292970714ba787d3, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Prior handover baseline retained.
@@ -752,9 +767,9 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-12-laq1 ← q-74a50875b67c70c4|p1-ch12-q-74a50875b67c70c4|b0260ba88adbc1be ← b0260ba88adbc1be|LAQ 15|15 · 1 · LSV|T1 / 6|Burns — Definition and types, process and immediate care, depth, Wallace area, presentation, treatment, late effects|H
-7|p1-12-vsaq2 ← q-2080983582c8f9bd|p1-ch12-q-2080983582c8f9bd|c856f35dac9f7358 ← 7af6fb6dd3900825|VSAQ 3|15 · 2 · LSV|T1 / 3|Parkland formula — Calculation|H
-2|p1-12-saq3 ← q-3f05160cf8fe5663|p1-ch12-q-3f05160cf8fe5663|847ab120b4c06279 ← 847ab120b4c06279|SAQ 6–7|15 · 3 · LSV|T2 / 0|Complications of burns|H
+1|p1-12-laq1 ← q-74a50875b67c70c4|p1-ch12-q-74a50875b67c70c4|b0260ba88adbc1be ← b0260ba88adbc1be|LAQ 15|15 · 1 · LSV|T1 / 6|Burns — Definition and types, process and immediate care, depth, Wallace area, presentation, treatment, late effects|D
+7|p1-12-vsaq2 ← q-2080983582c8f9bd|p1-ch12-q-2080983582c8f9bd|c856f35dac9f7358 ← 7af6fb6dd3900825|VSAQ 3|15 · 2 · LSV|T1 / 3|Parkland formula — Calculation|D
+2|p1-12-saq3 ← q-3f05160cf8fe5663|p1-ch12-q-3f05160cf8fe5663|847ab120b4c06279 ← 847ab120b4c06279|SAQ 6–7|15 · 3 · LSV|T2 / 0|Complications of burns|D
 3|p1-12-saq4 ← q-3a83c0529a6b001f|p1-ch12-q-3a83c0529a6b001f|5dee7fc4aa974d93 ← 5dee7fc4aa974d93|SAQ 6–7|15 · 4 · LSV|T2 / 0|Electrical and acid burns — Both injury mechanisms|H
 4|p1-12-saq5 ← q-9043d6b918df3af5|p1-ch12-q-9043d6b918df3af5|74f4cbf8e90b840a ← 74f4cbf8e90b840a|SAQ 6–7|15 · 5 · LSV|T1 / 0|Second-degree burns|H
 5|p1-12-saq6 ← q-06cc9f8be00f2d84|p1-ch12-q-06cc9f8be00f2d84|f1162c57c86ca65c ← f1162c57c86ca65c|SAQ 6–7|15 · 6 · LSV|T2 / 3|Skin grafting and Thiersch graft — Definition, types, indications, uses and split graft|H
