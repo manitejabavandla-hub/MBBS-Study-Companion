@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Lens VSAQs 11–15
+
+Current checkpoint. 142/339 draft answers from 338 source questions, 197 remaining. 9 LAQs, 61 SAQs, 72 VSAQ group entries. 125 SVGs and 23 tables. Chapters 1–6 drafted. Lens 28/30. Baseline dac13fd02695a53e5bbe1b20d3e570fba5f5b53b.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 17 governs all five three-mark VSAQs. CSV indices 136–140 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and evidence |
+|---|---|---|---|
+| V11 `oph-lens-materials` | 9, 208 | 15, 667, 670–671 | Optic and haptic materials. IOL types history excluded from this item. |
+| V12 `oph-lens-hyphaema-vsaq-1` | 9, 213 and 18, 429 | 15, 672 and 28, 1292–1293 | Definition, causes and complications only. Jan 2024 KNRUHS. AAO EyeWiki Hyphema. Separate from SAQ 7. |
+| V13 `oph-lens-pco-vsaq-1` | 9, 214–215 | 15, 673–675 | Definition, patterns and treatment. Feb 2019 and Nov 2020 supplementary NTRUHS SAQ/VSAQ cluster. Separate three-mark prompt alongside SAQ 8. Moorfields laser capsulotomy guidance. |
+| V14 `oph-lens-subluxation` | 9, 215–216 | 15, 644–645 | Acquired causes and inherited syndromes. Usual directions shown for a right eye. Zonular support review PMC8139560. |
+| V15 `oph-lens-capsulotomy` | 9, 201–203, 215 | 15, 658, 675 | Jul/Aug 2017 NTRUHS. Anterior approaches and posterior laser indication. Moorfields laser capsulotomy guidance. |
+
+Commercial review pending. Original prose and seven new figures. No clearance claimed.
+
+Technical checks · Extended the existing VSAQ group. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 142 unique questions with all prior 137 objects unchanged. Verified reserved order, marks, 149 unique HTML IDs, references and seven rendered SVGs at 350 px. Read-only ENT model ed6a6ebb04d2cc253922af24c7315ac389018480 imported 87 entries. Physical-device and release integration checks pending.
+
+Next **Chapter 7 VSAQ 16 — Lenticonus** (`oph-lens-lenticonus`, HAQ leaf 18). Follow with VSAQ 17 and validate the full Lens chapter before Chapter 8.
+
 ## 31 December 2026 IST · Lens VSAQs 6–10
 
-Current checkpoint. 137/339 draft answers from 338 source questions, 202 remaining. 9 LAQs, 61 SAQs, 67 VSAQ group entries. 118 SVGs and 23 tables. Chapters 1–6 drafted. Lens 23/30. Baseline 8c2d4ec69428749b24e24288b717d5d7465571ee.
+Earlier checkpoint. 137/339 draft answers from 338 source questions, 202 remaining. 9 LAQs, 61 SAQs, 67 VSAQ group entries. 118 SVGs and 23 tables. Chapters 1–6 drafted. Lens 23/30. Baseline 8c2d4ec69428749b24e24288b717d5d7465571ee.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 17 governs all five three-mark VSAQs. CSV indices 131–135 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter 9 printed pages. P = Parsons 23rd ed., chapter 15 PDF leaves. Faculty review pending.
 
