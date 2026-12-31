@@ -2,7 +2,24 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 1 January 2027 · Chapter 18 Q3
+## Current checkpoint · 1 January 2027 · Chapter 18 Q4
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 1bb424e5d6b62bbb05c4156e6a332f7008122333 verified remotely. Parent, reader, main, ENT and audit respectively 8797be81fcfd958997a3e81b1f6da480a4b1cec8, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, ddf54f076d82284c0419e3f57bfe7f187a6542f6, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production check.
+
+- 17/23 numbered chapters complete, six unfinished. +0 chapters, +1 LAQ, +1 SVG, one HTML chart and one table. 133/177 (14/15 LAQ, 84/115 SAQ, 35/47 VSAQ), 132/176 originals replaced, 44 legacy left. 13 additions unresolved. 31 SVG and 74 HTML figures, 31 tables. Point-wise. Prior 16 formatting passes excluded.
+- p1-18-laq4 HAQ PDF 20 four stars 15 / 6. A definition, causes, mechanism, features, workup and treatment. B intravenous and retrograde pyelography. Compilation only, original papers unverified. Paper II SAQ cluster Jan 2016 PUJ, Jan 2019 and May 2024 supplementary hydronephrosis. Apr 2021 IVU VSAQ component. No inferred LAQ year.
+- SRB’s Manual of Surgery 6th ch 26 printed 986–987 (PDF 998–999) and 1001–1004 (1013–1016). Bailey & Love’s Short Practice of Surgery 28th CRC 2023 printed 1457 (1478), 1463 (1484), 1469–1470 (1490–1491), 1481 (1502, retrograde context only). Retain IVU for exam, distinguish current imaging options and urgent drainage. ACR 2023, EAU online emergency guidance and procedural checks 1 January 2027.
+- https://acsearch.acr.org/list/TopicNarrativePdf?topicId=315#page=1
+- https://uroweb.org/guidelines/urolithiasis/chapter/guidelines
+- https://my.clevelandclinic.org/health/treatments/22684-retrograde-pyelogram
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC9604574/
+- https://www.radiologyinfo.org/en/info/ivp?PdfExport=1#page=3
+- python build30 and node v30.cjs passed. No shared nine-word sequences with prior answer. 176 pinned and 177 parent identities preserved, other 176 answers, shock heading, order, links and marks retained. References and figures imported. Reader grouping unchanged.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs 9/9.
+- PyMuPDF light 306 px SVG inspected and contour corrected. Device, themes and Q4 offsets untested. AI-assisted student revision notes — faculty review pending. Commercial review and integration pending. Next p1-18-saq5 renal tuberculosis PDF 20. Use layout extraction to avoid Q5/Q6 inversion.
+
+## Historical checkpoint · 1 January 2027 · Chapter 18 Q3
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 995870f642fcec96dfe1453f547ad7d99bcede06 verified remotely. Parent, reader, main, ENT and audit respectively 07320ce2678b2fede38966b51313f238b7fbd4d4, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 90449dcb6c74b42290a427fe1a16f4de14b9df5c, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production verification.
 
@@ -1051,7 +1068,7 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 3|p1-18-saq1|p1-ch18-p1-18-saq1|85f18320e7e9ffb1|SAQ 6–7|19 · 1 · LSV|T3 / 3|Polycystic kidney disease (PCKD)|D
 4|p1-18-saq2|p1-ch18-p1-18-saq2|ff042d4c4f258369|SAQ 6–7|20 · 2 · LSV|N / 0|Horseshoe kidney|D
 1|p1-18-laq3|p1-ch18-p1-18-laq3|11fae27ca1359c1f|LAQ 15 / 6|20 · 3 · LSV|T1 / 4|Renal stone — aetiopathogenesis, types, features, complications and treatment — Mechanism, types, symptoms and complications, treatment with ESWL 3m and PCNL|D
-2|p1-18-laq4|p1-ch18-p1-18-laq4|f28eb9bea06aa475|LAQ 15 / 6|20 · 4 · LSV|T1 / 4|Hydronephrosis and pyelography — intravenous and retrograde — Definition, causes, mechanism, findings, workup and care, both pyelography routes|H
+2|p1-18-laq4|p1-ch18-p1-18-laq4|f28eb9bea06aa475|LAQ 15 / 6|20 · 4 · LSV|T1 / 4|Hydronephrosis and pyelography — intravenous and retrograde — Definition, causes, mechanism, findings, workup and care, both pyelography routes|D
 5|p1-18-saq5|p1-ch18-p1-18-saq5|24e6e07ad34742eb|SAQ 6–7|20 · 5 · LSV|T3 / 0|Renal tuberculosis and its clinical features — Include presentation|H
 6|p1-18-saq6|p1-ch18-p1-18-saq6|a49a045003421a5c|SAQ 6–7|20 · 6 · LSV|T3 / 4|Wilms tumour (nephroblastoma) — features, diagnosis, differential, spread and treatment — Features, tests, clarify d/, spread, treatment|H
 7|p1-18-saq7|p1-ch18-p1-18-saq7|7ea76078aedcc17c|SAQ 6–7|20 · 7 · LSV|T2 / 0|Renal cell carcinoma (RCC)|H
