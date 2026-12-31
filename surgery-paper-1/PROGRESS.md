@@ -2,7 +2,23 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 1 January 2027 · Chapter 18 Q1–2
+## Current checkpoint · 1 January 2027 · Chapter 18 Q3
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 995870f642fcec96dfe1453f547ad7d99bcede06 verified remotely. Parent, reader, main, ENT and audit respectively 07320ce2678b2fede38966b51313f238b7fbd4d4, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 90449dcb6c74b42290a427fe1a16f4de14b9df5c, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production verification.
+
+- 17/23 numbered chapters complete, six unfinished. +0 chapters, +1 LAQ, +1 SVG and two HTML figures. 132/177 (13/15 LAQ, 84/115 SAQ, 35/47 VSAQ), 131/176 originals replaced, 45 legacy left. 13 additions unresolved. 30 SVG and 73 HTML figures, 30 tables. Point-wise. Earlier 16 formatting passes excluded.
+- p1-18-laq3 HAQ PDF 20 four stars 15 / 6 preserved. Aetiopathogenesis, types, clinical features and complications, treatment including ESWL 3 marks and PCNL. Compilation dates only, no original papers checked. Aug 2015 and Jul 2016 renal SAQs, Jan 2017 ureteric VSAQ, Jun 2025 supplementary and Apr 2026 MCQs only. No inferred LAQ date.
+- SRB’s Manual of Surgery 6th ch 26 printed 1003–1008 (PDF 1015–1020), Bailey & Love’s Short Practice of Surgery 28th CRC 2023 ch 82 printed 1474–1477 (PDF 1495–1498). Avoid generalising ESWL success to hard monohydrate stones or assuming all branching stones are infective. EAU online Urolithiasis sections on sepsis, renal stone selection and prevention, NICE NG118 analgesia. Checked 1 January 2027.
+  - https://uroweb.org/guidelines/urolithiasis/chapter/guidelines
+  - https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention
+  - https://www.nice.org.uk/guidance/ng118/chapter/recommendations
+- python build29 and node v29.cjs passed. No shared nine-word sequence with corresponding old answer. 176 pinned and 177 parent identities preserved, order, links, marks and 176 other answer texts retained. Shock heading unchanged. Compiled reference and figures checked. Reader grouping as before.
+- Initial missing fixtures restored from isolated reader copy. Unmodified reruns passed.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs 9/9.
+- PyMuPDF light 310 px SVG checked. Device, themes and Q3 annotation offsets untested. AI-assisted student revision notes — faculty review pending. Commercial review and integration pending. Next p1-18-laq4 hydronephrosis and pyelography PDF 20.
+
+## Historical checkpoint · 1 January 2027 · Chapter 18 Q1–2
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · b35a18228039097db8625a89b6a5c6e266b49091 verified remotely. Parent, reader, main, ENT and audit respectively 32d7635f736b43314fbc32dc87da15300878523c, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 4a7fbda2b9739232e8e0e68a7b2a245ba31e0f45, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader and audit unchanged. Manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production check.
 
@@ -1034,7 +1050,7 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 ---|---|---|---|---|---|---|---|---
 3|p1-18-saq1|p1-ch18-p1-18-saq1|85f18320e7e9ffb1|SAQ 6–7|19 · 1 · LSV|T3 / 3|Polycystic kidney disease (PCKD)|D
 4|p1-18-saq2|p1-ch18-p1-18-saq2|ff042d4c4f258369|SAQ 6–7|20 · 2 · LSV|N / 0|Horseshoe kidney|D
-1|p1-18-laq3|p1-ch18-p1-18-laq3|11fae27ca1359c1f|LAQ 15 / 6|20 · 3 · LSV|T1 / 4|Renal stone — aetiopathogenesis, types, features, complications and treatment — Mechanism, types, symptoms and complications, treatment with ESWL 3m and PCNL|H
+1|p1-18-laq3|p1-ch18-p1-18-laq3|11fae27ca1359c1f|LAQ 15 / 6|20 · 3 · LSV|T1 / 4|Renal stone — aetiopathogenesis, types, features, complications and treatment — Mechanism, types, symptoms and complications, treatment with ESWL 3m and PCNL|D
 2|p1-18-laq4|p1-ch18-p1-18-laq4|f28eb9bea06aa475|LAQ 15 / 6|20 · 4 · LSV|T1 / 4|Hydronephrosis and pyelography — intravenous and retrograde — Definition, causes, mechanism, findings, workup and care, both pyelography routes|H
 5|p1-18-saq5|p1-ch18-p1-18-saq5|24e6e07ad34742eb|SAQ 6–7|20 · 5 · LSV|T3 / 0|Renal tuberculosis and its clinical features — Include presentation|H
 6|p1-18-saq6|p1-ch18-p1-18-saq6|a49a045003421a5c|SAQ 6–7|20 · 6 · LSV|T3 / 4|Wilms tumour (nephroblastoma) — features, diagnosis, differential, spread and treatment — Features, tests, clarify d/, spread, treatment|H
