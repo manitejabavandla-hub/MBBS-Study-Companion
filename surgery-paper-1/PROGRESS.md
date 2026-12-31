@@ -2,7 +2,20 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 06 items 11–17
+## Current checkpoint · 31 December 2026 · Chapter 07 items 1–2
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 318871f2941416a081c3d9616d9a59171e390bac verified remote. Parent 58d2757af47dd4d20dc58a0565984d97971a8518.
+Reader, main, ENT model and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, a209972a73926bfdb73241f7bd5f45cac1e7e051, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Previous release and handover baseline retained.
+
+- PDF 10 A1 specifically lupus vulgaris. A2 collar-stud abscess overlaps p1-06-saq3b but remains separate. Neither addition specifies individual marks or category. Keep U pending support for unassigned supplementary items without default marks. No extra credit for shared coverage.
+- HAQ PDF 11 p1-07-laq1 A definition and classification, B diabetic foot mechanism, signs, tests and management, C Amit Jain complications 3 marks within 15. Aggregate exam history does not verify this exact stem. SRB’s Manual of Surgery 6th printed 15–17, 200–201 (PDF 27–29, 212–213). Bailey & Love’s Short Practice of Surgery 28th 2023 printed 577–578, 606–607, 1010 (PDF 598–599, 627–628, 1031). Jain categories verified separately against Kalaivani 2014 https://jcdr.net/pdf_download.asp?id=5303 . Clinical checks https://iwgdfguidelines.org/guidelines-2023/ and https://www.idsociety.org/practice-guideline/diabetic-foot-infections (2023).
+- p1-07-vsaq2 trophic ulcer 3 marks. SRB printed 22–23 (PDF 34–35), Bailey neuropathic foot and pressure injury context printed 577–578, 1010 (PDF 598–599, 1031). No standalone year inferred.
+- Batch 0 chapters, 1 LAQ, 0 SAQ, 1 VSAQ, 3 HTML figures, 1 table. Cumulative 6/23 numbered chapters, 17 unfinished, 57/176 self-checked drafts (5/15 LAQ, 31/115 SAQ, 21/46 VSAQ), 119 legacy, 14 additional locators separate. 12 SVG + 32 HTML figures, 16 tables. Earlier 16 formatting edits retained without recount. Last complete 06. Next 07 PDF 11 item 3 p1-07-saq3 pressure sore and skin care.
+- Isolated python b12.py and node v12.cjs passed. All 176 identities and prior aliases matched, shock heading unchanged, links preserved. Q2 moved from fifth to second in HTML. Category grouping may separate Q2 in reader. References and parsed figures checked. No shared nine-word sequence with corresponding legacy answers in local comparison.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12. NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- Inherited markup issues remain open. Device rendering, themes and annotations on both rewrites untested. Faculty approvals 0. Medical sign-off, commercial clearance and integration pending. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 06 items 11–17
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · e9ce589d3b7f49f02d71d2b270fb4b3a89b4428f verified by remote readback. Parent 362bd4cb9e14e2a98a4ac516da9c7abf4b066b43.
 
@@ -490,15 +503,15 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 12|p1-06-saq15|p1-ch6-p1-06-saq15|d57ba8ee4fcaf225|SAQ 6–7|10 · 15 · SV|T2 / 0|Direct and indirect traumatic gangrene|D
 13|p1-06-saq16|p1-ch6-p1-06-saq16|6c53ab085811d537|SAQ 6–7|10 · 16 · SV|N / 0|Hidradenitis suppurativa|D
 20|p1-06-vsaq17|p1-ch6-p1-06-vsaq17|ff67144385b5dfb3|VSAQ 3|10 · 17 · SV|T3 / 0|MRSA|D
-—|—|—|—|Unassigned|10 · A1 · SAQs & VSAQs|TIER 2|Cutaneous tuberculosis variant|U
+—|—|—|—|Unassigned|10 · A1 · SAQs & VSAQs|TIER 2|Lupus vulgaris (cutaneous tuberculosis)|U
 —|—|—|—|Unassigned|10 · A2 · SAQs & VSAQs|TIER 3|Collar-stud abscess|U
 
 ### 07 · Ulcer (5)
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-07-laq1|p1-ch7-p1-07-laq1|991cbe2af1e5f33c|LAQ 15|11 · 1 · LSV|T2 / 4|Ulcer classification, diabetic foot and Amit Jain’s classification — Definition and types, diabetic foot mechanism, presentation, tests, care, Amit Jain classification 3m|H
-5|p1-07-vsaq2|p1-ch7-p1-07-vsaq2|affd101ff41c8a38|VSAQ 3|11 · 2 · LSV|T1 / 0|Trophic ulcer|H
+1|p1-07-laq1|p1-ch7-p1-07-laq1|991cbe2af1e5f33c|LAQ 15|11 · 1 · LSV|T2 / 4|Ulcer classification, diabetic foot and Amit Jain’s classification — Definition and types, diabetic foot mechanism, presentation, tests, care, Amit Jain classification 3m|D
+5|p1-07-vsaq2|p1-ch7-p1-07-vsaq2|affd101ff41c8a38|VSAQ 3|11 · 2 · LSV|T1 / 0|Trophic ulcer|D
 2|p1-07-saq3|p1-ch7-p1-07-saq3|e18ad7615afc715c|SAQ 6–7|11 · 3 · LSV|T3 / 0|Pressure sore and skin care|H
 3|p1-07-saq4|p1-ch7-p1-07-saq4|8eb50d67b07c29cf|SAQ 6–7|11 · 4 · LSV|T3 / 5|Marjolin’s ulcer|H
 4|p1-07-saq5|p1-ch7-p1-07-saq5|d613067c54bb8c79|SAQ 6–7|11 · 5 · LSV|N / 0|Maggot therapy|H
