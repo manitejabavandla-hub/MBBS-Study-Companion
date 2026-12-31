@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-20/60 draft chapters complete. 112/317 theory (4 L, 2 LS, 37 S, 69 V), 205 remaining. 6/9 facts, 118/326 covered, 12 SVG. Next 21 L1 DNS p20 aetiology, types, clinical features, management. T2 component only.
+20/60 draft chapters complete, 21 partial 1/9. 113/317 theory (5 L, 2 LS, 37 S, 69 V), 204 remaining. 6/9 facts, 119/326 covered, 12 SVG. Next 21 S1 anatomy of nasal septum p21 T2 component.
+
+## 1 Jan 2027 • 21 ent-nasal-septum
+- content/ent-theory 90449dcb6c74b42290a427fe1a16f4de14b9df5c → 6603b00cda3a96ebab72de841040c0b3977570ef verified by exact readback. +1 LAQ 15, no new facts or SVG. Append S1 in new SAQs group before references.
+- L1 ent-dns HAQ PDF 20 **** management *** T2 component only. KNR Apr 2026 supplementary I bilateral obstruction V and Apr 2026 II unilateral obstruction S. Checklist only, no standalone paper verified. Library files as ch20, latest copies. Dhingra 7 ch26 DNS printed 166–168/PDF 181–183, Logan Turner 11 ch7 blocked nose assessment and management 64,68/85,89. [AAO-HNS indicators 2014 under review](https://www.entnet.org/resource/clinical-indicators-septoplasty/) and [NAIROS adult trial 2023](https://www.bmj.com/content/383/bmj-2023-075445) consulted 1 Jan 2027. No Indian protocol verified.
+- Two self-checks for scope, accuracy and safety (obstruction attribution, haematoma, selective CT, support preservation), independent wording and overlap 1/1. Faculty, rights and approval pending.
+- Same reader and pins as ch20. node check.cjs parsePage + compile fixture font/licence historical 15, pin 45, base 112 → candidate 113, prior parsed chapters deep equal, new ID and 15 mark markup checked, references 20 → 21, fragments resolve. node --test app/ent.test.cjs 4/4 both runs. No new category gap or expected annotation shift. Chromium missing /usr/lib/chromium/chromium, narrow layout and clipping untested. Release unchanged.
 
 ## 1 Jan 2027 • 20 ent-external-nose 3/3
 content/ent-theory 4a7fbda2b9739232e8e0e68a7b2a245ba31e0f45 → d0673723cfa4bd7ef5df02173b66cb384e860aa9 read back exactly. +3 VSAQ × 3 marks, no new SVG or facts. Same three Library revisions as ch19. HAQ p20 checklist only, no original paper verified. Printed/PDF pages. Web consulted 1 Jan 2027, reference reviews rather than Indian protocols.
