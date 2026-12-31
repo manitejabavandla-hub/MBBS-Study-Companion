@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**1 January 2027 · content/surgery-paper-ii · Spleen · S1 through S5 including S1K**
+**1 January 2027 · content/surgery-paper-ii · Miscellaneous · S1 through S7 including both A/B pairs**
+
+[Content d12922184bacabc9fd3d25b850110f18da00cf9c](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/d12922184bacabc9fd3d25b850110f18da00cf9c) follows ledger aade40b04509506758c6ed8207e4539ca1d654bf.
 
 [Content 3e3595fbf16eef612d73a5b283c3e66a1faa518d](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/3e3595fbf16eef612d73a5b283c3e66a1faa518d) follows ledger e70283340dffcd63283e745ff73b904c4fd559bf.
 
@@ -64,23 +66,46 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|13 of 32|
-|Imported entries|367|6 replacements|188 of 372|
-|Distinct indexed targets|363|6|181 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 6 / 0|12 / 167 / 9|
+|Chapters|32|1|14 of 32|
+|Imported entries|367|9 replacements|197 of 372|
+|Distinct indexed targets|363|9|190 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 9 / 0|12 / 176 / 9|
 |Reuse entries within Paper II|4|0|2 of 4 independently rewritten|
-|Answer SVGs|132|1 new drawing|81|
-|Classification trees / flow blocks|240 / 214|2 / 2|80 / 24|
-|Tables|0|0|14|
-|Imported chapter reference sections|32|1 updated|188 answers mapped in 13 chapters|
+|Answer SVGs|132|2 new drawings|83|
+|Classification trees / flow blocks|240 / 214|3 / 2|83 / 26|
+|Tables|0|3|17|
+|Imported chapter reference sections|32|1 updated|197 answers mapped in 14 chapters|
 
-**Remaining** — 19 unfinished chapters. 182 primary targets (6/172/4) and two linked SAQ entries remain, 184 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 18 unfinished chapters. 173 primary targets (6/163/4) and two linked SAQ entries remain, 175 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Spleen](spleen.html) 6/6. Earlier chapters include [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Miscellaneous](miscellaneous.html) 9/9. Earlier chapters include [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 37 PDF 41 position 1 [enhanced recovery after surgery](miscellaneous.html#S1), p2-14-S1, index 184, reader 189. Keep day surgery and fast-track occurrences distinct. Retrospective review from thyroid remains pending, including pointwise format and emphasis.
+**Next** — Chapter 38 PDF 42 position 1 [suture materials](operative.html#S1), p2-15-S1, index 193, reader 198. Verify source qualifiers and variants before drafting. Retrospective review from thyroid remains pending, including pointwise format and emphasis.
 
 **Integration hold** — The manifest expects 367. The candidate imports 372 (18 LAQ, 341 SAQ, 13 VSAQ), 368 primary and four reuse entries. The unchanged index has 367 links to 363 destinations. Developer to reconcile five unindexed A1 routes (upper GI, intestine, hernia, peritoneum and liver), mixed order and the manifest before repinning. Preserve every existing route.
+
+## Miscellaneous · chapter 37 · PDF 41–42 · first pass complete
+
+Seven numbered topics map to nine primary SAQs in reader positions 1–9. A and B remain separate under both 2 and 4. No printed case, CQ, OR, mark split or total. Seven denotes reader depth only. First six entries have no importance stars. Keep these routes while supporting mixed source order, short cores and separate MCQ discovery.
+
+|PDF · source · index · reader · identity|Exam evidence and scope|Printed pages and review sources|
+|---|---|---|
+|41 · 1 · 184 · 189 [S1](miscellaneous.html#S1) p2-14-S1|Enhanced recovery. No 2015–26 written, component or MCQ stem found. Corrected the expansion from early to enhanced. Separate day surgery. Elective colorectal example, milestones and discharge. Check local fasting policy.|SRB 6th ed. p. 562, postoperative measures only. Bailey & Love 28th ed. pp. 1141–1142, colorectal recovery. [ASCRS and SAGES 2023](https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982010/all/Enhanced_Recovery_After_Colon_and_Rectal_Surgery_from_ASCRS_and_SAGES__2023_), [Full guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC9746347/), [ERAS Society 2025](https://www.sciencedirect.com/science/article/pii/S0039606025002491)|
+|42 · 2A · 185 · 190 [S2A](miscellaneous.html#S2A) p2-14-S2A|SOFA domains, scoring, change example and interpretation. Tier 3 KNRUHS Jan 2024 septic shock SAQ component only. Keep original Sepsis-3 criteria separate from SOFA-2. No full score grid reproduced.|SRB p. 43, sepsis assessment. Bailey & Love p. 1271, severity scores in pancreatitis. Both contextual. [Sepsis-3, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/), [SOFA-2 development, 2025](https://pubmed.ncbi.nlm.nih.gov/41159833/), [JAMA update](https://jamanetwork.com/journals/jama/fullarticle/2840827)|
+|42 · 2B · 186 · 191 [S2B](miscellaneous.html#S2B) p2-14-S2B|APACHE II. Same Jan 2024 component only, no second appearance. Twelve variables, oxygen and renal rules, age, prior health, example and limitations. Review with original chart before clinical application.|SRB pp. 560, 679, acute abdomen and pancreatitis scores. Bailey & Love pp. 295, 1271, critical illness and pancreatitis. [Knaus et al. 1985](https://pubmed.ncbi.nlm.nih.gov/3928249/), [MSD critical care scores](https://www.msdmanuals.com/professional/critical-care-medicine/approach-to-the-critically-ill-patient/critical-care-scoring-systems), [APACHE II chart](https://www.msdmanuals.com/professional/multimedia/table/acute-physiologic-assessment-and-chronic-health-evaluation-apache-ii-scoring-system)|
+|42 · 3 · 187 · 192 [S3](miscellaneous.html#S3) p2-14-S3|White bile. No 2015–26 written, component or MCQ stem confirmed. Pressure mechanism, mucocele comparison and drainage decisions. Held universal prognostic or malignant interpretation.|SRB pp. 623, 643, 647, 1178, biliary obstruction and white bile. Bailey & Love pp. 1243–1244, mucocele distinction only. [White bile study 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC7857955/), [Stone obstruction report](https://pmc.ncbi.nlm.nih.gov/articles/PMC8190681/), [ASGE cholangitis 2021](https://pubmed.ncbi.nlm.nih.gov/34023065/)|
+|42 · 4A · 188 · 193 [S4A](miscellaneous.html#S4A) p2-14-S4A|Foley catheter. Tier 3 KNRUHS May 2022 Paper II VSAQ. Distinct short core, original two-way diagram, indications, injury precautions and aftercare. Check local device instructions.|SRB pp. 990–991, 1152 and Bailey & Love pp. 1508–1509, bladder catheterisation. [CDC CAUTI guideline 2009, summary 2024](https://www.cdc.gov/infection-control/hcp/cauti/summary-of-recommendations.html), [AUA urotrauma](https://www.auanet.org/documents/Guidelines/PDF/Urotrauma-JU.pdf), [MSD male catheterisation](https://www.msdmanuals.com/professional/genitourinary-disorders/how-to-do-genitourinary-procedures/how-to-do-urethral-catheterization-in-a-male)|
+|42 · 4B · 189 · 194 [S4B](miscellaneous.html#S4B) p2-14-S4B|Pigtail. No independent year from the Foley question. Original loop diagram, uses, image-guided abdominal application and complications. Hold device-specific technique.|SRB pp. 592–593, liver abscess drainage. Bailey & Love pp. 68–69, percutaneous drainage. [Pleural technique 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6068051/), [Catheter flow study](https://pmc.ncbi.nlm.nih.gov/articles/PMC6347390/), [Image-guided puncture](https://pmc.ncbi.nlm.nih.gov/articles/PMC11570182/)|
+|42 · 5 · 190 · 195 [S5](miscellaneous.html#S5) p2-14-S5|Haematuria ★★★★ tier 1. NTRUHS Aug 2015 VSAQ, Jul 2017 LAQ cluster including renal carcinoma, Jul 2018 VSAQ and KNRUHS Apr 2021 occurrence. Causes only with three-mark core. No independent LAQ or inferred April marks added.|SRB pp. 993–994 and Bailey & Love pp. 1447–1449, haematuria. [AUA and SUFU microhaematuria 2025](https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/MH%20Unabridged%2002.2025FINAL.pdf)|
+|42 · 6 · 191 · 196 [S6](miscellaneous.html#S6) p2-14-S6|Graft rejection ★★★★ tier 3. MCQ-only cluster KNRUHS May 2024 supplementary, Feb 2025, Jun 2025 supplementary (histocompatibility marker), Apr 2026. No written year. Renal example, biopsy and phenotype-specific treatment. MCQ focus separate. Hold individual regimens.|SRB pp. 328–330, 1129 and Bailey & Love pp. 1600–1601, graft rejection. [KDIGO 2009](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2009-Transplant-Recipient-Guideline.pdf), [Banff 2022 report, published 2024](https://pubmed.ncbi.nlm.nih.gov/38032300/), [Transplantation Society 2019 consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC7176344/)|
+|42 · 7 · 192 · 197 [S7](miscellaneous.html#S7) p2-14-S7|Transplant immunosuppression ★★★ tier 2. KNRUHS May 2024 supplementary SAQ and Apr 2026 MCQ stem. Other rejection appearances excluded. Induction, maintenance, rescue, monitoring and separate MCQ distinction. Specialist review of local protocols and reproductive safety pending.|SRB pp. 328–329, 1129–1130 and Bailey & Love pp. 1601–1602, transplant immunosuppression. [KDIGO 2009](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2009-Transplant-Recipient-Guideline.pdf), [Indian Society of Organ Transplantation 2026](https://pubmed.ncbi.nlm.nih.gov/41607830/), [EMA mycophenolate product information](https://www.ema.europa.eu/en/documents/product-information/mycophenolate-mofetil-teva-epar-product-information_en.pdf)|
+
+### Verification for chapter 37
+
+- SHA-256 rechecked for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Per-section folios checked. No competing branch change or open branch PR seen. Model advanced from 310e92fbca2bbffb887711e55a10eccdad0db38d to 9c2ee0a331df8fb94bfa9fd7cd19eaad385b3c7f. Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18. Other input revisions in table unchanged.
+- Scratch python3 review.py, python3 narrow.py and python3 draw.py checked article balance, 213 short bullets, 320-wide text and SVG renders at 320 and 660. Reviewed and revised two legacy phrase matches. No remaining nine-word body matches detected against the old chapter or bounded extracts. Rights review pending for every entry, especially score provenance and external guidance. Faculty review pending separately. Reflow can displace prior handwriting and highlights. Actual devices, Android, stylus, annotation recovery, adjustable text, themes and Liquid Glass untested.
+- node quick.cjs and node check.cjs compared both imports and all 372 ledger identities, marks, categories, legacy digests and order. Matched chapter bodies, strong emphasis, references, diagrams and compiled output after sanitisation. 47 groups, 954 local links, unchanged index and four reuses.
+- NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa NOTES_ROOT=$PWD/$d node --test reader/app/{content,ent,notes-release}.test.cjs passed 12/12 on ../bowel/pin and 11/12 on both before and after with pinned Paper I. Only inventory failed (372 versus 367). NOTES_ROOT=$PWD/$d node --test reader/app/content.test.cjs passed 5/5 before and after. Separate ../candidate main d02f6489b676979e8aa37f87a232336c9beba363 passed 0/5 due to unsupported Paper I font-weight. Integration remains held.
 
 ## Spleen · chapter 36 · PDF 41 · first pass complete
 
@@ -807,7 +832,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix, rectum, hernia, peritoneum, biliary and liver differ from this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|310e92fbca2bbffb887711e55a10eccdad0db38d|Markup and tracking example only. Newer checkpoint reports 116 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|9c2ee0a331df8fb94bfa9fd7cd19eaad385b3c7f|Markup and tracking example only. Newer checkpoint reports 117 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -903,7 +928,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |11|[biliary.html](biliary.html)|145–165|2/12/7|21|7|21|34 / 38|
 |12|[liver.html](liver.html)|166–177 + unindexed A1|0/13/0|13|3|13|35 / 40–41|
 |13|[spleen.html](spleen.html)|178–183|0/6/0|6|1|6|36 / 41|
-|14|[miscellaneous.html](miscellaneous.html)|184–192|0/9/0|9|2|0|37 / 41|
+|14|[miscellaneous.html](miscellaneous.html)|184–192|0/9/0|9|2|9|37 / 41–42|
 |15|[operative.html](operative.html)|193–206|0/14/0|14|5|0|38 / 42|
 |16|[fractures.html](fractures.html)|207–228|0/22/0|22|9|0|39 / 44|
 |17|[nerves.html](nerves.html)|229–240|0/12/0|12|4|0|40 / 46|
@@ -1186,15 +1211,15 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|184|1|1|S1|p2-14-S1|8034d7d9828354d3|SAQ|6–7|—|P|
-|185|2|2|S2A|p2-14-S2A|7423008b9bb1280d|SAQ|6–7|—|P|
-|186|3|3|S2B|p2-14-S2B|00039717c8bef420|SAQ|6–7|—|P|
-|187|4|4|S3|p2-14-S3|8596a86f5494e8c0|SAQ|6–7|—|P|
-|188|5|5|S4A|p2-14-S4A|ade9c93e1b938d19|SAQ|6–7|—|P|
-|189|6|6|S4B|p2-14-S4B|bcfa9fdca2faf2ba|SAQ|6–7|—|P|
-|190|7|7|S5|p2-14-S5|9b8315680fd0cffd|SAQ|6–7|—|P|
-|191|8|8|S6|p2-14-S6|73104cd8cb659425|SAQ|6–7|—|P|
-|192|9|9|S7|p2-14-S7|640153074c1b7e07|SAQ|6–7|—|P|
+|184|1|1|S1|p2-14-S1|8034d7d9828354d3|SAQ|7|41 / 1 / S1|D|
+|185|2|2|S2A|p2-14-S2A|7423008b9bb1280d|SAQ|7|42 / 2A / S2A|D|
+|186|3|3|S2B|p2-14-S2B|00039717c8bef420|SAQ|7|42 / 2B / S2B|D|
+|187|4|4|S3|p2-14-S3|8596a86f5494e8c0|SAQ|7|42 / 3 / S3|D|
+|188|5|5|S4A|p2-14-S4A|ade9c93e1b938d19|SAQ|7|42 / 4A / S4A|D|
+|189|6|6|S4B|p2-14-S4B|bcfa9fdca2faf2ba|SAQ|7|42 / 4B / S4B|D|
+|190|7|7|S5|p2-14-S5|9b8315680fd0cffd|SAQ|7|42 / 5 / S5|D|
+|191|8|8|S6|p2-14-S6|73104cd8cb659425|SAQ|7|42 / 6 / S6|D|
+|192|9|9|S7|p2-14-S7|640153074c1b7e07|SAQ|7|42 / 7 / S7|D|
 
 ### 15 · operative.html
 
