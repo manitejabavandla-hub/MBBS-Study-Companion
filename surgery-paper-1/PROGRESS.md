@@ -2,7 +2,47 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 06 items 4–6
+## Current checkpoint · 31 December 2026 · Chapter 06 items 7–10
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 4d7ebc2c92f1ba1b2cb224118bd8984a51df3cd9 verified by remote readback. Parent 7792f785c004e0a1c9c7e28bddcc0822b1280b99.
+
+Surgical infections in progress, 13/20 reader entries. Batch 0 complete chapters, 0 LAQ, 2 SAQ, 2 VSAQ, 1 SVG and 3 HTML figures, 1 table. Cumulative 5/23 chapters, 48/176 entries (4/15 LAQ, 26/115 SAQ, 18/46 VSAQ), 11 SVG instances, 26 HTML-only figures and 14 tables. 18 chapters unfinished and 128 legacy entries remain. Track 14 additional HAQ locators separately. Self-checked drafts 48, faculty approvals 0. Medical sign-off, commercial rights review and integration pending.
+
+Last full chapter 05. Next 06 Surgical infections · HAQ PDF 10 item 11 · p1-06-saq11 · mycetoma foot. Preserve references for items 1–10.
+
+### Chapter 06 source map
+
+Surgery HAQ 12 Year PDF 10 mixed group. Preserve 7 and 8 as SAQs with explicit 7 and extractable short cores, 9 and 10 as separate printed three-mark answers. Historical topic labels are compilation metadata only. No new verified exam years.
+
+Printed pages followed by PDF pages in parentheses. SRB’s Manual of Surgery 6th ed., Surgical Infection and Hand Infections. Bailey & Love’s Short Practice of Surgery 28th ed., CRC Press 2023, chapters 5, 33 and 38.
+
+- p1-06-saq7 · SRB 62–64 (74–76), Bailey 53, 61–62 (74, 82–83). Retained requested PIRO as a sepsis staging model separate from anatomical SSI classification. Two selectable figures. CDC NHSN surveillance windows distinguished by depth and procedure.
+- p1-06-saq8 · SRB 50–52 (62–64), Bailey 54, 57, 457 (75, 78, 478). Traditional types separated by extent and course. Subcutaneous disease distinguished from muscle necrosis. ICMR and IDSA emergency care checks.
+- p1-06-vsaq9 · SRB 149–150 (161–162), Bailey 542–543 (563–564). Matched acute and chronic nail fold disease. AFP for chronic irritant mechanism and treatment.
+- p1-06-vsaq10 · SRB 150–151 (162–163), Bailey 543 (564). Original fingertip section, pulp pressure, drainage decision and whitlow precaution.
+
+- <a href="https://www.cdc.gov/nhsn/PDFs/pscManual/9pscSSIcurrent.pdf">CDC NHSN · surgical site infection, January 2026</a>
+- <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3916380/">PIRO model of sepsis</a>
+- <a href="https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/">IDSA 2014 · surgical site infection and clostridial myonecrosis</a>
+- <a href="https://amrtg.icmr.org.in/section-info/10/3">ICMR 2025 · gas gangrene</a>
+- <a href="https://www.aafp.org/afp/2017/0701/p44">American Family Physician 2017 · paronychia</a>
+- <a href="https://www.aafp.org/afp/2019/0215/p228">American Family Physician 2019 · acute hand infections</a>
+
+
+### Formatting and validation
+
+Second pass on multi-sentence paragraphs containing inline emphasis. Nine prior drafts changed in layout only, with no extra answer credit. Check annotation offsets for these and the four new answers. Longer existing list items still warrant manual review.
+
+p1-01-laq1a, p1-01-saq1, p1-01-saq2, p1-01-saq4, p1-01-saq5a, p1-01-saq5b, p1-02-saq3, p1-06-laq1, p1-06-saq3a
+
+Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18. Handover b73e5d3be593abb945d00b5c95d2737ae91478a5. ENT model d8ee31c2ad61d0d774568d317cd27248b41cd255. Main d02f6489b676979e8aa37f87a232336c9beba363 and audit 87efba8f9b5d4ca19610f25c72b2119911b863a8 unchanged. Manifest pin only, no independent production verification.
+
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs — 12/12 passed.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs — 9/9 passed.
+- python build10.py and node v10.cjs — 176 imported identities, aliases and title keys retained against pin and parent. Parent labels and href targets preserved. First shock title retained. Normalised text and marks unchanged for 172 entries outside batch. Limited nine-word comparison against matching legacy answers found no exact runs in final drafts.
+- Items 9 and 10 moved from positions 17–18 to 12–13 immediately after 8. Reader grouping still separates VSAQs from SAQs. Within-category order preserved. Checked compiled markup, marks, references and figures. PyMuPDF preview of isolated SVG at 310 px legible. Browser, devices, themes, stylus, bookmarks and annotation offsets untested. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 06 items 4–6
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 43b37312377a54b6f650cbf14752cc62fb49d849 verified by remote readback. Parent 6d09e94d8d6053c145c358b15f1def52f1f87c15.
 
@@ -405,10 +445,10 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 5|p1-06-saq4|p1-ch6-p1-06-saq4|559196809f1ae962|SAQ 6–7|9 · 4 · SV|T1 / 6|Carbuncle — Cause and mechanism, findings, treatment|D
 16|p1-06-vsaq5|p1-ch6-p1-06-vsaq5|e9813d0a8c91c663|VSAQ 3|9 · 5 · SV|T3 / 0|Erysipelas|D
 6|p1-06-saq6|p1-ch6-p1-06-saq6|c13d009ac4730c83|SAQ 6 / 3|10 · 6 · SV|T3 / 3|Necrotising fasciitis|D
-7|p1-06-saq7|p1-ch6-p1-06-saq7|6f0021ecf4985c0b|SAQ 6–7|10 · 7 · SV|T3 / 2|Surgical site infection and PIRO — Verify requested PIRO attribution|H
-8|p1-06-saq8|p1-ch6-p1-06-saq8|2f0c423203644d07|SAQ 6–7|10 · 8 · SV|T2 / 3|Gas gangrene — Definition, causes, types, process, findings, diagnosis, care|H
-17|p1-06-vsaq9|p1-ch6-p1-06-vsaq9|688c6d95aa83898d|VSAQ 3|10 · 9 · SV|T3 / 3|Acute and chronic paronychia|H
-18|p1-06-vsaq10|p1-ch6-p1-06-vsaq10|39c280580d8555f7|VSAQ 3|10 · 10 · SV|T3 / 4|Felon|H
+7|p1-06-saq7|p1-ch6-p1-06-saq7|6f0021ecf4985c0b|SAQ 6–7|10 · 7 · SV|T3 / 2|Surgical site infection and PIRO — Verify requested PIRO attribution|D
+8|p1-06-saq8|p1-ch6-p1-06-saq8|2f0c423203644d07|SAQ 6–7|10 · 8 · SV|T2 / 3|Gas gangrene — Definition, causes, types, process, findings, diagnosis, care|D
+17|p1-06-vsaq9|p1-ch6-p1-06-vsaq9|688c6d95aa83898d|VSAQ 3|10 · 9 · SV|T3 / 3|Acute and chronic paronychia|D
+18|p1-06-vsaq10|p1-ch6-p1-06-vsaq10|39c280580d8555f7|VSAQ 3|10 · 10 · SV|T3 / 4|Felon|D
 9|p1-06-saq11|p1-ch6-p1-06-saq11|e626a10e1f80e96e|SAQ 6–7|10 · 11 · SV|N / 4|Mycetoma foot|H
 10|p1-06-saq12|p1-ch6-p1-06-saq12|b89086082b639a83|SAQ 6–7|10 · 12 · SV|N / 0|Onychocryptosis|H
 19|p1-06-vsaq13|p1-ch6-p1-06-vsaq13|211f406a2e583b9b|VSAQ 3|10 · 13 · SV|T3 / 0|Standard precautions during surgery and HIV|H
