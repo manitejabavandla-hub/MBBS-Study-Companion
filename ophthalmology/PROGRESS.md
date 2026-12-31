@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Cornea VSAQs 15–16 and Sclera SAQs 1–3
+
+Current checkpoint. 87/339 draft answers from 338 source questions, 252 remaining. 6 LAQs, 40 SAQs, 41 VSAQ group entries. 57 SVGs and 16 tables. Chapters 1–4 drafted. Cornea 29/29, Sclera 3/7. Baseline faf3b90832a0eb60df7d252eebf1262cd14e07f8.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 11 controls all five prompts. CSV indices 81–85 used for crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| Item | K | P | Scope and evidence |
+|---|---|---|---|
+| 4 V15 `oph-cornea-leucoma` | 6, 134 | 12, 442 | Adherent leucoma, healing and recognition. Component topic only. |
+| 4 V16 `oph-cornea-invasion` | 6, 99 | 12, 453 | Organisms invading intact epithelium. Both name gonococcus and diphtheria bacillus. Meningococcus is additional in K. |
+| 5 S1 `oph-sclera-episcleritis` | 7, 141–142 | 13, 522–524 | Definition, causes, features and management. Historical VSAQ appearances retained here at HAQ SAQ depth. College of Optometrists guidance linked in chapter. |
+| 5 S2 `oph-sclera-scleritis` | 7, 142–144 | 13, 524–530 | Classification, clinical features, systemic associations and management. Infection and immunosuppression checked against PMC7690484 and PMC8785299. MCQ option does not establish a past written question. |
+| 5 S3 `oph-sclera-staphyloma` | 6, 135 and 7, 144–145 | 13, 531–533 | Definition, anatomic types, causes, treatment. Myopic neovascular complications checked against PMC4345796. Component topic only. |
+
+Commercial review pending. Original prose and five new figures. No clearance claimed.
+
+Technical checks · Cornea HAQ leaves 8–11, 3 LAQs, 10 SAQs and 16 VSAQs in reserved order with category marks, 27 SVGs rendered. Sclera starts with three 7-mark SAQs and four SVGs. One trailing reference block per chapter. Isolated dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage returned 87 unique questions, prior 82 objects identical, 92 distinct HTML IDs. Read-only ENT model 5e297d72c5442cc7e1a18ad694acdebae21b02bf imported 48 entries. Physical device and release integration pending.
+
+Next **Chapter 5 VSAQ 1 — How do you differentiate episcleritis and scleritis?** (`oph-sclera-differentiation`, HAQ leaf 12). Start VSAQs inside oph-sclera before references.
+
 ## 31 December 2026 IST · Chapter 4 VSAQs 10–14
 
-Current checkpoint. 82/339 draft answers from 338 source questions, 257 remaining. 6 LAQs, 37 SAQs, 39 VSAQ group entries. 52 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 27/29 (3 LAQs, 10 SAQs and 14 VSAQs). Baseline 3cfe7538d2d2b2b36fe4bceab3471b2d942cc7f9.
+Earlier checkpoint. 82/339 draft answers from 338 source questions, 257 remaining. 6 LAQs, 37 SAQs, 39 VSAQ group entries. 52 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 27/29 (3 LAQs, 10 SAQs and 14 VSAQs). Baseline 3cfe7538d2d2b2b36fe4bceab3471b2d942cc7f9.
 
 Academic self-check · HAQ (3) leaf 11, VSAQs 10–14, three marks each. CSV indices 76–80 for crosswalk only. K = Khurana 6th ed. chapter 6 printed pages. P = Parsons 23rd ed. chapter 12 PDF leaves unless specified. Faculty review pending.
 
