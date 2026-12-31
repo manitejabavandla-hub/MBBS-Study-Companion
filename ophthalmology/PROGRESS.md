@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Glaucoma VSAQs 6 (second occurrence) to 10
+
+Current checkpoint. 167/339 draft answers from 338 source questions, 172 remaining. 11 LAQs, 70 SAQs, 86 VSAQ group entries. 160 SVGs and 30 tables. Chapters 1–7 drafted. Glaucoma 23/24. Baseline fea562373608c1fea0b54a65c31c978238f2723f.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 20 sets the order and VSAQ category. All five carry the standard 3 marks. No parent-topic exam dates assigned. CSV indices 161–165 (zero-based) crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and additional evidence |
+|---|---|---|---|
+| V6 repeated `oph-glaucoma-flecks` | 10, 246 | 16, 704 | Glaukomflecken after acute angle closure. EyeWiki on primary and secondary closure. |
+| V7 `oph-glaucoma-steroid` | 10, 251 | 16, 714 | Outflow resistance and optic nerve injury. EyeWiki on steroid-induced glaucoma. |
+| V8 `oph-glaucoma-mitomycin` | 5, 88, 94 and 10, 255 | 10, 356 and 11, 414 and 16, 725 | Ophthalmic uses and toxicity. PMC12184863 and PMID 33326173 for surgical applications and haze prevention. |
+| V9 `oph-glaucoma-drugs` | 19, 450–453 | 16, 724 | Mechanism groups with examples. EyeWiki topical medication review for Rho kinase inhibition. |
+| V10 `oph-foundation-aqueous-vsaq-1` | 10, 222–223 | 2, 54–55 and 16, 681 | Labelled outflow pathways. Reserved suffix distinguishes the earlier foundation entry. |
+
+Commercial review pending. Independently written notes and four original diagrams. No copyright clearance claimed.
+
+Technical checks · Verified group order, marks, reference placement and annotation IDs. 175 unique HTML IDs. Four SVGs rendered at 350 px. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 167 distinct questions with all 162 previous objects unchanged. Read-only ENT model 495774a968b968f167bb45f5bb304d1cb56cfdc4 imported 104. Physical-device and release integration checks pending.
+
+Next **Chapter 8 VSAQ A1 — Causes for Deep Anterior Chamber** (`oph-glaucoma-deep-chamber`, HAQ leaf 20, Apr 2026 Suppl Part-I KNRUHS). Complete the chapter checks after A1.
+
 ## 31 December 2026 IST · Glaucoma VSAQs 3, 4, 5, 6 and repeated 5
 
-Current checkpoint. 162/339 draft answers from 338 source questions, 177 remaining. 11 LAQs, 70 SAQs, 81 VSAQ group entries. 156 SVGs and 30 tables. Chapters 1–7 drafted. Glaucoma 18/24. Baseline 961a42ceb40e5a8882fd27baad31eddadb3db230.
+Earlier checkpoint. 162/339 draft answers from 338 source questions, 177 remaining. 11 LAQs, 70 SAQs, 81 VSAQ group entries. 156 SVGs and 30 tables. Chapters 1–7 drafted. Glaucoma 18/24. Baseline 961a42ceb40e5a8882fd27baad31eddadb3db230.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 19–20 control all five three-mark items. CSV indices 156–160 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
