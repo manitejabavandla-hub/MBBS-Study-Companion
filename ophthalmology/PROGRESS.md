@@ -2,9 +2,31 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Sclera VSAQs 1–4 and Uveal Tract LAQ 1
+
+Current checkpoint. 92/339 draft answers from 338 source questions, 247 remaining. 7 LAQs, 40 SAQs, 45 VSAQ group entries. 65 SVGs and 18 tables. Chapters 1–5 drafted. Sclera 7/7, Uveal Tract 1/23. Baseline e98349648959455857baf0ceda0d39f3e1673e3a.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 12 controls all five prompts. CSV indices 86–90 used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| Item | K | P | Scope and evidence |
+|---|---|---|---|
+| 5 V1 `oph-sclera-differentiation` | 7, 141–144 | 13, 522–528 | Episcleritis versus scleritis, including the painless exception. |
+| 5 V2 `oph-sclera-posterior-staphyloma` | 7, 145 | 13, 532 | P emphasises degenerative axial myopia. K adds posterior scleritis and injury. Contour checked against IMI PMC8083114. |
+| 5 V3 `oph-sclera-scleromalacia` | 7, 143–144 | 13, 527–530 | Scleromalacia perforans. Retained despite no named paper match. Systemic care checked against PMC13048062. |
+| 5 V4 `oph-sclera-staphyloma-vsaq-1` | 7, 144–145 | 13, 531–532 | Five sites and their lining. Separate classification question from SAQ 3. |
+| 6 L1 `oph-uvea-red-eye` | 8, 149–161 | 14, 540–549, 557–564 | Acute red eye differential, uveitis classification and acute iridocyclitis including mechanism, classification, features, sequelae, complications and management. HAQ cluster frequency does not establish seven identical essays. |
+
+Clinical checks for L1 · College of Optometrists referral urgency, EyeWiki ocular trauma and acute anterior uveitis, Indian Journal of Ophthalmology PMC2841369 and uveitic glaucoma review PMC4628996. Links in chapter references.
+
+Commercial review pending. Independent wording, tables and eight original figures. No clearance claimed.
+
+Technical checks · Sclera HAQ leaves 11–12, 3 SAQs and 4 VSAQs in reserved order. Uveal Tract starts with one 15-mark LAQ. Rendered all six Sclera and six Uveal Tract SVGs. Removed unsupported font-weight from new figures before upload. Unchanged isolated dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 92 unique questions, all 87 prior objects identical. 98 unique HTML IDs, one final reference block per chapter. Read-only ENT model a209972a73926bfdb73241f7bd5f45cac1e7e051 imported 50 entries. Device and release integration pending.
+
+Next **Chapter 6 SAQ 1 — Classify uveitis. Add a note on principles of management of acute iridocyclitis.** (`oph-uvea-classification`, HAQ leaf 12). Start SAQs inside oph-uvea before references.
+
 ## 31 December 2026 IST · Cornea VSAQs 15–16 and Sclera SAQs 1–3
 
-Current checkpoint. 87/339 draft answers from 338 source questions, 252 remaining. 6 LAQs, 40 SAQs, 41 VSAQ group entries. 57 SVGs and 16 tables. Chapters 1–4 drafted. Cornea 29/29, Sclera 3/7. Baseline faf3b90832a0eb60df7d252eebf1262cd14e07f8.
+Earlier checkpoint. 87/339 draft answers from 338 source questions, 252 remaining. 6 LAQs, 40 SAQs, 41 VSAQ group entries. 57 SVGs and 16 tables. Chapters 1–4 drafted. Cornea 29/29, Sclera 3/7. Baseline faf3b90832a0eb60df7d252eebf1262cd14e07f8.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 11 controls all five prompts. CSV indices 81–85 used for crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
