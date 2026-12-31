@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-6/60 draft chapters complete, 07 ent-external-ear 5/13. 48/317 theory (0 L, 15 S, 33 V), 269 remaining. 2/9 facts, 50/326 covered, 9 SVG. Next 07 V6 aural myiasis p11. No approvals.
+6/60 draft chapters complete, 07 ent-external-ear 7/13. 50/317 theory (0 L, 15 S, 35 V), 267 remaining. 2/9 facts, 52/326 covered, 9 SVG. Next 07 V8 traumatic drum rupture p11, exclude unrelated CSOM MCQ. No approvals.
+
+## 31 Dec 2026 • 07 V6–7
+5e297d72c5442cc7e1a18ad694acdebae21b02bf → d0b8b8ded00c9f3e988993b74595fda524721b70 verified exact. +2 V × 3 marks, no facts or diagrams. Master ENT-HAQ-12Year(3) p11 both T0, no verified PYQ.
+- V6 ent-external-myiasis. Dhingra 7 ch8 Maggots in the ear print 58/PDF73. Logan Turner 11 Otitis externa assessment of discharge 508/PDF529 only, no dedicated myiasis entry found. [2019 systematic review, species-specific](https://journals.plos.org/plosntds/article?id=10.1371%2Fjournal.pntd.0007391). Avoid legacy chloroform advice.
+- V7 ent-external-keratosis-obturans ****. Dhingra 7 ch8 Keratosis obturans 58/PDF73. Logan Turner 11 ch42 KO and canal cholesteatoma 398/PDF419. [ENT UK Global ENT Guidelines KO, version unconfirmed](https://www.entuk.org/_userfiles/pages/files/guidelines/global%20ent%20guidelines/keratosis_obturans.pdf).
+- Clinical self-review 2/2 drum safety, clearance, recurrence and focal erosion. Editorial and safety second pass 2/2 prompt coverage, independent wording, no borrowed illustrations. Indian protocols unverified. Faculty, independent medical and rights checks pending.
+- Reader dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage + compile with fixture font/license historical 08ca93d 15, pin 50892c0 45, base 48, new 50 unique. Deep equality prior 48 parsed objects including markup and order, 7 reference groups, new marks 3 each. No expected annotation shift or new category issue. node --test ent.test.cjs 4/4 twice. Source URLs from search, click-through untested. chromium --version missing /usr/lib/chromium/chromium, narrow views and clipping untested. AGENTS.md and root and ent HANDOVER.md 404. Release behind, unchanged.
 
 ## 31 Dec 2026 • 07 V4–5
 d8ee31c2ad61d0d774568d317cd27248b41cd255 → de58a17dd384a435a623ea1c0455baa858dc6702 exact readback. +2 V (3 marks each), +0 facts or SVG. Master p11 pdftotext -layout corrects previous summary (plain extraction omitted V4). No original paper verification.
