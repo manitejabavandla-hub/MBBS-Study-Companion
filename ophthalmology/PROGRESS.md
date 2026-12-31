@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Retina SAQs 2–6
+
+Current checkpoint. 182/339 draft answers from 338 source questions, 157 remaining. 13 LAQs, 78 SAQs, 91 VSAQ group entries. 187 SVGs and 33 tables. Chapters 1–9 drafted. Chapter 10 has 8/24. Baseline 370347a0f08b33a4c102c75b856f91d0a81dc519.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 22 sets all five seven-mark SAQs. CSV indices 176–180 (zero-based) crosswalk only. K = Khurana 6th ed., chapter 12 printed pages. P = Parsons 23rd ed., chapter 17 PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and evidence |
+|---|---|---|---|
+| S2 `oph-retina-crvo` | 270–273 | 771–775 | Aetiology, mechanism, presentation, differential and treatment. VRSI March 2022 and RCOphth PMC9046155 for work-up, injection, laser and surveillance. |
+| S3 `oph-retina-occlusions` | 269–273 | 768–775 | Paired fundus drawings and sequelae, AHA emergency pathway and RCOphth guidance. No parent-cluster dates assigned to S2 or S3. |
+| S4 `oph-retina-hypertension-grades` | 274–275 | 743–746 | Jan 2015 NTRUHS. Keith–Wagener–Barker grades with emphasis on III. NICE NG136 referral guidance. |
+| S5 `oph-retina-pdr` | 278–282 | 755–760 | Fundus, complications and treatment. NICE NG242. Mixed HAQ topic cluster Feb 2016 and Feb 2019 NTRUHS, Jun 2025 Suppl and Apr 2026 Suppl Part-I and Part-II KNRUHS. Separate from L1. |
+| S6 `oph-retina-pigmentosa` | 287–289 | 787–789 | Aug 2015 and Feb 2019 NTRUHS. Inheritance, mechanisms, clinical variants, fundus and rehabilitation. NEI, PMC9149278 and EMA eligibility criteria. No claim of local gene therapy availability. |
+
+Commercial review pending. Independently written notes, ten new figures and one comparison table. No clearance claimed.
+
+Technical checks · Chapter 10 order, marks, reference section, reserved IDs, annotations and HTML checked. Ten new SVGs rendered at 350 px. 192 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 182 distinct answers with all 177 previous objects unchanged. Read-only ENT model ddf54f076d82284c0419e3f57bfe7f187a6542f6 imported 113. Physical-device and release integration checks pending.
+
+Next **Chapter 10 SAQ 7 — (Rhegmatogenous) retinal detachment — define, classify, clinical features and management** (`oph-retina-detachment`, HAQ leaf 22). Continue the existing SAQ group.
+
 ## 1 January 2027 IST · Vitreous VSAQs 3–4 and Retina LAQs 1–2, SAQ 1
 
-Current checkpoint. 177/339 draft answers from 338 source questions, 162 remaining. 13 LAQs, 73 SAQs, 91 VSAQ group entries. 177 SVGs and 32 tables. Chapters 1–9 drafted. Chapter 10 has 3/24. Baseline 5f603123a946c872eb42544baef60dce2979adb9.
+Earlier checkpoint. 177/339 draft answers from 338 source questions, 162 remaining. 13 LAQs, 73 SAQs, 91 VSAQ group entries. 177 SVGs and 32 tables. Chapters 1–9 drafted. Chapter 10 has 3/24. Baseline 5f603123a946c872eb42544baef60dce2979adb9.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 21–22 determine order and categories. CSV indices 171–175 (zero-based) used for crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
