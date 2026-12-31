@@ -1,6 +1,14 @@
 # ENT theory • content/ent-theory
 
-7/60 draft chapters complete. 54/317 theory (0 L, 15 S, 39 V), 263 remaining. 4/9 facts, 58/326 covered, 9 SVG. Next 08 L1 acute suppurative otitis media PDF 12, 3+3+3+3+3. No approvals.
+8/60 draft chapters complete. 58/317 theory (2 L, 15 S, 41 V), 259 remaining. 4/9 facts, 62/326 covered, 9 SVG. Next 09 L1 tubotympanic CSOM PDF 13. No approvals.
+
+## 31 Dec 2026 • 08 ent-middle-ear 4/4
+3dd455a1b9dbc1ac554deaa2b554b375e2968359 → 9c4bc08fcacf56df973db5973b45ab31604f6849 (+1 L) → 9d650695d0524ea9892766244cf4af5e4e620cfe (+1 L, +2 V). Both exact readbacks. No new SVG or MCQ. HAQ 12Year(3) PDF 12, checklist only, no papers independently verified. D7 and LT11 printed/PDF pages.
+- ent-middle-asom L1 T3 **** 5 × 3. Aug 2015 NTRUHS mastoiditis and Feb 2018 CSOM are related only. D7 ch10 ASOM 67–69/82–84, LT11 ch43 risks through acute management 405–408/426–429. [NICE NG91 updated 2022](https://www.nice.org.uk/guidance/ng91/chapter/Recommendations) UK paediatric antibiotic decisions. Indian regimen unconfirmed.
+- ent-middle-ome L2 T1 *** 15 and ent-middle-glue-management V1 T1 3 separate. Jul/Aug 2017 NTRUHS LAQ, Nov 2020 supplementary and Jan 2024 SAQs aggregated, not V1 repeats. Both D7 ch10 OME 69–70/84–85 and LT11 ch44 OME 411–414/432–435. Both [NICE NG233 2023 under 12](https://www.nice.org.uk/guidance/ng233/chapter/Recommendations) over older medical options and [MSD adult assessment](https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/middle-ear-and-tympanic-membrane-disorders/otitis-media-serous).
+- ent-middle-tube-functions VA1 added T2 3. Jul/Aug 2017 NTRUHS VSAQ plus Jun 2025 supplementary MCQ support one theory topic. D7 ch9 functions 61–62/76–77, LT11 ch43 Eustachian tube 405/426. Physiology only, no treatment guideline.
+- Four answers × two academic/safety passes and two independent wording/scope self-checks. Faculty, rights and release clearance pending. No new category issues. Existing MCQ indexing limitation remains.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 isolated node check.cjs 08ca 5089 base then node check.cjs base candidate (parsePage + compile fixture font/licence) 15 historical, 45 pinned, 54 baseline → 55 → 58 unique. Deep equality caught unrelated local wording change, restored before upload. Final prior chapters equal, no annotation shifts expected. Marks 15/15/3/3. node --test ent.test.cjs 4/4 before and after. References and href syntax passed. External click-through, clipping and narrow rendering unverified, chromium --version exit 127 missing /usr/lib/chromium/chromium. Root and ent AGENTS.md and HANDOVER.md returned GitHub 404. Release remains behind. Next p13 L1 preserve LAQ despite MCQ-only priority basis.
 
 ## 31 Dec 2026 • 07 ent-external-ear 13/13
 86721349030cb700f40d3b9abe6218112bde04c5 → e9e87843e389c99c55024fb7c842b67989e49417 exact content readback. +1 V × 3 and +2 separate MCQ asides in chapter references, +0 SVG. ENT-HAQ-12Year(3) checklist only, no paper verification. D7 and LT11 print/PDF.
