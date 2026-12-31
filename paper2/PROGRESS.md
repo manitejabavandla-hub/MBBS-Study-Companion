@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**31 December 2026 · content/surgery-paper-ii · Intestine first pass complete**
+**31 December 2026 · content/surgery-paper-ii · Intestinal obstruction first pass complete**
+
+[Content 62ac5bb37ec3ae4d2dc7945186404fd484b01834](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/62ac5bb37ec3ae4d2dc7945186404fd484b01834) follows ledger d9e07259d1e29ad280641f22aab69374a9b6f54d.
 
 [Content 663134215516ac224811fd90d0224f8a6b10e3c1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/663134215516ac224811fd90d0224f8a6b10e3c1) follows ledger 0e23b193abe05325e2d522db4a9f414eca653a34.
 
@@ -30,23 +32,53 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|5 of 32|
-|Imported entries|367|5 replacements + 1 addition|83 of 369|
-|Distinct indexed targets|363|5|81 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 6 / 0|6 / 77 / 0|
+|Chapters|32|1|6 of 32|
+|Imported entries|367|12 replacements|95 of 369|
+|Distinct indexed targets|363|12|93 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|1 / 11 / 0|7 / 88 / 0|
 |Reuse entries within Paper II|4|0|0 of 4 independently rewritten|
-|Answer SVGs|132|4 new drawings|36|
-|Classification trees / flow blocks|240 / 214|4 / 0|38 / 10|
-|Tables|0|1|7|
-|Imported chapter reference sections|32|1 updated|83 answers mapped in 5 chapters|
+|Answer SVGs|132|6 new drawings|42|
+|Classification trees / flow blocks|240 / 214|7 / 2|45 / 12|
+|Tables|0|2|9|
+|Imported chapter reference sections|32|1 updated|95 answers mapped in 6 chapters|
 
-**Remaining** — 27 unfinished chapters. 282 primary targets (12/257/13) and four linked SAQ entries remain, 286 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 26 unfinished chapters. 270 primary targets (11/246/13) and four linked SAQ entries remain, 274 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Intestine](intestine.html) 12/12. Earlier chapters include upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Intestinal obstruction](obstruction.html) 12/12. Earlier chapters include intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 29 PDF 32, [acute intestinal obstruction L1](obstruction.html#L1), p2-06-L1, index 82, reader 84. Retain 15/6, definition and classification followed by causes, presentation, diagnosis and care of acute obstruction. Jan 2015 LAQ and Jan 2018 closed-loop VSAQ are distinct. Carry unindexed additions forward when comparing IDs. Review the first 61 drafts for the revised one-point-per-bullet requirement during the independent retrospective pass.
+**Next** — Chapter 30 PDF 33, [appendix L1](appendix.html#L1), p2-07-L1, index 94, reader 96. Address right iliac fossa mass differentials, surgical anatomy and acute appendicitis in the printed order (15 marks). Carry unindexed additions forward when comparing IDs. Review the first 61 drafts for the revised one-point-per-bullet requirement during the independent retrospective pass.
 
 **Integration hold** — Release manifest expects 367. Candidate imports 369 (18 LAQ, 338 SAQ, 13 VSAQ), 365 primary and four reuse entries. Unchanged index has 367 links to 363 destinations. Developer to reconcile the two unindexed A1 routes (upper GI and intestine), mixed order and manifest before repinning. Global reader positions from obstruction onwards are index + 2. Local order and legacy identities remain unchanged.
+
+## Intestinal obstruction · chapter 29 · PDF 32–33
+
+Nine numbered questions, twelve primary IDs. Global reader 84–95, index 82–93. Local positions and anchor identities in the inventory below. No case stem or OR. S2 and S3 have three-mark cores within seven-mark reader depth. Printed three-mark items keep the existing SAQ route and summary for digest compatibility. A separate VSAQ route or source-order view requires developer support. No actual examination papers independently verified here. Dates are checklist associations only.
+
+|Global reader and UID|Requirements, priority and provenance|Printed SRB / Bailey pages and clinical checks|
+|---|---|---|
+|84 [L1](obstruction.html#L1) p2-06-L1|Tier 2 ★★★★. A definition and classification, B causes, features, diagnosis and treatment. Separate 6-mark core and extension. Jan 2015 NTRUHS essay. Jan 2018 closed-loop VSAQ is a related item only.|909, 911–912, 915 / 1376, 1381–1387. [World Society of Emergency Surgery, Bologna adhesive obstruction guidelines (2017 update, published 2018)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6006983/), [American College of Radiology, suspected small bowel obstruction](https://acsearch.acr.org/list/TopicNarrativePdf?topicId=134#page=9), [MSD Manual, intestinal obstruction](https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/intestinal-obstruction)|
+|85 [S2](obstruction.html#S2) p2-06-S2|Tier 1 ★★★★★. Factors, presentation, diagnosis, detorsion versus emergency resection and recurrence prevention. NTRUHS VSAQs Jan 2016, Jan and Sep 2020, SAQ Jul 2018. KNRUHS supplementary SAQ Jun 2025.|922–924 / 1380, 1383, 1385. [World Society of Emergency Surgery, sigmoid volvulus consensus (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10186802/)|
+|86 [S3](obstruction.html#S3) p2-06-S3|Tier 2 ★★★★. General diverticulum with Meckel emphasis, complications, scan and surgery. NTRUHS VSAQs Jul 2016, Jul 2019, Sep 2020. Colonic diverticula remain separate in intestine S9.|853–854 / 1311–1312. [MSD Manual, Meckel diverticulum](https://www.msdmanuals.com/professional/gastrointestinal-disorders/diverticular-disease/meckel-diverticulum)|
+|87 [S4](obstruction.html#S4) p2-06-S4|Tier 3. Adhesion causes, Jan 2015 NTRUHS component only.|909, 924–925 / 1376, 1386. [NIDDK, abdominal adhesions](https://www.niddk.nih.gov/syndication/~/link.aspx?_id=206DCBCFBD7F4154A156C16CD61DD568)|
+|88 [S5](obstruction.html#S5) p2-06-S5|Tier 2 ★★★★. Definition, types, mechanism, features, investigations and treatment. NTRUHS SAQs Jul 2016 and Jan 2019.|919–921 / 1378–1379, 1384, 1388. [Royal Children’s Hospital Melbourne, intussusception](https://www.rch.org.au/clinicalguide/guideline_index/Intussusception/), [Adult intussusception systematic review (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12515024/)|
+|89 [S6](obstruction.html#S6) p2-06-S6|Tier 3 ★★★★. Aganglionosis, recognition, biopsy and care. Printed 3 despite Jul 2016 NTRUHS SAQ association.|877–879 / 269–270. [ERNICA rectosigmoid Hirschsprung guideline (2025 update)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13342790/)|
+|90 [S7A](obstruction.html#S7A) p2-06-S7A|Tier 3 ★★★ for row 7. Band anatomy, duodenal compression and release. Jul 2018 NTRUHS VSAQ.|916–917 / 266–267. [MSD Manual, malrotation](https://www.msdmanuals.com/professional/pediatrics/congenital-gastrointestinal-anomalies/malrotation-of-the-bowel)|
+|91 [S7B](obstruction.html#S7B) p2-06-S7B|Same row. Neonatal volvulus, stabilisation and urgent derotation. No named occurrence.|917–918 / 266–267, 1380. [MSD Manual, malrotation](https://www.msdmanuals.com/professional/pediatrics/congenital-gastrointestinal-anomalies/malrotation-of-the-bowel), [American College of Radiology, vomiting in infants](https://acsearch.acr.org/list/TopicNarrativePdf?topicId=103#page=12)|
+|92 [S7C](obstruction.html#S7C) p2-06-S7C|Same row. Meconium ileus, uncomplicated versus complicated care. No named occurrence.|918–919 / 267–268, 1389. [MSD Manual, meconium ileus](https://www.msdmanuals.com/professional/pediatrics/gastrointestinal-disorders-in-neonates-and-infants/meconium-ileus)|
+|93 [S7D](obstruction.html#S7D) p2-06-S7D|Same row. Perineal findings, associated anomalies and selective imaging or repair. Jan 2017 NTRUHS VSAQ.|957–958 / 264, 1422. [ARM-Net European neonatal consensus (2015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4369584/)|
+|94 [S8](obstruction.html#S8) p2-06-S8|Tier 3 ★★★★. Functional arrest, mechanical differential and cause-directed care. Jan 2015 NTRUHS component only.|912, 924 / 1387–1388. [MSD Manual, ileus](https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/ileus)|
+|95 [S9](obstruction.html#S9) p2-06-S9|Tier 2. Grouped causes. Jan 2015 essay and Jan 2018 closed-loop item form a topic aggregate only.|909, 911 / 1376–1380. [MSD Manual, intestinal obstruction](https://www.msdmanuals.com/professional/gastrointestinal-disorders/acute-abdomen-and-surgical-gastroenterology/intestinal-obstruction)|
+
+**MCQ-only association** — Apr 2026 KNRUHS Paper II Littre hernia stem names Meckel’s diverticulum. Excluded from written-question count.
+
+All three file hashes matched. Sriram Bhat M, SRB’s Manual of Surgery, 6th ed., Meckel’s diverticulum, congenital megacolon, bowel obstruction and anorectal sections (PDF 865–866, 889–891, 921, 923–924, 927–937, 969–970). O’Connell, McCaskie and Sayers, Bailey & Love’s Short Practice of Surgery, 28th ed., CRC Press 2023, neonatal surgery, small bowel, obstruction and anal canal (PDF 285, 287–291, 1332–1333, 1397–1410, 1443). Rechecked timing of adhesive observation, endoscopic and enema exclusions, neonatal emergency pathways and indications for resection. All twelve remain subject to retrospective, faculty and commercial review.
+
+### Chapter 29 validation
+
+- Reader, pin, main, handover and audit heads unchanged in revision table. ENT example refreshed. No competing branch PR or intervening edit detected. Unpublished editor activity cannot be seen.
+- NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa NOTES_ROOT=$PWD/{fixture} node --test reader/app/{content,ent,notes-release}.test.cjs separately passed 12/12 on pin and 11/12 on parent and candidate. Existing 369 versus 367 inventory hold only. NOTES_ROOT=$PWD/{fixture} node --test reader/app/content.test.cjs passed 5/5 both with pinned Paper I. Main fixture separately failed 0/5 on unsupported font-weight.
+- node quick.cjs and node check.cjs compared parsed and compiled output, ledger, order and links. 369 identities, 47 groups, 367 index links, 363 indexed destinations, four reuses and 845 internal answer links. Changed only the 12 obstruction answers, their marks, group hints and references. No article or reference stripping detected.
+- python3 review.py checked links, tags and 214 short list items. No nine-word matches in final answer bodies against sampled textbook pages or former chapter. Limited overlap check only. python3 narrow.py laid out all text within 320 units. python3 draw.py rendered six drawings at 320 and 660. Inspected 320 previews. Device themes, variable text, pencil and annotation offsets for all 12 rewrites remain untested.
 
 ## Intestine · chapter 28 completion · PDF 31–32
 
@@ -419,7 +451,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Current manifest. All 32 Paper II files and index matched the authoring parent. Includes 61 earlier drafts.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|86721349030cb700f40d3b9abe6218112bde04c5|Markup and tracking example only. Newer checkpoint reports 53 drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|3dd455a1b9dbc1ac554deaa2b554b375e2968359|Markup and tracking example only. Newer checkpoint reports 54 drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -507,7 +539,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |03|[breast.html](breast.html)|20–40|1/20/0|21|7|21|26 / 26|
 |04|[uppergi.html](uppergi.html)|41–70 + unindexed A1|3/28/0|31|12|31|27 / 28|
 |05|[intestine.html](intestine.html)|71–81 + unindexed A1|0/12/0|12|5|12|28 / 31|
-|06|[obstruction.html](obstruction.html)|82–93|1/11/0|12|6|0|29 / 32|
+|06|[obstruction.html](obstruction.html)|82–93|1/11/0|12|6|12|29 / 32|
 |07|[appendix.html](appendix.html)|94–97|1/3/0|4|4|0|30 / 33|
 |08|[rectum.html](rectum.html)|98–114|1/16/0|15|9|0|31 / 34|
 |09|[hernia.html](hernia.html)|115–135|1/20/0|21|9|0|32 / 35|
@@ -653,18 +685,18 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|82|1|1|L1|p2-06-L1|79d587b7d2859711|LAQ|15|—|P|
-|83|2|2|S2|p2-06-S2|4083ac66ba7ac9ee|SAQ|6–7|—|P|
-|84|3|3|S3|p2-06-S3|4033e84ff9aa90d3|SAQ|6–7|—|P|
-|85|4|4|S4|p2-06-S4|00a52ae537431909|SAQ|6–7|—|P 3m|
-|86|5|5|S5|p2-06-S5|f37b9290474ec251|SAQ|6–7|—|P|
-|87|6|6|S6|p2-06-S6|d9e6ea60a1a14a10|SAQ|6–7|—|P 3m|
-|88|7|7|S7A|p2-06-S7A|54137b3fae7fa3a0|SAQ|6–7|—|P 3m|
-|89|8|8|S7B|p2-06-S7B|25a8430c2b97f786|SAQ|6–7|—|P 3m|
-|90|9|9|S7C|p2-06-S7C|9cb1c8bdb8ca8642|SAQ|6–7|—|P 3m|
-|91|10|10|S7D|p2-06-S7D|27cad1f6217b4007|SAQ|6–7|—|P 3m|
-|92|11|11|S8|p2-06-S8|0181560ee7c4393d|SAQ|6–7|—|P|
-|93|12|12|S9|p2-06-S9|5c8ed9fe4d4f1c17|SAQ|6–7|—|P 3m|
+|82|1|1|L1|p2-06-L1|79d587b7d2859711|LAQ|15 / 6|32 / 1 / L1|D|
+|83|2|2|S2|p2-06-S2|4083ac66ba7ac9ee|SAQ|7|32 / 2 / S2|D|
+|84|3|3|S3|p2-06-S3|4033e84ff9aa90d3|SAQ|7|32 / 3 / S3|D|
+|85|4|4|S4|p2-06-S4|00a52ae537431909|SAQ|3|32 / 4 / S4|D|
+|86|5|5|S5|p2-06-S5|f37b9290474ec251|SAQ|7|32 / 5 / S5|D|
+|87|6|6|S6|p2-06-S6|d9e6ea60a1a14a10|SAQ|3|32 / 6 / S6|D|
+|88|7|7|S7A|p2-06-S7A|54137b3fae7fa3a0|SAQ|3|33 / 7A / S7A|D|
+|89|8|8|S7B|p2-06-S7B|25a8430c2b97f786|SAQ|3|33 / 7B / S7B|D|
+|90|9|9|S7C|p2-06-S7C|9cb1c8bdb8ca8642|SAQ|3|33 / 7C / S7C|D|
+|91|10|10|S7D|p2-06-S7D|27cad1f6217b4007|SAQ|3|33 / 7D / S7D|D|
+|92|11|11|S8|p2-06-S8|0181560ee7c4393d|SAQ|7|33 / 8 / S8|D|
+|93|12|12|S9|p2-06-S9|5c8ed9fe4d4f1c17|SAQ|3|33 / 9 / S9|D|
 
 ### 07 · appendix.html
 
