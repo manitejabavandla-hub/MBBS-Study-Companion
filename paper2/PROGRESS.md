@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**31 December 2026 · content/surgery-paper-ii · Intestine S4–S5 · two primary drafts**
+**31 December 2026 · content/surgery-paper-ii · Intestine first pass complete**
+
+[Content 663134215516ac224811fd90d0224f8a6b10e3c1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/663134215516ac224811fd90d0224f8a6b10e3c1) follows ledger 0e23b193abe05325e2d522db4a9f414eca653a34.
 
 [Content 360f07f8f71d77d2419b7601752a52a338338a0a](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/360f07f8f71d77d2419b7601752a52a338338a0a) follows ledger 5317f04584bf89b07816bbd29afce1f97ad3863d.
 
@@ -28,23 +30,45 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|0|4 of 32|
-|Imported entries|367|2 replacements|77 of 368|
-|Distinct indexed targets|363|2|76 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 2 / 0|6 / 71 / 0|
+|Chapters|32|1|5 of 32|
+|Imported entries|367|5 replacements + 1 addition|83 of 369|
+|Distinct indexed targets|363|5|81 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 6 / 0|6 / 77 / 0|
 |Reuse entries within Paper II|4|0|0 of 4 independently rewritten|
-|Answer SVGs|132|1 new drawing|32|
-|Classification trees / flow blocks|240 / 214|0 / 1|34 / 10|
-|Tables|0|0|6|
-|Imported chapter reference sections|32|1 updated|77 answers mapped in 5 chapters|
+|Answer SVGs|132|4 new drawings|36|
+|Classification trees / flow blocks|240 / 214|4 / 0|38 / 10|
+|Tables|0|1|7|
+|Imported chapter reference sections|32|1 updated|83 answers mapped in 5 chapters|
 
-**Remaining** — 28 unfinished chapters. 287 primary targets (12/262/13) and four linked SAQ entries remain, 291 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 27 unfinished chapters. 282 primary targets (12/257/13) and four linked SAQ entries remain, 286 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Oesophagus and stomach](uppergi.html) 31/31, including the new unindexed A1. Previous chapters comprise breast 21, parathyroid and adrenals 6, thyroid 13. These 71 and the six intestinal answers are first-pass drafts awaiting retrospective and faculty review.
+**Last completed chapter** — [Intestine](intestine.html) 12/12. Earlier chapters include upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 28 PDF 31, [colon and caecal carcinoma S6](intestine.html#S6), p2-05-S6, index 77, reader 78. Retain 15/6, aetiopathogenesis, features, investigations and management. Check S7–S8 separately. Carry unindexed additions forward when comparing IDs. Review the first 61 drafts for the revised one-point-per-bullet requirement during the independent retrospective pass.
+**Next** — Chapter 29 PDF 32, [acute intestinal obstruction L1](obstruction.html#L1), p2-06-L1, index 82, reader 84. Retain 15/6, definition and classification followed by causes, presentation, diagnosis and care of acute obstruction. Jan 2015 LAQ and Jan 2018 closed-loop VSAQ are distinct. Carry unindexed additions forward when comparing IDs. Review the first 61 drafts for the revised one-point-per-bullet requirement during the independent retrospective pass.
 
-**Integration hold** — The current manifest expects 367 entries. The new chapter addition produces 368 (18 LAQ, 337 SAQ, 13 VSAQ), 364 independent destinations including A1 and four reuse entries. Index still has 367 links and 363 destinations. Developer to review the A1 route and reconcile index and release counts before any repin. No release edits here.
+**Integration hold** — Release manifest expects 367. Candidate imports 369 (18 LAQ, 338 SAQ, 13 VSAQ), 365 primary and four reuse entries. Unchanged index has 367 links to 363 destinations. Developer to reconcile the two unindexed A1 routes (upper GI and intestine), mixed order and manifest before repinning. Global reader positions from obstruction onwards are index + 2. Local order and legacy identities remain unchanged.
+
+## Intestine · chapter 28 completion · PDF 31–32
+
+Primary SAQ group, local positions 7–12 and global reader 78–83. No clinical vignette or OR. S6 retains both historical marks, S9 and S10 retain three marks despite legacy summary labels. Seven marks elsewhere denote reader depth only. Dates below are checklist associations pending original paper checks.
+
+|Position, link and UID|Scope and provenance|Printed pages and clinical checks|
+|---|---|---|
+|7 [S6](intestine.html#S6) p2-05-S6|Tier 3 ★★★. Causes and pathways, clinical comparison, decisive tests, emergency and planned surgery, adjuvant options and surveillance. Apr 2026 KNRUHS bleeding component only. Jan 2015 obstruction and Feb 2025 appendicitis are related contexts.|SRB 892–899, Bailey 1358–1364. [ASCRS colectomy guidance (2017)](https://fascrs.org/ascrs/media/files/downloads/Clinical%20Practice%20Guidelines/cpg_treatment_of_colon_cancer.pdf#page=4), [Right colon consensus (2024 edition)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12959812/), [ASCO stage II update (2022)](https://pubmed.ncbi.nlm.nih.gov/34936379/), [NCI colon treatment PDQ](https://www.cancer.gov/types/colorectal/hp/colon-treatment-pdq), [NICE QS20 surveillance](https://www.nice.org.uk/guidance/qs20/resources/colorectal-cancer-pdf-2098539058885#page=20)|
+|8 [S7](intestine.html#S7) p2-05-S7|Tier 3. Precursors, colitis and inherited risks. Apr 2021 KNRUHS rectal cancer aetiology component.|SRB 892–893, Bailey 1355–1359. [NCI colorectal screening PDQ](https://www.cancer.gov/types/colorectal/hp/colorectal-screening-pdq), [British hereditary colorectal cancer guideline (2020)](https://pmc.ncbi.nlm.nih.gov/articles/pmid/31780574/)|
+|9 [S8](intestine.html#S8) p2-05-S8|Tier 3. Wall boundary, nodes, modified D, Gabriel subdivision and modern reporting. Apr 2021 KNRUHS rectal staging component.|SRB 894–895, Bailey 1359–1360. [Cancer Research UK, Dukes staging](https://www.cancerresearchuk.org/about-cancer/bowel-cancer/stages-types-and-grades/dukes-staging), [nodal staging](https://pmc.ncbi.nlm.nih.gov/articles/PMC1769958/). Used Bailey box 77.5 for the muscle boundary, keeping variant labels distinct.|
+|10 [S9](intestine.html#S9) p2-05-S9|Tier 3. Acquired pouch, bleeding and inflammation. Apr 2026 KNRUHS lower bleeding component.|SRB 880–881, Bailey 1368–1369. [NICE NG147 (2019)](https://www.nice.org.uk/guidance/ng147/resources/diverticular-disease-diagnosis-and-management-pdf-66141784856005#page=13), [AGA review (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7878331/)|
+|11 [S10](intestine.html#S10) p2-05-S10|No occurrence identified. Caecal mimic, biopsy, sequential treatment and follow-up.|SRB 888–889, Bailey 1366. [Amoeboma case review](https://pmc.ncbi.nlm.nih.gov/articles/PMC4039876/), [CDC Yellow Book (2026)](https://cdc.gov/yellow-book/hcp/post-travel-evaluation/post-travel-diarrhea.html)|
+|12 [A1](intestine.html#surg2-intestine-vitellointestinal-duct) surg2-intestine-vitellointestinal-duct|Tier 3 KNRUHS Apr 2021 addition after 10. Duct persistence patterns, clinical clues, complications and surgical referral. No duplicate title in either paper. No index link.|SRB 853–854, Bailey 1311–1312 for Meckel’s. Wider remnant spectrum from [Patent vitellointestinal duct](https://pmc.ncbi.nlm.nih.gov/articles/PMC3029414/), [Canadian paediatric surgeons’ umbilical consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC2804752/).|
+
+Sriram Bhat M, SRB’s Manual of Surgery, 6th ed., small bowel and colon PDF 865–866, 892–893, 900–901 and 904–911. O’Connell, McCaskie and Sayers, Bailey & Love’s Short Practice of Surgery, 28th ed., CRC Press 2023, small and large intestine PDF 1332–1333, 1376–1385, 1387 and 1389–1390. All three source hashes matched. First-pass checks include resectability, unstable patients, nodal and wall staging, drug sequence and paediatric referral. Faculty, commercial rights and retrospective review pending for all six.
+
+### Intestinal completion checks
+
+- Reader, release, main, handover and audit revisions unchanged as listed below. ENT model refreshed. No competing PR or head change observed. Unpublished edits cannot be detected.
+- NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa NOTES_ROOT=$PWD/{fixture} node --test reader/app/{content,ent,notes-release}.test.cjs separately passed 12/12 on pin and 11/12 on both parent and candidate. Only inventory failed (parent 368, candidate 369). NOTES_ROOT=$PWD/{fixture} node --test reader/app/content.test.cjs passed 5/5 both with pinned Paper I. Main fixture separately 0/5 on unsupported font-weight.
+- node quick.cjs and node check.cjs compared actual parsed and compiled output. 369 ledger identities, 47 groups, 833 internal answer links. All existing article IDs, digests, categories, order and index links preserved. No stripped article or reference markup detected. Reviewed all 12 boundaries. Updated chapter count and mixed-mark hint.
+- python3 review.py checked tags, pointwise format (138 list items) and links. No nine-word matches in new answer bodies against sampled textbook pages or the legacy chapter after caption revision. Limited comparison only. python3 narrow.py laid out text at 320 units within bounds. python3 draw.py rendered four figures at 320 and 660, inspected at 320. Device themes, stylus, adjustable text and offsets for S6–S10 remain untested. Check A1 navigation and downstream position changes.
 
 ## Intestinal syndromes · chapter 28 · PDF 31
 
@@ -395,7 +419,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Current manifest. All 32 Paper II files and index matched the authoring parent. Includes 61 earlier drafts.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|07952e44627c1cd60c3ffd6d6814d0bd3bf3d627|Markup and tracking example only. Newer checkpoint reports 51 drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|86721349030cb700f40d3b9abe6218112bde04c5|Markup and tracking example only. Newer checkpoint reports 53 drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -482,7 +506,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |02|[parathyroid.html](parathyroid.html)|14–19|0/6/0|6|2|6|25 / 26|
 |03|[breast.html](breast.html)|20–40|1/20/0|21|7|21|26 / 26|
 |04|[uppergi.html](uppergi.html)|41–70 + unindexed A1|3/28/0|31|12|31|27 / 28|
-|05|[intestine.html](intestine.html)|71–81|0/11/0|11|5|6|28 / 31|
+|05|[intestine.html](intestine.html)|71–81 + unindexed A1|0/12/0|12|5|12|28 / 31|
 |06|[obstruction.html](obstruction.html)|82–93|1/11/0|12|6|0|29 / 32|
 |07|[appendix.html](appendix.html)|94–97|1/3/0|4|4|0|30 / 33|
 |08|[rectum.html](rectum.html)|98–114|1/16/0|15|9|0|31 / 34|
@@ -618,11 +642,12 @@ The source column holds the PDF page, sequence and original number when verified
 |74|4|4|S3|p2-05-S3|7ffb971732b326a7|SAQ|3|31 / 3 / S3|D|
 |75|5|5|S4|p2-05-S4|63fb3a21ec2f294b|SAQ|3|31 / 4 / S4|D|
 |76|6|6|S5|p2-05-S5|576d0a1a66343eb5|SAQ|7|31 / 5 / S5|D|
-|77|7|7|S6|p2-05-S6|e1ca179fb6d18dbb|SAQ|6–7|—|P|
-|78|8|8|S7|p2-05-S7|58c1ace8b525fa15|SAQ|6–7|—|P|
-|79|9|9|S8|p2-05-S8|74be6cc81ab0b268|SAQ|6–7|—|P|
-|80|10|10|S9|p2-05-S9|f3a5bedee3d31fff|SAQ|6–7|—|P 3m|
-|81|11|11|S10|p2-05-S10|1977f0de50cf91d4|SAQ|6–7|—|P 3m|
+|77|7|7|S6|p2-05-S6|e1ca179fb6d18dbb|SAQ|15 / 6|31 / 6 / S6|D|
+|78|8|8|S7|p2-05-S7|58c1ace8b525fa15|SAQ|7|31 / 7 / S7|D|
+|79|9|9|S8|p2-05-S8|74be6cc81ab0b268|SAQ|7|31 / 8 / S8|D|
+|80|10|10|S9|p2-05-S9|f3a5bedee3d31fff|SAQ|3|32 / 9 / S9|D|
+|81|11|11|S10|p2-05-S10|1977f0de50cf91d4|SAQ|3|32 / 10 / S10|D|
+|—|12|12|surg2-intestine-vitellointestinal-duct|surg2-intestine-vitellointestinal-duct|d3626b3b91493201|SAQ|7|32 / 11 / A1|D|
 
 ### 06 · obstruction.html
 
