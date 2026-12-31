@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**31 December 2026 · content/surgery-paper-ii · Rectum and anal canal · S5A–S8**
+**31 December 2026 · content/surgery-paper-ii · Rectum and anal canal · first pass complete**
+
+[Content 6e09a24e2fd83738284d91cb2d2d3ecea719c9f2](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/6e09a24e2fd83738284d91cb2d2d3ecea719c9f2) follows ledger bb371f718659ad8886345871ea8ba2ecfed9f496.
 
 [Content 875f100780376c15c0669f3fed4bf34e07e1ba8d](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/875f100780376c15c0669f3fed4bf34e07e1ba8d) follows ledger a72e2353245308aaff37e269ccea586199db70b8.
 
@@ -38,23 +40,44 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|0|7 of 32|
-|Imported entries|367|5 replacements|109 of 369|
-|Distinct indexed targets|363|4|106 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 5 / 0|9 / 100 / 0|
-|Reuse entries within Paper II|4|1|1 of 4 independently rewritten|
-|Answer SVGs|132|3 new drawings|54|
-|Classification trees / flow blocks|240 / 214|3 / 1|55 / 14|
+|Chapters|32|1|8 of 32|
+|Imported entries|367|7 replacements|116 of 369|
+|Distinct indexed targets|363|6|112 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 7 / 0|9 / 107 / 0|
+|Reuse entries within Paper II|4|1|2 of 4 independently rewritten|
+|Answer SVGs|132|1 new drawing|55|
+|Classification trees / flow blocks|240 / 214|0 / 0|55 / 14|
 |Tables|0|0|10|
-|Imported chapter reference sections|32|1 updated|109 answers mapped in 8 chapters|
+|Imported chapter reference sections|32|1 updated|116 answers mapped in 8 chapters|
 
-**Remaining** — 25 unfinished chapters. 257 primary targets (9/235/13) and three linked SAQ entries remain, 260 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 24 unfinished chapters. 251 primary targets (9/229/13) and two linked SAQ entries remain, 253 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Appendix](appendix.html) 4/4. Earlier chapters include obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Rectum and anal canal](rectum.html) 17/17. Earlier chapters include appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 31 PDF 34, [pilonidal sinus S9](rectum.html#S9), p2-08-S9, index 108, reader 110. Check the combined short and very short requirement. Carry unindexed additions forward when comparing IDs. Review the first 61 drafts for the revised one-point-per-bullet requirement during the independent retrospective pass.
+**Next** — Chapter 32 PDF 35, [inguinal canal anatomy and inguinal hernia L1](hernia.html#L1), p2-09-L1, index 115, reader 117. Preserve A then B. Carry forward both unindexed additions. During retrospective review apply short single-point lists and selective emphasis to every earlier answer, including the first 109.
 
 **Integration hold** — Release manifest expects 367. Candidate imports 369 (18 LAQ, 338 SAQ, 13 VSAQ), 365 primary and four reuse entries. Unchanged index has 367 links to 363 destinations. Developer to reconcile the two unindexed A1 routes (upper GI and intestine), mixed order and manifest before repinning. Global reader positions from obstruction onwards are index + 2. Local order and legacy identities remain unchanged.
+
+## Rectum and anal canal · chapter 31 · PDF 34–35 · positions 11–17
+
+Chapter first pass complete. Reader 100–116, one LAQ and 16 SAQs, nine original figures. Seven local answers in this batch but only six new indexed destinations. S13 retains its own UID and points to obstruction S7D. S8 still points to S7. No standalone MCQ or added entry found in this chapter. Preserve reader summaries for legacy digests. The developer should expose printed marks and mixed question formats independently of the SAQ route.
+
+|Reader, anchor and UID|Source requirement and status|Printed SRB 6th ch 25 / Bailey & Love 28th and clinical checks|
+|---|---|---|
+|110 [S9](rectum.html#S9) p2-08-S9|PDF 34, tier 2 ★★★★. Primary, features, diagnosis and treatment. NTRUHS Jan 2018 SAQ and Jul 2019 VSAQ, both papers aggregated.|958–960 / 1423–1424. [ESCP 2024](https://pubmed.ncbi.nlm.nih.gov/39397672/).|
+|111 [S10](rectum.html#S10) p2-08-S10|PDF 35, tier 2 ★★★★. Primary, definition, causes and treatment. NTRUHS Jan 2019 and KNRUHS Jan 2024 VSAQ associations. Explicit three-mark core retained within SAQ.|980 / 1434. [ASCRS pruritus ani](https://fascrs.org/Web/Patients/Diseases-and-Conditions/A-Z/Pruritus-Ani.aspx).|
+|112 [S11](rectum.html#S11) p2-08-S11|Primary, printed 3. Hidradenitis recognition, differential and care. No appearance identified in checklist.|980 / 1441. [European S2k part 2, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12023723/).|
+|113 [S12](rectum.html#S12) p2-08-S12|Primary, printed 3. Solitary rectal ulcer mechanism, features, confirmation and management. No appearance identified in checklist.|952 / 1398. [Systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6392642/).|
+|114 [S13](rectum.html#S13) p2-08-S13|Reuse, printed 3, tier 3. Newborn recognition, stabilisation and repair options. Jan 2017 NTRUHS VSAQ shared with [S7D](obstruction.html#S7D).|957–958 / 264, 1422. [ARM-Net 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4369584/), [StatPearls](https://www.ncbi.nlm.nih.gov/sites/books/NBK549784/).|
+|115 [S14](rectum.html#S14) p2-08-S14|Primary, tier 2, case without age or further findings. Investigations and management of painless bleeding. Jul 2017 NTRUHS VSAQ association.|980–982 / 1371, 1430–1431. [ACG 2023](https://pubmed.ncbi.nlm.nih.gov/36735555/), [ASCRS 2024](https://pubmed.ncbi.nlm.nih.gov/38294832/).|
+|116 [S15](rectum.html#S15) p2-08-S15|Primary, tier 2. Lower gastrointestinal bleeding differential only. Apr 2026 KNRUHS SAQ association in same cluster as S14.|980–982 / 1371, 1430–1431. [Clinical differential 2020](https://www.aafp.org/afp/2020/0215/p206), [Paediatric review 2024](https://link.springer.com/article/10.1186/s13052-024-01592-2).|
+
+- Dates indicate checklist associations pending original paper verification. S14 and S15 share two occurrences in total. Both have three-mark cores, as does S9. Seven marks is reader depth only. S10–15 all fall on PDF 35.
+- Both books verified. SRB PDF 970–972, 992, 964, 969–970 and 992–994. Bailey PDF 1444–1445, 1455, 1462, 1419, 285 and 1443, 1392 and 1451–1452. Rechecked abscess drainage versus elective treatment, neonatal safety and bleeding decisions. AI-assisted student revision notes — faculty review pending. Independent retrospective review and commercial clearance remain outstanding.
+- Reader, pin, main, handover and audit unchanged in revision table. ENT example refreshed. No competing PR or intervening remote edit detected. Unpublished editor activity is not visible.
+- python3 review.py, python3 narrow.py and python3 draw.py checked structure, overlap, single-point length, 320-wide text bounds and separate figure rendering at 320 and 660. Inspected narrow drawing and moved a label clear of the outline. Actual themes, mobile devices, stylus and annotation offsets across all seven rewrites remain untested.
+- node quick.cjs and node check.cjs verified all 369 ledger identities, 47 groups, 367 links, 363 destinations, four reuses, unchanged index and chapter article fidelity including strong markup in each new answer. Only seven answers and the reference section changed.
+- NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa NOTES_ROOT=$PWD/$d node --test reader/app/{content,ent,notes-release}.test.cjs passed 12/12 on pin and 11/12 on both parent and candidate. Existing Paper II inventory hold only. NOTES_ROOT=$PWD/$d node --test reader/app/content.test.cjs passed 5/5 on both with pinned Paper I. Separate main fixture failed 0/5 on unsupported font-weight.
 
 ## Rectum and anal canal · chapter 31 · PDF 34 · positions 6–10
 
@@ -516,7 +539,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix and rectum differ from this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|f12043e0d838982adcdc5ad3db51846d33565ef8|Markup and tracking example only. Newer checkpoint reports 66 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|5ddf11ac474aba522313fe38292970714ba787d3|Markup and tracking example only. Newer checkpoint reports 71 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -606,7 +629,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |05|[intestine.html](intestine.html)|71–81 + unindexed A1|0/12/0|12|5|12|28 / 31|
 |06|[obstruction.html](obstruction.html)|82–93|1/11/0|12|6|12|29 / 32|
 |07|[appendix.html](appendix.html)|94–97|1/3/0|4|4|4|30 / 33|
-|08|[rectum.html](rectum.html)|98–114|1/16/0|15|9|10|31 / 34|
+|08|[rectum.html](rectum.html)|98–114|1/16/0|15|9|17|31 / 34|
 |09|[hernia.html](hernia.html)|115–135|1/20/0|21|9|0|32 / 35|
 |10|[peritoneum.html](peritoneum.html)|136–144|0/7/2|9|2|0|33 / 37|
 |11|[biliary.html](biliary.html)|145–165|2/12/7|21|7|0|34 / 38|
@@ -786,13 +809,13 @@ The source column holds the PDF page, sequence and original number when verified
 |105|8|8|S6|p2-08-S6|de8ba71eb5acdee3|SAQ|7|34 / 8 / S6|D|
 |106|9|9|S7|p2-08-S7|f289c08f6e6cf145|SAQ|7|34 / 9 / S7|D|
 |107|10|10|S8|p2-08-S8|f7d4d98b2664ced6|SAQ|7|34 / 10 / S8|D|
-|108|11|11|S9|p2-08-S9|2aedc94fe801da7f|SAQ|6–7|—|P|
-|109|12|12|S10|p2-08-S10|6db3399cb371d7c7|SAQ|6–7|—|P|
-|110|13|13|S11|p2-08-S11|de53d23b85b7d249|SAQ|6–7|—|P 3m|
-|111|14|14|S12|p2-08-S12|971e8318c21277c2|SAQ|6–7|—|P 3m|
-|112|15|15|S13|p2-08-S13|951c82df6fb4db1f|SAQ|6–7|—|R 3m|
-|113|16|16|S14|p2-08-S14|976b556078783d42|SAQ|6–7|—|P|
-|114|17|17|S15|p2-08-S15|e5725ba442b5a751|SAQ|6–7|—|P|
+|108|11|11|S9|p2-08-S9|2aedc94fe801da7f|SAQ|7|34 / 11 / S9|D|
+|109|12|12|S10|p2-08-S10|6db3399cb371d7c7|SAQ|7|35 / 12 / S10|D|
+|110|13|13|S11|p2-08-S11|de53d23b85b7d249|SAQ|3|35 / 13 / S11|D|
+|111|14|14|S12|p2-08-S12|971e8318c21277c2|SAQ|3|35 / 14 / S12|D|
+|112|15|15|S13|p2-08-S13|951c82df6fb4db1f|SAQ|3|35 / 15 / S13|D|
+|113|16|16|S14|p2-08-S14|976b556078783d42|SAQ|7|35 / 16 / S14|D|
+|114|17|17|S15|p2-08-S15|e5725ba442b5a751|SAQ|7|35 / 17 / S15|D|
 
 ### 09 · hernia.html
 
