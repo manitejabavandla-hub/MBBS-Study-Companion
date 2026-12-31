@@ -2,7 +2,30 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 1 January 2027 · Chapter 18 Q4
+## Current checkpoint · 1 January 2027 · Chapter 18 numbered answers complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · d0ce99723cdc56dc4fbd33334d2199b7f3b24567 verified remotely. Parent, reader, main, ENT and audit respectively 34cefc5fcf3b5367d7674f500fb1b5db98f9eeed, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, ddf54f076d82284c0419e3f57bfe7f187a6542f6, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production check.
+
+- 18/23 numbered chapters complete, five unfinished. +1 chapter, +4 SAQs, one HTML chart. 137/177 (14/15 LAQ, 88/115 SAQ, 35/47 VSAQ), 136/176 originals replaced, 40 legacy left. 13 additions unresolved. 31 SVG and 75 HTML figures, 31 tables. Point-wise throughout this batch. Prior 16 formatting passes excluded.
+- HAQ PDF 20 layout checked, mixed category heading. Existing four SAQs retained at 7 each. Historical appearances below from compilation only, original papers unverified. S = SRB’s Manual of Surgery 6th chapter 26, B = Bailey & Love’s Short Practice of Surgery 28th CRC 2023, printed (PDF).
+- p1-18-saq5 renal tuberculosis with clinical core, Jan 2017 Paper II VSAQ. S999–1000 (1011–1012), B1472–1473 (1493–1494). Indian adult drug-sensitive programme regimen, renal dosing review.
+- p1-18-saq6 Wilms, Jan 2015 Paper II SAQ. S1012–1013 (1024–1025), B262 (283), 1484–1485 (1505–1506). Ambiguous d/ covered by diagnosis and differential. Spread chart and separate protocol options.
+- p1-18-saq7 renal cell carcinoma, Jul 2017 haematuria subpart and Feb 2025 Paper II LAQ. S1014–1016 (1026–1028), B1482–1484 (1503–1505). Nephron preservation for eligible T1 disease.
+- p1-18-saq8 Dietl’s crisis, May 2024 supplementary hydronephrosis component only. S1001–1002 (1013–1014) intermittent obstruction context, B1469 (1490). Compare ultrasound during and between episodes.
+- A1 family counselling Feb 2025 remains unassigned pending category and marks. Next Chapter 19 p1-19-saq1 vesical calculus PDF 21.
+- Clinical checks 1 January 2027, INDEX-TB, NTEP, NCI PDQ, EAU and intermittent obstruction literature
+https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/5585665076Index-TB-Guidelines.pdf#page=86
+https://ntep.in/node/624/CP-dstb-treatment-phases
+https://uroweb.org/guidelines/urological-infections/chapter/the-guideline
+https://www.cancer.gov/types/kidney/hp/wilms-treatment-pdq
+https://uroweb.org/guidelines/renal-cell-carcinoma/chapter/disease-management
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8370505/
+- python build31 and node v31.cjs passed after restoring inherited Q5 and Q7 links. One nine-word overlap at Q7 follow-up and preserved link label. 176 pin and 177 parent identities retained, 173 other answers unchanged including shock heading. Chapter 18 eight ordered entries, six SAQ and two LAQ, marks, references and figures checked. Reader category grouping persists.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs 9/9.
+- Device and theme rendering and annotation offsets for Q5–8 untested. AI-assisted student revision notes — faculty review pending. Commercial review and integration pending.
+
+## Historical checkpoint · 1 January 2027 · Chapter 18 Q4
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 1bb424e5d6b62bbb05c4156e6a332f7008122333 verified remotely. Parent, reader, main, ENT and audit respectively 8797be81fcfd958997a3e81b1f6da480a4b1cec8, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, ddf54f076d82284c0419e3f57bfe7f187a6542f6, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production check.
 
@@ -1069,10 +1092,10 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 4|p1-18-saq2|p1-ch18-p1-18-saq2|ff042d4c4f258369|SAQ 6–7|20 · 2 · LSV|N / 0|Horseshoe kidney|D
 1|p1-18-laq3|p1-ch18-p1-18-laq3|11fae27ca1359c1f|LAQ 15 / 6|20 · 3 · LSV|T1 / 4|Renal stone — aetiopathogenesis, types, features, complications and treatment — Mechanism, types, symptoms and complications, treatment with ESWL 3m and PCNL|D
 2|p1-18-laq4|p1-ch18-p1-18-laq4|f28eb9bea06aa475|LAQ 15 / 6|20 · 4 · LSV|T1 / 4|Hydronephrosis and pyelography — intravenous and retrograde — Definition, causes, mechanism, findings, workup and care, both pyelography routes|D
-5|p1-18-saq5|p1-ch18-p1-18-saq5|24e6e07ad34742eb|SAQ 6–7|20 · 5 · LSV|T3 / 0|Renal tuberculosis and its clinical features — Include presentation|H
-6|p1-18-saq6|p1-ch18-p1-18-saq6|a49a045003421a5c|SAQ 6–7|20 · 6 · LSV|T3 / 4|Wilms tumour (nephroblastoma) — features, diagnosis, differential, spread and treatment — Features, tests, clarify d/, spread, treatment|H
-7|p1-18-saq7|p1-ch18-p1-18-saq7|7ea76078aedcc17c|SAQ 6–7|20 · 7 · LSV|T2 / 0|Renal cell carcinoma (RCC)|H
-8|p1-18-saq8|p1-ch18-p1-18-saq8|61d9a0b0d7fd4248|SAQ 6–7|20 · 8 · LSV|T3 / 0|Dietl’s crisis|H
+5|p1-18-saq5|p1-ch18-p1-18-saq5|24e6e07ad34742eb|SAQ 6–7|20 · 5 · LSV|T3 / 0|Renal tuberculosis and its clinical features — Include presentation|D
+6|p1-18-saq6|p1-ch18-p1-18-saq6|a49a045003421a5c|SAQ 6–7|20 · 6 · LSV|T3 / 4|Wilms tumour (nephroblastoma) — features, diagnosis, differential, spread and treatment — Features, tests, clarify d/, spread, treatment|D
+7|p1-18-saq7|p1-ch18-p1-18-saq7|7ea76078aedcc17c|SAQ 6–7|20 · 7 · LSV|T2 / 0|Renal cell carcinoma (RCC)|D
+8|p1-18-saq8|p1-ch18-p1-18-saq8|61d9a0b0d7fd4248|SAQ 6–7|20 · 8 · LSV|T3 / 0|Dietl’s crisis|D
 —|—|—|—|Unassigned|20 · A1 · LAQs, SAQs & VSAQs|TIER 3|Transplant waiting-list family counselling|U
 
 ### 19 · Urinary bladder and urethra · Urology shared I/II (8)
