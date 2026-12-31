@@ -1,6 +1,14 @@
 # ENT theory • content/ent-theory
 
-6/60 draft chapters complete, 07 ent-external-ear 10/13 entries. 53/317 theory (0 L, 15 S, 38 V), 264 remaining. 2/9 facts, 55/326 covered, 9 SVG. Next 07 VA1 bullous myringitis p11 then separate MA1/2 p12. No approvals.
+7/60 draft chapters complete. 54/317 theory (0 L, 15 S, 39 V), 263 remaining. 4/9 facts, 58/326 covered, 9 SVG. Next 08 L1 acute suppurative otitis media PDF 12, 3+3+3+3+3. No approvals.
+
+## 31 Dec 2026 • 07 ent-external-ear 13/13
+86721349030cb700f40d3b9abe6218112bde04c5 → e9e87843e389c99c55024fb7c842b67989e49417 exact content readback. +1 V × 3 and +2 separate MCQ asides in chapter references, +0 SVG. ENT-HAQ-12Year(3) checklist only, no paper verification. D7 and LT11 print/PDF.
+- p11 VA1 ent-external-bullous-myringitis T3 added KNRUHS Jul 2021. D7 Myringitis bullosa 58/73, LT11 Otitis externa, myringitis 508/529. [MSD Professional June 2026](https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/middle-ear-and-tympanic-membrane-disorders/myringitis) includes bacterial causes and treatment alongside viral causes. No Indian regimen verified.
+- p12 MA1 T3 added KNRUHS Nov 2025 MCQ 7 Goldenhar. D7 syndromic hearing loss table 130/145, LT11 aural atresia 396/417. [Clinical report, not guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC4932337/).
+- p12 MA2 T3 added KNRUHS Apr 2026 II MCQ 1 epithelial migration. D7 impacted wax 56/71 and LT11 ear wax and migration disorders 396/417, 398/419 for context. [Hanson & Adams 2023 review](https://pubmed.ncbi.nlm.nih.gov/37517877/) for mechanism.
+- Two self-checks of all three for clinical accuracy, safety, scope and omissions, two for independent wording and overlap. Faculty, independent medical and rights reviews pending.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage + compile with fixture font/licence historical 08ca93d 15, release 50892c0 45, baseline 53 → 54. Prior parsed questions deep equal, new VSAQ 3, references retained. node --test ent.test.cjs 4/4 before and after. No annotation shift expected. MCQs visible via references only, separate indexing would require importer support. Release behind. External click-through and narrow clipping unverified (Playwright exit 127 missing /usr/lib/chromium/chromium). No root or ent AGENTS/HANDOVER content returned.
 
 ## 31 Dec 2026 • 07 V9–10
 content/ent-theory 07952e44627c1cd60c3ffd6d6814d0bd3bf3d627 → 2bb14e53d7fca6d8cdf6fe3c952f34379fde8dc7 exact content readback. +2 V × 3, no new facts or diagrams. ENT-HAQ-12Year(3) PDF 11, checklist components only, neither verified nor standalone.
