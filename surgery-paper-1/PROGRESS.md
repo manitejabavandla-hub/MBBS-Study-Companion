@@ -2,7 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 07 complete
+## Current checkpoint · 31 December 2026 · Chapter 08 first three entries
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 4203b7ee9f7efb7bc2c9233aa243b384c11f076c verified by remote readback. Parent b3279626fc420b2bd766071239a068d9b70dd99c.
+Reader, main, ENT and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 86721349030cb700f40d3b9abe6218112bde04c5, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Prior handover and release baseline retained.
+
+Sources below give printed pages followed by PDF pages in SRB’s Manual of Surgery 6th and Bailey & Love’s Short Practice of Surgery 28th (2023), arterial disorders. HAQ attributions only, no new original exam papers verified.
+
+- p1-08-laq1 PDF 11 Q1. Aetiology, presentation, pathogenesis, investigations and management. Preserve 15 / 6 label and six-mark core. SRB 172–175 (184–187), Bailey 1024 (1045). HAQ associates Jan 2015 NTRUHS LAQ with Paper I. Exclude Sep 2020 other-paper aggregate from Paper I.
+- p1-08-saq2 PDF 11 Q2. Acute lower limb ischaemia causes, signs, tests and management. SRB 184–187 (196–199), Bailey 1011–1013 (1032–1034). Rutherford branches and urgent anticoagulation checked against 2024 guidance. No chronic case attributed here.
+- p1-08-saq1b PDF 12 restarted Q1. Intermittent claudication. SRB 162–164 (174–176), Bailey 1000–1005 (1021–1026). HAQ aggregate distinguishes Jan 2024 MCQ stem, Jun 2025 supplementary case and Apr 2026 VSAQ. Retained 3-mark core. Both SAQs keep 6–7 summaries, explicit 7-mark depth.
+
+- <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2880529/">Piazza and Creager · thromboangiitis obliterans, 2010</a>
+- <a href="https://www.cochrane.org/evidence/CD011033_pharmacological-treatment-drugs-buergers-disease">Cochrane · drug treatment of Buerger’s disease, 2020</a>
+- <a href="https://www.jacc.org/doi/10.1016/j.jacc.2024.02.013">ACC/AHA multisociety guideline · lower limb arterial disease, 2024</a>
+
+Batch 0 chapters, 1 LAQ, 2 SAQ, 0 VSAQ, 1 SVG, 1 HTML figure, 2 tables. Chapter 08 3/11. Cumulative 7/23 numbered chapters, 16 unfinished. 63/176 self-checked drafts (6/15 LAQ, 36/115 SAQ, 21/46 VSAQ), 113 legacy and 14 extra locators tracked separately. 14 SVG + 34 HTML figures, 18 tables. Earlier 16 formatting edits retained without recount. Last complete 07. Next 08 HAQ PDF 12 Q2 p1-08-saq2b thoracic outlet syndrome. Later Q6 and Q8 VSAQs need HAQ interleaving.
+
+- python b14.py and node v14.cjs passed isolated comparison. 176 identities and aliases retained, first shock title unchanged, parent order and link targets preserved, new marks and parsed references checked. No matching nine-word runs with corresponding legacy prose. Other 173 answers unchanged in normalised comparison.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- PyMuPDF isolated light SVG inspected. Device layouts, themes, highlights and annotation offsets untested. Prior alias concerns remain open. No faculty approvals. Medical, commercial and technical sign-off pending. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 07 complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 59dc16351c997e1e6de31a5b61cab92ab5827a9f verified by remote readback. Parent c1635ffd673097df3f463b37a3e4eb6a1ad78884.
 Reader, main, ENT and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 07952e44627c1cd60c3ffd6d6814d0bd3bf3d627, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Previous handover baseline retained.
@@ -544,9 +566,9 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-08-laq1|p1-ch8-p1-08-laq1|804ad4805fe78a74|LAQ 15 / 6|11 · 1 · SV|T2 / 6|Thromboangiitis obliterans — Cause, features, process, workup, treatment|H
-2|p1-08-saq2|p1-ch8-p1-08-saq2|438510d6dbfe7001|SAQ 6–7|11 · 2 · SV|N / 3|Acute lower limb ischaemia — Causes, findings, tests, treatment|H
-3|p1-08-saq1b|p1-ch8-p1-08-saq1b|fb126f11ff9b42db|SAQ 6–7|12 · 1b · SV|T1 / 0|Intermittent claudication|H
+1|p1-08-laq1|p1-ch8-p1-08-laq1|804ad4805fe78a74|LAQ 15 / 6|11 · 1 · SV|T2 / 6|Thromboangiitis obliterans — Cause, features, process, workup, treatment|D
+2|p1-08-saq2|p1-ch8-p1-08-saq2|438510d6dbfe7001|SAQ 6–7|11 · 2 · SV|N / 3|Acute lower limb ischaemia — Causes, findings, tests, treatment|D
+3|p1-08-saq1b|p1-ch8-p1-08-saq1b|fb126f11ff9b42db|SAQ 6–7|12 · 1b · SV|T1 / 0|Intermittent claudication|D
 4|p1-08-saq2b|p1-ch8-p1-08-saq2b|e091ce400f165303|SAQ 6–7|12 · 2b · SV|T3 / 0|Thoracic outlet syndrome|H
 5|p1-08-saq3|p1-ch8-p1-08-saq3|c2dec1d63b963049|SAQ 6–7|12 · 3 · SV|N / 0|Digital subtraction angiography|H
 6|p1-08-saq4|p1-ch8-p1-08-saq4|6767791b72efcf55|SAQ 6–7|12 · 4 · SV|T2 / 4|Raynaud phenomenon|H
