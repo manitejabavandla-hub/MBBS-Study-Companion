@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Uveal Tract SAQs 6–10
+
+Current checkpoint. 102/339 draft answers from 338 source questions, 237 remaining. 7 LAQs, 50 SAQs, 45 VSAQ group entries. 78 SVGs and 18 tables. Chapters 1–5 drafted. Uveal Tract 11/23 including all ten SAQs. Baseline 0b6cb54531cea926b16269f9f968ab1b612a6f55.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 13, five separate 7-mark SAQs. CSV indices 96–100 used only for crosswalk. K = Khurana 6th ed., chapter 8 printed pages. P = Parsons 23rd ed., chapter 14 PDF leaves unless specified. Faculty review pending.
+
+| Item | K | P | Scope and external checks |
+|---|---|---|---|
+| 6 `oph-uvea-glaucoma` | 156–157, 160 | 548, 559 and ch. 16 leaves 708–709 | Mechanisms, nerve assessment and management. PMC10931771 and PMC4628996. |
+| 7 `oph-uvea-panophthalmitis` | 172–173 | 560–566 | All coats, orbital signs and urgent systemic care. Indian series PMC10491044 used for context, no fixed surgical timetable. MCQ option only. |
+| 8 `oph-uvea-bombe` | 156–157 | 548, 559 and ch. 16 leaf 709 | NTRUHS Nov 2020 supplementary SAQ. Mechanism, recognition and relief of block. PMC4628996. |
+| 9 `oph-uvea-endophthalmitis` | 170–172 | 560–565 | Clinical features and management. AIOS Times Jan 2018, EVS PMID 7487614. Light perception evidence restricted to acute post-cataract disease. |
+| 10 `oph-uvea-evisceration` | 173 | 566 and ch. 33 leaf 1467 | Indications and techniques, exclude tumour, individualise implant timing. EyeWiki and PMC3277021. HAQ SAQ retained despite MCQ-stem-only history. |
+
+Commercial review pending. Original prose and five new figures. No clearance claimed.
+
+Technical checks · Existing SAQ group extended in order before references. All five diagrams rendered at 350 px and inspected. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 102 unique questions, prior 97 objects identical. 108 unique HTML IDs. One final reference block per chapter. Read-only ENT model 86721349030cb700f40d3b9abe6218112bde04c5 imported 53 entries. Physical device and release integration pending.
+
+Next **Chapter 6 VSAQ 1 — Differences between enucleation and evisceration?** (`oph-uvea-removal`, HAQ leaf 13). Start a VSAQ group inside oph-uvea before references.
+
 ## 31 December 2026 IST · Uveal Tract SAQs 1–5
 
-Current checkpoint. 97/339 draft answers from 338 source questions, 242 remaining. 7 LAQs, 45 SAQs, 45 VSAQ group entries. 73 SVGs and 18 tables. Chapters 1–5 drafted. Uveal Tract 6/23. Baseline 11a803d9c823fbc58a3696c438678a443e5bc1ad.
+Earlier checkpoint. 97/339 draft answers from 338 source questions, 242 remaining. 7 LAQs, 45 SAQs, 45 VSAQ group entries. 73 SVGs and 18 tables. Chapters 1–5 drafted. Uveal Tract 6/23. Baseline 11a803d9c823fbc58a3696c438678a443e5bc1ad.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 12–13, five separate 7-mark SAQs. CSV indices 91–95 for crosswalk only. K = Khurana 6th ed., chapter 8 printed pages. P = Parsons 23rd ed., chapter 14 PDF leaves. Faculty review pending.
 
