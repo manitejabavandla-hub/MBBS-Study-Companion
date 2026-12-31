@@ -1,6 +1,14 @@
 # ENT theory • content/ent-theory
 
-15/60 draft chapters complete. 95/317 theory (4 L, 2 LS, 26 S, 63 V), 222 remaining. 4/9 facts, 99/326 covered, 10 SVG. Next 16 S1 types of hearing aids PDF 18 T3. Distinguish MCQ provenance from SAQ target.
+16/60 draft chapters complete. 98/317 theory (4 L, 2 LS, 29 S, 63 V), 219 remaining. 4/9 facts, 102/326 covered, 10 SVG. Next 17 S1 causes of otalgia PDF 18 T3. Preserve duplicate printed S2 numbering.
+
+## 31 Dec 2026 • 16 ent-hearing-rehabilitation 3/3
+content/ent-theory ae6caffe1a881182d7636d1aa2f440529c5532d3 → f55acfdd3e461078ce3cc75f99c5e6937bcaecdf exact readback. +3 SAQ at 7, +0 facts, +0 SVG. Library ENT-HAQ-12Year(3) PDF 18 T3 all. Checklist attributions only, original papers unverified. Dhingra 7 ch20 and Logan Turner 11 Implants in otology, printed/PDF. Guidance accessed 31 Dec 2026.
+- S1 ent-hearing-aid-types D conventional aids, CROS and implants 135–138/150–153, LT acoustic implants 524–526/545–547 and deaf child 593/614. [ASHA living portal](https://www.asha.org/practice-portal/professional-issues/hearing-aids-for-adults/). KNR Apr 2026 II Q9 MCQ context only, 2019 belongs to S2.
+- S2 ent-baha **** D bone anchorage 136–137/151–152 LT bone anchored aids 524–525/545–546. [Rotherham NHS patient guidance](https://www.therotherhamft.nhs.uk/patients-and-visitors/patient-information/bone-conduction-hearing-aid). NTR Feb 2019 SAQ Baha spelling variant, Apr 2026 overlap counted once.
+- S3 ent-cochlear-implant **** D cochlear devices and candidacy 138–140/153–155 LT selection, surgery and outcomes 520–524/541–545. [NICE TA566 2019](https://www.nice.org.uk/guidance/ta566/chapter/1-Recommendations), [CDC 25 Feb 2026](https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/cochlear-implants.html). KNR Apr 2026 supplementary I indications VSAQ provenance, distinct extractable indications within source SAQ. No UK funding cutoffs imported. Indian programme criteria unverified.
+- Academic and safety self-review twice 3/3, scope, independent wording and rights screening twice 3/3. Faculty, rights clearance and release approval pending. No imported images.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage + compile with fixture licence/font historical 08ca93d3 15, release 50892c08 45, baseline 95 → candidate 98. Deep equal prior chapters, unique permanent IDs, marks/order, fragments and 16 reference groups checked. Append only, no expected annotation shifts or new importer needs. node --test ent.test.cjs 4/4 before and after with app.js. chromium --version missing /usr/lib/chromium/chromium, narrow clipping and full link sweep untested. Root and ent AGENTS.md and HANDOVER.md 404. Release unchanged.
 
 ## 31 Dec 2026 • 15 ent-deaf-child 2/2
 content/ent-theory e91a75605419591b34f78031c38b2836fb5da5d3 → 1e7226165bb79a96a02882f654f59cfa3908f55e verified exact readback. +2 SAQ (7 each), +0 facts, +0 SVG. ENT-HAQ-12Year(3) PDF 18 both T0, no verified paper attribution. Dhingra 7 and Logan Turner 11 printed/PDF. Guidance checked 31 Dec 2026.
