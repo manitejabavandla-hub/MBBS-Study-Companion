@@ -2,7 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 12 complete
+## Current checkpoint · 31 December 2026 · Chapter 13 complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 3219b711bf557f6d6dae4edae4ba0c6e3d511d7b verified by readback. Parent, reader, main, ENT and audit respectively e1b5e2bda2f5693a981115d53c43c4a8f7f51031, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, ed6a6ebb04d2cc253922af24c7315ac389018480, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Prior handover baseline retained.
+- Batch 1 chapter, 0 LAQ, 4 SAQ (7 within 6–7 group), 1 VSAQ (3). 1 SVG, 3 HTML figures and 1 table. All five point-wise. Previous 16 formatting-only edits tracked separately.
+- 13/23 numbered chapters complete, 10 unfinished. 98/176 (9/15 LAQ, 61/115 SAQ, 28/46 VSAQ), 78 legacy. 14 additions tracked separately. 22 SVG + 55 HTML figures and 26 tables. Last complete Neoplasms. Next PDF 16 chapter 14 Swellings p1-14-laq1 combined 15/6 cyst classification and sebaceous cyst.
+- HAQ PDF 16 compilation metadata only. No original papers verified. S = SRB’s Manual of Surgery 6th ed., B = Bailey & Love’s Short Practice of Surgery 28th ed. 2023. Printed pages (PDF).
+- p1-13-saq1 TNM. S 269–270 (281–282), B ch12 206–207 (227–228). May 2022 prostate and breast related items only. Current UICC 9 and site-specific AJCC rollout supersede treating any earlier edition as universal. No pM0 or MX.
+- p1-13-saq2 core biopsy. S 272–273 (284–285), B ch58 918 (939). https://www.radiologyinfo.org/en/info/breastbius and https://pmc.ncbi.nlm.nih.gov/articles/PMC12523295/
+- p1-13-saq3 FNAC. S 272–273,449 (284–285,461), B ch55 855,858–859 (876,879–880). Both biopsy questions linked to Apr 2026 parotid parent, no standalone claim.
+- p1-13-saq4 markers. S 274,536 (286,548), B ch72 1283 (1304). Jul 2017 and Apr 2021 cross-paper VSAQ, May 2024 supplementary Paper I VSAQ. Apr 2026 CA 19-9 MCQ separate.
+- p1-13-vsaq5 oncogenes. S 255,536 (267,548), B ch12 199 (220). Jan 2024 Paper I VSAQ. https://www.cancer.gov/publications/dictionaries/cancer-terms/def/oncogene
+- <a href="https://www.uicc.org/resources/tnm/publications-resources">UICC · TNM 9, effective 1 January 2026</a>
+- <a href="https://www.uicc.org/sites/default/files/2025-02/faq-tnm-helpdesk-2025.pdf">UICC · TNM helpdesk 2025, M categories</a>
+- <a href="https://www.facs.org/quality-programs/cancer-programs/american-joint-committee-on-cancer/version-9/">AJCC · site-specific Version 9 rollout</a>
+- <a href="https://www.thyroid.org/fna-thyroid-nodules/">American Thyroid Association · thyroid aspiration</a>
+- <a href="https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-markers-list">NCI · marker applications</a>
+
+- python build22 and node v22.cjs passed in isolated scratch. 176 identities compared against pin and parent, 171 unaffected answers, ordered entries, marks, references and links checked. Shock heading retained. Retest all five annotation offsets.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- Isolated light SVG inspected. Themes, devices and annotations untested. Earlier grouping and alias issues remain. AI-assisted student revision notes — faculty review pending. Commercial clearance and integration pending. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 12 complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 1c296f28f2426be2699ac11facbfbea4de70ee48 verified by remote readback. Parent, reader, main, ENT and audit respectively 2e99c063790a762c52bcbf1530d99ad4a046f50c, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 1e3e933eb1365fb33070ab0f270ac94dc9341c4c, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Previous handover findings retained.
 - Batch 1 chapter finished, 4 SAQs at 7 from the 6–7 group, no LAQ or VSAQ additions. 1 SVG, 3 HTML figures and 1 table. All four point-wise. Earlier 16 formatting-only changes excluded from new counts.
@@ -794,11 +816,11 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-13-saq1 ← q-98a26e3b33d78ae0|p1-ch13-q-98a26e3b33d78ae0|93d3a0bfdc90382c ← 93d3a0bfdc90382c|SAQ 6–7|16 · 1 · SV|T3 / 0|TNM classification|H
-2|p1-13-saq2 ← q-28e3bc0b5997a808|p1-ch13-q-28e3bc0b5997a808|4bf879b14f9366db ← 4bf879b14f9366db|SAQ 6–7|16 · 2 · SV|T3 / 0|Tru-Cut core biopsy|H
-3|p1-13-saq3 ← q-2dd2034559f565e4|p1-ch13-q-2dd2034559f565e4|c307644080f5cc18 ← c307644080f5cc18|SAQ 6–7|16 · 3 · SV|T3 / 0|Fine needle aspiration cytology|H
-4|p1-13-saq4 ← q-d75767edffcec4ea|p1-ch13-q-d75767edffcec4ea|e1dc85fd8e21ebd7 ← e1dc85fd8e21ebd7|SAQ 6–7|16 · 4 · SV|T1 / 4|Tumour markers|H
-5|p1-13-vsaq5 ← q-42452a0762a7458b|p1-ch13-q-42452a0762a7458b|e62a6bdfbf6786a5 ← 88f3bfb81b7c5d04|VSAQ 3|16 · 5 · SV|T3 / 0|Oncogenes|H
+1|p1-13-saq1 ← q-98a26e3b33d78ae0|p1-ch13-q-98a26e3b33d78ae0|93d3a0bfdc90382c ← 93d3a0bfdc90382c|SAQ 6–7|16 · 1 · SV|T3 / 0|TNM classification|D
+2|p1-13-saq2 ← q-28e3bc0b5997a808|p1-ch13-q-28e3bc0b5997a808|4bf879b14f9366db ← 4bf879b14f9366db|SAQ 6–7|16 · 2 · SV|T3 / 0|Tru-Cut core biopsy|D
+3|p1-13-saq3 ← q-2dd2034559f565e4|p1-ch13-q-2dd2034559f565e4|c307644080f5cc18 ← c307644080f5cc18|SAQ 6–7|16 · 3 · SV|T3 / 0|Fine needle aspiration cytology|D
+4|p1-13-saq4 ← q-d75767edffcec4ea|p1-ch13-q-d75767edffcec4ea|e1dc85fd8e21ebd7 ← e1dc85fd8e21ebd7|SAQ 6–7|16 · 4 · SV|T1 / 4|Tumour markers|D
+5|p1-13-vsaq5 ← q-42452a0762a7458b|p1-ch13-q-42452a0762a7458b|e62a6bdfbf6786a5 ← 88f3bfb81b7c5d04|VSAQ 3|16 · 5 · SV|T3 / 0|Oncogenes|D
 
 ### 14 · Swellings (7)
 
