@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Chapter 4 VSAQs 5–9
+
+Current checkpoint. 77/339 draft answers from 338 source questions, 262 remaining. 6 LAQs, 37 SAQs, 34 VSAQ group entries. 47 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 22/29 (3 LAQs, 10 SAQs and 9 VSAQs). Baseline eb34b9e631011b628bc300e4b54c93f676b3f382.
+
+Academic self-check · HAQ (3) leaf 10, VSAQs 5–9, three marks each. CSV indices 71–75 for crosswalk only. K = Khurana 6th ed. chapter 6 printed pages. P = Parsons 23rd ed. chapter 12 PDF leaves. Faculty review pending.
+
+| Item | K | P | Scope and evidence |
+|---|---|---|---|
+| 5 · oph-cornea-atropine | 104–105 | 461 | Four stars, Tier 3 component only. Cycloplegia and mydriasis. [Atropine 1% precautions](https://www.medicines.org.uk/emc/product/3738/smpc). |
+| 6 · oph-cornea-hsv-vsaq-2 | 108–109 | 466–467 | No reported exam match. Corneal signs only, separate from SAQs 5 and 6. |
+| 7 · oph-cornea-zoster-vsaq-1 | 110–112 | 469–473 | Tier 2, SAQ topic match. Ocular manifestations only, separate from SAQ 7. |
+| 8 · oph-cornea-exposure | 115–116 | 502–503 | Three stars, Tier 3 component only. Surface damage and protection, escalation checked against [Community Eye Health](https://pmc.ncbi.nlm.nih.gov/articles/PMC6253321/). |
+| 9 · oph-cornea-keratoconus | 131–133 | 495–498 | Three stars, Tier 2 SAQ topic match. Signs only. [Keratoconus review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10697266/). |
+
+Commercial review pending. Independent text and four original figures. No clearance claimed.
+
+Technical checks · isolated dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage, 72 prior objects identical, five new VSAQs in order at 3 marks. 77 unique question IDs, 81 unique HTML IDs, one reference block per chapter. Inspected four 350 px librsvg renders. Read-only ENT model 50892c08776aaa302b6020da09c58f35f3752609 imported 45. Device and release integration pending.
+
+Next **Chapter 4 VSAQ 10 — Three grades of corneal opacity and treatment** (`oph-cornea-scars-vsaq-1`, HAQ leaf 11). Preserve the treatment component and keep separate from VSAQ 4.
+
 ## 31 December 2026 IST · Chapter 4 VSAQs 2–4
 
-Current checkpoint. 72/339 draft answers from 338 source questions, 267 remaining. 6 LAQs, 37 SAQs, 29 VSAQ group entries. 43 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 17/29 (3 LAQs, 10 SAQs and 4 VSAQs). Baseline ee808f2012841b0db3c81db0c2b1fc8f9908e455.
+Earlier checkpoint. 72/339 draft answers from 338 source questions, 267 remaining. 6 LAQs, 37 SAQs, 29 VSAQ group entries. 43 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 17/29 (3 LAQs, 10 SAQs and 4 VSAQs). Baseline ee808f2012841b0db3c81db0c2b1fc8f9908e455.
 
 Academic self-check · HAQ (3) leaf 10, VSAQs 2–4, three marks each, Tier 3. CSV indices 68–70 used only for crosswalk. K = Khurana 6th ed. chapter 6 printed pages. P = Parsons 23rd ed. chapter 12 PDF leaves. Faculty review pending.
 
