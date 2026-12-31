@@ -1,6 +1,11 @@
 # ENT theory • content/ent-theory
 
-20/60 draft chapters complete, 21 partial 4/9. 116/317 theory (5 L, 2 LS, 40 S, 69 V), 201 remaining. 6/9 facts, 122/326 covered, 13 SVG. Next 21 S4 nasal septal abscess causes and treatment PDF 21 *** T3 component only.
+20/60 draft chapters complete, 21 partial 5/9. 117/317 theory (5 L, 2 LS, 41 S, 69 V), 200 remaining. 6/9 facts, 123/326 covered, 13 SVG. Next 21 V1 PDF 21 Little’s area **** T2. Distinguish septal bleeding site from facial danger triangle.
+
+## 1 Jan 2027 • 21 ent-nasal-septum S4
+- content/ent-theory 310e92fbca2bbffb887711e55a10eccdad0db38d → 806f5c143a7dc4678587633fcdb8b75c2e008ad0 exact readback. ent-septal-abscess +1 SAQ 7, +0 facts/SVG. HAQ PDF 21 *** T3 causes and treatment, Feb 2017 NTRUHS parent component only, no standalone claim or original paper verification. Keep V3 separate.
+- Library file revisions in HAQ, Dhingra and Logan order file_00000000e35892108974dfbf5f1126c2, file_00000000ca0c9210be8b5106ad165f9d, file_000000001c309211bbc0ad6adb7b3d99. Dhingra 7 ch 26 Septal abscess printed 168–169/PDF 183–184. Logan Turner 11 Septal haematoma printed 88/PDF 109 for trauma, infection risk and follow-up only. [ENT UK global septal abscess pp 2–3, undated](https://www.entuk.org/_userfiles/pages/files/guidelines/global%20ent%20guidelines/septal_abscess.pdf), [Ngo 2023](https://pubmed.ncbi.nlm.nih.gov/37060780/), [Jackson 2025](https://pubmed.ncbi.nlm.nih.gov/39434415/). No Indian protocol verified. Self-check 1 causes, source control, escalation and follow-up. Self-check 2 scope, independent wording and markup. Faculty and rights review pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage/compile fixture font and licence historical 08ca93d3/current 50892c08/base/new 15/45/116/117 unique. Truncated local test copy failed reference check, corrected before upload. Prior parsed questions identical, internal fragments resolved. node --test app/ent.test.cjs 4/4 twice. No annotation shift expected or new importer requirement. Playwright 320/390 blocked by missing /usr/lib/chromium/chromium exit 127. Device, clipping, print and full link audit pending. Release unchanged.
 
 ## 1 Jan 2027 • 21 ent-nasal-septum S3
 - ceffd6528f179629ed378d3f5a9cd32266a09f19 → 9baef5a6999574a2b27d33daba4353cde0fef259 exact readback, ent-septal-haematoma +1 SAQ 7, +0 facts/SVG. Fresh Library copies as S1. HAQ PDF 21 **** T3 brief note, checklist NTR Feb 2017 VSAQ only, original paper unverified. Retain separate V2.
