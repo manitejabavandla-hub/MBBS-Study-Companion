@@ -1,6 +1,17 @@
 # ENT theory • content/ent-theory
 
-13/60 draft chapters complete. 87/317 theory (4 L, 2 LS, 24 S, 57 V), 230 remaining. 4/9 facts, 91/326 covered, 10 SVG. Next 14 V1 preauricular sinus PDF 17 T0.
+14/60 draft chapters complete. 93/317 theory (4 L, 2 LS, 24 S, 63 V), 224 remaining. 4/9 facts, 97/326 covered, 10 SVG. Next 15 S1 evaluation of a deaf child PDF 18 T0.
+
+## 31 Dec 2026 • 14 ent-ear-tumours 6/6
+ed6a6ebb04d2cc253922af24c7315ac389018480 → 104ef5c7dc0f970ab0d8a0fbdc21199a14100616 +3 V → d475970e81fc5a467e837de786d16296bc1ccdf0 +3 V. Exact remote readbacks. No new SVG or facts. ENT-HAQ-12Year(3) PDF 17, checklist only, no independent paper verification. Dhingra 7 and Logan Turner 11 printed/PDF pages. External checks 31 Dec 2026.
+- V1 ent-preauricular-sinus T0 D ch8 sinus 52/67, LT sensorineural hearing loss 446/467 and mastoiditis differential 603/624 (context only). [CHOP pits, undated](https://www.chop.edu/conditions-diseases/preauricular-pits).
+- V2 ent-eac-exostoses T0 D ch16 exostoses 118–119/133–134 LT external ear 400/421. [StatPearls Surfer’s Ear](https://www.ncbi.nlm.nih.gov/books/NBK534874/).
+- V3 ent-ear-glomus T3 four stars, NTR Jul 2018 jugulare component only. D ch17 glomus 121–122/136–137 LT paragangliomas 479–480/500–501. [ACR Tinnitus variant 2](https://gravitas.acr.org/ACPortal/TopicNarrativePdf?topicId=219) online revision date unconfirmed, [case discussion](https://pmc.ncbi.nlm.nih.gov/articles/PMC9563646/).
+- V4 ent-vs-features T0 D ch18 clinical 125/140 LT CPA presentation 472/493 [EANO 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC6954440/).
+- V5 ent-hitselberger T0 D ch18 VII signs 125/140 (Hitzelberger spelling), LT CPA 472/493 and facial nerve 497/518 context only, named sign not located. [Prospective study PMID 32925858](https://pubmed.ncbi.nlm.nih.gov/32925858/).
+- V6 ent-acoustic-neuroma T0 D ch18 diagnosis and treatment 125–127/140–142 LT CPA 471–474/492–495 [EANO 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC6954440/). V4 and V6 Jan24 and Nov25 distractors only.
+- Self-check 1 scope, depth and original expression 6/6. Second pass 6/6 clinical localisation, bleeding risk, escalation and omissions, no copied illustrations. Indian guidance not verified. Faculty, commercial rights and release approval pending.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 isolated node check.cjs parsePage + compile fixture font/licence historical 08ca93d3 15, current 50892c08 45, baseline 87 → 90 → 93. Prior 13 parsed chapters deep equal, appended V1–6 all VSAQ 3, anchors unique and matched, internal fragments checked, 14 refs. No prior annotation movement expected. node --test ent.test.cjs 4/4 baseline and both batches (fixtures). No full link sweep. chromium --version missing /usr/lib/chromium/chromium, mobile and clipping untested. Root and ent AGENTS.md and HANDOVER.md 404. No new importer category issue, prior shared-category limits remain. Release inventory unchanged.
 
 ## 31 Dec 2026 • 13 ent-meniere 3/3
 1e3e933eb1365fb33070ab0f270ac94dc9341c4c → e34222a251f6af59fd2e07115b2ab92e462849a7 +1 LS +2 V +0 SVG. Exact content readback. ENT-HAQ-12Year(3) checklist only, original papers unverified. Printed/PDF below.
