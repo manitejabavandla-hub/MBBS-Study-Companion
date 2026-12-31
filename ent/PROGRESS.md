@@ -1,6 +1,14 @@
 # ENT theory • content/ent-theory
 
-19/60 draft chapters complete. 109/317 theory (4 L, 2 LS, 37 S, 66 V), 208 remaining. 6/9 facts, 115/326 covered, 12 SVG. Next 20 V1 rhinophyma PDF 20 T3 *** KNR Apr 2026 Part II checklist.
+20/60 draft chapters complete. 112/317 theory (4 L, 2 LS, 37 S, 69 V), 205 remaining. 6/9 facts, 118/326 covered, 12 SVG. Next 21 L1 DNS p20 aetiology, types, clinical features, management. T2 component only.
+
+## 1 Jan 2027 • 20 ent-external-nose 3/3
+content/ent-theory 4a7fbda2b9739232e8e0e68a7b2a245ba31e0f45 → d0673723cfa4bd7ef5df02173b66cb384e860aa9 read back exactly. +3 VSAQ × 3 marks, no new SVG or facts. Same three Library revisions as ch19. HAQ p20 checklist only, no original paper verified. Printed/PDF pages. Web consulted 1 Jan 2027, reference reviews rather than Indian protocols.
+- V1 ent-rhinophyma T3 *** KNR Apr 2026 II. D25 rhinophyma 162–163/177–178. LT11 nasal skin reconstruction 96–97/117–118 context only, no specific rhinophyma section located. [BAD Feb 2018]( https://cdn.bad.org.uk/uploads/2021/12/29200252/Rhinophyma-Update-February-2018-Lay-reviewed-Janauary-2018.pdf ).
+- V2 ent-saddle-nose-treatment T0 ** no occurrence listed. D25 saddle nose 161/176, LT granulomatous disease 44/65, blocked nose 63/84 and facial plastic surgery grafts 96/117. [Trauma review 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6486388/).
+- V3 ent-nasal-furuncle T3 *** NTR Nov 2020 supplementary asked vestibulitis only. D25 boil 163/178, LT epistaxis 27/48 and obstruction 63/84 cover vestibulitis, not specific boil management. [MSD Professional online, revision date unconfirmed](https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/nose-and-paranasal-sinus-disorders/bacterial-nasal-infections?media=print).
+- Accuracy and safety self-review twice 3/3 including biopsy, infection control before reconstruction, orbital escalation. Scope and independent wording reviewed twice 3/3. Faculty, local antimicrobial protocol, rights and approval pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 isolated node check.cjs old pin base then base candidate (parsePage + compile with fixture font/licence). Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c 15, release 50892c08776aaa302b6020da09c58f35f3752609 45, 109 → 112 unique, prior parsed chapters deep equal, order and marks checked, 20 references, internal fragments resolve. node --test app/ent.test.cjs initially ENOENT app/app.js, restored isolated reader dependency, 4/4 baseline and candidate. No annotation shift expected or new importer gap. Chromium launcher missing /usr/lib/chromium/chromium, WeasyPrint unavailable. Narrow clipping, device, print and full external link audit untested. AGENTS.md and HANDOVER.md root and ent 404. Release unchanged.
 
 ## 31 Dec 2026 • 19 ent-nasal-physiology 5/5
 content/ent-theory 495774a968b968f167bb45f5bb304d1cb56cfdc4 → 784bf4e29c550042d314cbae5d5610c4f1273eb4 (+2 SAQ, +1 SVG) → 1755a3614c95b213eecfb3da851b9609a8b06f86 (+3 VSAQ). Both read back exactly.
