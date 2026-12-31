@@ -1,6 +1,17 @@
 # ENT theory • content/ent-theory
 
-9/60 draft chapters complete, 10 partial (2/7). 66/317 theory (4 L, 20 S, 42 V), 251 remaining. 4/9 facts, 70/326 covered, 9 SVG. Next 10 S3 lateral sinus thrombophlebitis PDF 14. No approvals.
+10/60 draft chapters complete. 71/317 theory (4 L, 21 S, 46 V), 246 remaining. 4/9 facts, 75/326 covered, 9 SVG. Next 11 LS1 otosclerosis PDF 15. No approvals.
+
+## 31 Dec 2026 • 10 ent-om-complications 7/7
+f12043e0d838982adcdc5ad3db51846d33565ef8 → 09c490a2743319a39cd25b103c0d0eef77ce32a6 +1 S → a6840d14d55e24f444f5f2794449793d3ae3c30c +4 V. Exact remote readbacks. No new facts or diagrams. HAQ 12Year(3) PDF 14 checklist only, no original paper verification. D7 ch12 and LT11 ch45 printed/PDF.
+- ent-om-lateral-sinus S3 7 T1 *** Jan 2015 and Jul 2018 NTRUHS, Jul 2021 KNRUHS. D sigmoid thrombophlebitis 92–93/107–108, LT sigmoid thrombosis 429–430/450–451. [Canadian Stroke Best Practices 2024 §2](https://prod.strokebestpractices.ca/-/media/1-stroke-best-practices/cerebral-venous-thrombosis-2024/csbpr7-cerebral-venous-thrombosis-module-final-eng-2024.pdf) adult CVT, perioperative exceptions. No extrapolation to children.
+- ent-om-bezold V1 3 T3 *** Nov 2020 suppl NTRUHS component only, zero named. D mastoid abscesses 86–87/101–102, LT deep neck extension 424/445.
+- ent-om-petrositis V2 3 T3 *** Jul 2019 NTRUHS historical SAQ, retain checklist V. D petrositis 87–88/102–103, LT acute petrositis 426/447.
+- ent-om-gradenigo V3 3 T2 *** Aug 2016 and Feb 2018 NTRUHS. D petrositis clinical features 88/103, LT cranial nerve mechanisms 426/447.
+- V1–3 [BSAC pathway](https://www.bsac.org.uk/paediatricpathways/otitis-media-mastoiditis.php) online 31 Dec 2026, paediatric red flags only. Specific anatomy and procedures from books.
+- ent-om-brain-abscess V4 3 T3 Apr 2026 Part II KNRUHS umbrella SAQ only. D otogenic abscess 90–92/105–107, LT brain abscess 427–429/448–450. [ESCMID 2024](https://pubmed.ncbi.nlm.nih.gov/37648062/).
+- Five scope and medical self-checks plus second safety and expression review. Local Indian protocols unverified. Faculty, commercial rights and release reviews pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 unchanged. node check.cjs old pin theory.html one two (isolated parsePage + compile, fixture font/licence) 08ca93d3 15, 50892c08 45, baseline 66 → 67 → 71. Prior parsed questions deep equal, new anchors match and marks 7/3/3/3/3. No existing answer shifts expected. 10 reference sections, no missing fragment targets, no live link sweep. node --test ent.test.cjs 4/4 baseline and candidates (fixture tests). Chromium --version exit 127 missing /usr/lib/chromium/chromium, clipping and mobile views untested. Root and ent AGENTS.md and HANDOVER.md 404. No new importer needs, release inventory still pinned.
 
 ## 31 Dec 2026 • 10 ent-om-complications • first batch
 7f84dbd620dbf44059496e9768fb028c3507e7d8 → 54a4ac97a42d8a741e4edb96c13cd406d9d5f9ab verified exact remote readback. +2 SAQs, no new facts or SVG. HAQ 12Year(3) PDF 14 checklist provenance only. Printed/PDF below.
