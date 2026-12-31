@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Glaucoma SAQs 7–9 and VSAQs 1–2
+
+Current checkpoint. 157/339 draft answers from 338 source questions, 182 remaining. 11 LAQs, 70 SAQs, 76 VSAQ group entries. 150 SVGs and 30 tables. Chapters 1–7 drafted. Glaucoma 13/24. Baseline e2f7e48823689f68b61221fa474817bcc890e974.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 19 controls all five items. CSV indices 151–155 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and evidence |
+|---|---|---|---|
+| S7 `oph-glaucoma-lens-induced` | 10, 248–249 | 16, 711–713 | Clinical features and treatment with three-mark types core. Jan 2015 NTRUHS and Apr 2026 supplementary Part I KNRUHS SAQ/VSAQ cluster. AAO EyeNet lens-induced glaucoma and EGS sixth edition for miotic caution. |
+| S8 `oph-glaucoma-iridectomy` | 6, 135 and 10, 253 and 26, 607 | 16, 706–707, 717 and 19, 900 | Excision patterns, indications and complications. Royal College angle-closure guidance and PMC6950943. Laser iridotomy option in Nov 2025 MCQ excluded from theory history. |
+| S9 `oph-glaucoma-trabeculectomy` | 10, 254–255 and 26, 607 | 16, 725–728 | Indications and complications. Aug 2015 NTRUHS SAQ. NICE NG81, PMC5100471 and PMC3588120. |
+| V1 `oph-glaucoma-phacolytic` | 10, 248 | 16, 711–713 | Independent three-mark answer. Apr 2026 supplementary Part I KNRUHS types question component only. AAO EyeNet. |
+| V2 `oph-glaucoma-neovascular` | 10, 250 | 16, 710 | Aetiology and clinical features only. Indian Journal of Ophthalmology PMC7942095. No separate sitting inferred from rubeosis or diabetic retinopathy. |
+
+Commercial review pending. Original prose, six new figures and one table. No clearance claimed.
+
+Technical checks · Completed the existing SAQ group and opened the VSAQ group in oph-glaucoma before references. Unmodified isolated dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 157 unique questions. All previous 152 objects unchanged. Verified order, marks, annotation IDs, 165 distinct HTML IDs, chapter references and six rendered SVGs at 350 px. Read-only ENT model 9ae1f315eeffb47840913a7f7c41a8e6950f89c1 imported 98 entries. Physical-device and release integration checks pending.
+
+Next **Chapter 8 VSAQ 3 — Pseudoexfoliation syndrome / glaucoma** (`oph-glaucoma-pseudoexfoliation`, HAQ leaf 19). Continue the existing VSAQ group.
+
 ## 31 December 2026 IST · Glaucoma SAQs 2–6
 
-Current checkpoint. 152/339 draft answers from 338 source questions, 187 remaining. 11 LAQs, 67 SAQs, 74 VSAQ group entries. 144 SVGs and 29 tables. Chapters 1–7 drafted. Glaucoma 8/24. Baseline 7d896c72a4c4ef43e5ebcbada76265e162bea961.
+Earlier checkpoint. 152/339 draft answers from 338 source questions, 187 remaining. 11 LAQs, 67 SAQs, 74 VSAQ group entries. 144 SVGs and 29 tables. Chapters 1–7 drafted. Glaucoma 8/24. Baseline 7d896c72a4c4ef43e5ebcbada76265e162bea961.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 18–19 control all five seven-mark SAQs. CSV indices 146–150 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter 10 printed pages. P = Parsons 23rd ed., chapter 16 PDF leaves. Faculty review pending.
 
