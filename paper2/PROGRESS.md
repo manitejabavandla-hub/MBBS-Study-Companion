@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**31 December 2026 · content/surgery-paper-ii · Upper gastrointestinal first pass complete**
+**31 December 2026 · content/surgery-paper-ii · Intestine S1–S3 · four primary drafts**
+
+[Content cd3f0996ca1d858cf8926a66a778ba718e2c9d87](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/cd3f0996ca1d858cf8926a66a778ba718e2c9d87) follows ledger 1afa4211c0ed44705eee6bd5177b4ddceb198873.
 
 [Upper GI S17–A1 906da9b592c5e97adaed4c96cdab950c2be67135](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/906da9b592c5e97adaed4c96cdab950c2be67135) follows ledger a2db1db0ed88ca2f5696fc0190c4793bf409b0d9.
 
@@ -24,23 +26,44 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|4 of 32|
-|Imported entries|367|9 replacements + 1 addition|71 of 368|
-|Distinct indexed targets|363|9|70 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 10 / 0|6 / 65 / 0|
+|Chapters|32|0|4 of 32|
+|Imported entries|367|4 replacements|75 of 368|
+|Distinct indexed targets|363|4|74 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 4 / 0|6 / 69 / 0|
 |Reuse entries within Paper II|4|0|0 of 4 independently rewritten|
-|Answer SVGs|132|2 new drawings|29|
-|Classification trees / flow blocks|240 / 214|2 / 0|32 / 9|
-|Tables|0|1|6|
-|Imported chapter reference sections|32|1 updated|71 answers mapped in 4 chapters|
+|Answer SVGs|132|2 new drawings|31|
+|Classification trees / flow blocks|240 / 214|2 / 0|34 / 9|
+|Tables|0|0|6|
+|Imported chapter reference sections|32|1 updated|75 answers mapped in 5 chapters|
 
-**Remaining** — 28 unfinished chapters. 293 primary targets (12/268/13) and four linked SAQ entries remain, 297 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 28 unfinished chapters. 289 primary targets (12/264/13) and four linked SAQ entries remain, 293 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Oesophagus and stomach](uppergi.html) 31/31, including the new unindexed A1. Previous chapters comprise breast 21, parathyroid and adrenals 6, thyroid 13. All 71 are first-pass drafts awaiting retrospective and faculty review.
+**Last completed chapter** — [Oesophagus and stomach](uppergi.html) 31/31, including the new unindexed A1. Previous chapters comprise breast 21, parathyroid and adrenals 6, thyroid 13. These 71 and the four intestinal answers are first-pass drafts awaiting retrospective and faculty review.
 
-**Next** — Chapter 28 PDF 31, [abdominal tuberculosis S1](intestine.html#S1), p2-05-S1, index 71, reader 72. Preserve 15/6 metadata and cover definition, classification, routes and pathogenesis, investigations and treatment in sequence. Check the obstruction-component provenance. Carry unindexed additions forward when comparing IDs. Review the first 61 drafts for the revised one-point-per-bullet requirement during the independent retrospective pass.
+**Next** — Chapter 28 PDF 31, [Peutz–Jeghers syndrome S4](intestine.html#S4), p2-05-S4, index 75, reader 76. Keep the three-mark requirement on the published SAQ route. Carry unindexed additions forward when comparing IDs. Review the first 61 drafts for the revised one-point-per-bullet requirement during the independent retrospective pass.
 
 **Integration hold** — The current manifest expects 367 entries. The new chapter addition produces 368 (18 LAQ, 337 SAQ, 13 VSAQ), 364 independent destinations including A1 and four reuse entries. Index still has 367 links and 363 destinations. Developer to review the A1 route and reconcile index and release counts before any repin. No release edits here.
+
+## Intestine · chapter 28 · PDF 31
+
+Four primary SAQ routes, index 71–74, global reader 72–75, local 1–4. No case stem or OR. Preserve split row 2. Seven marks on 2A/B are reader depth only. Dates below describe related components, with no standalone year claimed. The inherited S3 summary still mentions SAQ depth for compatibility. The answer follows the printed three marks.
+
+|UID and source|Requirements checked|Source context|Printed book pages and current checks|
+|---|---|---|---|
+|p2-05-S1 · 1|Definition, two classification trees, spread, pathogenesis, tests and care, 6-mark core plus expansion for 15|Tier 3 ★★★ · Jan 2015 NTRUHS obstruction component, Feb 2025 appendicitis differential|SRB abdominal tuberculosis 575, 579–580 · Bailey intestinal and peritoneal disease 88–89, 1090, 1308 · [ICMR adult abdominal tuberculosis workflow (2022)](https://www.icmr.gov.in/icmrobject/uploads/STWs/1725964690_1_adult_abdominal_tb_18032022.pdf#page=1) and [National Tuberculosis Elimination Programme, extrapulmonary training module §5A.7 (2023)](https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/7702334778Training_Module_on_Extrapulmonary_TB_-_Book_24032023.pdf#page=107)|
+|p2-05-S2A · 2A|Ulcerative colitis complications and emergency versus elective surgical indications|Tier 3 ★★★★ for combined row, Apr 2026 lower bleeding context|SRB colitis 884–886 · Bailey inflammatory bowel disease 1321–1324 · [American College of Gastroenterology, severe colitis algorithm (2025)](https://webfiles.gi.org/links/virtgrandround/2025ACGVGR34JointRubinAfzali.pdf#page=11)|
+|p2-05-S2B · 2B|Crohn’s presentation, differential including tuberculosis, work-up, therapy, bowel conservation and recurrence|Same row, reader ★★★ retained · Feb 2025 KNRUHS appendicitis differential|SRB Crohn’s 855, 857–858 · Bailey Crohn’s 1328, 1331–1333 · [American College of Gastroenterology, Crohn’s guideline highlights (2025)](https://mediacdn.gi.org/giorgcdn/wp-content/uploads/2018/04/ACG_CrohnsHighight2025.pdf#page=1) and [European Crohn’s and Colitis Organisation, surgical guidance (2024)](https://nisg.no/wp-content/uploads/ECCO-Guidelines-on-Therapeutics-in-Crohns-Disease-Surgical-Treatment.-2024.pdf#page=12)|
+|p2-05-S3 · 3|Enumerate enteric fever surgical complications|Tier 3 · Jan 2017 NTRUHS peritonitis component|SRB enteric perforation 858–859 · Bailey typhoid 1308 · [Centers for Disease Control and Prevention, clinical guidance on enteric fever](https://www.cdc.gov/typhoid-fever/hcp/clinical-guidance/)|
+
+Verified supplied file hashes. SRB’s Manual of Surgery, 6th ed., Sriram Bhat M, PDF 587, 591–592, 896–898, 867, 869–871. Bailey & Love’s Short Practice of Surgery, 28th ed., O’Connell, McCaskie and Sayers, CRC Press 2023, PDF 109–110, 1111, 1329, 1342–1345, 1349, 1352–1354. Indian drug-sensitive adult regimen takes precedence over historical treatment accounts. Rechecked urgent indications, infection exclusion and follow-up. Faculty, retrospective and commercial review pending for all four.
+
+### Intestinal checkpoint
+
+- Reader and pin below unchanged. No competing branch changes or open competing PR seen. Unpublished editors cannot be detected.
+- NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa NOTES_ROOT=$PWD/{fixture} node --test reader/app/{content,ent,notes-release}.test.cjs ran separately for pin (12/12), before and after (11/12 each). Only the existing Paper II inventory mismatch fails. NOTES_ROOT=$PWD/{fixture} node --test reader/app/content.test.cjs passed 5/5 both sides with pinned Paper I. Separate main-based fixture failed 0/5 on unsupported font-weight.
+- node quick.cjs and node check.cjs compare compiled groups, parsed articles including references, index order, all identities, marks and ledger. 368 entries, 47 groups, 367 links, 363 distinct indexed targets, four reuse entries, 823 internal answer links. Only four answer bodies and their marks changed plus chapter references. No stripping detected.
+- python3 review.py checked balanced articles, links and 119 short list items. No matching nine-word answer sequences found against sampled textbook sections or the former chapter. This is a limited check only.
+- python3 narrow.py laid out text at 320 units within bounds. python3 draw.py rendered both drawings at 320 and 660. Inspected 320 previews and corrected the stricture contour. Retest offsets for all four answers, especially ibd and ileum. Device, theme, handwriting, accessibility settings and annotation behaviour remain untested. Integration on hold.
 
 ## Upper gastrointestinal tract · chapter 27 · PDF 28
 
@@ -356,7 +379,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Current manifest. All 32 Paper II files and index matched the authoring parent. Includes 61 earlier drafts.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|5e297d72c5442cc7e1a18ad694acdebae21b02bf|Markup and tracking example only. Newer checkpoint reports 48 drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|a209972a73926bfdb73241f7bd5f45cac1e7e051|Markup and tracking example only. Newer checkpoint reports 50 drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -443,7 +466,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |02|[parathyroid.html](parathyroid.html)|14–19|0/6/0|6|2|6|25 / 26|
 |03|[breast.html](breast.html)|20–40|1/20/0|21|7|21|26 / 26|
 |04|[uppergi.html](uppergi.html)|41–70 + unindexed A1|3/28/0|31|12|31|27 / 28|
-|05|[intestine.html](intestine.html)|71–81|0/11/0|11|5|0|28 / 31|
+|05|[intestine.html](intestine.html)|71–81|0/11/0|11|5|4|28 / 31|
 |06|[obstruction.html](obstruction.html)|82–93|1/11/0|12|6|0|29 / 32|
 |07|[appendix.html](appendix.html)|94–97|1/3/0|4|4|0|30 / 33|
 |08|[rectum.html](rectum.html)|98–114|1/16/0|15|9|0|31 / 34|
@@ -573,10 +596,10 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|71|1|1|S1|p2-05-S1|de829377f65d3ee3|SAQ|6–7|—|P|
-|72|2|2|S2A|p2-05-S2A|8053bd6a18e76af5|SAQ|6–7|—|P|
-|73|3|3|S2B|p2-05-S2B|e9e416b39f2e9bc8|SAQ|6–7|—|P|
-|74|4|4|S3|p2-05-S3|7ffb971732b326a7|SAQ|6–7|—|P 3m|
+|71|1|1|S1|p2-05-S1|de829377f65d3ee3|SAQ|15 / 6|31 / 1 / S1|D|
+|72|2|2|S2A|p2-05-S2A|8053bd6a18e76af5|SAQ|7|31 / 2A / S2A|D|
+|73|3|3|S2B|p2-05-S2B|e9e416b39f2e9bc8|SAQ|7|31 / 2B / S2B|D|
+|74|4|4|S3|p2-05-S3|7ffb971732b326a7|SAQ|3|31 / 3 / S3|D|
 |75|5|5|S4|p2-05-S4|63fb3a21ec2f294b|SAQ|6–7|—|P 3m|
 |76|6|6|S5|p2-05-S5|576d0a1a66343eb5|SAQ|6–7|—|P|
 |77|7|7|S6|p2-05-S6|e1ca179fb6d18dbb|SAQ|6–7|—|P|
