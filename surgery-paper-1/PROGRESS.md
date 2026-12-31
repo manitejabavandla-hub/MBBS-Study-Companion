@@ -2,7 +2,20 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 17 numbered items complete
+## Current checkpoint · 1 January 2027 · Chapter 18 Q1–2
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · b35a18228039097db8625a89b6a5c6e266b49091 verified remotely. Parent, reader, main, ENT and audit respectively 32d7635f736b43314fbc32dc87da15300878523c, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 4a7fbda2b9739232e8e0e68a7b2a245ba31e0f45, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader and audit unchanged. Manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production check.
+
+- 17/23 numbered chapters complete, six unfinished. +0 chapters, +2 SAQs, +1 SVG and one branching HTML chart. 131/177 (12/15 LAQ, 84/115 SAQ, 35/47 VSAQ), 130/176 originals replaced, 46 legacy left. 13 additions unresolved. 29 SVG and 71 HTML figures, 30 tables. Both new revisions point-wise. Earlier 16 formatting passes excluded.
+- p1-18-saq1 HAQ PDF 19 short note, 3 stars. April 2021 haematuria parent only, no standalone year verified. SRB’s Manual of Surgery 6th ch 26 printed 994–995 (PDF 1006–1007), Bailey & Love’s Short Practice of Surgery 28th CRC 2023 ch 82 printed 1470 (PDF 1491). Use selective native nephrectomy rather than routine bilateral removal. KDIGO 2025 ADPKD treatment and kidney failure sections https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2025-ADPKD-Guideline.pdf
+- p1-18-saq2 HAQ PDF 20 horseshoe kidney, no verified year. SRB 993–994 (1005–1006), Bailey 1466–1467 (1487–1488). Anatomy check https://pmc.ncbi.nlm.nih.gov/articles/PMC4277381/
+- Mixed HAQ header, retained existing SAQs with explicit 7 each. HTML 1–8 restored. Reader combines SAQs 1,2,5–8 separately from LAQs 3,4. Next p1-18-laq3 renal stones PDF 20. Review transplant counselling addition separately.
+- python build28 and node v28.cjs passed. No shared nine-word sequences with corresponding old prose. 176 pinned and 177 parent identities preserved, unchanged other 175 answers, links, shock heading and marks outside batch. Compiled reference and figure checks passed.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- PyMuPDF light 300 px SVG inspected. Device, themes and annotation offsets untested for both. AI-assisted student revision notes — faculty review pending. Commercial review and integration pending.
+
+## Historical checkpoint · 31 December 2026 · Chapter 17 numbered items complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 0d7af6df7585da135674f0a9d4028431c50c574c verified by remote readback. Parent, reader, main, ENT, audit and release respectively 930160137f699cf9449e2d7c3318a25edcde0ccc, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 495774a968b968f167bb45f5bb304d1cb56cfdc4, 87efba8f9b5d4ca19610f25c72b2119911b863a8, c89b568e0f3d387128fe0fa22debcb6db17fc8aa. Development handover checked at b73e5d3be593abb945d00b5c95d2737ae91478a5. No live verification.
 
@@ -1019,8 +1032,8 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-3|p1-18-saq1|p1-ch18-p1-18-saq1|85f18320e7e9ffb1|SAQ 6–7|19 · 1 · LSV|T3 / 3|Polycystic kidney disease (PCKD)|H
-4|p1-18-saq2|p1-ch18-p1-18-saq2|ff042d4c4f258369|SAQ 6–7|20 · 2 · LSV|N / 0|Horseshoe kidney|H
+3|p1-18-saq1|p1-ch18-p1-18-saq1|85f18320e7e9ffb1|SAQ 6–7|19 · 1 · LSV|T3 / 3|Polycystic kidney disease (PCKD)|D
+4|p1-18-saq2|p1-ch18-p1-18-saq2|ff042d4c4f258369|SAQ 6–7|20 · 2 · LSV|N / 0|Horseshoe kidney|D
 1|p1-18-laq3|p1-ch18-p1-18-laq3|11fae27ca1359c1f|LAQ 15 / 6|20 · 3 · LSV|T1 / 4|Renal stone — aetiopathogenesis, types, features, complications and treatment — Mechanism, types, symptoms and complications, treatment with ESWL 3m and PCNL|H
 2|p1-18-laq4|p1-ch18-p1-18-laq4|f28eb9bea06aa475|LAQ 15 / 6|20 · 4 · LSV|T1 / 4|Hydronephrosis and pyelography — intravenous and retrograde — Definition, causes, mechanism, findings, workup and care, both pyelography routes|H
 5|p1-18-saq5|p1-ch18-p1-18-saq5|24e6e07ad34742eb|SAQ 6–7|20 · 5 · LSV|T3 / 0|Renal tuberculosis and its clinical features — Include presentation|H
