@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Lens VSAQs 1–5
+
+Current checkpoint. 132/339 draft answers from 338 source questions, 207 remaining. 9 LAQs, 61 SAQs, 62 VSAQ group entries. 114 SVGs and 23 tables. Chapters 1–6 drafted. Lens 18/30. Baseline 85917fd3948d5771a9b88d93e1d7037cf4408035.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 16–17 govern these three-mark VSAQs. CSV indices 126–130 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter 9 printed pages. P = Parsons 23rd ed., chapter 15 PDF leaves. Faculty review pending.
+
+| HAQ leaf and item | K | P | Scope and evidence |
+|---|---|---|---|
+| 16 V1 `oph-lens-anatomy` | 179–180 | 615 | Parts with labelled sagittal section. April 2026 Part II KNRUHS SAQ overlaps the anatomy component. |
+| 16 V2 `oph-lens-nuclear` | 190–191 | 621, 628 | Central opacity, refraction and slit-lamp appearance. |
+| 16 V3 `oph-lens-immature-vsaq-1` | 190–191 | 620–623 | Symptoms alone. Reserved separate ID preserves SAQ 9. |
+| 16 V4 `oph-lens-morgagnian` | 189–190, 192–193 | 626–627 | Liquefied cortex and dependent nucleus. AAO EyeNet lens-induced glaucoma review for phacolytic emergency management. |
+| 17 V5 `oph-lens-second-sight` | 190–191 | 621, 628 | Feb 2019 NTRUHS and Nov 2020 supplementary KNRUHS VSAQ. MSD Manual Professional cataract review. Reduced-eye ray diagram shows the change in unaided focus. |
+
+Commercial review pending. Original text and five new figures. No clearance claimed.
+
+Technical checks · New VSAQ group inside the existing Lens chapter before references. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 132 unique questions, all previous 127 objects unchanged. Verified reserved order, marks, 139 unique HTML IDs, references and five rendered SVGs at 350 px. Read-only ENT model d8dbfef5a6836c0031193aaabedcbf09ab1bc653 imported 76 entries. Physical-device and release integration checks pending.
+
+Next **Chapter 7 VSAQ 6 — Metabolic cataract** (`oph-lens-metabolic`, HAQ leaf 17). Continue the existing VSAQ group.
+
 ## 31 December 2026 IST · Lens SAQs 7–11
 
-Current checkpoint. 127/339 draft answers from 338 source questions, 212 remaining. 9 LAQs, 61 SAQs, 57 VSAQ group entries. 109 SVGs and 23 tables. Chapters 1–6 drafted. Lens 13/30, LAQ and SAQ groups complete. Baseline 4d31fdc098c4c87d64f44de4eafa6185e26424b1.
+Earlier checkpoint. 127/339 draft answers from 338 source questions, 212 remaining. 9 LAQs, 61 SAQs, 57 VSAQ group entries. 109 SVGs and 23 tables. Chapters 1–6 drafted. Lens 13/30, LAQ and SAQ groups complete. Baseline 4d31fdc098c4c87d64f44de4eafa6185e26424b1.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 16 governs all five seven-mark SAQs. CSV indices 121–125 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
