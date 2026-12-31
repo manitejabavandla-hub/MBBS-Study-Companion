@@ -1,6 +1,17 @@
 # ENT theory • content/ent-theory
 
-18/60 draft chapters complete. 104/317 theory (4 L, 2 LS, 35 S, 63 V), 213 remaining. 6/9 facts, 110/326 covered, 11 SVG. Next 19 S1 nasal mucociliary transport PDF 19 T3 *** (checklist VSAQ history, printed SAQ).
+19/60 draft chapters complete. 109/317 theory (4 L, 2 LS, 37 S, 66 V), 208 remaining. 6/9 facts, 115/326 covered, 12 SVG. Next 20 V1 rhinophyma PDF 20 T3 *** KNR Apr 2026 Part II checklist.
+
+## 31 Dec 2026 • 19 ent-nasal-physiology 5/5
+content/ent-theory 495774a968b968f167bb45f5bb304d1cb56cfdc4 → 784bf4e29c550042d314cbae5d5610c4f1273eb4 (+2 SAQ, +1 SVG) → 1755a3614c95b213eecfb3da851b9609a8b06f86 (+3 VSAQ). Both read back exactly.
+ENT-HAQ-12Year(3) file_00000000e35892108974dfbf5f1126c2. Dhingra 7 file_00000000ca0c9210be8b5106ad165f9d, Logan Turner 11 file_000000001c309211bbc0ad6adb7b3d99. Printed/PDF pages. Checklist provenance only, papers unverified. Web checked 31 Dec 2026, basic physiology, no treatment protocol.
+- p19 S1 ent-nasal-transport 7 T3 *** NTR Jul/Aug 2017 VSAQ history only. D24 mucociliary defence 157–158/172–173, LT1 clearance 10–12/31–33 and LT2 transit time 19/40. [Clearance testing](https://pmc.ncbi.nlm.nih.gov/articles/PMC7112320/).
+- p19 S2 ent-olfaction 7 T2 *** NTR Aug 2015, Jul 2018 SAQ. D24 olfactory pathways 158–159/173–174, LT1 olfaction 9/30, LT13 transduction 111–112/132–133. [NCBI signalling](https://www.ncbi.nlm.nih.gov/books/NBK11039/).
+- p20 V1 ent-nasal-sinus-functions 3 T3 *** KNR Apr 2026 supplementary I SAQ component only, nasal cycle outside stem, PNS not asked then. D24 conditioning 157–158/172–173, D35 proposed roles 211/226, LT1 physiology 9–12/30–33. [NO study](https://pubmed.ncbi.nlm.nih.gov/12542206/).
+- p20 V2 ent-nasal-blanket 3 T3 *** same NTR occurrence as S1. D24 transport 157–158/172–173, LT1 clearance 10–12/31–33, [physiology](https://pmc.ncbi.nlm.nih.gov/articles/PMC7112320/).
+- p20 V3 ent-anosmia 3 T2 NTR Aug 2015, Jul 2018 parent S2 only. D24 smell loss 159/174, LT13 causes and examination 113–115/134–136, LT2 testing 20–21/41–42. [NIDCD](https://www.nidcd.nih.gov/health/smell-disorders), [HMMC v2.0 red flags](https://www.centraleast.icb.nhs.uk/wp-content/uploads/2026/10/Allergic-Rhinitis-Pathway-v2.0.pdf).
+- Accuracy and safety self-check twice 5/5 (stroke direction, chloride efflux, proposed sinus roles, escalation), scope and originality twice 5/5, original schematic. Indian pathway, faculty, rights and approval pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage + compile fixture font/licence historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c 15, release 50892c08776aaa302b6020da09c58f35f3752609 45, baseline 104 → 106 → 109. Removed unsupported xmlns before commit. Prior 18 parsed chapters deep equal, IDs unique, fragments resolve, marks/order and 19 reference groups checked. node --test app/ent.test.cjs 4/4 before and after. XML/Pillow horizontal label bounds passed 280/320/340 px. Chromium binary absent, real clipping, tablet/mobile/print and full external link audit untested. Root and ent AGENTS.md/HANDOVER.md 404. No expected annotation shift or new category issue. Release inventory remains pinned, no integration.
 
 ## 31 Dec 2026 • 18 ent-nasal-anatomy 5/5
 1528b5c7ff06700e051d984d4f15941495f3bffb → 924490c241c0f51c63a414bed80ab2dc26425ecf exact remote readback. +3 SAQs, +2 facts, +1 original labelled SVG. Checklist ENT-HAQ-12Year(3) p19 file_00000000e35892108974dfbf5f1126c2. Years below checklist only, original papers unverified. Dhingra 7 file_00000000ca0c9210be8b5106ad165f9d and Logan Turner 11 file_000000001c309211bbc0ad6adb7b3d99 printed/PDF. Web cross-check 31 Dec 2026.
