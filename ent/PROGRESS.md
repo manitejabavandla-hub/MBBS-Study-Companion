@@ -1,6 +1,14 @@
 # ENT theory • content/ent-theory
 
-16/60 draft chapters complete. 98/317 theory (4 L, 2 LS, 29 S, 63 V), 219 remaining. 4/9 facts, 102/326 covered, 10 SVG. Next 17 S1 causes of otalgia PDF 18 T3. Preserve duplicate printed S2 numbering.
+17/60 draft chapters complete. 101/317 theory (4 L, 2 LS, 32 S, 63 V), 216 remaining. 4/9 facts, 105/326 covered, 10 SVG. Next 18 S1 anatomy of lateral nasal wall with labelled sketch PDF 19 T3 ***.
+
+## 31 Dec 2026 • 17 ent-otalgia-tinnitus 3/3
+content/ent-theory 9ae1f315eeffb47840913a7f7c41a8e6950f89c1 → 97c02b6ed966c928e75396d15bf3e9f3f1fad192 exact readback. +3 SAQ at 7, +0 facts, +0 SVG. Library ENT-HAQ-12Year(3) PDF 18 T3, printed 1,2,2. Checklist only, papers unverified. Dhingra 7 and Logan Turner 11 printed/PDF, guidance checked 31 Dec 2026.
+- S1 ent-otalgia-causes *** D ch21 Otalgia 143/158, LT Otitis externa 508/529, Barotrauma 491/512, hypopharynx tumours 220/241. [CFP Nov 2023](https://www.cfp.ca/content/cfp/69/11/757.full.pdf). KNR Nov 2025 VSAQ component only, Apr 2026 supplementary I MCQ excluded.
+- S2 ent-referred-otalgia-three **** D ch21 referred pain 143/158, LT pharyngeal infections 178/199, hypopharynx 220/241 and Otitis externa 508/529. [CFP Nov 2023](https://www.cfp.ca/content/cfp/69/11/757.full.pdf). KNR Nov 2025 VSAQ provenance, three-cause core within printed SAQ. Apr 2026 supplementary I tongue base MCQ excluded.
+- S2 ent-tinnitus-types-causes D ch22 Tinnitus 145/160, LT ch48 Tinnitus classification and assessment 453–455/474–476. [NICE NG155 2020](https://www.nice.org.uk/guidance/ng155/resources/tinnitus-assessment-and-management-pdf-66141841962949). KNR Apr 2026 supplementary I amikacin stem component, Jan 2024 Ménière MCQ context only. No standalone claim.
+- Two academic/safety self-checks 3/3 including IX referral and pulse vs audibility distinction. Two scope/originality checks 3/3, no copied illustrations. Indian pathway confirmation, faculty, rights clearance and approval pending.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage + compile fixture font/licence historical 08ca93d3 15, release 50892c08 45, baseline 98 → 101. Deep equal previous chapters, unique IDs, new marks/order, 17 reference groups, zero unresolved fragments. node --test ent.test.cjs 4/4 before and after. No expected annotation shifts or new importer changes. Root and ent AGENTS.md and HANDOVER.md unavailable (404). chromium --version missing /usr/lib/chromium/chromium, clipping and narrow rendering untested. Direct web opens returned Internal Error, checked indexed guidance PDFs, full external link sweep pending. Release unchanged.
 
 ## 31 Dec 2026 • 16 ent-hearing-rehabilitation 3/3
 content/ent-theory ae6caffe1a881182d7636d1aa2f440529c5532d3 → f55acfdd3e461078ce3cc75f99c5e6937bcaecdf exact readback. +3 SAQ at 7, +0 facts, +0 SVG. Library ENT-HAQ-12Year(3) PDF 18 T3 all. Checklist attributions only, original papers unverified. Dhingra 7 ch20 and Logan Turner 11 Implants in otology, printed/PDF. Guidance accessed 31 Dec 2026.
