@@ -2,7 +2,42 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 10 numbered entries complete
+## Current checkpoint · 31 December 2026 · Chapter 11 complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 31e76a4d816b8049a754029f79aa93cd78c31efc verified by remote readback. Parent 23bda572fc47d952e37ddfe7971c1dcde7b7e1f6.
+Reader, main, ENT and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 5ddf11ac474aba522313fe38292970714ba787d3, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Prior handover baseline retained.
+
+- Batch 1 chapter, 5 answers (1 LAQ, 4 SAQ, 0 VSAQ), 1 SVG and 3 HTML figures, 2 tables. Point-wise pass on all five. Previous 16 formatting edits counted separately, no new formatting-only credits.
+- Cumulative 11/23 numbered chapters, 12 remaining. 86/176 redeveloped (8/15 LAQ, 52/115 SAQ, 26/46 VSAQ), 90 legacy. 19 SVG and 47 HTML figures, 23 tables. Keep 14 additions separate. Chapter 10 A1 lymphadenopathy rechecked, still unassigned category and marks.
+- Next Chapter 12 Burns PDF 15 Q1 p1-12-laq1. Check legacy q-74a50875b67c70c4 and alias p1-ch12-q-74a50875b67c70c4 before heading edits.
+
+### HAQ PDF 14 in source order
+
+Dates are compilation metadata only, not independently verified exam papers. Printed pages followed by PDF pages in parentheses. S = SRB’s Manual of Surgery 6th edition. B = Bailey & Love’s Short Practice of Surgery 28th edition, CRC Press 2023, chapter 45.
+
+1. p1-11-laq1 melanoma causes, presentation and management 15. S 287–294 (299–306), B 655–659 (676–680). ESMO excision margins and ICCR depth measurement checked. Cross-paper Jan 2024 LAQ, May 2024 supplementary SAQ. Keep Feb 2025 and Apr 2026 MCQ metadata separate.
+2. p1-11-saq2 Marjolin ulcer 6/3 with short core. S 281–284 (293–296), B 652 (673), DermNet. Jan 2019 VSAQ. Separate from p1-07-saq4.
+3. p1-11-saq3 basal cell carcinoma 6/3 with short core. S 284–286 (296–298), B 651–652 (672–673), BAD 2021. Jan 2017 and Feb 2025 VSAQ, Apr 2021, Jun 2025 supplementary and Apr 2026 SAQ.
+4. p1-11-saq4 premalignant skin conditions. S 280–281, 288 (292–293, 300), B 653–654, 657 (674–675, 678), AAD. Apr 2026 parent only. Q4 and Q5 use 7 for the 6–7 group.
+5. p1-11-saq5 cutaneous squamous cell carcinoma. S 281–284 (293–296), B 652–655 (673–676), AAD. Jul 2019 VSAQ. May 2024 supplementary MCQ and Apr 2026 option separate.
+
+- <a href="https://pubmed.ncbi.nlm.nih.gov/39550033/">ESMO · cutaneous melanoma guideline, 2025</a>
+- <a href="https://www.iccr-cancer.org/docs/ICCR-Melanoma2-Breslow.pdf">ICCR · Breslow measurement</a>
+- <a href="https://www.cancer.gov/types/skin/hp/melanoma-treatment-pdq">National Cancer Institute · melanoma</a>
+- <a href="https://dermnetnz.org/topics/marjolin-ulcer">DermNet · Marjolin ulcer</a>
+- <a href="https://www.baoms.org.uk/_userfiles/pages/files/standards__guidance/bad_guideline_basal_cell_carcinoma_2021.pdf">British Association of Dermatologists · basal cell carcinoma, 2021</a>
+- <a href="https://www.aad.org/member/clinical-quality/guidelines/actinic-keratosis">American Academy of Dermatology · actinic keratosis</a>
+- <a href="https://www.aad.org/member/clinical-quality/guidelines/scc">American Academy of Dermatology · squamous cell carcinoma</a>
+- <a href="https://www.cancer.gov/types/skin/hp/skin-treatment-pdq">National Cancer Institute · skin cancer</a>
+
+### Checks
+
+- python b19.py and node v19.cjs in isolated scratch. All 176 identities compared with pin and parent, 171 other answers unchanged. Checked marks, figures, references and point-wise structure. Retest annotations on all five rewrites.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- Isolated light SVG inspected. Device layouts, themes and annotation offsets untested. Prior alias concerns remain open. Faculty approvals 0. Medical, commercial and integration sign-off pending. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 10 numbered entries complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · e56a4849402af6c3e83ec4053db732b251d6b356 verified by remote readback. Parent f7581c5d91f2528f5e1eaf7dc099dd60e6acc20d.
 Reader, main, ENT and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, f12043e0d838982adcdc5ad3db51846d33565ef8, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Prior handover baseline retained.
@@ -707,11 +742,11 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-11-laq1|p1-ch11-p1-11-laq1|a26428cddeca3d32|LAQ 15|14 · 1 · SV|T1 / 4|Malignant melanoma — Causes, presentation, management|H
-2|p1-11-saq2|p1-ch11-p1-11-saq2|6fbfdf81e34d90e0|SAQ 6 / 3|14 · 2 · SV|T3 / 3|Marjolin’s ulcer|H
-3|p1-11-saq3|p1-ch11-p1-11-saq3|e6040df29ac29657|SAQ 6 / 3|14 · 3 · SV|T1 / 4|Basal cell carcinoma|H
-4|p1-11-saq4|p1-ch11-p1-11-saq4|f2d7d3cd387c08f7|SAQ 6–7|14 · 4 · SV|T3 / 0|Premalignant conditions of skin|H
-5|p1-11-saq5|p1-ch11-p1-11-saq5|fc6f86c8e711997c|SAQ 6–7|14 · 5 · SV|T2 / 3|Cutaneous squamous cell carcinoma|H
+1|p1-11-laq1|p1-ch11-p1-11-laq1|a26428cddeca3d32|LAQ 15|14 · 1 · SV|T1 / 4|Malignant melanoma — Causes, presentation, management|D
+2|p1-11-saq2|p1-ch11-p1-11-saq2|6fbfdf81e34d90e0|SAQ 6 / 3|14 · 2 · SV|T3 / 3|Marjolin’s ulcer|D
+3|p1-11-saq3|p1-ch11-p1-11-saq3|e6040df29ac29657|SAQ 6 / 3|14 · 3 · SV|T1 / 4|Basal cell carcinoma|D
+4|p1-11-saq4|p1-ch11-p1-11-saq4|f2d7d3cd387c08f7|SAQ 6–7|14 · 4 · SV|T3 / 0|Premalignant conditions of skin|D
+5|p1-11-saq5|p1-ch11-p1-11-saq5|fc6f86c8e711997c|SAQ 6–7|14 · 5 · SV|T2 / 3|Cutaneous squamous cell carcinoma|D
 
 ### 12 · Burns and skin grafting (7)
 
