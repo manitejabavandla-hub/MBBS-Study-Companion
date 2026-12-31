@@ -2,7 +2,34 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 08 entries 4–6
+## Current checkpoint · 31 December 2026 · Chapter 08 complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · b3767aa4489404a958ae515320b52ce791d2a1eb verified by remote readback. Parent 1d75ec54ba8a0b58e02b8409ecc49acc257234f1.
+Reader, main, ENT and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 4f2981e0fc9e08e3ba5afe8a285dafdbecbf0ec7, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Previous handover baseline retained.
+
+HAQ PDF 12 Q5–9, printed pages (PDF pages) for SRB’s Manual of Surgery 6th and Bailey & Love’s Short Practice of Surgery 28th (2023). Exam attributions from compilation only, no new original papers verified. Preserve SAQ 6–7 summaries with 7-mark answers.
+
+- p1-08-saq5 A classification, B aetiopathology, C abdominal aortic presentation and management, D complications. SRB 190–195 (202–207), Bailey 1015–1022 (1036–1043) aneurysms. HAQ identifies Aug 2015 false aneurysm separately from Jan 2017 abdominal aortic aneurysm. NICE NG156 thresholds explicitly attributed.
+- p1-08-vsaq6 Ainhum 3. SRB 201 (213). Bailey amputation background only 1014–1015 (1035–1036), no named Ainhum passage located. DermNet supplementary check. No standalone year.
+- p1-08-saq7 A types, differences and care, B morphology comparison. SRB 205–208 (217–220), Bailey venous lesions 1049–1050 (1070–1071). Historical terminology distinguished from ISSVA 2025. HAQ VSAQ associations Jan 2016 and Feb 2025 retained through brief comparison core.
+- p1-08-vsaq8 Hamartoma 3. SRB 213 (225), Bailey examples 649 and 921 (670 and 942), NCI definition. No standalone year.
+- p1-08-saq9 Branham sign. SRB 212 (224), Bailey 1023 (1044) AV fistula physiology, named reflex checked separately. May 2024 supplementary parent AV fistula MCQ only, no standalone SAQ inferred. Existing app SAQ retained.
+
+- <a href="https://www.nice.org.uk/guidance/ng156/chapter/Recommendations">NICE NG156 · abdominal aortic aneurysm, 2020</a>
+- <a href="https://dermnetnz.org/topics/ainhum">DermNet · Ainhum</a>
+- <a href="https://www.issva.org/classification">ISSVA classification, 2025</a>
+- <a href="https://publications.aap.org/pediatrics/article/143/1/e20183475/37384/">American Academy of Pediatrics · infantile haemangiomas, 2019</a>
+- <a href="https://www.cancer.gov/publications/dictionaries/cancer-terms/def/hamartoma">National Cancer Institute · hamartoma</a>
+- <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5419335/">Branham response · clinical discussion</a>
+
+Batch 1 chapter finished, 0 LAQ, 3 SAQ, 2 VSAQ, 1 SVG, 2 HTML figures and 1 table. Chapter 08 11/11. Cumulative 8/23 numbered chapters, 15 unfinished. 71/176 self-checked drafts (6/15 LAQ, 42/115 SAQ, 23/46 VSAQ), 105 legacy and 14 extra locators tracked separately. 16 SVG + 38 HTML figures, 20 tables. Earlier 16 formatting edits retained without recount. Next 09 Venous diseases HAQ PDF 13 Q1 p1-09-laq1 lower limb varicose veins including full CEAP.
+
+- python b16.py and node v16.cjs passed. 176 identities and aliases retained, first shock heading unchanged, previous links retained. Chapter parsed answers, marks, references and figures checked. HTML now interleaves Q6 and Q8 before Q7 and Q9. Reader groups still collect VSAQs separately, preserve anchor order within categories and require developer support for mixed display. No shared nine-word run with matching legacy prose. Other 171 answers unchanged in normalised comparison.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- Isolated light SVG inspected using PyMuPDF. Device layouts, themes and annotation offsets untested. Prior alias concerns remain open. Faculty approvals 0. Medical, commercial and technical sign-off pending. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 08 entries 4–6
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · cb702cf2150edb540b2d052fc7fae192ad874661 verified by remote readback. Parent f1a46ad4e19c42687ada8afdad10a791e23bf9e9.
 Reader, main, ENT and audit respectively cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 3dd455a1b9dbc1ac554deaa2b554b375e2968359, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Prior handover and release baseline retained.
@@ -594,11 +621,11 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 4|p1-08-saq2b|p1-ch8-p1-08-saq2b|e091ce400f165303|SAQ 6–7|12 · 2b · SV|T3 / 0|Thoracic outlet syndrome|D
 5|p1-08-saq3|p1-ch8-p1-08-saq3|c2dec1d63b963049|SAQ 6–7|12 · 3 · SV|N / 0|Digital subtraction angiography|D
 6|p1-08-saq4|p1-ch8-p1-08-saq4|6767791b72efcf55|SAQ 6–7|12 · 4 · SV|T2 / 4|Raynaud phenomenon|D
-7|p1-08-saq5|p1-ch8-p1-08-saq5|00195c988bce5ba3|SAQ 6–7|12 · 5 · SV|T2 / 3|Aneurysms and abdominal aortic aneurysm — Types, causes and mechanism, abdominal aortic features and care, complications|H
-10|p1-08-vsaq6|p1-ch8-p1-08-vsaq6|c165479f67e86be1|VSAQ 3|12 · 6 · SV|N / 5|Ainhum|H
-8|p1-08-saq7|p1-ch8-p1-08-saq7|14cb05ab5c95b48d|SAQ 6–7|12 · 7 · SV|T2 / 2|Haemangioma — Types, distinction, treatment, paired capillary vs cavernous|H
-11|p1-08-vsaq8|p1-ch8-p1-08-vsaq8|547b05b8481c540a|VSAQ 3|12 · 8 · SV|N / 0|Hamartoma|H
-9|p1-08-saq9|p1-ch8-p1-08-saq9|740970eb3a8c25ac|SAQ 6–7|12 · 9 · SV|T3 / 0|Branham’s sign|H
+7|p1-08-saq5|p1-ch8-p1-08-saq5|00195c988bce5ba3|SAQ 6–7|12 · 5 · SV|T2 / 3|Aneurysms and abdominal aortic aneurysm — Types, causes and mechanism, abdominal aortic features and care, complications|D
+10|p1-08-vsaq6|p1-ch8-p1-08-vsaq6|c165479f67e86be1|VSAQ 3|12 · 6 · SV|N / 5|Ainhum|D
+8|p1-08-saq7|p1-ch8-p1-08-saq7|14cb05ab5c95b48d|SAQ 6–7|12 · 7 · SV|T2 / 2|Haemangioma — Types, distinction, treatment, paired capillary vs cavernous|D
+11|p1-08-vsaq8|p1-ch8-p1-08-vsaq8|547b05b8481c540a|VSAQ 3|12 · 8 · SV|N / 0|Hamartoma|D
+9|p1-08-saq9|p1-ch8-p1-08-saq9|740970eb3a8c25ac|SAQ 6–7|12 · 9 · SV|T3 / 0|Branham’s sign|D
 
 ### 09 · Venous diseases (5)
 
