@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Glaucoma SAQs 2–6
+
+Current checkpoint. 152/339 draft answers from 338 source questions, 187 remaining. 11 LAQs, 67 SAQs, 74 VSAQ group entries. 144 SVGs and 29 tables. Chapters 1–7 drafted. Glaucoma 8/24. Baseline 7d896c72a4c4ef43e5ebcbada76265e162bea961.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 18–19 control all five seven-mark SAQs. CSV indices 146–150 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter 10 printed pages. P = Parsons 23rd ed., chapter 16 PDF leaves. Faculty review pending.
+
+| HAQ leaf and item | K | P | Scope and evidence |
+|---|---|---|---|
+| 18 S2 `oph-glaucoma-congenital` | 226–228 | 718–723 | Buphthalmos clinical features and management. Nov 2020 supplementary NTRUHS and Nov 2025 KNRUHS LAQ/SAQ cluster. Indian PCG review PMC13002012 and DailyMed brimonidine. |
+| 18 S3 `oph-glaucoma-poag-care` | 230–238 | 685–687, 691, 696–699, 724–725 | Disc, fields and medicines with a three-mark core. Subtopic SAQ/VSAQ history only, Feb 2017 and Jul 2018 NTRUHS, Nov 2020 supplementary and Jun 2025 supplementary KNRUHS. ICMR, NICE NG81 and DailyMed timolol. |
+| 18 S4 `oph-glaucoma-angle-closure` | 240–247 | 700–707 | Causes, traditional clinical presentations, current diagnostic distinctions and treatment. Royal College angle-closure guidance. Aug 2015 and Jul 2019 NTRUHS LAQ overlap for S4–5. |
+| 19 S5 `oph-glaucoma-acute-care` | 244–246 | 703–707 | Acute presentation, differential and management. EGS sixth edition for pilocarpine timing, PMC11672352 for initial adult acetazolamide, Royal College guidance and DailyMed timolol, acetazolamide and mannitol. |
+| 19 S6 `oph-glaucoma-chronic-closure` | 246–247 | 702–707, 724–725 | Chronic synechial closure, indentation and ongoing treatment. EyeWiki Gonioscopy, ICMR and Royal College guidance. Jul 2019 LAQ component only. |
+
+Commercial review pending. Original prose, eight new figures and three tables. No clearance claimed.
+
+Technical checks · Extended the existing Glaucoma SAQ group before references. Unmodified isolated dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 152 unique questions. All 147 previous objects unchanged. Verified reserved order, marks, annotation IDs, 160 distinct HTML IDs, chapter references and eight rendered SVGs at 350 px. Read-only ENT model ae6caffe1a881182d7636d1aa2f440529c5532d3 imported 95 entries. Device and release integration checks pending.
+
+Next **Chapter 8 SAQ 7 — Lens-induced glaucoma — clinical features and treatment** (`oph-glaucoma-lens-induced`, HAQ leaf 19). Continue the existing SAQ group.
+
 ## 31 December 2026 IST · Lens VSAQs 16–17 and Glaucoma LAQs 1–2, SAQ 1
 
-Current checkpoint. 147/339 draft answers from 338 source questions, 192 remaining. 11 LAQs, 62 SAQs, 74 VSAQ group entries. 136 SVGs and 26 tables. Chapters 1–7 drafted. Lens 30/30, Glaucoma 3/24. Baseline c41e885eafee3a55175416d405cd2d6dbc29f753.
+Earlier checkpoint. 147/339 draft answers from 338 source questions, 192 remaining. 11 LAQs, 62 SAQs, 74 VSAQ group entries. 136 SVGs and 26 tables. Chapters 1–7 drafted. Lens 30/30, Glaucoma 3/24. Baseline c41e885eafee3a55175416d405cd2d6dbc29f753.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 18 governs all five items. CSV indices 141–145 (zero-based) used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
