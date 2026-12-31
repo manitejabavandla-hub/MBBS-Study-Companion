@@ -1,6 +1,18 @@
 # ENT theory • content/ent-theory
 
-11/60 draft chapters complete. 76/317 theory (4 L, 1 LS, 21 S, 50 V), 241 remaining. 4/9 facts, 80/326 covered, 10 SVG. Next 12 S1 facial nerve course PDF 15. No approvals.
+12/60 draft chapters complete. 84/317 theory (4 L, 1 LS, 24 S, 55 V), 233 remaining. 4/9 facts, 88/326 covered, 10 SVG. Next 13 LS1 Ménière disease PDF 16 A–E 3+3+3+3+3 including acute and chronic management. No approvals.
+
+## 31 Dec 2026 • 12 ent-facial-nerve 8/8
+d8dbfef5a6836c0031193aaabedcbf09ab1bc653 → 0d2b47e3e292faa6f8ae375b64f6ee5d73c60461 +1 S → 9d2a7bb1b00cc1d56bf17ca0f737481677672243 +2 S +5 V. Both remote contents read back exactly. No diagrams added. ENT-HAQ-12Year(3) PDF 15 S1, 16 remainder. Checklist provenance only, original papers unverified. Dates KNRUHS unless NTR indicated. Dhingra 7 ch14 and Logan Turner 11 ch52 printed/PDF except LT salivary section. External checks 31 Dec 2026. Indian protocol unverified.
+- ent-fn-course S1 T3 Jun25 suppl component only, zero named. D anatomy 99–100/114–115 LT anatomy 498–499/519–520 [chorda anatomy](https://www.ncbi.nlm.nih.gov/books/NBK546586/).
+- ent-fn-bell S2 T2 **** Feb19 NTR SAQ Nov20 suppl VSAQ, Jan24 Apr26 II MCQs excluded. D Bell 103–104/118–119 LT Bell 501–502/522–523 [AAO-HNSF 2013](https://www.entnet.org/resource/aao-hnsf-clinical-practice-guideline-bells-palsy-press-release-fact-sheet/) early steroid window, eye care and referral.
+- ent-fn-electrical S3 T0 *** no appearance. D electrodiagnosis 103–104/118–119 LT electrophysiology 499–500/520–521 [2020 guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC7286870/) timing and limitations.
+- ent-fn-hunt V1 T3 *** Jul18 NTR herpes zoster oticus. D 105/120 LT 502/523 zoster [clinical review](https://my.clevelandclinic.org/health/diseases/6093-ramsay-hunt-syndrome).
+- ent-fn-tears V2 T3 Nov20 suppl component only, Feb19 NTR parent, Jun25 suppl distractor excluded. D complications 108/123 LT regeneration background only 500/521 [gustatory tears](https://www.ncbi.nlm.nih.gov/books/NBK525953/).
+- ent-fn-frey V3 T2 ** Freys Feb18 NTR Apr26 suppl I, Jun25 suppl MCQ excluded. D complications 108/123 LT salivary surgery 250/271 [Minor test](https://www.ncbi.nlm.nih.gov/sites/books/NBK562247/).
+- ent-fn-schirmer V4 T2 Schirmers Jun25 suppl component and Apr26 II MCQ8 named. ent-fn-level V5 T3 *** Jun25 suppl named, Apr26 II related MCQ. Both D topodiagnosis 107/122 LT limitations 499/520 [tear assessment](https://www.ncbi.nlm.nih.gov/sites/books/NBK587369/?report=reader). Anatomy and bedside topics use descriptive sources.
+- 8/8 command and medical self-check, 8/8 second safety, omissions and original expression check. Faculty and rights review pending. No new importer category. Prior shared marks issue remains.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 unchanged importer, release files and tests. node check.cjs a b2 isolated parsePage and compile with test font/licence prefix historical 08ca93d3 15, current pin 50892c08 45, baseline 76 → 77 → 84. Parsed prior questions deep equal, unique IDs, internal fragments resolved, 12 refs. Python html.parser balanced new markup 3×7 and 5×3. node --test ent.test.cjs 4/4 fixture tests. Appended only, no prior annotation shifts expected. No full outbound or integrated build check. Chromium exit 127 missing /usr/lib/chromium/chromium, narrow views and clipping untested. No release change.
 
 ## 31 Dec 2026 • 11 ent-otosclerosis 5/5
 5ddf11ac474aba522313fe38292970714ba787d3 → fc8afcc1ed7a1cb3ef24f2e6cef6f598aa7282d4 +1 LS +1 original SVG → 40623282eead08b0973b58e74ade078a30ee37e1 +4 V. Both exact remote readbacks. ENT-HAQ-12Year(3) p15 checklist only, no original paper verification. D7 ch13 and LT11 ch46 printed/PDF. All five use [Brazilian Society of Otology 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10474207/) for clinical context, especially boxes 3–8 for LS1. Indian protocol unverified.
