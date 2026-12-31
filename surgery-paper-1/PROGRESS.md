@@ -2,7 +2,33 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 15 Q1–4
+## Current checkpoint · 31 December 2026 · Chapter 15 numbered items complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 0932476f44d1a53bb131961d79b876158f65f25e verified remotely. Parent, reader, main, ENT, audit and release respectively 5a9be78a0d3fcc6e09e75f9df5b8009655888a9f, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 9ae1f315eeffb47840913a7f7c41a8e6950f89c1, 87efba8f9b5d4ca19610f25c72b2119911b863a8, c89b568e0f3d387128fe0fa22debcb6db17fc8aa. Development handover b73e5d3be593abb945d00b5c95d2737ae91478a5. No live verification.
+- Batch 1 numbered chapter finished, 0 LAQ, 6 SAQ (7 within 6–7), 0 VSAQ. 2 SVG and 4 HTML figures. Six point-wise replacements. Earlier 16 formatting-only edits excluded.
+- 15/23 numbered chapters complete, 8 unfinished. 115/176 original entries redeveloped, 61 legacy. Including Chapter 14 A2 now 116/177 (11/15 LAQ, 73/115 SAQ, 32/47 VSAQ). 13 supplemental locators open including MCQ-only. 26 SVG + 66 HTML figures and 29 tables.
+- Last numbered chapter Oral cavity and faciomaxillary diseases. PDF 18 A1 mandibular fracture management (Jun 2025 supplementary), A2 diet and caries (May 2024 supplementary), A3 oral and general health (Jan 2024) remain U. No individual category or marks, need verified classification or supplementary importer support without inferred marks. Next numbered PDF 18 p1-16-laq1 parotid anatomy, tumours, pleomorphic adenoma and complications, 15/6.
+- HAQ PDF 17 Q5–7 and PDF 18 Q8–10. Dates from compilation only, no original exam paper verified. S = SRB’s Manual of Surgery 6th ed., B = Bailey & Love’s Short Practice of Surgery 28th ed. 2023. Printed pages (PDF). B directly covers Q5. For Q6–10 searched the text and checked related sections only. No dedicated discussion located for those five, so condition-specific checks use S and the additional sources listed below.
+- p1-15-saq5 both clefts, types and repair. S 339–343 (351–355), B 740–746 (761–767). Veau groups checked against plastic surgery teaching reference. NHS timing ranges, individualise by team. Feb 2025 and Apr 2026 VSAQ history for lip only.
+- p1-15-saq6 epulis classification and management. S 349–351 (361–363), B 779 (800) examination only. DermNet and https://onlinelibrary.wiley.com/doi/full/10.1111/jcpe.70210 for reactive lesions. Distinguish malignant mimics. Apr 2026 cross-paper dental VSAQ.
+- p1-15-saq7 A and B one mandibular diagnosis. S 351–352 (363–364), B 588 (609) bone tumour context, 820 and 825 (841,846) imaging and reconstruction only. Jul 2017 historical name VSAQ. Conservative treatment limited to selected cases.
+- p1-15-saq8 dentigerous cyst. S 352–353 (364–365), B 820 (841) jaw imaging context only. Jan 2024 option only, no standalone claim.
+- p1-15-saq9 ankyloglossia. S 381 (393), B 831 (852) duct anatomy only. AAP 2024 for function, feeding support and indications. No exam date claimed.
+- p1-15-saq10 noma. S 358 (370), B 330 and 340 (351,361) nutrition and refeeding only. WHO stages 0–5 and early treatment. May 2024 supplementary VSAQ history.
+- https://www.nhs.uk/conditions/cleft-lip-and-palate/treatment/
+- https://www.uoftplasticsurgery.ca/wp-content/uploads/ASPS-Plastic-Surgery-Essentials-for-Students.pdf#page=101
+- https://dermnetnz.org/topics/epulis
+- https://www.ncbi.nlm.nih.gov/sites/books/NBK545165/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC8010029/
+- https://pubmed.ncbi.nlm.nih.gov/31735221/
+- https://doi.org/10.1542/peds.2024-067605
+- https://www.who.int/news-room/fact-sheets/detail/noma/
+- python build25 and node v25.cjs passed. All 176 pin identities and 177 parent identities compared. 171 unaffected answers, order, marks, references, figures and links checked. First shock heading retained. Reader grouping moves LAQ Q4 before SAQs. Retest offsets Q5–10.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- Two isolated light SVG renders inspected. Device, theme and annotation tests outstanding. AI-assisted student revision notes — faculty review pending. Commercial clearance and integration pending. No deployment.
+
+## Historical checkpoint · 31 December 2026 · Chapter 15 Q1–4
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 4c466898f7836b2b0f65b8fe5d9ced71bf121d79 verified remotely. Parent, reader, main, ENT and audit respectively ad894bddf07bfac56d2fdff263eaca841205f81e, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, ae6caffe1a881182d7636d1aa2f440529c5532d3, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Development handover checked at b73e5d3be593abb945d00b5c95d2737ae91478a5. Release branch matches manifest pin below. No live verification.
 - Batch 0 chapters finished, 1 LAQ (15/6), 3 SAQs (7 within 6–7), 0 VSAQ. 1 SVG + 3 HTML figures, 1 table. Point-wise. Earlier 16 formatting-only edits excluded.
@@ -893,12 +919,12 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 3|p1-15-saq2|p1-ch15-p1-15-saq2|337095a1b73e4f66|SAQ 6–7|17 · 2 · SV|T2 / 4|Leukoplakia — aetiology, clinical features and management — Causes, presentation, treatment|D
 4|p1-15-saq3|p1-ch15-p1-15-saq3|0ea2db8e2b3931a7|SAQ 6–7|17 · 3 · SV|T2 / 0|Premalignant conditions of the oral cavity|D
 1|p1-15-laq4|p1-ch15-p1-15-laq4|f75cd000ab76cb96|LAQ 15 / 6|17 · 4 · SV|T2 / 4|Define erythroplakia. Carcinoma tongue — aetiology, clinical features, investigations and treatment — Definition then tongue cancer causes, findings, tests and treatment|D
-5|p1-15-saq5|p1-ch15-p1-15-saq5|ff949b5639508d47|SAQ 6–7|17 · 5 · SV|T1 / 3|Cleft lip and cleft palate — types and repair — Types and repair of both defects|H
-6|p1-15-saq6|p1-ch15-p1-15-saq6|4f9733ea55f73513|SAQ 6–7|17 · 6 · SV|T3 / 3|Epulis — classification and management — Classification and treatment|H
-7|p1-15-saq7|p1-ch15-p1-15-saq7|d872b05226ac028b|SAQ 6–7|17 · 7 · SV|T3 / 0|Ameloblastoma of the mandible / adamantinoma of the mandible — Verify synonym and anatomical context|H
-8|p1-15-saq8|p1-ch15-p1-15-saq8|4bc1cffdb39076f4|SAQ 6–7|18 · 8 · SV|N / 3|Dentigerous cyst|H
-9|p1-15-saq9|p1-ch15-p1-15-saq9|ae63f741ff6d1c93|SAQ 6–7|18 · 9 · SV|N / 0|Ankyloglossia|H
-10|p1-15-saq10|p1-ch15-p1-15-saq10|c689d1b4e136989a|SAQ 6–7|18 · 10 · SV|T3 / 0|Cancrum oris (noma)|H
+5|p1-15-saq5|p1-ch15-p1-15-saq5|ff949b5639508d47|SAQ 6–7|17 · 5 · SV|T1 / 3|Cleft lip and cleft palate — types and repair — Types and repair of both defects|D
+6|p1-15-saq6|p1-ch15-p1-15-saq6|4f9733ea55f73513|SAQ 6–7|17 · 6 · SV|T3 / 3|Epulis — classification and management — Classification and treatment|D
+7|p1-15-saq7|p1-ch15-p1-15-saq7|d872b05226ac028b|SAQ 6–7|17 · 7 · SV|T3 / 0|Ameloblastoma of the mandible / adamantinoma of the mandible — Verify synonym and anatomical context|D
+8|p1-15-saq8|p1-ch15-p1-15-saq8|4bc1cffdb39076f4|SAQ 6–7|18 · 8 · SV|N / 3|Dentigerous cyst|D
+9|p1-15-saq9|p1-ch15-p1-15-saq9|ae63f741ff6d1c93|SAQ 6–7|18 · 9 · SV|N / 0|Ankyloglossia|D
+10|p1-15-saq10|p1-ch15-p1-15-saq10|c689d1b4e136989a|SAQ 6–7|18 · 10 · SV|T3 / 0|Cancrum oris (noma)|D
 —|—|—|—|Unassigned|18 · A1 · SAQs & VSAQs|TIER 3|Mandibular fracture care|U
 —|—|—|—|Unassigned|18 · A2 · SAQs & VSAQs|TIER 3|Diet and caries|U
 —|—|—|—|Unassigned|18 · A3 · SAQs & VSAQs|TIER 3|Oral and systemic health|U
