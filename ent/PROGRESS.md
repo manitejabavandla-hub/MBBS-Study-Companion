@@ -1,6 +1,11 @@
 # ENT theory • content/ent-theory
 
-20/60 draft chapters complete, 21 partial 3/9. 115/317 theory (5 L, 2 LS, 39 S, 69 V), 202 remaining. 6/9 facts, 121/326 covered, 13 SVG. Next 21 S3 septal haematoma PDF 21 **** T3, brief note. Preserve S category despite checklist V provenance NTR Feb 2017.
+20/60 draft chapters complete, 21 partial 4/9. 116/317 theory (5 L, 2 LS, 40 S, 69 V), 201 remaining. 6/9 facts, 122/326 covered, 13 SVG. Next 21 S4 nasal septal abscess causes and treatment PDF 21 *** T3 component only.
+
+## 1 Jan 2027 • 21 ent-nasal-septum S3
+- ceffd6528f179629ed378d3f5a9cd32266a09f19 → 9baef5a6999574a2b27d33daba4353cde0fef259 exact readback, ent-septal-haematoma +1 SAQ 7, +0 facts/SVG. Fresh Library copies as S1. HAQ PDF 21 **** T3 brief note, checklist NTR Feb 2017 VSAQ only, original paper unverified. Retain separate V2.
+- Dhingra 7 ch26 Septal haematoma printed 168/PDF183, Logan Turner 11 Nasal and facial trauma assessment and Septal haematoma printed 86,88/PDF107,109. [ENT UK global guidance pp 1–3, version unspecified](https://www.entuk.org/_userfiles/pages/files/guidelines/global%20ent%20guidelines/septal_haematoma.pdf), [Jackson review March 2025](https://pubmed.ncbi.nlm.nih.gov/39434415/), [Defence Medical Command nasal injuries, web edition](https://cms.cgo.mod.uk/clinical-guidelines-for-operations/treatment-guidelines/oral-and-maxillofacial-surgery/nasal-injuries/). No Indian protocol verified. Self-review 1 emergency drainage, infection and recurrence. Self-review 2 original expression, prompt scope and markup. Faculty and rights checks pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage/compile with fixture font/licence historical 08ca93d3/current 50892c08/base/new 15/45/115/116 unique, prior parsed questions identical, fragments resolved. node --test app/ent.test.cjs 4/4 twice. No annotation shift expected or importer change needed. No new fixed widths. Narrow clipping, device, print and live links untested. Content AGENTS.md, ent/AGENTS.md and HANDOVER.md 404. Release unchanged.
 
 ## 1 Jan 2027 • 21 ent-nasal-septum S2
 - content/ent-theory 0d96fcf97267e3b971e0a6ce2e58f464a0a8475d → 90cfb2480747f523ede8f29ea6be9ed7cf6f2a26 verified exact. ent-septal-perforation +1 SAQ 7, +0 SVG/facts. HAQ PDF 21 *** T0 no appearance listed 2015–26, no independent PYQ verification. Keep V4 separate. Same Library titles/IDs as S1, fresh copies. Dhingra 7 ch26 Perforation of nasal septum printed 169/PDF184, Logan Turner 11 ch7 The blocked nose history printed 64/PDF85.
