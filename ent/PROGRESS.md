@@ -1,6 +1,16 @@
 # ENT theory • content/ent-theory
 
-8/60 draft chapters complete. 58/317 theory (2 L, 15 S, 41 V), 259 remaining. 4/9 facts, 62/326 covered, 9 SVG. Next 09 L1 tubotympanic CSOM PDF 13. No approvals.
+9/60 draft chapters complete. 64/317 theory (4 L, 18 S, 42 V), 253 remaining. 4/9 facts, 68/326 covered, 9 SVG. Next 10 S1 classification of complications of suppurative otitis media PDF 14. No approvals.
+
+## 31 Dec 2026 • 09 ent-csom 6/6
+4f2981e0fc9e08e3ba5afe8a285dafdbecbf0ec7 → b1fe10215ccb0ef4865fafc809854bfd09324743 (+2 L) → 8b93abff3f6711851d1ed6f78974dee7b01e5e2a (+3 S, +1 V). Exact remote readbacks. No new SVG or separate MCQ. HAQ 12Year(3) PDF 13 checklist only, no independent paper verification. IDs prefixed ent-csom-. D7 ch11 and LT11 ch44 printed/PDF.
+- mucosal L1 T3 **** 15. Nov 2025 KNRUHS MCQ 1 supports priority only, Feb 2018 excluded. D7 tubotympanic 75–78/90–93, LT11 non-cholesteatomatous 413–416/434–437. [MSD CSOM web edition accessed 31 Dec 2026](https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/middle-ear-and-tympanic-membrane-disorders/otitis-media-chronic-suppurative?media=print) over older aminoglycoside practice with perforation.
+- squamous L2 T3 ******* 15 Feb 2018 NTRUHS LAQ. D7 origin and atticoantral disease 73–80/88–95, LT11 cholesteatoma 416–419/437–440. Same MSD plus [ESHNR imaging 2024 online](https://link.springer.com/article/10.1007/s00330-024-11021-x).
+- formation S1 T2 7 Nov 2020 supplementary and Nov 2025 KNRUHS. classification S2 T3 7 Nov 2025 component only, no direct repeat. Both D7 origin/classification 73–74/88–89, LT11 pathogenesis and operative recurrence 416–418/437–439. Conventional D7 terminology, no drug guidance.
+- tb S3 T0 *** 7 no appearance. D7 tubercular otitis 81–82/96–97. LT11 differential 414/435 only. [Otologic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC3027601/) and [Indian NTEP EPTB module 2023](https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/7702334778Training_Module_on_Extrapulmonary_TB_-_Book_24032023.pdf) general susceptible regimen, no ear-specific duration inferred for bony disease. Verify local protocols before clinical use.
+- pars-tensa V1 T3 3 Nov 2025 KNRUHS MCQ 1 only, retained theory. D7 perforations 75–79/90–94, LT11 perforations and pocket differential 413–416/434–437. No treatment protocol.
+- All six self-reviewed twice for scope, medical safety and original wording. Faculty, rights and publication clearance pending. No category change. Existing MCQ indexing limitation remains.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18. Isolated node check.cjs old pin base one two (parsePage + compile with fixture font/licence) historical 08ca93d3 15, 50892c08 manifest matched 45, base 58 → 60 → 64 unique. Deep-equal first eight chapters, exact first 60 entry markup, new anchor pairs match, marks 15/15/7/7/7/3, nine reference sections, URL syntax checked. node --test ent.test.cjs 4/4 baseline and both batches. No annotation shifts expected. No external click-through or visual clipping/narrow test (chromium exit 127 missing /usr/lib/chromium/chromium). Root and ent AGENTS.md and HANDOVER.md GitHub 404. Release behind. Next 10 S1 p14.
 
 ## 31 Dec 2026 • 08 ent-middle-ear 4/4
 3dd455a1b9dbc1ac554deaa2b554b375e2968359 → 9c4bc08fcacf56df973db5973b45ab31604f6849 (+1 L) → 9d650695d0524ea9892766244cf4af5e4e620cfe (+1 L, +2 V). Both exact readbacks. No new SVG or MCQ. HAQ 12Year(3) PDF 12, checklist only, no papers independently verified. D7 and LT11 printed/PDF pages.
