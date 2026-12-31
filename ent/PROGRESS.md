@@ -1,6 +1,14 @@
 # ENT theory • content/ent-theory
 
-12/60 draft chapters complete. 84/317 theory (4 L, 1 LS, 24 S, 55 V), 233 remaining. 4/9 facts, 88/326 covered, 10 SVG. Next 13 LS1 Ménière disease PDF 16 A–E 3+3+3+3+3 including acute and chronic management. No approvals.
+13/60 draft chapters complete. 87/317 theory (4 L, 2 LS, 24 S, 57 V), 230 remaining. 4/9 facts, 91/326 covered, 10 SVG. Next 14 V1 preauricular sinus PDF 17 T0.
+
+## 31 Dec 2026 • 13 ent-meniere 3/3
+1e3e933eb1365fb33070ab0f270ac94dc9341c4c → e34222a251f6af59fd2e07115b2ab92e462849a7 +1 LS +2 V +0 SVG. Exact content readback. ENT-HAQ-12Year(3) checklist only, original papers unverified. Printed/PDF below.
+- ent-md-overview LS1 p16 T1 7 stars A–E 3 each. NTR Jul19 V, KNR Jul21 and Jun25 suppl L, Nov25 management S. Dhingra 7 ch15 hydrops through treatment 111–116/126–131, Logan Turner 11 Disorders of balance Ménière examination and management 467–468/488–489. [Bárány 2015 criteria, translated report](https://pubmed.ncbi.nlm.nih.gov/28770282/) and [AAO-HNSF 2020](https://doi.org/10.1177/0194599820909438). Shared 15/7 label parsed as LAQ 15 only. Separate SAQ discovery needs reader alias support.
+- ent-md-lermoyez V1 p17 T3 Jul21 component only, no named appearance. D variants 114/129. LT 467–468/488–489 typical presentation only, no named variant located. [1989 follow-up](https://pubmed.ncbi.nlm.nih.gov/2756839/).
+- ent-md-acute V2 p17 T1 same parent dates as LS1, no inference of four standalone acute questions. D acute care 114–115/129–130 LT medical 467/488. [AAO-HNSF 2020 statement 7](https://doi.org/10.1177/0194599820909438), [Merck vertigo](https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/approach-to-the-patient-with-ear-problems/dizziness-and-vertigo?media=print), [NICE NG127 2019](https://www.nice.org.uk/guidance/ng127). External checks 31 Dec 2026.
+- Self-review 1 coverage and original expression, 2 diagnosis, safety and treatment escalation. Indian protocol unverified. Faculty, rights and release approval pending.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs isolated parsePage + compile with fixture font/licence historical 08ca93d3 15, pin 50892c08 45, base 84 → 87. Prior parsed chapters deep equal, append only, no annotation shifts expected. Matching IDs, 15/3/3, 13 refs, fragment checks pass. node --test ent.test.cjs 4/4 before and after (fixtures). No full external sweep. chromium --version missing /usr/lib/chromium/chromium, narrow/clipping untested. Root and ent AGENTS.md and HANDOVER.md 404. Pin and release inventory unchanged.
 
 ## 31 Dec 2026 • 12 ent-facial-nerve 8/8
 d8dbfef5a6836c0031193aaabedcbf09ab1bc653 → 0d2b47e3e292faa6f8ae375b64f6ee5d73c60461 +1 S → 9d2a7bb1b00cc1d56bf17ca0f737481677672243 +2 S +5 V. Both remote contents read back exactly. No diagrams added. ENT-HAQ-12Year(3) PDF 15 S1, 16 remainder. Checklist provenance only, original papers unverified. Dates KNRUHS unless NTR indicated. Dhingra 7 ch14 and Logan Turner 11 ch52 printed/PDF except LT salivary section. External checks 31 Dec 2026. Indian protocol unverified.
