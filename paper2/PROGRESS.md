@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**31 December 2026 · content/surgery-paper-ii · Gallbladder and pancreas · S4A through S7C**
+**31 December 2026 · content/surgery-paper-ii · Gallbladder and pancreas · S8A through V15**
+
+[Content 6770ae11977efe4a9e20acb0d58afb523b8dc6a0](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/6770ae11977efe4a9e20acb0d58afb523b8dc6a0) follows ledger 561fc1694de3219f5dc3bf315f97170ea54766e4.
 
 [Content de52b0d2d3b5a754e9806ec0d82fe46d5667e879](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/de52b0d2d3b5a754e9806ec0d82fe46d5667e879) follows ledger 69d10c6689538bbd570a9340b90410d7bd5d4937.
 
@@ -52,23 +54,46 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|0|10 of 32|
-|Imported entries|367|8 replacements|159 of 371|
-|Distinct indexed targets|363|8|153 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 6 / 2|12 / 143 / 4|
+|Chapters|32|1|11 of 32|
+|Imported entries|367|10 replacements|169 of 371|
+|Distinct indexed targets|363|10|163 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 5 / 5|12 / 148 / 9|
 |Reuse entries within Paper II|4|0|2 of 4 independently rewritten|
-|Answer SVGs|132|2 new drawings|72|
-|Classification trees / flow blocks|240 / 214|1 / 1|67 / 18|
-|Tables|0|1|13|
-|Imported chapter reference sections|32|1 updated|159 answers mapped in 11 chapters|
+|Answer SVGs|132|3 new drawings|75|
+|Classification trees / flow blocks|240 / 214|3 / 1|70 / 19|
+|Tables|0|0|13|
+|Imported chapter reference sections|32|1 updated|169 answers mapped in 11 chapters|
 
-**Remaining** — 22 unfinished chapters. 210 primary targets (6/195/9) and two linked SAQ entries remain, 212 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 21 unfinished chapters. 200 primary targets (6/190/4) and two linked SAQ entries remain, 202 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Peritoneum](peritoneum.html) 10/10 including A1. Earlier chapters include hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Gallbladder and pancreas](biliary.html) 21/21. Earlier chapters include peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 34 PDF 39, [laparoscopic cholecystectomy S8A](biliary.html#S8A), p2-11-S8A, index 154, reader 158. Follow with separate V8B indications for duct exploration, then S9. Check the printed three-mark qualifier and the separate MCQ associations. Retrospective review must include short points and selective highlighting across all earlier answers.
+**Next** — Chapter 35 PDF 40, [surgical anatomy of the liver S1A](liver.html#S1A), p2-12-S1A, index 166, reader 170. Then S1B liver trauma, check 15/6 variants. Retrospective review must include short points and selective highlighting across all earlier answers.
 
 **Integration hold** — The manifest expects 367. The candidate imports 371 (18 LAQ, 340 SAQ, 13 VSAQ), 367 primary and four reuse entries. The unchanged index has 367 links to 363 destinations. Developer to reconcile four unindexed A1 routes (upper GI, intestine, hernia and peritoneum), mixed order and the manifest before repinning. Preserve every existing route.
+
+## Gallbladder and pancreas · chapter 34 · PDF 39 · positions 12–21
+
+All ten are primary drafts. No printed vignette, OR or mark subdivision. Seven indicates SAQ reader depth only. See inventory below for index number, chapter positions, UID, legacy digest, group and marks. Mixed order needs developer support. V8B, V11A, V12, V14 and V15 follow S13 and the two earlier VSAQs in grouped reading. Their original summaries may still describe SAQ depth. Keep titles stable for annotations and use the explicit marks. Printed pages below refer to SRB 6th ch 12 or 14 and Bailey & Love 28th ch 71 or 72 except endocrine ch 57.
+
+|Source · reader · anchor|Coverage and exam evidence|SRB / Bailey and guidance|
+|---|---|---|
+|12 · 158 [S8A](biliary.html#S8A)|8A tier 2 ★★★★. KNRUHS Apr 2021 SAQ. Indications, port map, critical view, bailout and complications. Separate generic laparoscopy gas MCQs Jun 2025 supplementary and Apr 2026 do not count as operation essays.|656–657 / 1249–1251. [Safe cholecystectomy 2020](https://www.sages.org/publications/guidelines/safe-cholecystectomy-multi-society-practice-guideline/) and [ACG 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/).|
+|13 · 165 [V8B](biliary.html#V8B)|8B printed 3, same cluster, no independent year. Indications only. Isolated dilatation insufficient.|644–645 / 1251, 1253. [SAGES duct exploration review](https://www.sages.org/publications/guidelines/clinical-spotlight-review-laparoscopic-common-bile-duct-exploration/).|
+|14 · 159 [S9](biliary.html#S9)|9 tier 3 ★★★★. NTRUHS II Jul 2016 VSAQ. Three-mark core plus SAQ depth, Todani chart and anatomy-specific care.|628–630 / 1241–1242. [BJS 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10480039/).|
+|15 · 160 [S10](biliary.html#S10)|10 tier 2 ★★★★★. NTRUHS Aug 2015 periampullary and KNRUHS Jan 2024 case LAQ aggregate. No case details inferred. Essay depth in retained SAQ route. Aetiopathology, features, alternatives, staging, surgery, systemic therapy and palliation.|696–699 / 1281, 1283–1285. [NICE NG85 2018](https://www.nice.org.uk/guidance/ng85/chapter/Recommendations) and [Pan-Asian ESMO 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12546840/).|
+|16 · 166 [V11A](biliary.html#V11A)|11A printed 3, tier 3 ★★★★ cluster. Whipple triad only, no standalone year or fixed glucose cut-off inferred.|702 / 906. [Endotext insulinoma](https://www.ncbi.nlm.nih.gov/books/NBK278981/).|
+|17 · 161 [S11B](biliary.html#S11B)|11B same cluster, gastrinoma syndrome, biochemical confirmation and treatment. Only KNRUHS II Feb 2025 MCQ on Passaro triangle, separated. Hold SRB head–neck landmark for faculty reconciliation. Used neck–body per surgical review.|703 / 907. [Endotext gastrinoma](https://www.ncbi.nlm.nih.gov/books/NBK279075/) and [surgical review 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7565036/).|
+|18 · 167 [V12](biliary.html#V12)|12 tier 3 ★★★★ printed 3. Jan 2019 NTRUHS pancreatitis component only. Classic non-biliary score and prognosis. Held SRB atypical enzyme denominator and >3 wording. Used IU/L and ≥3. Haematocrit >10 per SRB and review, Bailey includes 10. Faculty check boundary. Separate severity definition.|679 / 1271–1272 table 72.3. [2014 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC4133515/) and [Atlanta 2012](https://gut.bmj.com/content/62/1/102).|
+|19 · 162 [S13](biliary.html#S13)|13 tier 2 ★★★★ printed 15/6. NTRUHS Jan 2016 II VSAQ and KNRUHS May 2022 SAQ topic. Jul 2017 pancreatic cysts separate. Six-mark core and essay extension. Duct classification distinct from Atlanta morphology. No fixed size rule.|682–685 / 1276–1277. [Duct review 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2653285/), [Atlanta 2012](https://gut.bmj.com/content/62/1/102), [endoscopic guidance 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8444102/) and [Indian radiology consensus 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9514912/).|
+|20 · 168 [V14](biliary.html#V14)|14 tier 1 printed 3. NTRUHS Jan 2017, Jul 2019 and KNRUHS Feb 2025 II VSAQs. Annular pancreas, neonatal obstruction and bypass.|675, 704 / 1261, 1267. [StatPearls](https://www.ncbi.nlm.nih.gov/books/NBK559236/).|
+|21 · 169 [V15](biliary.html#V15)|15 tier 3 printed 3, NTRUHS Jul 2017 II VSAQ. Caroli disease, communication, cholangitis and extent-based treatment.|630 / 1241. [StatPearls](https://www.ncbi.nlm.nih.gov/books/NBK513307/).|
+
+- Rechecked SHA-256. Checklist a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a, Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Revisions in the input table apply. Prior ENT 9ae1f315eeffb47840913a7f7c41a8e6950f89c1 superseded for model inspection only.
+- python3 review.py and node quick.cjs passed. Balanced articles, pointwise inspection, selective strong emphasis retained, no nine-word matches detected against sampled source text or old chapter after edits. Limited screen only. All 371 UIDs, 47 groups, 924 local links, four reuse entries and 367 index links preserved. Compiled bodies and references matched. node check.cjs matched all 371 ledger rows.
+- python3 narrow.py checked text bounds at 320 and python3 draw.py rendered SVGs at 320 and 660. Adjusted port leaders after narrow inspection. No device, handwriting, stylus, theme, Liquid Glass, Android, tablet, enlarged text or sync test. Reflow may shift ink despite preserved IDs.
+- NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa NOTES_ROOT=$PWD/$d node --test reader/app/{content,ent,notes-release}.test.cjs passed 12/12 on ../bowel/pin, 11/12 before and after with pinned Paper I. Only the unchanged 371 vs 367 inventory failure remains there. NOTES_ROOT=$PWD/$d node --test reader/app/content.test.cjs passed 5/5 before and after. Separate ../candidate main 0/5 due to Paper I font-weight. No tests changed.
+- Technical release held. Faculty and independent retrospective reviews pending for every ID. Commercial rights unassessed. No deployment or integration. Final handover pending.
 
 ## Gallbladder and pancreas · chapter 34 · PDF 38 · positions 4–11
 
@@ -103,7 +128,7 @@ Fifteen source numbers expand to 21 primary entries. Register positions follow t
 - B [Revised Atlanta 2012](https://pubmed.ncbi.nlm.nih.gov/23100216/) and [American College of Gastroenterology 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/). Use response-guided hydration, early tolerated feeding and antibiotics for infection. Severity alone does not justify urgent endoscopy. Separate cholangitis from uncomplicated biliary pancreatitis and stable necrosis from deteriorating sepsis.
 - C [Operative anatomy](https://pmc.ncbi.nlm.nih.gov/articles/PMC3004105/) and [multisociety safe cholecystectomy 2020](https://www.sages.org/publications/guidelines/safe-cholecystectomy-multi-society-practice-guideline/). PDF sections checked include SRB 636, 643–650, 657, 668 and 688–695, Bailey 1253–1254, 1264–1272 and 1290–1297. Tokyo criteria visually checked at printed 1245.
 - PDF 38 is now drafted through S7C. See the source-ordered register above.
-- Pending PDF 39. S8A Apr 2021 SAQ, laparoscopy gas MCQs Jun 2025 supplementary and Apr 2026 separate. V8B indications only, three marks. S9 Jul 2016. S10 Aug 2015 and Jan 2024 case aggregate, check LAQ depth versus SAQ route. V11A three marks and S11B, Feb 2025 Passaro triangle MCQ only. V12 three marks Jan 2019 parent. S13 preserve both 15 and 6 marks Jan 2016 and May 2022. V14 three marks Jan 2017, Jul 2019 and Feb 2025. V15 three marks Jul 2017. Confirm individual qualifiers before drafting.
+- PDF 39 completed in the following batch recorded above.
 - Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18. NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa NOTES_ROOT=$PWD/$d node --test reader/app/{content,ent,notes-release}.test.cjs passed 12/12 on ../bowel/pin and 11/12 before and after using pinned Paper I. Only Paper II inventory failed (371 versus 367). NOTES_ROOT=$PWD/$d node --test reader/app/content.test.cjs passed 5/5 before and after. Separate ../candidate main fixture 0/5 on Paper I font-weight.
 - node quick.cjs and node check.cjs checked 371 identities, marks, categories, order, 47 groups, 906 local links, four reuses and all chapter articles and references after sanitisation. Strong emphasis, impact and calot retained. python3 review.py, python3 narrow.py and python3 draw.py checked list length, overlap, 320-unit text layout and separate SVG renders. Inspected both narrow drawings. Test all three rewrites for annotation offsets. Device themes, stylus, live reader and adjustable preferences untested. Faculty, retrospective and commercial reviews pending.
 
@@ -664,10 +689,10 @@ The anchor links join to the permanent register below for reader position, group
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
 |dev/reader-login|cdbb307df50dd9e1abfcffe7278a4c5e709bdc18|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix, rectum and hernia differ from this pin.|
+|Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix, rectum, hernia, peritoneum and biliary differ from this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|9ae1f315eeffb47840913a7f7c41a8e6950f89c1|Markup and tracking example only. Newer checkpoint reports 98 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|1528b5c7ff06700e051d984d4f15941495f3bffb|Markup and tracking example only. Newer checkpoint reports 101 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -760,7 +785,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |08|[rectum.html](rectum.html)|98–114|1/16/0|15|9|17|31 / 34|
 |09|[hernia.html](hernia.html)|115–135 + unindexed A1|1/21/0|22|9|22|32 / 35–36|
 |10|[peritoneum.html](peritoneum.html)|136–144 + unindexed A1|0/8/2|10|2|10|33 / 37|
-|11|[biliary.html](biliary.html)|145–165|2/12/7|21|7|11|34 / 38|
+|11|[biliary.html](biliary.html)|145–165|2/12/7|21|7|21|34 / 38|
 |12|[liver.html](liver.html)|166–177|0/12/0|12|3|0|35 / 40|
 |13|[spleen.html](spleen.html)|178–183|0/6/0|6|1|0|36 / 41|
 |14|[miscellaneous.html](miscellaneous.html)|184–192|0/9/0|9|2|0|37 / 41|
@@ -1000,18 +1025,18 @@ The source column holds the PDF page, sequence and original number when verified
 |151|9|7|S7A|p2-11-S7A|6fe92b94c33aaa1b|SAQ|7|38 / 9 / S7A|D|
 |152|10|8|S7B|p2-11-S7B|3601c53645d160d1|SAQ|7|38 / 10 / S7B|D|
 |153|11|9|S7C|p2-11-S7C|ffcd4cb22f89bb39|SAQ|7|38 / 11 / S7C|D|
-|154|12|10|S8A|p2-11-S8A|1a5ae380a1b044c1|SAQ|6–7|39 / 12 / S8A|P|
-|155|14|11|S9|p2-11-S9|08eeef4217116d33|SAQ|6–7|39 / 14 / S9|P|
-|156|15|12|S10|p2-11-S10|bf3f89462d05bd1b|SAQ|6–7|39 / 15 / S10|P|
-|157|17|13|S11B|p2-11-S11B|01896e9dd08aa069|SAQ|6–7|39 / 17 / S11B|P|
-|158|19|14|S13|p2-11-S13|f3ea72c1d17135b1|SAQ|6–7|39 / 19 / S13|P|
+|154|12|10|S8A|p2-11-S8A|1a5ae380a1b044c1|SAQ|7|39 / 12 / S8A|D|
+|155|14|11|S9|p2-11-S9|08eeef4217116d33|SAQ|7|39 / 14 / S9|D|
+|156|15|12|S10|p2-11-S10|bf3f89462d05bd1b|SAQ|7|39 / 15 / S10|D|
+|157|17|13|S11B|p2-11-S11B|01896e9dd08aa069|SAQ|7|39 / 17 / S11B|D|
+|158|19|14|S13|p2-11-S13|f3ea72c1d17135b1|SAQ|15 / 6|39 / 19 / S13|D|
 |159|5|15|V4B|p2-11-V4B|cc11c8fe7071cabd|VSAQ|3|38 / 5 / V4B|D|
 |160|7|16|V5|p2-11-V5|a82a6e752aac0f26|VSAQ|3|38 / 7 / V5|D|
-|161|13|17|V8B|p2-11-V8B|30165a8f28a30edd|VSAQ|6–7|39 / 13 / V8B|P 3m|
-|162|16|18|V11A|p2-11-V11A|746efc10266cc94e|VSAQ|6–7|39 / 16 / V11A|P 3m|
-|163|18|19|V12|p2-11-V12|933e3d9789350855|VSAQ|6–7|39 / 18 / V12|P 3m|
-|164|20|20|V14|p2-11-V14|55e6b8b4bbcde624|VSAQ|6–7|39 / 20 / V14|P 3m|
-|165|21|21|V15|p2-11-V15|e86cf3aec536cb4a|VSAQ|6–7|39 / 21 / V15|P 3m|
+|161|13|17|V8B|p2-11-V8B|30165a8f28a30edd|VSAQ|3|39 / 13 / V8B|D|
+|162|16|18|V11A|p2-11-V11A|746efc10266cc94e|VSAQ|3|39 / 16 / V11A|D|
+|163|18|19|V12|p2-11-V12|933e3d9789350855|VSAQ|3|39 / 18 / V12|D|
+|164|20|20|V14|p2-11-V14|55e6b8b4bbcde624|VSAQ|3|39 / 20 / V14|D|
+|165|21|21|V15|p2-11-V15|e86cf3aec536cb4a|VSAQ|3|39 / 21 / V15|D|
 
 ### 12 · liver.html
 
