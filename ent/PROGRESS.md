@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-9/60 draft chapters complete. 64/317 theory (4 L, 18 S, 42 V), 253 remaining. 4/9 facts, 68/326 covered, 9 SVG. Next 10 S1 classification of complications of suppurative otitis media PDF 14. No approvals.
+9/60 draft chapters complete, 10 partial (2/7). 66/317 theory (4 L, 20 S, 42 V), 251 remaining. 4/9 facts, 70/326 covered, 9 SVG. Next 10 S3 lateral sinus thrombophlebitis PDF 14. No approvals.
+
+## 31 Dec 2026 • 10 ent-om-complications • first batch
+7f84dbd620dbf44059496e9768fb028c3507e7d8 → 54a4ac97a42d8a741e4edb96c13cd406d9d5f9ab verified exact remote readback. +2 SAQs, no new facts or SVG. HAQ 12Year(3) PDF 14 checklist provenance only. Printed/PDF below.
+- ent-om-classification S1 T3 7 Nov 2020 supplementary NTRUHS component (supportive interpreted as suppurative). Apr 2026 intracranial subset separate. Dhingra 7 ch12 classification and extensions 83–87/98–102. Logan Turner 11 ch45 spread, compartments and raised pressure 421–430/442–451. Anatomical classification, no treatment guideline needed.
+- ent-om-acute-mastoiditis S2 T3 *** 7 Aug 2015 NTRUHS incl cortical indications. Feb 2018 masked, Feb 2019 coalescent and Nov 2025 MCQ excluded from repeat count. D7 ch12 acute mastoiditis 84–87/99–102. LT11 ch45 acute mastoiditis/subperiosteal abscess 423–424/444–445. [BSAC paediatric hospital pathway](https://bsac.org.uk/paediatricpathways/otitis-media-mastoiditis.php) web version accessed 31 Dec 2026, escalation and imaging. Local Indian antibiotic policy unverified, no fixed regimen.
+- Both checked twice for scope, clinical safety and independent wording. Faculty, rights and publication reviews pending. No category changes. Preserve existing MCQ limitations.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 isolated node check.cjs parsePage + compile fixture font/licence historical 08ca93d3 15, manifest pin 50892c08 45, base 64 → candidate 66. First nine chapters deep equal, append only, no annotation shift expected. Both new IDs match, 7/7, reference section and HTTPS syntax checked. node --test ent.test.cjs 4/4 baseline and candidate with app.js fixture dependency restored unchanged. No live link sweep. Chromium exit 127 missing /usr/lib/chromium/chromium, clipping and narrow views untested. Root and ent AGENTS.md and HANDOVER.md unavailable (404). Release unchanged.
 
 ## 31 Dec 2026 • 09 ent-csom 6/6
 4f2981e0fc9e08e3ba5afe8a285dafdbecbf0ec7 → b1fe10215ccb0ef4865fafc809854bfd09324743 (+2 L) → 8b93abff3f6711851d1ed6f78974dee7b01e5e2a (+3 S, +1 V). Exact remote readbacks. No new SVG or separate MCQ. HAQ 12Year(3) PDF 13 checklist only, no independent paper verification. IDs prefixed ent-csom-. D7 ch11 and LT11 ch44 printed/PDF.
