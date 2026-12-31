@@ -1,6 +1,16 @@
 # ENT theory • content/ent-theory
 
-10/60 draft chapters complete. 71/317 theory (4 L, 21 S, 46 V), 246 remaining. 4/9 facts, 75/326 covered, 9 SVG. Next 11 LS1 otosclerosis PDF 15. No approvals.
+11/60 draft chapters complete. 76/317 theory (4 L, 1 LS, 21 S, 50 V), 241 remaining. 4/9 facts, 80/326 covered, 10 SVG. Next 12 S1 facial nerve course PDF 15. No approvals.
+
+## 31 Dec 2026 • 11 ent-otosclerosis 5/5
+5ddf11ac474aba522313fe38292970714ba787d3 → fc8afcc1ed7a1cb3ef24f2e6cef6f598aa7282d4 +1 LS +1 original SVG → 40623282eead08b0973b58e74ade078a30ee37e1 +4 V. Both exact remote readbacks. ENT-HAQ-12Year(3) p15 checklist only, no original paper verification. D7 ch13 and LT11 ch46 printed/PDF. All five use [Brazilian Society of Otology 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10474207/) for clinical context, especially boxes 3–8 for LS1. Indian protocol unverified.
+- ent-oto-overview LS1 T1 ******* shared 15/7, A–F. D pathology to surgery 95–98/110–113, LT evaluation and treatment 433–441/454–462. SAQ Aug16 Feb17 NTRUHS, Jun25 suppl Nov25 KNRUHS. LAQ Nov20 suppl Jan24 Apr26 II KNRUHS. Seven named vs cluster 12. Reader parses LAQ 15 only, needs dual filters and alternate marks for same target. SAQ core inside.
+- ent-oto-stapedial V1 T1 3 definition and clinical findings D 95–96/110–111 LT 434–436/455–457. Same seven parent dates, no extra occurrences.
+- ent-oto-willisii V2 T3 3 Paracussis Willisi variant. D symptoms 96/111, LT clinical assessment 435–436/456–457 background only, specific explanation D.
+- ent-oto-schwartze V3 T3 *** 3 Schwartz variant D signs 96/111 LT examination 435/456. V2 and V3 Apr26 II KNRUHS component only, zero named.
+- ent-oto-carhart V4 T1 **** 3 D audiometry 96/111 LT bone thresholds 436/457. Aug15 Aug16 NTRUHS Jul21 Jan24 KNRUHS. Jan24 Nov25 MCQ context excluded.
+- Scope and medical self-check complete. Second safety and original expression check complete. Faculty and commercial rights review pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18. node check.cjs 5 isolated parsePage + compile with fixture licence/font 08ca93d3 15, 50892c08 45, baseline 71 → 72 → 76. Prior questions deep equal, bytes preserved by append before chapter 11, no prior annotation shifts expected. Unique IDs, paired anchors, 15 + four 3, 11 references, no broken fragments. node --test ent.test.cjs 4/4 after restoring unchanged app.js fixture dependency. No full outbound sweep. Chromium exit 127 missing /usr/lib/chromium/chromium, narrow views and clipping untested. Root and ent AGENTS.md and HANDOVER.md GitHub 404. Release unchanged. Next 12 S1 T3 Jun25 suppl component.
 
 ## 31 Dec 2026 • 10 ent-om-complications 7/7
 f12043e0d838982adcdc5ad3db51846d33565ef8 → 09c490a2743319a39cd25b103c0d0eef77ce32a6 +1 S → a6840d14d55e24f444f5f2794449793d3ae3c30c +4 V. Exact remote readbacks. No new facts or diagrams. HAQ 12Year(3) PDF 14 checklist only, no original paper verification. D7 ch12 and LT11 ch45 printed/PDF.
