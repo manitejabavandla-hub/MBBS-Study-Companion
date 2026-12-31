@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Chapter 4 VSAQs 10–14
+
+Current checkpoint. 82/339 draft answers from 338 source questions, 257 remaining. 6 LAQs, 37 SAQs, 39 VSAQ group entries. 52 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 27/29 (3 LAQs, 10 SAQs and 14 VSAQs). Baseline 3cfe7538d2d2b2b36fe4bceab3471b2d942cc7f9.
+
+Academic self-check · HAQ (3) leaf 11, VSAQs 10–14, three marks each. CSV indices 76–80 for crosswalk only. K = Khurana 6th ed. chapter 6 printed pages. P = Parsons 23rd ed. chapter 12 PDF leaves unless specified. Faculty review pending.
+
+| Item | K | P | Scope and evidence |
+|---|---|---|---|
+| 10 `oph-cornea-scars-vsaq-1` | 134–135 | 441–443 | Three grades of corneal opacity and treatment. Separate from VSAQ 4. April 2026 supplement matches grading only. |
+| 11 `oph-cornea-oedema` | 133 | 443–444 | Note on corneal oedema. Retained under VSAQs despite historical SAQ. |
+| 12 `oph-cornea-graft` | 136–139 | 508–513 | Keratoplasty types, indications and contraindications. Elective and urgent grafts distinguished. |
+| 13 `oph-cornea-tap` | 105, 107 | 573 (uveitis) | Indications for anterior chamber paracentesis, diagnostic and therapeutic. |
+| 14 `oph-cornea-punctate` | 118 | 465 | Infective and non-infective causes of superficial punctate keratitis. |
+
+Commercial review pending. Independent text and five original figures. No clearance claimed.
+
+Technical checks · isolated dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage, 77 prior objects identical, five new VSAQs in order at 3 marks. 82 unique question IDs, 86 unique HTML IDs, one reference block per chapter. Inspected five 350 px librsvg renders. Read-only ENT model d8ee31c2ad61d0d774568d317cd27248b41cd255 imported 46 entries. Device and release integration pending.
+
+Next **Chapter 4 VSAQ 15 — Adherent leucoma** (`oph-cornea-leucoma`, HAQ leaf 11, three stars). Continue in existing VSAQ group.
+
 ## 31 December 2026 IST · Chapter 4 VSAQs 5–9
 
-Current checkpoint. 77/339 draft answers from 338 source questions, 262 remaining. 6 LAQs, 37 SAQs, 34 VSAQ group entries. 47 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 22/29 (3 LAQs, 10 SAQs and 9 VSAQs). Baseline eb34b9e631011b628bc300e4b54c93f676b3f382.
+Earlier checkpoint. 77/339 draft answers from 338 source questions, 262 remaining. 6 LAQs, 37 SAQs, 34 VSAQ group entries. 47 SVGs and 15 tables. Chapters 1–3 drafted, Cornea 22/29 (3 LAQs, 10 SAQs and 9 VSAQs). Baseline eb34b9e631011b628bc300e4b54c93f676b3f382.
 
 Academic self-check · HAQ (3) leaf 10, VSAQs 5–9, three marks each. CSV indices 71–75 for crosswalk only. K = Khurana 6th ed. chapter 6 printed pages. P = Parsons 23rd ed. chapter 12 PDF leaves. Faculty review pending.
 
