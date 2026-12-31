@@ -2,7 +2,41 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 31 December 2026 · Chapter 06 items 7–10
+## Current checkpoint · 31 December 2026 · Chapter 06 items 11–17
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · e9ce589d3b7f49f02d71d2b270fb4b3a89b4428f verified by remote readback. Parent 362bd4cb9e14e2a98a4ac516da9c7abf4b066b43.
+
+Surgical infections 17 numbered items, 20/20 reader entries. Batch 1 numbered chapter finished, 0 LAQ, 5 SAQ, 2 VSAQ, 1 SVG and 3 HTML figures, 1 table. Cumulative 6/23 numbered chapters, 55/176 entries (4/15 LAQ, 31/115 SAQ, 20/46 VSAQ), 12 SVG and 29 HTML figures, 15 tables. 17 chapters and 121 legacy entries remain. Separate inventory of 14 additional HAQ locators. Next PDF 10 A1 cutaneous tuberculosis and A2 collar-stud abscess remain unassigned. Resolve reader category or support uncategorised additions before inclusion. Next numbered PDF 11 p1-07-laq1 ulcer. No additional exam years inferred.
+
+HAQ PDF 10 in printed order. SRB’s Manual of Surgery 6th and Bailey & Love’s Short Practice of Surgery 28th (2023), printed pages (PDF pages), respectively. External checks below in corresponding order.
+
+- p1-06-saq11 Madura foot 55–56 (67–68), 80–84 (101–105)
+- p1-06-saq12 ingrown toenail 159–160 (171–172), 542–543 (563–564) related nail infections only. AFP for procedure.
+- p1-06-vsaq13 precautions 67 (79), 59–60 (80–81)
+- p1-06-saq14 Fournier gangrene 1056 (1068), 58 (79)
+- p1-06-saq15 traumatic gangrene 199–200 (211–212) gangrene and 1011–1013 (1032–1034) acute ischaemia. Direct/indirect labels from HAQ, exact paired classification unconfirmed in texts.
+- p1-06-saq16 hidradenitis 44 (56), 642 (663)
+- p1-06-vsaq17 MRSA 46,60 (58,72), 52,64 (73,85)
+
+- <a href="https://www.who.int/news-room/fact-sheets/detail/mycetoma">WHO · mycetoma</a>
+- <a href="https://www.aafp.org/afp/2019/0801/p158">American Family Physician 2019 · ingrown toenail</a>
+- <a href="https://www.who.int/publications/i/item/9789240095137">WHO 2024 · HIV post-exposure prophylaxis</a>
+- <a href="https://uroweb.org/guidelines/urological-infections/chapter/the-guideline">European Association of Urology · Fournier’s gangrene</a>
+- <a href="https://www.boa.ac.uk/resource/diagnosis-and-management-of-arterial-injuries-associated-with-musculoskeletal-trauma.html">BOASt June 2026 · arterial injuries</a>
+- <a href="https://dermnetnz.org/topics/hidradenitis-suppurativa">DermNet · hidradenitis suppurativa</a>
+- <a href="https://www.cdc.gov/mrsa/hcp/clinical-overview/">CDC · MRSA</a>
+
+
+Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, handovers b73e5d3be593abb945d00b5c95d2737ae91478a5, main d02f6489b676979e8aa37f87a232336c9beba363, audit 87efba8f9b5d4ca19610f25c72b2119911b863a8, ENT 5e297d72c5442cc7e1a18ad694acdebae21b02bf.
+
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs passed 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs passed 9/9.
+- python build11.py && node v11.cjs passed isolated comparison. 176 identities retained, marks, references, links and figures checked. Q13 moved before Q14 in HTML, reader grouping still separates it. Other 169 normalised answers preserved. Toenail drawing visually checked in isolation. Device layouts, themes and annotations untested. Retain inherited issues below. Self-checked 55 drafts, faculty approvals 0. Hold integration and publication pending medical, technical and commercial review.
+- Test annotations on seven rewrites and these formatting-only splits of long multi-sentence items (zero new answers credited)
+
+p1-01-saq1, p1-01-saq3, p1-01-saq4, p1-01-saq5b, p1-02-saq2, p1-03-saq1, p1-03-vsaq2a, p1-03-saq2b, p1-03-saq3, p1-03-saq4a, p1-03-saq6, p1-05-saq2, p1-06-laq1, p1-06-saq3a, p1-06-saq3b, p1-06-vsaq3c
+
+## Historical checkpoint · 31 December 2026 · Chapter 06 items 7–10
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 4d7ebc2c92f1ba1b2cb224118bd8984a51df3cd9 verified by remote readback. Parent 7792f785c004e0a1c9c7e28bddcc0822b1280b99.
 
@@ -449,13 +483,13 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 8|p1-06-saq8|p1-ch6-p1-06-saq8|2f0c423203644d07|SAQ 6–7|10 · 8 · SV|T2 / 3|Gas gangrene — Definition, causes, types, process, findings, diagnosis, care|D
 17|p1-06-vsaq9|p1-ch6-p1-06-vsaq9|688c6d95aa83898d|VSAQ 3|10 · 9 · SV|T3 / 3|Acute and chronic paronychia|D
 18|p1-06-vsaq10|p1-ch6-p1-06-vsaq10|39c280580d8555f7|VSAQ 3|10 · 10 · SV|T3 / 4|Felon|D
-9|p1-06-saq11|p1-ch6-p1-06-saq11|e626a10e1f80e96e|SAQ 6–7|10 · 11 · SV|N / 4|Mycetoma foot|H
-10|p1-06-saq12|p1-ch6-p1-06-saq12|b89086082b639a83|SAQ 6–7|10 · 12 · SV|N / 0|Onychocryptosis|H
-19|p1-06-vsaq13|p1-ch6-p1-06-vsaq13|211f406a2e583b9b|VSAQ 3|10 · 13 · SV|T3 / 0|Standard precautions during surgery and HIV|H
-11|p1-06-saq14|p1-ch6-p1-06-saq14|5c19b40309f14270|SAQ 6–7|10 · 14 · SV|T2 / 4|Fournier’s gangrene|H
-12|p1-06-saq15|p1-ch6-p1-06-saq15|d57ba8ee4fcaf225|SAQ 6–7|10 · 15 · SV|T2 / 0|Direct and indirect traumatic gangrene|H
-13|p1-06-saq16|p1-ch6-p1-06-saq16|6c53ab085811d537|SAQ 6–7|10 · 16 · SV|N / 0|Hidradenitis suppurativa|H
-20|p1-06-vsaq17|p1-ch6-p1-06-vsaq17|ff67144385b5dfb3|VSAQ 3|10 · 17 · SV|T3 / 0|MRSA|H
+9|p1-06-saq11|p1-ch6-p1-06-saq11|e626a10e1f80e96e|SAQ 6–7|10 · 11 · SV|N / 4|Mycetoma foot|D
+10|p1-06-saq12|p1-ch6-p1-06-saq12|b89086082b639a83|SAQ 6–7|10 · 12 · SV|N / 0|Onychocryptosis|D
+19|p1-06-vsaq13|p1-ch6-p1-06-vsaq13|211f406a2e583b9b|VSAQ 3|10 · 13 · SV|T3 / 0|Standard precautions during surgery and HIV|D
+11|p1-06-saq14|p1-ch6-p1-06-saq14|5c19b40309f14270|SAQ 6–7|10 · 14 · SV|T2 / 4|Fournier’s gangrene|D
+12|p1-06-saq15|p1-ch6-p1-06-saq15|d57ba8ee4fcaf225|SAQ 6–7|10 · 15 · SV|T2 / 0|Direct and indirect traumatic gangrene|D
+13|p1-06-saq16|p1-ch6-p1-06-saq16|6c53ab085811d537|SAQ 6–7|10 · 16 · SV|N / 0|Hidradenitis suppurativa|D
+20|p1-06-vsaq17|p1-ch6-p1-06-vsaq17|ff67144385b5dfb3|VSAQ 3|10 · 17 · SV|T3 / 0|MRSA|D
 —|—|—|—|Unassigned|10 · A1 · SAQs & VSAQs|TIER 2|Cutaneous tuberculosis variant|U
 —|—|—|—|Unassigned|10 · A2 · SAQs & VSAQs|TIER 3|Collar-stud abscess|U
 
