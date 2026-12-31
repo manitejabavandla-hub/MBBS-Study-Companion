@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 31 December 2026 IST · Lens SAQs 2–6
+
+Current checkpoint. 122/339 draft answers from 338 source questions, 217 remaining. 9 LAQs, 56 SAQs, 57 VSAQ group entries. 104 SVGs and 22 tables. Chapters 1–6 drafted. Lens 8/30. Baseline 9be6bba6028786a221da1bac5e63194ab2581790.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 15–16. CSV indices 116–120 used only for crosswalk. K = Khurana 6th ed., chapter 9 printed pages. P = Parsons 23rd ed., chapter 15 PDF leaves. Faculty review pending.
+
+| HAQ leaf and item | K | P | Scope and evidence |
+|---|---|---|---|
+| 15 S2 `oph-lens-zonular` | 184, 186–187 | 636–637, 641–642 | Zonular cataract. NTRUHS August 2015 and August 2016. PMC11146274. |
+| 15 S3 `oph-lens-hypermature` | 190, 192–193 | 627, 645, 649 | Complications of hypermature cataract. Distinguished phacolytic glaucoma from phacomorphic angle closure. PMC7223998, PMC4170465. |
+| 15 S4 `oph-lens-complicated` | 194 | 628–629 | Complicated cataract definition, causes and features. |
+| 15 S5 `oph-lens-implants` | 207–210 | 666–670 | IOL definition, types, benefits and power calculation. Historical VSAQ covers types only. Classical SRK example distinguished from current biometry guidance in NICE NG77. |
+| 16 S6 `oph-lens-postoperative` | 213–215 | 662–663, 672–673 | Postoperative complications including TASS and endophthalmitis. April 2026 Part I supplementary overlap limited to early SICS complications. AIOS PMC9023903 and PMC5100470. |
+
+Commercial review pending. Original prose, eight new figures and one table. No clearance claimed.
+
+Technical checks · Extended the existing SAQ group before references. All eight figures rendered at 350 px and inspected. Unmodified isolated dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 parsePage imported 122 unique questions, prior 117 objects identical. 129 unique HTML IDs. Read-only ENT model f12043e0d838982adcdc5ad3db51846d33565ef8 imported 66 entries. Physical-device and release integration checks pending.
+
+Next **Chapter 7 SAQ 7 — Hyphaema (hyphema) — define, causes, complications and its management** (`oph-lens-hyphaema`, HAQ leaf 16). Continue the existing SAQ group inside oph-lens. Retain historical VSAQ scope within the seven-mark answer.
+
 ## 31 December 2026 IST · Uveal Tract VSAQs 11 and A1, Lens LAQs 1–2 and SAQ 1
 
-Current checkpoint. 117/339 draft answers from 338 source questions, 222 remaining. 9 LAQs, 51 SAQs, 57 VSAQ group entries. 96 SVGs and 21 tables. Chapters 1–6 drafted. Uveal Tract 23/23, Lens 3/30. Baseline a0a8cea64e0ca52093059329192ab5c9afcb4ec3.
+Earlier checkpoint. 117/339 draft answers from 338 source questions, 222 remaining. 9 LAQs, 51 SAQs, 57 VSAQ group entries. 96 SVGs and 21 tables. Chapters 1–6 drafted. Uveal Tract 23/23, Lens 3/30. Baseline a0a8cea64e0ca52093059329192ab5c9afcb4ec3.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 14–15. CSV indices 111–115 used only for crosswalk. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
