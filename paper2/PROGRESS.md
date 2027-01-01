@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · Metabolic bone disease · S1–S5**
+**2 January 2027 · content/surgery-paper-ii · Amputations · S1A–S7**
+
+[Content 0ec074fd43403a90b5f8fc9605ad412e6fc0b293](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/0ec074fd43403a90b5f8fc9605ad412e6fc0b293) follows ledger 140640bb7bb4bf6b7ca7c5bef4b9b5ac4a0d1110.
 
 [Content 0d0a65de3a75f3aac0232ed2fe70a4226c545b82](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/0d0a65de3a75f3aac0232ed2fe70a4226c545b82) follows ledger aacfdd00fc869dbb7d06d0d9bfac7c978cabbbc9.
 
@@ -104,23 +106,47 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|25 of 32|
-|Imported entries|367|5 replacements|311 of 374|
-|Distinct indexed targets|363|4|300 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 5 / 0|18 / 284 / 9|
-|Reuse entries within Paper II|4|1|4 of 4 independently rewritten|
-|Answer SVGs|132|2 new drawings|137|
-|Classification trees / flow blocks|240 / 214|4 / 2|151 / 74|
+|Chapters|32|1|26 of 32|
+|Imported entries|367|8 replacements|319 of 374|
+|Distinct indexed targets|363|8|308 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 8 / 0|18 / 292 / 9|
+|Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
+|Answer SVGs|132|2 new drawings|139|
+|Classification trees / flow blocks|240 / 214|7 / 1|158 / 75|
 |Tables|0|0|29|
-|Imported chapter reference sections|32|1 updated|311 answers mapped across 25 chapters|
+|Imported chapter reference sections|32|1 updated|319 answers mapped across 26 chapters|
 
-**Remaining** — 7 unfinished chapters, 63 primary reader entries (0/59/4). All four linked entries have first drafts. The tally of 311 includes 300 distinct indexed destinations, seven unindexed additions and four local reuse entries. Final source count awaits reconciliation. The 33 shared urology entries remain outside the Paper II importer count.
+**Remaining** — 6 unfinished chapters, 55 primary reader entries (0/51/4). The 319 drafts include 308 distinct indexed destinations, seven unindexed additions and all four local reuse entries. Final source count awaits reconciliation. The 33 shared urology entries remain outside the Paper II importer count.
 
-**Last completed chapter** — [Metabolic bone disease](metabolic.html) 5/5. Earlier chapters include [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Amputations](amputations.html) 8/8. Earlier chapters include [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 49 PDF 53 [Above-knee amputation](amputations.html#S1A), p2-26-S1A, index 305, reader 312, local 1. Check the whole 1A/1B block and subsequent numbering against the source.
+**Next** — Chapter 50 PDF 54 [Achondroplasia](regional.html#S1), p2-27-S1, index 313, reader 320, local 1.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Amputations · chapter 49 · PDF 53–54 · written first pass complete 8/8
+
+Seven numbers, eight primary combined short entries in source order. No case, CQ, OR, numerical marks or split printed. Seven marks denotes editorial SAQ depth with separate 3-mark cores. Technical, scope and safety checks completed for each draft. Independent retrospective review, faculty review and commercial rights assessment pending for all eight.
+
+|PDF · local · index · reader · route and UID|Source number, requirements and question appearances|Sections and guidance checked 2 January 2027|
+|---|---|---|
+|53 · 1 · 305 · 312 [S1A](amputations.html#S1A) p2-26-S1A|1A above knee. T1 shared block with ★★★ after B. Reader A unstarred. Indications, level, muscle balance and rehabilitation. Paper I cluster includes NTRUHS Jan 2015 indications VSAQ and KNRUHS May 2024 supplementary amputation SAQ. No separate A sitting inferred.|SRB 6e pp 308–309, 312–315 amputation level and transfemoral technique. Bailey & Love 28e pp 1014–1016 major amputation. [NICE NG37](https://www.nice.org.uk/guidance/ng37/chapter/recommendations) · [Above-knee technique](https://www.ncbi.nlm.nih.gov/sites/books/NBK544350/) · [Operative principles](https://pmc.ncbi.nlm.nih.gov/articles/PMC8029626/) · [VA/DoD rehabilitation guideline 2024](https://www.healthquality.va.gov/guidelines/Rehab/amp/LLA-CPG_2024-Guideline_final_20250110.pdf) · [Gülhane rehabilitation protocol](https://pmc.ncbi.nlm.nih.gov/articles/PMC7756831/)|
+|53 · 2 · 306 · 313 [S1B](amputations.html#S1B) p2-26-S1B|1B below knee ★★★ T1. NTRUHS I Jan 2020 SAQ specific to B. Other two sessions shared with A. Viability, flap, bone cuts, knee care and fitting.|SRB 6e pp 308–309, 311–312, 314–315 transtibial level and complications. Bailey & Love 28e pp 1014–1016 lower limb flaps. [NICE NG37](https://www.nice.org.uk/guidance/ng37/chapter/recommendations) · [Below-knee technique](https://www.ncbi.nlm.nih.gov/books/NBK534773/) · [Operative principles](https://pmc.ncbi.nlm.nih.gov/articles/PMC8029626/) · [VA/DoD rehabilitation guideline 2024](https://www.healthquality.va.gov/guidelines/Rehab/amp/LLA-CPG_2024-Guideline_final_20250110.pdf) · [Gülhane rehabilitation protocol](https://pmc.ncbi.nlm.nih.gov/articles/PMC7756831/)|
+|53 · 3 · 307 · 314 [S2](amputations.html#S2) p2-26-S2|2 Syme, unstarred T3. Heel pad, selection and limitations. May 2024 KNRUHS I supplementary SAQ level component only.|SRB 6e pp 309–311, 315 Syme level and heel flap. Bailey & Love 28e pp 1014–1015 general level selection only. [Adult ankle disarticulation series](https://pubmed.ncbi.nlm.nih.gov/12954823/) · [Heel pad migration](https://pubmed.ncbi.nlm.nih.gov/24021266/)|
+|53 · 4 · 308 · 315 [S3](amputations.html#S3) p2-26-S3|3 phantom limb, unstarred T3. Sensation, pain and residual limb differential. May 2024 complication component in pooled I/II material only.|SRB 6e pp 314–315 amputation sequelae. Bailey & Love 28e p 1015 phantom symptoms and neuroma. [VA/DoD rehabilitation guideline 2024](https://www.healthquality.va.gov/guidelines/Rehab/amp/LLA-CPG_2024-Guideline_final_20250110.pdf) · [Phantom pain review 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9618240/)|
+|54 · 5 · 309 · 316 [S4](amputations.html#S4) p2-26-S4|4 Jaipur Foot ★★★ T3. NTRUHS I Jul 2018 VSAQ. Construction, function and fitting. Retained reader ★★★★ for digest stability. Developer to reconcile display.|SRB 6e p 315 Jaipur limb. Bailey & Love 28e pp 612, 1015 prosthetic context only. [Jaipur Foot design 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6394196/) · [BMVSS below-knee system](https://www.jaipurfoot.org/below-knee-prosthesis/) · [BIS assistive products 2025](https://www.bis.gov.in/wp-content/uploads/2025/05/Compendium-of-Indian-Standards-on-Assistive-Products.pdf#page=19)|
+|54 · 6 · 310 · 317 [S5](amputations.html#S5) p2-26-S5|5 ankle–foot types, unstarred. No verified 2015–26 sitting. Faculty to clarify intended device. Separate prosthetic and orthotic trees cover both readings.|SRB 6e pp 264–265 foot drop and p 315 artificial limbs. Bailey & Love 28e pp 574, 612 bracing and limb deficiency. [Prosthetic prescription 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11099867/) · [Ankle–foot orthoses review 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8392067/) · [VA/DoD rehabilitation guideline 2024](https://www.healthquality.va.gov/guidelines/Rehab/amp/LLA-CPG_2024-Guideline_final_20250110.pdf)|
+|54 · 7 · 311 · 318 [S6](amputations.html#S6) p2-26-S6|6 orthosis, unstarred. Definition, functions, examples and fitting. No verified 2015–26 sitting.|SRB 6e pp 264–265 foot drop and p 430 neck support. Bailey & Love 28e pp 523, 574, 612 orthotic examples. [Ankle–foot orthoses review 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8392067/) · [WHO standards 2017](https://iris.who.int/handle/10665/259209) · [NHS orthosis care](https://www.rjah.nhs.uk/media/z5mdzgaf/ankle-foot-orthoses-screen-friendly.pdf)|
+|54 · 8 · 312 · 319 [S7](amputations.html#S7) p2-26-S7|7 cervical collar, unstarred. Types, adult trauma precautions, skin checks and clearance. No verified 2015–26 sitting.|SRB 6e p 430 torticollis bracing context only. Bailey & Love 28e pp 364, 395–396 cervical injury and collars. [NICE NG41 adult spinal precautions](https://www.nice.org.uk/guidance/ng41/chapter/recommendations) · [Conservative neck injury care](https://pmc.ncbi.nlm.nih.gov/articles/PMC2899724/) · [Leeds NHS collar care](https://www.leedsth.nhs.uk/patients/resources/cervical-neck-collars/)|
+
+### Chapter 49 verification
+
+- Baseline 0d0a65de3a75f3aac0232ed2fe70a4226c545b82 → 140640bb7bb4bf6b7ca7c5bef4b9b5ac4a0d1110. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model ca29901e774a9b0d72a8e49fc9f826ab2dff747a with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 e3fc10284b93e60df8b5948bf0d0c4d27777d6d97f004d5697f36e7c7b4bae89 → 6d5552a7b8ccbcb715f96fb04fbc54ae06e040ee2e5e767381c227d56bec2548.
+- Bailey provides general context for Syme and Jaipur Foot. SRB foot drop and torticollis sections supply examples only. Device details and trauma precautions use the specific sources in the table. Check local trauma protocol before release.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- `node check49.cjs` compared sources, parsePage, compile, group bodies and references. All 31 other chapters, order, routes, titles, digests and IDs stable. Index byte-identical. Explicit editorial 7 replaces generic 6–7. Eight cores and 16 strong spans survived import. `python vis49.py` checked point lengths, nine-word sequences against legacy and bounded book text (zero matches) and width 320 text reflow. Both diagrams inspected separately at 320. No clipping seen.
+- Stored highlights and ink may shift with changed text. Verify annotation migration, stylus, phone, tablet, Android, adjustable type, handwriting, Liquid Glass and both themes before release. No integration, device or deployment verification.
 
 ## Metabolic bone disease · chapter 48 · PDF 53 · written first pass complete 5/5
 
@@ -1276,10 +1302,10 @@ The anchor links join to the permanent register below for reader position, group
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
 |dev/reader-login|32dd4d6c6257cf4df44334f56e418d089e596b1b|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours, arthritis, soft tissue and metabolic disease have 23 later replacements outside this pin.|
+|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours, arthritis, soft tissue, metabolic disease and amputations have 31 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|68e67eee864fd6bf2196a1668e651cf4ad3d0491|Markup and tracking example only. Newer checkpoint reports 178 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|ca29901e774a9b0d72a8e49fc9f826ab2dff747a|Markup and tracking example only. Newer checkpoint reports 182 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1387,7 +1413,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |23|[arthritis.html](arthritis.html)|288–293|0/6/0|6|2|6|46 / 52|
 |24|[softtissue.html](softtissue.html)|294–299|0/6/0|6|2|6|47 / 52–53|
 |25|[metabolic.html](metabolic.html)|300–304|0/5/0|4|2|5|48 / 53|
-|26|[amputations.html](amputations.html)|305–312|0/8/0|8|2|0|49 / 53|
+|26|[amputations.html](amputations.html)|305–312|0/8/0|8|2|8|49 / 53–54|
 |27|[regional.html](regional.html)|313–323|0/11/0|11|2|0|50 / 54|
 |28|[orthomisc.html](orthomisc.html)|324–341|0/18/0|18|3|0|51 / 55|
 |29|[anaesthesia.html](anaesthesia.html)|342–348|0/7/0|7|1|0|52 / 56|
@@ -1841,14 +1867,14 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|305|1|1|S1A|p2-26-S1A|f47c311f772cd7d4|SAQ|6–7|—|P|
-|306|2|2|S1B|p2-26-S1B|44ff58f789d0fbee|SAQ|6–7|—|P|
-|307|3|3|S2|p2-26-S2|f9a71a07e3271906|SAQ|6–7|—|P|
-|308|4|4|S3|p2-26-S3|ac222114f69db75b|SAQ|6–7|—|P|
-|309|5|5|S4|p2-26-S4|08c380e9eac83b68|SAQ|6–7|—|P|
-|310|6|6|S5|p2-26-S5|c2c2d605089e825d|SAQ|6–7|—|P|
-|311|7|7|S6|p2-26-S6|a1f1166bbb025848|SAQ|6–7|—|P|
-|312|8|8|S7|p2-26-S7|d94d52f70282235e|SAQ|6–7|—|P|
+|305|1|1|S1A|p2-26-S1A|f47c311f772cd7d4|SAQ|7|53 / 1 / 1A|D|
+|306|2|2|S1B|p2-26-S1B|44ff58f789d0fbee|SAQ|7|53 / 2 / 1B|D|
+|307|3|3|S2|p2-26-S2|f9a71a07e3271906|SAQ|7|53 / 3 / 2|D|
+|308|4|4|S3|p2-26-S3|ac222114f69db75b|SAQ|7|53 / 4 / 3|D|
+|309|5|5|S4|p2-26-S4|08c380e9eac83b68|SAQ|7|54 / 5 / 4|D|
+|310|6|6|S5|p2-26-S5|c2c2d605089e825d|SAQ|7|54 / 6 / 5|D|
+|311|7|7|S6|p2-26-S6|a1f1166bbb025848|SAQ|7|54 / 7 / 6|D|
+|312|8|8|S7|p2-26-S7|d94d52f70282235e|SAQ|7|54 / 8 / 7|D|
 
 ### 27 · regional.html
 
