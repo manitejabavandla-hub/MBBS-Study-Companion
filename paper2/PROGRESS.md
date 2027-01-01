@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**1 January 2027 · content/surgery-paper-ii · Upper limb injuries · S3A through S5B**
+**1 January 2027 · content/surgery-paper-ii · Lower limb injuries · L1, S1 and S2**
+
+[Content 5208867f2b7d9c3bf4d9719e924bf633f0292b43](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/5208867f2b7d9c3bf4d9719e924bf633f0292b43) follows ledger bc6086979dab106c6b3ad31fd1612ae7a8059388.
 
 [Content 2e24222d2ae87a13b1f546ba6f8567b72f1b9ffa](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/2e24222d2ae87a13b1f546ba6f8567b72f1b9ffa) follows ledger 7f3c91efc5da1cb6339a337942e7e1f66bba6eaa.
 
@@ -84,23 +86,42 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|18 of 32|
-|Imported entries|367|8 replacements|262 of 373|
-|Distinct indexed targets|363|8|254 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 8 / 0|14 / 239 / 9|
+|Chapters|32|0 complete, 1 started|18 of 32|
+|Imported entries|367|3 replacements|265 of 373|
+|Distinct indexed targets|363|3|257 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|1 / 2 / 0|15 / 241 / 9|
 |Reuse entries within Paper II|4|0|2 of 4 independently rewritten|
-|Answer SVGs|132|4 new drawings|111|
-|Classification trees / flow blocks|240 / 214|4 / 1|111 / 47|
-|Tables|0|1|26|
-|Imported chapter reference sections|32|1 updated|262 answers mapped across 18 chapters|
+|Answer SVGs|132|3 new drawings|114|
+|Classification trees / flow blocks|240 / 214|8 / 2|119 / 49|
+|Tables|0|0|26|
+|Imported chapter reference sections|32|1 updated|265 answers mapped across 19 chapters|
 
-**Remaining** — 14 unfinished chapters. 109 primary targets (4/101/4) and two linked SAQ entries remain, 111 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 14 unfinished chapters. 106 primary targets (3/99/4) and two linked SAQ entries remain, 108 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
 **Last completed chapter** — [Upper limb injuries](upperlimb.html) 16/16. Earlier chapters include [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 42 PDF 48 essay 1 [Intracapsular fracture of the neck of femur](lowerlimb.html#L1), p2-19-L1, index 257, reader 263, chapter position 1. Classification, aetiology, mechanism, features, diagnosis and management. Check the three addition markers and preserve S3B reuse of upperlimb.html#S2A. Retrospective review from thyroid pending.
+**Next** — Chapter 42 PDF 48 group 3A [Treatment of patellar fracture](lowerlimb.html#S3A), p2-19-S3A, index 260, reader 266, chapter position 4. Preserve S3B reuse of upperlimb.html#S2A. Verify muscle grading attribution at S3D. Review from thyroid remains pending.
 
 **Integration hold** — The manifest expects 367. The candidate imports 373 (18 LAQ, 342 SAQ, 13 VSAQ), 369 primary and four reuse entries. The unchanged index has 367 links to 363 destinations. Developer to reconcile six unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver and fractures), mixed order and the manifest before repinning. Preserve every existing route.
+
+## Lower limb injuries · chapter 42 · PDF 48–49 · first pass 3/10
+
+Primary entries in source order. No CQ, OR, internal split or vignette printed here. Reader depths are editorial, with distinct three-mark cores for both mixed short entries and classification available separately within the essay. Keep the historical categories visible in a mixed ordered view. All three independently drafted and checked against the two books with the limits below. Technical import passed for each. AI-assisted student revision notes — faculty review pending. Independent retrospective review and commercial rights review outstanding for each.
+
+|PDF · position · index · reader · anchor · UID|Scope, depth and exam evidence|Sections and clinical checks|
+|---|---|---|
+|48 · 1 · 257 · 263 [L1](lowerlimb.html#L1) p2-19-L1|LAQ 1 · 15 · ★★★★ tier 1. Level, Garden and Pauwels, causes, mechanism, presentation, diagnosis and care of intracapsular injuries. NTRUHS I Aug 2015 essay, NTRUHS Jul 2019 classification VSAQ, KNRUHS II May 2024 and Jun 2025 supplementary essays. Fifth topic occurrence Apr 2026 is an extracapsular complication MCQ only. No independent classification route.|SRB 6th ed., thromboprophylaxis in hip surgery, p. 236 (perioperative risk only). Bailey & Love 28th ed., Extremity trauma, intracapsular fractures, pp. 436–437. [ICMR treatment workflow, femoral neck fracture](https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645315_4_fracture_neck_of_femur.pdf), [NICE CG124, 2023 update](https://www.nice.org.uk/guidance/cg124/resources/hip-fracture-management-pdf-35109449902789), [Garden grades, 2020 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7345750/), [AO Surgery Reference, Pauwels grading](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/proximal-femur/femoral-neck-fracture-subcapital-displaced/definition)|
+|48 · 2 · 258 · 264 [S1](lowerlimb.html#S1) p2-19-S1|Short 1 · 7/core 3 · unstarred. Pelvic ring stability, haemorrhage, temporary support, imaging, urethral assessment and definitive care. No verified appearance in 2015–26. Retain source order.|SRB 6th ed., urethral injury, p. 1041 (associated injury). Bailey & Love 28th ed., Torso and pelvic trauma, pp. 383–385. [British Orthopaedic Association, pelvic fractures 2018](https://www.boa.ac.uk/resource/boast-3-pdf.html), [NICE NG37, 2022 update](https://www.nice.org.uk/guidance/ng37/resources/fracturescomplex-assessment-and-management-pdf-1837397402053), [NICE NG39, major trauma 2016](https://www.nice.org.uk/guidance/ng39/chapter/Recommendations), [American Urological Association, Urotrauma 2020](https://www.auanet.org/Documents/education/clinical-guidance/Urotrauma.pdf)|
+|48 · 3 · 259 · 265 [S2](lowerlimb.html#S2) p2-19-S2|Short 2 · 7/core 3 · ★★★ tier 3. Shaft classification, clinical and radiographic features then management. KNRUHS I Apr 2021 LAQ occurrence despite short group placement. Retain SAQ route and flag essay variant to developer.|SRB 6th ed., haemorrhage and estimation of blood loss, p. 114 (femoral bleeding). Bailey & Love 28th ed., Extremity trauma, adult and paediatric femoral shaft fractures, pp. 437, 441–442. [India, Ministry of Health and Family Welfare, orthopaedics, p. 56](https://clinicalestablishments.mohfw.gov.in/sites/default/files/standard-treatment-guidelines/8611.pdf#page=56), [AO Surgery Reference, femoral nailing](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/femoral-shaft/simple-transverse-distal-1-3-fractures/antegrade-nailing), [NICE NG37, open fracture care](https://www.nice.org.uk/guidance/ng37/chapter/Recommendations)|
+
+### Routing and verification
+
+- PDF 48 A1 cruciate ligaments, Apr 2021, pending after S4B. Verify category before insertion. PDF 49 A2 march fracture (Feb 2025, Jun 2025 supplementary) and A3 traumatic hip dislocation (May 2024 supplementary, Feb 2025) are MCQ only. Request a separate fact route, no UID assigned. Keep A2 distinct from S4B Jones fracture. No additions included in today's totals.
+- SRB covers operative thrombotic risk, pelvic urinary injury and concealed femoral blood loss. Fracture-specific care uses Bailey and the linked guidance. Review local arthroplasty selection, access to urgent imaging and haemorrhage control with faculty. Online versions checked 1 January 2027 where undated. Source SHA-256 rechecked — question list a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a, Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb.
+- Read-only revisions as tabulated. ENT advanced from e0f58d974a098cbfc38bd02e8cf89d2330994ed4 to 5cb68912fc43446668a82153ea1fb7d7bc95c795. No visible competing changes. Audit findings only. Existing page 28 and 6–7 summary labels retained for legacy hashes. Use current PDF 48 and imported marks for these three.
+- Scratch python3 review.py, narrow.py and draw.py checked lists, article balance, 320-wide text layout and SVG renders at 320 and 660. Reworked L1 phrasing and drawing leaders. No final nine-word matches in screened answer bodies against sampled pages or legacy chapter. Nested replacement criteria are separate bullets. Device testing, glass, dark mode, stylus, large fonts and annotation positions pending. Reflow may shift old ink or highlights despite stable IDs.
+- node quick.cjs and node check.cjs compare actual sources, parsePage and compile plus all 373 register rows. Three answers and one chapter reference body updated. Emphasis, diagrams, marks, IDs, legacy digests, order, categories, 47 groups, 367 index links, 363 destinations, 970 local links and four reuse routes checked.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, isolated NOTES_ROOT per fixture. NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test reader/app/{content,ent,notes-release}.test.cjs passed 12/12 on pinned release and 11/12 before and after (same Paper II 373 vs 367 inventory hold). node --test reader/app/content.test.cjs passed 5/5 both with pinned Paper I. Separate main d02f6489b676979e8aa37f87a232336c9beba363 fixture failed 5/5 on unrelated Paper I font-weight. No integration or release clearance.
 
 ## Upper limb injuries · chapter 41 · PDF 47–48 · first pass complete 16/16
 
@@ -1063,7 +1084,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix, rectum, hernia, peritoneum, biliary, liver, spleen, miscellaneous, operative, fractures, nerves and upper limb differ from this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|e0f58d974a098cbfc38bd02e8cf89d2330994ed4|Markup and tracking example only. Newer checkpoint reports 154 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|5cb68912fc43446668a82153ea1fb7d7bc95c795|Markup and tracking example only. Newer checkpoint reports 158 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1164,7 +1185,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |16|[fractures.html](fractures.html)|207–228 + unindexed A1|0/23/0|23|9|23|39 / 44–45|
 |17|[nerves.html](nerves.html)|229–240|0/12/0|12|4|12|40 / 46|
 |18|[upperlimb.html](upperlimb.html)|241–256|2/14/0|16|8|16|41 / 47–48|
-|19|[lowerlimb.html](lowerlimb.html)|257–266|1/9/0|9|5|0|42 / 48|
+|19|[lowerlimb.html](lowerlimb.html)|257–266|1/9/0|9|5|3|42 / 48–49|
 |20|[congenital.html](congenital.html)|267–270|0/4/0|4|3|0|43 / 49|
 |21|[boneinfection.html](boneinfection.html)|271–281|2/9/0|11|4|0|44 / 50|
 |22|[bonetumours.html](bonetumours.html)|282–287|1/5/0|6|4|0|45 / 51|
@@ -1541,9 +1562,9 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|257|1|1|L1|p2-19-L1|f1bdc9ecec72af70|LAQ|15|—|P|
-|258|2|2|S1|p2-19-S1|2ef9abdf5d12c98d|SAQ|6–7|—|P|
-|259|3|3|S2|p2-19-S2|16a1aa7718bfca37|SAQ|6–7|—|P|
+|257|1|1|L1|p2-19-L1|f1bdc9ecec72af70|LAQ|15|48 / 1 / L1|D|
+|258|2|2|S1|p2-19-S1|2ef9abdf5d12c98d|SAQ|7|48 / 2 / 1|D|
+|259|3|3|S2|p2-19-S2|16a1aa7718bfca37|SAQ|7|48 / 3 / 2|D|
 |260|4|4|S3A|p2-19-S3A|197598e660041707|SAQ|6–7|—|P|
 |261|5|5|S3B|p2-19-S3B|2242a78998d1417f|SAQ|6–7|—|R|
 |262|6|6|S3C|p2-19-S3C|ddb3ef0f0640d168|SAQ|6–7|—|P|
