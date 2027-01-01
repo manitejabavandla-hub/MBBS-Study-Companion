@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Neuro-Ophthalmology VSAQs 14–15 and Disorders of Ocular Motility SAQs 1–3
+
+Current checkpoint. 222/339 draft answers from 338 source questions, 117 remaining. 13 LAQs, 95 SAQs and 114 VSAQ group entries. 231 SVGs and 39 tables. Chapters 1–11 drafted. Chapter 12 has 3/12. Baseline 8e5ddd433d930ba372041cd2dcbe925bcc9f2707.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 26 controls numbering and categories. Ophthalmology-Coverage.csv indices 216–220 (zero-based) crosswalk only. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 11 V14 `oph-neuro-demyelination` | 13, 317–318 | 18, 858 | Three names only. NBK608607 for current demyelinating disease terminology. |
+| 11 V15 `oph-neuro-reflex` | 12, 304 | 19, 911–912 | AAPOS leucocoria referral guidance. Jun 2025 Suppl, Nov 2025 and Apr 2026 Suppl Part I KNRUHS are leucocoria cluster matches only. |
+| 12 S1 `oph-motility-amblyopia` | 14, 342–343 and 353 | 21, 953–959 and 969–970 | Definition, causes and treatment with three-mark core. Indian consensus PMC7003594 and AAO PMC10701408. Mixed cluster Jul/Aug 2017 and Jul 2018 NTRUHS, Nov 2020 Suppl and Apr 2026 Part II KNRUHS. |
+| 12 S2 `oph-motility-concomitant` | 14, 350–352 | 21, 954–959 and 967–969 | Clinical features and assessment. Jan 2015 NTRUHS features VSAQ retained as core under HAQ SAQ. PMC10117196 for neurological warning signs. |
+| 12 S3 `oph-motility-paralytic` | 14, 353–357 | 22, 997–1003 and 1017 | Feb 2018 NTRUHS SAQ. PMC8727561 for imaging, AAPOS for sixth nerve palsy. |
+
+Commercial review pending. Independent prose, six original diagrams and one table. No clearance claimed.
+
+Technical checks · Chapter 11 complete at 6 SAQs and 15 VSAQs against HAQ leaves 24–26. Chapter 12 starts with SAQs 1–3. Checked order, marks, reserved IDs, reference placement and HTML. Rendered 25 SVGs across both chapters at 350 px and inspected all six new figures. 234 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 222 distinct answers with all previous 217 objects unchanged. Read-only ENT model 4a4fce9d7660d1d2519f002fcf03f6e27130c9ea imported 135. Physical-device and release integration checks pending.
+
+Next **Chapter 12 SAQ 4 — Differentiation between paralytic and non-paralytic squint** (`oph-motility-comparison`, HAQ leaf 26).
+
 ## 1 January 2027 IST · Neuro-Ophthalmology VSAQs 9–13
 
-Current checkpoint. 217/339 draft answers from 338 source questions, 122 remaining. 13 LAQs, 92 SAQs and 112 VSAQ group entries. 225 SVGs and 38 tables. Chapters 1–10 drafted. Chapter 11 has 19/21. Baseline ca261989ae79b88da6c6849891be80cec209c8a5.
+Earlier checkpoint. 217/339 draft answers from 338 source questions, 122 remaining. 13 LAQs, 92 SAQs and 112 VSAQ group entries. 225 SVGs and 38 tables. Chapters 1–10 drafted. Chapter 11 has 19/21. Baseline ca261989ae79b88da6c6849891be80cec209c8a5.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 25–26 control the five three-mark questions. Ophthalmology-Coverage.csv indices 211–215 (zero-based) crosswalk only. V12 uses the reserved repeat ID to avoid a collision with the foundation answer. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
 
