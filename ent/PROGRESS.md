@@ -1,6 +1,15 @@
 # ENT theory • content/ent-theory
 
-30/60 draft chapters complete, 31 partial (4/11). 164/317 theory (8 L, 2 LS, 64 S, 87 V, 3 mixed LSV), 153 remaining. 6/9 facts, 170/326 covered, 14 SVG. Next 31 PDF 28 V1 T1 surgical options for chronic maxillary sinusitis, new VSAQ group.
+30/60 draft chapters complete, 31 partial (7/11). 167/317 theory (8 L, 2 LS, 64 S, 90 V, 3 mixed LSV), 150 remaining. 6/9 facts, 173/326 covered, 14 SVG. Next 31 PDF 28 V4 frontal mucocele *** T3, printed VSAQ with MCQ-only history.
+
+## 1 Jan 2027 • 31 ent-sinusitis V1–3
+- 6e8610674fde95857b79be9e8b865a51a008434a → 8c02baf192efcb950e29d725539d512c03eed0ca exact remote readback. Prior commit title mentioned V1 but HTML identical to fd9d50e and ledger ended at S4. Added three separate 3-mark VSAQs, no SVG or standalone facts. HAQ PDF 28 topic counts only, papers unverified. Printed/PDF pages below.
+- ent-maxillary-surgery T1 Feb 2017 NTRUHS, Apr 2026 supplementary I and II regular aggregated CRS. Dhingra 7 ch37 chronic maxillary disease 219/234, ch85–86 antrostomies 467,469/482,484. Logan Turner 11 ch6 FESS and dental disease 54–55/75–76. [AAO-HNSF adult CRS surgery 2025](https://doi.org/10.1002/ohn.1287).
+- ent-fess-principles T2 Jul/Aug 2017 NTRUHS and Jan 2024 SAQ cluster. D7 ch90 indications and technique 477–478/492–493, LT11 ch6 FESS 54–55/75–76. [AAO-HNSF 2025 KAS 1,2,9,10](https://www.entnet.org/wp-content/uploads/2025/05/CPG_SurgeCRS_SummaryGuide_V6.pdf).
+- ent-sinusitis-complications T2 NTRUHS Aug 2016, Feb 2018, Jul 2019 aggregate including orbital cellulitis. D7 ch38 complications 223–226/238–241, LT11 ch4 acute spread 35–39/56–60. [NICE NG79 2017 §1.1.9](https://www.nice.org.uk/guidance/ng79/chapter/Recommendations).
+- Medical self-check 3/3 surgical selection and emergency referral. Second scope and expression review 3/3, zero ten-word matches against extracted books. Faculty and commercial rights review pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage + fixture-font compile 08ca93d 15, 50892c0 45, base 164 → 167, prior parsed questions deep equal, new marks 3, references parsed. 198 unique HTML IDs, no broken fragments. node --test ent.test.cjs 4/4 twice. No expected annotation shifts or new importer needs. Root AGENTS.md and HANDOVER.md both refs and content ent/AGENTS.md 404. Chromium binary missing exit 127, narrow clipping, device, live and exhaustive link checks pending. Inventory and pin update outstanding.
+
 
 ## 1 Jan 2027 • 31 ent-sinusitis S4 ent-fess
 - c0387933cdac93a5db35558039852ff2b050cc98 → fd9d50e3a2b08293ea9c30cba612b5ea54d3ab68 exact remote readback. +1 SAQ 7, +0 SVG or facts. HAQ PDF 27 T2 **** Jul/Aug 2017 NTRUHS and Jan 2024 checklist only, papers unverified.
