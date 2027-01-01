@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-34/60 draft chapters complete. 182/317 theory (8 L, 2 LS, 67 S, 102 V, 3 mixed LSV), 135 remaining. 6/9 facts, 188/326 covered, 14 SVG. Next 35 PDF 30 V1 acute parotitis T0.
+35/60 draft chapters complete. 184/317 theory (8 L, 2 LS, 67 S, 104 V, 3 mixed LSV), 133 remaining. 6/9 facts, 190/326 covered, 14 SVG. Next 36 PDF 30 V1 clinical features of pleomorphic adenoma *** T0, inferred VSAQ.
+
+## 2 Jan 2027 • 35 ent-salivary-disorders complete 2/2
+- Base ca29901e774a9b0d72a8e49fc9f826ab2dff747a → e1d5aa91c1e6345a1689a5dc41bf561142e22b96 exact readback. HAQ PDF30, two 3-mark VSAQs. Printed/PDF below. Web checked 2 Jan.
+- ent-acute-parotitis V1 T0 no listed appearance. D7 ch45 mumps and suppurative parotitis 259–260/274–275, LT11 infectious sialadenitis 248/269. [CDC Jan 2025](https://www.cdc.gov/mumps/hcp/clinical-overview/) and [AFP Jun 2024](https://www.aafp.org/afp/2024/0600/salivary-gland-disorders).
+- ent-salivary-calculus V2 *** T3 checklist KNRUHS Jun 2025 Suppl MCQ9 only, original paper unverified. Preserve VSAQ including treatment, no extra fact. D7 ch45 calculi 260–261/275–276, LT11 ductal diseases 247–248/268–269. [AFP Jun 2024](https://www.aafp.org/afp/2024/0600/salivary-gland-disorders).
+- Clinical self-review 2/2 suppuration vs viral disease, escalation, stone site and gland preservation. Scope and originality review 2/2, no exact ten-word matches in either extract. Indian protocol, faculty and rights review pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage + fixture-font compile 08ca93d 15, pin 3a0c8d5 167, baseline 182 → 184, prior chapters deep equal. node --test ent.test.cjs 4/4 before and after. 219 unique IDs, internal fragments resolved, new marks and anchors agree. No new SVG, importer changes or expected annotation shifts. Playwright launch failed and /usr/lib/chromium/chromium missing. Narrow views, clipping, full reader and end-to-end links untested. AGENTS.md, ent/AGENTS.md and HANDOVER.md 404 on both branches.
 
 ## 2 Jan 2027 • 34 ent-oral-tumours complete 4/4
 - Base 68e67eee864fd6bf2196a1668e651cf4ad3d0491 → V1–2 b9cd8c38b900dcbfbb3e5b95c7c076e201f256ac → V3–4 a23a8c6b3fbdb45a802248d2c4c258b293603b2d. Both exact readbacks. HAQ PDF29–30 VSAQ 3 each. Checklist only, original papers unverified. Printed/PDF pages, web checked 2 Jan.
