@@ -1,6 +1,14 @@
 # ENT theory • content/ent-theory
 
-36/60 draft chapters complete. 185/317 theory (8 L, 2 LS, 67 S, 105 V, 3 mixed LSV), 132 remaining. 6/9 facts, 191/326 covered, 14 SVG. Next 37 PDF 30 S1 Waldeyer’s ring and importance *** T2, then A1 deglutition.
+36/60 draft chapters complete, 37 in progress. 188/317 theory (8 L, 2 LS, 69 S, 106 V, 3 mixed LSV), 129 remaining. 6/9 facts, 194/326 covered, 14 SVG. Next 37 PDF 31 V2 Waldeyer’s ring *** T2 separate 3-mark answer, then V3 MCQ-only fossa of Rosenmüller, V4 and V5.
+
+## 2 Jan 2027 • 37 ent-pharynx-anatomy 3/7 entries
+Base 4195541abcbb4e41ba32cf45a570d0e29a077073 → d9fa303d5ce96c81106791af72589785dc0f33af verified exact. +3 theory, no new facts or diagrams. HAQ PDF 30, marks inferred, KNRUHS checklist only, papers unverified. Dhingra 7 and Logan Turner 11 printed/PDF. Supplementary reviews checked 2 Jan, no treatment recommendations or guideline thresholds, no Indian guideline verified.
+- S1 ent-waldeyer-ring-importance 7 *** T2 Jun 2025 Suppl component and Apr 2026 Suppl I standalone aggregate. D47 ring, tubal tonsil and defence 269–272/284–287, LT56 introduction 533/554. [IQWiG tonsils](https://www.ncbi.nlm.nih.gov/sites/books/NBK279406/).
+- Added SAQ A1 ent-deglutition 7 T3 Nov 2025. D67 swallowing stages 385–386/400–401, LT37 physiology 340/361. [ALA airway protection](https://alahns.org/wp-content/uploads/CLC/6-Physiology-of-Swallowing-and-Airway-Protection.pdf).
+- V1 ent-killian-dehiscence 3 *** T3 Nov 2025 Zenker MCQ cluster only, zero named occurrences. D47 weak interval 269/284 and D54 pouch 310/325, LT37 pouch 345/366. [Zenker review](https://www.giejournal.org/article/S1542-3565%2813%2901323-2/fulltext).
+- Clinical self-review twice for anatomy, immune function, airway sequence and pouch mechanism. Scope and independent wording reviewed twice, Python regex ten-word comparison against selected book pages clear. Faculty, rights and external link availability review pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage + fixture-font compile historical 08ca93d 15, current 3a0c8d5 167, baseline 185 → 188. Prior parsed chapters deep equal, marks 7/7/3, 225 unique IDs, fragments resolved. node --test ent.test.cjs 4/4 before and after. No expected annotation shifts or importer changes. Chromium missing /usr/lib/chromium/chromium, narrow clipping and full integration untested. AGENTS.md, ent/AGENTS.md and HANDOVER.md 404 both branches.
 
 ## 2 Jan 2027 • 36 ent-salivary-neoplasms complete 1/1
 - Base ff66ae71cdb369cd771df4d1598b3c881594f9d3 → 50b0b28f1b11bff048b4156d0b06f072aea49274 verified exact. HAQ PDF 30 V1 ent-pleomorphic-adenoma-features *** T0 inferred VSAQ 3 marks, checklist reports no appearance 2015–26, no paper verified. +1 theory, no fact or diagram.
