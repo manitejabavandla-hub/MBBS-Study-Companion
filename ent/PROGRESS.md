@@ -1,6 +1,14 @@
 # ENT theory • content/ent-theory
 
-29/60 draft chapters complete. 158/317 theory (8 L, 2 LS, 60 S, 85 V, 3 mixed LSV), 159 remaining. 6/9 facts, 164/326 covered, 14 SVG. Next 30 Anatomy and Physiology of Paranasal Sinuses PDF 27 V1 anatomy and functions, printed 5 marks. Keep checklist VSAQ despite paper SAQ note and check reader support.
+30/60 draft chapters complete. 160/317 theory (8 L, 2 LS, 60 S, 87 V, 3 mixed LSV), 157 remaining. 6/9 facts, 166/326 covered, 14 SVG. Next 31 PDF 27 S1 acute maxillary sinusitis, aetiopathology, features, investigations and treatment.
+
+## 1 Jan 2027 • 30 ent-pns-anatomy complete
+- 5cb68912fc43446668a82153ea1fb7d7bc95c795 → bec61c9ae17534f0f2035326d203a60967b213b2 exact readback. +2 V, no facts or SVG. Library ENT-HAQ-12Year(3).pdf p27. Both T3 ×1 component only, July 2019 NTRUHS surgical anatomy SAQ per checklist, original unverified. Neither functions nor isolated sphenoid confirmed as asked.
+- Dhingra 7 ch35 and Logan Turner 11 ch1 printed/PDF pages. Anatomy only, no treatment guideline applicable. Online checks 1 Jan 2027.
+- V1 ent-pns-drainage-functions 5 D209–212/224–227 sinus openings and clearance, LT6–8,10–12/27–29,31–33 drainage and mucociliary physiology. [NLM MeSH](https://www.ncbi.nlm.nih.gov/mesh/68010256).
+- V2 ent-sphenoid-relations 3 D210–211/225–226 and LT8/29 sphenoid relations. [Septations study 2009](https://pubmed.ncbi.nlm.nih.gov/19655331/).
+- Both reviewed for anatomy, drainage and surgical relevance, then scope, marks and independent expression. Zero normalised ten-word matches against extracted books. Faculty and rights review pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18. Root AGENTS.md and HANDOVER.md both branches and ent/AGENTS.md 404. node check.cjs parsePage + compile with fixture font/licence historical 08ca93d 15, release 50892c0 45, baseline 158, candidate 160. Prior 29 chapters deep equal, IDs unique and match anchors, local links resolve, 30 refs. VSAQ 5/3 preserved without importer change. No existing annotation shifts expected. node --test ent.test.cjs twice 4/4 each (fixture tests). Chromium binary missing, narrow views, clipping, print and full external links untested. Release inventory and pin remain behind.
 
 ## 1 Jan 2027 • 29 ent-facial-trauma complete
 - e0f58d974a098cbfc38bd02e8cf89d2330994ed4 → 9d3147107789a3232e431b4566e778d0d96a194b S1–2 → 7c64a2ee3a3da065fb22e7955460ba4357b814db V1–2. Both read back exactly. +4 theory, no facts or SVG.
