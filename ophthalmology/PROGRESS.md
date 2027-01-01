@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Eyelids VSAQs 5–7 and Lacrimal Apparatus LAQ 1 and SAQ 1
+
+Current checkpoint. 247/339 draft answers from 338 source questions, 92 remaining. 14 LAQs, 104 SAQs and 129 VSAQ group entries. 256 SVGs and 45 tables. Chapters 1–13 drafted, including all 14 eyelid answers. Chapter 14 has 2/11. Baseline dcebd3823d0912d9c808b7fe201ce9d0557c7796. Run 01faf731-ddc4-8327-87d8-fd09e0238615.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 28–29 control sequence and categories. Ophthalmology-Coverage.csv indices 241–245 (zero-based) crosswalk only. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Historical clusters do not change separate VSAQ targets.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 28 V5 `oph-lid-lagophthalmos-vsaq-1` | 15, 378 | 23, 1066–1067 | Aetiology and management. Nov 2020 Suppl KNRUHS SAQ cluster. EyeWiki exposure keratopathy for corneal protection. |
+| 28 V6 `oph-lid-ptosis-vsaq-1` | 15, 378–382 | 23, 1067–1081 | Separate short note. NTRUHS mixed cluster Feb 2016, Feb 2017 and Nov 2020 Suppl. AAPOS and PMC8727561 for amblyopia and urgent assessment. |
+| 28 V7 `oph-lid-horner` | 13, 317 and 15, 379 | 23, 1080 and 26, 1213 | Signs only. Nov 2025 KNRUHS MCQ association. PMC5398733 for anisocoria and lid signs. |
+| 29 L1 `oph-lacrimal-chronic` | 16, 393–396 | 24, 1110–1113, 1118, 1121–1124 | A–D preserved. Feb 2017 NTRUHS, Nov 2020 Suppl and Jan 2024 KNRUHS, Apr 2026 Part II KNRUHS SAQ in cluster. PMC9907295 for ROPLAS sensitivity, EyeWiki and NBK470565 for acute care, PMC3729489, PMC6583760 and PMC11732574 for surgery. |
+| 29 S1 `oph-lacrimal-anatomy` | 16, 386–388 | 24, 1102–1103 | Gland, drainage anatomy and pump. MCQ associations only. |
+
+Commercial review pending. Independent text, five original illustrations and flowcharts, one comparison table. No clearance claimed.
+
+Technical checks passed. Full Chapter 13 and opening Chapter 14 order, marks, IDs, references and HTML checked. Rendered 18 SVGs across these chapters and inspected the five additions. Isolated reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 247 unique questions with all 242 prior records unchanged. ENT model e0f58d974a098cbfc38bd02e8cf89d2330994ed4 imported 154. Device, Apple Pencil and release integration checks pending. No deployment.
+
+Next · Chapter 14 SAQ 2 · Dry eye — causes, diagnosis and management · `oph-lacrimal-dry-eye` · HAQ leaf 29.
+
 ## 1 January 2027 IST · Diseases of Eyelids SAQ 7 and VSAQs 1–4
 
-Current checkpoint. 242/339 draft answers from 338 source questions, 97 remaining. 13 LAQs, 103 SAQs and 126 VSAQ group entries. 251 SVGs and 44 tables. Chapters 1–12 drafted. Chapter 13 has 11/14. Baseline cc906d08d8656299d305616605416bd3f6edcb38.
+Earlier checkpoint. 242/339 draft answers from 338 source questions, 97 remaining. 13 LAQs, 103 SAQs and 126 VSAQ group entries. 251 SVGs and 44 tables. Chapters 1–12 drafted. Chapter 13 has 11/14. Baseline cc906d08d8656299d305616605416bd3f6edcb38.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 28 controls numbering and category. Ophthalmology-Coverage.csv indices 236–240 (zero-based) crosswalk only. V1 and V3 use the reserved repeat IDs to preserve separate SAQs. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
 
