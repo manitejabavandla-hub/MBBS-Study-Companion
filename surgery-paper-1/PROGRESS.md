@@ -2,7 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 1 January 2027 · Chapter 22 complete
+## Current checkpoint · 1 January 2027 · Chapter 23 and numbered inventory complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 6a9f6ecb9bb0ad2fee7d128b623152fea5604e23 verified remotely. Parent, reader, main, ENT and audit respectively ef43e9f8b5f0a9bf462fb15a4b31b1a002180445, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, e4da9f21fcc69c9bc737791f8862f5ad0df0a327, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Manifest c89b568e0f3d387128fe0fa22debcb6db17fc8aa, production unchecked.
+
+- 23/23 numbered chapters (+1). 179/179 imported answers (+5 SAQs and 2 VSAQs, 15 LAQs, 115 SAQs, 49 VSAQs). All 176 originals replaced. Three additions authored. 11 supplemental rows held separately, ten lack a specific category and one is MCQ only. +2 SVG and 2 HTML figures, +2 tables. Direct recount corrects prior figure undercount to 36 SVG, 95 other figures, 36 tables.
+- Surgery HAQ PDF 24. Dates compilation only. S = SRB’s Manual of Surgery 6th ch 27, B = Bailey & Love’s Short Practice of Surgery 28th CRC 2023. Printed (PDF).
+- p1-23-saq1a D extradural S1081–82 (1093–94), B365–66 (386–87). July 2019 SAQ. Brain Trauma Foundation surgical thresholds.
+- p1-23-saq1b D subdural S1082–83 (1094–95), B366–67 (387–88). Separate, no independent date. Acute thresholds distinguished from chronic drainage.
+- p1-23-vsaq2 D depressed fracture S1084 (1096) B365 (386). May 2024 supplementary only related CT MCQ.
+- p1-23-vsaq3 D Pott’s puffy tumour S1086 (1098) B708 (729) and 2025 consensus. No verified date.
+- p1-23-saq4 D Glasgow Coma Scale S1079 (1091), B357,363 (378,384). Official aid. Keep 6 / 3 with score table core. July 2016 I and Jan 2019 II VSAQs.
+- p1-23-saq5 D lucid interval S1081 (1093) B361,365–366 (382,386–387). July 2019 component only.
+- p1-23-saq6 D complications S1078,1080–81 (1090,1092–93) B365–368 (386–389). Jan 2015 VSAQ variant. Preserve SAQ label, explicit 7 as for other 6–7 entries.
+- Guidance checked 1 January 2027
+https://braintrauma.org/coma/guidelines/surgical
+https://www.nice.org.uk/guidance/ng232/resources/imaging-algorithm-pdf-13061125549
+https://www.glasgowcomascale.org/downloads/GCS-Assessment-Aid-English.pdf
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12423165/
+- python build40, node inventory40.cjs and node format40.cjs passed. Exploratory v40 list assertion flagged p1-05-vsaq3, a valid matched comparison table. All 179 current ledger IDs checked separately from arrow aliases, unique anchors, UIDs and title keys, 176 pinned identities preserved, 23 reference articles. 178 answers contain lists. Only long plain answer paragraph retained is a causal arrow sequence in p1-06-laq1. Formatting only p1-06-saq15 split two sentences into bullets, wording unchanged, excluded from completion counts. HAQ order restored, reader groups by category. First shock heading and 493 href occurrences retained.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs 12/12. NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs 9/9.
+- PyMuPDF light 300px diagrams checked. Devices, themes and annotation offsets untested. AI-assisted student revision notes — faculty review pending. Commercial review and integration pending. Stop rewriting D entries. Next reconcile supplemental U only, starting trauma airway PDF 6 MCQ, then PDF 10 A1. Developer support required for MCQ and unassigned entries without inferred marks unless independent category evidence resolves them.
+
+## Historical checkpoint · 1 January 2027 · Chapter 22 complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 0fdb042691480975dde490ff1171722d7b7e5b35 verified remotely. Parent, reader, main, ENT and audit respectively e06af3d798dc6b2488eadd2b7da4be8e1166ad3c, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 7fca6b85982711a9d686b45d4ec5c548c39f47a3, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Manifest c89b568e0f3d387128fe0fa22debcb6db17fc8aa, production unchecked.
 
@@ -1319,10 +1341,10 @@ new|surg1-thoracic-trauma-imaging|surg1-thoracic-trauma-imaging|11ae2e51925f308e
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-23-saq1a|p1-ch23-p1-23-saq1a|3298df24f0f90daf|SAQ 6–7|24 · 1 · SV|T2 / 3|Extradural haematoma — Separate A and B|H
-2|p1-23-saq1b|p1-ch23-p1-23-saq1b|6e2c4da1157fae06|SAQ 6–7|24 · 1 · SV|T2 / 3|Subdural haematoma — Separate A and B|H
-6|p1-23-vsaq2|p1-ch23-p1-23-vsaq2|89d5d2c0b7efe615|VSAQ 3|24 · 2 · SV|T3 / 0|Depressed skull fracture|H
-7|p1-23-vsaq3|p1-ch23-p1-23-vsaq3|8ad8661cdd7f48f4|VSAQ 3|24 · 3 · SV|N / 0|Pott’s puffy tumour|H
-3|p1-23-saq4|p1-ch23-p1-23-saq4|286bb82c447a3c49|SAQ 6 / 3|24 · 4 · SV|T2 / 4|Glasgow Coma Scale (GCS)|H
-4|p1-23-saq5|p1-ch23-p1-23-saq5|c9d9e9b12f69b6b9|SAQ 6–7|24 · 5 · SV|T3 / 0|Lucid interval|H
-5|p1-23-saq6|p1-ch23-p1-23-saq6|7b56b7a0104c9a0f|SAQ 6–7|24 · 6 · SV|T2 / 0|Complications of head injury|H
+1|p1-23-saq1a|p1-ch23-p1-23-saq1a|3298df24f0f90daf|SAQ 6–7|24 · 1 · SV|T2 / 3|Extradural haematoma — Separate A and B|D
+2|p1-23-saq1b|p1-ch23-p1-23-saq1b|6e2c4da1157fae06|SAQ 6–7|24 · 1 · SV|T2 / 3|Subdural haematoma — Separate A and B|D
+6|p1-23-vsaq2|p1-ch23-p1-23-vsaq2|89d5d2c0b7efe615|VSAQ 3|24 · 2 · SV|T3 / 0|Depressed skull fracture|D
+7|p1-23-vsaq3|p1-ch23-p1-23-vsaq3|8ad8661cdd7f48f4|VSAQ 3|24 · 3 · SV|N / 0|Pott’s puffy tumour|D
+3|p1-23-saq4|p1-ch23-p1-23-saq4|286bb82c447a3c49|SAQ 6 / 3|24 · 4 · SV|T2 / 4|Glasgow Coma Scale (GCS)|D
+4|p1-23-saq5|p1-ch23-p1-23-saq5|c9d9e9b12f69b6b9|SAQ 6–7|24 · 5 · SV|T3 / 0|Lucid interval|D
+5|p1-23-saq6|p1-ch23-p1-23-saq6|7b56b7a0104c9a0f|SAQ 6–7|24 · 6 · SV|T2 / 0|Complications of head injury|D
