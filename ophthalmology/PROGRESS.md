@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 2 January 2027 IST · Community Ophthalmology VSAQs 2–6
+
+Current checkpoint. 307/339 draft answers from 338 source questions, 32 remaining. 14 LAQs, 121 SAQs and 172 VSAQ group entries. 296 SVGs and 52 tables. Chapters 1–19 drafted. Chapter 20 has 6/9. Baseline 6cb9015c6e08a5bc93aa7439eb508451fcd99941. Run f10246c7-1918-8323-8bd2-a703a03ab4d0.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 36 controls order, numbering and marks. Ophthalmology-Coverage.csv indices 301–305 (zero-based) crosswalk only. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| V2 `oph-public-vision-2020` | 478–480, 483–484 | 1386–1390 | Jul 2019 NTRUHS. Historical objectives, global priorities and Indian additions. WHO Africa compendium. |
+| V3 `oph-cornea-eye-bank-vsaq-1` | 137, 487–488 | 515–516 | Printed 3/5 marks, three-mark core and SAQ extension. Jul/Aug 2017 and Jul 2018 NTRUHS, Jun 2025 Suppl and Apr 2026 Part II KNRUHS cluster. Preservation SAQ Jul 2018. Storage checks PMC11338426, PMC8292647 and PMC7154193. |
+| V4 `oph-public-permanent` | 477–478, 484 | 1379, 1396 | Irreversible bilateral damage by site. No independent year assigned. |
+| V5 `oph-public-preventable` | 476, 479, 485 | 1377, 1384, 1396–1397 | Preventable causes distinguished from curable blindness. WHO vision impairment fact sheet. No independent year assigned. |
+| V6 `oph-public-trachoma` | 479, 483 | 1402 | WHO India 8 October 2024 and SAFE guidance. Apr 2026 Part II KNRUHS MCQ concerned treatment only. No independent programme year assigned. |
+
+Commercial review pending. Independent wording and three original diagrams. No clearance claimed.
+
+Technical checks passed. Chapter 20 sequence through V6, marks, reserved IDs, references, HTML and SVG rendering verified. 327 unique HTML IDs. Isolated reader 32dd4d6c6257cf4df44334f56e418d089e596b1b imported 307 unique questions with all 302 earlier records unchanged. Read-only ENT model ff66ae71cdb369cd771df4d1598b3c881594f9d3 imported 184. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next — Chapter 20 Community Ophthalmology, VSAQ 7, National program for control of blindness - Objectives, `oph-public-npcbvi`. HAQ leaf 36. Retain VSAQ position and cover Nov 2020 Suppl NTRUHS SAQ association.
+
 ## 2 January 2027 IST · Systemic and Community Ophthalmology
 
-Current checkpoint. 302/339 draft answers from 338 source questions, 37 remaining. 14 LAQs, 121 SAQs and 167 VSAQ group entries. 293 SVGs and 52 tables. Chapters 1–19 drafted. Chapter 20 has 1/9. Baseline a54f6d1b71790a81ef9f2bd1ee54226241f66040. Run 9e76e8c3-d6fc-8323-bb07-43e4120ad8b4.
+Earlier checkpoint. 302/339 draft answers from 338 source questions, 37 remaining. 14 LAQs, 121 SAQs and 167 VSAQ group entries. 293 SVGs and 52 tables. Chapters 1–19 drafted. Chapter 20 has 1/9. Baseline a54f6d1b71790a81ef9f2bd1ee54226241f66040. Run 9e76e8c3-d6fc-8323-bb07-43e4120ad8b4.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 35–36 control order and categories. Ophthalmology-Coverage.csv indices 296–300 (zero-based) crosswalk only. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
 
