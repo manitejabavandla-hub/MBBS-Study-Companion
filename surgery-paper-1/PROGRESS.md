@@ -2,7 +2,21 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 1 January 2027 · Chapter 21 Q4–7
+## Current checkpoint · 1 January 2027 · Chapter 21 Q8
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 19965dcf8e8bcc8f8fb982c02f97f8faac9a8c33 verified remotely. Parent, reader, main, ENT and audit respectively 009725ba5a86db5058514644a65477de473105d0, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, f5acd1080edfc5d3de8d38a1cfe7e1570fcd704b, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Manifest c89b568e0f3d387128fe0fa22debcb6db17fc8aa, production unchecked.
+
+- 20/23 chapters, +0. 160/178 (+1 LAQ, 15/15 LAQs, 105/115 SAQs, 40/48 VSAQs). 158/176 originals replaced, 18 left. Two additions authored, 12 unresolved. +2 HTML charts and one table, totals 90 HTML figures, 32 SVG and 34 tables. Point-wise, no repeat credit for 16 formatting passes.
+- p1-21-laq8 D · HAQ PDF 23 combined heading, explicit 15 / 6 retained on one LAQ. A classification then B aetiopathology, clinical features, diagnosis and treatment. Jan 2024 Paper II MCQ only per compilation, no theory year assigned.
+- SRB’s Manual of Surgery 6th ch 26 printed 1071–1074 (PDF 1083–1086) spread, markers and high orchidectomy. Bailey & Love’s Short Practice of Surgery 28th CRC 2023 ch 86 printed 1569–1572 (PDF 1590–1593) pathology through management. Updated spermatocytic terminology and stage I surveillance preference. Checked 1 January 2027 against WHO 2022 overview and online EAU guidance.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC9544657/
+https://uroweb.org/guidelines/testicular-cancer/chapter/diagnostic-evaluation
+https://uroweb.org/guidelines/testicular-cancer/chapter/disease-management
+- python build36 and node v36.cjs passed, no nine-word match to old answer after revision. All 176 pinned and 178 parent identities preserved, other 177 answer texts unchanged, links, marks, order, references and figures checked. First shock heading unchanged. Reader grouping separates marks categories.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs 12/12. NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs 9/9.
+- Device rendering, themes and annotation offsets untested. AI-assisted student revision notes — faculty review pending. Commercial review and integration pending. Next p1-21-saq9 Fournier’s gangrene PDF 23.
+
+## Historical checkpoint · 1 January 2027 · Chapter 21 Q4–7
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · e7785492834a65e81eb3cb5cd96a8b6564e03669 verified remotely. Parent, reader, main, ENT and audit respectively f9f995d3abf3d9f7bf4a6c81b5a4051a50b9fee9, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, dc6548580ba41b10824298fe6fd0d6b728fa20b1, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production check.
 
@@ -1225,7 +1239,7 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 7|p1-21-saq5b|p1-ch21-p1-21-saq5b|5ef2f774cba46aac|SAQ 6–7|22 · 5 · SV|T2 / 3|Ectopic testis — A complications 3m, B separate|D
 8|p1-21-saq6|p1-ch21-p1-21-saq6|53ae1a6d54f8c39f|SAQ 6–7|22 · 6 · SV|N / 4|Varicocele|D
 9|p1-21-saq7|p1-ch21-p1-21-saq7|964b6a37e187cad4|SAQ 6–7|23 · 7 · SV|T2 / 4|Torsion testis|D
-1|p1-21-laq8|p1-ch21-p1-21-laq8|4a13ded632727495|LAQ 15 / 6|23 · 8 · SV|T3 / 4|Classify testicular tumours. Seminoma — aetiopathology, features, diagnosis and treatment — Groups then seminoma pathology, findings, diagnosis and care|H
+1|p1-21-laq8|p1-ch21-p1-21-laq8|4a13ded632727495|LAQ 15 / 6|23 · 8 · SV|T3 / 4|Classify testicular tumours. Seminoma — aetiopathology, features, diagnosis and treatment — Groups then seminoma pathology, findings, diagnosis and care|D
 10|p1-21-saq9|p1-ch21-p1-21-saq9|4db6cca7715399a6|SAQ 6–7|23 · 9 · SV|T2 / 0|Fournier’s gangrene|H
 11|p1-21-saq10|p1-ch21-p1-21-saq10|053af2a705ae13e3|SAQ 6–7|23 · 10 · SV|T3 / 4|Acute epididymo-orchitis|H
 13|p1-21-vsaq11|p1-ch21-p1-21-vsaq11|b24f7ccd54b5bd0a|VSAQ 3|23 · 11 · SV|T3 / 3|Circumcision — indications — Indications|H
