@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-25/60 draft chapters complete. 135/317 theory (5 L, 2 LS, 50 S, 75 V, 3 mixed LSV), 182 remaining. 6/9 facts, 141/326 covered, 13 SVG. Next 26 PDF 24 S1 vasomotor rhinitis **** T2 aetiology, clinical features and management.
+26/60 draft chapters complete. 137/317 theory (5 L, 2 LS, 52 S, 75 V, 3 mixed LSV), 180 remaining. 6/9 facts, 143/326 covered, 13 SVG. Next 27 PDF 24 L1 nasal polyposis T2 **** aetiopathogenesis, clinical features and management 5+5+5.
+
+## 1 Jan 2027 • 26 ent-nonallergic-rhinitis complete 2/2
+- 4a4fce9d7660d1d2519f002fcf03f6e27130c9ea → 10ef19e96d06e83ca46ae0947699c21cc370039a HTML blob ecd9926968ac701ebe9e54fdb56be6ceaebebee7 exact readback. +2 S7, no new facts or diagrams. Latest Library ENT-HAQ-12Year(3).pdf p24. Checklist associations only, original papers unverified. Printed/PDF pages below.
+- S1 ent-vasomotor-rhinitis **** T2 KNRUHS Apr 2026 Suppl I differential and Apr II MCQ stem, neither standalone. Dhingra 7 ch31 VMR mechanism, signs and treatment 191/206. Logan Turner 11 ch8 medical therapy 73/94 supportive only for rhinorrhoea. [AFP 2018](https://www.aafp.org/afp/2018/0801/p171) and [Rhinitis 2020](https://college.acaai.org/sites/default/files/Resources/rhinitis_2020-a_practice_parameter_update.pdf).
+- S2 ent-rhinitis-medicamentosa **** T3 Apr 2026 Suppl I obstruction component, zero named, Apr II distractor excluded. D ch31 other forms item 2 191/206, L ch8 decongestants 73–74/94–95. Rhinitis 2020 above and [UK MHRA May 2026](https://assets.publishing.service.gov.uk/media/6a180bad65bc5f798327f44b/MHRA_Safety_Roundup_-_May_2026.pdf#page=4) for five-day ceiling over older text, Indian label not independently verified.
+- Medical self-review 2/2, second scope, safety, expression and rights check 2/2. Faculty and publication clearance pending. No new category or expected annotation shift. References inline and here only.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs isolated parsePage + compile (fixture font/licence) historical 08ca93d3 15, pin 50892c08 45 exact inventory, baseline 135 → 137. Prior parsed chapters deep equal, ordered IDs and marks 7/7, unique IDs, local fragments resolve, 26 reference groups. node --test ent.test.cjs 4/4 both fixture runs. Release inventory still gated. Root and ent AGENTS.md and HANDOVER.md plus root INSTRUCTIONS.md 404. Chromium binary missing, exit 127. Narrow layout, clipping, exhaustive external links, live reader and retrospective audit pending.
 
 ## 1 Jan 2027 • 25 ent-allergic-rhinitis complete 3/3
 - 4b437742cfb3f670a7ed65d12f441bd9afaae3c9 → 1c63e73ca39dd2997b859d90d19c14e629d0b330 (+3 S7, no added SVG or facts), exact HTML readback. Latest supplied Library files, version tokens unavailable. ENT-HAQ-12Year(3).pdf p23, checklist only. No independent PYQ verification. Dhingra 7 ch 30 and Logan Turner 11 ch 8 printed/PDF.
