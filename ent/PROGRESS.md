@@ -1,6 +1,16 @@
 # ENT theory • content/ent-theory
 
-22/60 draft chapters complete. 124/317 theory (5 L, 2 LS, 41 S, 73 V, 3 mixed LSV), 193 remaining. 6/9 facts, 130/326 covered, 13 SVG. Next 23 PDF 22 S1 rhinoscleroma *** T2.
+23/60 draft chapters complete. 128/317 theory (5 L, 2 LS, 44 S, 74 V, 3 mixed LSV), 189 remaining. 6/9 facts, 134/326 covered, 13 SVG. Next 24 PDF 23 S1 rhinolith *** T2.
+
+## 1 Jan 2027 • 23 ent-nasal-granulomas complete 4/4
+- content/ent-theory dc6548580ba41b10824298fe6fd0d6b728fa20b1 → b7ed0b18d97f0f4447f6568bd42e3baa84419c9f (+3 S, 127) → 1b00de8702a9511021a96fbdb00b3478e95b3022 (+1 V, 128). Both content readbacks exact. No added facts or diagrams. Six existing asides retained.
+- Latest Library materialisations, no version tokens returned. ENT-HAQ-12Year(3).pdf p22. Checklist provenance only, original papers unverified. All S *** 7 marks, added V 3. D = Dhingra 7 ch 28, L = Logan Turner 11. Pages printed/PDF.
+- S1 ent-rhinoscleroma T2 NTRUHS Feb 2018 SAQ, Jul 2019 VSAQ. D rhinoscleroma 175–176/190–191, L ch 15 rhinoscleroma 132–134/153–155. [Ciprofloxacin case evidence](https://pubmed.ncbi.nlm.nih.gov/7630299/), no fixed regimen asserted.
+- S2 ent-mucormycosis T3 NTRUHS Feb 2016 fungal rhinosinusitis component, Apr 2026 Part II MCQ 3 option only, no extra target. D mucormycosis 178/193, L ch 70 invasive fungal sinusitis imaging 672/693. [ECMM/MSGERC 2019](https://doi.org/10.1016/S1473-3099(19)30312-3), [Kerala ROCM 2021](https://dhs.kerala.gov.in/wp-content/uploads/2021/05/Guidelines-Mucormycosis-management.pdf). Reviewed urgency, formulation, CNS dose and debridement.
+- S3 ent-rhinosporidiosis T1 NTRUHS Aug 2016 SAQ, KNRUHS Jun 2025 supplementary SAQ and Nov 2025 VSAQ. D rhinosporidiosis 177–178/192–193, L ch 15 same 135/156. [Raipur surgical series](https://pmc.ncbi.nlm.nih.gov/articles/PMC12105778/).
+- VA1 ent-nasal-lupus-vulgaris added T3 KNRUHS Nov 2020 supplementary. D lupus vulgaris 176/191, L nasal tuberculosis 47/68. [DermNet cutaneous TB](https://dermnetnz.org/topics/cutaneous-tuberculosis). No dedicated current Indian guidance verified for S1, S3 or VA1.
+- Academic self-check 4/4, second omissions, safety and originality pass 4/4. Faculty, rights and release approval pending. No external media. No new importer categories. Prior mixed filter issue remains.
+- Reader dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 isolated node check.cjs old pin base then base batch and base candidate (parsePage + compile, fixture font/licence). Historical 08ca93d3 15, pin 50892c08 45 matches release inventory, base 124 → 127 → 128. All 22 prior parsed chapters deep equal. Unique IDs, fragments, references, order and marks passed. Append only, no prior annotation shifts expected. node --test app/ent.test.cjs 4/4 all three runs. Developer pin and inventory review required. AGENTS.md, ent/AGENTS.md, HANDOVER.md, ent/HANDOVER.md and INSTRUCTIONS.md 404 on content. Chromium launcher missing /usr/lib/chromium/chromium. Narrow rendering, clipping, print, full external link and handover audits pending.
 
 ## 1 Jan 2027 • 22 ent-acute-chronic-rhinitis complete 3/3
 - fa0e8e023d8a8f3022f9f12e8cc504e667f0fa9a → 5a664e42669a61a06cd2a5ed1ac115bc5cbbaec6 (+3 theory, no facts or SVG, blob eef278df4b4c24f7a495d676f14ca9afe58cbcd9, exact readback). Latest supplied Library IDs as assigned, revision tokens unavailable. HAQ 50-page PDF p22 mixed LAQ/SAQ/VSAQ group, all ****. Checklist only, papers unverified. Book locators printed/PDF.
