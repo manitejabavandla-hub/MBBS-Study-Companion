@@ -2,7 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 1 January 2027 · Chapter 21 Q1, both Q2 entries and Q3
+## Current checkpoint · 1 January 2027 · Chapter 21 Q4–7
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · e7785492834a65e81eb3cb5cd96a8b6564e03669 verified remotely. Parent, reader, main, ENT and audit respectively f9f995d3abf3d9f7bf4a6c81b5a4051a50b9fee9, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, dc6548580ba41b10824298fe6fd0d6b728fa20b1, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production check.
+
+- 20/23 chapters complete, three unfinished. +0 chapters, +4 SAQs and 1 VSAQ, three HTML charts, one SVG and one table. 159/178 (14/15 LAQ, 105/115 SAQ, 40/48 VSAQ), 157/176 originals replaced, 19 legacy left. Two additions authored and 12 unresolved. 32 SVG and 88 HTML figures, 33 tables. All five point-wise. Earlier 16 formatting passes excluded.
+- HAQ PDF 22–23 combined heading retains SAQs at 7 except explicit Q5A VSAQ 3. Dates compilation only, original papers unverified. S = SRB’s Manual of Surgery 6th, B = Bailey & Love’s Short Practice of Surgery 28th CRC 2023, printed (PDF).
+- p1-21-saq4 hydrocele PDF22 S1057–1061 (1069–1073) B1565–1566 (1586–1587). Paper II cluster Jan 2015 LAQ, Jan 2016 congenital SAQ, Sep 2020 SAQ, Apr 2026 secondary VSAQ.
+- p1-21-vsaq5a undescended testis complications PDF22 S1066–1067 (1078–1079) B1559–1560 (1580–1581). Apr 2021 II VSAQ and Apr 2026 I SAQ. Jan 2024 tumour MCQ separate.
+- p1-21-saq5b ectopic testis PDF22 S1068 (1080) B1559–1560 (1580–1581). Bundled no separate date.
+- p1-21-saq6 varicocele PDF22 S1063–1064 (1075–1076) B1563–1564 (1584–1585). No verified date.
+- p1-21-saq7 torsion PDF23 S1068–1070 (1080–1082) B1561–1562 (1582–1583). Jan 2017 and Jul 2019 SAQs, Sep 2020 VSAQ.
+- EAU online guidance checked 1 January 2027
+https://uroweb.org/guidelines/paediatric-urology/chapter/hydrocele
+https://uroweb.org/guidelines/paediatric-urology/chapter/management-of-undescended-testes
+https://uroweb.org/guidelines/paediatric-urology/chapter/varicocele-in-children-and-adolescents
+https://uroweb.org/guidelines/paediatric-urology/chapter/acute-scrotum
+https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-infertility
+- python build35 and node v35.cjs passed. 176 pinned and 178 parent identities retained. 173 other answer texts unchanged. First shock heading and 493 href occurrences retained. References, marks, order and figures checked. Reader category grouping still splits 5A/B.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs 9/9.
+- Hydrocele SVG inspected at 314px light PyMuPDF and labels corrected. Devices, themes and annotation offsets untested. AI-assisted student revision notes — faculty review pending. Commercial clearance and integration pending. Next Chapter 21 p1-21-laq8 classify testicular tumours and seminoma PDF 23.
+
+## Historical checkpoint · 1 January 2027 · Chapter 21 Q1, both Q2 entries and Q3
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 95870e635119fdf4ea549aba902bc5a965b65ab9 verified remotely. Parent, reader, main, ENT and audit respectively 656c7af1df31de444ca3f76105a67d7b450dc061, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 9c2ee0a331df8fb94bfa9fd7cd19eaad385b3c7f, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production check.
 
@@ -1198,11 +1220,11 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 3|p1-21-saq2a|p1-ch21-p1-21-saq2a|b6444cd81c75f3b5|SAQ 6–7|22 · 2a · SV|T1 / 0|Paraphimosis|D
 4|p1-21-saq2b|p1-ch21-p1-21-saq2b|8aceda452f7a70ce|SAQ 6–7|22 · 2b · SV|T2 / 0|Carcinoma penis — premalignant conditions, aetiology, features and management — Precursors, causes, findings, treatment|D
 5|p1-21-saq3|p1-ch21-p1-21-saq3|3e0878c6a7918590|SAQ 6–7|22 · 3 · SV|N / 0|Differential diagnosis of a penile ulcer — Comparison|D
-6|p1-21-saq4|p1-ch21-p1-21-saq4|7945e1ee2ea8c599|SAQ 6–7|22 · 4 · SV|T1 / 0|Hydrocele|H
-12|p1-21-vsaq5a|p1-ch21-p1-21-vsaq5a|be1a8708121cee8c|VSAQ 3|22 · 5 · SV|T2 / 3|Undescended testis — complications ★★★ — A complications 3m, B separate|H
-7|p1-21-saq5b|p1-ch21-p1-21-saq5b|5ef2f774cba46aac|SAQ 6–7|22 · 5 · SV|T2 / 3|Ectopic testis — A complications 3m, B separate|H
-8|p1-21-saq6|p1-ch21-p1-21-saq6|53ae1a6d54f8c39f|SAQ 6–7|22 · 6 · SV|N / 4|Varicocele|H
-9|p1-21-saq7|p1-ch21-p1-21-saq7|964b6a37e187cad4|SAQ 6–7|23 · 7 · SV|T2 / 4|Torsion testis|H
+6|p1-21-saq4|p1-ch21-p1-21-saq4|7945e1ee2ea8c599|SAQ 6–7|22 · 4 · SV|T1 / 0|Hydrocele|D
+12|p1-21-vsaq5a|p1-ch21-p1-21-vsaq5a|be1a8708121cee8c|VSAQ 3|22 · 5 · SV|T2 / 3|Undescended testis — complications ★★★ — A complications 3m, B separate|D
+7|p1-21-saq5b|p1-ch21-p1-21-saq5b|5ef2f774cba46aac|SAQ 6–7|22 · 5 · SV|T2 / 3|Ectopic testis — A complications 3m, B separate|D
+8|p1-21-saq6|p1-ch21-p1-21-saq6|53ae1a6d54f8c39f|SAQ 6–7|22 · 6 · SV|N / 4|Varicocele|D
+9|p1-21-saq7|p1-ch21-p1-21-saq7|964b6a37e187cad4|SAQ 6–7|23 · 7 · SV|T2 / 4|Torsion testis|D
 1|p1-21-laq8|p1-ch21-p1-21-laq8|4a13ded632727495|LAQ 15 / 6|23 · 8 · SV|T3 / 4|Classify testicular tumours. Seminoma — aetiopathology, features, diagnosis and treatment — Groups then seminoma pathology, findings, diagnosis and care|H
 10|p1-21-saq9|p1-ch21-p1-21-saq9|4db6cca7715399a6|SAQ 6–7|23 · 9 · SV|T2 / 0|Fournier’s gangrene|H
 11|p1-21-saq10|p1-ch21-p1-21-saq10|053af2a705ae13e3|SAQ 6–7|23 · 10 · SV|T3 / 4|Acute epididymo-orchitis|H
