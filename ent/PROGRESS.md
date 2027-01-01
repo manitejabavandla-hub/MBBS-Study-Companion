@@ -1,6 +1,16 @@
 # ENT theory • content/ent-theory
 
-27/60 draft chapters complete. 147/317 theory (7 L, 2 LS, 56 S, 79 V, 3 mixed LSV), 170 remaining. 6/9 facts, 153/326 covered, 13 SVG. Next 28 Epistaxis PDF 25 L1, male age variants 15/42/60.
+28/60 draft chapters complete. 154/317 theory (8 L, 2 LS, 58 S, 83 V, 3 mixed LSV), 163 remaining. 6/9 facts, 160/326 covered, 14 SVG. Next 29 Trauma to the Face PDF 26 S1 nasal fracture types, causes and management.
+
+## 1 Jan 2027 • 28 ent-epistaxis complete
+- c836f44511d429109b993f35dc526fae6f03c876 → aa88556a4d209d7dee3194ab5d9263d48189fc99 L1 → c225d725cb630650879660a50fb81eb96de976ac S1–2 and septum SVG → 6bf1df6c688e7ea289b4f3f56b947b6c18eb0fcf V1–4. Exact remote HTML readbacks. +7 theory, +1 SVG, no new facts.
+- ENT-HAQ-12Year(3).pdf 78cb0616 pp25–26. Printed/PDF keys D Dhingra 7 ch33 Epistaxis (2e09f07d), LT Logan Turner 11 ch3 Epistaxis (5de3c627). A [AAO-HNSF 2020](https://pubmed.ncbi.nlm.nih.gov/31910111/), R [RCH Apr 2026](https://www.rch.org.au/clinicalguide/guideline_index/epistaxis/), P [StatPearls posterior pack](https://www.ncbi.nlm.nih.gov/books/NBK576436/) accessed 1 Jan 2027.
+- p25 L1 ent-epistaxis-assessment 15 T1 ★8 all three ages D197–201/212–216 LT23–29/44–50 A R P.
+- p26 S1 ent-little-area-sketch 7 T2 ★4 D197–198,200/212–213,215 LT23–24,26/44–45,47 A R. S2 ent-epistaxis-workup 7 T1 ★3 D199–201/214–216 LT25–29/46–50 A R P.
+- V1 ent-little-area-core 3 T2 ★4 same as S1. V2 ent-posterior-epistaxis 3 T3 no stars D199–201/214–216 LT25–27/46–48 A P. V3 ent-epistaxis-first-aid 3 T3 ★2 D199–200/214–215 LT25/46 R A. V4 ent-epistaxis-packs 3 T3 ★3 D200–201/215–216 LT26/47 A P.
+- Checklist only. Jan 2015 NTRUHS posterior packing (V2/V4 related), Jan 2024 KNRUHS epistaxis LAQ including Little’s area (V3 inferred component), Jun 2025 Suppl KNRUHS Little’s area VSAQ. L1/S2 aggregate, S1/V1 shared. Original papers and Indian protocol unverified.
+- Medical self-review 7/7, second safety, scope and originality self-review 7/7. Faculty and rights clearance pending.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18. Root AGENTS.md and HANDOVER.md both branches and content ent/AGENTS.md 404. Isolated node check.cjs old pin base candidate parsePage + compile fixture font/licence historical 08ca93d 15, current 50892c0 45, baseline 147 → 148 → 150 → 154. Prior 147 objects deep equal each time, unique IDs, internal links resolved, anchors match, stars and marks checked, 28 refs. Reader 11 LAQ 59 SAQ 84 VSAQ. No new category issue or earlier annotation movement expected. node --test ent.test.cjs 4/4 baseline and each batch. chromium --version exit 127 missing /usr/lib/chromium/chromium. Narrow layout, clipping, live routes and full outbound audit pending. Reader inventory and release pin remain developer work.
 
 ## 1 Jan 2027 • 27 ent-nasal-polyps complete
 - 667deaca983649268cbd8af93bbcd0312f756572 → 9a6d3d0417d69de3a4737ebe45c0eac1804e3f22 S3 S4 V1 → 61e7ba62eb21cd8d82d4b7e3dcc42447f7f6ad25 V2 V3 A1. Both HTML readbacks exact. +6, chapter 2 L 4 S 4 V. No new diagrams or facts.
