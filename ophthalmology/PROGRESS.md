@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Retina VSAQ 9 and Neuro-Ophthalmology SAQs 1–4
+
+Current checkpoint. 202/339 draft answers from 338 source questions, 137 remaining. 13 LAQs, 90 SAQs, 99 VSAQ group entries. 213 SVGs and 37 tables. Chapters 1–10 drafted. Chapter 11 has 4/21. Baseline 0cf4fc11da59d62a8d58de94c165221b6d1b6f58.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 24 controls order and categories. CSV indices 196–200 (zero-based) crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and evidence |
+|---|---|---|---|
+| V9 `oph-retina-enucleation-vsaq-1` | 12, 307–308 and 26, 608 | 19, 916 | Nov 2020 Suppl NTRUHS. Definition and indications. P for tumour context. NBK562144. |
+| S1 `oph-foundation-pathway-saq-1` | 13, 310–315 | 4, 85–88 | Visual pathway with diagram. Reserved ID distinct from foundation. |
+| S2 `oph-neuro-neuritis` | 13, 318–320 | 18, 856–864 | Optic neuritis and disc changes. Indian consensus PMC13485077, PMC9795707 and NEMOS PMC10770020. |
+| S3 `oph-neuro-retrobulbar` | 13, 318–320 | 18, 858–864 | Retrobulbar presentation, differential and management. Same neuritis sources. Shared S2–3 cluster Aug 2016 and Feb 2018 NTRUHS, Nov 2025 KNRUHS. |
+| S4 `oph-neuro-papilloedema` | 13, 323–326 | 18, 839–849 | Fundus changes and emergency evaluation. IIH consensus PMC6166610. Mixed SAQ/VSAQ cluster Jan 2015, Jul 2018, Nov 2020 Suppl NTRUHS and Jun 2025 Suppl KNRUHS. |
+
+Commercial review pending. Independent prose and seven new diagrams. No clearance claimed.
+
+Technical checks · Retina 24/24 including two added SAQs and no printed VSAQ 6 checked against HAQ leaves 21–24. Chapter 11 order, marks, reference sections, reserved IDs, annotations and HTML verified. Rendered all 46 SVGs in both chapters at 350 px. 213 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 202 distinct answers with all 197 previous objects unchanged. Read-only ENT model fa0e8e023d8a8f3022f9f12e8cc504e667f0fa9a imported 121. Physical-device and release integration checks pending.
+
+Next **Chapter 11 SAQ 5 — Optic atrophy — aetiology, clinical features, differential diagnosis and management, classify with examples** (`oph-neuro-atrophy`, HAQ leaf 24).
+
 ## 1 January 2027 IST · Retina VSAQs 3, 4, 5, 7 and 8
 
-Current checkpoint. 197/339 draft answers from 338 source questions, 142 remaining. 13 LAQs, 86 SAQs, 98 VSAQ group entries. 206 SVGs and 35 tables. Chapters 1–9 drafted. Chapter 10 has 23/24. Baseline 2c9bf4f40f07b48a51ca4e45cd4902d7fb3d2b7f.
+Earlier checkpoint. 197/339 draft answers from 338 source questions, 142 remaining. 13 LAQs, 86 SAQs, 98 VSAQ group entries. 206 SVGs and 35 tables. Chapters 1–9 drafted. Chapter 10 has 23/24. Baseline 2c9bf4f40f07b48a51ca4e45cd4902d7fb3d2b7f.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 23–24 set these five three-mark items. No VSAQ 6 appears in the master. CSV indices 191–195 (zero-based) crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
