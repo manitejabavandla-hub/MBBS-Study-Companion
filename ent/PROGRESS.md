@@ -1,6 +1,14 @@
 # ENT theory • content/ent-theory
 
-24/60 draft chapters complete. 132/317 theory (5 L, 2 LS, 47 S, 75 V, 3 mixed LSV), 185 remaining. 6/9 facts, 138/326 covered, 13 SVG. Next 25 PDF 23 S1 allergic rhinitis **** T2 aetiology, clinical features and management.
+25/60 draft chapters complete. 135/317 theory (5 L, 2 LS, 50 S, 75 V, 3 mixed LSV), 182 remaining. 6/9 facts, 141/326 covered, 13 SVG. Next 26 PDF 24 S1 vasomotor rhinitis **** T2 aetiology, clinical features and management.
+
+## 1 Jan 2027 • 25 ent-allergic-rhinitis complete 3/3
+- 4b437742cfb3f670a7ed65d12f441bd9afaae3c9 → 1c63e73ca39dd2997b859d90d19c14e629d0b330 (+3 S7, no added SVG or facts), exact HTML readback. Latest supplied Library files, version tokens unavailable. ENT-HAQ-12Year(3).pdf p23, checklist only. No independent PYQ verification. Dhingra 7 ch 30 and Logan Turner 11 ch 8 printed/PDF.
+- S1 ent-ar-clinical **** T2 KNRUHS Jul 2021 and Apr 2026 suppl I topic. D mechanism through treatment 187–190/202–205, L clinical assessment and care 69–75/90–96. [Indian consensus 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12672191/) and [ARIA–EAACI 2024–25 intranasal](https://doi.org/10.1111/all.70131).
+- S2 ent-ar-tests T3 KNRUHS Apr 2026 suppl I in vitro component only, Nov 2025 skin prick MCQ excluded from theory frequency. D investigations 188–189/203–204, L examination and testing 71–72/92–93. [WAO 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7044795/) and Indian consensus above. Distinguish sensitisation from symptomatic allergy.
+- S3 ent-ar-management T2 same topic dates as S1, separate treatment target. D treatment 189–190/204–205, L medical management and immunotherapy 73–75/94–96. Same guidance as S1 plus [2024 inhalant immunotherapy](https://doi.org/10.1002/ohn.648). Avoid initiation in uncontrolled asthma.
+- Medical self-check 3/3, second scope, safety and originality check 3/3. Faculty and commercial clearance pending. References in chapter and here under two-file scope.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 isolated node check.cjs parsePage and compile (fixture licence/font) historical 08ca93d3 15, release 50892c08 45, baseline 132 → 135. All 24 prior parsed chapters deep equal, append only, no expected annotation shifts. S1–3 7 each in order, 25 reference groups, no duplicate IDs or missing local fragments. node --test ent.test.cjs initially ENOENT app.js, fetched matching dependency then 4/4 baseline and candidate. Root and ent AGENTS.md and HANDOVER.md and root INSTRUCTIONS.md 404. Chromium exit 127 missing /usr/lib/chromium/chromium, narrow views, clipping, live routes and exhaustive external links untested. No new category issue, previous mixed filter and release pin/inventory review pending.
 
 ## 1 Jan 2027 • 24 ent-nasal-misc complete 4/4
 - f5acd1080edfc5d3de8d38a1cfe7e1570fcd704b → 1914cebe1c237a693828d6ef3fafb6a5a908dc7c (+2 S) → 40c9ced897ae76fd358e87a4c10657bfcd20e058 (+1 S, +1 V). Both readbacks exact. No new diagrams or facts.
