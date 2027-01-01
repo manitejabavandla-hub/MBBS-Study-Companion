@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Lacrimal Apparatus SAQs 2–5 and VSAQ 1
+
+Current checkpoint. 252/339 draft answers from 338 source questions, 87 remaining. 14 LAQs, 108 SAQs and 130 VSAQ group entries. 260 SVGs and 46 tables. Chapters 1–13 drafted. Chapter 14 has 7/11. Baseline 00ef29853347a453fb757c92e7f59c09bf0c5418. Run 3d029947-41ac-8327-81f3-a6d61aa5f3e3.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 29 controls numbering and category. Ophthalmology-Coverage.csv zero-based indices 246–250 used as a crosswalk only. K = Khurana 6th edition, chapter 16 printed pages. P = Parsons 23rd edition, chapter 24 PDF leaves.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| S2 `oph-lacrimal-dry-eye` | 389–390 | 1107–1110 | Causes core, diagnosis and management. Feb 2016 and Jul/Aug 2017 NTRUHS mixed cluster. Indian Journal of Ophthalmology PMC10276701 and TFOS diagnostic report. |
+| S3 `oph-lacrimal-schirmer` | 389–390 | 1107–1108 | Indication, procedure, interpretation. TFOS DEWS II diagnostic methodology. Cut-offs vary by protocol. |
+| S4 `oph-lacrimal-congenital` | 392–393 | 1110–1112 | Aetiology, features, complications and treatment. Apr 2026 Part II KNRUHS MCQ association only. AAPOS for massage, timing of probing and emergency referral. |
+| S5 `oph-lacrimal-acute` | 395–396 | 1112–1113 | Aug 2015 NTRUHS complications core and Apr 2026 Part II KNRUHS types and management cluster. EyeWiki, NHS Greater Glasgow and Clyde acute infection guidance and PMC7609300 for selected early DCR. |
+| V1 `oph-lacrimal-dct` | 395 | 1121–1124 | Indications from K and PMC11395886. P provides drainage reconstruction context. Age alone excluded as a criterion. |
+
+Commercial review pending. Independent prose, four new SVGs and one table. No clearance claimed.
+
+Technical checks passed. Chapter 14 sequence to V1, marks, reserved IDs, references, strict HTML parsing and SVG rendering checked. Isolated reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 252 unique questions. All 247 earlier records unchanged. ENT model 5cb68912fc43446668a82153ea1fb7d7bc95c795 imported 158. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next · Chapter 14 VSAQ 2 · Tear film — layers and functions · `oph-lacrimal-tear-film` · HAQ leaf 30.
+
 ## 1 January 2027 IST · Eyelids VSAQs 5–7 and Lacrimal Apparatus LAQ 1 and SAQ 1
 
-Current checkpoint. 247/339 draft answers from 338 source questions, 92 remaining. 14 LAQs, 104 SAQs and 129 VSAQ group entries. 256 SVGs and 45 tables. Chapters 1–13 drafted, including all 14 eyelid answers. Chapter 14 has 2/11. Baseline dcebd3823d0912d9c808b7fe201ce9d0557c7796. Run 01faf731-ddc4-8327-87d8-fd09e0238615.
+Earlier checkpoint. 247/339 draft answers from 338 source questions, 92 remaining. 14 LAQs, 104 SAQs and 129 VSAQ group entries. 256 SVGs and 45 tables. Chapters 1–13 drafted, including all 14 eyelid answers. Chapter 14 has 2/11. Baseline dcebd3823d0912d9c808b7fe201ce9d0557c7796. Run 01faf731-ddc4-8327-87d8-fd09e0238615.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 28–29 control sequence and categories. Ophthalmology-Coverage.csv indices 241–245 (zero-based) crosswalk only. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Historical clusters do not change separate VSAQ targets.
 
