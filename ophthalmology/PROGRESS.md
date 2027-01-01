@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Orbit VSAQs 3–6 and Ocular Injuries SAQ 1
+
+Current checkpoint. 267/339 draft answers from 338 source questions, 72 remaining. 14 LAQs, 113 SAQs and 140 VSAQ group entries. 272 SVGs and 49 tables. Chapters 1–15 drafted. Chapter 15 has 10/10 and Chapter 16 has 1/14. Baseline bca484b6d8be1d28a86b5282f6445e0ed523e48b. Run 626b25b8-d748-8327-8166-e391a75e4fed.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 31 controls this batch. Full Chapter 15 sequence checked against leaves 30–31. Ophthalmology-Coverage.csv zero-based indices 261–265 used as a crosswalk only. Reserved repeat IDs used for V4 and V6. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 15 V3 `oph-orbit-displacement` | 17, 404 and 406–407 | 25, 1132–1134 and 1171–1172 | Paired causes. Apparent enophthalmos distinguished from true posterior displacement. |
+| 15 V4 `oph-orbit-cellulitis-vsaq-1` | 17, 409–410 | 25, 1140–1142 | Jan 2015 NTRUHS, Nov 2020 Suppl and Jan 2024 KNRUHS refer to the SAQ cluster. Royal Children’s Hospital guideline for urgent management. |
+| 15 V5 `oph-orbit-lid-signs` | 17, 414 | 25, 1166 | Lid signs only. Jun 2025 Suppl KNRUHS applies to the broader thyroid eye disease SAQ. |
+| 15 V6 `oph-orbit-blowout-vsaq-1` | 17, 422–423 | 25, 1171–1173 | Signs only, including paediatric entrapment per PMC8934817. Jun 2025 Suppl orbital injury MCQ association only. |
+| 16 S1 `oph-trauma-blunt` | 18, 428–432 | 28, 1284, 1286, 1292 and 1300–1301 | Nov 2020 Suppl KNRUHS. Mechanical effects, complications and management. PMC9379121, PMC7936795, EyeWiki blunt trauma and hyphema, PMC6353164 for emergency priorities and follow-up. |
+
+Commercial review pending. Independent wording, three original diagrams and two tables. No clearance claimed.
+
+Technical checks passed. Chapter 15 and opening Chapter 16 order, marks, reserved IDs, reference sections and HTML structure verified. Rendered all ten SVGs across these chapters and inspected the three additions. Isolated reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 267 unique questions with all 262 previous records unchanged. ENT model ce30f465449cad3cd7a3b5b456891b6d7ad7d82e imported 162. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next · Chapter 16 SAQ 2 · Traumatic hyphaema · `oph-trauma-hyphaema` · HAQ leaf 31. Preserve SAQ placement and provide a three-mark core for the Jan 2024 KNRUHS VSAQ association.
+
 ## 1 January 2027 IST · Diseases of Orbit SAQs 2–4 and VSAQs 1–2
 
-Current checkpoint. 262/339 draft answers from 338 source questions, 77 remaining. 14 LAQs, 112 SAQs and 136 VSAQ group entries. 269 SVGs and 47 tables. Chapters 1–14 drafted. Chapter 15 has 6/10. Baseline 0e87407334fe52d7ee39474f32d6017962cecab3. Run 91034ff5-7d70-8327-b2d0-d154f550ef35.
+Earlier checkpoint. 262/339 draft answers from 338 source questions, 77 remaining. 14 LAQs, 112 SAQs and 136 VSAQ group entries. 269 SVGs and 47 tables. Chapters 1–14 drafted. Chapter 15 has 6/10. Baseline 0e87407334fe52d7ee39474f32d6017962cecab3. Run 91034ff5-7d70-8327-b2d0-d154f550ef35.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 30–31 control this sequence. Ophthalmology-Coverage.csv zero-based indices 256–260 used as a crosswalk only. K = Khurana 6th edition, chapter 17 printed pages. P = Parsons 23rd edition, chapter 25 PDF leaves.
 
