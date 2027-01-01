@@ -1,6 +1,17 @@
 # ENT theory • content/ent-theory
 
-26/60 draft chapters complete, 27 partial. 141/317 theory (7 L, 2 LS, 54 S, 75 V, 3 mixed LSV), 176 remaining. 6/9 facts, 147/326 covered, 13 SVG. Next 27 PDF 25 S3 unilateral and bilateral nasal obstruction differential.
+27/60 draft chapters complete. 147/317 theory (7 L, 2 LS, 56 S, 79 V, 3 mixed LSV), 170 remaining. 6/9 facts, 153/326 covered, 13 SVG. Next 28 Epistaxis PDF 25 L1, male age variants 15/42/60.
+
+## 1 Jan 2027 • 27 ent-nasal-polyps complete
+- 667deaca983649268cbd8af93bbcd0312f756572 → 9a6d3d0417d69de3a4737ebe45c0eac1804e3f22 S3 S4 V1 → 61e7ba62eb21cd8d82d4b7e3dcc42447f7f6ad25 V2 V3 A1. Both HTML readbacks exact. +6, chapter 2 L 4 S 4 V. No new diagrams or facts.
+- ENT-HAQ-12Year(3).pdf p25. Printed/PDF below. O = Dhingra 7 septum 167/182, foreign body 181/196, nasal obstruction 194/209 and Logan Turner 11 ch7 blocked nose 61–63/82–84. O checklist only, KNRUHS April 2026 Suppl I bilateral VSAQ and II unilateral SAQ aggregated.
+- S3 ent-obstruction-differential T1 *** 7 O + [RACGP 2017](https://www.racgp.org.au/afp/2017/july/clinical-assessment-diagnosis-and-management-of-na), [RCH nasal fracture](https://www.rch.org.au/clinicalguide/guideline_index/Nasal_fracture/), [ATS 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5461990/).
+- S4 ent-polyp-comparison T2 **** 5/3 SAQ with three-mark core. Dhingra 7 ch32 193–195/208–210, Logan Turner 11 ch6 polyps 56–58/77–79, [AAO-HNSF 2025](https://www.entnet.org/wp-content/uploads/2025/07/CPG_ASU_SummaryGuide_V3.pdf#page=2). Checklist Nov 2020 Suppl NTRUHS ethmoidal SAQ, Nov 2025 comparison VSAQ, Apr 2026 II excluded.
+- V1 ent-nasal-block-causes T1 3 O. V2 ent-six-obstruction-causes T1 **** 3 O, exactly six.
+- V3 ent-young-syndrome T0 3 no checklist hit. Dhingra 7 associated disorders 194/209, Logan Turner 11 CRS aetiology 52/73 differential only, no direct entry located. [Young syndrome July 2026](https://pubmed.ncbi.nlm.nih.gov/30969689/).
+- Added VA1 ent-samter-triad T3 3 KNRUHS Nov 2020 Suppl checklist. Dhingra 7 polyposis 193–194/208–209, Logan Turner 11 CRS 56/77, [Drug allergy practice parameter 2022](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Drug-Allergy-PP-9-2022.pdf#page=81).
+- Medical self-check 6/6, second scope, safety and independent wording review 6/6. Indian guidance and original papers unverified. Faculty and commercial clearance pending.
+- dev cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage + compile fixture font/licence historical 08ca 15, pin 5089 45, baseline 141 → 144 → 147. Earlier question objects deep equal, unique IDs, internal links resolved, marks and stars checked, 27 reference sections. No expected prior annotation shifts or new category issues. node --test ent.test.cjs initially ENOENT app.js, then 4/4 on repeat with matching dev app.js. Chromium executable missing /usr/lib/chromium/chromium, narrow views, clipping and full external link audit pending. Release unchanged.
 
 ## 1 Jan 2027 • 27 ent-nasal-polyps through S2
 - e4da9f21fcc69c9bc737791f8862f5ad0df0a327 → 9a4542608979ef0707f37fccc0a4c93b530527e7 HTML b8226da2ecb6ffccd90133ed1a4525454d72222a verified byte for byte. +3 answers, no new SVG or facts. Chapter now 2 L and 2 S.
