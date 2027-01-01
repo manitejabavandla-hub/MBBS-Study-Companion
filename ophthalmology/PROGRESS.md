@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Ocular Injuries SAQs 7–8 and VSAQs 1–3
+
+Current checkpoint. 277/339 draft answers from 338 source questions, 62 remaining. 14 LAQs, 120 SAQs and 143 VSAQ group entries. 278 SVGs and 51 tables. Chapters 1–15 drafted. Chapter 16 has 11/14. Baseline 93888332a048661a20828f0eb6cd79835542d935. Run 1c5afc52-86fc-8327-a320-7786ee6cf0b7.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 32 controls the batch. Ophthalmology-Coverage.csv zero-based indices 271–275 used as a crosswalk only. K = Khurana 6th edition, chapter 18 printed pages. P = Parsons 23rd edition, chapter 28 PDF leaves.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| S7 `oph-trauma-chemical` | 438–440 | 1276–1279 | Feb 2018 NTRUHS SAQ. Jun 2025 Suppl MCQ association. Roper–Hall grading, immediate irrigation, further management and complications. EyeWiki chemical injury and PMC9435439. |
+| S8 `oph-trauma-globe` | 426–428, 432–433 | 1279–1280, 1283, 1302 | Eyewall depth, mechanism, examination and urgent management. PMC9379121 and EyeWiki blunt ocular trauma. |
+| V1 `oph-trauma-foreign-body` | 427 | 1281–1282 | Superficial removal, penetration precautions and review per MSD Manual. |
+| V2 `oph-trauma-rosette` | 430 | 1294–1295 | Morphology, course and visual significance. PMC6301517. Nov 2025 association is with the parent cataract topic. |
+| V3 `oph-trauma-commotio-vsaq-1` | 431 | 1300 | Berlin’s oedema as a separate VSAQ using the reserved repeat ID. Apr 2026 Part II KNRUHS MCQ association. University of Iowa EyeRounds case 309. |
+
+Commercial review pending. Independent wording, three original diagrams and one comparison table. No clearance claimed.
+
+Technical checks passed. Chapter 16 sequence through VSAQ 3, marks including the three-mark SAQ 4, reserved IDs, reference section, HTML and SVG rendering checked. Isolated reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 277 unique questions. All 272 earlier records unchanged. ENT model 6e8610674fde95857b79be9e8b865a51a008434a imported 164. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next · Chapter 16 VSAQ 4 · Chalcosis — definition, ocular manifestations and management · `oph-trauma-chalcosis` · HAQ leaf 33.
+
 ## 1 January 2027 IST · Ocular Injuries SAQs 2–6
 
-Current checkpoint. 272/339 draft answers from 338 source questions, 67 remaining. 14 LAQs, 118 SAQs and 140 VSAQ group entries. 275 SVGs and 50 tables. Chapters 1–15 drafted. Chapter 16 has 6/14. Baseline e96e5c9b01857b49c9d3c141487ba0a1c64cbd46. Run 0ca8f2a5-e760-8327-a2eb-495b71d87168.
+Earlier checkpoint. 272/339 draft answers from 338 source questions, 67 remaining. 14 LAQs, 118 SAQs and 140 VSAQ group entries. 275 SVGs and 50 tables. Chapters 1–15 drafted. Chapter 16 has 6/14. Baseline e96e5c9b01857b49c9d3c141487ba0a1c64cbd46. Run 0ca8f2a5-e760-8327-a2eb-495b71d87168.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 31–32 control the sequence. Ophthalmology-Coverage.csv zero-based indices 266–270 used as a crosswalk only. K = Khurana 6th edition, chapter 18 printed pages. P = Parsons 23rd edition, chapter 28 PDF leaves.
 
