@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Neuro-Ophthalmology VSAQs 9–13
+
+Current checkpoint. 217/339 draft answers from 338 source questions, 122 remaining. 13 LAQs, 92 SAQs and 112 VSAQ group entries. 225 SVGs and 38 tables. Chapters 1–10 drafted. Chapter 11 has 19/21. Baseline ca261989ae79b88da6c6849891be80cec209c8a5.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 25–26 control the five three-mark questions. Ophthalmology-Coverage.csv indices 211–215 (zero-based) crosswalk only. V12 uses the reserved repeat ID to avoid a collision with the foundation answer. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 25 V9 `oph-neuro-secondary-atrophy` | 13, 327–329 | 18, 869–870 | Causes and fundus appearance after disc swelling. Right fundus drawing. |
+| 25 V10 `oph-neuro-consecutive-atrophy` | 13, 327–328 | 18, 870 | Definition and exactly two causes. |
+| 25 V11 `oph-neuro-nyctalopia` | 13, 329 | 7, 215 | Definition and causes of poor night vision. |
+| 26 V12 `oph-foundation-dyschromatopsia-vsaq-1` | 13, 329–330 | 8, 255–256 | Classification and testing including suspected feigning. EyeWiki Color Vision for control plate. Inconsistent responses alone do not establish intent. |
+| 26 V13 `oph-neuro-snow` | 6, 119 | 12, 505–506 | UV photokeratitis. College of Optometrists and EyeWiki for supportive care, no routine patching and follow-up. [Moorfields on corneal epithelial injury](https://www.moorfields.nhs.uk/eye-conditions/corneal-abrasion/diagnosis-and-treatment) for anaesthetic precautions. |
+
+Commercial review pending. Independent prose and three original diagrams. No proprietary test plates reproduced. No clearance claimed.
+
+Technical checks · Chapter 11 sequence, marks, reserved IDs, reference placement and HTML checked. Rendered and inspected all three new SVGs at 350 px. 228 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 217 distinct answers with all previous 212 objects unchanged. Read-only ENT model 4b437742cfb3f670a7ed65d12f441bd9afaae3c9 imported 132. Physical-device and release integration checks pending.
+
+Next **Chapter 11 VSAQ 14 — Name three demyelinating diseases** (`oph-neuro-demyelination`, HAQ leaf 26).
+
 ## 1 January 2027 IST · Neuro-Ophthalmology VSAQs 4–8
 
-Current checkpoint. 212/339 draft answers from 338 source questions, 127 remaining. 13 LAQs, 92 SAQs and 107 VSAQ group entries. 222 SVGs and 38 tables. Chapters 1–10 drafted. Chapter 11 has 14/21. Baseline ed691a9ad880d9897ebab6e11b7f279c23953f61.
+Earlier checkpoint. 212/339 draft answers from 338 source questions, 127 remaining. 13 LAQs, 92 SAQs and 107 VSAQ group entries. 222 SVGs and 38 tables. Chapters 1–10 drafted. Chapter 11 has 14/21. Baseline ed691a9ad880d9897ebab6e11b7f279c23953f61.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 25 sets the order and category. All five are three-mark questions. Ophthalmology-Coverage.csv indices 206–210 (zero-based) used for comparison only. V6 and V7 use reserved IDs because the CSV repeats the SAQ IDs. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
 
