@@ -1,6 +1,15 @@
 # ENT theory • content/ent-theory
 
-30/60 draft chapters complete, 31 partial (7/11). 167/317 theory (8 L, 2 LS, 64 S, 90 V, 3 mixed LSV), 150 remaining. 6/9 facts, 173/326 covered, 14 SVG. Next 31 PDF 28 V4 frontal mucocele *** T3, printed VSAQ with MCQ-only history.
+31/60 draft chapters complete. 171/317 theory (8 L, 2 LS, 64 S, 94 V, 3 mixed LSV), 146 remaining. 6/9 facts, 177/326 covered, 14 SVG. Next 32 PDF 28 V1 inverted papilloma (Ringertz tumour), aetiology, clinical features and management **** T2.
+
+## 1 Jan 2027 • 31 ent-sinusitis complete 11/11
+- Base and reader pin 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 → V4–6 47d01ba74182c0667b29a3f51ad41e4b94ebc08d (170) → V7 4febb274e8088115b9101353f745da395c744418 (171). Exact readbacks. Four separate 3-mark VSAQs, no new facts or diagrams. HAQ PDF 28 T3 throughout, checklist only, papers unverified. Printed/PDF pages follow.
+- ent-frontal-mucocele V4 *** KNRUHS Jun 2025 supplementary MCQ 1 only, retained printed theory category. Dhingra 7 ch38 mucocele 223/238, Logan Turner 11 ch6 mucoceles 58–59/79–80. [Frontal drainage follow-up 2004](https://pubmed.ncbi.nlm.nih.gov/15490572/), observational.
+- ent-sinus-orbital-spread V5 NTRUHS Jul 2019 orbital cellulitis component only. D7 ch38 orbital extension 224–226/239–241, LT11 ch4 orbital complications 35–36/56–57. [NG79 2017 §1.1.9](https://www.nice.org.uk/guidance/ng79/resources/sinusitis-acute-antimicrobial-prescribing-pdf-1837642625989).
+- ent-sinus-intracranial-spread V6 NTRUHS Feb 2018 component, no separate appearance. D7 ch38 intracranial spread 224–226/239–241, LT11 ch4 intracranial pus 37–39/58–60. [NG79 2017 §1.1.9](https://www.nice.org.uk/guidance/ng79/resources/sinusitis-acute-antimicrobial-prescribing-pdf-1837642625989).
+- ent-septic-cavernous-thrombosis V7 *** NTRUHS Feb 2018 SAQ component. D7 ch38 cavernous thrombophlebitis 226/241, LT11 ch4 cavernous thrombosis 39/60. [MSD Professional online accessed 1 Jan 2027](https://www.msdmanuals.com/professional/eye-disorders/orbital-diseases/cavernous-sinus-thrombosis).
+- Clinical self-review 4/4 including referral, compartments and anticoagulation cautions. Scope and originality review 4/4, zero matching ten-word sequences against extracted books. Local protocol, faculty and rights clearance pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b isolated node check.cjs old theory.html a then theory.html a b parsePage and fixture-font compile 08ca93d 15, current 167 → 170 → 171. Prior parsed questions deep equal, 202 unique IDs, fragments intact. node --test ent.test.cjs 4/4 twice (fixtures). No expected annotation shifts or new importer needs. Update pin and inventory before integration. Root AGENTS.md and HANDOVER.md on both branches and content ent/AGENTS.md 404. Chromium executable missing exit 127, narrow clipping and device checks pending. NICE chapter URL inaccessible via search, official PDF used. Full external link audit pending.
 
 ## 1 Jan 2027 • 31 ent-sinusitis V1–3
 - 6e8610674fde95857b79be9e8b865a51a008434a → 8c02baf192efcb950e29d725539d512c03eed0ca exact remote readback. Prior commit title mentioned V1 but HTML identical to fd9d50e and ledger ended at S4. Added three separate 3-mark VSAQs, no SVG or standalone facts. HAQ PDF 28 topic counts only, papers unverified. Printed/PDF pages below.
