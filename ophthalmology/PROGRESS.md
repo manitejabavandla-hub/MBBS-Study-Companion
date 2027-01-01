@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Ocular Injuries VSAQs 4–6 and Ocular Pharmacology VSAQs 1–2
+
+Current checkpoint. 282/339 draft answers from 338 source questions, 57 remaining. 14 LAQs, 120 SAQs and 148 VSAQ group entries. 281 SVGs and 51 tables. Chapters 1–16 drafted. Chapter 16 has 14/14 and Chapter 17 has 2/13. Baseline 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6. Run 71960041-4bc8-8327-844c-60fb0995b041.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 33 controls this batch. Full Chapter 16 sequence checked against leaves 31–33. Ophthalmology-Coverage.csv zero-based indices 276–280 used as a crosswalk only. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 16 V4 `oph-trauma-chalcosis` | 18, 434 | 28, 1310–1311 | Definition, ocular findings and management. PMC11402607 for CT, metallic foreign body precautions and urgent removal. |
+| 16 V5 `oph-trauma-sympathetic-vsaq-1` | 18, 437 | 28, 1314–1316 | Clinical features only. Separate from SAQ 6. |
+| 16 V6 `oph-trauma-chemical-vsaq-1` | 18, 439–440 | 28, 1278–1279 | Late complications only. PMC7002428 for cicatrisation. Feb 2018 NTRUHS relates to the parent SAQ. |
+| 17 V1 `oph-drugs-routes` | 19, 443–444 | 10, 334–338 | Topical, periocular, intraocular and systemic routes. |
+| 17 V2 `oph-drugs-antimicrobials` | 19, 446–448 | 10, 343–346 | Antivirals and antifungals by indication. EyeWiki HSV and zoster, NIH CMV guidance and PMC10788054 for fungal keratitis. |
+
+Commercial review pending. Original text and three original SVGs. No clearance claimed.
+
+Technical checks passed. Chapter 16 and opening Chapter 17 sequence, marks including the 3-mark SAQ 4, reserved repeat IDs, reference sections and HTML verified. Rendered all 11 diagrams across both chapters and inspected the three additions. Isolated importer from reader 32dd4d6c6257cf4df44334f56e418d089e596b1b imported 282 unique questions, preserving all 277 earlier records. ENT model 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 imported 167. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next · Chapter 17 VSAQ 3 · Antiglaucoma drugs — classification · `oph-glaucoma-drugs-vsaq-1` · HAQ leaf 33. Use the reserved repeat ID.
+
 ## 1 January 2027 IST · Ocular Injuries SAQs 7–8 and VSAQs 1–3
 
-Current checkpoint. 277/339 draft answers from 338 source questions, 62 remaining. 14 LAQs, 120 SAQs and 143 VSAQ group entries. 278 SVGs and 51 tables. Chapters 1–15 drafted. Chapter 16 has 11/14. Baseline 93888332a048661a20828f0eb6cd79835542d935. Run 1c5afc52-86fc-8327-a320-7786ee6cf0b7.
+Earlier checkpoint. 277/339 draft answers from 338 source questions, 62 remaining. 14 LAQs, 120 SAQs and 143 VSAQ group entries. 278 SVGs and 51 tables. Chapters 1–15 drafted. Chapter 16 has 11/14. Baseline 93888332a048661a20828f0eb6cd79835542d935. Run 1c5afc52-86fc-8327-a320-7786ee6cf0b7.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 32 controls the batch. Ophthalmology-Coverage.csv zero-based indices 271–275 used as a crosswalk only. K = Khurana 6th edition, chapter 18 printed pages. P = Parsons 23rd edition, chapter 28 PDF leaves.
 
