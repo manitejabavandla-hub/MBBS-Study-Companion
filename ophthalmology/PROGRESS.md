@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 2 January 2027 IST · Systemic and Community Ophthalmology
+
+Current checkpoint. 302/339 draft answers from 338 source questions, 37 remaining. 14 LAQs, 121 SAQs and 167 VSAQ group entries. 293 SVGs and 52 tables. Chapters 1–19 drafted. Chapter 20 has 1/9. Baseline a54f6d1b71790a81ef9f2bd1ee54226241f66040. Run 9e76e8c3-d6fc-8323-bb07-43e4120ad8b4.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 35–36 control order and categories. Ophthalmology-Coverage.csv indices 296–300 (zero-based) crosswalk only. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
+
+| HAQ leaf, item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 35 Ch19 V1 `oph-systemic-hiv` | 166, 470–471 | 1262–1263 | AIDS retinal lesions and other ocular signs. Jun 2025 Suppl KNRUHS MCQ association only. NIH CMV guidance. |
+| 35 Ch19 V2 `oph-systemic-xerophthalmia-vsaq-1` | 467–469 | 1398–1399 | Separate WHO classification core plus SAQ interpretation. Aug 2016 and Feb 2019 NTRUHS, Jan 2024 and Nov 2025 KNRUHS cluster. PMC8980242 for X3B boundary. |
+| 36 Ch19 V3 `oph-systemic-bitot` | 468–469 | 422, 1398–1399 | Clinical appearance, cause and treatment. MSF therapeutic retinol day 15 option. No independent theory year assigned. |
+| 36 Ch19 VA1 `oph-systemic-prophylaxis` | 469–470 | 1399–1400 | HAQ added item, Apr 2026 Part II KNRUHS. NHM and MoHFW national schedule used for Indian prophylaxis. |
+| 36 Ch20 V1 `oph-public-blindness` | 475–476 | 1377 | Indian statutory criteria per RPwD Act 2016 Schedule distinguished from Khurana’s historical bands. No independent theory year assigned. |
+
+Commercial review pending. Independently written answers and three original diagrams. No clearance claimed.
+
+Technical checks passed. Chapter 19 complete (5/5), including A1, separate SAQ and VSAQ identities, and all five rendered SVGs. Chapter 20 opened before its references. Order, marks, source mapping, strict HTML and 322 unique IDs checked. Isolated reader 32dd4d6c6257cf4df44334f56e418d089e596b1b imported 302 unique questions, preserving all 297 prior records. Read-only ENT model ca29901e774a9b0d72a8e49fc9f826ab2dff747a imported 182. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next — Chapter 20 Community Ophthalmology, VSAQ 2, Vision 2020 - objectives and Diseases targeted, `oph-public-vision-2020`. HAQ leaf 36. Continue inside the existing VSAQs group before references.
+
 ## 2 January 2027 IST · Chapters 17–19
 
-Current checkpoint. 297/339 draft answers from 338 source questions, 42 remaining. 14 LAQs, 121 SAQs and 162 VSAQ group entries. 290 SVGs and 52 tables. Chapters 1–18 drafted. Chapter 19 has 1/5. Baseline 37f60bc21452732cadf07d3b735b1a03af059324. Run 83fccce3-21d4-8323-ae23-180010b82587.
+Earlier checkpoint. 297/339 draft answers from 338 source questions, 42 remaining. 14 LAQs, 121 SAQs and 162 VSAQ group entries. 290 SVGs and 52 tables. Chapters 1–18 drafted. Chapter 19 has 1/5. Baseline 37f60bc21452732cadf07d3b735b1a03af059324. Run 83fccce3-21d4-8323-ae23-180010b82587.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 34–35 govern the sequence. Ophthalmology-Coverage.csv indices 291–295 (zero-based) used only for cross-checking. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
 
