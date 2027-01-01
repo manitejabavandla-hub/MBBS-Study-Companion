@@ -1,6 +1,14 @@
 # ENT theory • content/ent-theory
 
-28/60 draft chapters complete. 154/317 theory (8 L, 2 LS, 58 S, 83 V, 3 mixed LSV), 163 remaining. 6/9 facts, 160/326 covered, 14 SVG. Next 29 Trauma to the Face PDF 26 S1 nasal fracture types, causes and management.
+29/60 draft chapters complete. 158/317 theory (8 L, 2 LS, 60 S, 85 V, 3 mixed LSV), 159 remaining. 6/9 facts, 164/326 covered, 14 SVG. Next 30 Anatomy and Physiology of Paranasal Sinuses PDF 27 V1 anatomy and functions, printed 5 marks. Keep checklist VSAQ despite paper SAQ note and check reader support.
+
+## 1 Jan 2027 • 29 ent-facial-trauma complete
+- e0f58d974a098cbfc38bd02e8cf89d2330994ed4 → 9d3147107789a3232e431b4566e778d0d96a194b S1–2 → 7c64a2ee3a3da065fb22e7955460ba4357b814db V1–2. Both read back exactly. +4 theory, no facts or SVG.
+- Library v0 ENT-HAQ-12Year(3).pdf 78cb0616 pp26–27. Printed/PDF D Dhingra 7 (2e09f07d) ch34, LT Logan Turner 11 (5de3c627) ch10 except V2. Links checked 1 Jan 2027. N [CMAJ 2024](https://www.cmaj.ca/content/cmaj/196/2/E51.full.pdf), R [RCH Oct 2025](https://www.rch.org.au/clinicalguide/guideline_index/Nasal_fracture/), F [StatPearls Le Fort](https://www.ncbi.nlm.nih.gov/books/NBK526060/) online review, O [OAF surgical review 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3377926/). No India-specific protocol verified.
+- p26 S1 ent-nasal-fracture-care 7 ★4 D204–205/219–220 LT86–88/107–109 N R. S2 ent-le-fort-patterns 7 ★3 T3 D206–207/221–222 LT90–91/111–112 F. Jan 2024 KNRUHS SAQ checklist attribution only, original paper unverified.
+- p27 V1 ent-nasal-fracture-core 3 D204–205/219–220 LT86–88/107–109 N R. V2 ent-oroantral-causes 3 D208/223 LT ch6 dental origin 55/76 O. S1 and both V entries uncounted in checklist, V entries unstarred.
+- Pass 1 scope, classification and safety. Pass 2 independent wording, emergency priorities and marks rechecked. No exact normalised ten-word matches against either book in extracted text. Faculty assessment and rights clearance pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18. Root AGENTS.md and HANDOVER.md both branches and content ent/AGENTS.md 404. node check.cjs old pin base one two (parsePage and compile with fixture font/licence) 08ca93d 15, 50892c0 45, base 154 → 156 → 158. Earlier 28 chapters deep equal, IDs unique, entry anchors match data IDs, local fragments resolve, marks 7/7/3/3, 29 refs. No prior annotation shifts expected. node --test ent.test.cjs initially missing app.js, fetched matching reader dependency then 4/4 baseline and each candidate. chromium --version exit 127 missing /usr/lib/chromium/chromium. Narrow, clipping, print, live routes and full external link audit outstanding. No new category change. Reader inventory and release pin still pending.
 
 ## 1 Jan 2027 • 28 ent-epistaxis complete
 - c836f44511d429109b993f35dc526fae6f03c876 → aa88556a4d209d7dee3194ab5d9263d48189fc99 L1 → c225d725cb630650879660a50fb81eb96de976ac S1–2 and septum SVG → 6bf1df6c688e7ea289b4f3f56b947b6c18eb0fcf V1–4. Exact remote HTML readbacks. +7 theory, +1 SVG, no new facts.
