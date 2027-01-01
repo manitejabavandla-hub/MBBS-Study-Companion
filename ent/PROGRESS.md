@@ -1,6 +1,15 @@
 # ENT theory • content/ent-theory
 
-20/60 draft chapters complete, 21 partial 5/9. 117/317 theory (5 L, 2 LS, 41 S, 69 V), 200 remaining. 6/9 facts, 123/326 covered, 13 SVG. Next 21 V1 PDF 21 Little’s area **** T2. Distinguish septal bleeding site from facial danger triangle.
+21/60 draft chapters complete. 121/317 theory (5 L, 2 LS, 41 S, 73 V), 196 remaining. 6/9 facts, 127/326 covered, 13 SVG. Next 22 PDF 22 Q1 atrophic rhinitis **** LAQ/SAQ/VSAQ 15/5. Check mixed category support and preserve all variants.
+
+## 1 Jan 2027 • 21 ent-nasal-septum complete 9/9
+- 9c2ee0a331df8fb94bfa9fd7cd19eaad385b3c7f → 9284ad371f092a3ed93ca6d63c42dceb1008fc51 (+3 V, 120) → 2481b1b58ec37bfc7c658b05f0efa8d65f118164 (+1 V, 121). Exact remote readbacks. All 3 marks, no new facts or SVG. Library IDs per assignment, latest copies HAQ 50 pages, Dhingra 7 and Logan Turner 11. Underlying revision IDs unavailable from transfer. HAQ PDF 21 only, no original papers verified.
+- V1 ent-little-area T2 **** KNRUHS Jan 2024 LAQ component and Jun 2025 supplementary VSAQ. Dhingra ch 26 Little’s area printed 165/PDF 180, Logan ch 3 Epistaxis 23/44. Anatomy only. [AAO-HNS 2020 KAS2](https://bulletin.entnet.org/wp-content/uploads/2020/01/Bulletin_February20.pdf#page=29).
+- V2 ent-septal-haematoma-management T3 *** NTRUHS Feb 2017. Dhingra ch 26 haematoma 168/183, Logan Septal haematoma 88/109. Prefer formal evacuation for clot. ENT UK haematoma PDF did not return usable text this check. See S3 for previous sources.
+- V3 ent-septal-abscess-management T3 *** same paper component only. Dhingra ch 26 abscess 168–169/183–184, Logan 88/109 infection risk only. [ENT UK undated p3](https://www.entuk.org/_userfiles/pages/files/guidelines/global%20ent%20guidelines/septal_abscess.pdf).
+- V4 ent-septal-perforation-management T0 *** no year. Dhingra ch 26 perforation 169/184, Logan ch 7 obstruction 64/85 causes. [Merck Professional July 2025](https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/nose-and-paranasal-sinus-disorders/septal-deviation-and-perforation).
+- Self-review 1 anatomy, emergency drainage, infection and repair selection. Self-review 2 separate scope, wording and markup. Indian protocols, faculty and rights review pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 isolated node check.cjs parsePage/compile with fixture font/licence historical 08ca93d3/current 50892c08/base/batches 15/45/117/120/121 unique, earlier parsed questions unchanged, internal fragments resolved. node --test app/ent.test.cjs 4/4 baseline and final. No annotation shift expected. chromium --version exit 127 missing /usr/lib/chromium/chromium. Narrow views, clipping, devices, print, complete external link and handover audit pending. Release unchanged.
 
 ## 1 Jan 2027 • 21 ent-nasal-septum S4
 - content/ent-theory 310e92fbca2bbffb887711e55a10eccdad0db38d → 806f5c143a7dc4678587633fcdb8b75c2e008ad0 exact readback. ent-septal-abscess +1 SAQ 7, +0 facts/SVG. HAQ PDF 21 *** T3 causes and treatment, Feb 2017 NTRUHS parent component only, no standalone claim or original paper verification. Keep V3 separate.
