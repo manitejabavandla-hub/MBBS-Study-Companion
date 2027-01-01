@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-30/60 draft chapters complete, 31 partial (1/11). 161/317 theory (8 L, 2 LS, 61 S, 87 V, 3 mixed LSV), 156 remaining. 6/9 facts, 167/326 covered, 14 SVG. Next 31 PDF 27 S2 chronic frontal and maxillary sinusitis, aetiopathology, features and management. Insert before SAQ group close and extend references.
+30/60 draft chapters complete, 31 partial (2/11). 162/317 theory (8 L, 2 LS, 62 S, 87 V, 3 mixed LSV), 155 remaining. 6/9 facts, 168/326 covered, 14 SVG. Next 31 PDF 27 S3 fungal sinusitis **** T3. Append inside SAQs.
+
+## 1 Jan 2027 • 31 ent-sinusitis S2 ent-chronic-frontal-maxillary
+- 47a91d06e9c46ce4a726ed7dd21e99b85c08f78d → 3455d60f2f221c20ddf78018cb77cd51ac92655d exact readback. +1 SAQ 7, +0 facts, +0 SVG. HAQ p27 T1 aggregate CRS only, Feb 2017 NTRUHS SAQ and Apr 2026 KNRUHS supplementary I and II LAQs per checklist, original papers unverified.
+- Printed/PDF Dhingra 7 ch37 CRS causes, signs and treatment 217–219/232–234. Logan Turner 11 ch6 CRS definition through treatment 51–54/72–75. AAO-HNSF 2025 [adult CRS](https://www.entnet.org/wp-content/uploads/2025/07/CPG_ASU_SummaryGuide_V3.pdf) and [surgery](https://doi.org/10.1002/ohn.1287). Indian protocol unverified.
+- Academic self-review 1/1 site distinctions, escalation, objective confirmation and treatment. Scope and originality 1/1 zero ten-word matches in either extracted book. Faculty and commercial clearance pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage and fixture-font compile historical 08ca93d 15, pin 50892c0 45, baseline 161, candidate 162. Prior parsed questions deep equal, IDs aligned, internal links resolve, 31 references groups. No prior question shifts expected. node --test ent.test.cjs twice 4/4 each. chromium --version exit 127 missing /usr/lib/chromium/chromium. Narrow, clipping, print and full external links unchecked. Pin behind. Root AGENTS.md HTTP 404.
 
 ## 1 Jan 2027 • 31 ent-sinusitis S1 ent-acute-maxillary-sinusitis
 - 474957a76f5f336e71e805bafc76d36be9dda788 → d00382e235634ced099b629ab98c4eb9875e0b18 exact readback. +1 SAQ 7, no facts or SVG. HAQ p27 T3 component only, Jul/Aug 2017 NTRUHS medical treatment of acute sinusitis VSAQ per checklist, original unverified.
