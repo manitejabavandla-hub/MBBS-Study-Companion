@@ -364,6 +364,7 @@ function menu(r){
     for(const p of [1,2])grid.append(progressRow(row('surgery/'+p,paperName(p),'',p===1?'I':'II'),catalog.chapters.filter(c=>c.paper===p).flatMap(c=>c.groups)));
     if(catalog.pyqs)grid.append(row('pyqs/0','PYQs','12-year priority · 2015–2026'));
   }else if(!r.c){
+    void fontReady();
     view.append(el('small',subjectFor(r.paper),'context'),el('h1',paperName(r.paper)));
     if(extraPapers().includes(r.paper)){
       const pyqIndex=r.paper==='oph'?4:5;
@@ -376,6 +377,11 @@ function menu(r){
     void fontReady(); // Start loading handwriting while choosing a category.
     for(const g of r.c.groups){
       const a=row(readingKey(r.c,g),g.type+'s · '+g.marks+' marks',groupNames[g.type]+' · '+g.count+(g.count===1?' question':' questions'));
+      // Start the protected request on press. Navigation shares only in-flight reads.
+      a.addEventListener('pointerdown',e=>{
+        if(e.isPrimary&&e.button===0&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey)
+          void loadPage(r.c,g).catch(()=>{});
+      },{passive:true});
       grid.append(progressRow(a,[g]));
     }
   }
@@ -535,6 +541,47 @@ function localLinks(root,c){
     svg.onclick=()=>button.click();
   }
 }
+function answerPoints(section){
+  const ink=read('page-ink-v1-'+section.dataset.uid);
+  if(ink){
+    try{if(JSON.parse(ink).some(r=>!r.layout.startsWith('pages/points-')))return}
+    catch{return}
+  }
+  for(const block of section.querySelectorAll('article p,article li,article aside')){
+    if(block.closest('figure,table,.ask,.flow,.classification,.classTree')||
+       block.querySelector('ul,ol,p,a,svg,br,figure')||block.attributes.length)continue;
+    const text=block.textContent.trim();
+    if(!text||block.firstElementChild?.textContent.trim()===text)continue;
+    const groups=[[]];
+    for(const node of Array.from(block.childNodes)){
+      if(node.nodeType!==3){groups.at(-1).push(node);continue}
+      let start=0;
+      for(const m of node.data.matchAll(/[.!?]\s+(?=[A-Z0-9])/g)){
+        const end=m.index+m[0].length;
+        const part=node.data.slice(start,end);
+        if(/(?:^|\s)(?:Dr|Mr|Mrs|St|Fig|No|e\.g|i\.e|vs)\.\s+$/.test(part)||/^\s*(?:[A-Z]|\d+)\.\s+$/.test(part))continue;
+        groups.at(-1).push(part);
+        groups.push([]);start=end;
+      }
+      groups.at(-1).push(node.data.slice(start));
+    }
+    const item=block.tagName==='LI', numbered=/^(?:[A-Z]|\d+)\.\s/.test(text);
+    if(groups.length===1&&(item||numbered))continue;
+    const list=el('ul');
+    if(item||numbered){
+      block.replaceChildren(...groups.shift());
+      if(item&&block.parentElement.tagName==='UL'&&!block.querySelector('b,strong')){
+        let last=block;
+        for(const group of groups){const point=el('li');point.append(...group);last.after(point);last=point}
+        section.dataset.points='1';continue;
+      }
+      if(numbered&&!item)block.after(list);else block.append(list);
+    }else if(block.tagName==='ASIDE')block.replaceChildren(list);
+    else block.replaceWith(list);
+    for(const group of groups){const point=el('li');point.append(...group);list.append(point)}
+    section.dataset.points='1';
+  }
+}
 async function reader(r,where,version){
   const started=performance.now(),warmPage=readyPages.has(r.group.asset);
   const title=el('h1',r.c.title);
@@ -559,6 +606,7 @@ async function reader(r,where,version){
     section.append(el('small',q.label,'serial'),el('h2',q.title));
     // Only allowlisted, build-validated author fragments enter the document.
     section.insertAdjacentHTML('beforeend',q.answer);
+    answerPoints(section);
     doc.append(section,completion(q,r.group));nodes.push(section);
     $('jump').append(new Option(q.label+' · '+q.title,q.id));
   }

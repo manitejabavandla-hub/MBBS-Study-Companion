@@ -539,7 +539,8 @@ const pageInk=(()=>{
     // Hash potentially long marker IDs rather than storing any medical text.
     let hash=2166136261;
     for(const c of markers)hash=Math.imul(hash^c.charCodeAt(0),16777619);
-    return [active.group.asset,Math.round(box.width),Math.round(box.height),css.fontSize.replace('px',''),
+    const asset=layer.node.dataset.points?active.group.asset.replace('pages/','pages/points-'):active.group.asset;
+    return [asset,Math.round(box.width),Math.round(box.height),css.fontSize.replace('px',''),
       document.body.classList.contains('standard')?'standard':document.fonts?.check('700 24px Notes')===false?'fallback':'hand',hash>>>0].join('|');
   }
   function createLayer(node){
