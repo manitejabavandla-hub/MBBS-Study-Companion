@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Diseases of Eyelids SAQs 2–6
+
+Current checkpoint. 237/339 draft answers from 338 source questions, 102 remaining. 13 LAQs, 102 SAQs and 122 VSAQ group entries. 247 SVGs and 43 tables. Chapters 1–12 drafted. Chapter 13 has 6/14. Baseline 8c253e5285e0485dac28a7a20a6dfe35a2a7c2af.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 27–28 control the five seven-mark SAQs. Ophthalmology-Coverage.csv indices 231–235 (zero-based) crosswalk only. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 27 S2 `oph-lid-stye` | 15, 367–368 | 23, 1046–1047 | Definition, causes, features, management. MSD Manual for compresses and drainage, Royal Children’s Hospital for orbital warning signs. |
+| 27 S3 `oph-lid-chalazion` | 15, 368–369 | 23, 1048–1049 | Aetiology, features, complications and management. MSD Manual and EyeWiki for treatment and biopsy. Three-mark core for mixed cluster Aug 2015 and Jul/Aug 2017 NTRUHS, Apr 2026 Part II KNRUHS. |
+| 28 S4 `oph-lid-entropion` | 15, 371–373 | 23, 1053–1057 | Classification, causes and type-specific treatment. EyeWiki Entropion. Apr 2026 Part II KNRUHS. |
+| 28 S5 `oph-lid-trichiasis` | 15, 370–371 | 23, 1051–1053 | Definition, causes and treatment. EyeWiki Trichiasis and WHO trachoma control. Feb 2017 NTRUHS VSAQ represented by a short core within the SAQ. VSAQ 3 remains separate. |
+| 28 S6 `oph-lid-lagophthalmos` | 15, 378 | 23, 1066–1067 | Causes, complications and treatment. EyeWiki Exposure Keratopathy and PMC6865187 for corneal protection and lid loading. Nov 2020 Suppl KNRUHS. |
+
+Commercial review pending. Independently authored text, seven original diagrams and one treatment table. No clearance claimed.
+
+Technical checks · Chapter 13 sequence, marks, reserved IDs, reference placement and HTML checked. All seven new SVGs rendered and inspected at 350 px. 250 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 237 distinct answers with all previous 232 objects unchanged. Read-only ENT model 667deaca983649268cbd8af93bbcd0312f756572 imported 141. Physical-device and release integration checks pending.
+
+Next **Chapter 13 SAQ 7 — Ptosis — define, classify, causes and correction** (`oph-lid-ptosis`, HAQ leaf 28).
+
 ## 1 January 2027 IST · Disorders of Ocular Motility VSAQs 5–8 and Diseases of Eyelids SAQ 1
 
-Current checkpoint. 232/339 draft answers from 338 source questions, 107 remaining. 13 LAQs, 97 SAQs and 122 VSAQ group entries. 240 SVGs and 42 tables. Chapters 1–12 drafted. Chapter 13 has 1/14. Baseline 395f9c436c5d1645726c7cb621c021bf16eb2906.
+Earlier checkpoint. 232/339 draft answers from 338 source questions, 107 remaining. 13 LAQs, 97 SAQs and 122 VSAQ group entries. 240 SVGs and 42 tables. Chapters 1–12 drafted. Chapter 13 has 1/14. Baseline 395f9c436c5d1645726c7cb621c021bf16eb2906.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 27 controls order, numbering and category. Ophthalmology-Coverage.csv indices 226–230 (zero-based) crosswalk only. The reserved repeat ID for V5 preserves SAQ 3 separately. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
 
