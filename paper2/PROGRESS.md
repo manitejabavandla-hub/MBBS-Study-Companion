@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**1 January 2027 · content/surgery-paper-ii · Lower limb injuries · S3A through S4B and A1**
+**1 January 2027 · content/surgery-paper-ii · Congenital malformations · S1 through S4**
+
+[Content f6c554f536efb791e4e7dae673f39b3430f8705a](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/f6c554f536efb791e4e7dae673f39b3430f8705a) follows ledger b09f1df2c7a352fae08630eb6f8997956f6acd1e.
 
 [Content 5e804986e08f4271661774f69ecb9f0d1598686a](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/5e804986e08f4271661774f69ecb9f0d1598686a) follows ledger a1922018a04dd76345d5f189e2b0762363970e79.
 
@@ -88,23 +90,40 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|19 of 32|
-|Imported entries|367|7 replacements + 1 addition|273 of 374|
-|Distinct indexed targets|363|6|263 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 8 / 0|15 / 249 / 9|
-|Reuse entries within Paper II|4|1|3 of 4 independently rewritten|
-|Answer SVGs|132|4 new drawings|118|
-|Classification trees / flow blocks|240 / 214|4 / 1|123 / 50|
-|Tables|0|1|27|
-|Imported chapter reference sections|32|1 updated|273 answers mapped across 19 chapters|
+|Chapters|32|1|20 of 32|
+|Imported entries|367|4 replacements|277 of 374|
+|Distinct indexed targets|363|4|267 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 4 / 0|15 / 253 / 9|
+|Reuse entries within Paper II|4|0|3 of 4 independently rewritten|
+|Answer SVGs|132|4 new drawings|122|
+|Classification trees / flow blocks|240 / 214|3 / 3|126 / 53|
+|Tables|0|1|28|
+|Imported chapter reference sections|32|1 updated|277 answers mapped across 20 chapters|
 
-**Remaining** — 13 unfinished chapters. 100 primary targets (3/93/4) and one linked SAQ entry remain, 101 reader entries in all. Reassess the linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 12 unfinished chapters. 96 primary targets (3/89/4) and one linked SAQ entry remain, 97 reader entries in all. Reassess the linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Lower limb injuries](lowerlimb.html) 11/11. Earlier chapters include [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Congenital malformations](congenital.html) 4/4. Earlier chapters include [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 43 PDF 49 short group 1 [Congenital talipes equinovarus](congenital.html#S1), p2-20-S1, index 267, reader 274, chapter position 1. Features, classification and management. Independent retrospective review from thyroid still pending.
+**Next** — Chapter 44 PDF 50 essay 1 [Acute pyogenic osteomyelitis](boneinfection.html#L1), p2-21-L1, index 271, reader 278, chapter position 1. A definition and classification, B aetiopathogenesis, C clinical features, D diagnosis and treatment. Retrospective review from thyroid pending.
 
 **Integration hold** — The manifest expects 367. The candidate imports 374 (18 LAQ, 343 SAQ, 13 VSAQ), 370 primary and four reuse entries. The unchanged index has 367 links to 363 destinations. Developer to reconcile seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed order and the manifest before repinning. Preserve every existing route.
+
+## Congenital malformations · chapter 43 · PDF 49 · written first pass complete 4/4
+
+All primary SAQ routes in source order. Each has editorial depth 7 and a separate 3-mark core. No printed marks, splits, CQ or OR. AI-assisted student revision notes — faculty review pending. Each ID awaits independent retrospective review and commercial rights review. Dates describe topic occurrences, with no inference of identical wording.
+
+|PDF · source · position · index · reader · route and UID|Coverage and variants|Checked references|
+|---|---|---|
+|49 · S1 · 1 · 267 · 274 [S1](congenital.html#S1) p2-20-S1|★★★★ Tier 1. Clubfoot mechanisms, clinical features, classification and treatment. Rear and medial views. NTRUHS Jul 2016, Jan 2017, Jul 2019 short answers and Jan and Sep 2020 very short answers. KNRUHS May 2024 and Jun 2025 supplementary short answers. Paper split unconfirmed. Jan 2015 flat foot stays separate at tier 3 [regional S8](regional.html#S8), p2-27-S8, index 320.|SRB 6th ed., spinal dysraphism, p. 1091 (associated talipes only). Bailey & Love 28th ed., Paediatric orthopaedics, clubfoot, pp. 625–626. [Ponseti Management, third edition](https://ponseti.medicine.uiowa.edu/sites/ponseti.medicine.uiowa.edu/files/2025-09/RedBook-Ponseti.pdf), [National Health Mission, Rashtriya Bal Swasthya Karyakram, clubfoot, PDF p. 22](https://nhm.gov.in/New-Update-2022-24/CH-Programmes/RBSK-Resource-Materials/RBSK-Procedures-and-Model-costing-for-surgeries.pdf#page=22), [Clubfoot examination and scoring, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8339810/), [Developmental mechanisms](https://pmc.ncbi.nlm.nih.gov/articles/PMC1571059/)|
+|49 · S2 · 2 · 268 · 275 [S2](congenital.html#S2) p2-20-S2|★★★★★ Tier 3. Congenital hip dislocation and developmental dysplasia screening variant. Centred versus displaced hip. NTRUHS I Aug 2015 SAQ screening.|SRB 6th ed., clinical signs, p. 1171 (hip displacement only). Bailey & Love 28th ed., Paediatric orthopaedics, hip dysplasia, pp. 615–619. [Indian multisociety hip surveillance consensus, 2022](https://pubmed.ncbi.nlm.nih.gov/35348125/), [American Academy of Orthopaedic Surgeons, infant hip guideline, 2022](https://www.aaos.org/quality/quality-programs/pediatric-developmental-dysplasia-of-the-hip/), [NHS, hip dysplasia treatment](https://www.nhs.uk/conditions/developmental-dysplasia-of-the-hip/)|
+|49 · S3 · 3 · 269 · 276 [S3](congenital.html#S3) p2-20-S3|Unstarred tier 3. Denis Browne splint (Dennis Brown variant), fitting, wear and relapse. Top view. Indirect KNRUHS May 2024 supplementary clubfoot component only. No independent sitting verified.|SRB 6th ed., spinal dysraphism, p. 1091 (associated talipes only). Bailey & Love 28th ed., Paediatric orthopaedics, clubfoot, pp. 625–626. [National Health Mission, Rashtriya Bal Swasthya Karyakram, clubfoot, PDF p. 22](https://nhm.gov.in/New-Update-2022-24/CH-Programmes/RBSK-Resource-Materials/RBSK-Procedures-and-Model-costing-for-surgeries.pdf#page=22), [Ponseti Management, third edition](https://ponseti.medicine.uiowa.edu/sites/ponseti.medicine.uiowa.edu/files/2025-09/RedBook-Ponseti.pdf), [Alder Hey, brace care](https://www.alderhey.nhs.uk/wp-content/uploads/2023/06/Boots_and_Bar_Ponseti_Treatment_PIAG_95.pdf)|
+|49 · S4 · 4 · 270 · 277 [S4](congenital.html#S4) p2-20-S4|Unstarred tier 3. Barlow and Ortolani signs, safe technique, movement diagram and matched table. Same screening parent as S2, NTRUHS I Aug 2015. No separate sitting verified.|SRB 6th ed., clinical signs, p. 1171 (hip displacement only). Bailey & Love 28th ed., Paediatric orthopaedics, hip dysplasia, pp. 615–617. [Indian multisociety hip surveillance consensus, 2022](https://pubmed.ncbi.nlm.nih.gov/35348125/), [American Academy of Pediatrics, examination safety, 2016](https://publications.aap.org/pediatrics/article/138/6/e20163107/52541/Evaluation-and-Referral-for-Developmental)|
+
+- Rechecked SHA-256 for the 12-year list a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. SRB indirect only. Specialist guidance checked 1 Jan 2027. Withhold posterior force instructions for Barlow per AAP. Use Indian surveillance guidance for imaging. Brace duration varies across services, so S3 describes one Indian regimen with individual review. Faculty to confirm local protocols. No consensus table reproduced.
+- Revisions in the read-only table apply. ENT advanced from 474957a76f5f336e71e805bafc76d36be9dda788 to 47a91d06e9c46ce4a726ed7dd21e99b85c08f78d. No overlapping branch changes or open head PR observed.
+- Scratch bash test.sh ran python3 write.py, review.py, narrow.py, draw.py and node quick.cjs. Checked 111 bullets, comparison table, 320-wide text layout and four original drawings rendered at 320 and 660. Corrected hip label collisions. No final nine-word matches against old chapter or sampled book text in screened answer bodies. Reflow can shift annotations. Physical phone, tablet, Android, themes, Liquid Glass, text resizing, handwriting and stylus untested.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 sources, parsePage and compile before and after. Only four bodies and congenital references replaced. 374 entries, 47 groups, 367 index links, 363 distinct destinations, four reuse routes, 972 local answer links unchanged. Verified order, aliases, legacy digests, marks, sanitisation and strong emphasis. node check.cjs checks all 374 register rows.
+- Separate NOTES_ROOT fixtures, NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test reader/app/{content,ent,notes-release}.test.cjs 12/12 pinned release, 11/12 before and after due to 367 manifest inventory. node --test reader/app/content.test.cjs 5/5 each with pinned Paper I. Isolated main d02f6489b676979e8aa37f87a232336c9beba363 failed 5/5 on unsupported Paper I font-weight. Integration and release remain on hold.
 
 ## Lower limb injuries · chapter 42 · PDF 48–49 · written first pass complete 11/11
 
@@ -1111,7 +1130,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix, rectum, hernia, peritoneum, biliary, liver, spleen, miscellaneous, operative, fractures, nerves and upper limb differ from this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|474957a76f5f336e71e805bafc76d36be9dda788|Markup and tracking example only. Newer checkpoint reports 160 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|47a91d06e9c46ce4a726ed7dd21e99b85c08f78d|Markup and tracking example only. Newer checkpoint reports 161 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1213,7 +1232,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |17|[nerves.html](nerves.html)|229–240|0/12/0|12|4|12|40 / 46|
 |18|[upperlimb.html](upperlimb.html)|241–256|2/14/0|16|8|16|41 / 47–48|
 |19|[lowerlimb.html](lowerlimb.html)|257–266 + unindexed A1|1/10/0|10|5|11|42 / 48–49|
-|20|[congenital.html](congenital.html)|267–270|0/4/0|4|3|0|43 / 49|
+|20|[congenital.html](congenital.html)|267–270|0/4/0|4|3|4|43 / 49|
 |21|[boneinfection.html](boneinfection.html)|271–281|2/9/0|11|4|0|44 / 50|
 |22|[bonetumours.html](bonetumours.html)|282–287|1/5/0|6|4|0|45 / 51|
 |23|[arthritis.html](arthritis.html)|288–293|0/6/0|6|2|0|46 / 52|
@@ -1605,10 +1624,10 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|267|1|1|S1|p2-20-S1|196b74e24858667b|SAQ|6–7|—|P|
-|268|2|2|S2|p2-20-S2|706cb9f5d8309f86|SAQ|6–7|—|P|
-|269|3|3|S3|p2-20-S3|37e1770c8244537f|SAQ|6–7|—|P|
-|270|4|4|S4|p2-20-S4|9b7412677c6f1de8|SAQ|6–7|—|P|
+|267|1|1|S1|p2-20-S1|196b74e24858667b|SAQ|7|49 / 1 / 1|D|
+|268|2|2|S2|p2-20-S2|706cb9f5d8309f86|SAQ|7|49 / 2 / 2|D|
+|269|3|3|S3|p2-20-S3|37e1770c8244537f|SAQ|7|49 / 3 / 3|D|
+|270|4|4|S4|p2-20-S4|9b7412677c6f1de8|SAQ|7|49 / 4 / 4|D|
 
 ### 21 · boneinfection.html
 
