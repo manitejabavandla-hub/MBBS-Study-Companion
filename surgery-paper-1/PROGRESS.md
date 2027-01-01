@@ -2,7 +2,26 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 1 January 2027 · Chapter 20 complete
+## Current checkpoint · 1 January 2027 · Chapter 21 Q1, both Q2 entries and Q3
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 95870e635119fdf4ea549aba902bc5a965b65ab9 verified remotely. Parent, reader, main, ENT and audit respectively 656c7af1df31de444ca3f76105a67d7b450dc061, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 9c2ee0a331df8fb94bfa9fd7cd19eaad385b3c7f, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production check.
+
+- 20/23 chapters complete, three unfinished. +0 chapters, +4 SAQs, two HTML charts and one table. 154/178 (14/15 LAQ, 101/115 SAQ, 39/48 VSAQ), 152/176 originals replaced, 24 legacy left. Two additions authored and 12 unresolved. 31 SVG and 85 HTML figures, 32 tables. All four point-wise. Earlier 16 formatting passes excluded.
+- HAQ PDF 22 combined SAQ/VSAQ header. Preserved four app SAQs at 7, both printed 2s, distinct clinical cores. Dates from compilation only, original papers unverified. S = SRB’s Manual of Surgery 6th, B = Bailey & Love’s Short Practice of Surgery 28th CRC 2023, printed (PDF).
+- p1-21-saq1 phimosis S1048–1050 (1060–1062), B1547–1548 (1568–1569). Paper II VSAQs Jul 2016, Jul 2019, Jan 2020, May 2024 supplementary. Jun 2025 supplementary physiological variant MCQ only. EAU steroid-first approach to symptomatic childhood disease.
+- p1-21-saq2a paraphimosis S1049–1050 (1061–1062), B1548–1549 (1569–1570). VSAQ Jan 2019 II, Jun 2025 supplementary I and Apr 2026 II. Urgent reduction and escalation.
+- p1-21-saq2b carcinoma penis S1052–1055 (1064–1067), B1551–1553 (1572–1574). Jan 2018 and Sep 2020 Paper II SAQs. Precursors, risks, presentation and treatment including separate nodal pathway. Current EAU staging decisions over historical fixed margins.
+- p1-21-saq3 penile ulcer differential S1050,1052–1053 (1062,1064–1065) inflammatory and malignant context, B1556–1557 (1577–1578) genital ulcers. No confirmed date. CDC STI 2021 and EAU online guidance checked 1 January 2027.
+https://uroweb.org/guidelines/paediatric-urology/chapter/phimosis-and-other-abnormalities-of-the-penile-skin
+https://uroweb.org/guidelines/penile-cancer/chapter/diagnostic-evaluation-and-staging
+https://uroweb.org/guidelines/penile-cancer/chapter/disease-management
+https://www.cdc.gov/std/treatment-guidelines/genital-ulcers.htm
+- python build34 and node v34.cjs passed after correcting a scratch comparison slice from four to eight fields. Reader tests unchanged. No shared nine-word sequence with corresponding old answers. 176 pinned and 178 parent identities retained. 174 other answer texts unchanged. First shock heading and 493 href occurrences retained. Compiled references, marks and figures checked. All 13 chapter entries in source order. Reader groups VSAQ 5A apart from 5B and LAQ 8 apart from adjacent SAQs. Reordering alone earns no completion credit.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs 12/12.
+- NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs 9/9.
+- Devices, theme rendering and annotation offsets untested. AI-assisted student revision notes — faculty review pending. Commercial clearance and integration pending. Next Chapter 21 p1-21-saq4 hydrocele PDF 22.
+
+## Historical checkpoint · 1 January 2027 · Chapter 20 complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 67620661a3267e69c689c6c8fd0770b0844e0bfc verified remotely. Parent, reader, main, ENT and audit respectively cc814bf0fb01a194c1b8956b0099d5c4bf3ff4f5, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 310e92fbca2bbffb887711e55a10eccdad0db38d, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest pin c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production check.
 
@@ -1175,10 +1194,10 @@ new|surg1-prostate-cancer-tnm|surg1-prostate-cancer-tnm|ba405773c61be3ac|VSAQ 3|
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-2|p1-21-saq1|p1-ch21-p1-21-saq1|4bc843e7b961e09a|SAQ 6–7|22 · 1 · SV|T1 / 4|Phimosis|H
-3|p1-21-saq2a|p1-ch21-p1-21-saq2a|b6444cd81c75f3b5|SAQ 6–7|22 · 2a · SV|T1 / 0|Paraphimosis|H
-4|p1-21-saq2b|p1-ch21-p1-21-saq2b|8aceda452f7a70ce|SAQ 6–7|22 · 2b · SV|T2 / 0|Carcinoma penis — premalignant conditions, aetiology, features and management — Precursors, causes, findings, treatment|H
-5|p1-21-saq3|p1-ch21-p1-21-saq3|3e0878c6a7918590|SAQ 6–7|22 · 3 · SV|N / 0|Differential diagnosis of a penile ulcer — Comparison|H
+2|p1-21-saq1|p1-ch21-p1-21-saq1|4bc843e7b961e09a|SAQ 6–7|22 · 1 · SV|T1 / 4|Phimosis|D
+3|p1-21-saq2a|p1-ch21-p1-21-saq2a|b6444cd81c75f3b5|SAQ 6–7|22 · 2a · SV|T1 / 0|Paraphimosis|D
+4|p1-21-saq2b|p1-ch21-p1-21-saq2b|8aceda452f7a70ce|SAQ 6–7|22 · 2b · SV|T2 / 0|Carcinoma penis — premalignant conditions, aetiology, features and management — Precursors, causes, findings, treatment|D
+5|p1-21-saq3|p1-ch21-p1-21-saq3|3e0878c6a7918590|SAQ 6–7|22 · 3 · SV|N / 0|Differential diagnosis of a penile ulcer — Comparison|D
 6|p1-21-saq4|p1-ch21-p1-21-saq4|7945e1ee2ea8c599|SAQ 6–7|22 · 4 · SV|T1 / 0|Hydrocele|H
 12|p1-21-vsaq5a|p1-ch21-p1-21-vsaq5a|be1a8708121cee8c|VSAQ 3|22 · 5 · SV|T2 / 3|Undescended testis — complications ★★★ — A complications 3m, B separate|H
 7|p1-21-saq5b|p1-ch21-p1-21-saq5b|5ef2f774cba46aac|SAQ 6–7|22 · 5 · SV|T2 / 3|Ectopic testis — A complications 3m, B separate|H
