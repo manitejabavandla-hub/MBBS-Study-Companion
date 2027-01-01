@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-30/60 draft chapters complete, 31 partial (3/11). 163/317 theory (8 L, 2 LS, 63 S, 87 V, 3 mixed LSV), 154 remaining. 6/9 facts, 169/326 covered, 14 SVG. Next 31 PDF 27 S4 FESS indications and complications **** T2. Append inside SAQs.
+30/60 draft chapters complete, 31 partial (4/11). 164/317 theory (8 L, 2 LS, 64 S, 87 V, 3 mixed LSV), 153 remaining. 6/9 facts, 170/326 covered, 14 SVG. Next 31 PDF 28 V1 T1 surgical options for chronic maxillary sinusitis, new VSAQ group.
+
+## 1 Jan 2027 • 31 ent-sinusitis S4 ent-fess
+- c0387933cdac93a5db35558039852ff2b050cc98 → fd9d50e3a2b08293ea9c30cba612b5ea54d3ab68 exact remote readback. +1 SAQ 7, +0 SVG or facts. HAQ PDF 27 T2 **** Jul/Aug 2017 NTRUHS and Jan 2024 checklist only, papers unverified.
+- Printed/PDF Dhingra 7 ch90 indications and complications 477–479/492–494, Logan Turner 11 ch6 CRS FESS 54–55/75–76. [AAO-HNSF 2025 adult CRS surgery](https://doi.org/10.1002/ohn.1287), [EyeWiki orbital compartment syndrome](https://eyewiki.aao.org/Orbital_Compartment_Syndrome) online 1 Jan 2027.
+- Medical self-review 1/1 selection and orbital emergency. Scope and originality self-review 1/1, zero ten-word matches in extracted sections. Faculty and rights checks pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage and fixture-font compile historical 08ca93d 15, current 50892c0 45, baseline 163, candidate 164. Prior questions deep equal, no expected annotation shifts, no duplicate IDs or broken fragments. node --test ent.test.cjs 4/4 twice after supplying missing app.js fixture. Chromium binary missing, narrow layout, clipping, print and live integration untested. Root AGENTS.md and HANDOVER.md returned 404.
 
 ## 1 Jan 2027 • 31 ent-sinusitis S3 ent-fungal-sinusitis
 - ce30f465449cad3cd7a3b5b456891b6d7ad7d82e → 3b83f840f4361b353171253de2f4bf41c0af2fd8 exact readback. +1 SAQ 7, +0 SVG, +0 separate facts. HAQ PDF 27 **** T3. Checklist Feb 2016 NTRUHS clinical features VSAQ, Apr 2026 Part II MCQ excluded from frequency. Original papers unverified.
