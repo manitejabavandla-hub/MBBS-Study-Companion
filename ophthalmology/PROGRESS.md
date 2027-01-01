@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Ocular Pharmacology VSAQs 3–7
+
+Current checkpoint. 287/339 draft answers from 338 source questions, 52 remaining. 14 LAQs, 120 SAQs and 153 VSAQ group entries. 283 SVGs and 51 tables. Chapters 1–16 drafted. Chapter 17 has 7/13. Baseline 1dc8601666a051e3a6e2ea76d9263a8d098f0b94. Run 4c9248eb-8e28-8327-b440-85f72ed737ab.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 33–34 control the sequence. Ophthalmology-Coverage.csv zero-based indices 281–285 used as a crosswalk only. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves.
+
+| HAQ leaf, item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 33 V3 `oph-glaucoma-drugs-vsaq-1` | 10, 236–237 and 19, 449–453 | 16, 706 and 724 | Reserved repeat ID. Classification by action, including Rho kinase inhibitors. PMC8917547 for Indian context. Nov 2020 Suppl KNRUHS relates to POAG drugs. |
+| 33 V4 `oph-drugs-prostaglandins` | 19, 453 | 16, 724 | Uses. PMC8917547, PMC4195175 and DailyMed bimatoprost eyelash indication. Jul 2018 NTRUHS refers to latanoprost. |
+| 33 V5 `oph-drugs-pilocarpine` | 10, 237 and 19, 449–450 | 16, 706 and 724 | Feb 2016 NTRUHS. Mechanism, indications and ocular complications. DailyMed pilocarpine hydrochloride for acute pressure reduction sequence and retinal risk. |
+| 34 V6 `oph-drugs-timolol` | 10, 237 and 19, 451 | 16, 724 | Mechanism, conventional adult ophthalmic solution dose, adverse effects and contraindications per DailyMed timolol maleate. Apr 2026 Suppl Part I KNRUHS MCQ association only. |
+| 34 V7 `oph-drugs-steroids` | 19, 453–454 | 10, 347–349 | Retained VSAQ placement and printed 5 marks with three-mark core. Jan 2024 KNRUHS SAQ association. DailyMed prednisolone acetate and PMC9376221 for topical precautions and selected severe allergic disease. |
+
+Commercial review pending. Original wording and two original diagrams. No clearance claimed.
+
+Technical checks passed. Chapter 17 sequence through VSAQ 7, marks, reserved IDs, reference section, HTML structure and rendered diagrams checked. Isolated reader 32dd4d6c6257cf4df44334f56e418d089e596b1b imported 287 unique questions including VSAQ 7 at 5 marks. All 282 earlier records unchanged. ENT model db4aa2f097d5b7bbd2140f662e0612bfbc1e5665 imported 171. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next · Chapter 17 VSAQ 8 · Cycloplegics · `oph-drugs-cycloplegics` · HAQ leaf 34. Mixed VSAQ/SAQ association warrants an extractable three-mark core and SAQ-level detail.
+
 ## 1 January 2027 IST · Ocular Injuries VSAQs 4–6 and Ocular Pharmacology VSAQs 1–2
 
-Current checkpoint. 282/339 draft answers from 338 source questions, 57 remaining. 14 LAQs, 120 SAQs and 148 VSAQ group entries. 281 SVGs and 51 tables. Chapters 1–16 drafted. Chapter 16 has 14/14 and Chapter 17 has 2/13. Baseline 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6. Run 71960041-4bc8-8327-844c-60fb0995b041.
+Earlier checkpoint. 282/339 draft answers from 338 source questions, 57 remaining. 14 LAQs, 120 SAQs and 148 VSAQ group entries. 281 SVGs and 51 tables. Chapters 1–16 drafted. Chapter 16 has 14/14 and Chapter 17 has 2/13. Baseline 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6. Run 71960041-4bc8-8327-844c-60fb0995b041.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 33 controls this batch. Full Chapter 16 sequence checked against leaves 31–33. Ophthalmology-Coverage.csv zero-based indices 276–280 used as a crosswalk only. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves.
 
