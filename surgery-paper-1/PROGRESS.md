@@ -2,7 +2,27 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 1 January 2027 · Chapter 23 and numbered inventory complete
+## Current checkpoint · 1 January 2027 · Supplemental reconciliation
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · eeac13a160b19faee0add8974f27cd0c9941927e verified remotely. Parent, reader, main, ENT and audit respectively 5626de01f4a5b1b6dffbc43391487a44ae4cdab9, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 667deaca983649268cbd8af93bbcd0312f756572, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Manifest c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production verification.
+
+- 23/23 numbered chapters (+0), 183 imported answers (+4 VSAQs), 15 LAQs, 115 SAQs, 53 VSAQs. All 176 originals and 7 of 14 additions authored. 37 SVG (+1), 95 HTML figures and 36 tables. Existing answers unchanged including prior formatting passes. Four new entries point-wise.
+- HAQ PDF 60 Type column establishes VSAQ for three additions below. Used only for category, retained chapter order. Three marks per default. Dates compilation only unless noted. S = SRB’s Manual of Surgery 6th, B = Bailey & Love’s Short Practice of Surgery 28th CRC 2023. Printed (PDF).
+- PDF 6 A1 trauma airway remains MCQ only. Reader needs separate MCQ category and asset handling. Do not infer a theory mark.
+- surg1-lupus-vulgaris PDF 10 A1 Jul 2018 and Jan 2020. S26 (38), B86–87 (107–108) general TB context only, no specific lupus section located in Bailey. DermNet and Indian clinical study for skin findings.
+- surg1-collar-stud-abscess PDF 10 A2 Jan 2024, secondary transcription of Paper I Q22 VSAQ section 6 × 3, original scan unverified. S432 (444), B87 (108) cervical form. Separate from p1-06-saq3b. https://www.scribd.com/document/1025228024/Surgery-Question-Papers-2012-2024-260329-193405-compressed-1
+- surg1-horner-syndrome PDF 19 A1 May 2022 and June 2025 supplementary. S437 (449), B ch 49 PDF 745 and p. 986 (1007), ACR acute painful presentation.
+- surg1-bladder-exstrophy-features PDF 21 A1 Aug 2015 and Jan 2018. S1019 (1031), B1492 (1513), clinical features only.
+- Additional sources checked 1 January 2027
+https://dermnetnz.org/topics/cutaneous-tuberculosis
+https://acsearch.acr.org/docs/3195156/Narrative
+https://www.chop.edu/conditions-diseases/epispadias
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10420341/
+- python build41 and node v41.cjs passed. 183 unique IDs, UIDs and legacy keys, 176 pinned identities, all 179 parent question objects and links preserved. Appended in HAQ order, reference articles and new compiled answers checked. First shock heading unchanged. 306px light SVG inspected in PyMuPDF. Devices, themes and annotation offsets untested.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs 12/12. NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs 9/9.
+- AI-assisted student revision notes — faculty review pending. Commercial clearance and integration pending. Next PDF 14 A1 enlarged nodes (Feb 2025), then 17, 18, 20. Search exam evidence for remaining six mixed-heading topics before assignment. No rewriting completed entries.
+
+## Historical checkpoint · 1 January 2027 · Chapter 23 and numbered inventory complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 6a9f6ecb9bb0ad2fee7d128b623152fea5604e23 verified remotely. Parent, reader, main, ENT and audit respectively ef43e9f8b5f0a9bf462fb15a4b31b1a002180445, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, e4da9f21fcc69c9bc737791f8862f5ad0df0a327, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Manifest c89b568e0f3d387128fe0fa22debcb6db17fc8aa, production unchecked.
 
@@ -1129,8 +1149,8 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 12|p1-06-saq15|p1-ch6-p1-06-saq15|d57ba8ee4fcaf225|SAQ 6–7|10 · 15 · SV|T2 / 0|Direct and indirect traumatic gangrene|D
 13|p1-06-saq16|p1-ch6-p1-06-saq16|6c53ab085811d537|SAQ 6–7|10 · 16 · SV|N / 0|Hidradenitis suppurativa|D
 20|p1-06-vsaq17|p1-ch6-p1-06-vsaq17|ff67144385b5dfb3|VSAQ 3|10 · 17 · SV|T3 / 0|MRSA|D
-—|—|—|—|Unassigned|10 · A1 · SAQs & VSAQs|TIER 2|Lupus vulgaris (cutaneous tuberculosis)|U
-—|—|—|—|Unassigned|10 · A2 · SAQs & VSAQs|TIER 3|Collar-stud abscess|U
+new|surg1-lupus-vulgaris|surg1-lupus-vulgaris|8a7521b76e6cd5d1|VSAQ 3|10 · A1 · SAQs & VSAQs|TIER 2|Lupus vulgaris (cutaneous tuberculosis)|D
+new|surg1-collar-stud-abscess|surg1-collar-stud-abscess|85b4b5f72740860a|VSAQ 3|10 · A2 · SAQs & VSAQs|TIER 3|Collar-stud abscess|D
 
 ### 07 · Ulcer (5)
 
@@ -1265,7 +1285,7 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 6|p1-17-saq6a|p1-ch17-p1-17-saq6a|96be77499ddefe15|SAQ 6–7|19 · 6 · SV|N / 0|Carotid body tumour — Separate A and B|D
 7|p1-17-saq6b|p1-ch17-p1-17-saq6b|3ee1dc990a318664|SAQ 6–7|19 · 6 · SV|N / 0|Sternomastoid tumour of infancy — Separate A and B|D
 8|p1-17-saq7|p1-ch17-p1-17-saq7|16f7837b73bf70ef|SAQ 6–7|19 · 7 · SV|T3 / 0|Enumerate midline swellings of the neck — Enumerate|D
-—|—|—|—|Unassigned|19 · A1 · SAQs & VSAQs|TIER 2|Horner syndrome|U
+new|surg1-horner-syndrome|surg1-horner-syndrome|96ae0d276b8c576b|VSAQ 3|19 · A1 · SAQs & VSAQs|TIER 2|Horner syndrome|D
 
 ### 18 · Kidneys and ureter · Urology shared I/II (8)
 
@@ -1293,7 +1313,7 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 5|p1-19-saq4b|p1-ch19-p1-19-saq4b|937a66e346269810|SAQ 6–7|21 · 4 · SV|T3 / 0|Traumatic rupture of the urethra — Separate bladder and urethra|D
 6|p1-19-saq5|p1-ch19-p1-19-saq5|e729debe3e229fdd|SAQ 6–7|21 · 5 · SV|T2 / 4|Urethral stricture — causes, clinical features, treatment and complications — Causes, findings, therapy, complications|D
 8|p1-19-vsaq6|p1-ch19-p1-19-vsaq6|5f959060fd2f62d8|VSAQ 3|21 · 6 · SV|N / 0|Hypospadias — types — Types|D
-—|—|—|—|Unassigned|21 · A1 · SAQs & VSAQs|TIER 2|Bladder exstrophy findings|U
+new|surg1-bladder-exstrophy-features|surg1-bladder-exstrophy-features|3721275c97d86af5|VSAQ 3|21 · A1 · SAQs & VSAQs|TIER 2|Bladder exstrophy findings|D
 
 ### 20 · Prostate and seminal vesicle · Urology shared I/II (4)
 
