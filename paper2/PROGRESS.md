@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · Soft tissue disorders · S1–S6**
+**2 January 2027 · content/surgery-paper-ii · Metabolic bone disease · S1–S5**
+
+[Content 0d0a65de3a75f3aac0232ed2fe70a4226c545b82](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/0d0a65de3a75f3aac0232ed2fe70a4226c545b82) follows ledger aacfdd00fc869dbb7d06d0d9bfac7c978cabbbc9.
 
 [Content c8860d56f0711b595121a9ac665ede3134fe6f45](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/c8860d56f0711b595121a9ac665ede3134fe6f45) follows ledger 5a9072d1d85ac2ed437300e62bd6cbaa0106d0cd.
 
@@ -102,23 +104,44 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|24 of 32|
-|Imported entries|367|6 replacements|306 of 374|
-|Distinct indexed targets|363|6|296 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 6 / 0|18 / 279 / 9|
-|Reuse entries within Paper II|4|0|3 of 4 independently rewritten|
-|Answer SVGs|132|2 new drawings|135|
-|Classification trees / flow blocks|240 / 214|2 / 3|147 / 72|
+|Chapters|32|1|25 of 32|
+|Imported entries|367|5 replacements|311 of 374|
+|Distinct indexed targets|363|4|300 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 5 / 0|18 / 284 / 9|
+|Reuse entries within Paper II|4|1|4 of 4 independently rewritten|
+|Answer SVGs|132|2 new drawings|137|
+|Classification trees / flow blocks|240 / 214|4 / 2|151 / 74|
 |Tables|0|0|29|
-|Imported chapter reference sections|32|1 updated|306 answers mapped across 24 chapters|
+|Imported chapter reference sections|32|1 updated|311 answers mapped across 25 chapters|
 
-**Remaining** — 8 unfinished chapters. 67 primary targets (0/63/4) and one linked SAQ entry remain, 68 reader entries in all. Reassess the linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 7 unfinished chapters, 63 primary reader entries (0/59/4). All four linked entries have first drafts. The tally of 311 includes 300 distinct indexed destinations, seven unindexed additions and four local reuse entries. Final source count awaits reconciliation. The 33 shared urology entries remain outside the Paper II importer count.
 
-**Last completed chapter** — [Soft tissue disorders](softtissue.html) 6/6. Earlier chapters include [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Metabolic bone disease](metabolic.html) 5/5. Earlier chapters include [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 48 PDF 53 [Osteoporosis](metabolic.html#S1), p2-25-S1, index 300, reader 307, local 1. Cover causes, features and treatment after checking the full stem and variant history.
+**Next** — Chapter 49 PDF 53 [Above-knee amputation](amputations.html#S1A), p2-26-S1A, index 305, reader 312, local 1. Check the whole 1A/1B block and subsequent numbering against the source.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Metabolic bone disease · chapter 48 · PDF 53 · written first pass complete 5/5
+
+Four primary answers and one local reuse. All five in source order in the combined short group. No vignette, CQ, A/B, OR or printed numerical splits here. Seven denotes editorial depth with a separate 3-mark core. Scope, safety, point length and import checked per entry. Independent retrospective review, faculty sign-off and commercial rights review remain pending for each.
+
+|PDF · local · index · reader · route and UID|Source number, requirements and question appearances|Sections and guidance checked 2 January 2027|
+|---|---|---|
+|53 · 1 · 300 · 307 [S1](metabolic.html#S1) p2-25-S1|1 ★★★★ T3 primary. Osteoporosis causes, clinical findings, radiology and treatment. KNRUHS II Feb 2025 VSAQ diagnosis variant.|SRB 6e pp 469, 490–491 secondary bone loss. Bailey & Love 28e pp 443, 523 fragility and spinal fractures. [ISCD 2023 adult positions](https://iscd.org/official-positions-2023/) · [NOGG 2024 §6](https://www.nogg.org.uk/full-guideline/section-6-pharmacological-treatment-options) · [Indian Menopause Society 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC12948155/)|
+|53 · 2 · 301 · 308 [S2](metabolic.html#S2) p2-25-S2|2 ★★★★ T2 primary. Rickets causes, clinical findings, radiology and treatment. NTRUHS I Jul 2016 SAQ with vitamin D deficiency and Jul 2019 VSAQ.|SRB 6e pp 490, 498 mineral disturbances. Bailey & Love 28e pp 614–615 childhood metabolic bone disease. [Indian Academy of Pediatrics 2021 revision §4.2–4.3](https://www.indianpediatrics.net/epub122021/RECOMM-00382.pdf#page=14) · [Bengal consensus 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11541088/) · [Rickets guidance II 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9395459/) · [Paediatric position statement 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11066174/)|
+|53 · 3 · 302 · 309 [S3](metabolic.html#S3) p2-25-S3|3 unstarred T3 primary. Adult osteomalacia short account. Jul 2016 NTRUHS I rickets SAQ is a related deficiency component only. No standalone occurrence verified.|SRB 6e pp 498, 631 hypocalcaemia and biliary disease. Bailey & Love 28e pp 340, 443, 1240 metabolic bone disease and cholestasis. [Osteomalacia clinical update 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7839817/) · [Low bone density differential](https://pmc.ncbi.nlm.nih.gov/articles/PMC6819255/)|
+|53 · 4 · 303 · 310 [S4](metabolic.html#S4) p2-25-S4|4 ★★★★ T2 reuse. Skeletal presentation, biochemical decisions, crisis and recurrence. Index 303 and the internal link open [parathyroid S1](parathyroid.html#S1), p2-02-S1 at 14. Preserve local S4. NTRUHS II cluster includes Aug 2015 adenoma SAQ, Jan 2020 crisis SAQ and recurrence VSAQ, Sep 2020 adenoma LAQ. Three sessions, no extra full answer credited.|SRB 6e pp 490–491, 493 hyperparathyroid bone disease. Bailey & Love 28e pp 882–884, 887 biochemical assessment and operative management. [NICE NG132](https://www.nice.org.uk/guidance/ng132/chapter/Recommendations) · [Society for Endocrinology emergency guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC5314807/) · [Brown tumour review 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11164281/) · [European consensus PARAT 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8789028/)|
+|53 · 5 · 304 · 311 [S5](metabolic.html#S5) p2-25-S5|5 unstarred primary. Fluorosis including dental clue, skeletal effects, investigation and exposure control. No verified sitting. Faculty to review programme and water guidance.|No specific skeletal fluorosis section located in SRB 6e or Bailey & Love 28e. Direct sources below. [NCDC fluorosis module 2023 p 11](https://ncdc.mohfw.gov.in/wp-content/uploads/2024/05/Module-Fluorosis-ToLT-30.01.2023.pdf#page=11) · [Jal Jeevan Mission water parameters](https://jaljeevanmission.gov.in/sites/default/files/guideline/jjm_operational_guidelines.pdf#page=127) · [Fluorosis imaging](https://pmc.ncbi.nlm.nih.gov/articles/PMC4732806/) · [Thoracic myelopathy case series](https://pmc.ncbi.nlm.nih.gov/articles/PMC7888201/) · [National fluorosis programme guidelines](https://www.ncdc.mohfw.gov.in/wp-content/uploads/2024/05/1-NPPCFnewguidelinebyGOI.pdf)|
+
+### Chapter 48 verification
+
+- Baseline c8860d56f0711b595121a9ac665ede3134fe6f45 → aacfdd00fc869dbb7d06d0d9bfac7c978cabbbc9. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model 68e67eee864fd6bf2196a1668e651cf4ad3d0491 with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 8acddfad145e005fc5c198b57405a06069d27dff71bfa81577cec8058a36e2bf → 977a8050431e851dcbc01b6de1c4c2100800ff4f7f1588c2c8a1901d91e1238f.
+- SRB gives limited context for S2–S3. S2 uses the Indian paediatric oral daily treatment regimen after visual verification of §4.2. Keep other schedules and non-nutritional regimens separate. Both books searched for S5 including spelling variants. SRB p 450 dietary and Bailey p 746 dental references do not establish skeletal management. Used direct Indian public health guidance and clinical literature, with specialist assessment for cord compression.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- `node check.cjs` compared sources, parsePage and compile. Other Paper II chapters identical. IDs, labels, order, legacy digests, local links, both index references to parathyroid S1 and its target preserved. Group bodies and references retained 15 strong spans across five answers. Explicit 7 replaces generic 6–7. `python vis.py` checked point length, overlap with old text and bounded source sections, and text reflow at width 320. Inspected both separate SVG renders at 320. No clipping observed.
+- Stored highlights and ink may shift with changed text. Verify annotation migration, stylus, phone, tablet, Android, adjustable type, handwriting, Liquid Glass and both themes before release. No integration, device or deployment verification.
 
 ## Soft tissue disorders · chapter 47 · PDF 52–53 · written first pass complete 6/6
 
@@ -1168,7 +1191,7 @@ Source chapter 25, PDF 26. Five combined short rows, six primary answers, six se
 
 **MCQ only** — May 2024 supplementary KNRUHS, syndrome associations of phaeochromocytoma. Separate from descriptive evidence for S3. No added reader entry.
 
-**Reuse** — Index 303, [metabolic S4](metabolic.html#S4), p2-25-S4, still points to S1 while retaining a local skeletal note. S1 includes bone changes. Independently review the local material in the orthopaedics sequence. Do not award a second draft or remove that UID.
+**Reuse** — Index 303 still opens [parathyroid S1](parathyroid.html#S1). The local skeletal note [metabolic S4](metabolic.html#S4), p2-25-S4, was independently checked and rewritten in chapter 48. Count it only as a local reuse entry.
 
 ### Source and safety checks · chapter 02
 
@@ -1253,10 +1276,10 @@ The anchor links join to the permanent register below for reader position, group
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
 |dev/reader-login|32dd4d6c6257cf4df44334f56e418d089e596b1b|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours, arthritis and soft tissue now have 18 later replacements outside this pin.|
+|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours, arthritis, soft tissue and metabolic disease have 23 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|70ba8180b8a7e7ae21ed2bd01c9f4e13ebee9375|Markup and tracking example only. Newer checkpoint reports 175 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|68e67eee864fd6bf2196a1668e651cf4ad3d0491|Markup and tracking example only. Newer checkpoint reports 178 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1363,7 +1386,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |22|[bonetumours.html](bonetumours.html)|282–287|1/5/0|6|4|6|45 / 51|
 |23|[arthritis.html](arthritis.html)|288–293|0/6/0|6|2|6|46 / 52|
 |24|[softtissue.html](softtissue.html)|294–299|0/6/0|6|2|6|47 / 52–53|
-|25|[metabolic.html](metabolic.html)|300–304|0/5/0|4|2|0|48 / 53|
+|25|[metabolic.html](metabolic.html)|300–304|0/5/0|4|2|5|48 / 53|
 |26|[amputations.html](amputations.html)|305–312|0/8/0|8|2|0|49 / 53|
 |27|[regional.html](regional.html)|313–323|0/11/0|11|2|0|50 / 54|
 |28|[orthomisc.html](orthomisc.html)|324–341|0/18/0|18|3|0|51 / 55|
@@ -1808,11 +1831,11 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|300|1|1|S1|p2-25-S1|2494c1607c916fde|SAQ|6–7|—|P|
-|301|2|2|S2|p2-25-S2|a3e0de27e9d0de6d|SAQ|6–7|—|P|
-|302|3|3|S3|p2-25-S3|b2e2743c3f216f42|SAQ|6–7|—|P|
-|303|4|4|S4|p2-25-S4|7686278c5d352f00|SAQ|6–7|—|R|
-|304|5|5|S5|p2-25-S5|0297c4b125cea947|SAQ|6–7|—|P|
+|300|1|1|S1|p2-25-S1|2494c1607c916fde|SAQ|7|53 / 1 / 1|D|
+|301|2|2|S2|p2-25-S2|a3e0de27e9d0de6d|SAQ|7|53 / 2 / 2|D|
+|302|3|3|S3|p2-25-S3|b2e2743c3f216f42|SAQ|7|53 / 3 / 3|D|
+|303|4|4|S4|p2-25-S4|7686278c5d352f00|SAQ|7|53 / 4 / 4|D|
+|304|5|5|S5|p2-25-S5|0297c4b125cea947|SAQ|7|53 / 5 / 5|D|
 
 ### 26 · amputations.html
 
