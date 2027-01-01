@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-35/60 draft chapters complete. 184/317 theory (8 L, 2 LS, 67 S, 104 V, 3 mixed LSV), 133 remaining. 6/9 facts, 190/326 covered, 14 SVG. Next 36 PDF 30 V1 clinical features of pleomorphic adenoma *** T0, inferred VSAQ.
+36/60 draft chapters complete. 185/317 theory (8 L, 2 LS, 67 S, 105 V, 3 mixed LSV), 132 remaining. 6/9 facts, 191/326 covered, 14 SVG. Next 37 PDF 30 S1 Waldeyer’s ring and importance *** T2, then A1 deglutition.
+
+## 2 Jan 2027 • 36 ent-salivary-neoplasms complete 1/1
+- Base ff66ae71cdb369cd771df4d1598b3c881594f9d3 → 50b0b28f1b11bff048b4156d0b06f072aea49274 verified exact. HAQ PDF 30 V1 ent-pleomorphic-adenoma-features *** T0 inferred VSAQ 3 marks, checklist reports no appearance 2015–26, no paper verified. +1 theory, no fact or diagram.
+- Printed/PDF Dhingra 7 ch46 pleomorphic adenoma 263/278, Logan Turner 11 ch28 salivary gland disease, neoplasms and malignant features 249–250/270–271. [AFP review June 2024](https://www.aafp.org/afp/2024/0600/salivary-gland-disorders) checked 2 Jan. Clinical features only, no treatment threshold. No Indian guideline verified.
+- Clinical self-check 2 passes including deep lobe presentation and malignant warning signs. Scope and originality 2 passes, zero exact ten-word matches in checked extracts. Faculty and commercial rights review pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage and fixture-font compile historical 08ca93d 15, current 3a0c8d5 167, baseline 184 → 185, prior parsed chapters deep equal, V1 anchor and marks correct, 221 unique IDs, fragments resolved. node --test ent.test.cjs 4/4 twice. No expected annotation shifts or importer changes. Chromium missing /usr/lib/chromium/chromium, mobile clipping, full integration and live navigation untested. AGENTS.md, ent/AGENTS.md, HANDOVER.md 404 both branches.
 
 ## 2 Jan 2027 • 35 ent-salivary-disorders complete 2/2
 - Base ca29901e774a9b0d72a8e49fc9f826ab2dff747a → e1d5aa91c1e6345a1689a5dc41bf561142e22b96 exact readback. HAQ PDF30, two 3-mark VSAQs. Printed/PDF below. Web checked 2 Jan.
