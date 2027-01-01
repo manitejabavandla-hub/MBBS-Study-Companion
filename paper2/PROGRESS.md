@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**1 January 2027 · content/surgery-paper-ii · Bone infections · L1**
+**1 January 2027 · content/surgery-paper-ii · Bone infections · L2, S1 and S2**
+
+[Content 1554630003da1bdc4c7da47c83f608f536b76184](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/1554630003da1bdc4c7da47c83f608f536b76184) follows ledger e104ea234d49140a509151a856781dfd749cee98.
 
 [Content 1df3401cbb3de861d7ea49067e9ce830cea08892](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/1df3401cbb3de861d7ea49067e9ce830cea08892) follows ledger 6c014fc19c03a6ef83bd247ca1e0933680b9f6b8.
 
@@ -92,25 +94,41 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|0 complete, 1 started|20 of 32|
-|Imported entries|367|1 replacement|278 of 374|
-|Distinct indexed targets|363|1|268 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|1 / 0 / 0|16 / 253 / 9|
+|Chapters|32|0 complete, 1 continued|20 of 32|
+|Imported entries|367|3 replacements|281 of 374|
+|Distinct indexed targets|363|3|271 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|1 / 2 / 0|17 / 255 / 9|
 |Reuse entries within Paper II|4|0|3 of 4 independently rewritten|
-|Answer SVGs|132|1 new drawing|123|
-|Classification trees / flow blocks|240 / 214|3 / 2|129 / 55|
+|Answer SVGs|132|2 new drawings|125|
+|Classification trees / flow blocks|240 / 214|2 / 3|131 / 58|
 |Tables|0|0|28|
-|Imported chapter reference sections|32|1 updated|278 answers mapped across 21 chapters|
+|Imported chapter reference sections|32|1 updated|281 answers mapped across 21 chapters|
 
-**Remaining** — 12 unfinished chapters. 95 primary targets (2/89/4) and one linked SAQ entry remain, 96 reader entries in all. Reassess the linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 12 unfinished chapters. 92 primary targets (1/87/4) and one linked SAQ entry remain, 93 reader entries in all. Reassess the linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
 **Last completed chapter** — [Congenital malformations](congenital.html) 4/4. Earlier chapters include [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 44 PDF 50 essay 2 [Pott’s disease](boneinfection.html#L2), p2-21-L2, index 272, reader 279, chapter position 2. Definition, types, aetiopathogenesis, clinical features, complications and management of spinal tuberculosis. Retrospective review from thyroid pending.
+**Next** — Chapter 44 PDF 50 short group 3A [Sequestrum](boneinfection.html#S3A), p2-21-S3A, index 275, reader 282, chapter position 5. Retain paired 3B involucrum as its own route. Check MCQ associations separately. Retrospective review from thyroid pending.
 
 **Integration hold** — The manifest expects 367. The candidate imports 374 (18 LAQ, 343 SAQ, 13 VSAQ), 370 primary and four reuse entries. The unchanged index has 367 links to 363 destinations. Developer to reconcile seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed order and the manifest before repinning. Preserve every existing route.
 
-## Bone infections · chapter 44 · PDF 50 · first pass 1/11
+## Bone infections · chapter 44 · PDF 50 · first pass 4/11
+
+Primary routes in source order, all tier 1. No printed marks, splits, CQ, OR or clinical vignette here. Reader depth below. Dates denote topic history only. AI-assisted student revision notes — faculty review pending. Each ID awaits retrospective review and separate commercial rights assessment.
+
+|PDF · position · index · reader · route and UID|Coverage and variants|Checked sections and guidance|
+|---|---|---|
+|50 · 2 · 272 · 279 [L2](boneinfection.html#L2) p2-21-L2|LAQ 2 ★★★★★ 15. Spinal tuberculosis definition, types, aetiopathogenesis, presentation, complications and care including early and late paraplegia. Sagittal drawing. NTRUHS Jan 2016 VSAQ and Jul 2019 LAQ, KNRUHS May 2022 paraplegia SAQ. Papers I and II clustered, individual paper assignment uncertain.|SRB’s Manual of Surgery 6th ed., Tuberculosis of spine, pp. 1094–1096. Bailey & Love 28th ed., mycobacterial infection, pp. 607–608 and paediatric spinal involvement, p. 636. [India INDEX-TB, spinal disease](https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/5585665076Index-TB-Guidelines.pdf#page=94), [National Tuberculosis Elimination Programme, extrapulmonary module 2023, PDF 129](https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/7702334778Training_Module_on_Extrapulmonary_TB_-_Book_24032023.pdf#page=129), [India, extrapulmonary module 2023, table 1, PDF 187](https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/7702334778Training_Module_on_Extrapulmonary_TB_-_Book_24032023.pdf#page=187), [Spinal tuberculosis imaging, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8671643/), [International Consensus Meeting 2025, spinal infections part B](https://pmc.ncbi.nlm.nih.gov/articles/PMC13535057/)|
+|50 · 3 · 273 · 280 [S1](boneinfection.html#S1) p2-21-S1|SAQ 1 ★★★ 7 with distinct 3-mark radiology core. Chronic osteomyelitis, presentation, imaging, source control, reconstruction and follow-up. Long bone section. KNRUHS May 2022 VSAQ, Jan 2024 LAQ, May 2024 supplementary radiology VSAQ and Apr 2026 management SAQ. Papers I and II clustered.|SRB 6th ed., sequestrum, p. 32. Bailey & Love 28th ed., bone infection, p. 596 and chronic osteomyelitis, pp. 604–606. [Indian Council of Medical Research, bone infection guidance, accessed 1 January 2027](https://amrtg.icmr.org.in/section-info/10/1), [Surgical review, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5367612/)|
+|50 · 4 · 274 · 281 [S2](boneinfection.html#S2) p2-21-S2|SAQ 2 ★★★★ 7 with 3-mark core. Brodie’s abscess sites and clinical features. Spelling normalised. NTRUHS I Jan 2015 SAQ, Jul 2016, Jan 2017 and Sep 2020 VSAQs.|SRB 6th ed., p. 32 covers sequestra only. Bailey & Love 28th ed., Paediatric orthopaedics, Brodie’s abscess, p. 637. [Systematic review of Brodie’s abscess, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6367194/), [Unusual acromial site, case report](https://pmc.ncbi.nlm.nih.gov/articles/PMC5293965/), [Society of Skeletal Radiology, infection terminology, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8789645/)|
+
+- L2 uses the Indian 2023 extrapulmonary module for drug-susceptible spinal disease. PDF 129 describes ten continuation months with possible extension, table 1 on PDF 187 specifies 10–16 after two intensive months. Hold shorter trial regimens and blanket surgical approach rules. Faculty to confirm local programme practice. S1 antibiotic choice and duration require deep culture results and individual review. S2 has no direct SRB entry located, so use Bailey and the linked clinical evidence for this narrow question.
+- Rechecked SHA-256 for the 12-year list a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Read-only table applies. ENT advanced from ce30f465449cad3cd7a3b5b456891b6d7ad7d82e to c0387933cdac93a5db35558039852ff2b050cc98. No parallel branch change or open head PR observed.
+- Scratch bash test.sh ran python3 write.py, review.py, narrow.py, draw.py and node quick.cjs. 129 list items, two original diagrams rendered at 320 and 660, text checked at width 320. No nine-word answer matches with sampled book sections or legacy chapter in this screen. Reflow can move handwriting. Devices, Android, glass, themes, adjustable type and stylus untested.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 sources, parsePage and compile before and after. Three answers and their chapter references changed. 374 entries, 47 groups, 367 index links, 363 distinct destinations, four reuse routes, 972 local answer links unchanged. Verified order, aliases, legacy digests, marks, sanitisation and strong emphasis. node check.cjs checks all 374 register rows.
+- Separate NOTES_ROOT fixtures, NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test reader/app/{content,ent,notes-release}.test.cjs 12/12 pinned release, 11/12 before and after due to 367 manifest inventory. node --test reader/app/content.test.cjs 5/5 each with pinned Paper I. Isolated main d02f6489b676979e8aa37f87a232336c9beba363 failed 5/5 on unsupported Paper I font-weight. Integration and release remain on hold.
+
+## Bone infections · chapter 44 · PDF 50 · historical first pass 1/11
 
 - Position 1, primary [L1](boneinfection.html#L1), UID p2-21-L1, index 271, reader 278, LAQ ★★★★★★ tier 1. Reader 15, no printed split, marks, CQ, OR or vignette on this list. A definition and classification by course and route, B aetiopathogenesis with metaphyseal spread diagram, C presentation, D diagnosis, initial care, antibiotics, source control, complications and surveillance. Chronic disease remains a separate S1.
 - Topic occurrences across papers I and II, without assigning individual papers or assuming identical stems. NTRUHS Jul 2017 VSAQ, Jan 2018 and Sep 2020 LAQs. KNRUHS Feb 2025 SAQ on treatment. Preserve distinct reader entries where present.
@@ -1143,7 +1161,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix, rectum, hernia, peritoneum, biliary, liver, spleen, miscellaneous, operative, fractures, nerves and upper limb differ from this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|ce30f465449cad3cd7a3b5b456891b6d7ad7d82e|Markup and tracking example only. Newer checkpoint reports 162 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|c0387933cdac93a5db35558039852ff2b050cc98|Markup and tracking example only. Newer checkpoint reports 163 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1246,7 +1264,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |18|[upperlimb.html](upperlimb.html)|241–256|2/14/0|16|8|16|41 / 47–48|
 |19|[lowerlimb.html](lowerlimb.html)|257–266 + unindexed A1|1/10/0|10|5|11|42 / 48–49|
 |20|[congenital.html](congenital.html)|267–270|0/4/0|4|3|4|43 / 49|
-|21|[boneinfection.html](boneinfection.html)|271–281|2/9/0|11|4|1|44 / 50|
+|21|[boneinfection.html](boneinfection.html)|271–281|2/9/0|11|4|4|44 / 50|
 |22|[bonetumours.html](bonetumours.html)|282–287|1/5/0|6|4|0|45 / 51|
 |23|[arthritis.html](arthritis.html)|288–293|0/6/0|6|2|0|46 / 52|
 |24|[softtissue.html](softtissue.html)|294–299|0/6/0|6|2|0|47 / 52|
@@ -1647,9 +1665,9 @@ The source column holds the PDF page, sequence and original number when verified
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
 |271|1|1|L1|p2-21-L1|09dad3fc2e64f360|LAQ|15|50 / 1 / 1|D|
-|272|2|2|L2|p2-21-L2|e8eda3dd58ec3f30|LAQ|15|—|P|
-|273|3|3|S1|p2-21-S1|c8bc0bff703bd6ad|SAQ|6–7|—|P|
-|274|4|4|S2|p2-21-S2|ec44f2216a4c9a93|SAQ|6–7|—|P|
+|272|2|2|L2|p2-21-L2|e8eda3dd58ec3f30|LAQ|15|50 / 2 / 2|D|
+|273|3|3|S1|p2-21-S1|c8bc0bff703bd6ad|SAQ|7|50 / 3 / 1|D|
+|274|4|4|S2|p2-21-S2|ec44f2216a4c9a93|SAQ|7|50 / 4 / 2|D|
 |275|5|5|S3A|p2-21-S3A|5d7dc319993b823c|SAQ|6–7|—|P|
 |276|6|6|S3B|p2-21-S3B|1f6a13ab5924df4e|SAQ|6–7|—|P|
 |277|7|7|S4|p2-21-S4|c9ac09f91c62c6a2|SAQ|6–7|—|P|
