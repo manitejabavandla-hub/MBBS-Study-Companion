@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Disorders of Ocular Motility VSAQs 5–8 and Diseases of Eyelids SAQ 1
+
+Current checkpoint. 232/339 draft answers from 338 source questions, 107 remaining. 13 LAQs, 97 SAQs and 122 VSAQ group entries. 240 SVGs and 42 tables. Chapters 1–12 drafted. Chapter 13 has 1/14. Baseline 395f9c436c5d1645726c7cb621c021bf16eb2906.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 27 controls order, numbering and category. Ophthalmology-Coverage.csv indices 226–230 (zero-based) crosswalk only. The reserved repeat ID for V5 preserves SAQ 3 separately. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 12 V5 `oph-motility-paralytic-vsaq-1` | 14, 353–355 | 22, 998 and 1003 | Causes and features. Feb 2018 NTRUHS refers to the SAQ cluster. Third nerve warning checked against PMC8727561. |
+| 12 V6 `oph-motility-weakening` | 14, 358 | 21, 987–991 | Three named muscle weakening procedures. |
+| 12 V7 `oph-motility-alignment` | 14, 350–351 | 21, 962–965 | Hirschberg reflex positions and cover test interpretation. |
+| 12 V8 `oph-motility-terminology` | 14, 344–345 | 21, 955 and 972–973 | Alignment with and without fusion. |
+| 13 S1 `oph-lid-blepharitis` | 15, 365–367 | 23, 1041–1044 | Causes, manifestations and treatment. Feb 2016 NTRUHS specifically tested squamous disease. EyeWiki, NHS and Indian antimicrobial stewardship review PMC9333024. |
+
+Commercial review pending. Independent wording, three new diagrams and one comparison table. No clearance claimed.
+
+Technical checks · Chapter 12 complete at four SAQs and eight VSAQs against HAQ leaves 26–27. Chapter 13 starts with SAQ 1. Checked sequence, categories, marks, reserved IDs, reference placement and HTML. Rendered 14 SVGs across both chapters at 350 px and inspected the three new diagrams. 245 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 232 distinct answers with all 227 previous objects unchanged. Read-only ENT model e4da9f21fcc69c9bc737791f8862f5ad0df0a327 imported 138. Physical-device and release integration checks pending.
+
+Next **Chapter 13 SAQ 2 — Hordeolum externum (stye) — define, causes, clinical features and management** (`oph-lid-stye`, HAQ leaf 27).
+
 ## 1 January 2027 IST · Disorders of Ocular Motility SAQ 4 and VSAQs 1–4
 
-Current checkpoint. 227/339 draft answers from 338 source questions, 112 remaining. 13 LAQs, 96 SAQs and 118 VSAQ group entries. 237 SVGs and 41 tables. Chapters 1–11 drafted. Chapter 12 has 8/12. Baseline 1f36475bd6d165e014d28c3577ee6d4a6e8ef5b9.
+Earlier checkpoint. 227/339 draft answers from 338 source questions, 112 remaining. 13 LAQs, 96 SAQs and 118 VSAQ group entries. 237 SVGs and 41 tables. Chapters 1–11 drafted. Chapter 12 has 8/12. Baseline 1f36475bd6d165e014d28c3577ee6d4a6e8ef5b9.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 26–27 control order, numbering and category. Ophthalmology-Coverage.csv indices 221–225 (zero-based) crosswalk only. V1 and V2 use reserved repeat IDs because the CSV reuses earlier IDs. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
 
