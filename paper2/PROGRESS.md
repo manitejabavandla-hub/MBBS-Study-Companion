@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**1 January 2027 · content/surgery-paper-ii · Fractures · S1, S2A and S2B**
+**1 January 2027 · content/surgery-paper-ii · Fractures · S3 through S6B**
+
+[Content 2dd14529dd25bf1362af74f53bace54e16f43b8a](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/2dd14529dd25bf1362af74f53bace54e16f43b8a) follows ledger 9e1d523cdec620bad97f34590cca3b738b882dc5.
 
 [Content 66cf313fd051f261c21e91418b82fa8a0fe16beb](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/66cf313fd051f261c21e91418b82fa8a0fe16beb) follows ledger 1451faece2d173279bed1e92581efe6d1b8f6044.
 
@@ -70,25 +72,46 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|0 complete, 1 started|15 of 32|
-|Imported entries|367|3 replacements|214 of 372|
-|Distinct indexed targets|363|3|207 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 3 / 0|12 / 193 / 9|
+|Chapters|32|0 complete, 1 continued|15 of 32|
+|Imported entries|367|5 replacements|219 of 372|
+|Distinct indexed targets|363|5|212 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 5 / 0|12 / 198 / 9|
 |Reuse entries within Paper II|4|0|2 of 4 independently rewritten|
-|Answer SVGs|132|1 new drawing|89|
-|Classification trees / flow blocks|240 / 214|4 / 0|90 / 28|
+|Answer SVGs|132|2 new drawings|91|
+|Classification trees / flow blocks|240 / 214|1 / 3|91 / 31|
 |Tables|0|0|21|
-|Imported chapter reference sections|32|1 updated|214 answers mapped across 16 chapters|
+|Imported chapter reference sections|32|1 updated|219 answers mapped across 16 chapters|
 
-**Remaining** — 17 unfinished chapters. 156 primary targets (6/146/4) and two linked SAQ entries remain, 158 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 17 unfinished chapters. 151 primary targets (6/141/4) and two linked SAQ entries remain, 153 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
 **Last completed chapter** — [Operative surgery](operative.html) 14/14. Earlier chapters include [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 39 PDF 44 source 3 [pathological fracture](fractures.html#S3), causes, diagnosis and treatment. p2-16-S3, index 210, reader 215, chapter position 4. Retrospective review from thyroid including point length and emphasis remains pending.
+**Next** — Chapter 39 PDF 44 source 7A [fixed and sliding traction](fractures.html#S7A), p2-16-S7A, index 215, reader 220, chapter position 9. Keep methods (7B) and balanced traction (7C) separate. Retrospective review from thyroid pending including point length and emphasis.
 
 **Integration hold** — The manifest expects 367. The candidate imports 372 (18 LAQ, 341 SAQ, 13 VSAQ), 368 primary and four reuse entries. The unchanged index has 367 links to 363 destinations. Developer to reconcile five unindexed A1 routes (upper GI, intestine, hernia, peritoneum and liver), mixed order and the manifest before repinning. Preserve every existing route.
 
-## Fractures · chapter 39 · PDF 44 · first pass 3/22
+## Fractures · chapter 39 · PDF 44 · first pass 8/22
+
+Five primary SAQs in source order. No printed total, split, case, CQ or OR for these entries. Seven is reader depth. Preserve separate A/B destinations. Request mixed ordered display for the historical VSAQ core without a new duplicate route. Each draft passed local technical checks and awaits faculty, rights and independent retrospective review.
+
+|Source · chapter position · index · reader · target · UID|Scope and exam evidence|Sections and clinical checks|
+|---|---|---|
+|3 · 4 · 210 · 215 [S3](fractures.html#S3) p2-16-S3|★★★ T3. Pathological fracture causes, diagnosis and management. NTRUHS I SAQ Jan 2017. Specialist work-up before fixation of suspicious lesions.|SRB 6th ed., breast cancer skeletal spread, pp. 530, 550. Bailey & Love 28th ed., Extremity trauma, pp. 443–444 and Musculoskeletal tumours, pp. 582–583. [BOAST metastatic bone disease, June 2022](https://www.boa.ac.uk/resource/boast-management-of-metastatic-bone-disease.html)|
+|4 · 5 · 211 · 216 [S4](fractures.html#S4) p2-16-S4|Unstarred T3. Healing stages and modifying factors. NTRUHS I VSAQ Jan 2016 on healing. Separate three-mark core and longitudinal diagram.|SRB 6th ed., wound healing factors, pp. 7–8 (general biology only). Bailey & Love 28th ed., Extremity trauma, fracture healing, pp. 423–424. [AAOS OrthoInfo, Nonunions](https://orthoinfo.aaos.org/en/diseases--conditions/nonunions/)|
+|5 · 6 · 212 · 217 [S5](fractures.html#S5) p2-16-S5|Unstarred T3. Open injury management. No standalone written year established. NTRUHS Jan 2019 grading belongs to S2B. KNRUHS Jan 2024 II principles and Jun 2025 supplementary triage are MCQ evidence only.|SRB 6th ed., wound debridement and shock, pp. 10, 104. Bailey & Love 28th ed., Extremity trauma, open fractures, pp. 443–444. [ICMR Open Fracture, July 2024](https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645314_9_open_fracture.pdf), [BOAST Open Fractures, 2017](https://www.boa.ac.uk/resource/boast-4-pdf.html), [BOAST compartment syndrome, July 2025 revision](https://www.boa.ac.uk/resource/boast-10-pdf.html), [CDC tetanus wound guidance, September 2026](https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html)|
+|6A · 7 · 213 · 218 [S6A](fractures.html#S6A) p2-16-S6A|Shared ★★★★ T3 for 6. Plaster support, moulding and cast complications. KNRUHS Apr 2026 splints SAQ component only. Stars displayed here in reader.|SRB 6th ed., forearm ischaemia from tight plaster, p. 157. Bailey & Love 28th ed., Extremity trauma, casts, p. 426. [MSD Manual, short arm cast, March 2026](https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-casting-procedures/how-to-apply-a-short-arm-cast), [BOAST compartment syndrome, July 2025 revision](https://www.boa.ac.uk/resource/boast-10-pdf.html), [AO Surgery Reference, forearm cast moulding](https://surgeryreference.aofoundation.org/orthopedic-trauma/pediatric-trauma/forearm-shaft/22r-d-41/closed-reduction-cast-or-splint-fixation)|
+|6B · 8 · 214 · 219 [S6B](fractures.html#S6B) p2-16-S6B|Shared ★★★★ T3 for 6. Kirschner fixation and crossed phalangeal wire drawing. Same Apr 2026 component, no second occurrence or independent stars.|SRB 6th ed., hand injuries, p. 155 (wiring principle only). Bailey & Love 28th ed., Extremity trauma, Kirschner wires and wrist fixation, pp. 426, 428, 435. [AO Surgery Reference, transverse extra-articular proximal phalanx injury](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/hand-proximal-phalanges/distal-extraarticular-transverse/k-wire-fixation), [BOAST paediatric supracondylar fractures, October 2020](https://www.boa.ac.uk/resource/boast-11-pdf.html)|
+
+### Verification for S3–S6B
+
+- Question source SHA-256 a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb rechecked. SRB context only where indicated. Excluded unrelated gastric bypass index hit. S5 uses ICMR principles and BOAST long-bone timing. Specific prophylaxis schedules held for local policy review.
+- Read-only revisions below. ENT model advanced from f5acd1080edfc5d3de8d38a1cfe7e1570fcd704b to 4b437742cfb3f670a7ed65d12f441bd9afaae3c9. No competing branch change or targeting open PR found. Fourteen untouched chapter answers retain legacy references.
+- Scratch python3 review.py, python3 narrow.py and python3 draw.py checked 135 list items, structure, 320-unit text layout and two diagrams. Revised a matching introductory phrase in S6B. No remaining nine-word matches flagged against compared source passages or previous chapter text. Limited comparison only.
+- node quick.cjs and node check.cjs on reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 compared parsed bodies, references, emphasis, sanitisation, order, IDs, marks and register. 372 entries, 47 groups, 367 index links, 363 targets, 968 local links, four reuses.
+- Separate NOTES_ROOT fixtures and NOTES_REF c89b568e0f3d387128fe0fa22debcb6db17fc8aa for node --test reader/app/{content,ent,notes-release}.test.cjs. Pinned release 12/12. Baseline and candidate 11/12 each due to the existing 367-entry inventory check. node --test reader/app/content.test.cjs 5/5 both with isolated pinned Paper I. Main fixture 0/5 from unsupported font-weight.
+- Text and drawing changes may displace ink. Physical phones, tablets, Android, stylus, adjustable fonts, Liquid Glass and themes untested. Integration held. No deployment.
+
+## Fractures · chapter 39 · PDF 44 · initial batch 3/22
 
 Three primary SAQ routes in source order, no vignette, CQ or OR. S1 has a three-mark core and seven-mark reader expansion. Seven indicates depth only. S2 has two separately marked parts. The reader summaries still mention SAQ depth for both. Retain original title digests and provide mixed ordered discovery showing actual marks. No independent star or year inferred for A. No MCQ credit.
 
@@ -885,7 +908,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix, rectum, hernia, peritoneum, biliary and liver differ from this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|f5acd1080edfc5d3de8d38a1cfe7e1570fcd704b|Markup and tracking example only. Newer checkpoint reports 128 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|4b437742cfb3f670a7ed65d12f441bd9afaae3c9|Markup and tracking example only. Newer checkpoint reports 132 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -983,7 +1006,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |13|[spleen.html](spleen.html)|178–183|0/6/0|6|1|6|36 / 41|
 |14|[miscellaneous.html](miscellaneous.html)|184–192|0/9/0|9|2|9|37 / 41–42|
 |15|[operative.html](operative.html)|193–206|0/14/0|14|5|14|38 / 42–43|
-|16|[fractures.html](fractures.html)|207–228|0/22/0|22|9|3|39 / 44|
+|16|[fractures.html](fractures.html)|207–228|0/22/0|22|9|8|39 / 44|
 |17|[nerves.html](nerves.html)|229–240|0/12/0|12|4|0|40 / 46|
 |18|[upperlimb.html](upperlimb.html)|241–256|2/14/0|16|8|0|41 / 47|
 |19|[lowerlimb.html](lowerlimb.html)|257–266|1/9/0|9|5|0|42 / 48|
@@ -1300,11 +1323,11 @@ The source column holds the PDF page, sequence and original number when verified
 |207|1|1|S1|p2-16-S1|2f816aa493a3b73a|SAQ|7|44 / 1 / S1|D|
 |208|2|2|S2A|p2-16-S2A|723d139ea0b3a2bf|SAQ|3|44 / 2A / S2A|D|
 |209|3|3|S2B|p2-16-S2B|8b0062f86fb26316|SAQ|3|44 / 2B / S2B|D|
-|210|4|4|S3|p2-16-S3|483cb6d989166aee|SAQ|6–7|—|P|
-|211|5|5|S4|p2-16-S4|63c94612873688ff|SAQ|6–7|—|P|
-|212|6|6|S5|p2-16-S5|894de5138aa46071|SAQ|6–7|—|P|
-|213|7|7|S6A|p2-16-S6A|de9cdd4dfe754784|SAQ|6–7|—|P|
-|214|8|8|S6B|p2-16-S6B|70796c2c19ad45de|SAQ|6–7|—|P|
+|210|4|4|S3|p2-16-S3|483cb6d989166aee|SAQ|7|44 / 3 / S3|D|
+|211|5|5|S4|p2-16-S4|63c94612873688ff|SAQ|7|44 / 4 / S4|D|
+|212|6|6|S5|p2-16-S5|894de5138aa46071|SAQ|7|44 / 5 / S5|D|
+|213|7|7|S6A|p2-16-S6A|de9cdd4dfe754784|SAQ|7|44 / 6A / S6A|D|
+|214|8|8|S6B|p2-16-S6B|70796c2c19ad45de|SAQ|7|44 / 6B / S6B|D|
 |215|9|9|S7A|p2-16-S7A|aa8c97a4a20a26a9|SAQ|6–7|—|P|
 |216|10|10|S7B|p2-16-S7B|606a3518422a95b4|SAQ|6–7|—|P|
 |217|11|11|S7C|p2-16-S7C|a54492c5154f2307|SAQ|6–7|—|P|
