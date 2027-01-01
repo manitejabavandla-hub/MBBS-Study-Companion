@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Lacrimal Apparatus VSAQs 2–5 and Orbit SAQ 1
+
+Current checkpoint. 257/339 draft answers from 338 source questions, 82 remaining. 14 LAQs, 109 SAQs and 134 VSAQ group entries. 264 SVGs and 47 tables. Chapters 1–14 drafted. Chapter 14 has 11/11 and Chapter 15 has 1/10. Baseline 4f57313f2c2eae000b2a4761714044c6c8d7dc6c. Run 75c6c1f4-3630-8327-a821-41368990af95.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 30 controls this batch. Chapter 14 checked across leaves 29–30. Ophthalmology-Coverage.csv zero-based indices 251–255 used as a crosswalk only. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 14 V2 `oph-lacrimal-tear-film` | 16, 387–388 | 24, 1104 | Nov 2025 KNRUHS. Classical layers, functions and mucoaqueous continuum per TFOS PMC6035753. |
+| 14 V3 `oph-lacrimal-epiphora` | 16, 390–391 | 24, 1114 | Definition and exactly three drainage causes. |
+| 14 V4 `oph-lacrimal-comparison` | 16, 393–396 | 24, 1111–1113 | Single bundled VSAQ. Feb 2017 NTRUHS, Nov 2020 Suppl, Jan 2024 and Apr 2026 Part II KNRUHS are cluster associations. AAPOS and EyeWiki for acute care. |
+| 14 V5 `oph-lacrimal-dcr` | 16, 395–396 | 24, 1122–1124 | Apr 2026 Suppl Part I and Part II KNRUHS MCQ associations only. External steps, indications, complications and contraindications. EyeWiki, NBK557851 and PMC7609300 for early endoscopic exception. |
+| 15 S1 `oph-orbit-proptosis` | 17, 403–406 | 25, 1132–1136 | Jun 2025 Suppl and Nov 2025 MCQ associations. Definition, classification, causes, investigations and management. PMC7204542, PMC7936795 and Royal Children’s Hospital guideline for orbital emergencies. |
+
+Commercial review pending. Independent wording, four original diagrams and one comparison table. No clearance claimed.
+
+Technical checks passed. Full Chapter 14 and opening Chapter 15 order, marks, reserved IDs, reference sections and strict HTML parsing checked. Rendered all 12 SVGs across both chapters and inspected the four additions. Isolated reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 257 unique questions with all 252 earlier records unchanged. ENT model 474957a76f5f336e71e805bafc76d36be9dda788 imported 160. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next · Chapter 15 SAQ 2 · Orbital cellulitis — aetiology, clinical features, management and complications · `oph-orbit-cellulitis` · HAQ leaf 30.
+
 ## 1 January 2027 IST · Lacrimal Apparatus SAQs 2–5 and VSAQ 1
 
-Current checkpoint. 252/339 draft answers from 338 source questions, 87 remaining. 14 LAQs, 108 SAQs and 130 VSAQ group entries. 260 SVGs and 46 tables. Chapters 1–13 drafted. Chapter 14 has 7/11. Baseline 00ef29853347a453fb757c92e7f59c09bf0c5418. Run 3d029947-41ac-8327-81f3-a6d61aa5f3e3.
+Earlier checkpoint. 252/339 draft answers from 338 source questions, 87 remaining. 14 LAQs, 108 SAQs and 130 VSAQ group entries. 260 SVGs and 46 tables. Chapters 1–13 drafted. Chapter 14 has 7/11. Baseline 00ef29853347a453fb757c92e7f59c09bf0c5418. Run 3d029947-41ac-8327-81f3-a6d61aa5f3e3.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 29 controls numbering and category. Ophthalmology-Coverage.csv zero-based indices 246–250 used as a crosswalk only. K = Khurana 6th edition, chapter 16 printed pages. P = Parsons 23rd edition, chapter 24 PDF leaves.
 
