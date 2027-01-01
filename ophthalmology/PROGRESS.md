@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Diseases of Eyelids SAQ 7 and VSAQs 1–4
+
+Current checkpoint. 242/339 draft answers from 338 source questions, 97 remaining. 13 LAQs, 103 SAQs and 126 VSAQ group entries. 251 SVGs and 44 tables. Chapters 1–12 drafted. Chapter 13 has 11/14. Baseline cc906d08d8656299d305616605416bd3f6edcb38.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 28 controls numbering and category. Ophthalmology-Coverage.csv indices 236–240 (zero-based) crosswalk only. V1 and V3 use the reserved repeat IDs to preserve separate SAQs. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 28 S7 `oph-lid-ptosis` | 15, 378–382 | 23, 1067–1081 | Definition, classification, causes and correction with a three-mark core. Mixed NTRUHS cluster Feb 2016, Feb 2017 and Nov 2020 Suppl. AAPOS, EyeWiki, PMC5338973, PMC8727561 and PMC10506494 for repair and acute neurological warnings. |
+| 28 V1 `oph-lid-stye-vsaq-1` | 15, 367–368 | 23, 1046–1047 | Clinical features and management. MSD Manual and Royal Children’s Hospital for treatment and orbital red flags. |
+| 28 V2 `oph-lid-internal` | 15, 370 | 23, 1047–1048 | Meibomian infection and management. MSD Manual for systemic therapy and drainage. |
+| 28 V3 `oph-lid-trichiasis-vsaq-1` | 15, 370–371 | 23, 1051–1052 | Causes. Feb 2017 NTRUHS VSAQ. |
+| 28 V4 `oph-lid-symblepharon` | 15, 376–377 | 23, 1064–1065 | Definition and causes. Right inferior fornix in section. |
+
+Commercial review pending. Independent wording, four original diagrams and one table. No clearance claimed.
+
+Technical checks · Verified Chapter 13 sequence, marks, reserved IDs, reference placement and HTML. Four new SVGs rendered and inspected at 350 px. 255 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 242 distinct answers with all 237 previous objects unchanged. Read-only ENT model c836f44511d429109b993f35dc526fae6f03c876 imported 147. Physical-device and release integration checks pending.
+
+Next **Chapter 13 VSAQ 5 — Lagophthalmos (aetiology and management)** (`oph-lid-lagophthalmos-vsaq-1`, HAQ leaf 28).
+
 ## 1 January 2027 IST · Diseases of Eyelids SAQs 2–6
 
-Current checkpoint. 237/339 draft answers from 338 source questions, 102 remaining. 13 LAQs, 102 SAQs and 122 VSAQ group entries. 247 SVGs and 43 tables. Chapters 1–12 drafted. Chapter 13 has 6/14. Baseline 8c253e5285e0485dac28a7a20a6dfe35a2a7c2af.
+Earlier checkpoint. 237/339 draft answers from 338 source questions, 102 remaining. 13 LAQs, 102 SAQs and 122 VSAQ group entries. 247 SVGs and 43 tables. Chapters 1–12 drafted. Chapter 13 has 6/14. Baseline 8c253e5285e0485dac28a7a20a6dfe35a2a7c2af.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 27–28 control the five seven-mark SAQs. Ophthalmology-Coverage.csv indices 231–235 (zero-based) crosswalk only. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
 
