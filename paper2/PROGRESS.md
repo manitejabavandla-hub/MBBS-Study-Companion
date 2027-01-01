@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**1 January 2027 · content/surgery-paper-ii · Fractures · S10 through S15 including A1**
+**1 January 2027 · content/surgery-paper-ii · Peripheral nerve injuries · S1 through S9B**
+
+[Content 3f0fd0965c144832e30d6ccf7d3d6c25a5b7305f](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/3f0fd0965c144832e30d6ccf7d3d6c25a5b7305f) follows ledger 5950beddb4de07b7d77f13a8631955d4d3fe9b8d.
 
 [Content 06a33e71da0990bb2190a66fdb6a358d9d0cdb0a](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/06a33e71da0990bb2190a66fdb6a358d9d0cdb0a) follows ledger 49d15632510bf54dc1f6e2665d063c4deddcfa60.
 
@@ -76,23 +78,52 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|16 of 32|
-|Imported entries|367|9 replacements + 1 addition|234 of 373|
-|Distinct indexed targets|363|9|226 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 10 / 0|12 / 213 / 9|
+|Chapters|32|1|17 of 32|
+|Imported entries|367|12 replacements|246 of 373|
+|Distinct indexed targets|363|12|238 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 12 / 0|12 / 225 / 9|
 |Reuse entries within Paper II|4|0|2 of 4 independently rewritten|
-|Answer SVGs|132|4 new drawings|98|
-|Classification trees / flow blocks|240 / 214|3 / 4|96 / 35|
-|Tables|0|0|23|
-|Imported chapter reference sections|32|1 updated|234 answers mapped across 16 chapters|
+|Answer SVGs|132|5 new drawings|103|
+|Classification trees / flow blocks|240 / 214|2 / 5|98 / 40|
+|Tables|0|1|24|
+|Imported chapter reference sections|32|1 updated|246 answers mapped across 17 chapters|
 
-**Remaining** — 16 unfinished chapters. 137 primary targets (6/127/4) and two linked SAQ entries remain, 139 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 15 unfinished chapters. 125 primary targets (6/115/4) and two linked SAQ entries remain, 127 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Fractures](fractures.html) 23/23. Earlier chapters include [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Peripheral nerve injuries](nerves.html) 12/12. Earlier chapters include [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 40 PDF 46 source 1 [Seddon classification of peripheral nerve injuries](nerves.html#S1), p2-17-S1, index 229, reader 235, position 1. Retrospective review from thyroid pending including point length and emphasis.
+**Next** — Chapter 41 PDF 47 source 1 [Supracondylar humerus fracture](upperlimb.html#L1), p2-18-L1, index 241, reader 247, chapter position 1. Mechanism, presentation, investigations, treatment and complications. Retrospective review from thyroid remains pending, including point length and selective emphasis.
 
 **Integration hold** — The manifest expects 367. The candidate imports 373 (18 LAQ, 342 SAQ, 13 VSAQ), 369 primary and four reuse entries. The unchanged index has 367 links to 363 destinations. Developer to reconcile six unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver and fractures), mixed order and the manifest before repinning. Preserve every existing route.
+
+## Peripheral nerve injuries · chapter 40 · PDF 46 · first pass complete 12/12
+
+All primary, unchanged SAQ discovery order. No case, CQ, OR or explicit split seen. Source positions 2, 6 and 9 each retain both parts. Group stars belong to the pair even where only B carries the legacy badge. Depth 7 reflects the combined group with separate 3-mark cores. Depth 3 follows direct VSAQ evidence for 5, 6A, 6B and 7. No item-level numerical marks inferred as historical awards. Developer to show these four as VSAQs in mixed source order without moving routes. S5 and S6A legacy summaries still say 6–7 for digest stability. Use answer marks for display. Keep S5 separate from S1. Resolve source spelling at 9B as Froment.
+
+D applies to each row for importer and draft checks. AI-assisted student revision notes — faculty review pending. Commercial rights and independent retrospective review pending on every ID.
+
+|Source · chapter position · index · reader · target · UID|Scope and exam evidence|Sections and clinical checks|
+|---|---|---|
+|1 · 1 · 229 · 235 [S1](nerves.html#S1) p2-17-S1|Unstarred T3 Seddon types, tissue continuity and prognosis. KNRUHS Jan 2024 neurapraxia component only, counted under S5.|SRB 6th ed., Peripheral nerves, Seddon classification and repair, pp. 258–259. Bailey & Love 28th ed., Extremity trauma, nerve injury, p. 421. [StatPearls, nerve injury patterns](https://www.ncbi.nlm.nih.gov/books/NBK549848/table/article-25742.table1/), [BOAST Peripheral Nerve Injury, December 2021](https://www.boa.ac.uk/resource/boast-peripheral-nerve-injury.html)|
+|2A · 2 · 230 · 236 [S2A](nerves.html#S2A) p2-17-S2A|Shared ★★★★ T3 Enumerate ulnar muscles. KNRUHS Feb 2025 claw VSAQ related only. May 2024 MCQ separate.|SRB 6th ed., Peripheral nerves, ulnar supply, pp. 262–263. Bailey & Love 28th ed., History taking and clinical examination in musculoskeletal disease, intrinsic muscle tests, pp. 481, 483. [StatPearls, Guyon canal](https://www.ncbi.nlm.nih.gov/sites/books/NBK534814/)|
+|2B · 3 · 231 · 237 [S2B](nerves.html#S2B) p2-17-S2B|Shared ★★★★ T3 Wrist drop features and management. No named sitting. The single Feb 2025 occurrence concerns the ulnar half.|SRB 6th ed., Peripheral nerves, radial injury, p. 264. Bailey & Love 28th ed., Extremity trauma, humeral shaft, p. 435 and hand examination, pp. 480–481. [BOAST Peripheral Nerve Injury, December 2021](https://www.boa.ac.uk/resource/boast-peripheral-nerve-injury.html), [AO Trauma, radial palsy with humeral fractures, 2023](https://www.aofoundation.org/trauma/about-aotrauma/blog/2023_03-blog-moharram-lambert-radial-nerve-palsy), [StatPearls, wrist drop](https://www.ncbi.nlm.nih.gov/books/NBK532993/)|
+|3 · 4 · 232 · 238 [S3](nerves.html#S3) p2-17-S3|Unstarred T1 Ulnar claw and paradox. NTRUHS Aug 2015 VSAQ, KNRUHS Apr 2021 SAQ and Feb 2025 VSAQ. Fourth topic occurrence is KNRUHS May 2024 supplementary Paper I MCQ only.|SRB 6th ed., Peripheral nerves, ulnar claw and paradox, pp. 263–264. Bailey & Love 28th ed., History taking and clinical examination in musculoskeletal disease, ulnar signs, pp. 479–481, 483. [BOAST Peripheral Nerve Injury, December 2021](https://www.boa.ac.uk/resource/boast-peripheral-nerve-injury.html), [StatPearls, Guyon canal](https://www.ncbi.nlm.nih.gov/sites/books/NBK534814/), [Claw correction and tendon transfers](https://pmc.ncbi.nlm.nih.gov/articles/PMC2741332/)|
+|4 · 5 · 233 · 239 [S4](nerves.html#S4) p2-17-S4|Unstarred T3 Delayed palsy after elbow deformity. KNRUHS Feb 2025 claw component only.|SRB 6th ed., Peripheral nerves, tardy palsy, pp. 263–264. Bailey & Love 28th ed., History taking and clinical examination in musculoskeletal disease, elbow compression, p. 484 (examination only). The upper limb, pp. 539–540 (cubital tunnel). [British Society for Surgery of the Hand, cubital tunnel syndrome](https://www.bssh.ac.uk/patients/conditions/22/cubital_tunnel_syndrome), [Tardy ulnar nerve palsy review, 2019](https://pubmed.ncbi.nlm.nih.gov/30939566/)|
+|5 · 6 · 234 · 240 [S5](nerves.html#S5) p2-17-S5|Unstarred T3 Neurapraxia. KNRUHS II Jan 2024 VSAQ once.|SRB 6th ed., Peripheral nerves, neurapraxia, p. 258. Bailey & Love 28th ed., Extremity trauma, nerve injury, p. 421. [StatPearls, nerve injury patterns](https://www.ncbi.nlm.nih.gov/books/NBK549848/table/article-25742.table1/), [BOAST Peripheral Nerve Injury, December 2021](https://www.boa.ac.uk/resource/boast-peripheral-nerve-injury.html)|
+|6A · 7 · 235 · 241 [S6A](nerves.html#S6A) p2-17-S6A|Shared ★★★ T2 Axillary nerve deficit. NTRUHS I Jan 2016 VSAQ.|SRB 6th ed., Peripheral nerves, axillary injury, p. 265. Bailey & Love 28th ed., History taking and clinical examination in musculoskeletal disease, shoulder examination, p. 485. [BOAST Peripheral Nerve Injury, December 2021](https://www.boa.ac.uk/resource/boast-peripheral-nerve-injury.html), [Royal Children’s Hospital, shoulder dislocations, paediatric context](https://www.rch.org.au/clinicalguide/guideline_index/fractures/Shoulder_Dislocations_-_Emergency_Department/), [Axillary injury after dislocation, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5890131/)|
+|6B · 8 · 236 · 242 [S6B](nerves.html#S6B) p2-17-S6B|Shared ★★★ T2 High sciatic injury. NTRUHS I Jan 2017 VSAQ. Second of two group sittings.|SRB 6th ed., Peripheral nerves, lower limb nerve pain, p. 260 and terminal divisions, pp. 264–265 (indirect). Bailey & Love 28th ed., Torso and pelvic trauma, p. 383 and foot drop, p. 499. [BOAST Peripheral Nerve Injury, December 2021](https://www.boa.ac.uk/resource/boast-peripheral-nerve-injury.html), [AAPM&R sciatic neuropathy, 17 December 2025](https://now.aapmr.org/lumbosacral-plexopathy-and-sciatic-neuropathy-differential-diagnosis-and-treatment/), [MSD Manual, posterior hip reduction](https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/how-to-reduce-a-posterior-hip-dislocation)|
+|7 · 9 · 237 · 243 [S7](nerves.html#S7) p2-17-S7|★★★★ T3 Foot drop. KNRUHS I Apr 2021 VSAQ.|SRB 6th ed., Peripheral nerves, common peroneal palsy, pp. 264–265. Bailey & Love 28th ed., History taking and clinical examination in musculoskeletal disease, gait, pp. 473, 494–495 and foot drop, p. 499. [BOAST Peripheral Nerve Injury, December 2021](https://www.boa.ac.uk/resource/boast-peripheral-nerve-injury.html), [Interdisciplinary management of foot drop, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6637663/)|
+|8 · 10 · 238 · 244 [S8](nerves.html#S8) p2-17-S8|Unstarred T3 Tinel technique and limits. KNRUHS Jan 2024 related nerve item only. Pure conduction block does not require advancing axonal regeneration.|SRB 6th ed., Peripheral nerves, Tinel sign, p. 259. Bailey & Love 28th ed., History taking and clinical examination in musculoskeletal disease, percussion, pp. 480–482 and The upper limb, p. 539. [Peripheral nerve injury and follow-up](https://pmc.ncbi.nlm.nih.gov/articles/PMC3864586/)|
+|9A · 11 · 239 · 245 [S9A](nerves.html#S9A) p2-17-S9A|Unstarred T3 Card retention and finger adduction. KNRUHS Feb 2025 claw component only.|SRB 6th ed., Peripheral nerves, card test, p. 263. Bailey & Love 28th ed., History taking and clinical examination in musculoskeletal disease, intrinsic muscle examination, p. 481 (related test only). [StatPearls, Guyon canal](https://www.ncbi.nlm.nih.gov/sites/books/NBK534814/)|
+|9B · 12 · 240 · 246 [S9B](nerves.html#S9B) p2-17-S9B|Unstarred T3 Froment key pinch and substitution. Same Feb 2025 component, no additional sitting.|SRB 6th ed., Peripheral nerves, Froment sign, p. 263. Bailey & Love 28th ed., History taking and clinical examination in musculoskeletal disease, pinch test, pp. 481, 483 and The upper limb, p. 541. [StatPearls, Guyon canal](https://www.ncbi.nlm.nih.gov/sites/books/NBK534814/), [Ulnar neuropathy evaluation](https://pubmed.ncbi.nlm.nih.gov/33232078/)|
+
+### Checks for chapter 40
+
+- Verified SHA-256 for question source a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. SRB chapter opener 258 identified between printed 257 and 259. Both books checked. Indirect sciatic and card test coverage indicated above. Use the named clinical sources for localisation and referral. No routine exploration for uncomplicated closed shaft palsy. Audit flagged anatomy and test descriptions, especially S6A. Original wording and drawings used, no claim of rights clearance.
+- Revision table refreshed. ENT model advanced from 7fca6b85982711a9d686b45d4ec5c548c39f47a3. No competing change seen in history or open PR check. Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 unchanged.
+- python3 review.py, python3 narrow.py and python3 draw.py checked 230 short points, balanced markup, links, bounded nine-word comparisons, 320-unit text layout and five sketches inspected at 320 width. Device rendering, large type, dark/light themes, Liquid Glass, Android, stylus and handwriting untested. Preserve annotation identities and review changed text and drawing offsets before migration.
+- node quick.cjs and node check.cjs compared actual imported and compiled answers, references, strong emphasis, sanitisation, marks, order, subparts and all 373 register rows. 47 groups, 367 index links, 363 targets, 970 local links and four reuse routes unchanged.
+- NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa NOTES_ROOT=$PWD/$d node --test reader/app/{content,ent,notes-release}.test.cjs passed 12/12 on release and 11/12 on both before and after. Only the existing inventory mismatch (373 against 367) failed. NOTES_ROOT=$PWD/$d node --test reader/app/content.test.cjs passed 5/5 each with pinned Paper I. Separate main fixture 0/5 due to unsupported font-weight in Paper I. No release, app or test changes. Integration hold continues.
 
 ## Fractures · chapter 39 · PDF 45 · first pass complete 23/23
 
@@ -959,10 +990,10 @@ The anchor links join to the permanent register below for reader position, group
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
 |dev/reader-login|cdbb307df50dd9e1abfcffe7278a4c5e709bdc18|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix, rectum, hernia, peritoneum, biliary and liver differ from this pin.|
+|Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix, rectum, hernia, peritoneum, biliary, liver, spleen, miscellaneous, operative, fractures and nerves differ from this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|7fca6b85982711a9d686b45d4ec5c548c39f47a3|Markup and tracking example only. Newer checkpoint reports 137 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|e4da9f21fcc69c9bc737791f8862f5ad0df0a327|Markup and tracking example only. Newer checkpoint reports 138 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1061,7 +1092,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |14|[miscellaneous.html](miscellaneous.html)|184–192|0/9/0|9|2|9|37 / 41–42|
 |15|[operative.html](operative.html)|193–206|0/14/0|14|5|14|38 / 42–43|
 |16|[fractures.html](fractures.html)|207–228 + unindexed A1|0/23/0|23|9|23|39 / 44–45|
-|17|[nerves.html](nerves.html)|229–240|0/12/0|12|4|0|40 / 46|
+|17|[nerves.html](nerves.html)|229–240|0/12/0|12|4|12|40 / 46|
 |18|[upperlimb.html](upperlimb.html)|241–256|2/14/0|16|8|0|41 / 47|
 |19|[lowerlimb.html](lowerlimb.html)|257–266|1/9/0|9|5|0|42 / 48|
 |20|[congenital.html](congenital.html)|267–270|0/4/0|4|3|0|43 / 49|
@@ -1402,18 +1433,18 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|229|1|1|S1|p2-17-S1|38ce5c091ca0894c|SAQ|6–7|—|P|
-|230|2|2|S2A|p2-17-S2A|cf367f653f43b2b0|SAQ|6–7|—|P|
-|231|3|3|S2B|p2-17-S2B|78f2b931e70c9926|SAQ|6–7|—|P|
-|232|4|4|S3|p2-17-S3|f910577fc9a33b58|SAQ|6–7|—|P|
-|233|5|5|S4|p2-17-S4|60801a092ca522f7|SAQ|6–7|—|P|
-|234|6|6|S5|p2-17-S5|0002ece01ee7d666|SAQ|6–7|—|P|
-|235|7|7|S6A|p2-17-S6A|5eee2dd229985489|SAQ|6–7|—|P|
-|236|8|8|S6B|p2-17-S6B|4e8b48c97f3167b3|SAQ|6–7|—|P|
-|237|9|9|S7|p2-17-S7|8d03b7582aac4fda|SAQ|6–7|—|P|
-|238|10|10|S8|p2-17-S8|05c53186afdb25ca|SAQ|6–7|—|P|
-|239|11|11|S9A|p2-17-S9A|dfa46a02eeaa07f2|SAQ|6–7|—|P|
-|240|12|12|S9B|p2-17-S9B|722befeb8f5c96bf|SAQ|6–7|—|P|
+|229|1|1|S1|p2-17-S1|38ce5c091ca0894c|SAQ|7|46 / 1 / 1|D|
+|230|2|2|S2A|p2-17-S2A|cf367f653f43b2b0|SAQ|7|46 / 2 / 2A|D|
+|231|3|3|S2B|p2-17-S2B|78f2b931e70c9926|SAQ|7|46 / 3 / 2B|D|
+|232|4|4|S3|p2-17-S3|f910577fc9a33b58|SAQ|7|46 / 4 / 3|D|
+|233|5|5|S4|p2-17-S4|60801a092ca522f7|SAQ|7|46 / 5 / 4|D|
+|234|6|6|S5|p2-17-S5|0002ece01ee7d666|SAQ|3|46 / 6 / 5|D|
+|235|7|7|S6A|p2-17-S6A|5eee2dd229985489|SAQ|3|46 / 7 / 6A|D|
+|236|8|8|S6B|p2-17-S6B|4e8b48c97f3167b3|SAQ|3|46 / 8 / 6B|D|
+|237|9|9|S7|p2-17-S7|8d03b7582aac4fda|SAQ|3|46 / 9 / 7|D|
+|238|10|10|S8|p2-17-S8|05c53186afdb25ca|SAQ|7|46 / 10 / 8|D|
+|239|11|11|S9A|p2-17-S9A|dfa46a02eeaa07f2|SAQ|7|46 / 11 / 9A|D|
+|240|12|12|S9B|p2-17-S9B|722befeb8f5c96bf|SAQ|7|46 / 12 / 9B|D|
 
 ### 18 · upperlimb.html
 
