@@ -1,6 +1,16 @@
 # ENT theory • content/ent-theory
 
-23/60 draft chapters complete. 128/317 theory (5 L, 2 LS, 44 S, 74 V, 3 mixed LSV), 189 remaining. 6/9 facts, 134/326 covered, 13 SVG. Next 24 PDF 23 S1 rhinolith *** T2.
+24/60 draft chapters complete. 132/317 theory (5 L, 2 LS, 47 S, 75 V, 3 mixed LSV), 185 remaining. 6/9 facts, 138/326 covered, 13 SVG. Next 25 PDF 23 S1 allergic rhinitis **** T2 aetiology, clinical features and management.
+
+## 1 Jan 2027 • 24 ent-nasal-misc complete 4/4
+- f5acd1080edfc5d3de8d38a1cfe7e1570fcd704b → 1914cebe1c237a693828d6ef3fafb6a5a908dc7c (+2 S) → 40c9ced897ae76fd358e87a4c10657bfcd20e058 (+1 S, +1 V). Both readbacks exact. No new diagrams or facts.
+- Latest Library copies, no version tokens supplied. ENT-HAQ-12Year(3).pdf p23. Checklist only, no original papers verified. Dhingra 7 ch 29 and Logan Turner 11 printed/PDF.
+- S1 ent-rhinolith 7 *** T2 NTRUHS Jul 2018, KNRUHS Jul 2021 VSAQ topic. D rhinolith 181/196, septal pressure injury 169/184. L blocked nose 63/84 foreign body differential only, no dedicated rhinolith entry found. [2023 systematic review](https://pubmed.ncbi.nlm.nih.gov/36939404/).
+- S2 ent-choanal-atresia 7 *** T1 KNRUHS Nov 2020 suppl and Jun 2025 suppl SAQ, Jan 2024 VSAQ. D choanal atresia 183/198, L ch 67 637–642/658–663 airway and surgery. [2023 Slovenian recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC9856561/). Airway first, selective stenting.
+- S3 ent-csf-rhinorrhoea 5 **** T1 NTRUHS Jul 2019 VSAQ, KNRUHS Nov 2020 suppl SAQ, Jun 2025 suppl case LAQ, Apr 2026 II SAQ. D CSF leak 183–185/198–200, L traumatic leak 88/109 and persistent leak 109/130. [Consensus 2021](https://pubmed.ncbi.nlm.nih.gov/33099888/), [IDSA 2017 §XIII](https://www.idsociety.org/practice-guideline/healthcare-associated-ventriculitis-and-meningitis/) supersedes routine fracture leak prophylaxis.
+- VA1 ent-nasal-myiasis 3 added T1 NTRUHS Aug 2016 SAQ, KNRUHS Jun 2025 suppl VSAQ and Nov 2025 LAQ component. D nasal myiasis 181–182/196–197. L blocked nose 63/84 atrophic rhinitis background only, no direct infestation section located. [Indian case evidence](https://pmc.ncbi.nlm.nih.gov/articles/PMC9702439/), no chemical or systemic regimen endorsed.
+- Medical self-check 4/4, second scope, safety and originality review 4/4. Faculty and commercial rights review pending. References embedded and tracked here under two-file restriction. No new category issues. Prior mixed filter issue remains.
+- dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 isolated node check.cjs pin0 pin1 base batch full (parsePage, compile with fixture font/licence) historical 08ca93d3 15, release 50892c08 45, base 128 → 130 → 132. Prior 23 parsed chapters deep equal, IDs and local fragments passed, 24 reference groups, 7/7/5/3 in order. node --test app/ent.test.cjs 4/4 baseline and both batches. Append only, no prior annotation shift expected. Chromium executable /usr/lib/chromium/chromium missing, narrow views and clipping untested. Release pin and inventory update pending developer review. Root and ent AGENTS.md and HANDOVER.md plus root INSTRUCTIONS.md unavailable (404).
 
 ## 1 Jan 2027 • 23 ent-nasal-granulomas complete 4/4
 - content/ent-theory dc6548580ba41b10824298fe6fd0d6b728fa20b1 → b7ed0b18d97f0f4447f6568bd42e3baa84419c9f (+3 S, 127) → 1b00de8702a9511021a96fbdb00b3478e95b3022 (+1 V, 128). Both content readbacks exact. No added facts or diagrams. Six existing asides retained.
