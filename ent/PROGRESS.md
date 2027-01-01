@@ -1,6 +1,15 @@
 # ENT theory • content/ent-theory
 
-31/60 draft chapters complete. 171/317 theory (8 L, 2 LS, 64 S, 94 V, 3 mixed LSV), 146 remaining. 6/9 facts, 177/326 covered, 14 SVG. Next 32 PDF 28 V1 inverted papilloma (Ringertz tumour), aetiology, clinical features and management **** T2.
+32/60 draft chapters complete. 175/317 theory (8 L, 2 LS, 64 S, 98 V, 3 mixed LSV), 142 remaining. 6/9 facts, 181/326 covered, 14 SVG. Next 33 PDF 29 S1 oral submucous fibrosis, etiopathogenesis, features and management ******** T1. S2–3 retain SAQ heading with printed 3 marks.
+
+## 1 Jan 2027 • 32 ent-sinonasal-tumours complete 4/4
+- Base db4aa2f097d5b7bbd2140f662e0612bfbc1e5665 → V1–2 a5de6387b024f4daa5015fc40cba24223f4b17a5 (173) → V3 and A1 c25026fb7413deb3c3842e50da4cae2ffdbf9edc (175). Exact remote reads. Four separate 3-mark VSAQs. No new facts or SVG. HAQ checklist only, original papers unverified. Printed/PDF pages. Online sources checked 1 Jan 2027.
+- ent-inverted-papilloma PDF28 V1 **** T2 Ringertz NTRUHS Feb 2019 + KNRUHS Nov 2025 aggregated. D7 ch39 inverted papilloma 227/242, LT11 ch14 papilloma 123–124/144–145. [ICAR sinonasal tumours](https://doi.org/10.1002/alr.23262).
+- ent-craniofacial-fibrous-dysplasia PDF28 V2 no recorded appearance. D7 ch40 fibrous dysplasia 231–232/246–247, LT11 ch14 tumour classification only 121/142. [FD/MAS consensus 2019](https://doi.org/10.1186/s13023-019-1102-9).
+- ent-sinonasal-proptosis PDF29 V3 **** T3 NTRUHS Jul 2019 orbital cellulitis component. D7 ch41 causes 237–238/252–253, LT11 ch4 orbital infection 34/55 and ch6 mucocele 58/79. [RCH paediatric orbital infection](https://www.rch.org.au/clinicalguide/guideline_index/Periorbital_and_orbital_cellulitis/).
+- ent-ohngren PDF29 A1 added T3 KNRUHS Apr 2026 Part II. D7 ch40 Ohngren 233/248, LT11 ch14 maxillary extent 126–127/147–148 (no named plane found, historical staging excluded). [CAP 4.3.0.0](https://www.cap.org/wp-content/uploads/protocols/HN.Nasal_4.3.0.0.REL_CAPCP.pdf?download=true#page=12).
+- Clinical self-check 4/4 including surveillance, optic nerve safety, emergency referral and historical versus modern staging. Scope and originality self-check 4/4, zero ten-word matches against book extracts. Faculty, Indian local protocol and rights review pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage and fixture-font compile historical 08ca93d 15, release 3a0c8d5 167, base 171 → 173 → 175. Prior parsed rows deep equal, 207 unique IDs, fragments intact. node --test ent.test.cjs initially missing local app.js, fetched matching source then 4/4 baseline and candidate. No expected annotation shifts or new category changes. Text lists only, no fixed widths. Narrow rendering, clipping, live links and full release untested. Root AGENTS.md and HANDOVER.md returned 404 on content branch. Release pin unchanged.
 
 ## 1 Jan 2027 • 31 ent-sinusitis complete 11/11
 - Base and reader pin 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 → V4–6 47d01ba74182c0667b29a3f51ad41e4b94ebc08d (170) → V7 4febb274e8088115b9101353f745da395c744418 (171). Exact readbacks. Four separate 3-mark VSAQs, no new facts or diagrams. HAQ PDF 28 T3 throughout, checklist only, papers unverified. Printed/PDF pages follow.
