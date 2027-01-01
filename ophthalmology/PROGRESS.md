@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Disorders of Ocular Motility SAQ 4 and VSAQs 1–4
+
+Current checkpoint. 227/339 draft answers from 338 source questions, 112 remaining. 13 LAQs, 96 SAQs and 118 VSAQ group entries. 237 SVGs and 41 tables. Chapters 1–11 drafted. Chapter 12 has 8/12. Baseline 1f36475bd6d165e014d28c3577ee6d4a6e8ef5b9.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 26–27 control order, numbering and category. Ophthalmology-Coverage.csv indices 221–225 (zero-based) crosswalk only. V1 and V2 use reserved repeat IDs because the CSV reuses earlier IDs. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 26 S4 `oph-motility-comparison` | 14, 347 and 354–357 | 21, 955 and 22, 998 and 1003 | Paralytic versus concomitant squint, including the restrictive exception. |
+| 26 V1 `oph-foundation-muscles-vsaq-1` | 14, 336–339 | 20, 923–930 and 933 | Six muscles, innervation and actions. EyeWiki Extraocular Muscles. Gaze chart uses patient’s perspective. |
+| 27 V2 `oph-motility-amblyopia-vsaq-1` | 14, 342–343 | 21, 958–959 | Classification, causes and significance. AAPOS Amblyopia. Mixed cluster Jul/Aug 2017 and Jul 2018 NTRUHS, Nov 2020 Suppl and Apr 2026 Part II KNRUHS. Separate from SAQ 1. |
+| 27 V3 `oph-motility-squint` | 14, 344 and 347 | 21, 955 and 22, 998 | Apparent, latent and manifest deviations, comitance and direction. |
+| 27 V4 `oph-motility-pseudo` | 14, 344 and 350 | 20, 922 and 21, 961 | Definition and two examples. AAPOS Pseudostrabismus for clinical assessment. |
+
+Commercial review pending. Independent wording, six original diagrams and two tables. Gaze comparison is qualitative. No clearance claimed.
+
+Technical checks · Chapter 12 sequence, marks, reserved IDs, reference placement and HTML verified. All six new SVGs rendered and inspected at 350 px. 239 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 227 distinct answers with all 222 prior objects unchanged. Read-only ENT model 7fca6b85982711a9d686b45d4ec5c548c39f47a3 imported 137. Physical-device and release integration checks pending.
+
+Next **Chapter 12 VSAQ 5 — Paralytic squint — causes and features** (`oph-motility-paralytic-vsaq-1`, HAQ leaf 27).
+
 ## 1 January 2027 IST · Neuro-Ophthalmology VSAQs 14–15 and Disorders of Ocular Motility SAQs 1–3
 
-Current checkpoint. 222/339 draft answers from 338 source questions, 117 remaining. 13 LAQs, 95 SAQs and 114 VSAQ group entries. 231 SVGs and 39 tables. Chapters 1–11 drafted. Chapter 12 has 3/12. Baseline 8e5ddd433d930ba372041cd2dcbe925bcc9f2707.
+Earlier checkpoint. 222/339 draft answers from 338 source questions, 117 remaining. 13 LAQs, 95 SAQs and 114 VSAQ group entries. 231 SVGs and 39 tables. Chapters 1–11 drafted. Chapter 12 has 3/12. Baseline 8e5ddd433d930ba372041cd2dcbe925bcc9f2707.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 26 controls numbering and categories. Ophthalmology-Coverage.csv indices 216–220 (zero-based) crosswalk only. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
 
