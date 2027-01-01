@@ -1,6 +1,15 @@
 # ENT theory • content/ent-theory
 
-33/60 draft chapters complete. 178/317 theory (8 L, 2 LS, 67 S, 98 V, 3 mixed LSV), 139 remaining. 6/9 facts, 184/326 covered, 14 SVG. Next 34 PDF 29 V1 premalignant conditions of oral cavity **** T3.
+34/60 draft chapters complete. 182/317 theory (8 L, 2 LS, 67 S, 102 V, 3 mixed LSV), 135 remaining. 6/9 facts, 188/326 covered, 14 SVG. Next 35 PDF 30 V1 acute parotitis T0.
+
+## 2 Jan 2027 • 34 ent-oral-tumours complete 4/4
+- Base 68e67eee864fd6bf2196a1668e651cf4ad3d0491 → V1–2 b9cd8c38b900dcbfbb3e5b95c7c076e201f256ac → V3–4 a23a8c6b3fbdb45a802248d2c4c258b293603b2d. Both exact readbacks. HAQ PDF29–30 VSAQ 3 each. Checklist only, original papers unverified. Printed/PDF pages, web checked 2 Jan.
+- ent-oral-opmd V1 p29 **** T3 KNRUHS Jul 2021 component only, Jan 2024 MCQ excluded. D7 ch43 fibrosis 248–249/263–264 and ch44 premalignancy 253–254/268–269, LT11 oral SCC 228/249. [OPMD consensus 2021](https://asi.onlinelibrary.wiley.com/doi/10.1111/odi.13704)
+- ent-oral-leukoplakia V2 p29 **** T3 KNRUHS Jul 2021 named, Jan 2024 MCQ excluded. D7 ch44 leukoplakia 253–254/268–269, LT11 oral SCC 228/249. [ADA 2026](https://www.ada.org/resources/research/science/evidence-based-dental-research/oral-cancer-guideline)
+- ent-oral-cancer-aetiology V3 p29 T0 no recorded appearance. D7 ch44 aetiology 254/269, LT11 oral SCC 228/249. [IARC Handbook 19](https://publications.iarc.who.int/_publications/media/download/7042/7d59a9ea50a8d4656c958476a88ff4b947ef4a91.pdf#page=4)
+- ent-ranula V4 p30 **** T3 NTRUHS Aug 2015. D7 ch44 ranula 252–253/267–268 and plunging 447/462, LT11 ch70 radiology 680–681/701–702. [Management review 2021](https://pubmed.ncbi.nlm.nih.gov/34024482/)
+- Clinical self-review 4/4 including dysplasia, biopsy, areca and plunging ranula. Scope/originality review 4/4, zero exact ten-word matches against both book extracts. Indian guidance, faculty and commercial rights checks pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage + fixture-font compile historical 08ca93d 15, pin 3a0c8d5 167, base 178 → 180 → 182. Prior chapters deep equal, 216 unique IDs, fragments valid, no expected annotation shifts or category changes. node --test ent.test.cjs 4/4 baseline and final after supplying missing reader app.js. No new diagrams. Chromium missing /usr/lib/chromium/chromium, narrow views, clipping, full reader and end-to-end link tests pending. AGENTS.md, ent/AGENTS.md and HANDOVER.md returned 404 on both branches.
 
 ## 2 Jan 2027 • 33 ent-oral-disorders complete 3/3
 - Base 70ba8180b8a7e7ae21ed2bd01c9f4e13ebee9375 → eafe8653d31dfaeb2fdeea6f21dbee3bf22ae458 exact readback. HAQ PDF29 SAQs 7/3/3. Checklist only, no original paper verification. Printed/PDF pages, web checked 2 Jan.
