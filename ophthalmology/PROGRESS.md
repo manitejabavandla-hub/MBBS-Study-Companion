@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Neuro-Ophthalmology SAQs 5–6 and VSAQs 1–3
+
+Current checkpoint. 207/339 draft answers from 338 source questions, 132 remaining. 15/7/3-mark groups contain 13 LAQs, 92 SAQs and 102 VSAQ group entries respectively (historical marks preserved). 219 SVGs and 38 tables. Chapters 1–10 drafted. Chapter 11 has 9/21. Baseline bfb44bf2de29f9431858635a6faf3c822f86ed39.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 24–25 control order, numbering and categories. CSV indices 201–205 (zero-based) crosswalk only. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 24 S5 `oph-neuro-atrophy` | 13, 325–329 | 18, 867–871 | Classification with examples, aetiology, features, differential and management. Feb 2016 and Jul/Aug 2017 NTRUHS cluster. NCBI NBK559130. |
+| 24 S6 `oph-neuro-toxic` | 13, 320 | 18, 874–877 | Tobacco amblyopia, nutritional factors, clinical features, mimics and management. NCBI NBK499979. V7 remains separate. |
+| 24 V1 `oph-neuro-tubular` | 10, 233 and 12, 288 and 23, 525 | 17, 787 | Causes of tubular vision. |
+| 25 V2 `oph-neuro-rapd` | 13, 316–317 | 8, 279 | Swinging light test and three causes. Feb 2017 and Jul 2019 NTRUHS cluster. |
+| 25 V3 `oph-neuro-argyll` | 13, 317 | 8, 280 and 26, 1227–1228 | Light–near dissociation and neurosyphilis. CDC guidance linked in chapter. |
+
+Commercial review pending. Independent prose, one comparison table and six original diagrams. No clearance claimed.
+
+Technical checks · Chapter 11 order, categories, marks, reserved IDs, reference placement and HTML checked. All six new SVGs rendered and inspected at 350 px. 218 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 207 distinct answers with the previous 202 objects unchanged. Read-only ENT model dc6548580ba41b10824298fe6fd0d6b728fa20b1 imported 124. Physical-device and release integration checks pending.
+
+Next **Chapter 11 VSAQ 4 — Adie's Pupil** (`oph-neuro-adie`, HAQ leaf 25).
+
 ## 1 January 2027 IST · Retina VSAQ 9 and Neuro-Ophthalmology SAQs 1–4
 
-Current checkpoint. 202/339 draft answers from 338 source questions, 137 remaining. 13 LAQs, 90 SAQs, 99 VSAQ group entries. 213 SVGs and 37 tables. Chapters 1–10 drafted. Chapter 11 has 4/21. Baseline 0cf4fc11da59d62a8d58de94c165221b6d1b6f58.
+Earlier checkpoint. 202/339 draft answers from 338 source questions, 137 remaining. 13 LAQs, 90 SAQs, 99 VSAQ group entries. 213 SVGs and 37 tables. Chapters 1–10 drafted. Chapter 11 has 4/21. Baseline 0cf4fc11da59d62a8d58de94c165221b6d1b6f58.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 24 controls order and categories. CSV indices 196–200 (zero-based) crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
