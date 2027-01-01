@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 2 January 2027 IST · Ocular Pharmacology VSAQs 8–12
+
+Current checkpoint. 292/339 draft answers from 338 source questions, 47 remaining. 14 LAQs, 120 SAQs and 158 VSAQ group entries. 286 SVGs and 51 tables. Chapters 1–16 drafted. Chapter 17 has 12/13. Baseline 812f9f93b07bc2f8342c154de806e271f1644099. Run fa0d5521-0fb8-8327-ac7b-8da46b7d6932.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 34 controls numbering, group and order. Ophthalmology-Coverage.csv indices 286–290 (zero-based) used only as a crosswalk. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| V8 `oph-drugs-cycloplegics` | 159, 240, 584 | 165–166, 351–352 | Aug 2016 and Jul 2019 NTRUHS cluster. Three-mark core plus cyclopentolate SAQ. DailyMed cyclopentolate and Indian consensus PMC7003594. |
+| V9 `oph-drugs-mydriatics` | 240 | 165–166, 351–352 | Mechanisms, examples and adverse effects. DailyMed phenylephrine and cyclopentolate. No independent year assigned. |
+| V10 `oph-uvea-atropine-vsaq-1` | 159, 584 | 165, 351–352 | Uses only. Nov 2020 Suppl NTRUHS, Jun 2025 Suppl and Apr 2026 Part II KNRUHS cluster. PMC7003594, PMC4429848 and PMC10491088. V13 remains separate. |
+| V11 `oph-drugs-miotics` | 449–450 | 706, 724 | Feb 2016 NTRUHS concerned pilocarpine only. DailyMed pilocarpine for acute angle closure sequence. |
+| V12 `oph-drugs-fluorescein` | 459 | 315 | Topical applications and IV angiography. Seidel precautions NBK541019. No independent year assigned. |
+
+Commercial review pending. Independently written text and three original SVGs. No clearance claimed.
+
+Technical checks passed. Chapter 17 order through V12, marks, reserved IDs, references, structured HTML and SVG rendering checked. Isolated reader 32dd4d6c6257cf4df44334f56e418d089e596b1b imported 292 unique questions with all 287 prior entries unchanged. Read-only ENT model 70ba8180b8a7e7ae21ed2bd01c9f4e13ebee9375 imported 175. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next — Chapter 17 VSAQ 13, Atropine sulphate (Atropine Eye drops) - Uses in ophthalmology, `oph-uvea-atropine-vsaq-2`. Complete chapter checks at this boundary.
+
 ## 1 January 2027 IST · Ocular Pharmacology VSAQs 3–7
 
-Current checkpoint. 287/339 draft answers from 338 source questions, 52 remaining. 14 LAQs, 120 SAQs and 153 VSAQ group entries. 283 SVGs and 51 tables. Chapters 1–16 drafted. Chapter 17 has 7/13. Baseline 1dc8601666a051e3a6e2ea76d9263a8d098f0b94. Run 4c9248eb-8e28-8327-b440-85f72ed737ab.
+Earlier checkpoint. 287/339 draft answers from 338 source questions, 52 remaining. 14 LAQs, 120 SAQs and 153 VSAQ group entries. 283 SVGs and 51 tables. Chapters 1–16 drafted. Chapter 17 has 7/13. Baseline 1dc8601666a051e3a6e2ea76d9263a8d098f0b94. Run 4c9248eb-8e28-8327-b440-85f72ed737ab.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 33–34 control the sequence. Ophthalmology-Coverage.csv zero-based indices 281–285 used as a crosswalk only. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves.
 
