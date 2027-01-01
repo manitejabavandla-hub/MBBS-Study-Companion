@@ -2,7 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 1 January 2027 · Chapter 22 Q1–3
+## Current checkpoint · 1 January 2027 · Chapter 22 complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 0fdb042691480975dde490ff1171722d7b7e5b35 verified remotely. Parent, reader, main, ENT and audit respectively e06af3d798dc6b2488eadd2b7da4be8e1166ad3c, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 7fca6b85982711a9d686b45d4ec5c548c39f47a3, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Manifest c89b568e0f3d387128fe0fa22debcb6db17fc8aa, production unchecked.
+
+- 22/23 chapters (+1). 172/179 (+1 SAQ and 4 VSAQs, 15/15 LAQs, 110/115 SAQs, 47/49 VSAQs). 169/176 originals replaced, seven left. Three additions authored, 11 unresolved. +1 SVG and one HTML figure, totals 93 HTML figures, 34 SVG and 34 tables. Point-wise, prior 16 formatting passes excluded.
+- Surgery HAQ PDF 23 Q4–5, 24 Q6–7 and A1. S = SRB’s Manual of Surgery 6th, B = Bailey & Love’s Short Practice of Surgery 28th CRC 2023. Printed (PDF). No direct exam dates for Q4–6.
+- p1-22-vsaq4 D shock lung S108 (120) and B13 (34) complication context only. Berlin oxygenation for intubated adults and ATS ventilation guidance.
+- p1-22-saq5 D empyema S1103–1105 (1115–1117) B982–983 (1003–1004). BTS 2023 adult drainage. Legacy 6–7 retained, explicit 7.
+- p1-22-vsaq6 D CABG S1125 (1137) B949–950 (970–971). ACC/AHA/SCAI 2021.
+- p1-22-vsaq7 D Pancoast tumour S1112 (1124) B985–986 (1006–1007). NCI PDQ. Apr 2021 II syndrome VSAQ per compilation.
+- surg1-thoracic-trauma-imaging D S1098–1099 (1110–1111) B373 (394). NICE NG39. A1 combined heading resolved via PDF 23 Q3 explicitly identifying April 2026 imaging as VSAQ, default 3 marks. Original paper unverified. Appended after Q7.
+- Sources checked 1 January 2027
+https://thorax.bmj.com/content/early/2023/08/08/thorax-2023-220304
+https://pmc.ncbi.nlm.nih.gov/articles/PMC7376353/
+https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq
+https://professional.heart.org/-/media/PHD-Files-2/Science-News/2/2021/2021-Coronary-Artery-Revascularization-Guideline-Slide-Set.pdf#page=62
+https://www.thoracic.org/statements/resources/cc/ards-guidelines.pdf
+https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285
+- python build39 and node v39.cjs passed. Nine entries in HAQ order. Reader groups by category. 176 pinned and 178 parent identities preserved, 174 other texts unchanged. First shock heading unchanged. 493 href occurrences, references, marks and figures checked.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs 12/12. NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs 9/9.
+- PyMuPDF 310px light SVG checked. Devices, themes and annotation offsets untested. AI-assisted student revision notes — faculty review pending. Commercial review and integration pending. Next p1-23-saq1a extradural haematoma PDF 24.
+
+## Historical checkpoint · 1 January 2027 · Chapter 22 Q1–3
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 498075fef92bc13abc9a8ef9df1afa3c8c15eda7 verified remotely. Parent, reader, main, ENT and audit respectively a6730d5cde0c6c362eec9cdf42f4f1c08a9ba79c, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 4a4fce9d7660d1d2519f002fcf03f6e27130c9ea, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Manifest c89b568e0f3d387128fe0fa22debcb6db17fc8aa, production unchecked.
 
@@ -1287,11 +1309,11 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 4|p1-22-vsaq1|p1-ch22-p1-22-vsaq1|e07f7216a42b7c2f|VSAQ 3|23 · 1 · SV|T1 / 4|Stove-in chest — Separate 3m variant|D
 2|p1-22-saq2|p1-ch22-p1-22-saq2|375c61613bdb4251|SAQ 6–7|23 · 2 · SV|T3 / 3|Tension pneumothorax|D
 5|p1-22-vsaq3|p1-ch22-p1-22-vsaq3|e0c493d1833a5958|VSAQ 3|23 · 3 · SV|T3 / 0|Haemothorax|D
-6|p1-22-vsaq4|p1-ch22-p1-22-vsaq4|077589cce3071d7d|VSAQ 3|23 · 4 · SV|N / 0|Shock lung|H
-3|p1-22-saq5|p1-ch22-p1-22-saq5|8ee6f169a9547912|SAQ 6–7|23 · 5 · SV|N / 4|Empyema thoracis|H
-7|p1-22-vsaq6|p1-ch22-p1-22-vsaq6|5271abd965eb93d6|VSAQ 3|24 · 6 · SV|N / 3|Coronary artery bypass grafting (CABG)|H
-8|p1-22-vsaq7|p1-ch22-p1-22-vsaq7|34fe9f9082acb61f|VSAQ 3|24 · 7 · SV|T3 / 0|Pancoast tumour|H
-—|—|—|—|Unassigned|24 · A1 · SAQs & VSAQs|TIER 3|Thoracic trauma imaging|U
+6|p1-22-vsaq4|p1-ch22-p1-22-vsaq4|077589cce3071d7d|VSAQ 3|23 · 4 · SV|N / 0|Shock lung|D
+3|p1-22-saq5|p1-ch22-p1-22-saq5|8ee6f169a9547912|SAQ 6–7|23 · 5 · SV|N / 4|Empyema thoracis|D
+7|p1-22-vsaq6|p1-ch22-p1-22-vsaq6|5271abd965eb93d6|VSAQ 3|24 · 6 · SV|N / 3|Coronary artery bypass grafting (CABG)|D
+8|p1-22-vsaq7|p1-ch22-p1-22-vsaq7|34fe9f9082acb61f|VSAQ 3|24 · 7 · SV|T3 / 0|Pancoast tumour|D
+new|surg1-thoracic-trauma-imaging|surg1-thoracic-trauma-imaging|11ae2e51925f308e|VSAQ 3|24 · A1 · SAQs & VSAQs|TIER 3|Thoracic trauma imaging|D
 
 ### 23 · Neurosurgery (7)
 
