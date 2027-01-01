@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Diseases of Orbit SAQs 2–4 and VSAQs 1–2
+
+Current checkpoint. 262/339 draft answers from 338 source questions, 77 remaining. 14 LAQs, 112 SAQs and 136 VSAQ group entries. 269 SVGs and 47 tables. Chapters 1–14 drafted. Chapter 15 has 6/10. Baseline 0e87407334fe52d7ee39474f32d6017962cecab3. Run 91034ff5-7d70-8327-b2d0-d154f550ef35.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 30–31 control this sequence. Ophthalmology-Coverage.csv zero-based indices 256–260 used as a crosswalk only. K = Khurana 6th edition, chapter 17 printed pages. P = Parsons 23rd edition, chapter 25 PDF leaves.
+
+| HAQ leaf, item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 30 S2 `oph-orbit-cellulitis` | 409–410 | 1139–1142 | Jan 2015 NTRUHS, Nov 2020 Suppl and Jan 2024 KNRUHS. Aetiology, clinical features, management and complications. PMC5905312 and Royal Children’s Hospital for urgent care, antibiotics and drainage. |
+| 30 S3 `oph-orbit-thyroid` | 414–415 | 1165–1168 | Jun 2025 Suppl KNRUHS. Both alternative stems retained. Ocular features and vision threats per ATA/ETA consensus PMC9807259. |
+| 30 S4 `oph-orbit-blowout` | 422–423 | 1171–1173 | Short note. Jun 2025 Suppl orbital injury MCQ context only. PMC8604618 for trapdoor entrapment and repair. |
+| 31 V1 `oph-orbit-medial-wall` | 401 | 1128–1130 | Orbital anatomy and relations. Four bone names and sequence checked against NBK531490. |
+| 31 V2 `oph-orbit-proptosis-vsaq-1` | 403–406 | 1132–1136 | Separate short answer. Jun 2025 Suppl and Nov 2025 MCQ associations. PMC7204542 and PMC7936795 for assessment and emergency signs. |
+
+Commercial review pending. Independent text and five original diagrams. No clearance claimed.
+
+Technical checks passed. Chapter 15 sequence through VSAQ 2, marks, reserved IDs, reference section, HTML structure and diagram rendering checked. Isolated reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 262 unique questions with all 257 previous records unchanged. ENT model 47a91d06e9c46ce4a726ed7dd21e99b85c08f78d imported 161. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next · Chapter 15 VSAQ 3 · Exophthalmos and enophthalmos — causes · `oph-orbit-displacement` · HAQ leaf 31.
+
 ## 1 January 2027 IST · Lacrimal Apparatus VSAQs 2–5 and Orbit SAQ 1
 
-Current checkpoint. 257/339 draft answers from 338 source questions, 82 remaining. 14 LAQs, 109 SAQs and 134 VSAQ group entries. 264 SVGs and 47 tables. Chapters 1–14 drafted. Chapter 14 has 11/11 and Chapter 15 has 1/10. Baseline 4f57313f2c2eae000b2a4761714044c6c8d7dc6c. Run 75c6c1f4-3630-8327-a821-41368990af95.
+Earlier checkpoint. 257/339 draft answers from 338 source questions, 82 remaining. 14 LAQs, 109 SAQs and 134 VSAQ group entries. 264 SVGs and 47 tables. Chapters 1–14 drafted. Chapter 14 has 11/11 and Chapter 15 has 1/10. Baseline 4f57313f2c2eae000b2a4761714044c6c8d7dc6c. Run 75c6c1f4-3630-8327-a821-41368990af95.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 30 controls this batch. Chapter 14 checked across leaves 29–30. Ophthalmology-Coverage.csv zero-based indices 251–255 used as a crosswalk only. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves.
 
