@@ -2,7 +2,40 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 1 January 2027 · Supplemental reconciliation
+## Final theory inventory · 1 January 2027
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · da5d8abc6781256ffecc145f4adc6e7ac7bed311 verified remotely. Parent, reader, main, ENT and audit respectively ba34486daa1735bfa7d242a64e55cf4ae7f31113, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, c836f44511d429109b993f35dc526fae6f03c876, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Reader manifest c89b568e0f3d387128fe0fa22debcb6db17fc8aa. Production unverified.
+
+- 23/23 chapters (+0), 189 theory entries (+2 SAQs and 4 brief answers), 15 LAQs, 117 SAQs, 57 VSAQ-group entries including one historical two-mark brief. All 176 originals redeveloped and all 13 theory additions authored. One MCQ-only topic retained separately in ledger, no theory conversion. 37 SVG and 96 HTML figures (+1), 36 tables. Six point-wise answers, no duplicated formatting credit.
+- PDF 6 A1 remains outside importer. Reader supports only LAQ, SAQ and VSAQ. App developer would need separate MCQ type, asset and rendering, without inferred theory marks. No original MCQ stem or options supplied. No additional theory writing due.
+- HAQ order retained. Individual categories below based on secondary exam transcriptions, not authenticated university originals. Historical Paper II dates only describe provenance of Paper I HAQ additions. No Paper II file changed. S = SRB’s Manual of Surgery 6th, B = Bailey & Love’s Short Practice of Surgery 28th CRC 2023, printed (PDF).
+- surg1-lymphadenopathy PDF14 A1 Feb 2025 I Q18 SAQ 6. S431–432 (443–444) B87,808 (108,829). NICE NG52 and WHO TB diagnosis.
+- surg1-neurofibroma PDF17 A1 May 2022 II Q13 Write briefly 2. Mapped to VSAQ group for short format with explicit 2 and original command. Before A2, whose order changes but identity and text remain intact. S78–79 (90–91) B641–642,810 (662–663,831). DermNet.
+- surg1-mandible-fracture-care PDF18 A1 June 2025 II Q26 VSAQ 3. S347–349 (359–361) B407–408,410 (428–429,431). AO Surgery Reference.
+- surg1-diet-dental-caries PDF18 A2 May 2024 II Q25 VSAQ 3. S351–352 (363–364) dental sequelae, B820 (841) dental assessment only. No direct diet section identified in these pages. Dietary claims from WHO and UK Delivering Better Oral Health chapter 10.
+- surg1-oral-general-health PDF18 A3 Jan 2024 II Q26 VSAQ 3. S358–360 (370–372), B814–815,820 (835–836,841). WHO Oral health.
+- surg1-kidney-waitlist-counselling PDF20 A1 Feb 2025 I Q16 SAQ 6. S330–331 (342–343), B1602–1604 (1623–1625). NOTTO manual for Indian allocation context, National Kidney Foundation for general preparation only.
+- Exam transcription and clinical links checked 1 January 2027
+https://firstranker.com/fr/frdA120525A1406611/download-knruhs-mbbs-final-year-2025-february-mb2019133-general-surgery-paper-i-previous-question-paper
+https://firstranker.com/fr/frdA200223A164373/download-knruhs-mbbs-4th-year-mb134-general-surgery-paper-ii-2022-may-question-paper
+https://charaka.academy/mbbs/question-papers/knruhs-general-surgery-paper-ii-jun-2025-question-paper/
+https://charaka.academy/mbbs/question-papers/knruhs-general-surgery-paper-ii-may-2024-question-paper/
+https://firstranker.com/fr/frdA050425A080343/download-knruhs-final-year-mbbs-mb2019134-general-surgery-paper-ii-2024-january-question-paper?nonamp=1
+https://www.nice.org.uk/guidance/ng52/resources/nonhodgkins-lymphoma-diagnosis-and-management-pdf-1837509936325#page=6
+https://dermnetnz.org/topics/solitary-neurofibroma
+https://www.nhs.uk/conditions/tooth-decay/
+https://www.who.int/Health-Topics/Oral-Health
+https://notto.mohfw.gov.in/WriteReadData/Portal/News/848_1_NOTTO_TRANSPLANT_MANUAL-final_version.pdf#page=49
+https://www.kidney.org/kidney-topics/kidney-transplant-waitlist?page=1
+https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries
+https://www.gov.uk/government/publications/delivering-better-oral-health-an-evidence-based-toolkit-for-prevention/chapter-10-healthier-eating
+https://tbksp.who.int/sites/default/files/2024-05/9789240089488-eng.pdf#page=29
+https://surgeryreference.aofoundation.org/cmf/trauma/mandible/body-simple/observation-adults
+- python build42 and node v42.cjs passed. Corrected stale totals in chapters 14, 20 and 22. All chapter counts, references, 189 unique anchors, UIDs and title keys, 176 pinned identities, 183 parent answers, prior links, marks and new compiled answers checked. First shock heading unchanged. Reader grouping can separate consecutive HAQ entries. Test annotation offsets on all rewrites and chapter 14 ordering.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs 12/12. NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs 9/9.
+- AI-assisted student revision notes — faculty review pending. Technical import tests passed. Devices, themes, annotations, commercial and question rights clearance, faculty approval and developer integration pending. Stop routine rewrites. Next checkpoint is review handoff.
+
+## Historical checkpoint · 1 January 2027 · Supplemental reconciliation
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · eeac13a160b19faee0add8974f27cd0c9941927e verified remotely. Parent, reader, main, ENT and audit respectively 5626de01f4a5b1b6dffbc43391487a44ae4cdab9, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 667deaca983649268cbd8af93bbcd0312f756572, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Manifest c89b568e0f3d387128fe0fa22debcb6db17fc8aa. No production verification.
 
@@ -1197,7 +1230,7 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 3|p1-10-saq3|p1-ch10-p1-10-saq3|fd1cbb700e5d2db6|SAQ 6–7|13 · 3 · SV|T3 / 0|Non-Hodgkin lymphoma|D
 4|p1-10-saq4|p1-ch10-p1-10-saq4|cd0b8309e332315a|SAQ 6–7|14 · 4 · SV|T3 / 0|Endemic elephantiasis — Surgical focus|D
 5|p1-10-vsaq5|p1-ch10-p1-10-vsaq5|156faf34735e370a|VSAQ 3|14 · 5 · SV|N / 0|Chyluria|D
-—|—|—|—|Unassigned|14 · A1 · SAQs & VSAQs|TIER 3|Enlarged nodes|U
+new|surg1-lymphadenopathy|surg1-lymphadenopathy|29c912271ccd8d24|SAQ 6|14 · A1 · SAQs & VSAQs|TIER 3|Enlarged nodes|D
 
 ### 11 · Skin tumours (5)
 
@@ -1242,7 +1275,7 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 4|p1-14-saq4|p1-ch14-p1-14-saq4|a8e028eab359c272|SAQ 6–7|16 · 4 · SV|T2 / 3|Ganglion|D
 6|p1-14-vsaq5|p1-ch14-p1-14-vsaq5|f5a508d5942ae1f3|VSAQ 3|17 · 5 · SV|N / 3|Glomus tumour|D
 7|p1-14-vsaq6|p1-ch14-p1-14-vsaq6|8d811e1d05028897|VSAQ 3|17 · 6 · SV|T3 / 0|Transilluminant swellings in the body — Enumerate|D
-—|—|—|—|Unassigned|17 · A1 · SAQs & VSAQs|TIER 3|Neurofibroma|U
+new|surg1-neurofibroma|surg1-neurofibroma|6551fc7e91559453|Write briefly 2 (VSAQ group)|17 · A1 · SAQs & VSAQs|TIER 3|Neurofibroma|D
 new|surg1-cock-peculiar-tumour|surg1-cock-peculiar-tumour|1525e534511e4460|VSAQ 3|17 · A2 · SAQs & VSAQs|TIER 2|Cock tumour|D
 
 ### 15 · Oral cavity and faciomaxillary diseases (10)
@@ -1259,9 +1292,9 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 8|p1-15-saq8|p1-ch15-p1-15-saq8|4bc1cffdb39076f4|SAQ 6–7|18 · 8 · SV|N / 3|Dentigerous cyst|D
 9|p1-15-saq9|p1-ch15-p1-15-saq9|ae63f741ff6d1c93|SAQ 6–7|18 · 9 · SV|N / 0|Ankyloglossia|D
 10|p1-15-saq10|p1-ch15-p1-15-saq10|c689d1b4e136989a|SAQ 6–7|18 · 10 · SV|T3 / 0|Cancrum oris (noma)|D
-—|—|—|—|Unassigned|18 · A1 · SAQs & VSAQs|TIER 3|Mandibular fracture care|U
-—|—|—|—|Unassigned|18 · A2 · SAQs & VSAQs|TIER 3|Diet and caries|U
-—|—|—|—|Unassigned|18 · A3 · SAQs & VSAQs|TIER 3|Oral and systemic health|U
+new|surg1-mandible-fracture-care|surg1-mandible-fracture-care|0e97b932fe32ced4|VSAQ 3|18 · A1 · SAQs & VSAQs|TIER 3|Mandibular fracture care|D
+new|surg1-diet-dental-caries|surg1-diet-dental-caries|00e3b80ae284e412|VSAQ 3|18 · A2 · SAQs & VSAQs|TIER 3|Diet and caries|D
+new|surg1-oral-general-health|surg1-oral-general-health|deaca4a2e99e2f1d|VSAQ 3|18 · A3 · SAQs & VSAQs|TIER 3|Oral and systemic health|D
 
 ### 16 · Salivary glands (4)
 
@@ -1299,7 +1332,7 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 6|p1-18-saq6|p1-ch18-p1-18-saq6|a49a045003421a5c|SAQ 6–7|20 · 6 · LSV|T3 / 4|Wilms tumour (nephroblastoma) — features, diagnosis, differential, spread and treatment — Features, tests, clarify d/, spread, treatment|D
 7|p1-18-saq7|p1-ch18-p1-18-saq7|7ea76078aedcc17c|SAQ 6–7|20 · 7 · LSV|T2 / 0|Renal cell carcinoma (RCC)|D
 8|p1-18-saq8|p1-ch18-p1-18-saq8|61d9a0b0d7fd4248|SAQ 6–7|20 · 8 · LSV|T3 / 0|Dietl’s crisis|D
-—|—|—|—|Unassigned|20 · A1 · LAQs, SAQs & VSAQs|TIER 3|Transplant waiting-list family counselling|U
+new|surg1-kidney-waitlist-counselling|surg1-kidney-waitlist-counselling|f44bdfcf4065363a|SAQ 6|20 · A1 · LAQs, SAQs & VSAQs|TIER 3|Transplant waiting-list family counselling|D
 
 ### 19 · Urinary bladder and urethra · Urology shared I/II (8)
 
