@@ -2,7 +2,25 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 1 January 2027 · Chapter 21 complete
+## Current checkpoint · 1 January 2027 · Chapter 22 Q1–3
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 498075fef92bc13abc9a8ef9df1afa3c8c15eda7 verified remotely. Parent, reader, main, ENT and audit respectively a6730d5cde0c6c362eec9cdf42f4f1c08a9ba79c, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 4a4fce9d7660d1d2519f002fcf03f6e27130c9ea, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Manifest c89b568e0f3d387128fe0fa22debcb6db17fc8aa, production unchecked.
+
+- 21/23 chapters (+0), last complete 21. 167/178 (+2 SAQ and 2 VSAQ, 15/15 LAQs, 109/115 SAQs, 43/48 VSAQs). 165/176 originals replaced, 11 left. Two additions authored, 12 unresolved. +1 SVG and one HTML decision chart, totals 92 HTML figures, 33 SVG and 34 tables. Point-wise, prior 16 formatting passes excluded.
+- Surgery HAQ PDF 23 combined heading. SAQs retain 6–7 labels with explicit 7 marks. Dates compilation only. S = SRB’s Manual of Surgery 6th ch 28, B = Bailey & Love’s Short Practice of Surgery 28th CRC 2023 ch 29. Printed (PDF).
+- p1-22-saq1 D flail chest S1100–1101 (1112–1113) B375,377 (396,398). Jan 2019 and Jan 2024 SAQs, Feb 2025 treatment MCQ separate. Clinical movement distinguished from imaging definition.
+- p1-22-vsaq1 D stove-in chest 3 marks S1100 (1112) for depression, B375 (396) associated flail physiology. Jan 2017 VSAQ in aggregate only.
+- p1-22-saq2 D tension pneumothorax S1101–1102 (1113–1114) B373–374 (394–395). Jul 2019 II general pneumothorax SAQ only. NICE NG39 expert open decompression and chest drainage, needle bridge if needed.
+- p1-22-vsaq3 D haemothorax 3 marks S1098,1102 (1110,1114) B373,375 (394,396). Apr 2026 imaging component only.
+- WSES–AAST 2025, NICE NG39 and WSES/CWIS 2024 checked 1 January 2027
+https://link.springer.com/article/10.1186/s13017-025-00651-1
+https://www.nice.org.uk/guidance/ng39/resources/major-trauma-assessment-and-initial-management-pdf-1837400761285
+https://link.springer.com/article/10.1186/s13017-024-00559-2
+- python build38 and node v38.cjs passed. All eight entries in HAQ order in HTML. Reader groups by category, separating Q1 variants. 176 pinned and 178 parent identities preserved, 174 other answer texts unchanged. First shock heading unchanged. 493 href occurrences, references, order, marks and figures checked.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs 12/12. NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs 9/9.
+- PyMuPDF 310px light SVG checked. Devices, themes and annotation offsets untested. AI-assisted student revision notes — faculty review pending. Commercial review and integration pending. Next p1-22-vsaq4 shock lung PDF 23.
+
+## Historical checkpoint · 1 January 2027 · Chapter 21 complete
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 8db13e656084d2ac1a122ab8b64ef8972174262b verified remotely. Parent, reader, main, ENT and audit respectively 23283d0637c4400512188d24e0716c84a8a4141e, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 4b437742cfb3f670a7ed65d12f441bd9afaae3c9, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Manifest c89b568e0f3d387128fe0fa22debcb6db17fc8aa, production unchecked.
 
@@ -1265,10 +1283,10 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 
 Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · group | Priority | Task or split | State
 ---|---|---|---|---|---|---|---|---
-1|p1-22-saq1|p1-ch22-p1-22-saq1|909ed24ff46ec7f9|SAQ 6–7|23 · 1 · SV|T1 / 4|Flail chest — Separate 3m variant|H
-4|p1-22-vsaq1|p1-ch22-p1-22-vsaq1|e07f7216a42b7c2f|VSAQ 3|23 · 1 · SV|T1 / 4|Stove-in chest — Separate 3m variant|H
-2|p1-22-saq2|p1-ch22-p1-22-saq2|375c61613bdb4251|SAQ 6–7|23 · 2 · SV|T3 / 3|Tension pneumothorax|H
-5|p1-22-vsaq3|p1-ch22-p1-22-vsaq3|e0c493d1833a5958|VSAQ 3|23 · 3 · SV|T3 / 0|Haemothorax|H
+1|p1-22-saq1|p1-ch22-p1-22-saq1|909ed24ff46ec7f9|SAQ 6–7|23 · 1 · SV|T1 / 4|Flail chest — Separate 3m variant|D
+4|p1-22-vsaq1|p1-ch22-p1-22-vsaq1|e07f7216a42b7c2f|VSAQ 3|23 · 1 · SV|T1 / 4|Stove-in chest — Separate 3m variant|D
+2|p1-22-saq2|p1-ch22-p1-22-saq2|375c61613bdb4251|SAQ 6–7|23 · 2 · SV|T3 / 3|Tension pneumothorax|D
+5|p1-22-vsaq3|p1-ch22-p1-22-vsaq3|e0c493d1833a5958|VSAQ 3|23 · 3 · SV|T3 / 0|Haemothorax|D
 6|p1-22-vsaq4|p1-ch22-p1-22-vsaq4|077589cce3071d7d|VSAQ 3|23 · 4 · SV|N / 0|Shock lung|H
 3|p1-22-saq5|p1-ch22-p1-22-saq5|8ee6f169a9547912|SAQ 6–7|23 · 5 · SV|N / 4|Empyema thoracis|H
 7|p1-22-vsaq6|p1-ch22-p1-22-vsaq6|5271abd965eb93d6|VSAQ 3|24 · 6 · SV|N / 3|Coronary artery bypass grafting (CABG)|H
