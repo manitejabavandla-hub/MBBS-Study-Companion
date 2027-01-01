@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · Amputations · S1A–S7**
+**2 January 2027 · content/surgery-paper-ii · Regional disorders · S1–S10**
+
+[Content 59ae0db552b05448c18a4271abc263b216578478](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/59ae0db552b05448c18a4271abc263b216578478) follows ledger dbde88da4fc0786d61245c1150855321d95ffdb6.
 
 [Content 0ec074fd43403a90b5f8fc9605ad412e6fc0b293](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/0ec074fd43403a90b5f8fc9605ad412e6fc0b293) follows ledger 140640bb7bb4bf6b7ca7c5bef4b9b5ac4a0d1110.
 
@@ -106,23 +108,50 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|26 of 32|
-|Imported entries|367|8 replacements|319 of 374|
-|Distinct indexed targets|363|8|308 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 8 / 0|18 / 292 / 9|
+|Chapters|32|1|27 of 32|
+|Imported entries|367|11 replacements|330 of 374|
+|Distinct indexed targets|363|11|319 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 11 / 0|18 / 303 / 9|
 |Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
-|Answer SVGs|132|2 new drawings|139|
-|Classification trees / flow blocks|240 / 214|7 / 1|158 / 75|
-|Tables|0|0|29|
-|Imported chapter reference sections|32|1 updated|319 answers mapped across 26 chapters|
+|Answer SVGs|132|3 new drawings|142|
+|Classification trees / flow blocks|240 / 214|6 / 3|164 / 78|
+|Tables|0|1|30|
+|Imported chapter reference sections|32|1 updated|330 answers mapped across 27 chapters|
 
-**Remaining** — 6 unfinished chapters, 55 primary reader entries (0/51/4). The 319 drafts include 308 distinct indexed destinations, seven unindexed additions and all four local reuse entries. Final source count awaits reconciliation. The 33 shared urology entries remain outside the Paper II importer count.
+**Remaining** — 5 unfinished chapters, 44 primary reader entries (0/40/4). The 330 drafts include 319 distinct indexed destinations, seven unindexed additions and all four local reuse entries. Final source count awaits reconciliation. The 33 shared urology entries remain outside the Paper II importer count.
 
-**Last completed chapter** — [Amputations](amputations.html) 8/8. Earlier chapters include [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Regional disorders](regional.html) 11/11. Earlier chapters include [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 50 PDF 54 [Achondroplasia](regional.html#S1), p2-27-S1, index 313, reader 320, local 1.
+**Next** — Chapter 51 PDF 55 [Autonomous bladder](orthomisc.html#S1), p2-28-S1, index 324, reader 331, local 1. Distinguish this prompt from related bladder questions and check the subsequent A/B items.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Regional disorders · chapter 50 · PDF 54 · written first pass complete 11/11
+
+Ten numbers with separate 9A and 9B. Eleven primary short answers in source order. No case, CQ, OR or printed numerical split. Seven marks denotes editorial SAQ depth with a separate three-mark core. The appearance column distinguishes historical formats from this combined group. No sitting means no standalone, component or MCQ occurrence confirmed in the available 2015–26 set. Each draft has passed scope, safety and technical checks. Independent retrospective review, faculty sign-off and commercial rights review pending for each.
+
+|PDF · local · index · reader · route and UID|Source number, requirements and question appearances|Sections and guidance checked 2 January 2027|
+|---|---|---|
+|54 · 1 · 313 · 320 [S1](regional.html#S1) p2-27-S1|1 ★★★ Achondroplasia. Growth mechanism, infant neurological and sleep assessment, follow-up. No sitting.|Bailey & Love 28e pp 612–613 skeletal dysplasias and achondroplasia. [GeneReviews 2026](https://www.ncbi.nlm.nih.gov/sites/books/NBK1152/) · [UK consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC13217056/)|
+|54 · 2 · 314 · 321 [S2](regional.html#S2) p2-27-S2|2 unstarred Osteogenesis imperfecta. Fragility, fracture differential, rehabilitation and rodding. No sitting.|Bailey & Love 28e p 615 osteogenesis imperfecta. SRB 6e pp 1099–1101 fracture differential only. [GeneReviews 2025](https://www.ncbi.nlm.nih.gov/books/NBK1295/?report=reader)|
+|54 · 3 · 315 · 322 [S3](regional.html#S3) p2-27-S3|3 ★★★ Multiple exostoses. Inheritance, radiographic continuity, transformation warning and excision. No sitting despite emphasis.|Bailey & Love 28e pp 584–585 and 612–613 osteochondromas and multiple exostoses. SRB 6e p 80 swellings differential only. [GeneReviews 2026](https://www.ncbi.nlm.nih.gov/sites/books/NBK1235/)|
+|54 · 4 · 316 · 323 [S4](regional.html#S4) p2-27-S4|4 unstarred T3 Paget bone disease. NTRUHS I Jul 2017 VSAQ. Remodelling, imaging, metabolic activity and symptomatic treatment. Distinct from breast disease.|Bailey & Love 28e pp 582, 584 bone tumour context. SRB 6e p 478 calcitonin context only. Management follows the adult guideline. [Ralston et al. 2019 guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC6522384/) · [DailyMed Reclast label](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?audience=professional&setid=5a9b3737-9ce6-4a89-b76e-6aab79eba9cf)|
+|54 · 5 · 317 · 324 [S5](regional.html#S5) p2-27-S5|5 unstarred T1 Perthes disease. Paper I SAQ cluster NTRUHS Jan 2016 and Jan 2018, KNRUHS May 2022. Hip examination, evolution, containment and follow-up.|Bailey & Love 28e pp 619–621 childhood hip disorders and Perthes disease. [Perthes surgery review](https://pmc.ncbi.nlm.nih.gov/articles/PMC11903597/) · [NHS childhood limp](https://www.nhs.uk/symptoms/limp-in-children/)|
+|54 · 6 · 318 · 325 [S6](regional.html#S6) p2-27-S6|6 ★★★ Torticollis. Congenital muscular form, acquired red flags and therapy. No sitting.|Bailey & Love 28e pp 611, 615 paediatric neck assessment. SRB 6e pp 429–430 torticollis. [RCH congenital torticollis](https://www.rch.org.au/clinicalguide/guideline_index/congenital_torticollis/) · [RCH acquired torticollis](https://www.rch.org.au/clinicalguide/guideline_index/Acquired_Torticollis/) · [Refractory muscular torticollis case discussion](https://pmc.ncbi.nlm.nih.gov/articles/PMC11688031/)|
+|54 · 7 · 319 · 326 [S7](regional.html#S7) p2-27-S7|7 unstarred T3 Morrant Baker cyst. NTRUHS I Jan 2016 SAQ. Anatomy, swelling differential, rupture and recurrence.|Bailey & Love 28e p 1045 venous thrombosis differential. SRB 6e pp 84–85 Baker cyst and p 217 rupture. [NHS Baker cyst](https://www.nhs.uk/conditions/bakers-cyst/) · [Popliteal cyst review](https://pmc.ncbi.nlm.nih.gov/articles/PMC4481672/)|
+|54 · 8 · 320 · 327 [S8](regional.html#S8) p2-27-S8|8 ★★★ T3 Flat foot. NTRUHS I Jan 2015 VSAQ separate from clubfoot. Flexibility tests and treatment.|Bailey & Love 28e pp 494, 497–498 foot examination and p 611 developmental variants. [RCH flat feet](https://www.rch.org.au/uploadedFiles/Main/Content/ortho/factsheets/FLAT-FEET.pdf#page=1) · [Paediatric flatfoot review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10253660/) · [Adult tendon dysfunction review](https://pmc.ncbi.nlm.nih.gov/articles/PMC534847/)|
+|54 · 9 · 321 · 328 [S9A](regional.html#S9A) p2-27-S9A|9A unstarred T2 cluster. NTRUHS I Jan 2018 VSAQ valgum. Ankle gap, pathological signs, alignment and growth correction.|Bailey & Love 28e pp 611, 621 and 624 knee alignment and tibial bowing. [Paediatric alignment review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7026560/) · [RCH developmental alignment](https://www.rch.org.au/uploadedFiles/Main/Content/ortho/factsheets/BOWLEGS.pdf#page=1)|
+|54 · 10 · 322 · 329 [S9B](regional.html#S9B) p2-27-S9B|9B unstarred T2 cluster. NTRUHS I Jan 2019 VSAQ varum. Knee gap, Blount differential and management. One sitting per part.|Bailey & Love 28e pp 611, 621 and 624 knee alignment and tibial bowing. [Paediatric alignment review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7026560/) · [RCH developmental alignment](https://www.rch.org.au/uploadedFiles/Main/Content/ortho/factsheets/BOWLEGS.pdf#page=1)|
+|54 · 11 · 323 · 330 [S10](regional.html#S10) p2-27-S10|10 ★★★ T2 general bone osteonecrosis short note. NTRUHS I Jul 2016 and Jan 2020 LAQ topic occurrences specifically femoral head. Hip imaging and pre-collapse versus post-collapse choices first in scope. Other sites earn no extra sitting.|Bailey & Love 28e pp 551–552 femoral head osteonecrosis. [MSD Manual osteonecrosis](https://www.msdmanuals.com/home/bone-joint-and-muscle-disorders/osteonecrosis/osteonecrosis) · [Femoral head imaging guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC6583727/)|
+
+### Chapter 50 verification
+
+- Baseline 0ec074fd43403a90b5f8fc9605ad412e6fc0b293 → dbde88da4fc0786d61245c1150855321d95ffdb6. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model 4195541abcbb4e41ba32cf45a570d0e29a077073 with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 d89f49216bb9839e99f08827582e212cbf0a57bf9c9a48497ac5930a477a6cce → 6eef036910659b8abdcdc3fd9dbf6d91d94e05ce39e00c7c6e6913a44abf692c.
+- Both textbooks searched per topic. SRB has no adequate dedicated account located for S1, S5, S8, S9A/B or S10. Its Perthes index hits concern venous testing. S2 folio bracketed by 1099 and 1101. S3 and S4 SRB references supply context only. Use Bailey and the specialist sources above. Check infant screening protocols, adult renal precautions and local paediatric referral practice with faculty. Keep GeneReviews and guideline rights under review, especially S2 and S6 as flagged by the audit. Legacy links retained as further reading only.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- `node check50.cjs` compared sources, parsePage, compile, group bodies and references. All 31 other chapters, order, routes, titles, digests and IDs stable. Index byte-identical. Explicit editorial 7 replaces generic 6–7. Eleven cores and 26 strong spans survived import. `python vis50.py` checked point lengths, nine-word sequences against legacy and bounded book text (zero matches) and width 320 text reflow. Three separate SVG renders inspected at 320. No clipping seen.
+- Stored highlights and ink may shift with changed text. Verify annotation migration, stylus, phone, tablet, Android, adjustable type, handwriting, Liquid Glass and both themes before release. No integration, device or deployment verification.
 
 ## Amputations · chapter 49 · PDF 53–54 · written first pass complete 8/8
 
@@ -1302,10 +1331,10 @@ The anchor links join to the permanent register below for reader position, group
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
 |dev/reader-login|32dd4d6c6257cf4df44334f56e418d089e596b1b|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours, arthritis, soft tissue, metabolic disease and amputations have 31 later replacements outside this pin.|
+|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through regional disorders have 42 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|ca29901e774a9b0d72a8e49fc9f826ab2dff747a|Markup and tracking example only. Newer checkpoint reports 182 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|4195541abcbb4e41ba32cf45a570d0e29a077073|Markup and tracking example only. Newer checkpoint reports 185 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1414,7 +1443,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |24|[softtissue.html](softtissue.html)|294–299|0/6/0|6|2|6|47 / 52–53|
 |25|[metabolic.html](metabolic.html)|300–304|0/5/0|4|2|5|48 / 53|
 |26|[amputations.html](amputations.html)|305–312|0/8/0|8|2|8|49 / 53–54|
-|27|[regional.html](regional.html)|313–323|0/11/0|11|2|0|50 / 54|
+|27|[regional.html](regional.html)|313–323|0/11/0|11|2|11|50 / 54|
 |28|[orthomisc.html](orthomisc.html)|324–341|0/18/0|18|3|0|51 / 55|
 |29|[anaesthesia.html](anaesthesia.html)|342–348|0/7/0|7|1|0|52 / 56|
 |30|[oncology.html](oncology.html)|349–353|0/5/0|5|2|0|53 / 57|
@@ -1880,17 +1909,17 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|313|1|1|S1|p2-27-S1|aafcf3a468a7c6bb|SAQ|6–7|—|P|
-|314|2|2|S2|p2-27-S2|5a792e897f0ae866|SAQ|6–7|—|P|
-|315|3|3|S3|p2-27-S3|d60ac737bc80a191|SAQ|6–7|—|P|
-|316|4|4|S4|p2-27-S4|07143f8a74badc5f|SAQ|6–7|—|P|
-|317|5|5|S5|p2-27-S5|7013bba55c718e7c|SAQ|6–7|—|P|
-|318|6|6|S6|p2-27-S6|7ed7d9e5cce0edcd|SAQ|6–7|—|P|
-|319|7|7|S7|p2-27-S7|4174ca9bb638691e|SAQ|6–7|—|P|
-|320|8|8|S8|p2-27-S8|a6b942c7b53a2c64|SAQ|6–7|—|P|
-|321|9|9|S9A|p2-27-S9A|c4e8a9188d01472d|SAQ|6–7|—|P|
-|322|10|10|S9B|p2-27-S9B|6f0b7689be0cc701|SAQ|6–7|—|P|
-|323|11|11|S10|p2-27-S10|23c6fa52c3f10ed0|SAQ|6–7|—|P|
+|313|1|1|S1|p2-27-S1|aafcf3a468a7c6bb|SAQ|7|54 / 1 / 1|D|
+|314|2|2|S2|p2-27-S2|5a792e897f0ae866|SAQ|7|54 / 2 / 2|D|
+|315|3|3|S3|p2-27-S3|d60ac737bc80a191|SAQ|7|54 / 3 / 3|D|
+|316|4|4|S4|p2-27-S4|07143f8a74badc5f|SAQ|7|54 / 4 / 4|D|
+|317|5|5|S5|p2-27-S5|7013bba55c718e7c|SAQ|7|54 / 5 / 5|D|
+|318|6|6|S6|p2-27-S6|7ed7d9e5cce0edcd|SAQ|7|54 / 6 / 6|D|
+|319|7|7|S7|p2-27-S7|4174ca9bb638691e|SAQ|7|54 / 7 / 7|D|
+|320|8|8|S8|p2-27-S8|a6b942c7b53a2c64|SAQ|7|54 / 8 / 8|D|
+|321|9|9|S9A|p2-27-S9A|c4e8a9188d01472d|SAQ|7|54 / 9 / 9A|D|
+|322|10|10|S9B|p2-27-S9B|6f0b7689be0cc701|SAQ|7|54 / 10 / 9B|D|
+|323|11|11|S10|p2-27-S10|23c6fa52c3f10ed0|SAQ|7|54 / 11 / 10|D|
 
 ### 28 · orthomisc.html
 
