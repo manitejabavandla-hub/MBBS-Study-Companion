@@ -2,7 +2,24 @@
 
 AI-assisted student revision notes — faculty review pending
 
-## Current checkpoint · 1 January 2027 · Chapter 21 Q8
+## Current checkpoint · 1 January 2027 · Chapter 21 complete
+
+General Surgery Paper I · content/surgery-paper-i · theory.html · 8db13e656084d2ac1a122ab8b64ef8972174262b verified remotely. Parent, reader, main, ENT and audit respectively 23283d0637c4400512188d24e0716c84a8a4141e, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, 4b437742cfb3f670a7ed65d12f441bd9afaae3c9, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Manifest c89b568e0f3d387128fe0fa22debcb6db17fc8aa, production unchecked.
+
+- 21/23 chapters (+1), two remaining. 163/178 (+2 SAQ and 1 VSAQ, 15/15 LAQs, 107/115 SAQs, 41/48 VSAQs). 161/176 originals replaced, 15 left. Two additions authored, 12 unresolved. +1 HTML decision chart, totals 91 HTML figures, 32 SVG and 34 tables. All point-wise, prior 16 formatting passes excluded.
+- Surgery HAQ PDF 23 combined heading. SAQs retain 6–7 labels with explicit 7 marks, Q11 explicit 3. Dates from compilation only. S = SRB’s Manual of Surgery 6th ch 26, B = Bailey & Love’s Short Practice of Surgery 28th CRC 2023 ch 85–86. Printed (PDF).
+- p1-21-saq9 D Fournier’s gangrene S1056 (1068), B1573 (1594). Separate from Chapter 6. Opening three points for short variant. Jan 2017 I VSAQ and Jul 2018 II SAQ.
+- p1-21-saq10 D acute epididymo-orchitis S1075 (1087), B1567–1568 (1588–1589). Jan 2019 II SAQ. Adult antimicrobial options identified as US CDC examples, local susceptibility required.
+- p1-21-vsaq11 D circumcision indications S1048–1049 (1060–1061), B1547–1549 (1568–1570). May 2024 supplementary parent phimosis only, no direct year.
+- EAU online and CDC STI Treatment Guidelines 2021 checked 1 January 2027
+https://uroweb.org/guidelines/urological-infections/chapter/the-guideline
+https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm
+https://uroweb.org/guidelines/paediatric-urology/chapter/phimosis-and-other-abnormalities-of-the-penile-skin
+- python build37 and node v37.cjs passed. 13 Chapter 21 entries verified, 176 pinned and 178 parent identities preserved. Other 175 answer texts unchanged. First shock heading unchanged. 493 href occurrences, references, order, marks and chart checked. Reader category grouping separates 5A and 5B.
+- NOTES_ROOT="$PWD" NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa node --test content.test.cjs ent.test.cjs notes-release.test.cjs 12/12. NOTES_ROOT="$PWD/candidate" node --test content.test.cjs ent.test.cjs 9/9.
+- Devices, themes and annotation offsets untested. AI-assisted student revision notes — faculty review pending. Commercial review and integration pending. Next p1-22-saq1 flail chest PDF 23, preserve separate short variant.
+
+## Historical checkpoint · 1 January 2027 · Chapter 21 Q8
 
 General Surgery Paper I · content/surgery-paper-i · theory.html · 19965dcf8e8bcc8f8fb982c02f97f8faac9a8c33 verified remotely. Parent, reader, main, ENT and audit respectively 009725ba5a86db5058514644a65477de473105d0, cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, d02f6489b676979e8aa37f87a232336c9beba363, f5acd1080edfc5d3de8d38a1cfe7e1570fcd704b, 87efba8f9b5d4ca19610f25c72b2119911b863a8. Manifest c89b568e0f3d387128fe0fa22debcb6db17fc8aa, production unchecked.
 
@@ -1240,9 +1257,9 @@ Pin pos. | Anchor | Reader UID | Legacy key | Type / marks | PDF · item · grou
 8|p1-21-saq6|p1-ch21-p1-21-saq6|53ae1a6d54f8c39f|SAQ 6–7|22 · 6 · SV|N / 4|Varicocele|D
 9|p1-21-saq7|p1-ch21-p1-21-saq7|964b6a37e187cad4|SAQ 6–7|23 · 7 · SV|T2 / 4|Torsion testis|D
 1|p1-21-laq8|p1-ch21-p1-21-laq8|4a13ded632727495|LAQ 15 / 6|23 · 8 · SV|T3 / 4|Classify testicular tumours. Seminoma — aetiopathology, features, diagnosis and treatment — Groups then seminoma pathology, findings, diagnosis and care|D
-10|p1-21-saq9|p1-ch21-p1-21-saq9|4db6cca7715399a6|SAQ 6–7|23 · 9 · SV|T2 / 0|Fournier’s gangrene|H
-11|p1-21-saq10|p1-ch21-p1-21-saq10|053af2a705ae13e3|SAQ 6–7|23 · 10 · SV|T3 / 4|Acute epididymo-orchitis|H
-13|p1-21-vsaq11|p1-ch21-p1-21-vsaq11|b24f7ccd54b5bd0a|VSAQ 3|23 · 11 · SV|T3 / 3|Circumcision — indications — Indications|H
+10|p1-21-saq9|p1-ch21-p1-21-saq9|4db6cca7715399a6|SAQ 6–7|23 · 9 · SV|T2 / 0|Fournier’s gangrene|D
+11|p1-21-saq10|p1-ch21-p1-21-saq10|053af2a705ae13e3|SAQ 6–7|23 · 10 · SV|T3 / 4|Acute epididymo-orchitis|D
+13|p1-21-vsaq11|p1-ch21-p1-21-vsaq11|b24f7ccd54b5bd0a|VSAQ 3|23 · 11 · SV|T3 / 3|Circumcision — indications — Indications|D
 
 ### 22 · Thoracic surgery (8)
 
