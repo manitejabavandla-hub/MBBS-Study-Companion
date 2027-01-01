@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-26/60 draft chapters complete. 137/317 theory (5 L, 2 LS, 52 S, 75 V, 3 mixed LSV), 180 remaining. 6/9 facts, 143/326 covered, 13 SVG. Next 27 PDF 24 L1 nasal polyposis T2 **** aetiopathogenesis, clinical features and management 5+5+5.
+26/60 draft chapters complete, 27 partial. 138/317 theory (6 L, 2 LS, 52 S, 75 V, 3 mixed LSV), 179 remaining. 6/9 facts, 144/326 covered, 13 SVG. Next 27 PDF 24 L2 unilateral mass differential and ethmoidal polyposis 3+3+4+5.
+
+## 1 Jan 2027 • 27 ent-nasal-polyps partial
+- 7fca6b85982711a9d686b45d4ec5c548c39f47a3 → 605c45afd9dda45742eba9312d7377420c6518e9 HTML ca184dec551db90944e966495d6bf6894f9d75e9 exact readback. +1 LAQ 15 ent-nasal-polyposis 5+5+5. No new SVG or fact. Append L2 inside existing LAQs.
+- Latest Library ENT-HAQ-12Year(3).pdf p24 L1 T2 ****. Checklist topic only Nov 2020 Suppl NTRUHS S and Nov 2025 V, Apr 2026 II differential excluded. Papers unverified. Printed/PDF Dhingra 7 ch32 nasal polypi 193–196/208–211, Logan Turner 11 ch6 nasal polyps and treatment 56–58/77–79. [AAO-HNSF Adult Sinusitis 2025](https://www.entnet.org/wp-content/uploads/2025/07/CPG_ASU_SummaryGuide_V3.pdf#page=2). Indian guidance not separately verified.
+- Medical self-check 1/1 and second scope, safety, independent expression and rights pass 1/1. Faculty and publication review pending. No expected annotation shift or new importer category.
+- dev cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 isolated node check.cjs parsePage + compile fixture font/licence historical 08ca 15, current 5089 45, baseline 137 → 138, all previous parsed chapters deep equal, IDs unique, fragment links resolved, 27 refs. node --test ent.test.cjs 4/4 before and after. Chromium binary absent exit 127, narrow clipping and exhaustive external links untested. Same optional instruction/handover 404s as ch26. Release pin unchanged, integration pending.
 
 ## 1 Jan 2027 • 26 ent-nonallergic-rhinitis complete 2/2
 - 4a4fce9d7660d1d2519f002fcf03f6e27130c9ea → 10ef19e96d06e83ca46ae0947699c21cc370039a HTML blob ecd9926968ac701ebe9e54fdb56be6ceaebebee7 exact readback. +2 S7, no new facts or diagrams. Latest Library ENT-HAQ-12Year(3).pdf p24. Checklist associations only, original papers unverified. Printed/PDF pages below.
