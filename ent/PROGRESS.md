@@ -1,6 +1,14 @@
 # ENT theory • content/ent-theory
 
-32/60 draft chapters complete. 175/317 theory (8 L, 2 LS, 64 S, 98 V, 3 mixed LSV), 142 remaining. 6/9 facts, 181/326 covered, 14 SVG. Next 33 PDF 29 S1 oral submucous fibrosis, etiopathogenesis, features and management ******** T1. S2–3 retain SAQ heading with printed 3 marks.
+33/60 draft chapters complete. 178/317 theory (8 L, 2 LS, 67 S, 98 V, 3 mixed LSV), 139 remaining. 6/9 facts, 184/326 covered, 14 SVG. Next 34 PDF 29 V1 premalignant conditions of oral cavity **** T3.
+
+## 2 Jan 2027 • 33 ent-oral-disorders complete 3/3
+- Base 70ba8180b8a7e7ae21ed2bd01c9f4e13ebee9375 → eafe8653d31dfaeb2fdeea6f21dbee3bf22ae458 exact readback. HAQ PDF29 SAQs 7/3/3. Checklist only, no original paper verification. Printed/PDF pages, web checked 2 Jan.
+- ent-oral-submucous-fibrosis S1 ******** T1 NTRUHS Feb 2019, KNRUHS Jun 2025 Suppl and Nov 2025. D7 ch43 OSF 248–250/263–265. LT11 oral tumours 228/249 betel exposure only, dedicated OSF section not located. [Cochrane 2024](https://oralhealth.cochrane.org/news/updated-review-interventions-managing-oral-submucous-fibrosis).
+- ent-oral-ulcer-differential S2 ** T3 NTRUHS Nov 2020 Suppl aphthous VSAQ component only. D7 ch43 ulcers 246/261, LT11 pemphigus 171/192. [NICE NG12 1.8.2](https://www.nice.org.uk/guidance/ng12/resources/suspected-cancer-recognition-and-referral-1837268071621#page=31).
+- ent-vincent-angina S3 *** T3 KNRUHS Jan 2024 white membrane differential component only. D7 ch51 Vincent 293/308, LT11 laryngeal infections differential 200/221. [Wiegand and Dietz 2022 clinical report](https://pmc.ncbi.nlm.nih.gov/articles/PMC10074262/).
+- Clinical self-check 3/3 including trismus, cancer referral and diphtheria escalation. Scope and originality self-check 3/3, no exact 10-word overlap with book text extracts. Indian protocol, faculty and commercial rights review pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage + fixture-font compile 08ca93d 15, pin 3a0c8d5 167, base 175 → 178. Prior chapters deep equal, 211 unique IDs, fragments valid, no expected annotation shifts or new category issues. node --test ent.test.cjs 4/4 before and after. No new SVG. Chromium exit 127 missing /usr/lib/chromium/chromium, narrow clipping, full reader rendering and end-to-end external links untested. Root AGENTS.md, HANDOVER.md and ent/AGENTS.md 404 on both branches.
 
 ## 1 Jan 2027 • 32 ent-sinonasal-tumours complete 4/4
 - Base db4aa2f097d5b7bbd2140f662e0612bfbc1e5665 → V1–2 a5de6387b024f4daa5015fc40cba24223f4b17a5 (173) → V3 and A1 c25026fb7413deb3c3842e50da4cae2ffdbf9edc (175). Exact remote reads. Four separate 3-mark VSAQs. No new facts or SVG. HAQ checklist only, original papers unverified. Printed/PDF pages. Online sources checked 1 Jan 2027.
