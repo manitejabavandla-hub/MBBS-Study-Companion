@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 2 January 2027 IST · Chapters 17–19
+
+Current checkpoint. 297/339 draft answers from 338 source questions, 42 remaining. 14 LAQs, 121 SAQs and 162 VSAQ group entries. 290 SVGs and 52 tables. Chapters 1–18 drafted. Chapter 19 has 1/5. Baseline 37f60bc21452732cadf07d3b735b1a03af059324. Run 83fccce3-21d4-8323-ae23-180010b82587.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 34–35 govern the sequence. Ophthalmology-Coverage.csv indices 291–295 (zero-based) used only for cross-checking. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
+
+| HAQ leaf, item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 34 Ch17 V13 `oph-uvea-atropine-vsaq-2` | 159, 343, 584 | 165, 352 | Separate repeat of atropine uses. Nov 2020 Suppl NTRUHS, Jun 2025 Suppl and Apr 2026 Part II KNRUHS cluster. PMC7003594 and PMC10491088. |
+| 35 Ch18 V1 `oph-energy-laser` | 461–462 | 357 | Definition, types and six uses. Nov 2020 Suppl NTRUHS, Jan 2024 KNRUHS. |
+| 35 Ch18 V2 `oph-energy-yag` | 462 | 357 | Nd:YAG photodisruption and applications. University Hospitals Birmingham capsulotomy guidance. No independent year assigned. |
+| 35 Ch18 V3 `oph-energy-cryotherapy` | 463 | 799, 916 | Indications including cryopexy and focal tumour therapy. NCI retinoblastoma PDQ. No independent year assigned. |
+| 35 Ch19 S1 `oph-systemic-xerophthalmia` | 467–469 | 1398–1400 | Aug 2016 and Feb 2019 NTRUHS, Jan 2024 and Nov 2025 KNRUHS cluster. Three-mark WHO core plus manifestations and management. PMC8980242 for X3B including exactly one third. PMC3936687, MSF oral retinol (day 15 option), WHO IMCI eye protection and PMC6626930 for perforation. Separate V2 retained in plan. |
+
+Commercial review pending. Independent prose and four new diagrams. No clearance claimed.
+
+Technical checks passed. Chapters 17 (13/13) and 18 (3/3) checked against HAQ order, marks, references and reserved IDs, including five-mark Ch17 V7. Chapter 19 opened with one SAQ before references. Strict HTML parse, 316 unique IDs, rendered SVG labels checked across these chapters. Isolated reader 32dd4d6c6257cf4df44334f56e418d089e596b1b imported 297 unique questions and preserved all 292 prior records. Read-only ENT model 68e67eee864fd6bf2196a1668e651cf4ad3d0491 imported 178. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next — Chapter 19 Systemic Ophthalmology, VSAQ 1, AIDS - ocular manifestations (retinal lesions), `oph-systemic-hiv`. HAQ leaf 35, MCQ association only. Insert a VSAQs group after the existing SAQ group before references.
+
 ## 2 January 2027 IST · Ocular Pharmacology VSAQs 8–12
 
-Current checkpoint. 292/339 draft answers from 338 source questions, 47 remaining. 14 LAQs, 120 SAQs and 158 VSAQ group entries. 286 SVGs and 51 tables. Chapters 1–16 drafted. Chapter 17 has 12/13. Baseline 812f9f93b07bc2f8342c154de806e271f1644099. Run fa0d5521-0fb8-8327-ac7b-8da46b7d6932.
+Earlier checkpoint. 292/339 draft answers from 338 source questions, 47 remaining. 14 LAQs, 120 SAQs and 158 VSAQ group entries. 286 SVGs and 51 tables. Chapters 1–16 drafted. Chapter 17 has 12/13. Baseline 812f9f93b07bc2f8342c154de806e271f1644099. Run fa0d5521-0fb8-8327-ac7b-8da46b7d6932.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 34 controls numbering, group and order. Ophthalmology-Coverage.csv indices 286–290 (zero-based) used only as a crosswalk. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
 
