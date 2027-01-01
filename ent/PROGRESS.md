@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-30/60 draft chapters complete, 31 partial (2/11). 162/317 theory (8 L, 2 LS, 62 S, 87 V, 3 mixed LSV), 155 remaining. 6/9 facts, 168/326 covered, 14 SVG. Next 31 PDF 27 S3 fungal sinusitis **** T3. Append inside SAQs.
+30/60 draft chapters complete, 31 partial (3/11). 163/317 theory (8 L, 2 LS, 63 S, 87 V, 3 mixed LSV), 154 remaining. 6/9 facts, 169/326 covered, 14 SVG. Next 31 PDF 27 S4 FESS indications and complications **** T2. Append inside SAQs.
+
+## 1 Jan 2027 • 31 ent-sinusitis S3 ent-fungal-sinusitis
+- ce30f465449cad3cd7a3b5b456891b6d7ad7d82e → 3b83f840f4361b353171253de2f4bf41c0af2fd8 exact readback. +1 SAQ 7, +0 SVG, +0 separate facts. HAQ PDF 27 **** T3. Checklist Feb 2016 NTRUHS clinical features VSAQ, Apr 2026 Part II MCQ excluded from frequency. Original papers unverified.
+- Printed/PDF Dhingra 7 ch37 fungal infections of sinuses 220/235, Logan Turner 11 ch6 allergic fungal sinusitis and CT 56–57/77–78. [ICMR 2022 ROCM](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_Guidelines_for_Management_of_Type_1_Diabetes.pdf), [ECMM 2019](https://www.ecmm.info/guidelines/mucormycoses-2019/), [IDSA 2016](https://www.idsociety.org/practice-guideline/aspergillosis/).
+- Academic self-check 1/1 invasion, emergency care, antifungal spectrum. Scope and originality self-check 1/1 zero ten-word matches in extracted sections. Faculty and rights review pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs parsePage and fixture-font compile historical 08ca93d 15, pin 50892c0 45, baseline 162, candidate 163. Prior parsed questions deep equal, unique IDs, fragment targets resolve, 31 chapters. Corrected label to parse four stars. No prior annotation shifts expected. node --test ent.test.cjs baseline and candidate 4/4 each. chromium --version missing /usr/lib/chromium/chromium. Narrow views, clipping, print and full external link audit pending. Reader inventory and pin behind. Root AGENTS.md and HANDOVER.md both branches and ent/AGENTS.md returned HTTP 404.
 
 ## 1 Jan 2027 • 31 ent-sinusitis S2 ent-chronic-frontal-maxillary
 - 47a91d06e9c46ce4a726ed7dd21e99b85c08f78d → 3455d60f2f221c20ddf78018cb77cd51ac92655d exact readback. +1 SAQ 7, +0 facts, +0 SVG. HAQ p27 T1 aggregate CRS only, Feb 2017 NTRUHS SAQ and Apr 2026 KNRUHS supplementary I and II LAQs per checklist, original papers unverified.
