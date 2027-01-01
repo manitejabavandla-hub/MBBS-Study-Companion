@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Neuro-Ophthalmology VSAQs 4–8
+
+Current checkpoint. 212/339 draft answers from 338 source questions, 127 remaining. 13 LAQs, 92 SAQs and 107 VSAQ group entries. 222 SVGs and 38 tables. Chapters 1–10 drafted. Chapter 11 has 14/21. Baseline ed691a9ad880d9897ebab6e11b7f279c23953f61.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 25 sets the order and category. All five are three-mark questions. Ophthalmology-Coverage.csv indices 206–210 (zero-based) used for comparison only. V6 and V7 use reserved IDs because the CSV repeats the SAQ IDs. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| V4 `oph-neuro-adie` | 13, 317 | 8, 280 | Tonic pupil, near response and reflexes. EyeWiki Adie Pupil. |
+| V5 `oph-neuro-chronic-retrobulbar` | 13, 320 and 327 | 18, 874–877 | Exactly six causes. Historical terminology clarified. PMC8377028 and NBK499979 for medication and nutritional causes. |
+| V6 `oph-neuro-neuritis-vsaq-1` | 13, 318–319 | 18, 862–863 | Signs only. HAQ cites Aug 2016 and Feb 2018 NTRUHS, Nov 2025 KNRUHS for the broader SAQ cluster. |
+| V7 `oph-neuro-toxic-vsaq-1` | 13, 320 | 18, 874–877 | Acquired toxic optic neuropathy. Indian expert consensus PMC8837289 on ethambutol and NBK499979. |
+| V8 `oph-neuro-primary-atrophy` | 13, 327–328 | 18, 869–870 | Causes and disc changes. Right fundus illustration. |
+
+Commercial review pending. Independent wording and three original diagrams. No clearance claimed.
+
+Technical checks · Verified Chapter 11 sequence, marks, reserved IDs, reference placement and HTML. Rendered and inspected three new SVGs at 350 px. 223 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 212 distinct answers with all previous 207 objects unchanged. Read-only ENT model f5acd1080edfc5d3de8d38a1cfe7e1570fcd704b imported 128. Physical-device and release integration checks pending.
+
+Next **Chapter 11 VSAQ 9 — Secondary optic atrophy — causes and fundus appearance** (`oph-neuro-secondary-atrophy`, HAQ leaf 25).
+
 ## 1 January 2027 IST · Neuro-Ophthalmology SAQs 5–6 and VSAQs 1–3
 
-Current checkpoint. 207/339 draft answers from 338 source questions, 132 remaining. 15/7/3-mark groups contain 13 LAQs, 92 SAQs and 102 VSAQ group entries respectively (historical marks preserved). 219 SVGs and 38 tables. Chapters 1–10 drafted. Chapter 11 has 9/21. Baseline bfb44bf2de29f9431858635a6faf3c822f86ed39.
+Earlier checkpoint. 207/339 draft answers from 338 source questions, 132 remaining. 15/7/3-mark groups contain 13 LAQs, 92 SAQs and 102 VSAQ group entries respectively (historical marks preserved). 219 SVGs and 38 tables. Chapters 1–10 drafted. Chapter 11 has 9/21. Baseline bfb44bf2de29f9431858635a6faf3c822f86ed39.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 24–25 control order, numbering and categories. CSV indices 201–205 (zero-based) crosswalk only. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves. Faculty review pending.
 
