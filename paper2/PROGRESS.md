@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**1 January 2027 · content/surgery-paper-ii · Upper limb injuries · S1A through S2B**
+**1 January 2027 · content/surgery-paper-ii · Upper limb injuries · S3A through S5B**
+
+[Content 2e24222d2ae87a13b1f546ba6f8567b72f1b9ffa](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/2e24222d2ae87a13b1f546ba6f8567b72f1b9ffa) follows ledger 7f3c91efc5da1cb6339a337942e7e1f66bba6eaa.
 
 [Content 877af37e3e0c0fc45bae864da4c545e24aba41cc](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/877af37e3e0c0fc45bae864da4c545e24aba41cc) follows ledger 94399528bf1a135f7bd1d814bddca320e0fb261a.
 
@@ -82,25 +84,48 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|0 complete, 1 continued|17 of 32|
-|Imported entries|367|6 replacements|254 of 373|
-|Distinct indexed targets|363|6|246 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 6 / 0|14 / 231 / 9|
+|Chapters|32|1|18 of 32|
+|Imported entries|367|8 replacements|262 of 373|
+|Distinct indexed targets|363|8|254 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 8 / 0|14 / 239 / 9|
 |Reuse entries within Paper II|4|0|2 of 4 independently rewritten|
-|Answer SVGs|132|2 new drawings|107|
-|Classification trees / flow blocks|240 / 214|3 / 2|107 / 46|
-|Tables|0|0|25|
-|Imported chapter reference sections|32|1 updated|254 answers mapped across 18 chapters|
+|Answer SVGs|132|4 new drawings|111|
+|Classification trees / flow blocks|240 / 214|4 / 1|111 / 47|
+|Tables|0|1|26|
+|Imported chapter reference sections|32|1 updated|262 answers mapped across 18 chapters|
 
-**Remaining** — 15 unfinished chapters. 117 primary targets (4/109/4) and two linked SAQ entries remain, 119 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 14 unfinished chapters. 109 primary targets (4/101/4) and two linked SAQ entries remain, 111 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Peripheral nerve injuries](nerves.html) 12/12. Earlier chapters include [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Upper limb injuries](upperlimb.html) 16/16. Earlier chapters include [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 41 PDF 47 short group 3A [Monteggia fracture-dislocation](upperlimb.html#S3A), p2-18-S3A, index 249, reader 255, chapter position 9. Preserve 3B Galeazzi, 3C Colles versus Smith and the printed 3 marks for 3D and 3E. Review the following page for continuation and additions. Retrospective review from thyroid pending.
+**Next** — Chapter 42 PDF 48 essay 1 [Intracapsular fracture of the neck of femur](lowerlimb.html#L1), p2-19-L1, index 257, reader 263, chapter position 1. Classification, aetiology, mechanism, features, diagnosis and management. Check the three addition markers and preserve S3B reuse of upperlimb.html#S2A. Retrospective review from thyroid pending.
 
 **Integration hold** — The manifest expects 367. The candidate imports 373 (18 LAQ, 342 SAQ, 13 VSAQ), 369 primary and four reuse entries. The unchanged index has 367 links to 363 destinations. Developer to reconcile six unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver and fractures), mixed order and the manifest before repinning. Preserve every existing route.
 
-## Upper limb injuries · chapter 41 · PDF 47 · first pass 8/16
+## Upper limb injuries · chapter 41 · PDF 47–48 · first pass complete 16/16
+
+All eight are primary SAQ routes in source order, without a separate CQ, OR or internal split. Printed 3 marks for 3D, 3E, 4 and 5B. The other four use 7 for reader depth with a separate 3-mark core. Importance belongs to the group. Group 3 has seven stars and tier 1, group 4 three stars and tier 1, group 5 four stars and tier 3. Keep linked occurrences distinct from independent sittings. Developer request — offer mixed source order and show actual 3-mark depth even where retained titles suggest longer answers, especially 3D and 3E. Lower limb index 261 still points to primary 247. Each row has passed first-pass author and technical checks. Faculty review, independent second pass and commercial rights review remain open for every row.
+
+|Source · position · index · reader · anchor · UID|Scope, depth and exam evidence|Sections and clinical checks|
+|---|---|---|
+|PDF 47 · S3A · 9 · 249 · 255 [S3A](upperlimb.html#S3A) p2-18-S3A|3A Monteggia · 7/core 3 · radial head alignment, direction, nerve check, age-specific reduction and follow-up. Four SAQs for this injury alone — NTRUHS I Jul 2018 and Jan 2019, KNRUHS II Jan 2024 and Jun 2025 supplementary.|SRB 6th ed., Posterior interosseous nerve, p. 264 (motor examination). Bailey & Love 28th ed., Extremity trauma, p. 435 (forearm mechanics). [AO Surgery Reference, adult Monteggia](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/basic-technique/radial-head-stabilization-monteggia-fracture-dislocation), [Royal Children’s Hospital Melbourne, Monteggia and Bado types](https://www.rch.org.au/clinicalguide/guideline_index/fractures/Monteggia_fracturedislocations_Emergency_Department_setting/)|
+|PDF 47 · S3B · 10 · 250 · 256 [S3B](upperlimb.html#S3B) p2-18-S3B|3B Galeazzi · 7/core 3 · distal joint disruption, stability after restoring the radius and treatment by age. Jul 2019 SAQ, university and paper unspecified.|SRB 6th ed., Hand trauma, p. 155 (general care only). Bailey & Love 28th ed., Extremity trauma, p. 435 (coupled forearm joints). [AO Surgery Reference, distal radioulnar stability](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/basic-technique/druj-stabilization-galeazzi-fracture-dislocation), [Royal Children’s Hospital Melbourne, Galeazzi](https://www.rch.org.au/clinicalguide/guideline_index/fractures/Galeazzi_fracture-dislocation_-_Emergency_Department/), [StatPearls, Galeazzi fractures](https://www.ncbi.nlm.nih.gov/books/NBK470188/)|
+|PDF 47 · S3C · 11 · 251 · 257 [S3C](upperlimb.html#S3C) p2-18-S3C|3C Colles versus Smith · 7/core 3 · paired mechanics, displacement, signs, radiographs and treatment. Smith VSAQ Apr 2021 only. Colles links to L2. No independent comparison date.|SRB 6th ed., Carpal tunnel after malunion, p. 261. Bailey & Love 28th ed., Extremity trauma, pp. 434–435 and hand examination, p. 479. [ICMR distal radius workflow, July 2024](https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645316_3_fracture_distal_end_radius.pdf), [BOAST distal radial fractures, December 2017](https://www.boa.ac.uk/resource/boast-16-pdf.html), [Distal radius perioperative review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8474299/)|
+|PDF 47 · S3D · 12 · 252 · 258 [S3D](upperlimb.html#S3D) p2-18-S3D|3D Radial shaft · 3 · rotation, joint survey, splintage, restoration of bow. No separate date.|SRB 6th ed., Radial nerve, p. 264 (associated anatomy). Bailey & Love 28th ed., Extremity trauma, forearm shafts, p. 435. [AO Surgery Reference, radial shaft plating](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/transverse-simple-fracture-of-the-radius/orif-compression-plating), [AO Surgery Reference, wrist stability](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/forearm-shaft/basic-technique/druj-stabilization-galeazzi-fracture-dislocation)|
+|PDF 47 · S3E · 13 · 253 · 259 [S3E](upperlimb.html#S3E) p2-18-S3E|3E Scaphoid · 3 · occult injury, imaging and protection, proximal viability and nonunion. No separate date.|SRB 6th ed., Carpal tunnel landmarks, p. 261 (anatomy only). Bailey & Love 28th ed., Scaphoid trauma, p. 433 and hand examination, p. 480. [British Society for Surgery of the Hand, acute scaphoid standard for patients over 16](https://www.bssh.ac.uk/_userfiles/pages/files/professionals/Trauma%20standards/Scaphoid%20standards.pdf)|
+|PDF 47 · S4 · 14 · 254 · 260 [S4](upperlimb.html#S4) p2-18-S4|4 Fall on an outstretched hand · 3 · enumerate injuries by region. No independent date. Related L2 Colles occurrences only — NTRUHS Aug 2015, Jan 2018/2019/2020 and KNRUHS May 2022, May 2024 supplementary (MCQ only), Feb 2025, Jun 2025 supplementary and Apr 2026. MCQ evidence excluded from written counts.|SRB 6th ed., Supracondylar injury, p. 157 and axillary nerve injury, p. 265 (associations only). Bailey & Love 28th ed., Extremity trauma, mechanism and regional injuries, pp. 416, 433–435, 440–441. [Royal Children’s Hospital Melbourne, forearm trauma](https://www.rch.org.au/clinicalguide/guideline_index/fractures/Monteggia_fracturedislocations_Emergency_Department_setting/), [MSD Manual, elbow fractures](https://www.msdmanuals.com/home/injuries-and-poisoning/fractures/elbow-fractures)|
+|PDF 48 · S5A · 15 · 255 · 261 [S5A](upperlimb.html#S5A) p2-18-S5A|5A Bennett · 7/core 3 · fragment mechanics, distinction from comminution, joint reduction and stable fixation. Bundled, no independent year.|SRB 6th ed., Hand trauma, p. 155 (general care only). Bailey & Love 28th ed., Hand anatomy, p. 420 and thumb carpometacarpal joint, p. 545 (anatomy only). [AO Surgery Reference, Bennett fixation](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/thumb/metacarpal-proximal-partial-articular/k-wire-fixation), [First metacarpal base fracture review](https://pmc.ncbi.nlm.nih.gov/articles/PMC3554222/)|
+|PDF 48 · S5B · 16 · 256 · 262 [S5B](upperlimb.html#S5B) p2-18-S5B|5B Mallet · 3 · loss of active extension, film, splint care and referral. NTRUHS I Jan 2015 VSAQ belongs here alone.|SRB 6th ed., Mallet finger, p. 157. Bailey & Love 28th ed., Hand examination, pp. 479–480 (extensor anatomy only). [British Society for Surgery of the Hand, mallet injury standard](https://www.bssh.ac.uk/_userfiles/pages/files/professionals/Trauma%20standards/7%20Mallet%20Injuries.pdf), [British Society for Surgery of the Hand, splint care](https://www.bssh.ac.uk/patients/conditions/28/mallet_finger_injury)|
+
+### Evidence and checks for S3A–S5B
+
+- SHA-256 verified again for the 12-year list a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Printed section checks in both books. Indirect material is labelled above. Specialist links supply fracture-specific decisions, particularly for Monteggia, Galeazzi and Bennett injuries. Use linked online editions checked 1 Jan 2027 where no revision is identified. For S5B the BSSH standard distinguishes closed tendon and bony splint periods within the general patient range. Faculty to review timing and local pathways.
+- Read-only revisions in the register apply. ENT moved from c836f44511d429109b993f35dc526fae6f03c876 to e0f58d974a098cbfc38bd02e8cf89d2330994ed4. Retained historical model as a structural comparator only. No overlapping change observed at baseline.
+- Scratch runs of python3 review.py, narrow.py and draw.py checked 130 list points, selected nine-word overlaps (none flagged against old chapter or sampled material), 320-wide text layout and separate 320/660 SVG renders. Four drawings, four trees, one flow and one matched table. No full device simulation. Check iOS, Android, tablet, font scaling, handwriting, glass, themes and stylus separately. Stable IDs do not preserve stroke positions or highlights after reflow.
+- node quick.cjs compared actual reader sources, parsePage and compile before and after. Eight bodies and chapter references changed, marks verified, emphasis retained. Order, categories, anchors, UIDs, title digests, 47 groups, 373 entries, 367 index links, 363 distinct targets, 970 local links and four reuse routes checked. node check.cjs also checks all 373 ledger rows.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 with NOTES_ROOT set separately per fixture and NOTES_REF=c89b568e0f3d387128fe0fa22debcb6db17fc8aa for node --test reader/app/{content,ent,notes-release}.test.cjs — pinned release 12/12, before and after 11/12 each due solely to Paper II inventory (373 versus 367). node --test reader/app/content.test.cjs with pinned Paper I passed 5/5 both times. Separate main d02f6489b676979e8aa37f87a232336c9beba363 fixture failed 5/5 on unsupported font-weight in Paper I. No release changes or integration clearance.
+
+## Upper limb injuries · chapter 41 · PDF 47 · through S2B 8/16
 
 All six primary entries retain their SAQ routes and legacy summary digests. No vignette, CQ, OR or internal mark split identified. Stars are group-level evidence. Developer to show 1A under both essay and short-answer filters and expose the 3-mark variants in mixed order without duplicating entries. Prior 1B–D summaries include SAQ depth. Use actual marks and source order for display. The existing lowerlimb.html#S3B link at index 261 still resolves to upperlimb.html#S2A. No independent credit yet for the lower limb reuse.
 
@@ -1038,7 +1063,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix, rectum, hernia, peritoneum, biliary, liver, spleen, miscellaneous, operative, fractures, nerves and upper limb differ from this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|c836f44511d429109b993f35dc526fae6f03c876|Markup and tracking example only. Newer checkpoint reports 147 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|e0f58d974a098cbfc38bd02e8cf89d2330994ed4|Markup and tracking example only. Newer checkpoint reports 154 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1138,7 +1163,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |15|[operative.html](operative.html)|193–206|0/14/0|14|5|14|38 / 42–43|
 |16|[fractures.html](fractures.html)|207–228 + unindexed A1|0/23/0|23|9|23|39 / 44–45|
 |17|[nerves.html](nerves.html)|229–240|0/12/0|12|4|12|40 / 46|
-|18|[upperlimb.html](upperlimb.html)|241–256|2/14/0|16|8|8|41 / 47|
+|18|[upperlimb.html](upperlimb.html)|241–256|2/14/0|16|8|16|41 / 47–48|
 |19|[lowerlimb.html](lowerlimb.html)|257–266|1/9/0|9|5|0|42 / 48|
 |20|[congenital.html](congenital.html)|267–270|0/4/0|4|3|0|43 / 49|
 |21|[boneinfection.html](boneinfection.html)|271–281|2/9/0|11|4|0|44 / 50|
@@ -1503,14 +1528,14 @@ The source column holds the PDF page, sequence and original number when verified
 |246|6|6|S1D|p2-18-S1D|18b644c1cb05a339|SAQ|3|47 / 6 / 1D|D|
 |247|7|7|S2A|p2-18-S2A|b3c9332bf37376a8|SAQ|3|47 / 7 / 2A|D|
 |248|8|8|S2B|p2-18-S2B|a6429a0de192983a|SAQ|3|47 / 8 / 2B|D|
-|249|9|9|S3A|p2-18-S3A|a35c2936704d63aa|SAQ|6–7|—|P|
-|250|10|10|S3B|p2-18-S3B|bb375ff40c626c08|SAQ|6–7|—|P|
-|251|11|11|S3C|p2-18-S3C|cf1f3d6f4241f7d5|SAQ|6–7|—|P|
-|252|12|12|S3D|p2-18-S3D|522991a65b4e4b3d|SAQ|6–7|—|P 3m|
-|253|13|13|S3E|p2-18-S3E|ab1a26c5b3311a78|SAQ|6–7|—|P 3m|
-|254|14|14|S4|p2-18-S4|dded1dcde98d5a66|SAQ|6–7|—|P 3m|
-|255|15|15|S5A|p2-18-S5A|653c95340ad13c22|SAQ|6–7|—|P|
-|256|16|16|S5B|p2-18-S5B|b1cedd7f2e62bdb1|SAQ|6–7|—|P 3m|
+|249|9|9|S3A|p2-18-S3A|a35c2936704d63aa|SAQ|7|47 / 9 / 3A|D|
+|250|10|10|S3B|p2-18-S3B|bb375ff40c626c08|SAQ|7|47 / 10 / 3B|D|
+|251|11|11|S3C|p2-18-S3C|cf1f3d6f4241f7d5|SAQ|7|47 / 11 / 3C|D|
+|252|12|12|S3D|p2-18-S3D|522991a65b4e4b3d|SAQ|3|47 / 12 / 3D|D|
+|253|13|13|S3E|p2-18-S3E|ab1a26c5b3311a78|SAQ|3|47 / 13 / 3E|D|
+|254|14|14|S4|p2-18-S4|dded1dcde98d5a66|SAQ|3|47 / 14 / 4|D|
+|255|15|15|S5A|p2-18-S5A|653c95340ad13c22|SAQ|7|48 / 15 / 5A|D|
+|256|16|16|S5B|p2-18-S5B|b1cedd7f2e62bdb1|SAQ|3|48 / 16 / 5B|D|
 
 ### 19 · lowerlimb.html
 
