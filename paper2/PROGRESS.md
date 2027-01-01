@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**1 January 2027 · content/surgery-paper-ii · Bone infections · S3A through S7**
+**1 January 2027 · content/surgery-paper-ii · Bone tumours · L1 and S2–S6**
+
+[Content 6a1818ea5ad7c732559b67d5e2f2bb7d490cb450](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/6a1818ea5ad7c732559b67d5e2f2bb7d490cb450) follows ledger bb35ad9625ca621968e135125d9c50db4eb1050c.
 
 [Content de95ac679385b0468b0f8689f332dafac1ea9cce](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/de95ac679385b0468b0f8689f332dafac1ea9cce) follows ledger 46fe1525972f63321729552e4d879e11d3cfb4cf.
 
@@ -96,23 +98,45 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|21 of 32|
-|Imported entries|367|7 replacements|288 of 374|
-|Distinct indexed targets|363|7|278 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 7 / 0|17 / 262 / 9|
+|Chapters|32|1|22 of 32|
+|Imported entries|367|6 replacements|294 of 374|
+|Distinct indexed targets|363|6|284 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|1 / 5 / 0|18 / 267 / 9|
 |Reuse entries within Paper II|4|0|3 of 4 independently rewritten|
-|Answer SVGs|132|2 new drawings|127|
-|Classification trees / flow blocks|240 / 214|3 / 4|134 / 62|
-|Tables|0|1|29|
-|Imported chapter reference sections|32|1 updated|288 answers mapped across 21 chapters|
+|Answer SVGs|132|4 new drawings|131|
+|Classification trees / flow blocks|240 / 214|7 / 2|141 / 64|
+|Tables|0|0|29|
+|Imported chapter reference sections|32|1 updated|294 answers mapped across 22 chapters|
 
-**Remaining** — 11 unfinished chapters. 85 primary targets (1/80/4) and one linked SAQ entry remain, 86 reader entries in all. Reassess the linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 10 unfinished chapters. 79 primary targets (0/75/4) and one linked SAQ entry remain, 80 reader entries in all. Reassess the linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Bone infections](boneinfection.html) 11/11. Earlier chapters include [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Bone tumours](bonetumours.html) 6/6. Earlier chapters include [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 45 PDF 51 essay 1 [Osteogenic sarcoma](bonetumours.html#L1), p2-22-L1, index 282, reader 289, chapter position 1. Classify bone tumours, then cover clinical features, investigations, diagnosis and treatment of osteogenic sarcoma. Reconcile the addition against six indexed routes. Independent retrospective review from thyroid pending.
+**Next** — Chapter 46 PDF 52 [Rheumatoid arthritis](arthritis.html#S1), p2-23-S1, short question 1, index 288, reader 295, local 1. Verify variants and marks against the source before drafting.
 
-**Integration hold** — The manifest expects 367. The candidate imports 374 (18 LAQ, 343 SAQ, 13 VSAQ), 370 primary and four reuse entries. The unchanged index has 367 links to 363 destinations. Developer to reconcile seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed order and the manifest before repinning. Preserve every existing route.
+**Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Bone tumours · chapter 45 · PDF 51 · written first pass complete 6/6
+
+All six primary answers follow source order. Short numbering begins at 2 after essay 1. No CQ, vignette, split or OR. Each has a 3-mark core. Essay 15 and short 7 are editorial depths unless explicitly marked. Dates identify question variants, not every reference to a topic. All six passed author checks for scope, safety, point length and reader import. Retrospective review, faculty sign-off and commercial rights review remain open for each. SRB has limited orthopaedic coverage. Treat contextual mentions as such. Faculty to check sarcoma protocols, local availability and historical exam expectations.
+
+|PDF · position · index · reader · route and UID|Coverage and variants|Checked sections and guidance · online versions 1 January 2027|
+|---|---|---|
+|51 · 1 · 282 · 289 [L1](bonetumours.html#L1) p2-22-L1|LAQ 1 ★★★★★★★★ T1. Classification, clinical findings, tests, diagnosis and treatment of osteogenic sarcoma. NTRUHS Jul 2017 essay and Jul 2019 radiology SAQ. KNRUHS II Jan 2024 SAQ and Apr 2026 radiological diagnosis VSAQ.|Bailey & Love 28e ch 42 pp 580, 584, 589–592, bone sarcomas and staging. SRB 6e ch 15 p 308, amputation context only. [British Sarcoma Group 2024 consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC11723950/) · [NCI osteosarcoma PDQ (rolling)](https://www.cancer.gov/types/bone/hp/osteosarcoma-treatment-pdq) · [ICMR sarcoma consensus §3.2](https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/SARCOMA%2520AND%2520OSTEOSARCOMA%2520final%2520pdf_0.pdf#page=28) · [eviQ MAP ID 1901](https://www.eviq.org.au/medical-oncology/sarcoma/bone-sarcoma/1901-osteosarcoma-map-methotrexate-doxorubicin)|
+|51 · 2 · 283 · 290 [S2](bonetumours.html#S2) p2-22-S2|Short 2 ★★★★ T2. Osteoid osteoma, localisation and ablation. NTRUHS I SAQ Aug 2015 and Jul 2018. Printed 6/3 overrides the group fallback.|Bailey & Love 28e ch 42 pp 583–584, 591–592, osteoid osteoma and ablation. No direct osteoid osteoma section located in SRB 6e. [CT-guided ablation review 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7548372/) · [Spinal tumours 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10297602/)|
+|51 · 3 · 284 · 291 [S3](bonetumours.html#S3) p2-22-S3|Short 3 ★★★★ T1. Osteoclastoma, biopsy and joint preservation. NTRUHS I SAQ Jan 2015, Jan 2019 and Sep 2020. KNRUHS I Apr 2021 and II Jun 2025 supplementary SAQ.|Bailey & Love 28e ch 42 pp 585, 587–588, 591, giant cell tumour. SRB 6e pp 349, 351–352, jaw terminology only. [British Sarcoma Group 2024 consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC11723950/) · [Xgeva prescribing information](https://www.dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=628f0998-1206-4001-aeee-18133aa9f3bf&type=display)|
+|51 · 4 · 285 · 292 [S4](bonetumours.html#S4) p2-22-S4|Short 4 ★★★★ T2. Ewing sarcoma. KNRUHS May 2024 supplementary SAQ and Jun 2025 supplementary radiology VSAQ. Pooled papers I/II, no inferred split.|Bailey & Love 28e ch 42 pp 580, 587–590, 592, Ewing sarcoma and investigation. SRB 6e p 306, sarcoma context only. [British Sarcoma Group 2024 consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC11723950/) · [NCI ewing PDQ (rolling)](https://www.cancer.gov/types/bone/hp/ewing-treatment-pdq)|
+|51 · 5 · 286 · 293 [S5](bonetumours.html#S5) p2-22-S5|Short 5 unstarred T3. Printed 3, retained SAQ depth. KNRUHS II Feb 2025 SAQ solitary osteochondroma. Hereditary comparison has no separate verified sitting.|Bailey & Love 28e ch 42 p 585, osteochondroma. SRB 6e p 415, exostosis terminology only. [Osteochondroma review 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8045119/)|
+|51 · 6 · 287 · 294 [S6](bonetumours.html#S6) p2-22-S6|Short 6 unstarred. Simple bone cyst, fracture decisions. No verified appearance in the 12-year series.|Bailey & Love 28e ch 42 pp 585, 587–588, 591, bone cysts. SRB 6e p 79, bone cyst mention only. [Unicameral cyst review 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6138978/) · [Management review 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9043174/)|
+|51 · A1 · no index, reader, UID or anchor|Addition 1 T3 · MCQ only. Prostate cancer commonly produces osteoblastic skeletal deposits. KNRUHS II Jan 2024 and Apr 2026. Fact checked, faculty and rights pending. Developer to support separate MCQ routing.|SRB 6e p 1038 prostate dissemination and Bailey & Love 28e ch 42 pp 582–583, 593 skeletal metastases. [Bone metastasis overview](https://pmc.ncbi.nlm.nih.gov/articles/PMC6363326/)|
+
+### Chapter 45 verification
+
+- Read branch pair de95ac679385b0468b0f8689f332dafac1ea9cce → bb35ad9625ca621968e135125d9c50db4eb1050c, index, chapter, instructions, handovers and findings. No competing change visible. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b supersedes cdbb307df50dd9e1abfcffe7278a4c5e709bdc18. Surgery fixture 187d3205cef4f779085b98d2f5e4087fa099790d supersedes c89b568e0f3d387128fe0fa22debcb6db17fc8aa. ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 supersedes the historical example. Ophthalmology fixture 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6. Main, Firebase handovers and audit revisions as below.
+- SHA-256 verified for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 c65a1e208f58873b6b7053c5372a50e62c5e8432e679a729bb9a2d3f15ecbca9 → 6427de0b22d202b22d969e416f1c42b6e6baad30dbc71384b00c7bdda91d4855.
+- With NOTES_REF at the Surgery fixture and NOTES_ROOT separately set to before and after, `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Separate main theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app files changed.
+- `node check.cjs` compared sources, parsePage and compile. All other Paper II chapters identical. IDs, legacy digests, order, categories, fragment links and labels stable. Group assets retain references, all six bodies and 22 strong spans. Explicit marks correct S2 and S5 fallback. Four original drawings replace four earlier drawings. `python vis.py` checked body overlap against old chapter and bounded selections, rendered text separately at 320 units and inspected four 320-wide SVG renders. No overflow observed. These are isolated checks only.
+- Body changes may shift stored highlights and ink. Test migration, adjustable type, handwriting, Liquid Glass, light/dark modes, phone, tablet, Android and stylus in the reader before release. No device, integration or deployment verification. Prior inventory failures below are historical.
 
 ## Bone infections · chapter 44 · PDF 50–51 · written first pass complete 11/11
 
@@ -1180,11 +1204,11 @@ The anchor links join to the permanent register below for reader position, group
 |Input|Commit|Use|
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
-|dev/reader-login|cdbb307df50dd9e1abfcffe7278a4c5e709bdc18|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix, rectum, hernia, peritoneum, biliary, liver, spleen, miscellaneous, operative, fractures, nerves and upper limb differ from this pin.|
+|dev/reader-login|32dd4d6c6257cf4df44334f56e418d089e596b1b|Reader, source discovery, validator, release manifest, tests and route inspection only.|
+|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Paper II matches the pre-batch HTML. Only theory.html changed from the branch base. The six replacements are outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|6e8610674fde95857b79be9e8b865a51a008434a|Markup and tracking example only. Newer checkpoint reports 164 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|3a0c8d5a562caa80aee63ca2654e016bfbfd3f69|Markup and tracking example only. Newer checkpoint reports 167 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1288,7 +1312,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |19|[lowerlimb.html](lowerlimb.html)|257–266 + unindexed A1|1/10/0|10|5|11|42 / 48–49|
 |20|[congenital.html](congenital.html)|267–270|0/4/0|4|3|4|43 / 49|
 |21|[boneinfection.html](boneinfection.html)|271–281|2/9/0|11|4|11|44 / 50|
-|22|[bonetumours.html](bonetumours.html)|282–287|1/5/0|6|4|0|45 / 51|
+|22|[bonetumours.html](bonetumours.html)|282–287|1/5/0|6|4|6|45 / 51|
 |23|[arthritis.html](arthritis.html)|288–293|0/6/0|6|2|0|46 / 52|
 |24|[softtissue.html](softtissue.html)|294–299|0/6/0|6|2|0|47 / 52|
 |25|[metabolic.html](metabolic.html)|300–304|0/5/0|4|2|0|48 / 53|
@@ -1703,12 +1727,12 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|282|1|1|L1|p2-22-L1|a979ffff90e490e7|LAQ|15|—|P|
-|283|2|2|S2|p2-22-S2|fd35360efd6f5419|SAQ|6–7|—|P 3m|
-|284|3|3|S3|p2-22-S3|1673b629623231a9|SAQ|6–7|—|P|
-|285|4|4|S4|p2-22-S4|2510c7b9f3054d3d|SAQ|6–7|—|P|
-|286|5|5|S5|p2-22-S5|dd0b59e7fd85d043|SAQ|6–7|—|P 3m|
-|287|6|6|S6|p2-22-S6|936fa87bb77c0979|SAQ|6–7|—|P|
+|282|1|1|L1|p2-22-L1|a979ffff90e490e7|LAQ|15|51 / 1 / 1|D|
+|283|2|2|S2|p2-22-S2|fd35360efd6f5419|SAQ|6 / 3|51 / 2 / 2|D|
+|284|3|3|S3|p2-22-S3|1673b629623231a9|SAQ|7|51 / 3 / 3|D|
+|285|4|4|S4|p2-22-S4|2510c7b9f3054d3d|SAQ|7|51 / 4 / 4|D|
+|286|5|5|S5|p2-22-S5|dd0b59e7fd85d043|SAQ|3|51 / 5 / 5|D|
+|287|6|6|S6|p2-22-S6|936fa87bb77c0979|SAQ|7|51 / 6 / 6|D|
 
 ### 23 · arthritis.html
 
