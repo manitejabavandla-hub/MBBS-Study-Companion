@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 2 January 2027 IST · Clinical Methods in Ophthalmology
+
+Current checkpoint. 317/339 draft answers from 338 source questions, 22 remaining. 14 LAQs, 125 SAQs and 178 VSAQ group entries. 305 SVGs and 54 tables. Chapters 1–20 drafted. Chapter 21 has 7/17. Baseline 11984dcc83016baeb4226e9551fc0e4eb0b7c5bc. Run a30cd6cc-c218-8323-a7cd-719446c20a98.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 37–38 control order, numbering and categories. Ophthalmology-Coverage.csv indices 311–315 (zero-based) crosswalk only. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
+
+| HAQ leaf, item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 37 S3 `oph-exam-tonometry` | 509–511 | 288–290 | Methods, Goldmann endpoint, errors and safety. NICE NG81, NBK582132, PMC5944656 and PMC4790161. Aug 2016 NTRUHS association concerns applanation only. |
+| 37 S4 `oph-exam-perimetry` | 511–514 | 244–248 | Kinetic and static methods, reliability and interpretation. NICE NG81 and NBK585112. No independent year assigned. |
+| 37 V1 `oph-exam-imbert-fick` | 510 | 288 | Separate principle and Goldmann application. Aug 2016 NTRUHS linked topic only. |
+| 37 V2 `oph-exam-sudden` | 494 | 213, 768, 849 | Separate causes question retained alongside S1. Jul 2019 NTRUHS, Nov 2020 Suppl and Jan 2024 KNRUHS cluster. NHS and AHA retinal artery occlusion and TIA references. |
+| 38 V3 `oph-exam-halos` | 495 | 225, 703 | Corneal, lens and surface causes. NHS acute glaucoma warnings. No independent year assigned. |
+
+Commercial review pending. Independent text and five original diagrams. No clearance claimed.
+
+Technical checks passed. Chapter 21 through V3 checked for order, marks, reserved IDs, references, HTML structure and rendered SVG labels. 338 unique HTML IDs. Isolated reader 32dd4d6c6257cf4df44334f56e418d089e596b1b imported 317 unique questions, preserving all 312 prior records. Read-only ENT model c84ada69e72b4f0a655bc579aae10b9a968ee763 imported 188. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next — Chapter 21 Clinical Methods in Ophthalmology, VSAQ 4, Diplopia - causes, `oph-exam-diplopia`. HAQ leaf 38. Continue in the existing VSAQ group before references.
+
 ## 2 January 2027 IST · Community Ophthalmology and Clinical Methods
 
-Current checkpoint. 312/339 draft answers from 338 source questions, 27 remaining. 14 LAQs, 123 SAQs and 175 VSAQ group entries. 300 SVGs and 54 tables. Chapters 1–20 drafted. Chapter 21 has 2/17. Baseline ebc537d77dc04ac92a440b2cce2053d01f4f4bff. Run d7f9e682-4f70-8323-8bec-941e52fbe2eb.
+Earlier checkpoint. 312/339 draft answers from 338 source questions, 27 remaining. 14 LAQs, 123 SAQs and 175 VSAQ group entries. 300 SVGs and 54 tables. Chapters 1–20 drafted. Chapter 21 has 2/17. Baseline ebc537d77dc04ac92a440b2cce2053d01f4f4bff. Run d7f9e682-4f70-8323-8bec-941e52fbe2eb.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 36–37 control order, numbering and scope. Ophthalmology-Coverage.csv indices 306–310 (zero-based) crosswalk only. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
 
