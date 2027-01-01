@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Retina VSAQs 3, 4, 5, 7 and 8
+
+Current checkpoint. 197/339 draft answers from 338 source questions, 142 remaining. 13 LAQs, 86 SAQs, 98 VSAQ group entries. 206 SVGs and 35 tables. Chapters 1–9 drafted. Chapter 10 has 23/24. Baseline 2c9bf4f40f07b48a51ca4e45cd4902d7fb3d2b7f.
+
+Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaves 23–24 set these five three-mark items. No VSAQ 6 appears in the master. CSV indices 191–195 (zero-based) crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
+
+| HAQ leaf and item | K | P | Scope and evidence |
+|---|---|---|---|
+| 23 V3 `oph-retina-pigmentosa-associations` | 12, 288–289 | 17, 789 | Syndromic associations only. No parent-topic dates assigned. |
+| 23 V4 `oph-retina-photic` | 12, 291–292 | 17, 782 | Photo retinitis interpreted as photic macular injury. OCT and course PMC11309525, NASA eclipse precautions. |
+| 23 V5 `oph-retina-detachment-vsaq-1` | 12, 299–301 | 17, 794 and 802–805 and 28, 1286 | Classification, three surgical modalities and three trauma mechanisms. Interpreted “accidental” as traumatic. NEI, PMC504099 and PMC11543839. Feb 2017 NTRUHS and Nov 2025 KNRUHS mixed SAQ/LAQ cluster. |
+| 23 V7 `oph-retina-retinoblastoma-vsaq-1` | 12, 304–307 | 19, 909–916 | Stages, pathology, presentation and treatment. Aug 2015 NTRUHS stages VSAQ. ICMR and NCI PDQ. |
+| 24 V8 `oph-retina-sturge-weber` | 12, 309 | 23, 1084–1085 | Definition and cutaneous, ocular and neurological features. Consensus PMC9107097. |
+
+Commercial review pending. Independent prose, four original diagrams and one table. No clearance claimed.
+
+Technical checks · Chapter 10 sequence, marks, reference section, reserved IDs, annotations and HTML checked. Four new SVGs rendered at 350 px. 207 unique HTML IDs. Isolated unmodified dev/reader-login cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 197 distinct answers with all 192 previous objects unchanged. Read-only ENT model 9c2ee0a331df8fb94bfa9fd7cd19eaad385b3c7f imported 117. Physical-device and release integration checks pending.
+
+Next **Chapter 10 VSAQ 9 — Enucleation — Define & Indications** (`oph-retina-enucleation-vsaq-1`, HAQ leaf 24). Complete the chapter checks after V9.
+
 ## 1 January 2027 IST · Retina SAQs 12, A1, A2 and VSAQs 1–2
 
-Current checkpoint. 192/339 draft answers from 338 source questions, 147 remaining. 13 LAQs, 86 SAQs, 93 VSAQ group entries. 202 SVGs and 34 tables. Chapters 1–9 drafted. Chapter 10 has 18/24. Baseline b49bfea857b9dcf24817a5fbf0a610cac7c4ea01.
+Earlier checkpoint. 192/339 draft answers from 338 source questions, 147 remaining. 13 LAQs, 86 SAQs, 93 VSAQ group entries. 202 SVGs and 34 tables. Chapters 1–9 drafted. Chapter 10 has 18/24. Baseline b49bfea857b9dcf24817a5fbf0a610cac7c4ea01.
 
 Academic self-check · Ophthalmology-HAQ-12Year(3).pdf leaf 23 sets the three seven-mark SAQs and two three-mark VSAQs. CSV indices 186–190 (zero-based) crosswalk only. K = Khurana 6th ed., chapter and printed pages. P = Parsons 23rd ed., chapter and PDF leaves. Faculty review pending.
 
