@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**1 January 2027 · content/surgery-paper-ii · Bone tumours · L1 and S2–S6**
+**1 January 2027 · content/surgery-paper-ii · Arthritis · S1 to S5 including S4A and S4B**
+
+[Content 28251a7aa8deb578ff0538bfcf4007b223aefc7c](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/28251a7aa8deb578ff0538bfcf4007b223aefc7c) follows ledger bb822dff9d2360ed3459a61dad7fca06b6d30949.
 
 [Content 6a1818ea5ad7c732559b67d5e2f2bb7d490cb450](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/6a1818ea5ad7c732559b67d5e2f2bb7d490cb450) follows ledger bb35ad9625ca621968e135125d9c50db4eb1050c.
 
@@ -98,23 +100,45 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|22 of 32|
-|Imported entries|367|6 replacements|294 of 374|
-|Distinct indexed targets|363|6|284 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|1 / 5 / 0|18 / 267 / 9|
+|Chapters|32|1|23 of 32|
+|Imported entries|367|6 replacements|300 of 374|
+|Distinct indexed targets|363|6|290 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 6 / 0|18 / 273 / 9|
 |Reuse entries within Paper II|4|0|3 of 4 independently rewritten|
-|Answer SVGs|132|4 new drawings|131|
-|Classification trees / flow blocks|240 / 214|7 / 2|141 / 64|
+|Answer SVGs|132|2 new drawings|133|
+|Classification trees / flow blocks|240 / 214|4 / 5|145 / 69|
 |Tables|0|0|29|
-|Imported chapter reference sections|32|1 updated|294 answers mapped across 22 chapters|
+|Imported chapter reference sections|32|1 updated|300 answers mapped across 23 chapters|
 
-**Remaining** — 10 unfinished chapters. 79 primary targets (0/75/4) and one linked SAQ entry remain, 80 reader entries in all. Reassess the linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 9 unfinished chapters. 73 primary targets (0/69/4) and one linked SAQ entry remain, 74 reader entries in all. Reassess the linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
-**Last completed chapter** — [Bone tumours](bonetumours.html) 6/6. Earlier chapters include [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Arthritis](arthritis.html) 6/6. Earlier chapters include [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 46 PDF 52 [Rheumatoid arthritis](arthritis.html#S1), p2-23-S1, short question 1, index 288, reader 295, local 1. Verify variants and marks against the source before drafting.
+**Next** — Chapter 47 PDF 52 [Dupuytren’s contracture](softtissue.html#S1), p2-24-S1, short question 1, index 294, reader 301, local 1. Verify variants and marks before drafting.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Arthritis · chapter 46 · PDF 52 · written first pass complete 6/6
+
+Five numbered prompts yield six primary routes in the combined short group. Source and local order agree, including both parts of 4. No vignette, CQ, OR or mark split. All six retain distinct 3-mark cores. The 7s indicate editorial depth. Only 3 and 4B explicitly carry 3 marks. All passed author review for subparts, point length, safety and import. Each remains open for retrospective review, faculty review and separate commercial rights assessment.
+
+|PDF · local · index · reader · route and UID|Source number, scope and question appearances|References checked 1 January 2027|
+|---|---|---|
+|52 · 1 · 288 · 295 [S1](arthritis.html#S1) p2-23-S1|1 ★★★★ T2. Rheumatoid arthritis short note including the hand, early referral and treatment. NTRUHS I Jul 2017 and Jan 2020 SAQs.|SRB 6e p 154 flexor tenosynovitis. Bailey & Love 28e pp 480, 543–544 rheumatoid hand. [NICE NG100](https://www.nice.org.uk/guidance/ng100/chapter/Recommendations) · [MHRA weekly methotrexate 2020](https://www.gov.uk/drug-safety-update/methotrexate-once-weekly-for-autoimmune-diseases-new-measures-to-reduce-risk-of-fatal-overdose-due-to-inadvertent-daily-instead-of-weekly-dosing) · [Perioperative review 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9271718/)|
+|52 · 2 · 289 · 296 [S2](arthritis.html#S2) p2-23-S2|2 ★★★. Gout causes, clinical features and management. No verified question in the series.|SRB 6e pp 82–83 bursitis, p 1006 urate stones. Bailey & Love 28e p 545 gout in the hand. [NICE NG219](https://www.nice.org.uk/guidance/ng219/chapter/Recommendations) · [EULAR crystal imaging 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC11103298/) · [NHS Lancashire gout guidance v1.4 p 5](https://www.lancashireandsouthcumbriaformulary.nhs.uk/docs/files/Gout%20Prescribing%20guidance%20version%201.4.pdf#page=5)|
+|52 · 3 · 290 · 297 [S3](arthritis.html#S3) p2-23-S3|3 unstarred T3. Swan-neck deformity, printed 3. NTRUHS I Jul 2017 topic within S1, no separate sitting. Jan 2020 is a rheumatoid arthritis occurrence only.|SRB 6e p 154 rheumatoid tendon disease only. Bailey & Love 28e pp 480, 543–544 finger deformities. [MSD Professional, swan neck](https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/hand-disorders/swan-neck-deformity) · [Rheumatoid hand surgery 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10324912/)|
+|52 · 4 · 291 · 298 [S4A](arthritis.html#S4A) p2-23-S4A|4A haemarthrosis. The ★★★ mark follows the combined item and is not separately printed for A. No verified sitting.|SRB 6e pp 121, 667 bleeding disorders. Bailey & Love 28e p 504 knee ligament injury. [WFH 3rd ed §7.2](https://guidelines.wfh.org/wp-content/uploads/2021/03/pdf-1909.pdf) · [Traumatic knee haemarthrosis review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8808899/)|
+|52 · 5 · 292 · 299 [S4B](arthritis.html#S4B) p2-23-S4B|4B Charcot joint, ★★★ combined item, printed 3. No verified sitting. Biliary triad excluded.|SRB 6e pp 22–23, 25 neuropathy and trophic ulcers only. Bailey & Love 28e pp 567, 577–578 Charcot knee and diabetic foot. [IWGDF 2023 Charcot guidance](https://iwgdfguidelines.org/wp-content/uploads/2023/07/IWGDF-Guidelines-2023.pdf#page=300) · [MSD Professional, neuropathic arthropathy](https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/joint-disorders/neuropathic-arthropathy)|
+|52 · 6 · 293 · 300 [S5](arthritis.html#S5) p2-23-S5|5 ★★★★ T3. Knee osteoarthritis, aetiopathology, features, investigations and treatment. KNRUHS II May 2024 supplementary SAQ.|SRB 6e p 1093 spinal degeneration context only. Bailey & Love 28e pp 564–567 degenerative knee and reconstruction. [ICMR knee workflow July 2024](https://www.icmr.gov.in/icmrobject/uploads/STWs/1726645313_10_osteoarthritis.pdf) · [NICE NG226](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations) · [Varus knee surgery review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13279471/)|
+
+### Chapter 46 verification
+
+- Baseline pair 6a1818ea5ad7c732559b67d5e2f2bb7d490cb450 → bb822dff9d2360ed3459a61dad7fca06b6d30949. No competing edit or open head PR visible. Read instructions, index, chapter, register, model, handovers and audit findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 used only in scratch. ENT model now db4aa2f097d5b7bbd2140f662e0612bfbc1e5665, beyond the pin and historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Other unchanged revisions in the source register.
+- Rechecked SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Arthritis SHA-256 5ceedf8642cbf3e58f9a15cd0db26c02820841b1a1088c67c3219f4fb2fdf3c3 → 0daec70da1d759a550ad5382f1f45338a6b801290853944f2694a0dc6df1e7fd.
+- SRB provides context only for several orthopaedic questions, especially S3, S4B and S5. Used Bailey and specialty guidance for direct coverage. S5 distinguishes clinical diagnosis from ICMR radiographic work-up. Held routine paracetamol advice given differences with NG226. Faculty to check local prescribing, factor availability and operative selection.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d with separate before and after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 on each. Separate main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or reader code changed.
+- `node check.cjs` compared sources, parsePage and compile. Other Paper II chapters identical. Verified group bodies, references, 18 strong spans, IDs, order, legacy digests, categories, labels, fragment resolution and all earlier links. Explicit marks replace generic 6–7, including S3 and S4B corrections. `python vis.py` checked old and bounded source overlap, point lengths, text reflow at 320 units and two separately rendered 320-wide SVGs. No clipping seen. Selectable captions retained. No app or production verification.
+- Highlights and handwritten strokes may shift after reflow. Test migration, stylus, adjustable fonts, handwriting, Liquid Glass, light and dark modes, phone, tablet and Android in the reader. Review holds remain.
 
 ## Bone tumours · chapter 45 · PDF 51 · written first pass complete 6/6
 
@@ -1205,10 +1229,10 @@ The anchor links join to the permanent register below for reader position, group
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
 |dev/reader-login|32dd4d6c6257cf4df44334f56e418d089e596b1b|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Paper II matches the pre-batch HTML. Only theory.html changed from the branch base. The six replacements are outside this pin.|
+|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. The branch now also contains later first drafts of bone tumours and arthritis, twelve replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|3a0c8d5a562caa80aee63ca2654e016bfbfd3f69|Markup and tracking example only. Newer checkpoint reports 167 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|db4aa2f097d5b7bbd2140f662e0612bfbc1e5665|Markup and tracking example only. Newer checkpoint reports 171 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1313,7 +1337,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |20|[congenital.html](congenital.html)|267–270|0/4/0|4|3|4|43 / 49|
 |21|[boneinfection.html](boneinfection.html)|271–281|2/9/0|11|4|11|44 / 50|
 |22|[bonetumours.html](bonetumours.html)|282–287|1/5/0|6|4|6|45 / 51|
-|23|[arthritis.html](arthritis.html)|288–293|0/6/0|6|2|0|46 / 52|
+|23|[arthritis.html](arthritis.html)|288–293|0/6/0|6|2|6|46 / 52|
 |24|[softtissue.html](softtissue.html)|294–299|0/6/0|6|2|0|47 / 52|
 |25|[metabolic.html](metabolic.html)|300–304|0/5/0|4|2|0|48 / 53|
 |26|[amputations.html](amputations.html)|305–312|0/8/0|8|2|0|49 / 53|
@@ -1738,12 +1762,12 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|288|1|1|S1|p2-23-S1|1c647adbef4d5944|SAQ|6–7|—|P|
-|289|2|2|S2|p2-23-S2|e12efba3e2504096|SAQ|6–7|—|P|
-|290|3|3|S3|p2-23-S3|84f6bb05ab193a7b|SAQ|6–7|—|P 3m|
-|291|4|4|S4A|p2-23-S4A|2305df7a7e965ed6|SAQ|6–7|—|P|
-|292|5|5|S4B|p2-23-S4B|321e186b32dd8b86|SAQ|6–7|—|P 3m|
-|293|6|6|S5|p2-23-S5|3052e0a9a6af68a7|SAQ|6–7|—|P|
+|288|1|1|S1|p2-23-S1|1c647adbef4d5944|SAQ|7|52 / 1 / 1|D|
+|289|2|2|S2|p2-23-S2|e12efba3e2504096|SAQ|7|52 / 2 / 2|D|
+|290|3|3|S3|p2-23-S3|84f6bb05ab193a7b|SAQ|3|52 / 3 / 3|D|
+|291|4|4|S4A|p2-23-S4A|2305df7a7e965ed6|SAQ|7|52 / 4 / 4A|D|
+|292|5|5|S4B|p2-23-S4B|321e186b32dd8b86|SAQ|3|52 / 5 / 4B|D|
+|293|6|6|S5|p2-23-S5|3052e0a9a6af68a7|SAQ|7|52 / 6 / 5|D|
 
 ### 24 · softtissue.html
 
