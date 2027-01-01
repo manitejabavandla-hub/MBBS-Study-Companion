@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-26/60 draft chapters complete, 27 partial. 138/317 theory (6 L, 2 LS, 52 S, 75 V, 3 mixed LSV), 179 remaining. 6/9 facts, 144/326 covered, 13 SVG. Next 27 PDF 24 L2 unilateral mass differential and ethmoidal polyposis 3+3+4+5.
+26/60 draft chapters complete, 27 partial. 141/317 theory (7 L, 2 LS, 54 S, 75 V, 3 mixed LSV), 176 remaining. 6/9 facts, 147/326 covered, 13 SVG. Next 27 PDF 25 S3 unilateral and bilateral nasal obstruction differential.
+
+## 1 Jan 2027 • 27 ent-nasal-polyps through S2
+- e4da9f21fcc69c9bc737791f8862f5ad0df0a327 → 9a4542608979ef0707f37fccc0a4c93b530527e7 HTML b8226da2ecb6ffccd90133ed1a4525454d72222a verified byte for byte. +3 answers, no new SVG or facts. Chapter now 2 L and 2 S.
+- Latest Library ENT-HAQ-12Year(3).pdf. Printed/PDF D = Dhingra 7 ch32 nasal polypi 193–196/208–211, L = Logan Turner 11 ch6 nasal and antrochoanal polyps 56–58/77–79, H = Logan histological examination 17/38. A = [AAO-HNSF Adult Sinusitis 2025 KAS 11–14](https://www.entnet.org/wp-content/uploads/2025/07/CPG_ASU_SummaryGuide_V3.pdf#page=2), R = [ACR Sinonasal Disease 2021 variant 5](https://acsearch.acr.org/list/TopicNarrativePdf?topicId=160).
+- p24 L2 ent-ethmoidal-polyposis T2 *** / **** 3+3+4+5 D L H A R. p24 S1 ent-sinonasal-polyposis T2 *** 7 D L A. Both checklist topic only Nov 2020 Suppl NTRUHS SAQ and Nov 2025 comparison VSAQ, Apr 2026 II differential excluded. p25 S2 ent-killian-polyp T3 **** 7 D L H R (mass imaging only), Nov 2025 component only. Papers and Indian guidance unverified.
+- Medical self-check 3/3 including vascular and skull base biopsy precautions. Second scope, safety and independent expression/rights check 3/3. Faculty, commercial and release review pending.
+- dev cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 node check.cjs isolated parsePage + compile fixture font/licence historical 08ca 15, pin 5089 45, baseline 138 → 141. Prior parsed questions deep equal, IDs unique, internal fragments resolved, 27 refs, new marks and stars correct. node --test ent.test.cjs 4/4 twice. No expected prior annotation shift or new importer issue. AGENTS.md, HANDOVER.md and ent/AGENTS.md 404 both branches. chromium --version missing /usr/lib/chromium/chromium, narrow views, clipping and exhaustive external checks pending. Release pin unchanged.
 
 ## 1 Jan 2027 • 27 ent-nasal-polyps partial
 - 7fca6b85982711a9d686b45d4ec5c548c39f47a3 → 605c45afd9dda45742eba9312d7377420c6518e9 HTML ca184dec551db90944e966495d6bf6894f9d75e9 exact readback. +1 LAQ 15 ent-nasal-polyposis 5+5+5. No new SVG or fact. Append L2 inside existing LAQs.
