@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-30/60 draft chapters complete. 160/317 theory (8 L, 2 LS, 60 S, 87 V, 3 mixed LSV), 157 remaining. 6/9 facts, 166/326 covered, 14 SVG. Next 31 PDF 27 S1 acute maxillary sinusitis, aetiopathology, features, investigations and treatment.
+30/60 draft chapters complete, 31 partial (1/11). 161/317 theory (8 L, 2 LS, 61 S, 87 V, 3 mixed LSV), 156 remaining. 6/9 facts, 167/326 covered, 14 SVG. Next 31 PDF 27 S2 chronic frontal and maxillary sinusitis, aetiopathology, features and management. Insert before SAQ group close and extend references.
+
+## 1 Jan 2027 • 31 ent-sinusitis S1 ent-acute-maxillary-sinusitis
+- 474957a76f5f336e71e805bafc76d36be9dda788 → d00382e235634ced099b629ab98c4eb9875e0b18 exact readback. +1 SAQ 7, no facts or SVG. HAQ p27 T3 component only, Jul/Aug 2017 NTRUHS medical treatment of acute sinusitis VSAQ per checklist, original unverified.
+- Printed/PDF Dhingra 7 ch36 acute RS and maxillary disease 213–214/228–229, Logan Turner 11 acute RS and complications 31–34/52–55. [AAO-HNSF 2025 summary](https://www.guidelinecentral.com/insights/aug-2025-aaohnsf-adultsinusitis-guideline-spotlight/) adult antibiotic selection and review, [NICE NG79 2017](https://www.nice.org.uk/guidance/ng79/chapter/recommendations) escalation. Indian local antibiotic protocol unverified.
+- Academic review 1/1 mechanism, diagnosis, dental source, safety. Scope and originality review 1/1, zero ten-word matches against both extracted texts. Faculty and rights pending.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18, node check.cjs parsePage + compile fixture font/licence historical 08ca93d 15, release 50892c0 45, baseline 160, candidate 161. All previous parsed chapters deep equal, anchors unique and aligned, local links resolve, 31 refs. No prior annotation shifts expected. node --test ent.test.cjs twice 4/4 fixture tests each. Playwright exit 127 /usr/lib/chromium/chromium missing. Narrow layout, clipping, print and full external links untested. Release pin and inventory behind.
 
 ## 1 Jan 2027 • 30 ent-pns-anatomy complete
 - 5cb68912fc43446668a82153ea1fb7d7bc95c795 → bec61c9ae17534f0f2035326d203a60967b213b2 exact readback. +2 V, no facts or SVG. Library ENT-HAQ-12Year(3).pdf p27. Both T3 ×1 component only, July 2019 NTRUHS surgical anatomy SAQ per checklist, original unverified. Neither functions nor isolated sphenoid confirmed as asked.
