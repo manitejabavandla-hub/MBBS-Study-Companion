@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 2 January 2027 IST · Community Ophthalmology and Clinical Methods
+
+Current checkpoint. 312/339 draft answers from 338 source questions, 27 remaining. 14 LAQs, 123 SAQs and 175 VSAQ group entries. 300 SVGs and 54 tables. Chapters 1–20 drafted. Chapter 21 has 2/17. Baseline ebc537d77dc04ac92a440b2cce2053d01f4f4bff. Run d7f9e682-4f70-8323-8bec-941e52fbe2eb.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 36–37 control order, numbering and scope. Ophthalmology-Coverage.csv indices 306–310 (zero-based) crosswalk only. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
+
+| HAQ leaf, item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 36 Ch20 V7 `oph-public-npcbvi` | 480–482 | 1386 | Programme objectives, NHM and NPCBVI references. Three-mark core and Nov 2020 Suppl NTRUHS SAQ coverage. |
+| 37 Ch20 V8 `oph-public-childhood` | 479, 484 | 1396–1397 | Causes by timing and site. Three-mark core with Apr 2026 Suppl Part I KNRUHS SAQ coverage. |
+| 37 Ch20 V9 `oph-public-donation` | 487–488 | 515–516 | Eye donation programme, NOTTO and PIB. Three-mark core and SAQ detail. Jul/Aug 2017 and Jul 2018 NTRUHS, Jun 2025 Suppl and Apr 2026 Part II KNRUHS cluster. |
+| 37 Ch21 S1 `oph-exam-loss` | 494 | 213, 768, 849, 858 | One A/B question. A gradual (Nov 2025 VSAQ), B sudden (Jul 2019 NTRUHS, Nov 2020 Suppl and Jan 2024 KNRUHS cluster). NHS and AHA emergency guidance. Separate V2 remains reserved. |
+| 37 Ch21 S2 `oph-exam-leukocoria` | 304–306, 544 | 819, 911–912 | Note and differential. Jun 2025 Suppl, Nov 2025 and Apr 2026 Suppl Part I KNRUHS cluster. AAPOS, NCI and PMC12953368 for urgent assessment and imaging. |
+
+Commercial review pending. Independent text, two comparison tables and four original diagrams. No clearance claimed.
+
+Technical checks passed. Chapter 20 (9/9) and Chapter 21 through S2 checked for order, marks including 3/5, reserved IDs, references, strict HTML structure and rendered SVG labels. 333 unique HTML IDs. Isolated reader 32dd4d6c6257cf4df44334f56e418d089e596b1b imported 312 unique questions and preserved all 307 prior records. Read-only ENT model 4195541abcbb4e41ba32cf45a570d0e29a077073 imported 185. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next — Chapter 21 Clinical Methods in Ophthalmology, SAQ 3, Tonometry, `oph-exam-tonometry`. HAQ leaf 37. Continue in the current SAQ group before references.
+
 ## 2 January 2027 IST · Community Ophthalmology VSAQs 2–6
 
-Current checkpoint. 307/339 draft answers from 338 source questions, 32 remaining. 14 LAQs, 121 SAQs and 172 VSAQ group entries. 296 SVGs and 52 tables. Chapters 1–19 drafted. Chapter 20 has 6/9. Baseline 6cb9015c6e08a5bc93aa7439eb508451fcd99941. Run f10246c7-1918-8323-8bd2-a703a03ab4d0.
+Earlier checkpoint. 307/339 draft answers from 338 source questions, 32 remaining. 14 LAQs, 121 SAQs and 172 VSAQ group entries. 296 SVGs and 52 tables. Chapters 1–19 drafted. Chapter 20 has 6/9. Baseline 6cb9015c6e08a5bc93aa7439eb508451fcd99941. Run f10246c7-1918-8323-8bd2-a703a03ab4d0.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 36 controls order, numbering and marks. Ophthalmology-Coverage.csv indices 301–305 (zero-based) crosswalk only. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
 
