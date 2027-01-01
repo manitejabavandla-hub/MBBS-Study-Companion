@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**1 January 2027 · content/surgery-paper-ii · Fractures · S3 through S6B**
+**1 January 2027 · content/surgery-paper-ii · Fractures · S7A through S8B**
+
+[Content 01052028ed74c008bfb9fdea035b5da93aac8b09](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/01052028ed74c008bfb9fdea035b5da93aac8b09) follows ledger 924898c12ce5c7f01704b802e18a5ebd566cd4dd.
 
 [Content 2dd14529dd25bf1362af74f53bace54e16f43b8a](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/2dd14529dd25bf1362af74f53bace54e16f43b8a) follows ledger 9e1d523cdec620bad97f34590cca3b738b882dc5.
 
@@ -73,24 +75,47 @@ AI-assisted student revision notes — faculty review pending
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
 |Chapters|32|0 complete, 1 continued|15 of 32|
-|Imported entries|367|5 replacements|219 of 372|
-|Distinct indexed targets|363|5|212 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 5 / 0|12 / 198 / 9|
+|Imported entries|367|5 replacements|224 of 372|
+|Distinct indexed targets|363|5|217 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 5 / 0|12 / 203 / 9|
 |Reuse entries within Paper II|4|0|2 of 4 independently rewritten|
-|Answer SVGs|132|2 new drawings|91|
-|Classification trees / flow blocks|240 / 214|1 / 3|91 / 31|
-|Tables|0|0|21|
-|Imported chapter reference sections|32|1 updated|219 answers mapped across 16 chapters|
+|Answer SVGs|132|3 new drawings|94|
+|Classification trees / flow blocks|240 / 214|2 / 0|93 / 31|
+|Tables|0|2|23|
+|Imported chapter reference sections|32|1 updated|224 answers mapped across 16 chapters|
 
-**Remaining** — 17 unfinished chapters. 151 primary targets (6/141/4) and two linked SAQ entries remain, 153 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
+**Remaining** — 17 unfinished chapters. 146 primary targets (6/136/4) and two linked SAQ entries remain, 148 reader entries in all. Reassess each linked prompt and its additional material without duplicating the primary answer. Final source-question total awaits reconciliation. The 33 shared urology entries below are outside the Paper II importer count.
 
 **Last completed chapter** — [Operative surgery](operative.html) 14/14. Earlier chapters include [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 39 PDF 44 source 7A [fixed and sliding traction](fractures.html#S7A), p2-16-S7A, index 215, reader 220, chapter position 9. Keep methods (7B) and balanced traction (7C) separate. Retrospective review from thyroid pending including point length and emphasis.
+**Next** — Chapter 39 PDF 45 source 10 [Ilizarov ring fixation](fractures.html#S10), p2-16-S10, index 220, reader 225, chapter position 14. Source skips 9. Preserve both 11s, the intervening A1 and later repeated 13B. Retrospective review from thyroid pending including point length and emphasis.
 
 **Integration hold** — The manifest expects 367. The candidate imports 372 (18 LAQ, 341 SAQ, 13 VSAQ), 368 primary and four reuse entries. The unchanged index has 367 links to 363 destinations. Developer to reconcile five unindexed A1 routes (upper GI, intestine, hernia, peritoneum and liver), mixed order and the manifest before repinning. Preserve every existing route.
 
-## Fractures · chapter 39 · PDF 44 · first pass 8/22
+## Fractures · chapter 39 · PDF 44 · first pass 13/22
+
+PDF 45 mapping hold outside these five answers. A1 Sudeck’s osteodystrophy (added ★ T3, KNRUHS Apr 2026 topic) follows greenstick 11 and precedes crush 11. No dedicated chapter route between index 221 and 222. Check other chapters and aliases for coverage before authoring. Developer request for ordered A1 discovery without changing existing links. No UID or marks assigned here.
+
+Five primary SAQs in source order, no case, CQ or OR. S8A has three printed marks. Seven elsewhere is reader depth only. All S7 answers have separate three-mark cores. Preserve SAQ routes and request mixed ordered discovery reflecting historical VSAQs. S7 shares ★★★ T1 across the four occurrences below. Reader stars appear on A and C. S8 shares ★★★ T2 with stars on A. No independent stars inferred for either B. Faculty, commercial rights and retrospective reviews remain open for every ID.
+
+|Source · chapter position · index · reader · target · UID|Scope and exam evidence|Sections and clinical checks|
+|---|---|---|
+|7A · 9 · 215 · 220 [S7A](fractures.html#S7A) p2-16-S7A|Objectives and fixed versus sliding systems. NTRUHS Jan 2017 VSAQ.|Bailey & Love 28th ed., Extremity trauma, traction, pp. 427–428. SRB 6th ed., pressure sores, p. 22 (ischial risk only). [Royal College of Nursing, Traction Principles and Application, 3rd ed.](https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2026/January/012-292.pdf), [AO Surgery Reference, adult femoral shaft traction](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/femoral-shaft/segmental-fragmentary-middle-1-3-fractures/nonoperative-treatment-with-limited-resources)|
+|7B · 10 · 216 · 221 [S7B](fractures.html#S7B) p2-16-S7B|Skeletal then skin methods. Skeletal VSAQs NTRUHS Jul 2018 and KNRUHS May 2022. No separate skin year.|Bailey & Love 28th ed., Extremity trauma, traction, pp. 427–428. SRB 6th ed., pressure sores, pp. 22–23 (pressure care only). [AO Surgery Reference, adult femoral shaft traction](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/femoral-shaft/segmental-fragmentary-middle-1-3-fractures/nonoperative-treatment-with-limited-resources), [AO Surgery Reference, skin and balanced traction](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/proximal-femur/basic-technique/basic-technique-skin-traction), [Royal College of Nursing, Traction Principles and Application, 3rd ed.](https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2026/January/012-292.pdf)|
+|7C · 11 · 217 · 222 [S7C](fractures.html#S7C) p2-16-S7C|Balanced traction with Hamilton–Russell force diagram. KNRUHS Jan 2024 VSAQ.|Bailey & Love 28th ed., Extremity trauma, traction, pp. 427–428. SRB 6th ed., pressure sores, pp. 22–23 (pressure care only). [AO Surgery Reference, skin and balanced traction](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/proximal-femur/basic-technique/basic-technique-skin-traction), [AO Surgery Reference, adult femoral shaft traction](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/femoral-shaft/segmental-fragmentary-middle-1-3-fractures/nonoperative-treatment-with-limited-resources), [Royal College of Nursing, Traction Principles and Application, 3rd ed.](https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2026/January/012-292.pdf)|
+|8A · 12 · 218 · 223 [S8A](fractures.html#S8A) p2-16-S8A|Thomas splint, three marks and frame drawing. NTRUHS Jul 2017 VSAQ. KNRUHS II Apr 2026 is a broader splints SAQ.|Bailey & Love 28th ed., Extremity trauma, Thomas splint, p. 427. SRB 6th ed., pressure sores and concealed blood loss, pp. 22, 113–114. [AO Surgery Reference, adult femoral shaft traction](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/femoral-shaft/segmental-fragmentary-middle-1-3-fractures/nonoperative-treatment-with-limited-resources), [IGNOU, Splints, Tractions, Instruments and Implants, unit 2](https://egyankosh.ac.in/bitstream/123456789/99102/1/Unit-2.pdf#page=3), [Royal College of Nursing, Traction Principles and Application, 3rd ed.](https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2026/January/012-292.pdf)|
+|8B · 13 · 219 · 224 [S8B](fractures.html#S8B) p2-16-S8B|Böhler–Braun support and care with profile drawing. Bundled with splints. No named standalone year or additional occurrence.|Bailey & Love 28th ed., Extremity trauma, traction, pp. 427–428. SRB 6th ed., pressure sores, pp. 22–23 (pressure care only). The named frame is covered by IGNOU. [IGNOU, Splints, Tractions, Instruments and Implants, unit 2](https://egyankosh.ac.in/bitstream/123456789/99102/1/Unit-2.pdf#page=3), [AO Surgery Reference, adult femoral shaft traction](https://surgeryreference.aofoundation.org/orthopedic-trauma/adult-trauma/femoral-shaft/segmental-fragmentary-middle-1-3-fractures/nonoperative-treatment-with-limited-resources), [Royal College of Nursing, Traction Principles and Application, 3rd ed.](https://www.rcn.org.uk/-/media/Royal-College-Of-Nursing/Documents/Publications/2026/January/012-292.pdf)|
+
+### Verification for S7A–S8B
+
+- SHA-256 matches for question source a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. SRB provides pressure and haemorrhage context only. Bailey covers traction mechanics and Thomas application. IGNOU supplies named frame details for S8B. No fixed patient load prescribed.
+- Reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 unchanged. ENT example moved from 4b437742cfb3f670a7ed65d12f441bd9afaae3c9 to 4a4fce9d7660d1d2519f002fcf03f6e27130c9ea. Other read-only revisions below. No competing branch change or targeting open PR found.
+- Scratch python3 review.py, python3 narrow.py and python3 draw.py checked 91 short list items, structure, 320-unit text layout and three drawings. Adjusted the weight to hang free in S8B. No nine-word matches flagged against compared passages or old chapter bodies. Limited comparison only.
+- node quick.cjs and node check.cjs compared parsed and compiled answers, selective emphasis, references, sanitisation, links, order, marks, IDs and register. 372 entries, 47 groups, 367 index links, 363 destinations, 968 local links, four reuses.
+- Separate NOTES_ROOT fixtures and NOTES_REF c89b568e0f3d387128fe0fa22debcb6db17fc8aa with node --test reader/app/{content,ent,notes-release}.test.cjs. Pinned release 12/12. Baseline and candidate 11/12 each due to the existing 367-entry inventory check. node --test reader/app/content.test.cjs passed 5/5 each with pinned Paper I. Main fixture 0/5 from unsupported font-weight.
+- Nine chapter entries still legacy. Reflow can displace saved ink. Real devices, Android, stylus, themes, adjustable fonts and Liquid Glass untested. Integration held. No deployment.
+
+## Fractures · chapter 39 · PDF 44 · through S6B 8/22
 
 Five primary SAQs in source order. No printed total, split, case, CQ or OR for these entries. Seven is reader depth. Preserve separate A/B destinations. Request mixed ordered display for the historical VSAQ core without a new duplicate route. Each draft passed local technical checks and awaits faculty, rights and independent retrospective review.
 
@@ -908,7 +933,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|c89b568e0f3d387128fe0fa22debcb6db17fc8aa|Manifest includes 61 earlier drafts. At this checkpoint the index is identical. Upper GI, intestine, obstruction, appendix, rectum, hernia, peritoneum, biliary and liver differ from this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|4b437742cfb3f670a7ed65d12f441bd9afaae3c9|Markup and tracking example only. Newer checkpoint reports 132 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|4a4fce9d7660d1d2519f002fcf03f6e27130c9ea|Markup and tracking example only. Newer checkpoint reports 135 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1006,7 +1031,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |13|[spleen.html](spleen.html)|178–183|0/6/0|6|1|6|36 / 41|
 |14|[miscellaneous.html](miscellaneous.html)|184–192|0/9/0|9|2|9|37 / 41–42|
 |15|[operative.html](operative.html)|193–206|0/14/0|14|5|14|38 / 42–43|
-|16|[fractures.html](fractures.html)|207–228|0/22/0|22|9|8|39 / 44|
+|16|[fractures.html](fractures.html)|207–228|0/22/0|22|9|13|39 / 44–45|
 |17|[nerves.html](nerves.html)|229–240|0/12/0|12|4|0|40 / 46|
 |18|[upperlimb.html](upperlimb.html)|241–256|2/14/0|16|8|0|41 / 47|
 |19|[lowerlimb.html](lowerlimb.html)|257–266|1/9/0|9|5|0|42 / 48|
@@ -1328,11 +1353,11 @@ The source column holds the PDF page, sequence and original number when verified
 |212|6|6|S5|p2-16-S5|894de5138aa46071|SAQ|7|44 / 5 / S5|D|
 |213|7|7|S6A|p2-16-S6A|de9cdd4dfe754784|SAQ|7|44 / 6A / S6A|D|
 |214|8|8|S6B|p2-16-S6B|70796c2c19ad45de|SAQ|7|44 / 6B / S6B|D|
-|215|9|9|S7A|p2-16-S7A|aa8c97a4a20a26a9|SAQ|6–7|—|P|
-|216|10|10|S7B|p2-16-S7B|606a3518422a95b4|SAQ|6–7|—|P|
-|217|11|11|S7C|p2-16-S7C|a54492c5154f2307|SAQ|6–7|—|P|
-|218|12|12|S8A|p2-16-S8A|9b0ce3809b5f6beb|SAQ|6–7|—|P 3m|
-|219|13|13|S8B|p2-16-S8B|a885ef487b300e76|SAQ|6–7|—|P|
+|215|9|9|S7A|p2-16-S7A|aa8c97a4a20a26a9|SAQ|7|44 / 7A / S7A|D|
+|216|10|10|S7B|p2-16-S7B|606a3518422a95b4|SAQ|7|44 / 7B / S7B|D|
+|217|11|11|S7C|p2-16-S7C|a54492c5154f2307|SAQ|7|44 / 7C / S7C|D|
+|218|12|12|S8A|p2-16-S8A|9b0ce3809b5f6beb|SAQ|3|44 / 8A / S8A|D|
+|219|13|13|S8B|p2-16-S8B|a885ef487b300e76|SAQ|7|44 / 8B / S8B|D|
 |220|14|14|S10|p2-16-S10|0890b6b57e5a2ca1|SAQ|6–7|—|P|
 |221|15|15|S11|p2-16-S11|fb8698a77a8932b7|SAQ|6–7|—|P|
 |222|16|16|S11-r|p2-16-S11-r|7e3c078f3f8567cf|SAQ|6–7|—|P repeat|
