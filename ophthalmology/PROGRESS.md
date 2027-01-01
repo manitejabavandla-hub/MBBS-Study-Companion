@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 1 January 2027 IST · Ocular Injuries SAQs 2–6
+
+Current checkpoint. 272/339 draft answers from 338 source questions, 67 remaining. 14 LAQs, 118 SAQs and 140 VSAQ group entries. 275 SVGs and 50 tables. Chapters 1–15 drafted. Chapter 16 has 6/14. Baseline e96e5c9b01857b49c9d3c141487ba0a1c64cbd46. Run 0ca8f2a5-e760-8327-a2eb-495b71d87168.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 31–32 control the sequence. Ophthalmology-Coverage.csv zero-based indices 266–270 used as a crosswalk only. K = Khurana 6th edition, chapter 18 printed pages. P = Parsons 23rd edition, chapter 28 PDF leaves.
+
+| HAQ leaf, item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 31 S2 `oph-trauma-hyphaema` | 429, 431 | 1292–1293 | SAQ with three-mark core for Jan 2024 KNRUHS VSAQ association. EyeWiki Hyphema and PMC10010597 for pressure, sickling risk, rebleeding and washout. |
+| 32 S3 `oph-trauma-commotio` | 431 | 1300 | Definition and treatment only. Apr 2026 Part II KNRUHS MCQ association. University of Iowa EyeRounds case 309 for observation and OCT. |
+| 32 S4 `oph-trauma-penetrating` | 432–433 | 1302–1303 | Explicit 3 marks retained within SAQs. PMC9379121 for immediate protection and repair. |
+| 32 S5 `oph-trauma-siderosis` | 434 | 1307, 1309 | Etiopathogenesis and clinical features only. PMC8554538 for iron toxicity and progressive ERG changes. |
+| 32 S6 `oph-trauma-sympathetic` | 437–438 | 1314–1318 | Clinical features and treatment. PMC9359263 and PMC10850007 for immunosuppression and uncertain benefit of eye removal after onset. |
+
+Commercial review pending. Independent wording, three original diagrams and one table. No clearance claimed.
+
+Technical checks passed. Chapter 16 sequence through SAQ 6, marks, reserved IDs, reference section, HTML structure and SVG rendering checked. Isolated reader cdbb307df50dd9e1abfcffe7278a4c5e709bdc18 imported 272 unique questions including SAQ 4 at 3 marks. All 267 earlier records unchanged. ENT model c0387933cdac93a5db35558039852ff2b050cc98 imported 163. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next · Chapter 16 SAQ 7 · Chemical injuries / alkali burns to the eye — grading, management and complications · `oph-trauma-chemical` · HAQ leaf 32.
+
 ## 1 January 2027 IST · Orbit VSAQs 3–6 and Ocular Injuries SAQ 1
 
-Current checkpoint. 267/339 draft answers from 338 source questions, 72 remaining. 14 LAQs, 113 SAQs and 140 VSAQ group entries. 272 SVGs and 49 tables. Chapters 1–15 drafted. Chapter 15 has 10/10 and Chapter 16 has 1/14. Baseline bca484b6d8be1d28a86b5282f6445e0ed523e48b. Run 626b25b8-d748-8327-8166-e391a75e4fed.
+Earlier checkpoint. 267/339 draft answers from 338 source questions, 72 remaining. 14 LAQs, 113 SAQs and 140 VSAQ group entries. 272 SVGs and 49 tables. Chapters 1–15 drafted. Chapter 15 has 10/10 and Chapter 16 has 1/14. Baseline bca484b6d8be1d28a86b5282f6445e0ed523e48b. Run 626b25b8-d748-8327-8166-e391a75e4fed.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 31 controls this batch. Full Chapter 15 sequence checked against leaves 30–31. Ophthalmology-Coverage.csv zero-based indices 261–265 used as a crosswalk only. Reserved repeat IDs used for V4 and V6. K = Khurana 6th edition, chapter and printed pages. P = Parsons 23rd edition, chapter and PDF leaves.
 
