@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · Part B · Radiology · S1–S6**
+**2 January 2027 · content/surgery-paper-ii · AETCOM · first pass complete · retrospective pending**
+
+[Content 963e6f66dd9ecb0696c080987f859d30f24661e5](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/963e6f66dd9ecb0696c080987f859d30f24661e5) follows ledger 5bca3f0cee0adc851dd8bf21b53e3ee6ba246a1c.
 
 [Content d71e3c467041cf86a8381e2e0c3a573e7db188b6](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/d71e3c467041cf86a8381e2e0c3a573e7db188b6) follows ledger bcbaff1518a249f4adca421cebf838fce8c93750.
 
@@ -118,23 +120,48 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|31 of 32|
-|Imported entries|367|6 replacements|366 of 374|
-|Distinct indexed targets|363|6|355 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 6 / 0|18 / 339 / 9|
+|Chapters|32|1|32 of 32|
+|Imported entries|367|8 replacements|374 of 374|
+|Distinct indexed targets|363|8|363 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 4 / 4|18 / 343 / 13|
 |Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
-|Answer SVGs|132|3 new drawings|153|
-|Classification trees / flow blocks|240 / 214|0 / 6|184 / 95|
-|Tables|0|1|34|
-|Imported chapter reference sections|32|1 updated|366 answers mapped across 31 chapters|
+|Answer SVGs|132|1 new drawing|154|
+|Classification trees / flow blocks|240 / 214|0 / 4|184 / 99|
+|Tables|0|1|35|
+|Imported chapter reference sections|32|1 updated|374 answers mapped across 32 chapters|
 
-**Remaining** — 1 unfinished chapter, 8 primary app practice entries (0/4/4). The 366 drafts include 355 distinct indexed destinations, seven unindexed additions and all four local reuse entries. The 33 shared urology entries remain outside the Paper II importer count. Recheck source coverage and unresolved additions during review.
+**Remaining** — No legacy reader answers remain in the first pass. All 374 drafts in 32 chapters await independent retrospective review, including point length, selective emphasis, stems, evidence, safety and rights. The 33 shared urology destinations are separate. Final developer handover remains open.
 
-**Last completed chapter** — [Radiology](radiology.html) 6/6. Earlier chapters include [oncology](oncology.html) 5/5, [anaesthesia](anaesthesia.html) 7/7, [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [AETCOM](aetcom.html) 8/8. Earlier chapters include [radiology](radiology.html) 6/6, [oncology](oncology.html) 5/5, [anaesthesia](anaesthesia.html) 7/7, [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Reader chapter 32, app-only AETCOM [Industry gifts and sponsored travel](aetcom.html#S1), p2-32-S1, index 360, reader 367, local 1. Verify the eight routes and applicable Indian ethics guidance independently before writing. Then begin the retrospective review from the start.
+**Next** — Start the independent retrospective with shared chapter 18 PDF 19 position 1, polycystic kidney disease, theory.html#p1-18-saq1, UID p1-ch18-p1-18-saq1, grouped local 3. Reconcile chapters 18–21 and their three A1 gaps read-only. Then review [Thyroid L1](thyroid.html#L1), chapter 24 PDF 25 position 1, p2-01-L1, index and reader 1. Recheck current guidance including the existing breast staging hold before handover.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## AETCOM · reader chapter 32 · first pass complete 8/8
+
+App practice after chapter 54. All primary, no reuse. No source number, PDF page, CQ tag, importance, exam sitting, split or OR assigned. No dedicated matching cases found in the 12-year file. Order is local practice order. Keep the four 3-mark questions independent. Seven and three are editorial targets. Existing practice labels retained. Every row requires retrospective, faculty, local ethics and commercial review.
+
+|Local · index · reader · link · UID|Case and coverage|References and topic checks|
+|---|---|---|
+|1 · 360 · 367 [S1](aetcom.html#S1) p2-32-S1|4.5 · SAQ 7. Mesh supplier, tablet and family travel for delegate. Refuse both, explain influence, document and separate selection.|SRB 6e p 1167 audit records. Bailey & Love 28e pp 242–243 professional accountability. [AETCOM 2018 modules 4.5–4.6](https://ipgmer.gov.in/pdf/mci-ug/MCI-AETCOM-Module-2018.pdf#page=73) · [NMC Gazette 23 August 2023 §§3–6](https://www.nmc.org.in/wp-content/uploads/2026/02/NationalMedicalCommissionRegisteredMedicalPractionerProfessionalonduct.pdf#page=2) · [Indian Medical Council §6.8.1, ethics minutes](https://www.nmc.org.in/MCIRest/open/getDocument?path=%2FDocuments%2FPublic%2FPortal%2FMeetings%2FEthics+Sub-Committee%2F2013%2F09%2F05%2FEthics_Minutes_05.09.2013.pdf#page=11) · [Department of Pharmaceuticals device code §8, amended 30 April 2026](https://pharma-dept.gov.in/sites/default/files/UCMDMD%20circular%201-2026%2BUCMDMP%20code%20as%20amended%20on%2030.4.2026%20%281%29_0.pdf#page=8) · [World Medical Association conflicts statement 2025](https://www.wma.net/policies-post/wma-statement-on-conflict-of-interest/)|
+|2 · 361 · 368 [S2](aetcom.html#S2) p2-32-S2|4.6 · SAQ 7. Computed tomography centre, 15% of each referral bill. Define fee splitting, consequences, refusal and appropriate referral.|SRB 6e pp 1166–1167 clinical audit. Bailey & Love 28e pp 242–243 professional duties and records. [AETCOM 2018 modules 4.5–4.6](https://ipgmer.gov.in/pdf/mci-ug/MCI-AETCOM-Module-2018.pdf#page=73) · [NMC Gazette 23 August 2023 §§3–6](https://www.nmc.org.in/wp-content/uploads/2026/02/NationalMedicalCommissionRegisteredMedicalPractionerProfessionalonduct.pdf#page=2) · [Indian Medical Council regulations 2002 §6.4](https://oldnmc.nmc.org.in/rules-regulations/code-of-medical-ethics-regulations-2002/) · [World Medical Association conflicts statement 2025](https://www.wma.net/policies-post/wma-statement-on-conflict-of-interest/) · [IAEA diagnostic radiation protection](https://www.iaea.org/sites/default/files/documents/rpop/poster-ct-radiation-protection.pdf#page=1)|
+|3 · 362 · 369 [S3](aetcom.html#S3) p2-32-S3|4.6 · SAQ 7. Shares in the proposed day centre for elective hernia repair. Separate need from venue, assess suitability, disclose and enable independent choice.|SRB 6e p 1167 consent and records. Bailey & Love 28e pp 228–229 consent and alternatives. [AETCOM 2018 modules 4.5–4.6](https://ipgmer.gov.in/pdf/mci-ug/MCI-AETCOM-Module-2018.pdf#page=73) · [NMC Gazette 23 August 2023 §§3–6](https://www.nmc.org.in/wp-content/uploads/2026/02/NationalMedicalCommissionRegisteredMedicalPractionerProfessionalonduct.pdf#page=2) · [World Medical Association conflicts statement 2025](https://www.wma.net/policies-post/wma-statement-on-conflict-of-interest/) · [Royal College of Surgeons professional guidance, domain 4](https://www.rcseng.ac.uk/standards-and-research/good-surgical-practice/domain-4/) · [Indian day surgery consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC5330067/pdf/#page=11) · [Japanese Hernia Society 2024 groin hernia guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC13735530/) · [Indian Medical Council §1.8](https://nmc.org.in/page/rules-regulations-rules-regulations-of-erstwhile-mci-code-of-medical-ethics-regulations-2002)|
+|4 · 363 · 370 [S4](aetcom.html#S4) p2-32-S4|4.5 · SAQ 7. Stapler, claimed halving of leaks and per-use reward. Appraise design, absolute benefit and uncertainty, decline payment and monitor outcomes. Graphic illustrates the claim only.|SRB 6e pp 1160 and 1167 stapling and outcomes audit. Bailey & Love 28e pp 223, 226 and 245 research integrity, evidence and audit. [AETCOM 2018 modules 4.5–4.6](https://ipgmer.gov.in/pdf/mci-ug/MCI-AETCOM-Module-2018.pdf#page=73) · [NMC Gazette 23 August 2023 §§3–6](https://www.nmc.org.in/wp-content/uploads/2026/02/NationalMedicalCommissionRegisteredMedicalPractionerProfessionalonduct.pdf#page=2) · [Department of Pharmaceuticals device code §8, amended 30 April 2026](https://pharma-dept.gov.in/sites/default/files/UCMDMD%20circular%201-2026%2BUCMDMP%20code%20as%20amended%20on%2030.4.2026%20%281%29_0.pdf#page=8) · [Cochrane Handbook chapter 14](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14) · [Cochrane review of industry sponsorship](https://www.cochrane.org/evidence/MR000033_industry-sponsorship-and-research-outcome) · [CDSCO Medical Devices Rules 2017 guidance](https://www.cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/MDfAq24.pdf#page=2) · [Indian Pharmacopoeia Commission device safety toolkit](https://www.ipc.gov.in/mandates/materiovigilance-programme-of-india-mvpi/mvpi-toolkit.html)|
+|5 · 364 · 371 [V1](aetcom.html#V1) p2-32-V1|4.5 · VSAQ 3. Personal gift after prescribing. Decision, reason, refusal and return.|SRB 6e p 1167 documentation. Bailey & Love 28e pp 242–243 professional conduct. [AETCOM 2018 modules 4.5–4.6](https://ipgmer.gov.in/pdf/mci-ug/MCI-AETCOM-Module-2018.pdf#page=73) · [NMC Gazette 23 August 2023 §§3–6](https://www.nmc.org.in/wp-content/uploads/2026/02/NationalMedicalCommissionRegisteredMedicalPractionerProfessionalonduct.pdf#page=2) · [Indian Medical Council §6.8.1, ethics minutes](https://www.nmc.org.in/MCIRest/open/getDocument?path=%2FDocuments%2FPublic%2FPortal%2FMeetings%2FEthics+Sub-Committee%2F2013%2F09%2F05%2FEthics_Minutes_05.09.2013.pdf#page=11) · [Pharmaceutical marketing code 2024 §8.1, circular 3 of 2025](https://pharma-dept.gov.in/sites/default/files/Circular%20No.%203%20of%202025%20and%20UCPMP%202024%20as%20amended_0.pdf#page=11)|
+|6 · 365 · 372 [V2](aetcom.html#V2) p2-32-V2|4.6 · VSAQ 3. Compare commission and earned fees using consultation and scan referral examples.|SRB 6e p 1167 records. Bailey & Love 28e p 243 accountability. [AETCOM 2018 modules 4.5–4.6](https://ipgmer.gov.in/pdf/mci-ug/MCI-AETCOM-Module-2018.pdf#page=73) · [NMC Gazette 23 August 2023 §§3–6](https://www.nmc.org.in/wp-content/uploads/2026/02/NationalMedicalCommissionRegisteredMedicalPractionerProfessionalonduct.pdf#page=2) · [Indian Medical Council regulations 2002 §6.4](https://oldnmc.nmc.org.in/rules-regulations/code-of-medical-ethics-regulations-2002/) · [World Medical Association conflicts statement 2025](https://www.wma.net/policies-post/wma-statement-on-conflict-of-interest/) · [Indian Medical Council §§1.8 and 3.7](https://nmc.org.in/page/rules-regulations-rules-regulations-of-erstwhile-mci-code-of-medical-ethics-regulations-2002)|
+|7 · 366 · 373 [V3](aetcom.html#V3) p2-32-V3|4.6 · VSAQ 3. Financial stake in a bidder. Declaration, withdrawal and minutes.|SRB 6e p 1167 audit trail. Bailey & Love 28e pp 242–243 accountability. [AETCOM 2018 modules 4.5–4.6](https://ipgmer.gov.in/pdf/mci-ug/MCI-AETCOM-Module-2018.pdf#page=73) · [NMC Gazette 23 August 2023 §§3–6](https://www.nmc.org.in/wp-content/uploads/2026/02/NationalMedicalCommissionRegisteredMedicalPractionerProfessionalonduct.pdf#page=2) · [Central procurement manual for goods 2024, second edition](https://doe.gov.in/files/circulars_document/Manual_Goods_2024.pdf) · [World Medical Association conflicts statement 2025](https://www.wma.net/policies-post/wma-statement-on-conflict-of-interest/) · [Royal College of Surgeons professional guidance, domain 4](https://www.rcseng.ac.uk/standards-and-research/good-surgical-practice/domain-4/)|
+|8 · 367 · 374 [V4](aetcom.html#V4) p2-32-V4|4.5 · VSAQ 3. Implant payment enquiry. Honest conditional response, alternatives, independent advice and record.|SRB 6e p 1167 consent and records. Bailey & Love 28e pp 228–229 consent and alternatives. [AETCOM 2018 modules 4.5–4.6](https://ipgmer.gov.in/pdf/mci-ug/MCI-AETCOM-Module-2018.pdf#page=73) · [NMC Gazette 23 August 2023 §§3–6](https://www.nmc.org.in/wp-content/uploads/2026/02/NationalMedicalCommissionRegisteredMedicalPractionerProfessionalonduct.pdf#page=2) · [Department of Pharmaceuticals device code §8, amended 30 April 2026](https://pharma-dept.gov.in/sites/default/files/UCMDMD%20circular%201-2026%2BUCMDMP%20code%20as%20amended%20on%2030.4.2026%20%281%29_0.pdf#page=8) · [World Medical Association conflicts statement 2025](https://www.wma.net/policies-post/wma-statement-on-conflict-of-interest/) · [Royal College of Surgeons professional guidance, domain 4](https://www.rcseng.ac.uk/standards-and-research/good-surgical-practice/domain-4/) · [Indian Medical Council §1.8](https://nmc.org.in/page/rules-regulations-rules-regulations-of-erstwhile-mci-code-of-medical-ethics-regulations-2002)|
+
+### Chapter 32 verification
+
+- Baseline d71e3c467041cf86a8381e2e0c3a573e7db188b6 → 5bca3f0cee0adc851dd8bf21b53e3ee6ba246a1c. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model 88a08afe8070989e351b1afeb45e273bfba5005e with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 95ea125eb3a94510e82abddf772d68e2797d3eeeecbe2ce65819ace8e1743ad8 → 3feca207f358db0144b518107a91fb2b5ef74f0c1ee67296ae4c30d9aa4bf3aa.
+- Books checked across all cases. SRB 1160, 1166–1167 at PDF 1172, 1178–1179 support stapling, records and audit. Bailey 223, 226, 228–229, 242–243 and 245 at PDF 244, 247, 249–250, 263–264 and 266 cover evidence, consent and professional responsibility. Neither provides the applicable Indian industry rules. Use the 2002 framework as restored by the 23 August 2023 Gazette. Do not treat the suspended conduct code as operative on the strength of a supplier cross-reference. The 30 April 2026 device amendment takes precedence over the older preserved link. No assertion about exceptions for speakers or consultants. Recheck subsequent notifications and local procurement policy before release.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- `bash test.sh` results above. `node check56.cjs` compared isolated imports, references, group assets, route identity, order, links and unchanged chapters. Four SAQs move from 6–7 to 7 and four VSAQs retain 3. All 13 strong spans retained. `python vis56.py` found no long or multi-sentence flags or nine-word matches in the bounded comparison after revision. Inspected one SVG and text reflow at 320 px. No clipping seen.
+- `node inventory56.cjs` checked 374 unique UIDs against HTML and grouped order, anchors, legacy digests, categories, marks and ledger status. 367 working index links, 363 distinct targets. Reconciled 33 shared routes against pinned Paper I blob 3197418b207da921e284a7c18b0ad53ff6c292ff. Corrected 25 ledger marks from legacy 6–7 to imported 7. No Paper I edit or clinical review credit. No clinical clearance, rights clearance or live verification.
+- Stored highlights and ink may shift with changed text. Verify annotation migration, stylus, phone, tablet, Android, adjustable type, handwriting, Liquid Glass and both themes before release. No integration, device or deployment verification.
 
 ## Radiology · Part B · chapter 54 · PDF 57–58 · first pass complete 6/6
 
@@ -1463,10 +1490,10 @@ The anchor links join to the permanent register below for reader position, group
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
 |dev/reader-login|32dd4d6c6257cf4df44334f56e418d089e596b1b|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through radiology have 78 later replacements outside this pin.|
+|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through AETCOM have 86 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|f1d8951a7e73313614019ab9a856e42531d015ab|Markup and tracking example only. Newer checkpoint reports 199 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|88a08afe8070989e351b1afeb45e273bfba5005e|Markup and tracking example only. Newer checkpoint reports 200 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1498,7 +1525,7 @@ The index generator resolves the reuse link before building each href. The impor
 
 ## Shared urology routing inventory
 
-The 12-year shared section is on PDF 19–23. The 33 anchors below were checked against the pinned theory.html and discovered in main. U means read-only shared target. The final column gives PDF page and source number within the chapter. The table is in source sequence with existing local order retained. New rows are recorded at chapter ends. No urology files were created or edited.
+The 12-year shared section is on PDF 19–23. The 33 anchors below were checked against the pinned theory.html and discovered in main. U means read-only shared target. The final column gives PDF page and source number within the chapter. The table is in source sequence. Local order means grouped reader position. Reader marks reflect the 187d3205cef4f779085b98d2f5e4087fa099790d import, not historical exam allocations. New rows are recorded at chapter ends. No urology files were created or edited.
 
 - 18.3 retains renal stone mechanisms, types, presentation, complications and treatment including lithotripsy (3 marks) and percutaneous removal. 18.4 includes hydronephrosis and both pyelography methods. Both entries have 15/6 variants.
 - 19.3A and 19.6 retain 3 marks. Keep 19.4A and B separate. 20.1A retention causes, 1B prostatic enlargement and 2 focused management are distinct. Preserve both original 21.2 rows, 21.5A (3 marks) and B, and 21.8 A classification with B seminoma (15/6), plus 21.11 (3 marks).
@@ -1506,41 +1533,41 @@ The 12-year shared section is on PDF 19–23. The 33 anchors below were checked 
 
 |Chapter|Local order|Anchor in theory.html|Pinned UID|Group|Reader marks|Source / review|
 |---|---:|---|---|---|---|---|
-|ch18|3|p1-18-saq1|p1-ch18-p1-18-saq1|SAQ|6–7|U · 19 / 1|
-|ch18|4|p1-18-saq2|p1-ch18-p1-18-saq2|SAQ|6–7|U · 20 / 2|
+|ch18|3|p1-18-saq1|p1-ch18-p1-18-saq1|SAQ|7|U · 19 / 1|
+|ch18|4|p1-18-saq2|p1-ch18-p1-18-saq2|SAQ|7|U · 20 / 2|
 |ch18|1|p1-18-laq3|p1-ch18-p1-18-laq3|LAQ|15 / 6|U · 20 / 3|
 |ch18|2|p1-18-laq4|p1-ch18-p1-18-laq4|LAQ|15 / 6|U · 20 / 4|
-|ch18|5|p1-18-saq5|p1-ch18-p1-18-saq5|SAQ|6–7|U · 20 / 5|
-|ch18|6|p1-18-saq6|p1-ch18-p1-18-saq6|SAQ|6–7|U · 20 / 6|
-|ch18|7|p1-18-saq7|p1-ch18-p1-18-saq7|SAQ|6–7|U · 20 / 7|
-|ch18|8|p1-18-saq8|p1-ch18-p1-18-saq8|SAQ|6–7|U · 20 / 8|
+|ch18|5|p1-18-saq5|p1-ch18-p1-18-saq5|SAQ|7|U · 20 / 5|
+|ch18|6|p1-18-saq6|p1-ch18-p1-18-saq6|SAQ|7|U · 20 / 6|
+|ch18|7|p1-18-saq7|p1-ch18-p1-18-saq7|SAQ|7|U · 20 / 7|
+|ch18|8|p1-18-saq8|p1-ch18-p1-18-saq8|SAQ|7|U · 20 / 8|
 |ch18|—|—|—|Unassigned|—|20 / A1 · routing gap|
-|ch19|1|p1-19-saq1|p1-ch19-p1-19-saq1|SAQ|6–7|U · 21 / 1|
-|ch19|2|p1-19-saq2|p1-ch19-p1-19-saq2|SAQ|6–7|U · 21 / 2|
+|ch19|1|p1-19-saq1|p1-ch19-p1-19-saq1|SAQ|7|U · 21 / 1|
+|ch19|2|p1-19-saq2|p1-ch19-p1-19-saq2|SAQ|7|U · 21 / 2|
 |ch19|7|p1-19-vsaq3a|p1-ch19-p1-19-vsaq3a|VSAQ|3|U · 21 / 3A|
-|ch19|3|p1-19-saq3b|p1-ch19-p1-19-saq3b|SAQ|6–7|U · 21 / 3B|
-|ch19|4|p1-19-saq4a|p1-ch19-p1-19-saq4a|SAQ|6–7|U · 21 / 4A|
-|ch19|5|p1-19-saq4b|p1-ch19-p1-19-saq4b|SAQ|6–7|U · 21 / 4B|
-|ch19|6|p1-19-saq5|p1-ch19-p1-19-saq5|SAQ|6–7|U · 21 / 5|
+|ch19|3|p1-19-saq3b|p1-ch19-p1-19-saq3b|SAQ|7|U · 21 / 3B|
+|ch19|4|p1-19-saq4a|p1-ch19-p1-19-saq4a|SAQ|7|U · 21 / 4A|
+|ch19|5|p1-19-saq4b|p1-ch19-p1-19-saq4b|SAQ|7|U · 21 / 4B|
+|ch19|6|p1-19-saq5|p1-ch19-p1-19-saq5|SAQ|7|U · 21 / 5|
 |ch19|8|p1-19-vsaq6|p1-ch19-p1-19-vsaq6|VSAQ|3|U · 21 / 6|
 |ch19|—|—|—|Unassigned|—|21 / A1 · routing gap|
-|ch20|1|p1-20-saq1a|p1-ch20-p1-20-saq1a|SAQ|6–7|U · 21 / 1A|
-|ch20|2|p1-20-saq1b|p1-ch20-p1-20-saq1b|SAQ|6–7|U · 21 / 1B|
-|ch20|3|p1-20-saq2|p1-ch20-p1-20-saq2|SAQ|6–7|U · 22 / 2|
+|ch20|1|p1-20-saq1a|p1-ch20-p1-20-saq1a|SAQ|7|U · 21 / 1A|
+|ch20|2|p1-20-saq1b|p1-ch20-p1-20-saq1b|SAQ|7|U · 21 / 1B|
+|ch20|3|p1-20-saq2|p1-ch20-p1-20-saq2|SAQ|7|U · 22 / 2|
 |ch20|4|p1-20-vsaq3|p1-ch20-p1-20-vsaq3|VSAQ|3|U · 22 / 3|
 |ch20|—|—|—|Unassigned|—|22 / A1 · routing gap|
-|ch21|2|p1-21-saq1|p1-ch21-p1-21-saq1|SAQ|6–7|U · 22 / 1|
-|ch21|3|p1-21-saq2a|p1-ch21-p1-21-saq2a|SAQ|6–7|U · 22 / 2 (first)|
-|ch21|4|p1-21-saq2b|p1-ch21-p1-21-saq2b|SAQ|6–7|U · 22 / 2 (second)|
-|ch21|5|p1-21-saq3|p1-ch21-p1-21-saq3|SAQ|6–7|U · 22 / 3|
-|ch21|6|p1-21-saq4|p1-ch21-p1-21-saq4|SAQ|6–7|U · 22 / 4|
+|ch21|2|p1-21-saq1|p1-ch21-p1-21-saq1|SAQ|7|U · 22 / 1|
+|ch21|3|p1-21-saq2a|p1-ch21-p1-21-saq2a|SAQ|7|U · 22 / 2 (first)|
+|ch21|4|p1-21-saq2b|p1-ch21-p1-21-saq2b|SAQ|7|U · 22 / 2 (second)|
+|ch21|5|p1-21-saq3|p1-ch21-p1-21-saq3|SAQ|7|U · 22 / 3|
+|ch21|6|p1-21-saq4|p1-ch21-p1-21-saq4|SAQ|7|U · 22 / 4|
 |ch21|12|p1-21-vsaq5a|p1-ch21-p1-21-vsaq5a|VSAQ|3|U · 22 / 5A|
-|ch21|7|p1-21-saq5b|p1-ch21-p1-21-saq5b|SAQ|6–7|U · 22 / 5B|
-|ch21|8|p1-21-saq6|p1-ch21-p1-21-saq6|SAQ|6–7|U · 22 / 6|
-|ch21|9|p1-21-saq7|p1-ch21-p1-21-saq7|SAQ|6–7|U · 23 / 7|
+|ch21|7|p1-21-saq5b|p1-ch21-p1-21-saq5b|SAQ|7|U · 22 / 5B|
+|ch21|8|p1-21-saq6|p1-ch21-p1-21-saq6|SAQ|7|U · 22 / 6|
+|ch21|9|p1-21-saq7|p1-ch21-p1-21-saq7|SAQ|7|U · 23 / 7|
 |ch21|1|p1-21-laq8|p1-ch21-p1-21-laq8|LAQ|15 / 6|U · 23 / 8|
-|ch21|10|p1-21-saq9|p1-ch21-p1-21-saq9|SAQ|6–7|U · 23 / 9|
-|ch21|11|p1-21-saq10|p1-ch21-p1-21-saq10|SAQ|6–7|U · 23 / 10|
+|ch21|10|p1-21-saq9|p1-ch21-p1-21-saq9|SAQ|7|U · 23 / 9|
+|ch21|11|p1-21-saq10|p1-ch21-p1-21-saq10|SAQ|7|U · 23 / 10|
 |ch21|13|p1-21-vsaq11|p1-ch21-p1-21-vsaq11|VSAQ|3|U · 23 / 11|
 
 ## Dedicated chapters
@@ -1580,7 +1607,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |29|[anaesthesia.html](anaesthesia.html)|342–348|0/7/0|7|1|7|52 / 56|
 |30|[oncology.html](oncology.html)|349–353|0/5/0|5|2|5|53 / 57|
 |31|[radiology.html](radiology.html)|354–359|0/6/0|6|2|6|54 / 57–58|
-|32|[aetcom.html](aetcom.html)|360–367|0/4/4|8|0|0|App practice after 54|
+|32|[aetcom.html](aetcom.html)|360–367|0/4/4|8|0|8|App practice after 54|
 
 ## Permanent entry register
 
@@ -2113,14 +2140,14 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|360|1|1|S1|p2-32-S1|aa45bf427d2279b8|SAQ|6–7|—|A|
-|361|2|2|S2|p2-32-S2|478eb426d4954117|SAQ|6–7|—|A|
-|362|3|3|S3|p2-32-S3|6392d5df353dba56|SAQ|6–7|—|A|
-|363|4|4|S4|p2-32-S4|cdb7430d3915b110|SAQ|6–7|—|A|
-|364|5|5|V1|p2-32-V1|f97abb6432876c36|VSAQ|3|—|A|
-|365|6|6|V2|p2-32-V2|7afbfdf35a403885|VSAQ|3|—|A|
-|366|7|7|V3|p2-32-V3|48d42ac9d5c2b6c1|VSAQ|3|—|A|
-|367|8|8|V4|p2-32-V4|8cdf933dc5019b81|VSAQ|3|—|A|
+|360|1|1|S1|p2-32-S1|aa45bf427d2279b8|SAQ|7|App / 1 / S1|D|
+|361|2|2|S2|p2-32-S2|478eb426d4954117|SAQ|7|App / 2 / S2|D|
+|362|3|3|S3|p2-32-S3|6392d5df353dba56|SAQ|7|App / 3 / S3|D|
+|363|4|4|S4|p2-32-S4|cdb7430d3915b110|SAQ|7|App / 4 / S4|D|
+|364|5|5|V1|p2-32-V1|f97abb6432876c36|VSAQ|3|App / 5 / V1|D|
+|365|6|6|V2|p2-32-V2|7afbfdf35a403885|VSAQ|3|App / 6 / V2|D|
+|366|7|7|V3|p2-32-V3|48d42ac9d5c2b6c1|VSAQ|3|App / 7 / V3|D|
+|367|8|8|V4|p2-32-V4|8cdf933dc5019b81|VSAQ|3|App / 8 / V4|D|
 
 ## Historical validation · breast · 30 December 2026
 
