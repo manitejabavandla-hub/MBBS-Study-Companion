@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-43/60 draft chapters complete. 220/317 theory (11 L, 2 LS, 84 S, 120 V, 3 mixed LSV), 97 remaining. 9/9 facts, 229/326 covered, 14 SVG. Next 44 S1 post-cricoid malignancy PDF35 T3 SAQ.
+44/60 draft chapters complete. 222/317 theory (11 L, 2 LS, 86 S, 120 V, 3 mixed LSV), 95 remaining. 9/9 facts, 231/326 covered, 14 SVG. Next 45 S1 intrinsic muscles of larynx PDF36 SAQ (checklist cites VSAQ, include 3-mark core).
+
+## 2 Jan 2027 • 44 ent-misc-pharynx complete 2/2
+575bdfafee583bdfb85ed8ddee3ed2e489678131 → 13d9674debf147fcd795399f4387038edb410c1f (+2 S, +0 SVG), HTML read back identical. HAQ (3) PDF35 checklist only, neither original paper verified. Both T3 inferred 7. Printed/PDF pages below.
+- S1 ent-postcricoid-cancer inferred SAQ, Apr 2026 Part II KNRUHS MCQ4 association only ×1, named ×0, no new standalone fact. D7 ch54 postcricoid carcinoma 309–310/324–325, L11 ch25 hypopharynx 219–220/240–241. [NCI professional PDQ online edition accessed 2 Jan 2027](https://www.cancer.gov/types/head-and-neck/hp/adult/hypopharyngeal-treatment-pdq), revision date unconfirmed.
+- S2 ent-obstructive-sleep-apnoea **** Apr 2026 Suppl I KNRUHS adenoids component ×1, T1 cluster ×6, named ×0. D7 sleep apnoea 313–314/328–329, L11 ch16 snoring and OSA 139–145/160–166. [NICE NG202 2021](https://www.nice.org.uk/guidance/ng202), [AAP 2012](https://pubmed.ncbi.nlm.nih.gov/22926173/). Indian protocol comparison pending.
+- Pass 1 both scope, airway, anatomy, tests and adult versus child management checked. Pass 2 both safety, independent wording, overlap and rights checked. Faculty and commercial clearance pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage historical 08ca93d 15, current 3a0c8d5 167, base 220 → 222, previous parsed chapters deep equal, new marks 7/7, 266 unique IDs, internal links resolved, 44 reference groups. node --test app/ent.test.cjs initially ENOENT app/app.js, fetched same revision dependency then 4/4 before and after. No expected annotation shift or importer change. Release pin unchanged. Full integration, external link sweep and narrow/clipping views pending (chromium --version missing /usr/lib/chromium/chromium). Root and ent AGENTS.md and HANDOVER.md 404.
 
 ## 2 Jan 2027 • 43 ent-oropharynx-tumours complete 2/2
 83e58d073b67c0a6eedb0185bb026dfffb00e727 → d4ef4f8be9294c1ec52ac04536cbe326f1cffd88 (+2 SAQ, +0 SVG), exact remote HTML verified. HAQ (3) PDF35 checklist, no original PYQ independently verified. Dhingra 7 and Logan Turner 11 printed/PDF pages.
