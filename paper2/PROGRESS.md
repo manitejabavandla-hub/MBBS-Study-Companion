@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · retrospective in progress · Breast 14/21**
+**2 January 2027 · content/surgery-paper-ii · retrospective in progress · Breast 21/21**
+
+[Content 2bf18983cd9569bbd2c82d7b96081784467f0555](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/2bf18983cd9569bbd2c82d7b96081784467f0555) follows ledger c6c2c6690a4ab2db8dcb8085024768a53c65b52e.
 
 [Content 298dcbbc2dc97f64854d5bc33d5f007a4ba91ef3](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/298dcbbc2dc97f64854d5bc33d5f007a4ba91ef3) follows ledger 65148d50b57081aff7ee650a409d9552be6212b2.
 
@@ -134,23 +136,45 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|Retrospective batch|Current total|
 |---|---:|---:|---:|
-|Chapters|32|0 complete|32 of 32 first pass|
-|Imported entries|367|5 reviewed|374 of 374|
-|Distinct indexed targets|363|5|363 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 5 / 0|18 / 343 / 13|
+|Chapters|32|1 complete|32 of 32 first pass|
+|Imported entries|367|7 reviewed|374 of 374|
+|Distinct indexed targets|363|7|363 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 7 / 0|18 / 343 / 13|
 |Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
-|Answer SVGs|132|1 added, 1 retained in batch|156|
-|Classification trees / flow blocks|240 / 214|1 added / 0 added|191 / 99|
+|Answer SVGs|132|0 added, 2 retained in batch|156|
+|Classification trees / flow blocks|240 / 214|0 added / 2 added|191 / 101|
 |Tables|0|0 revised|35|
 |Imported chapter reference sections|32|1 updated|374 answers mapped across 32 chapters|
 
-**Remaining** — First pass complete with zero legacy answers in each group. Retrospective 33/374 (3 LAQ, 30 SAQ, 0 VSAQ by route), 341 remain (15/313/13). Last fully reviewed chapter [Parathyroid and adrenals](parathyroid.html), 2/32 complete, 30 remaining. All 36 shared Paper I routes checked separately. Final developer handover open.
+**Remaining** — First pass complete with zero legacy answers in each group. Retrospective 40/374 (3 LAQ, 37 SAQ, 0 VSAQ by route), 334 remain (15/306/13). Last chapter reviewed [Breast](breast.html), 3/32 complete, 29 remaining. All 36 shared Paper I routes checked separately. Release holds and final developer handover open.
 
 **Last completed chapter (first pass)** — [AETCOM](aetcom.html) 8/8. Earlier chapters include [radiology](radiology.html) 6/6, [oncology](oncology.html) 5/5, [anaesthesia](anaesthesia.html) 7/7, [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — [Breast second S9A](breast.html#S9A-r), chapter 26 PDF 27 position 11 printed 9A, p2-03-S9A-r, index 34 and local reader 15. Review sentinel node mapping, indications and interpretation at SAQ depth with a three-mark core. Next is second 9B, peau d’orange. L1 AJCC protocol hold remains open.
+**Next** — [Upper gastrointestinal L1](uppergi.html#L1), chapter 27 PDF 28 position 1, p2-04-L1, index 41 and local reader 1, LAQ 15. Review A dysphagia causes and distinguishing features, B lower-third oesophageal carcinoma pathogenesis, presentation, investigation and treatment. Preserve the unindexed A1. Breast L1 AJCC protocol hold remains open.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Independent retrospective · 08 · breast review complete with release holds
+
+Chapter 26, seven primary SAQ routes, all T3. Positions are PDF / source position / global index / local reader. Second 9 and 10 keep their original suffixes. No printed 11. No additional split, OR, CQ, vignette or independent session inferred. All seven include a three-mark core. Seven marks below are study targets. Stars appear only on S12 in this batch. Previous chapter concordance and MCQ separation remain in force.
+
+|Position and UID|Review and corrections|Session scope|SRB 6e breast · Bailey & Love 28e ch 58 (printed with PDF in brackets) · clinical sources|
+|---|---|---|---|
+|27 / 11 / 34 / 15 [p2-03-S9A-r](breast.html#S9A-r)|Second 9A, 3 marks. Distinguished mapping failure from a negative node. Separated primary conservation with irradiation from postmastectomy and post-systemic treatment decisions. Local axillary criteria pending.|KNRUHS May 2022 parent cancer essay only.|506–507 (518–519), 536–537 (548–549) · 936–937 (957–958), 939 (960) · [Second S9A · National Cancer Institute, sentinel node biopsy technique and risks](https://www.cancer.gov/about-cancer/diagnosis-staging/staging/sentinel-node-biopsy-fact-sheet) · [L1, S8 and breast surgery · NICE NG101, early and locally advanced breast cancer](https://www.nice.org.uk/guidance/ng101/chapter/Recommendations) · [L1 and second S9A · ASCO sentinel node update, 2025](https://pubmed.ncbi.nlm.nih.gov/40209128/)|
+|27 / 11 / 35 / 16 [p2-03-S9B-r](breast.html#S9B-r)|Second 9B, 7 marks. Linked follicular pitting to impaired drainage. Separated the sign from inflammatory cancer and explained biopsy limits and treatment sequence.|Same parent essay, no standalone date.|525 (537), 527–528 (539–540) · 932 (953) · [Second S9B · Inflammatory breast cancer, clinical and pathological features, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC8926970/) · [Second S9B · NCI, inflammatory breast cancer](https://www.cancer.gov/types/breast/breast-cancer-types/inflammatory) · [Second S9B · NCI, inflammatory cancer treatment](https://www.cancer.gov/types/breast/treatment/inflammatory-breast-cancer)|
+|28 / 12 / 36 / 17 [p2-03-S10A-r](breast.html#S10A-r)|Second 10A, 7 marks. Added universal genetic assessment, stage-directed surgery, endocrine exceptions and surveillance after conservation.|KNRUHS May 2022 parent topic only. No male-specific occurrence established.|551–552 (563–564) · 942 (963) · [Second S10A · NCI, male breast cancer](https://www.cancer.gov/types/breast/hp/male-breast-treatment-pdq) · [Second S10A · ASCO male breast cancer guideline, 2020](https://pubmed.ncbi.nlm.nih.gov/32058842/)|
+|28 / 12 / 37 / 18 [p2-03-S10B-r](breast.html#S10B-r)|Second 10B, 3 marks. Distinguished a thrombosed vein from a duct. Reviewed Doppler, symptom relief and persistent disease.|Parent association only. No disease-specific date.|506 (518), 517 (529) · 930 (951) · [Second S10B · Superficial breast lesions on ultrasound](https://pmc.ncbi.nlm.nih.gov/articles/PMC9705641/) · [Second S10B · Mondor disease review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6191595/)|
+|28 / 13 / 38 / 19 [p2-03-S12](breast.html#S12)|★★★★, 3 marks. SRB supplies the descriptive term. Bailey supports differential and infection management. Negative culture does not settle persistent induration. Review local antimicrobial policy.|Jan 2018 NTRUHS Paper I very short. Retained in this sequence.|516–517 (528–529) · 921 (942) differential, 927–929 (948–950) infection assessment · [S2 and S12 · Breast infection diagnosis and management review, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6092150/) · [First S9A · American Society of Breast Surgeons, image-guided biopsy and concordance](https://www.breastsurgeons.org/docs/statements/asbrs-image-guided-biopsy.pdf)|
+|28 / 14 / 39 / 20 [p2-03-S13](breast.html#S13)|7 marks. Separated ectasia from smoking-associated periductal disease. Added discharge red flags and lactation implications of excision.|Jul 2017 NTRUHS benign disease component only.|517 (529), 521–522 (533–534) · 924–925 (945–946), 929–930 (950–951) · [S5B · American College of Radiology, Evaluation of Nipple Discharge, 2022](https://pubmed.ncbi.nlm.nih.gov/36436958/) · [S5B · American College of Radiology, nipple discharge evaluation](https://www.radiologyinfo.org/en/info/acs-eval-nipple-discharge) · [S13 · Mayo Clinic, mammary duct ectasia](https://www.mayoclinic.org/diseases-conditions/mammary-duct-ectasia/diagnosis-treatment/drc-20374806)|
+|28 / 15 / 40 / 21 [p2-03-S14](breast.html#S14)|7 marks. Clinical branching chart, discordance, cyst safety net, fibroadenoma selection and confirmation of infection resolution.|Jul 2017 NTRUHS very short. Parent for S3 and S13.|508–517 (520–529), 519–522 (531–534), 534 (546) · 919 (940), 921–925 (942–946), 927–930 (948–951) · [Indian Council of Medical Research, Standard Treatment Workflows of India 2022, breast lump assessment](https://www.icmr.gov.in/icmrobject/uploads/STWs/1733131850_stw_vol_3_20222.pdf#page=57) · [S2 and S12 · Breast infection diagnosis and management review, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6092150/) · [S3, S4, S7 and S14 · American Society of Breast Surgeons and Society of Breast Imaging, fibroepithelial lesions, 2025](https://pubmed.ncbi.nlm.nih.gov/41123921/) · [S5B · American College of Radiology, nipple discharge evaluation](https://www.radiologyinfo.org/en/info/acs-eval-nipple-discharge) · [First S9A and S9B · American College of Radiology, palpable masses](https://acsearch.acr.org/list/TopicNarrativePdf?topicId=153) · [First S9A · American Society of Breast Surgeons, image-guided biopsy and concordance](https://www.breastsurgeons.org/docs/statements/asbrs-image-guided-biopsy.pdf)|
+
+- Baseline 298dcbbc2dc97f64854d5bc33d5f007a4ba91ef3 → c6c2c6690a4ab2db8dcb8085024768a53c65b52e. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model 3b3972a672f15f68388d3c98b99b932dc35485c9 with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Firebase b73e5d3be593abb945d00b5c95d2737ae91478a5, audit findings 5a7e4723a8922b6a149eea32ab55a62ead2a2808. Historical first-pass figures below remain dated to their batches.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 ea41427a9c74e469994285588c6e451221df3cc8aa71d0ab25394acc63a9ec89 → 4075a57fa607803b5c051e3c119539464931ab605d5d4a73dbe6648b053f8b27.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- Matched 34 remote fixture files and the reader modules. Confirmed SRB 507 visually. Compared earlier answers after drafting. Scratch `node review64.cjs` checked unaffected chapters, 14 unchanged breast bodies, metadata, references, anchors, grouped assets and markup. Seven cores and 17 strong spans survived. Two retained diagrams, one tree and two new causal flows. All 21 breast answers contain emphasis and no paragraph tags. Eight breast SVGs. `node inventory56.cjs` found 374 unique UIDs, no metadata or order differences, 367 working links, 363 distinct targets and 36 shared Paper I routes.
+- `python -W ignore vis64.py` checked 320 width, rightmost word below 278, no multi-sentence or over-97-character bullets flagged and no exact nine-word matches against bounded textbook text. Limited screening only. Inspected both SVGs at width 320. Preserve prior ink and highlight versions across reflow. Actual devices, Liquid Glass, Android, handwriting, themes, text scaling and stylus remain untested.
+- Technical checks passed in isolation for each row. AI-assisted student revision notes — faculty review pending. Commercial rights review remains separate and open. The L1 AJCC protocol hold survives chapter review. No integration, deployment, release or final handover.
 
 ## Independent retrospective · 07 · breast assessment, surgery and reconstruction
 
@@ -1630,7 +1654,7 @@ The anchor links join to the permanent register below for reader position, group
 26. [Second S10B · Mondor disease review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6191595/)
 27. [S13 · Mayo Clinic, mammary duct ectasia](https://www.mayoclinic.org/diseases-conditions/mammary-duct-ectasia/diagnosis-treatment/drc-20374806)
 
-**Release hold** — Breast L1 now identifies its anatomical examples as UICC TNM 9. The ACS notice confirms the AJCC transition for diagnoses from 1 January 2027. Hold full AJCC prognostic grouping until the applicable breast version 9 protocol and examples receive clinical verification. Retain the audit flags for staging, imaging terminology, society guidance and the checklist compilation. Faculty and commercial review remain pending. Check local antibiotic policy, axillary de-escalation criteria and phyllodes margin decisions during retrospective review.
+**Release hold** — Breast L1 now identifies its anatomical examples as UICC TNM 9. The ACS notice confirms the AJCC transition for diagnoses from 1 January 2027. Hold full AJCC prognostic grouping until the applicable breast version 9 protocol and examples receive clinical verification. Retain the audit flags for staging, imaging terminology, society guidance and the checklist compilation. Faculty and commercial review remain pending. The retrospective checked published guidance on antibiotics, axillary surgery and phyllodes margins. Faculty must still confirm local practice.
 
 ## Revisions and scope
 
@@ -1641,7 +1665,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through AETCOM have 86 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|00d5d64d15d17cdabd2d50520a406769c1840d86|Markup and tracking example only. Newer checkpoint reports 210 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|3b3972a672f15f68388d3c98b99b932dc35485c9|Markup and tracking example only. Newer checkpoint reports 212 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
