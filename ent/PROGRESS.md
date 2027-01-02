@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-42/60 draft chapters complete. 218/317 theory (11 L, 2 LS, 82 S, 120 V, 3 mixed LSV), 99 remaining. 9/9 facts, 227/326 covered, 14 SVG. Next 43 S1 Causes of oropharyngeal cancer PDF35 T0, SAQ per checklist (heading inferred).
+43/60 draft chapters complete. 220/317 theory (11 L, 2 LS, 84 S, 120 V, 3 mixed LSV), 97 remaining. 9/9 facts, 229/326 covered, 14 SVG. Next 44 S1 post-cricoid malignancy PDF35 T3 SAQ.
+
+## 2 Jan 2027 • 43 ent-oropharynx-tumours complete 2/2
+83e58d073b67c0a6eedb0185bb026dfffb00e727 → d4ef4f8be9294c1ec52ac04536cbe326f1cffd88 (+2 SAQ, +0 SVG), exact remote HTML verified. HAQ (3) PDF35 checklist, no original PYQ independently verified. Dhingra 7 and Logan Turner 11 printed/PDF pages.
+- S1 ent-oropharynx-cancer-risks T0 no hits, SAQ inferred 7. D ch53 sites and carcinoma 305/320, L ch24 epidemiology 215/236. [NCI prevention PDQ 14 Apr 2025](https://www.cancer.gov/types/head-and-neck/hp/oral-prevention-pdq).
+- S2 ent-eagle-syndrome T0 *** Nov 2025 MCQ8 distractor only, printed 3 / 5 preserved with core. D ch53 styalgia 308/323, L benign pharyngeal disease Eagle syndrome 170–171/191–192. [Hassani 2024 systematic review](https://doi.org/10.7717/peerj.17423), no formal treatment guideline used.
+- Pass 1 both checked for scope, anatomy, exposure and clinical correlation. Pass 2 both checked for escalation, wording, overlap and rights. Faculty and commercial review pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage 08ca93d 15, 3a0c8d5 167, baseline 218 → 220, prior chapters deep equal, marks and anchors passed, 263 unique IDs, local links resolved, 43 reference groups. node --test app/ent.test.cjs 4/4 before and after. No annotation shift or importer change expected. Release inventory still pinned. External link audit, integrated build, narrow view and clipping pending (missing /usr/lib/chromium/chromium). Root and ent AGENTS.md and HANDOVER.md 404.
 
 ## 2 Jan 2027 • 42 ent-head-neck-space-infections complete 12/12
 Base 5cc59ffb2e82c4510df267ecb51792365ef1de4d → de0b107a99f249db0684b698aea9b45cacac334a (+3 V, 216 theory) → c9d37834ddc2d8d558653f429ab342fdf3e05528 (+2 V, 218 theory). Exact remote HTML verified twice. No new diagrams. HAQ (3) PDF35 checklist only, original papers unverified. Separate inferred 3 marks each. Dhingra 7 ch52 and Logan Turner 11 ch31 printed/PDF.
