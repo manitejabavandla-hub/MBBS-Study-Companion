@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 2 January 2027 IST · Dark Room Procedures and Operative Ophthalmology
+
+Current checkpoint. 332/339 draft answers from 338 source questions, 7 remaining. 14 LAQs, 130 SAQs and 188 VSAQ group entries. 317 SVGs and 56 tables. Chapters 1–22 drafted. Chapter 22 has 4/4 and Chapter 23 has 1/3. Baseline b4000355bad8b2d88ca0b04f3b460059b9e2f79d. Run f4675598-eb4c-8323-ac4b-f8a64b99cf3a.
+
+Ophthalmology-HAQ-12Year(3).pdf leaf 39 controls both chapters. Ophthalmology-Coverage.csv indices 326–330 (zero-based) crosswalk only. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves. Online checks linked in the chapter references. MCQ associations do not establish theory years.
+
+| HAQ item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 22 S1 `oph-tests-gonioscopy` | Ch 25, 568–569 | 291–292 | Angle structures, Feb 2018 NTRUHS VSAQ core. EyeWiki on indentation. |
+| 22 S2 `oph-tests-retinoscopy` | Ch 25, 571–573, 584 | 158, 164–165 | Jul/Aug 2017 NTRUHS prerequisites core. Jun 2025 supplementary instruments MCQ only. EyeWiki and [working distance](https://pmc.ncbi.nlm.nih.gov/articles/PMC8258124/). |
+| 22 S3 `oph-tests-pinhole` | Ch 25, 578, 583 | 113–114, 238 | Principle and interpretation, vision loss review. Jun 2025 supplementary visual acuity topic only. |
+| 22 S4 `oph-tests-ophthalmoscopy` | Ch 25, 586–588 | 296–297 | Direct versus binocular indirect advantages and limitations, EyeWiki. Jan 2024 KNRUHS direct instrument MCQ only. |
+| 23 mixed 1 `oph-operative-iridotomy` | Ch 10, 245–247 | 706–707 | 7 marks with 3-mark core. Nov 2025 laser option only. RCOphth and Indian glaucoma guidance on indications, Moorfields and NHS on pressure checks and aftercare. |
+
+Academic self-check complete. Faculty review pending. Commercial review pending for original text and figures. No clearance claimed.
+
+Technical checks passed for Chapter 22 and the opening Chapter 23 item. HAQ sequence, groups, marks, reserved IDs, HTML, reference placement and five rendered SVGs checked. Isolated dev/reader-login 32dd4d6c6257cf4df44334f56e418d089e596b1b imported 332 unique questions with all prior 327 unchanged. Read-only ENT model 8da6c1c88b35569bdbeb236c207da2a36b0a4f3c imported 197. Mobile, dark mode and Apple Pencil device checks pending.
+
+Next — Chapter 23, Operative Ophthalmology, SAQs & VSAQs 2. Enumerate the types of anaesthesia for intraocular surgery. `oph-operative-anaesthesia` (7 marks with 3-mark core).
+
 ## 2 January 2027 IST · Clinical Methods VSAQs 9–13
 
-Current checkpoint. 327/339 draft answers from 338 source questions, 12 remaining. 14 LAQs, 125 SAQs and 188 VSAQ group entries. 312 SVGs and 55 tables. Chapters 1–21 drafted. Chapter 21 has 17/17. Baseline 03ef99a28f6a186b084f65b9fb65aa642d93031d. Run b048c819-36d4-8323-b187-6f55e2404b8c.
+Earlier checkpoint. 327/339 draft answers from 338 source questions, 12 remaining. 14 LAQs, 125 SAQs and 188 VSAQ group entries. 312 SVGs and 55 tables. Chapters 1–21 drafted. Chapter 21 has 17/17. Baseline 03ef99a28f6a186b084f65b9fb65aa642d93031d. Run b048c819-36d4-8323-b187-6f55e2404b8c.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 38–39 control order and numbering. Ophthalmology-Coverage.csv indices 321–325 (zero-based) crosswalk only. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
 
