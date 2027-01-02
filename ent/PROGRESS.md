@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-40/60 draft chapters complete, 41 partial (2/9). 201/317 theory (9 L, 2 LS, 75 S, 112 V, 3 mixed LSV), 116 remaining. 7/9 facts, 208/326 covered, 14 SVG. Next 41 S3 membranous tonsillitis / differential of a white tonsillar patch PDF 33.
+40/60 draft chapters complete, 41 partial (4/9). 203/317 theory (9 L, 2 LS, 77 S, 112 V, 3 mixed LSV), 114 remaining. 7/9 facts, 210/326 covered, 14 SVG. Next 41 S5 chronic tonsillitis types, cardinal signs and complications PDF33.
+
+## 2 Jan 2027 • 41 ent-tonsillitis S3–S4
+Base c0d17d93801f37da9c252aefa8868ea2db817c8f → 5e0630b1acb0d286b5f472cffba8ef9fd748db5e exact HTML readback. +2 SAQ inferred 7 each, no diagrams or facts added.
+- ent-membranous-tonsillitis S3 T3 **** both variants, KNRUHS Jan 2024 SAQ. Dhingra 7 ch51 membranous appearance and ulceromembranous differential 293–294 (PDF308–309), Logan Turner 11 Diphtheria differential 199–200 (PDF220–221) and ch56 glandular fever 534 (PDF555). Preserve V2 separately.
+- ent-faucial-diphtheria S4 T3 *** NTRUHS Feb 2019 SAQ. Dhingra 7 ch51 diphtheria differential 293 (PDF308), Logan Turner 11 Diphtheria membrane, toxin and clinical forms 199–200 (PDF220–221). Both histories from HAQ (3) PDF33 only, original papers unverified.
+- Both questions checked against [CDC 31 July 2026](https://www.cdc.gov/diphtheria/hcp/clinical-guidance/index.html) and [WHO 2024.1](https://www.who.int/publications/i/item/WHO-DIPH-Clinical-2024.1) on 2 Jan 2027. Indian protocol not verified. Medical self-review twice for differential, airway, early DAT, clearance and contacts. Originality review by wording and ten-word match screen against both extracted books (zero). Faculty and commercial rights review pending.
+- dev/reader-login 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage and fixture font compile historical 08ca93d 15, pin 3a0c8d5 167, baseline 201 → 203. Prior parsed questions deep equal, 244 unique IDs, fragment links resolved, marks and references checked. No expected annotation shifts. node --test app/ent.test.cjs 4/4 twice (fixtures). chromium --version missing /usr/lib/chromium/chromium. Narrow clipping, full external link crawl and live views untested. No release changes.
 
 ## 2 Jan 2027 • 41 ent-tonsillitis S2 ent-acute-tonsillitis
 Base 88a08afe8070989e351b1afeb45e273bfba5005e → 9147df3931780b5d73f065a3fb584b1a20bcb741 HTML exact readback. +1 SAQ inferred 7 marks, +0 facts and diagrams. HAQ (3) PDF33 T3 KNRUHS Jan 2024 MCQ5 follicular diagnosis only per checklist, no original paper verification. Retain SAQ placement.
