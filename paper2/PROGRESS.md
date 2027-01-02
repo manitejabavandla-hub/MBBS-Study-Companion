@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · retrospective in progress · Thyroid 2/13**
+**2 January 2027 · content/surgery-paper-ii · retrospective in progress · Thyroid 5/13**
+
+[Content a05a52d745de8ae1c8b2352193b605d7a70106ec](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/a05a52d745de8ae1c8b2352193b605d7a70106ec) follows ledger e33b31f0e3ef8d1dd6ae27e9118bc18c75ab996e.
 
 [Content be15eb07cedb682c272d38100c8c7bd55b28eb23](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/be15eb07cedb682c272d38100c8c7bd55b28eb23) follows first-pass ledger ed3e319584793342d0ac81d7e800e1467cf7d05a.
 
@@ -123,22 +125,38 @@ AI-assisted student revision notes — faculty review pending
 |Measure|Legacy baseline|Retrospective batch|Current total|
 |---|---:|---:|---:|
 |Chapters|32|0 complete|32 of 32 first pass|
-|Imported entries|367|2 reviewed|374 of 374|
-|Distinct indexed targets|363|2|363 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|2 / 0 / 0|18 / 343 / 13|
+|Imported entries|367|3 reviewed|374 of 374|
+|Distinct indexed targets|363|3|363 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 3 / 0|18 / 343 / 13|
 |Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
-|Answer SVGs|132|1 revised, 0 added|154|
-|Classification trees / flow blocks|240 / 214|1 added / 0 added|185 / 99|
+|Answer SVGs|132|1 added, 1 retained in batch|155|
+|Classification trees / flow blocks|240 / 214|0 added / 0 added|185 / 99|
 |Tables|0|0|35|
 |Imported chapter reference sections|32|1 updated|374 answers mapped across 32 chapters|
 
-**Remaining** — First pass complete with zero legacy answers in each group. Retrospective 2/374 (2 LAQ, 0 SAQ, 0 VSAQ), 372 remain (16/343/13). No full chapter reviewed yet, 32 remain. All 36 shared Paper I routes checked separately. Final developer handover open.
+**Remaining** — First pass complete with zero legacy answers in each group. Retrospective 5/374 (2 LAQ, 3 SAQ, 0 VSAQ), 369 remain (16/340/13). No full chapter reviewed yet, 32 remain. All 36 shared Paper I routes checked separately. Final developer handover open.
 
 **Last completed chapter (first pass)** — [AETCOM](aetcom.html) 8/8. Earlier chapters include [radiology](radiology.html) 6/6, [oncology](oncology.html) 5/5, [anaesthesia](anaesthesia.html) 7/7, [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — [Thyroid S1A](thyroid.html#S1A), chapter 24 PDF 25 position 3A, ectopic thyroid including lingual presentation, UID p2-01-S1A, reader and index 3, SAQ 7 with separate three-mark core. Continue 1B and 1C separately. Retain breast staging hold for recheck before handover.
+**Next** — [Thyroid S2A](thyroid.html#S2A), chapter 24 PDF 25 position 4A, thyroid function tests and interpretation, UID p2-01-S2A, reader and index 6, SAQ 7 with separate three-mark core. Continue with S2B scan as its own three-mark entry. Keep the breast staging hold open.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Independent retrospective · 02 · thyroid developmental lesions
+
+Chapter 24 PDF 25, source position 3, short question 1 A/B/C, tier 3. Each route is primary, SAQ 7 in the reader with a distinct three-mark core. No separate printed split, clinical case, CQ or OR added. The five stars at the end of the source group are retained on B and C as displayed. No separate frequency inferred. Only C has the Jan 2015 NTRUHS short-answer association.
+
+- [S1A](thyroid.html#S1A) p2-01-S1A · index/reader 3. Reviewed ectopic sites, lingual symptoms, airway priority, ultrasound versus functional localisation and replacement after loss of the sole gland. SRB 6e ch 6 development and ectopia pp 445–447 (PDF 457–459). Bailey & Love 28e ch 52 pp 806–807 (827–828) and ch 55 p 850 (871), descent and preoperative localisation. [Airway review](https://pubmed.ncbi.nlm.nih.gov/35201391/) · [Lingual thyroid imaging review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9664394/) · [2023 preoperative investigation guide](https://pmc.ncbi.nlm.nih.gov/articles/PMC10313460/).
+- [S1B](thyroid.html#S1B) p2-01-S1B · index/reader 4. Reviewed cyst origin, dynamic signs, differential, infection before operation, selective investigation and extent of Sistrunk excision. Retained anterior hyoid diagram with shorter key. SRB ch 6 pp 445, 447–448 (457, 459–460), development and cyst surgery. Bailey & Love ch 52 pp 806–807 (827–828), duct cyst and operation, ch 55 p 850 (871), development. [2023 investigation guide](https://pmc.ncbi.nlm.nih.gov/articles/PMC10313460/) · [American Pediatric Surgical Association](https://apsapedsurg.org/parents/learn-about-a-condition/p-z/) · [Sistrunk procedure](https://pubmed.ncbi.nlm.nih.gov/26725753/) · [Recurrence series](https://pubmed.ncbi.nlm.nih.gov/24985922/).
+- [S1C](thyroid.html#S1C) p2-01-S1C · index/reader 5. Reviewed acquired opening, clinical assessment, infection control, en bloc excision and recurrent disease. New labelled section compares a blind sinus with a patent internal opening. SRB ch 6 pp 447–448 (459–460), duct cyst and fistula. Bailey & Love ch 52 pp 806–807 (827–828), sinus, tract and recurrence. [Sistrunk procedure](https://pubmed.ncbi.nlm.nih.gov/26725753/) · [American Pediatric Surgical Association](https://apsapedsurg.org/parents/learn-about-a-condition/p-z/) · [Revision surgery series](https://pmc.ncbi.nlm.nih.gov/articles/PMC13143318/) · [2023 investigation guide](https://pmc.ncbi.nlm.nih.gov/articles/PMC10313460/).
+
+- Baseline be15eb07cedb682c272d38100c8c7bd55b28eb23 → e33b31f0e3ef8d1dd6ae27e9118bc18c75ab996e. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model 2575736bc114f3213f0b620c02e0b20afcc19c0b with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Firebase b73e5d3be593abb945d00b5c95d2737ae91478a5, audit findings 5a7e4723a8922b6a149eea32ab55a62ead2a2808. Historical first-pass figures below remain dated to their batches.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 25c8bcea0d68f4b6b8eec43b2cc8d9078dc91cf010974bc506407e7855a6d435 → b937d829e0ffa2a5f8b53934649cf43519bdfe6d67ecd4e4b0181186e0806a8a.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- All 33 Paper II HTML baseline blobs matched remote. Scratch `node review58.cjs` compared parsed bodies and grouped references, unaffected questions, links and markup. Three cores and 5/4/4 strong spans retained. `node inventory56.cjs` found zero discrepancies for 374 UIDs, digests, marks, categories and order, 367 working links to 363 destinations and 36 shared routes.
+- `python -W ignore vis58.py` checked 320-unit text layouts (right edge below 278), both diagrams rendered separately at 320 px. No multi-sentence or over-97-character list items flagged. No exact nine-word overlap detected against the bounded book text. Limited screening only. Keep prior ink and text selections versioned because offsets and diagram positions change.
+- All three passed local technical checks. AI-assisted student revision notes — faculty review pending. Commercial rights review outstanding separately. Physical devices, themes, Android, Liquid Glass, adjustable text, handwriting and stylus not exercised. No integration, release, final handover or deployment.
 
 ## Independent retrospective · 01 · shared routes and thyroid essays
 
@@ -1510,7 +1528,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through AETCOM have 86 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|c0d17d93801f37da9c252aefa8868ea2db817c8f|Markup and tracking example only. Newer checkpoint reports 201 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|2575736bc114f3213f0b620c02e0b20afcc19c0b|Markup and tracking example only. Newer checkpoint reports 203 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
