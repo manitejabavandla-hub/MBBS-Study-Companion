@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-40/60 draft chapters complete, 41 partial (4/9). 203/317 theory (9 L, 2 LS, 77 S, 112 V, 3 mixed LSV), 114 remaining. 7/9 facts, 210/326 covered, 14 SVG. Next 41 S5 chronic tonsillitis types, cardinal signs and complications PDF33.
+40/60 draft chapters complete, 41 partial (6/9). 204/317 theory (9 L, 2 LS, 78 S, 112 V, 3 mixed LSV), 113 remaining. 8/9 facts, 212/326 covered, 14 SVG. Next 41 V2 membranous conditions of tonsil PDF33, separate from S3.
+
+## 2 Jan 2027 • 41 ent-tonsillitis S5 and V1
+Base 2575736bc114f3213f0b620c02e0b20afcc19c0b → 0e6d7330f2b55c0670a9e02eda93e85400ab0ee4 exact HTML readback. HAQ (3) PDF33, checklist only, original papers unverified.
+- ent-chronic-tonsillitis S5 T3 **** +1 inferred 7-mark SAQ. KNRUHS Apr 2026 Suppl Part I paired cardinal features with Waldeyer’s ring. Types and complications from checklist. Dhingra 7 ch51 chronic types and examination/complications printed 294–295 PDF309–310, Logan Turner 11 ch56 recurrent tonsillitis 534 PDF555 for clinical context. [RCH Sore throat online edition](https://www.rch.org.au/clinicalguide/guideline_index/sore_throat/) checked 2 Jan 2027 for suppurative complications, revision date and Indian equivalent unverified.
+- V1 T3 +1 MCQ-only fact reconciled in existing ent-palatine-tonsil-anatomy arterial supply, no new route. KNRUHS same sitting MCQ6. Dhingra ch51 blood supply 291 PDF306 confirms main tonsillar branch of facial artery. Logan Turner ch56 introduction 533 PDF554 contextual only. [S1 supplementary link](https://www.ncbi.nlm.nih.gov/books/NBK538296/) reCAPTCHA on recheck. No guideline threshold.
+- Medical self-review twice for morphology, signs, escalation and distinction from post-streptococcal sequelae. Wording review and Python normalised ten-word overlap screen zero against both books for S5. Faculty and rights reviews pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b isolated node check.cjs parsePage historical 08ca93d 15, pin 3a0c8d5 167, baseline 203 → 204. Prior parsed questions deep equal, 245 unique IDs, internal links resolved, S5 marks and references checked. No expected annotation shift. node --test ent.test.cjs 4/4 twice with app.js fixture dependency restored after ENOENT. Full compile and device clipping untested (chromium --version missing /usr/lib/chromium/chromium). Root AGENTS.md, HANDOVER.md and ent/AGENTS.md 404. Integration pending.
 
 ## 2 Jan 2027 • 41 ent-tonsillitis S3–S4
 Base c0d17d93801f37da9c252aefa8868ea2db817c8f → 5e0630b1acb0d286b5f472cffba8ef9fd748db5e exact HTML readback. +2 SAQ inferred 7 each, no diagrams or facts added.
