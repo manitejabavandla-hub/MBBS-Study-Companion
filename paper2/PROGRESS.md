@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · Miscellaneous orthopaedics · S4–S13**
+**2 January 2027 · content/surgery-paper-ii · Part B · Anaesthesia · S1–S6**
+
+[Content 222f51b41f8fa92fec0886720dcb5911bc899342](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/222f51b41f8fa92fec0886720dcb5911bc899342) follows ledger 4fa96b585c3980022cbab475bffb7554077cfa7f.
 
 [Content 249cde6071384e376955f0f85c875fb9459885cd](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/249cde6071384e376955f0f85c875fb9459885cd) follows ledger 76e696c6de8b72ae8a95b790e42e616d3fb3e54c.
 
@@ -112,23 +114,48 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|28 of 32|
-|Imported entries|367|11 replacements|348 of 374|
-|Distinct indexed targets|363|11|337 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 11 / 0|18 / 321 / 9|
+|Chapters|32|1|29 of 32|
+|Imported entries|367|7 replacements|355 of 374|
+|Distinct indexed targets|363|7|344 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 7 / 0|18 / 328 / 9|
 |Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
-|Answer SVGs|132|2 new drawings|146|
-|Classification trees / flow blocks|240 / 214|6 / 3|176 / 83|
-|Tables|0|1|32|
-|Imported chapter reference sections|32|1 updated|348 answers mapped across 28 chapters|
+|Answer SVGs|132|2 new drawings|148|
+|Classification trees / flow blocks|240 / 214|4 / 2|180 / 85|
+|Tables|0|1|33|
+|Imported chapter reference sections|32|1 updated|355 answers mapped across 29 chapters|
 
-**Remaining** — 4 unfinished chapters, 26 primary reader entries (0/22/4). The 348 drafts include 337 distinct indexed destinations, seven unindexed additions and all four local reuse entries. Final source count awaits reconciliation. The 33 shared urology entries remain outside the Paper II importer count.
+**Remaining** — 3 unfinished chapters, 19 primary reader entries (0/15/4). The 355 drafts include 344 distinct indexed destinations, seven unindexed additions and all four local reuse entries. Final source count awaits reconciliation. The 33 shared urology entries remain outside the Paper II importer count.
 
-**Last completed chapter** — [Miscellaneous orthopaedics](orthomisc.html) 18/18. Earlier chapters include [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Anaesthesia](anaesthesia.html) 7/7. Earlier chapters include [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Part B, chapter 52 PDF 56 [Common drugs in general anaesthesia](anaesthesia.html#S1), p2-29-S1, index 342, reader 349, local 1. Check the chapter heading count against all seven routes before writing.
+**Next** — Part B, chapter 53 PDF 57 [Oxygen effect](oncology.html#S1), p2-30-S1, index 349, reader 356, local 1.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Anaesthesia · Part B · chapter 52 · PDF 56 · first pass complete 7/7
+
+Six numbered items. Number 4 has two primary routes in source order. All seven are combined short questions, with editorial seven-mark depth and a separate three-mark core. No printed numerical allocation, split, case, CQ or OR. T counts topic associations only. Each draft awaits retrospective, faculty and commercial rights review. Preserve the existing reader labels and the separate A and B destinations.
+
+|PDF · local · index · reader · anchor and UID|Scope, importance and source evidence|Sections and clinical checks|
+|---|---|---|
+|56 · 1 · 342 · 349 [S1](anaesthesia.html#S1) p2-29-S1|1 · Unstarred · T3. Common general anaesthesia agents by function, monitoring and reversal. January 2024 comparison credited to S2 only.|SRB 6e pp 1133–1135 general anaesthesia and agents. Bailey & Love 28e pp 305–308 induction and neuromuscular blockade. [ASA 2023 blockade guidance via APSF](https://www.apsf.org/in-the-literature/2023-american-society-of-anesthesiologists-practice-guidelines/) · [MHAUS triggers](https://www.mhaus.org/healthcare-professionals/be-prepared/safe-and-unsafe-anesthetics/) · [DailyMed suxamethonium label](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d89f49d5-e41c-ba14-e053-2995a90a0268) · [Association of Anaesthetists monitoring 2021](https://anaesthetists.org/Guidelines-and-publications/Guidelines/Recommendations-for-standards-of-monitoring-during-anaesthesia-and-recovery-2021) · [MSD induction agents](https://www.msdmanuals.com/professional/critical-care-medicine/respiratory-arrest/medications-to-aid-intubation) · [Inhaled agents](https://www.openanesthesia.org/keywords/inhaled-anesthetics-in-clinical-use/) · [Etomidate review](https://www.openanesthesia.org/keywords/etomidate/)|
+|56 · 2 · 343 · 350 [S2](anaesthesia.html#S2) p2-29-S2|2 · Unstarred · T3. Matched general versus regional comparison, choice and precautions. KNRUHS II January 2024 VSAQ.|SRB 6e pp 1133–1137 general and regional techniques. Bailey & Love 28e pp 305–310 airway and regional anaesthesia. [Association of Anaesthetists monitoring 2021](https://anaesthetists.org/Guidelines-and-publications/Guidelines/Recommendations-for-standards-of-monitoring-during-anaesthesia-and-recovery-2021) · [Regional outcomes review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7807931/) · [ASRA antithrombotics fifth edition 2025](https://rapm.bmj.com/content/early/2025/10/16/rapm-2024-105766)|
+|56 · 3 · 344 · 351 [S3](anaesthesia.html#S3) p2-29-S3|3 · Unstarred · T2. Local agents, mechanism, uses, prevention and toxicity response. NTRUHS I SAQs January and September 2020.|SRB 6e p 1136 local anaesthetic agents. Bailey & Love 28e pp 308–310 local anaesthesia and toxicity. [Local anaesthetic pharmacology](https://www.openanesthesia.org/keywords/local-anesthetic-mechanism-of-action-and-prolongation/) · [OpenAnesthesia systemic toxicity](https://www.openanesthesia.org/keywords/local-anesthetic-systemic-toxicity/) · [ASRA toxicity checklist v1.1 (2020)](https://asra.com/docs/default-source/guidelines-articles/local-anesthetic-systemic-toxicity-rgb.pdf) · [AHA resuscitation 2025 part 10](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-and-pediatric-special-circumstances-of-resuscitation) · [ASRA checklist status](https://asra.com/the-asra-family/special-interest-groups/education-in-regional-anesthesia-sig/education-in-regional-anesthesia-sig-article/guidelines/2020/11/01/checklist-for-treatment-of-local-anesthetic-systemic-toxicity) · [Toxicity prevention](https://pmc.ncbi.nlm.nih.gov/articles/PMC12446719/)|
+|56 · 4 · 345 · 352 [S4A](anaesthesia.html#S4A) p2-29-S4A|4A · Paired T2. Spinal complications, high block rescue and delayed warning signs. KNRUHS May 2024 supplementary I SAQ and April 2026 II VSAQ. Reader ★★★ on A.|SRB 6e pp 1136–1137 spinal anaesthesia. Bailey & Love 28e pp 309–311 central blocks and headache. [OpenAnesthesia spinal physiology](https://www.openanesthesia.org/keywords/spinal-anesthesia-in-adults-anatomy-indications-and-physiological-effects/) · [High central block rapid reference 3-11](https://wuth.nhs.uk/media/21623/qrh-high-block.pdf) · [Multisociety headache guideline 2023](https://rapm.bmj.com/content/early/2023/08/13/rapm-2023-104817) · [ASRA neuraxial complications](https://asra.com/docs/default-source/asra-family-documents/hot-topics/hot-topics-asra-appd/complications01c28d17-a428-4826-ab5a-f8cfbea35acb.pdf) · [ASRA antithrombotics fifth edition 2025](https://rapm.bmj.com/content/early/2025/10/16/rapm-2024-105766)|
+|56 · 5 · 346 · 353 [S4B](anaesthesia.html#S4B) p2-29-S4B|4B · Same pair T2. Epidural placement, selection and surveillance with lumbar drawing. Three stars follow B on the shared line. Reader B unstarred. No separate sitting assigned.|SRB 6e pp 1136–1137 epidural technique. Bailey & Love 28e pp 310, 312–313 epidural blockade and analgesia. [OpenAnesthesia epidural technique](https://www.openanesthesia.org/keywords/epidural-and-combined-spinal-epidural-pharmacology-technique-and-side-effects/) · [ASRA antithrombotics fifth edition 2025](https://rapm.bmj.com/content/early/2025/10/16/rapm-2024-105766) · [High central block rapid reference 3-11](https://wuth.nhs.uk/media/21623/qrh-high-block.pdf) · [ASRA neuraxial complications](https://asra.com/docs/default-source/asra-family-documents/hot-topics/hot-topics-asra-appd/complications01c28d17-a428-4826-ab5a-f8cfbea35acb.pdf) · [ASRA toxicity checklist v1.1 (2020)](https://asra.com/docs/default-source/guidelines-articles/local-anesthetic-systemic-toxicity-rgb.pdf)|
+|56 · 6 · 347 · 354 [S5](anaesthesia.html#S5) p2-29-S5|5 · ★★ · T2. Nerve blocks and brachial plexus approaches, root to trunk drawing and precautions. KNRUHS II June 2025 supplementary SAQ on brachial plexus.|SRB 6e p 1136 regional blocks. Bailey & Love 28e pp 308–309 peripheral blockade and brachial plexus. [OpenAnesthesia interscalene block](https://www.openanesthesia.org/keywords/interscalene-block/) · [Regional orthopaedic anaesthesia review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8771411/) · [ASRA antithrombotics fifth edition 2025](https://rapm.bmj.com/content/early/2025/10/16/rapm-2024-105766) · [ASRA toxicity checklist v1.1 (2020)](https://asra.com/docs/default-source/guidelines-articles/local-anesthetic-systemic-toxicity-rgb.pdf)|
+|56 · 7 · 348 · 355 [S6](anaesthesia.html#S6) p2-29-S6|6 · Unstarred · T3. Adult postoperative pain assessment, multimodal relief and opioid safety. April 2026 KNRUHS complications essay component and spinal context are related evidence across papers I and II, no extra standalone sitting.|SRB 6e p 337 pain relief. Bailey & Love 28e pp 310–313 multimodal, patient-controlled and neuraxial analgesia. [NICE NG180 §1.6, updated 2025](https://www.nice.org.uk/guidance/ng180/resources/perioperative-care-in-adults-pdf-66142014963397) · [NHS Specialist Pharmacy Service naloxone](https://sps.nhs.uk/articles/reversing-an-adult-opioid-overdose-with-naloxone/) · [Acute pain services in India](https://pmc.ncbi.nlm.nih.gov/articles/PMC4676250/) · [Association of Anaesthetists monitoring 2021](https://anaesthetists.org/Guidelines-and-publications/Guidelines/Recommendations-for-standards-of-monitoring-during-anaesthesia-and-recovery-2021) · [Patient-controlled analgesia safety](https://pmc.ncbi.nlm.nih.gov/articles/PMC2943461/) · [Adult postoperative pain guideline 2024 edition](https://pmc.ncbi.nlm.nih.gov/articles/PMC13001796/)|
+
+**MCQ only** — S1 muscle relaxant association, June 2025 supplementary KNRUHS II. S5 generic nerve block context, May 2024 supplementary KNRUHS II. No inferred keys or written credit. Separate developer fact view requested.
+
+### Chapter 52 verification
+
+- Baseline 249cde6071384e376955f0f85c875fb9459885cd → 4fa96b585c3980022cbab475bffb7554077cfa7f. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model 22a642d2cf54053ebd81ae9a6bbde36c910de314 with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 904526abc771e39a27ceb2e638f2bb36a6b16833db0c902622f9b1d2e2dde647 → f00a09df7ed9907fdb4f79976159131a58d1317075f5c1a23966cb44cee9eb02.
+- Checked both books by topic. Printed SRB 337 and 1133–1137 correspond here to PDF 349 and 1145–1149. Bailey 305–313 corresponds here to PDF 326–334. Faculty to verify local availability, anticoagulant timing, airway rescue and analgesia policy. ASRA checklist under review when checked. Recheck version before release. Weight-specific lipid dosing left in linked protocol. No reproduced algorithm or clinical clearance.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- `bash test.sh` results above. `node check53.cjs` compared isolated imports, references, grouping, IDs, digests, links and unchanged chapters. Index identical. Editorial 7 replaces generic 6–7 here. Seven cores and 21 strong spans retained. `python vis53.py` found no long or multiple-sentence flags and no nine-word matches against legacy chapter and bounded extracts. Reviewed two separate SVG renders and text reflow at 320 px. No clipping seen.
+- Stored highlights and ink may shift with changed text. Verify annotation migration, stylus, phone, tablet, Android, adjustable type, handwriting, Liquid Glass and both themes before release. No integration, device or deployment verification.
 
 ## Miscellaneous orthopaedics · chapter 51 · PDF 55–56 · first pass complete 18/18
 
@@ -1387,10 +1414,10 @@ The anchor links join to the permanent register below for reader position, group
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
 |dev/reader-login|32dd4d6c6257cf4df44334f56e418d089e596b1b|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through miscellaneous orthopaedics have 60 later replacements outside this pin.|
+|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through anaesthesia have 67 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|99d2935e27e0216b55bb0ba37a8c5e66c4efc5d7|Markup and tracking example only. Newer checkpoint reports 191 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|22a642d2cf54053ebd81ae9a6bbde36c910de314|Markup and tracking example only. Newer checkpoint reports 193 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1501,7 +1528,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |26|[amputations.html](amputations.html)|305–312|0/8/0|8|2|8|49 / 53–54|
 |27|[regional.html](regional.html)|313–323|0/11/0|11|2|11|50 / 54|
 |28|[orthomisc.html](orthomisc.html)|324–341|0/18/0|18|3|18|51 / 55–56|
-|29|[anaesthesia.html](anaesthesia.html)|342–348|0/7/0|7|1|0|52 / 56|
+|29|[anaesthesia.html](anaesthesia.html)|342–348|0/7/0|7|1|7|52 / 56|
 |30|[oncology.html](oncology.html)|349–353|0/5/0|5|2|0|53 / 57|
 |31|[radiology.html](radiology.html)|354–359|0/6/0|6|2|0|54 / 57|
 |32|[aetcom.html](aetcom.html)|360–367|0/4/4|8|0|0|App practice after 54|
@@ -2004,13 +2031,13 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|342|1|1|S1|p2-29-S1|3e8b4bb01784de10|SAQ|6–7|—|P|
-|343|2|2|S2|p2-29-S2|826dc9c5a659491b|SAQ|6–7|—|P|
-|344|3|3|S3|p2-29-S3|00f9ba637a0be010|SAQ|6–7|—|P|
-|345|4|4|S4A|p2-29-S4A|fe704a9db043c4a0|SAQ|6–7|—|P|
-|346|5|5|S4B|p2-29-S4B|258fe9c938019c4e|SAQ|6–7|—|P|
-|347|6|6|S5|p2-29-S5|4780299e3325ee7d|SAQ|6–7|—|P|
-|348|7|7|S6|p2-29-S6|a30b65fcf7d53e7f|SAQ|6–7|—|P|
+|342|1|1|S1|p2-29-S1|3e8b4bb01784de10|SAQ|7|56 / 1 / 1|D|
+|343|2|2|S2|p2-29-S2|826dc9c5a659491b|SAQ|7|56 / 2 / 2|D|
+|344|3|3|S3|p2-29-S3|00f9ba637a0be010|SAQ|7|56 / 3 / 3|D|
+|345|4|4|S4A|p2-29-S4A|fe704a9db043c4a0|SAQ|7|56 / 4 / 4A|D|
+|346|5|5|S4B|p2-29-S4B|258fe9c938019c4e|SAQ|7|56 / 5 / 4B|D|
+|347|6|6|S5|p2-29-S5|4780299e3325ee7d|SAQ|7|56 / 6 / 5|D|
+|348|7|7|S6|p2-29-S6|a30b65fcf7d53e7f|SAQ|7|56 / 7 / 6|D|
 
 ### 30 · oncology.html
 
