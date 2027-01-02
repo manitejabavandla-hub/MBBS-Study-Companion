@@ -1,6 +1,15 @@
 # ENT theory • content/ent-theory
 
-36/60 draft chapters complete, 37 in progress. 188/317 theory (8 L, 2 LS, 69 S, 106 V, 3 mixed LSV), 129 remaining. 6/9 facts, 194/326 covered, 14 SVG. Next 37 PDF 31 V2 Waldeyer’s ring *** T2 separate 3-mark answer, then V3 MCQ-only fossa of Rosenmüller, V4 and V5.
+37/60 draft chapters complete. 191/317 theory (8 L, 2 LS, 69 S, 109 V, 3 mixed LSV), 126 remaining. 7/9 facts, 198/326 covered, 14 SVG. Next 38 Adenoids PDF 31 S1 adenoiditis **** T3 aetiology, clinical features and management, then S2.
+
+## 2 Jan 2027 • 37 ent-pharynx-anatomy complete 7/7
+Base c84ada69e72b4f0a655bc579aae10b9a968ee763 → 7a73ab6d6e07973c395a4f3ea29c0c248d4e8749 exact remote readback. +3 VSAQs at inferred 3 marks, +1 fact, +0 SVG. HAQ (3) PDF 31 checklist only, original papers unverified. D7 and LT11 printed/PDF. Anatomy sources checked 2 Jan, no clinical guideline threshold or drug recommendations.
+- V2 ent-waldeyer-ring-core *** T2 KNRUHS Jun 2025 Suppl component and Apr 2026 Suppl I SAQ aggregate only. D47 lymphoid ring 269–272/284–287, LT56 immune role 533/554. [Supplement](https://www.kenhub.com/en/library/anatomy/waldeyers-ring)
+- V3 ** T3 separate fact under V2, KNRUHS Nov 2025 MCQ 10 answer only. D47 recess 270/285 and NPC origin 284/299, LT pharynx 154/175 and radiology 676/697. [Supplement](https://pmc.ncbi.nlm.nih.gov/articles/PMC3715602/)
+- V4 ent-sinus-morgagni *** T0 no appearances. D NPC spread 284/299, LT fascia 155/176, transmitted structures checked separately. [Supplement](https://www.ndl.iitkgp.ac.in/he_document/radiopaedia/radiopaedia/sinus_of_morgagni)
+- V5 ent-pyriform-fossa **** T0 Apr 2026 Part II Q4 distractor only. D47 boundaries 272/287 and D70 foreign body 395/410, LT nerve and hypopharynx 154–155/175–176. [Supplement](https://www.imaios.cn/en/e-anatomy/anatomical-structures/fold-of-superior-laryngeal-nerve-1541092872)
+- Anatomy self-review twice for relations, tumour spread and sensory deficit. Independent wording and scope reviewed twice, Python ten-word overlap zero against consulted pages. Faculty and rights clearance pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage and fixture-font compile historical 08ca93d 15, current 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 167, base 188 → 191. Old parsed questions identical, 228 unique IDs, fragments resolved. node --test ent.test.cjs initially ENOENT app.js, fetched matching dependency, 4/4 before and after. AGENTS.md, ent/AGENTS.md and HANDOVER.md 404 both branches. No importer change or annotation shift expected. Chromium executable /usr/lib/chromium/chromium missing, clipping, narrow screens, external link availability and full integration unverified.
 
 ## 2 Jan 2027 • 37 ent-pharynx-anatomy 3/7 entries
 Base 4195541abcbb4e41ba32cf45a570d0e29a077073 → d9fa303d5ce96c81106791af72589785dc0f33af verified exact. +3 theory, no new facts or diagrams. HAQ PDF 30, marks inferred, KNRUHS checklist only, papers unverified. Dhingra 7 and Logan Turner 11 printed/PDF. Supplementary reviews checked 2 Jan, no treatment recommendations or guideline thresholds, no Indian guideline verified.
