@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 2 January 2027 IST · Clinical Methods VSAQs 9–13
+
+Current checkpoint. 327/339 draft answers from 338 source questions, 12 remaining. 14 LAQs, 125 SAQs and 188 VSAQ group entries. 312 SVGs and 55 tables. Chapters 1–21 drafted. Chapter 21 has 17/17. Baseline 03ef99a28f6a186b084f65b9fb65aa642d93031d. Run b048c819-36d4-8323-b187-6f55e2404b8c.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 38–39 control order and numbering. Ophthalmology-Coverage.csv indices 321–325 (zero-based) crosswalk only. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
+
+| HAQ leaf, item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 38 V9 `oph-exam-mydriasis` | 504 | 351 | Definition and causes. NHS diplopia and EyeWiki third nerve warnings. No independent theory year assigned. |
+| 38 V10 `oph-exam-cherry-red` | 525 | 768, 814 | Definition and causes. Aug 2015, Aug 2016 and Feb 2018 NTRUHS, Nov 2025 KNRUHS. GeneReviews NBK579484 and AHA emergency stroke guidance. |
+| 38 V11 `oph-exam-cotton-wool` | 508, 525 | 743, 1262 | Soft exudate causes. Jul 2018 NTRUHS combined soft and hard exudates. PMC10672409. |
+| 38 V12 `oph-exam-tonometers` | 509–510 | 286, 289 | Classification by principle, PMC4741114 and PMC5944656. Aug 2016 NTRUHS association concerns applanation only. |
+| 39 V13 `oph-exam-ultrasound` | 521 | 318–320 | A-scan and B-scan comparison and indications. ACEP ocular emergency guidance. No independent year assigned. |
+
+Commercial review pending. Original text, four new diagrams and one comparison table. No clearance claimed.
+
+Technical checks passed. Chapter 21 checked against HAQ leaves 37–39 for all four SAQs and thirteen VSAQs, including both parts of S1 and all three definitions in V8. Reserved IDs, marks, references, HTML structure and all 14 chapter SVGs checked. 348 unique HTML IDs. Isolated reader 32dd4d6c6257cf4df44334f56e418d089e596b1b imported 327 unique questions with all 322 prior records unchanged. Read-only ENT model 22a642d2cf54053ebd81ae9a6bbde36c910de314 imported 193. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next — Chapter 22 Dark Room Procedures, SAQ 1, Add a note on gonioscopy (angle structures seen), `oph-tests-gonioscopy`. HAQ leaf 39. Retain SAQ placement with an extractable core for the Feb 2018 NTRUHS VSAQ association.
+
 ## 2 January 2027 IST · Clinical Methods VSAQs 4–8
 
-Current checkpoint. 322/339 draft answers from 338 source questions, 17 remaining. 14 LAQs, 125 SAQs and 183 VSAQ group entries. 308 SVGs and 54 tables. Chapters 1–20 drafted. Chapter 21 has 12/17. Baseline b8eea2864ee775ff3223421075400b38045d811c. Run 3f517840-bba8-8323-b76c-9e76ff4770b3.
+Earlier checkpoint. 322/339 draft answers from 338 source questions, 17 remaining. 14 LAQs, 125 SAQs and 183 VSAQ group entries. 308 SVGs and 54 tables. Chapters 1–20 drafted. Chapter 21 has 12/17. Baseline b8eea2864ee775ff3223421075400b38045d811c. Run 3f517840-bba8-8323-b76c-9e76ff4770b3.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 38 controls order, numbering and categories. Ophthalmology-Coverage.csv indices 316–320 (zero-based) crosswalk only. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
 
