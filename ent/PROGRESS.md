@@ -1,6 +1,14 @@
 # ENT theory • content/ent-theory
 
-40/60 draft chapters complete, 41 partial (6/9). 204/317 theory (9 L, 2 LS, 78 S, 112 V, 3 mixed LSV), 113 remaining. 8/9 facts, 212/326 covered, 14 SVG. Next 41 V2 membranous conditions of tonsil PDF33, separate from S3.
+41/60 draft chapters complete. 207/317 theory (9 L, 2 LS, 78 S, 115 V, 3 mixed LSV), 110 remaining. 8/9 facts, 215/326 covered, 14 SVG. Next 42 L1 PDF34 trismus causes and quinsy.
+
+## 2 Jan 2027 • 41 ent-tonsillitis complete
+a0ca2ee2be47af11057dc1b5a9be136bda81fdce → 6de98388f3a34620c10b14e4f5deb62b5fa899dd HTML verified by exact readback. HAQ (3) PDF33, +3 separate VSAQs inferred 3 each, no new facts or diagrams. Years from checklist only. Dhingra 7 ch51 and Logan Turner 11 pages below printed/PDF.
+- V2 ent-tonsillar-membranes T3 KNRUHS Jan 2024 SAQ overlap S3. D membrane differential 293–294/308–309, L ch56 mononucleosis context 534/555. [CDC Clinical Guidance 31 July 2026](https://www.cdc.gov/diphtheria/hcp/clinical-guidance/index.html).
+- V3 ent-tonsillolith T3 *** NTRUHS Feb 2017 VSAQ. D calculus 295/310, L ch56 crypt debris 535/556. [AFP 2023 review](https://www.aafp.org/pubs/afp/issues/2023/0100/tonsillitis-tonsilloliths.html) supports observation.
+- V4 ent-lingual-tonsillitis no appearance. D diseases of lingual tonsils 295/310, L ch24 surgical anatomy only 215/236. [RCH Oct 2024](https://www.rch.org.au/clinicalguide/guideline_index/sore_throat/) paediatric airway warnings. Indian equivalent and specific lingual infection guideline unverified.
+- Medical self-check 1 scope and signs, 2 escalation, abscess and conservative care. Original wording checked twice, Python normalised ten-word matches zero against both texts. Faculty and rights review pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage 08ca93d 15 → pin 3a0c8d5 167 → baseline 204 → 207, ordered prefix, baseline objects deep equal, new marks 3. node --test app/ent.test.cjs 4/4 twice. 248 unique IDs, internal links resolved, 41 refs. No prior answer shift expected. Chromium missing /usr/lib/chromium/chromium, narrow views and clipping untested. Full external link audit, developer inventory and pin pending. No new importer category.
 
 ## 2 Jan 2027 • 41 ent-tonsillitis S5 and V1
 Base 2575736bc114f3213f0b620c02e0b20afcc19c0b → 0e6d7330f2b55c0670a9e02eda93e85400ab0ee4 exact HTML readback. HAQ (3) PDF33, checklist only, original papers unverified.
