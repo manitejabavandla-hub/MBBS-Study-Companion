@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-40/60 draft chapters complete. 199/317 theory (9 L, 2 LS, 73 S, 112 V, 3 mixed LSV), 118 remaining. 7/9 facts, 206/326 covered, 14 SVG. Next 41 Acute and chronic tonsillitis PDF 33 S1 palatine tonsil anatomy (component).
+40/60 draft chapters complete, 41 partial (1/9). 200/317 theory (9 L, 2 LS, 74 S, 112 V, 3 mixed LSV), 117 remaining. 7/9 facts, 207/326 covered, 14 SVG. Next 41 S2 acute tonsillitis clinical features and management PDF 33.
+
+## 2 Jan 2027 • 41 ent-tonsillitis S1 ent-palatine-tonsil-anatomy
+Base f1d8951a7e73313614019ab9a856e42531d015ab → a5ec10f168e262259ed3515e2f504795376cf3a6 HTML confirmed byte-equivalent text. +1 SAQ inferred 7 marks, no new facts or diagrams. HAQ (3) PDF33 T3 KNRUHS Apr 2026 Suppl Part I component of Waldeyer’s ring only, no independent paper verification. S2 remains SAQ despite MCQ-only provenance.
+- Dhingra 7 ch51 anatomy through nerve supply printed 291/PDF306. Logan Turner 11 ch56 Introduction printed 533/PDF554. [StatPearls Palatine Tonsil 2023 series](https://www.ncbi.nlm.nih.gov/books/NBK538296/) supplementary anatomy search. No clinical guideline threshold applicable.
+- Two self-checks for anatomy, vessels, referred pain and operative plane, two expression checks including Python normalised ten-word comparison (zero across both books). Faculty and rights review pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b isolated node check.cjs parsePage + fixture font compile historical 08ca93d 15, pinned 3a0c8d5 167, base 199 → 200. First 40 chapters deep equal, no annotation shift expected. 241 unique IDs, no fragment links, S1 marks, anchor and reference checked. node --test app/ent.test.cjs initially ENOENT app/app.js, then 4/4 twice with same reader file restored locally. AGENTS.md and HANDOVER.md both roots and ent/AGENTS.md content 404. chromium --version missing /usr/lib/chromium/chromium, narrow clipping and live views untested. No release changes.
 
 ## 2 Jan 2027 • 40 ent-pharyngitis complete 2/2
 Base 8da6c1c88b35569bdbeb236c207da2a36b0a4f3c → 317f7a4a5ee16b11acb65b3de84837ec3fd8d161 HTML read back exactly. +2 V, no new facts or diagrams. HAQ (3) PDF32 V1 and V2 each T3, inferred 3 marks. One shared NTRUHS Jul/Aug 2017 chronic pharyngitis treatment event, zero standalone mentions, checklist only. No original paper verified.
