@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-44/60 draft chapters complete. 222/317 theory (11 L, 2 LS, 86 S, 120 V, 3 mixed LSV), 95 remaining. 9/9 facts, 231/326 covered, 14 SVG. Next 45 S1 intrinsic muscles of larynx PDF36 SAQ (checklist cites VSAQ, include 3-mark core).
+44/60 draft chapters complete, 45 partial 1/7. 223/317 theory (11 L, 2 LS, 87 S, 120 V, 3 mixed LSV), 94 remaining. 9/9 facts, 232/326 covered, 14 SVG. Next 45 S2 infant versus adult larynx PDF36.
+
+## 2 Jan 2027 • 45 ent-larynx-anatomy started
+4548c92ee0184a578105c26652c9e8aafdba8260 → e6a4b3480f67d377581cabfb7020f822766b8f94 read back identical (+1 S, +0 SVG).
+- ent-intrinsic-laryngeal-muscles S1 HAQ (3) PDF36 T3 inferred 7 with 3-mark core. Checklist named once KNRUHS Apr 2026 Suppl Part I VSAQ, original paper unverified. D7 ch56 joints and intrinsic muscles printed 319–321/PDF334–336, L11 ch17 laryngeal framework and muscles 150–151/171–172. [StatPearls Laryngeal Muscles 17 July 2024](https://www.ncbi.nlm.nih.gov/books/NBK545265/) and [inlet actions](https://www.ncbi.nlm.nih.gov/books/NBK538307/), checked 2 Jan 2027. Anatomy, no treatment protocol.
+- Pass 1 actions, attachments, motor exception and scope checked. Pass 2 airway warning, independent expression and rights checked. Faculty and publication clearance pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage historical 08ca93d 15, pinned 3a0c8d5 167, base 222 → 223. Prior 44 chapters deep equal, no annotation shift expected. 268 unique IDs, 45 reference sections, internal links resolved. node --test app/ent.test.cjs 4/4 twice. Narrow layout, clipping, live routes and full link audit untested. No new category needed. Release inventory and pin outstanding. Root AGENTS.md, HANDOVER.md and ent/AGENTS.md 404 on content.
 
 ## 2 Jan 2027 • 44 ent-misc-pharynx complete 2/2
 575bdfafee583bdfb85ed8ddee3ed2e489678131 → 13d9674debf147fcd795399f4387038edb410c1f (+2 S, +0 SVG), HTML read back identical. HAQ (3) PDF35 checklist only, neither original paper verified. Both T3 inferred 7. Printed/PDF pages below.
