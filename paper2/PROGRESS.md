@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · retrospective in progress · Breast 4/21**
+**2 January 2027 · content/surgery-paper-ii · retrospective in progress · Breast 9/21**
+
+[Content f66aa626f6249c7f155d082d255173336f922c35](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/f66aa626f6249c7f155d082d255173336f922c35) follows ledger 7cb774f2cf44008ce38d0882680e62500cd42e0f.
 
 [Content f299ee9246ba3095fcd119d8e90a3a0af846da89](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/f299ee9246ba3095fcd119d8e90a3a0af846da89) follows ledger 06ffd2c4d696aa1111a2e4696ee2b9e52473b401.
 
@@ -131,22 +133,42 @@ AI-assisted student revision notes — faculty review pending
 |Measure|Legacy baseline|Retrospective batch|Current total|
 |---|---:|---:|---:|
 |Chapters|32|0 complete|32 of 32 first pass|
-|Imported entries|367|4 reviewed|374 of 374|
-|Distinct indexed targets|363|4|363 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|1 / 3 / 0|18 / 343 / 13|
+|Imported entries|367|5 reviewed|374 of 374|
+|Distinct indexed targets|363|5|363 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 5 / 0|18 / 343 / 13|
 |Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
-|Answer SVGs|132|0 added, 3 retained in batch|155|
-|Classification trees / flow blocks|240 / 214|4 added / 0 added|190 / 99|
-|Tables|0|0 revised|35|
+|Answer SVGs|132|0 added, 1 revised in batch|155|
+|Classification trees / flow blocks|240 / 214|0 added / 0 added|190 / 99|
+|Tables|0|1 revised|35|
 |Imported chapter reference sections|32|1 updated|374 answers mapped across 32 chapters|
 
-**Remaining** — First pass complete with zero legacy answers in each group. Retrospective 23/374 (3 LAQ, 20 SAQ, 0 VSAQ by route), 351 remain (15/323/13). Last fully reviewed chapter [Parathyroid and adrenals](parathyroid.html), 2/32 complete, 30 remaining. All 36 shared Paper I routes checked separately. Final developer handover open.
+**Remaining** — First pass complete with zero legacy answers in each group. Retrospective 28/374 (3 LAQ, 25 SAQ, 0 VSAQ by route), 346 remain (15/318/13). Last fully reviewed chapter [Parathyroid and adrenals](parathyroid.html), 2/32 complete, 30 remaining. All 36 shared Paper I routes checked separately. Final developer handover open.
 
 **Last completed chapter (first pass)** — [AETCOM](aetcom.html) 8/8. Earlier chapters include [radiology](radiology.html) 6/6, [oncology](oncology.html) 5/5, [anaesthesia](anaesthesia.html) 7/7, [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — [Breast S5A](breast.html#S5A), chapter 26 PDF 27 position 5A, p2-03-S5A, index 24 and local reader 5, SAQ route with 3 marks. Review galactocele recognition and management, then S5B abnormal nipple discharge. Return to L1 before release for the protocol check below.
+**Next** — [Breast first S9A](breast.html#S9A), chapter 26 PDF 27 position 9A, p2-03-S9A, index 29 and local reader 10. Review triple assessment and discordant findings at SAQ depth with a three-mark core. Keep the second 9A separate. L1 AJCC protocol hold remains open.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Independent retrospective · 06 · breast S5A through S8
+
+Chapter 26 PDF 27. All five are primary SAQ routes with separate three-mark cores. Source / index / local reader below. No additional CQ, OR, split or clinical setting inferred. Keep group 5 together in source order. Its three stars follow B in print.
+
+|Position and UID|Review and corrections|Session scope|SRB 6e breast · Bailey & Love 28e ch 58 unless specified (printed with PDF in brackets) · clinical sources|
+|---|---|---|---|
+|5A / 24 / 5 [p2-03-S5A](breast.html#S5A)|T2, 3 marks. Linked milk retention to imaging, observation, symptomatic drainage and infection. Reassess a residual mass or bloody aspirate.|NTRUHS Jan 2016 and Jan 2018 very short.|514–515 (526–527) · 921–922 (942–943) · [S5A · Breast imaging during pregnancy and lactation, Radiographics 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10560982/) · [S2 and S5A · Academy of Breastfeeding Medicine protocol 36, 2022](https://www.bfmed.org/assets/ABM%20Protocol%20%2336.pdf)|
+|5B / 25 / 6 [p2-03-S5B](breast.html#S5B)|T2, ★★★, 3 marks. Separated physiological and suspicious discharge, endocrine causes, age-led imaging and persistent symptoms despite negative tests.|NTRUHS Jan 2016 causes only. Do not transfer A’s Jan 2018 date.|517 (529), 519 (531), 521–522 (533–534) · 924–925 (945–946) · [S5B · American College of Radiology, Evaluation of Nipple Discharge, 2022](https://pubmed.ncbi.nlm.nih.gov/36436958/) · [S5B · American College of Radiology, nipple discharge evaluation](https://www.radiologyinfo.org/en/info/acs-eval-nipple-discharge)|
+|6 / 26 / 7 [p2-03-S6](breast.html#S6)|T2, ★★★, 7-mark study target. Separated gland from fat and cancer, reviewed secondary causes and surgical selection. Bailey has limited coverage here, so EAA guides management.|NTRUHS Jul 2018 and Jan 2020 very short.|519–521 (531–533) · Ch. 6, 78 and 80 (99, 101), secondary cause only. Ch. 58, 942 (963), malignant differential. · [S6 · European Academy of Andrology guideline, 2019](https://pubmed.ncbi.nlm.nih.gov/31099174/)|
+|7 / 27 / 8 [p2-03-S7](breast.html#S7)|T3, unstarred, 7-mark study target. Corrected stromal leader. Distinguished UK consensus clearance aims from re-excision thresholds after conservation. Hold blanket margin rules and confirm local practice with faculty.|NTRUHS Aug 2015 very short.|512–513 (524–525) · 922–923 (943–944) · [S3, S4, S7 and S14 · American Society of Breast Surgeons and Society of Breast Imaging, fibroepithelial lesions, 2025](https://pubmed.ncbi.nlm.nih.gov/41123921/) · [S7 · UK Association of Breast Surgery, phyllodes recommendations, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12374188/)|
+|8 / 28 / 9 [p2-03-S8](breast.html#S8)|T3, unstarred, 7-mark study target. Compared eczema, explained nipple biopsy despite negative imaging and tied conservation and axillary decisions to underlying pathology.|NTRUHS Sep 2020 very short ambiguous between nipple and bone. No confirmed nipple occurrence.|524–526 (536–538) · 924–925 (945–946), 934 (955) · [S8 · NCI, mammary Paget disease](https://www.cancer.gov/types/breast/breast-cancer-types/paget-disease-breast) · [L1, S8 and breast surgery · NICE NG101, early and locally advanced breast cancer](https://www.nice.org.uk/guidance/ng101/chapter/Recommendations)|
+
+- Baseline f299ee9246ba3095fcd119d8e90a3a0af846da89 → 7cb774f2cf44008ce38d0882680e62500cd42e0f. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model 1c887fddc1f616177d4c6fdcc5fd69bbd3ce6e80 with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Firebase b73e5d3be593abb945d00b5c95d2737ae91478a5, audit findings 5a7e4723a8922b6a149eea32ab55a62ead2a2808. Historical first-pass figures below remain dated to their batches.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 2f8fb6042faacd71488b0dc9f58b20f78a15703ee4436dcf0f8747694e7bb1df → 41bc3d7a00f60a1086bbfef91f544d146a89f257a5c0c17c67daaf9176ed9c15.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- Matched all 34 remote fixture files and reader modules. Rechecked printed folios including SRB 526 visually. Compared earlier answers after drafting. Scratch `node review62.cjs` verified unaffected chapters, 16 unchanged breast bodies, metadata, references, grouped assets, anchors and markup. Five cores and 18 strong spans survived. Three trees, one revised SVG and one revised table. `node inventory56.cjs` found 374 unique UIDs, zero metadata or order differences, 367 working index links, 363 distinct targets and 36 shared Paper I routes.
+- `python -W ignore vis62.py` checked width 320, rightmost word below 278, no multi-sentence or over-97-character bullets flagged and no exact nine-word matches against bounded book text. Limited screening only. Inspected SVG and table at width 320. Preserve earlier ink and highlight versions across reflow. Devices, Liquid Glass, Android, handwriting, themes, text scaling and stylus remain untested.
+- Each row passed isolated technical checks. AI-assisted student revision notes — faculty review pending. Commercial rights review remains separate and open. No integration, deployment, release or final handover.
 
 ## Independent retrospective · 05 · breast cancer and benign breast disease
 
@@ -1597,7 +1619,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through AETCOM have 86 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|75d830cc887c3e963078b432125e2a0a4e323858|Markup and tracking example only. Newer checkpoint reports 208 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|1c887fddc1f616177d4c6fdcc5fd69bbd3ce6e80|Markup and tracking example only. Newer checkpoint reports 209 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
