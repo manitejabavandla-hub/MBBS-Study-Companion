@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · Part B · Oncology · S1–S5**
+**2 January 2027 · content/surgery-paper-ii · Part B · Radiology · S1–S6**
+
+[Content d71e3c467041cf86a8381e2e0c3a573e7db188b6](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/d71e3c467041cf86a8381e2e0c3a573e7db188b6) follows ledger bcbaff1518a249f4adca421cebf838fce8c93750.
 
 [Content f345e52079b0596a98473f4b77309e32f8488c8f](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/f345e52079b0596a98473f4b77309e32f8488c8f) follows ledger 0054b6a2f6389337cb054bd5e3463af1bdde8881.
 
@@ -116,23 +118,47 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|30 of 32|
-|Imported entries|367|5 replacements|360 of 374|
-|Distinct indexed targets|363|5|349 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 5 / 0|18 / 333 / 9|
+|Chapters|32|1|31 of 32|
+|Imported entries|367|6 replacements|366 of 374|
+|Distinct indexed targets|363|6|355 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 6 / 0|18 / 339 / 9|
 |Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
-|Answer SVGs|132|2 new drawings|150|
-|Classification trees / flow blocks|240 / 214|4 / 4|184 / 89|
-|Tables|0|0|33|
-|Imported chapter reference sections|32|1 updated|360 answers mapped across 30 chapters|
+|Answer SVGs|132|3 new drawings|153|
+|Classification trees / flow blocks|240 / 214|0 / 6|184 / 95|
+|Tables|0|1|34|
+|Imported chapter reference sections|32|1 updated|366 answers mapped across 31 chapters|
 
-**Remaining** — 2 unfinished chapters, 14 primary reader entries (0/10/4). The 360 drafts include 349 distinct indexed destinations, seven unindexed additions and all four local reuse entries. Final source count awaits reconciliation. The 33 shared urology entries remain outside the Paper II importer count.
+**Remaining** — 1 unfinished chapter, 8 primary app practice entries (0/4/4). The 366 drafts include 355 distinct indexed destinations, seven unindexed additions and all four local reuse entries. The 33 shared urology entries remain outside the Paper II importer count. Recheck source coverage and unresolved additions during review.
 
-**Last completed chapter** — [Oncology](oncology.html) 5/5. Earlier chapters include [anaesthesia](anaesthesia.html) 7/7, [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Radiology](radiology.html) 6/6. Earlier chapters include [oncology](oncology.html) 5/5, [anaesthesia](anaesthesia.html) 7/7, [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Part B, chapter 54 PDF 57 [Ultrasonography and endoscopic ultrasonography](radiology.html#S1), p2-31-S1, index 354, reader 361, local 1. Check both scopes and the source variants.
+**Next** — Reader chapter 32, app-only AETCOM [Industry gifts and sponsored travel](aetcom.html#S1), p2-32-S1, index 360, reader 367, local 1. Verify the eight routes and applicable Indian ethics guidance independently before writing. Then begin the retrospective review from the start.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Radiology · Part B · chapter 54 · PDF 57–58 · first pass complete 6/6
+
+Six primary combined short routes in source order. Reader chapter 31 retains its legacy p. 33 heading. Corrected source range to include S6 on PDF 58. Editorial seven-mark depth with distinct three-mark cores. Only the endoscopic subpart of S1 has a numerical allocation in this list. No case, CQ or OR. Dates are checklist associations without independent exam-paper authentication. All six require retrospective, faculty and rights review.
+
+|PDF · local · index · reader · anchor and UID|Requirement and exam evidence|Sections and checks|
+|---|---|---|
+|57 · 1 · 354 · 361 [S1](radiology.html#S1) p2-31-S1|1 · ★★★ · Tier 2. Principle, applications and pulse–echo drawing. Endoscopic ultrasound subpart 3 marks. Two Paper II VSAQs for this subpart, NTRUHS July 2019 and KNRUHS January 2024. No separate general principle sitting.|SRB 6e pp 1138–1140 ultrasound and p 648 pancreaticobiliary evaluation. Bailey & Love 28e pp 121–122 ultrasonography and p 160 endoscopic ultrasound. [ACR/RSNA ultrasound](https://www.radiologyinfo.org/en/info/genus) · [Mayo Clinic endoscopic ultrasound](https://www.mayoclinic.org/tests-procedures/endoscopic-ultrasound/about/pac-20385171) · [NICE CG188](https://www.nice.org.uk/guidance/cg188/resources/gallstone-disease-diagnosis-and-management-pdf-35109819418309) · [Trauma ultrasound review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7807983/)|
+|57 · 2 · 355 · 362 [S2](radiology.html#S2) p2-31-S2|2 · Unstarred · Tier 3. Abdominal technique and indications, brain trauma interpretation and safety. Pooled I/II component, one MCQ association only below. No written sitting or named abdominal occurrence.|SRB 6e pp 1140–1141 computed tomography and p 1079 head injury. Bailey & Love 28e pp 122–124 computed tomography and p 362 cranial trauma. [ACR/RSNA abdominal CT](https://www.radiologyinfo.org/en/info/abdominct) · [ACR head trauma](https://www.radiologyinfo.org/en/info/acs-head-trauma) · [ACR/RSNA head CT](https://www.radiologyinfo.org/en/info/headct) · [ACR Contrast Manual, current online chapters](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual) · [Cranial CT review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7808021/) · [Neurocritical imaging review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6707490/) · [Small bowel ischaemia review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10066158/)|
+|57 · 3 · 356 · 363 [S3](radiology.html#S3) p2-31-S3|3 · Unstarred. Separate magnetic resonance and endoscopic duct imaging cores, comparison, clearance, drainage and hazards. Two NTRUHS II magnetic resonance duct VSAQs, July 2018 and January 2020, Tier 2. Separate January 2019 endoscopic VSAQ, Tier 3, outside that two-count. No additional paper assignment inferred.|SRB 6e pp 626, 648, 675 duct imaging and p 1142 magnetic resonance. Bailey & Love 28e pp 125, 156, 1249 and 1252 biliary imaging and endoscopic intervention. [ACR/RSNA MRCP](https://www.radiologyinfo.org/en/info/mrcp) · [ASGE ERCP](https://www.asge.org/home/for-patients/patient-information/understanding-ercp) · [NICE CG188](https://www.nice.org.uk/guidance/cg188/resources/gallstone-disease-diagnosis-and-management-pdf-35109819418309) · [ASGE duct stones 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC8594622/) · [ASGE cholangitis 2021](https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-management-of-cholangitis) · [ASGE pancreatitis prevention 2023](https://www.asge.org/docs/default-source/guidelines/asge-guideline-on-post-ercp-pancreatitis-prevention-strategies-summary-2023-february-gie-471d67691d27683997ebff000074820c.pdf) · [BSG/ESGE antithrombotic guidance 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8390296/)|
+|57 · 4 · 357 · 364 [S4](radiology.html#S4) p2-31-S4|4 · ★★★ · Tier 3. Magnetic resonance principle, advantages, disadvantages and implant screening. One NTRUHS January 2020 component across I/II. July 2018 and January 2020 duct questions belong under S3. No standalone repeat credited.|SRB 6e pp 1142–1143 magnetic resonance imaging. Bailey & Love 28e pp 124–126 magnetic resonance technique and applications. [ACR/RSNA body MRI](https://www.radiologyinfo.org/en/info/bodymr) · [FDA implant safety](https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/benefits-and-risks) · [ACR MR Safety Manual 2026](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/radiology-safety/mr-safety) · [ACR Contrast Manual, current online chapters](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Contrast-Manual)|
+|57 · 5 · 358 · 365 [S5](radiology.html#S5) p2-31-S5|5 · Unstarred · Tier 3. Positron scan and hybrid computed tomography, detection drawing, preparation, applications and pitfalls. One NTRUHS I SAQ, September 2020, hybrid imaging.|SRB 6e p 1143 positron imaging. Bailey & Love 28e pp 126 and 1198 nuclear imaging and oncological assessment. [ACR/RSNA PET and CT](https://www.radiologyinfo.org/en/info/pet) · [Korean Society of Nuclear Medicine infection imaging](https://pmc.ncbi.nlm.nih.gov/articles/PMC11772639/) · [EANM tumour imaging version 3.0 (2025)](https://www.sciencedirect.com/science/article/pii/S3051292125000065) · [IAEA PET instrumentation](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1642web-16821314.pdf) · [Cambridge University Hospitals preparation](https://www.cuh.nhs.uk/our-services/imaging-radiology/pet-ct/)|
+|58 · 6 · 359 · 366 [S6](radiology.html#S6) p2-31-S6|6 · Unstarred · Tier 3. Duplex principle and applications including venous reflux mapping and spectral tracing. One KNRUHS I VSAQ, April 2026, venous Doppler in varicose veins. No separate generic sitting.|SRB 6e pp 224–225 venous assessment and p 1140 Doppler. Bailey & Love 28e pp 121–122 Doppler and pp 1038–1039 venous disease. [ACR/RSNA ultrasound](https://www.radiologyinfo.org/en/info/genus) · [NICE CG168](https://www.nice.org.uk/guidance/cg168/resources/varicose-veins-diagnosis-and-management-pdf-35109698485957) · [SVS/AVF/AVLS 2023 Part II](https://pmc.ncbi.nlm.nih.gov/articles/PMC11523430/) · [Venous thrombosis diagnosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC6142443/) · [Superficial vein assessment](https://pmc.ncbi.nlm.nih.gov/articles/PMC8175108/)|
+
+**MCQ only · S2** — May 2024 supplementary KNRUHS I, head trauma imaging criteria. Example for a separate fact view, not an inferred exam key. At age 16 or above after head injury, a post-traumatic seizure warrants head computed tomography within one hour of identifying that risk. [NICE NG232 recommendation 1.5.8, 2023](https://www.nice.org.uk/guidance/ng232/resources/head-injury-assessment-and-early-management-pdf-66143892774085). No new route or written credit.
+
+### Chapter 54 verification
+
+- Baseline f345e52079b0596a98473f4b77309e32f8488c8f → bcbaff1518a249f4adca421cebf838fce8c93750. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model f1d8951a7e73313614019ab9a856e42531d015ab with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 d1a32ca898046c99d92fa9b462773f1acfb9fd29a863d70b89f3380011a6ebce → 666febaa3db006c8f12fb5a75be03463a811fb62fd09663291c887ca2266ed27.
+- Both books checked per topic. SRB 224–225, 626, 648, 675 and 1079 at PDF 236–237, 638, 660, 687 and 1091. SRB 1138–1143 at PDF 1150–1155. The opener and blurred 1143 folio were located by sequence between visible 1137/1139 and 1142/1145 respectively. Bailey 121–126, 156, 160, 362, 1038–1039, 1198, 1249 and 1252 checked at PDF 142–147, 177, 181, 383, 1059–1060, 1219, 1270 and 1273. Use current device-specific magnetic resonance conditions, avoid blanket implant exclusions. Faculty to confirm local contrast, endoscopy prophylaxis, drainage and tracer policies. No device approval, drug dosing protocol or rights clearance implied.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- `bash test.sh` results above. `node check55.cjs` compared parsed bodies, references, category assets, IDs, digests, order, links and unchanged chapters. Index identical. Six editorial 7 values replace generic 6–7, with seven core sections and 16 strong spans retained. `python vis55.py` found no long or multiple-sentence bullet flags and no nine-word matches against the legacy chapter and bounded book extracts after revision. Checked three separate SVG renders and text reflow at 320 px. No clipping seen.
+- Stored highlights and ink may shift with changed text. Verify annotation migration, stylus, phone, tablet, Android, adjustable type, handwriting, Liquid Glass and both themes before release. No integration, device or deployment verification.
 
 ## Oncology · Part B · chapter 53 · PDF 57 · first pass complete 5/5
 
@@ -1437,10 +1463,10 @@ The anchor links join to the permanent register below for reader position, group
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
 |dev/reader-login|32dd4d6c6257cf4df44334f56e418d089e596b1b|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through oncology have 72 later replacements outside this pin.|
+|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through radiology have 78 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|8da6c1c88b35569bdbeb236c207da2a36b0a4f3c|Markup and tracking example only. Newer checkpoint reports 197 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|f1d8951a7e73313614019ab9a856e42531d015ab|Markup and tracking example only. Newer checkpoint reports 199 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1553,7 +1579,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |28|[orthomisc.html](orthomisc.html)|324–341|0/18/0|18|3|18|51 / 55–56|
 |29|[anaesthesia.html](anaesthesia.html)|342–348|0/7/0|7|1|7|52 / 56|
 |30|[oncology.html](oncology.html)|349–353|0/5/0|5|2|5|53 / 57|
-|31|[radiology.html](radiology.html)|354–359|0/6/0|6|2|0|54 / 57|
+|31|[radiology.html](radiology.html)|354–359|0/6/0|6|2|6|54 / 57–58|
 |32|[aetcom.html](aetcom.html)|360–367|0/4/4|8|0|0|App practice after 54|
 
 ## Permanent entry register
@@ -2076,12 +2102,12 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|354|1|1|S1|p2-31-S1|2ab8aabf02db97ac|SAQ|6–7|—|P|
-|355|2|2|S2|p2-31-S2|304ba6543c58c9c0|SAQ|6–7|—|P|
-|356|3|3|S3|p2-31-S3|a06bbe86a984fd55|SAQ|6–7|—|P|
-|357|4|4|S4|p2-31-S4|78ce3ac8d16017e8|SAQ|6–7|—|P|
-|358|5|5|S5|p2-31-S5|fa71684882fe1c3d|SAQ|6–7|—|P|
-|359|6|6|S6|p2-31-S6|00c2e679e36bea7a|SAQ|6–7|—|P|
+|354|1|1|S1|p2-31-S1|2ab8aabf02db97ac|SAQ|7|57 / 1 / 1|D|
+|355|2|2|S2|p2-31-S2|304ba6543c58c9c0|SAQ|7|57 / 2 / 2|D|
+|356|3|3|S3|p2-31-S3|a06bbe86a984fd55|SAQ|7|57 / 3 / 3|D|
+|357|4|4|S4|p2-31-S4|78ce3ac8d16017e8|SAQ|7|57 / 4 / 4|D|
+|358|5|5|S5|p2-31-S5|fa71684882fe1c3d|SAQ|7|57 / 5 / 5|D|
+|359|6|6|S6|p2-31-S6|00c2e679e36bea7a|SAQ|7|58 / 6 / 6|D|
 
 ### 32 · aetcom.html
 
