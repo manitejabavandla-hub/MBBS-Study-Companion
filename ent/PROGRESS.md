@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-44/60 draft chapters complete, 45 partial 2/7. 224/317 theory (11 L, 2 LS, 88 S, 120 V, 3 mixed LSV), 93 remaining. 9/9 facts, 233/326 covered, 14 SVG. Next 45 S3 functions of larynx PDF36.
+44/60 draft chapters complete, 45 partial 3/7. 225/317 theory (11 L, 2 LS, 89 S, 120 V, 3 mixed LSV), 92 remaining. 9/9 facts, 234/326 covered, 14 SVG. Next 45 S4 laryngotracheal trauma PDF36.
+
+## 3 Jan 2027 • 45 ent-larynx-anatomy 3/7
+280a076d5f6c603c4710abbe09f05e785b7a637d → 498cff99d03ce432d9e777f3d68ff347d09ae556 HTML read back identical (+1 S, +0 SVG).
+- ent-larynx-functions S3 HAQ (3) PDF36 T3 *** inferred 7. Checklist KNRUHS Apr 2026 Suppl Part I component only, cluster ×1 named ×0, original paper unverified. Dhingra 7 ch56 Physiology of larynx printed 323/PDF338, Logan Turner 11 ch17 Anatomy of the larynx and pharynx printed 150–151/PDF171–172. [StatPearls larynx](https://www.ncbi.nlm.nih.gov/books/NBK538202/) checked 3 Jan 2027. Physiology, no treatment guideline applicable.
+- Academic self-check 1/1 four functions, cough sequence and pitch. Second pass 1/1 scope, safety and independent wording. Faculty and commercial rights review pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage historical 08ca93d 15, release 3a0c8d5 167, baseline 224 → 225. Earlier chapters and both prior questions deep equal, 270 unique IDs, 45 reference blocks, fragment links resolved. node --test app/ent.test.cjs 4/4 before and after. Append only, no annotation shift expected. No new category. Narrow views, clipping, external link audit and live routes untested. Release inventory and pin pending. Root and ent AGENTS.md and root HANDOVER.md 404.
 
 ## 2 Jan 2027 • 45 ent-larynx-anatomy 2/7
 cfa2c19046ab70f2cf06bcadd7ae4e0dca45b888 → 73744d2226dbab4f212ececd9a128e8fbd92ad5e HTML read back identical (+1 S, +0 SVG).
