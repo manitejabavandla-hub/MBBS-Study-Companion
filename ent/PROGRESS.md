@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-39/60 draft chapters complete. 197/317 theory (9 L, 2 LS, 73 S, 110 V, 3 mixed LSV), 120 remaining. 7/9 facts, 204/326 covered, 14 SVG. Next 40 Acute and chronic pharyngitis PDF 32 V1 tonsillar keratosis T3 (component only).
+40/60 draft chapters complete. 199/317 theory (9 L, 2 LS, 73 S, 112 V, 3 mixed LSV), 118 remaining. 7/9 facts, 206/326 covered, 14 SVG. Next 41 Acute and chronic tonsillitis PDF 33 S1 palatine tonsil anatomy (component).
+
+## 2 Jan 2027 • 40 ent-pharyngitis complete 2/2
+Base 8da6c1c88b35569bdbeb236c207da2a36b0a4f3c → 317f7a4a5ee16b11acb65b3de84837ec3fd8d161 HTML read back exactly. +2 V, no new facts or diagrams. HAQ (3) PDF32 V1 and V2 each T3, inferred 3 marks. One shared NTRUHS Jul/Aug 2017 chronic pharyngitis treatment event, zero standalone mentions, checklist only. No original paper verified.
+- V1 ent-tonsillar-keratosis. D7 ch50 Keratosis pharyngis printed 289/PDF304. LT11 ch56 crypt anatomy and tonsilloliths 533/554 and 535/556. [NHS London 2025 referral tips](https://www.england.nhs.uk/london/wp-content/uploads/sites/8/2025/08/Top-Tips-Suspected-HN-Cancer-Referrals.pdf) for unilateral pain and otalgia.
+- V2 ent-keratosis-pharyngis. D7 ch50 same section 289/304 for sites, course and reassurance. LT11 Investigation of pharyngeal disease 160/181 and ch56 533/554 for occult lesions and anatomy. [NHS London 2025 referral tips](https://www.england.nhs.uk/london/wp-content/uploads/sites/8/2025/08/Top-Tips-Suspected-HN-Cancer-Referrals.pdf) for neck lump. LT contextual only for both, no specific Indian guidance verified.
+- Two clinical self-reviews covering infection, debris, natural history and red flags. Two expression/rights checks including Python normalised ten-word comparison against both books (zero matches). Faculty and commercial clearance pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage and fixture-font compile 08ca93d 15, release 3a0c8d5 167, base 197 → 199. Prior 39 deeply equal, 239 unique IDs, internal links resolved, both VSAQ IDs and marks matched. node --test app/ent.test.cjs 4/4 twice. No importer change or annotation shift expected. Both roots AGENTS.md and HANDOVER.md plus ent/AGENTS.md returned 404. chromium --version missing /usr/lib/chromium/chromium. Narrow views, clipping, older external links and full release untested.
 
 ## 2 Jan 2027 • 39 ent-nasopharynx-tumours complete 4/4
 Base 22a642d2cf54053ebd81ae9a6bbde36c910de314 → L1/S1 c6d0139daa5ac215faa74d9a2c2aa71d29c1e51e → S2/VA1 082a315a215450936204e8aa8b1f4a9f1535eda7. Both HTML commits read back exactly. +1 L, 2 S, 1 V, no facts or diagrams added. HAQ (3) checklist only, no original papers verified. Marks inferred. Printed/PDF pages below.
