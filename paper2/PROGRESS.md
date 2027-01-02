@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · retrospective in progress · Thyroid 13/13**
+**2 January 2027 · content/surgery-paper-ii · retrospective in progress · Parathyroid and adrenals 6/6**
+
+[Content e7645d01e2f13cfd0472238c347b0ef61d64760a](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/e7645d01e2f13cfd0472238c347b0ef61d64760a) follows ledger d8030a328e08c59b072e1c2a5593cc2e87005373.
 
 [Content b3c5415d03403883510ec3a384ede1c1ea82b26c](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/b3c5415d03403883510ec3a384ede1c1ea82b26c) follows ledger b019b5d6a186f9a9990ca5adb320251edbef4299.
 
@@ -127,22 +129,43 @@ AI-assisted student revision notes — faculty review pending
 |Measure|Legacy baseline|Retrospective batch|Current total|
 |---|---:|---:|---:|
 |Chapters|32|1 complete|32 of 32 first pass|
-|Imported entries|367|8 reviewed|374 of 374|
-|Distinct indexed targets|363|8|363 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 8 / 0|18 / 343 / 13|
+|Imported entries|367|6 reviewed|374 of 374|
+|Distinct indexed targets|363|6|363 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 6 / 0|18 / 343 / 13|
 |Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
 |Answer SVGs|132|0 added, 2 retained in batch|155|
-|Classification trees / flow blocks|240 / 214|1 added / 0 added|186 / 99|
+|Classification trees / flow blocks|240 / 214|0 added / 0 added|186 / 99|
 |Tables|0|1 revised|35|
 |Imported chapter reference sections|32|1 updated|374 answers mapped across 32 chapters|
 
-**Remaining** — First pass complete with zero legacy answers in each group. Retrospective 13/374 (2 LAQ, 11 SAQ, 0 VSAQ by route), 361 remain (16/332/13). Last fully reviewed chapter [Thyroid](thyroid.html), 1/32 complete, 31 remaining. All 36 shared Paper I routes checked separately. Final developer handover open.
+**Remaining** — First pass complete with zero legacy answers in each group. Retrospective 19/374 (2 LAQ, 17 SAQ, 0 VSAQ by route), 355 remain (16/326/13). Last fully reviewed chapter [Parathyroid and adrenals](parathyroid.html), 2/32 complete, 30 remaining. All 36 shared Paper I routes checked separately. Final developer handover open.
 
 **Last completed chapter (first pass)** — [AETCOM](aetcom.html) 8/8. Earlier chapters include [radiology](radiology.html) 6/6, [oncology](oncology.html) 5/5, [anaesthesia](anaesthesia.html) 7/7, [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — [Parathyroid S1](parathyroid.html#S1), chapter 25 PDF 26 position 1, p2-02-S1, index 14 and local reader 1, SAQ 7. Check hyperparathyroidism forms, primary work-up, operative indications, selection and follow-up. Retain the breast staging hold.
+**Next** — [Breast L1](breast.html#L1), chapter 26 PDF 26 position 1, p2-03-L1, index 20 and local reader 1, LAQ 15. Verify the breast staging transition against current official guidance before revising anatomy, classification, risk, pathology, features, staging, treatment and prognosis. Keep the existing staging release hold until resolved.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Independent retrospective · 04 · parathyroid and adrenal surgery complete
+
+Chapter 25 PDF 26. All six primary routes reviewed, SAQ 7 study targets with distinct three-mark cores. No printed split, additional vignette, CQ or OR inferred. Positions below are source / global index / local reader. The existing source concordance retains individual university and session associations. Index 303 continues to reuse S1, while p2-25-S4 remains separate for its own retrospective. No changes to either route.
+
+|Position · UID|Evidence and corrections|SRB 6e ch 7 · Bailey & Love 28e ch 55–57 · clinical sources (printed pages then PDF)|
+|---|---|---|
+|1 / 14 / 1 [p2-02-S1](parathyroid.html#S1)|★★★ T2. Aug 2015 and Sep 2020 adenoma plus Jan 2020 crisis and recurrence components. Reviewed mechanisms, family mimic, surgical criteria and surveillance. Localise only after deciding on surgery.|490–495 (502–507) · 874–878 (895–899), 880–883 (901–904), 885–886 (906–907) · [Fifth Workshop 2022](https://doi.org/10.1002/jbmr.4677) · [2023 criteria summary](https://pmc.ncbi.nlm.nih.gov/articles/PMC10515122/) · [PARAT 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8789028/) · [KDIGO 2017 §4.2](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2017-CKD-MBD-Guideline.pdf)|
+|2 / 15 / 2 [p2-02-S2](parathyroid.html#S2)|Unstarred T2. Jan 2020 VSAQ, Jun 2025 supplementary SAQ. Separated MEN4, family testing, preventive thyroid surgery and adrenal priority.|496 (508) · 882 (903), 899–900 (920–921) · [MEN1 surveillance 2025](https://doi.org/10.1158/1078-0432.CCR-24-3860) · [NCI MEN2](https://www.cancer.gov/publications/pdq/information-summaries/genetics/men2-hp-pdq) · [GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1257/) · [AACE MEN1 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12507346/) · [GeneReviews MEN4](https://www.ncbi.nlm.nih.gov/sites/books/NBK594826/)|
+|3 / 16 / 3 [p2-02-S3](parathyroid.html#S3)|★★★★ T2. Sep 2020 and Apr 2026 VSAQ. May 2024 supplementary MCQ remains separate. Distinguished hypertensive crisis from elective preparation, alpha before beta, venous anatomy and postoperative monitoring.|502–503 (514–515) · 889 (910), 899–902 (920–923), 904 (925) · [Endocrine Society 2014](https://doi.org/10.1210/jc.2014-1498) · [Japan Endocrine Society 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/)|
+|4A / 17 / 4 [p2-02-S4A](parathyroid.html#S4A)|★★★ T2 combined. May 2022 VSAQ. Separated signs, adult indication, intravenous gluconate strength, dilution, duration, monitoring and dialysis restriction.|497–498 (509–510) · 866 (887), 881 (902) · [Society for Endocrinology 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5314808/) · [2019 dosing addendum](https://pubmed.ncbi.nlm.nih.gov/32022081/)|
+|4B / 18 / 5 [p2-02-S4B](parathyroid.html#S4B)|Same group. Jan 2020 SAQ shared with row 1. Restored urgency below the numeric threshold if symptomatic. No routine forced diuresis. Calcitonin time limit applies to severe malignant hypercalcaemia.|490–493 (502–505) · 876 (897) · [Society for Endocrinology 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5314807/) · [Endocrine Society 2022 recommendation 3](https://www.endocrine.org/clinical-practice-guidelines/hypercalcemia)|
+|5 / 19 / 6 [p2-02-S5](parathyroid.html#S5)|Unstarred, no verified sitting. Paired symptoms with findings. Separate exogenous steroid taper from endogenous localisation, surgery and adrenal replacement.|500 (512) · 893–894 (914–915) · [testing 2008](https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome) · [treatment 2015](https://www.endocrine.org/clinical-practice-guidelines/treatment-of-cushing-syndrome) · [joint withdrawal guidance 2024](https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency) · [Petrosal sampling consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC13138407/)|
+
+- Baseline b3c5415d03403883510ec3a384ede1c1ea82b26c → d8030a328e08c59b072e1c2a5593cc2e87005373. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model eab4bf8ad6cad16c2f00dfb8134b155d0d022e8f with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Firebase b73e5d3be593abb945d00b5c95d2737ae91478a5, audit findings 5a7e4723a8922b6a149eea32ab55a62ead2a2808. Historical first-pass figures below remain dated to their batches.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 e24640556db71d0f84cc95a2c7225d0c678f538f5494785fbacde330eff8d748 → e5412e8055a247e04310618594ce60c5f67a358d49848049da72853618333901.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- Matched 34 remote baseline files. Checked SRB 497 visually. Scratch `node review60.cjs` compared all unchanged chapters, parsed metadata, grouped assets, references, anchors and safety of markup. Six cores, 25 strong spans, two retained SVGs, four trees, two flows and one revised comparison table. `node inventory56.cjs` found 374 unique UIDs, no mismatches in digests, marks, categories or order, 367 working links to 363 targets and 36 shared Paper I routes.
+- `python -W ignore vis60.py` laid out text at width 320 (rightmost word below 278), checked parent and nested list items separately and rendered both SVGs at 320 px. No multi-sentence or over-97-character points flagged. No exact nine-word matches flagged against bounded textbook text. Limited screening only. Preserve prior ink and highlight versions across layout changes. Actual devices, Liquid Glass, Android, handwriting, themes, text scaling and stylus remain untested.
+- Each row passed isolated technical checks. AI-assisted student revision notes — faculty review pending, especially thresholds, emergency administration and operative selection. Commercial rights review remains separate and open. No integration, release, deployment or final handover.
 
 ## Independent retrospective · 03 · thyroid complete
 
@@ -1553,7 +1576,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through AETCOM have 86 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|a0ca2ee2be47af11057dc1b5a9be136bda81fdce|Markup and tracking example only. Newer checkpoint reports 204 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|eab4bf8ad6cad16c2f00dfb8134b155d0d022e8f|Markup and tracking example only. Newer checkpoint reports 207 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
