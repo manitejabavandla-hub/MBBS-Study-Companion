@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · Regional disorders · S1–S10**
+**2 January 2027 · content/surgery-paper-ii · Miscellaneous orthopaedics · S1–S3B**
+
+[Content 82af80d031e536418f5e195597ff14490f1926ba](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/82af80d031e536418f5e195597ff14490f1926ba) follows ledger 449a52b14706b2397fb83051bed151719ccb0842.
 
 [Content 59ae0db552b05448c18a4271abc263b216578478](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/59ae0db552b05448c18a4271abc263b216578478) follows ledger dbde88da4fc0786d61245c1150855321d95ffdb6.
 
@@ -108,23 +110,46 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|27 of 32|
-|Imported entries|367|11 replacements|330 of 374|
-|Distinct indexed targets|363|11|319 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 11 / 0|18 / 303 / 9|
+|Chapters|32|0|27 of 32|
+|Imported entries|367|7 replacements|337 of 374|
+|Distinct indexed targets|363|7|326 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 7 / 0|18 / 310 / 9|
 |Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
-|Answer SVGs|132|3 new drawings|142|
-|Classification trees / flow blocks|240 / 214|6 / 3|164 / 78|
-|Tables|0|1|30|
-|Imported chapter reference sections|32|1 updated|330 answers mapped across 27 chapters|
+|Answer SVGs|132|2 new drawings|144|
+|Classification trees / flow blocks|240 / 214|6 / 2|170 / 80|
+|Tables|0|1|31|
+|Imported chapter reference sections|32|1 updated|337 answers mapped across 27 chapters and part of chapter 51|
 
-**Remaining** — 5 unfinished chapters, 44 primary reader entries (0/40/4). The 330 drafts include 319 distinct indexed destinations, seven unindexed additions and all four local reuse entries. Final source count awaits reconciliation. The 33 shared urology entries remain outside the Paper II importer count.
+**Remaining** — 5 unfinished chapters, 37 primary reader entries (0/33/4). The 337 drafts include 326 distinct indexed destinations, seven unindexed additions and all four local reuse entries. Final source count awaits reconciliation. The 33 shared urology entries remain outside the Paper II importer count.
 
 **Last completed chapter** — [Regional disorders](regional.html) 11/11. Earlier chapters include [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 51 PDF 55 [Autonomous bladder](orthomisc.html#S1), p2-28-S1, index 324, reader 331, local 1. Distinguish this prompt from related bladder questions and check the subsequent A/B items.
+**Next** — Chapter 51 PDF 55 [Management of residual post-polio paralysis in a 12-year-old](orthomisc.html#S4), p2-28-S4, index 331, reader 338, local 8. Then separate S5A and S5B. Eleven legacy entries remain here.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Miscellaneous orthopaedics · chapter 51 · PDF 55 · first pass 7/18
+
+Seven primary entries in combined short-answer order. S1, S2A–D and S3A–B are unstarred, without case, CQ, OR or printed numbers of marks. Seven denotes editorial SAQ depth with three-mark cores. Appearances refer to the available 2015–26 set. Each entry passed scope, technical and safety checks. Independent retrospective review, faculty review and commercial rights assessment remain pending for each.
+
+|PDF · local · index · reader · route and UID|Source number, requirements and appearances|Sections and guidance checked 2 January 2027|
+|---|---|---|
+|55 · 1 · 324 · 331 [S1](orthomisc.html#S1) p2-28-S1|1 Autonomous bladder. Reflex arc, contrast with automatic bladder, acute retention and renal protection. No confirmed sitting. A passing reference to neurogenic causes under retention does not create another occurrence or a shared Paper I answer.|SRB 6e p 1028 neurogenic bladder. Bailey & Love 28e pp 1505, 1507 detrusor function and impaired emptying. [EAU Neuro-urology online guideline](https://uroweb.org/guidelines/neuro-urology/chapter/the-guideline) · [MSD neurogenic bladder](https://www.msdmanuals.com/professional/genitourinary-disorders/voiding-disorders/neurogenic-bladder) · [NICE NG127 recommendation 1.7.3](https://www.nice.org.uk/guidance/ng127/resources/suspected-neurological-conditions-recognition-and-referral-pdf-66141663923653)|
+|55 · 2 · 325 · 332 [S2A](orthomisc.html#S2A) p2-28-S2A|2A Spondylosis. Disc degeneration, root versus cord findings and urgent referral. No confirmed sitting.|SRB 6e p 1094 cervical differential. Bailey & Love 28e pp 512–514 cervical and lumbar degeneration. [NHS cervical spondylosis](https://www.nhs.uk/conditions/cervical-spondylosis/) · [Degenerative cervical myelopathy guideline 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5684840/) · [NICE NG127 recommendation 1.7.3](https://www.nice.org.uk/guidance/ng127/resources/suspected-neurological-conditions-recognition-and-referral-pdf-66141663923653)|
+|55 · 3 · 326 · 333 [S2B](orthomisc.html#S2B) p2-28-S2B|2B Spondylolysis. Pars stress injury, imaging choices and return to sport. No confirmed sitting.|Bailey & Love 28e pp 515–516, 630 pars stress injury. SRB 6e p 1093 lumbar differential only. [Paediatric spinal imaging review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7964168/) · [Youth athlete rehabilitation review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7134351/) · [Pars repair review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13528748/) · [Historical radiographic sign](https://pmc.ncbi.nlm.nih.gov/articles/PMC2843565/)|
+|55 · 4 · 327 · 334 [S2C](orthomisc.html#S2C) p2-28-S2C|2C Spondylolisthesis. Causes, slip measurement, Meyerding grades and management by symptoms and stability. No confirmed sitting.|SRB 6e p 1093 lumbar differential. Bailey & Love 28e pp 515–517, 630 vertebral slip. [NHS spondylolisthesis](https://www.nhs.uk/conditions/spondylolisthesis/) · [Meyerding classification review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7170696/) · [NICE NG127 recommendation 1.7.3](https://www.nice.org.uk/guidance/ng127/resources/suspected-neurological-conditions-recognition-and-referral-pdf-66141663923653)|
+|55 · 5 · 328 · 335 [S2D](orthomisc.html#S2D) p2-28-S2D|2D Scoliosis. Structural versus flexible curves, examination, Cobb measurement and adolescent care. No confirmed sitting.|SRB 6e p 1093 postural sign in disc disease only. Bailey & Love 28e pp 520–522, 630 curve assessment and care. [Scoliosis Research Society assessment](https://www.srs.org/Patients/Conditions/Scoliosis) · [Scoliosis Research Society treatment guidance](https://www.srs.org/Patients/Diagnosis-And-Treatment) · [Adolescent curve review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12579992/)|
+|55 · 6 · 329 · 336 [S3A](orthomisc.html#S3A) p2-28-S3A|3A Spina bifida aperta. T2 shared cluster. Feb 2025 KNRUHS II SAQ on spina bifida broadly. Open forms, associated defects and immediate protection. No separate aperta-only year inferred.|SRB 6e pp 1091–1093 spinal dysraphism. Bailey & Love 28e pp 522–523 open spinal defects. [Orphanet dysraphism nomenclature 2025](https://pmc.ncbi.nlm.nih.gov/articles/pmid/40629359/) · [Spina Bifida Association neurosurgery 2024](https://www.spinabifidaassociation.org/wp-content/uploads/2025/08/NeurosurgeryJan2024.docx.pdf) · [Bristol neonatal pathway](https://www.uhbw.nhs.uk/assets/1/24-249_spina_bifida_redacted.pdf) · [India NHM RBSK newborn screening §7.1](https://nhm.gov.in/New-Update-2022-24/CH-Programmes/RBSK-Resource-Materials/RBSK-Comprehensive-Newborn-Screening.pdf#page=37)|
+|55 · 7 · 330 · 337 [S3B](orthomisc.html#S3B) p2-28-S3B|3B Meningomyelocele. T2 shared cluster. Jul 2016 NTRUHS I VSAQ. Neonatal examination, wound protection, closure and follow-up. Two sittings across 3A/B. Aggregate format labels provide no additional dated LAQ.|SRB 6e pp 1091–1093 spina bifida. Bailey & Love 28e pp 522–523, 1494 spinal dysraphism and bladder dysfunction. [Spina Bifida Association neurosurgery 2024](https://www.spinabifidaassociation.org/wp-content/uploads/2025/08/NeurosurgeryJan2024.docx.pdf) · [Bristol neonatal pathway](https://www.uhbw.nhs.uk/assets/1/24-249_spina_bifida_redacted.pdf) · [Spina Bifida Association urology](https://www.spinabifidaassociation.org/wp-content/uploads/Urology-Guidelines.pdf) · [India NHM RBSK newborn screening §7.1](https://nhm.gov.in/New-Update-2022-24/CH-Programmes/RBSK-Resource-Materials/RBSK-Comprehensive-Newborn-Screening.pdf#page=37)|
+
+### Chapter 51 verification · S1–S3B
+
+- Baseline 59ae0db552b05448c18a4271abc263b216578478 → 449a52b14706b2397fb83051bed151719ccb0842. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model c84ada69e72b4f0a655bc579aae10b9a968ee763 with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 46d3f778f1e6ad522627308e3c66dda51761eeadc3100eff256364dcd83aabe7 → 361de922a57c91be311a6e6c1e635caf380fc65ef7dc33d8adc1f5912535bc9a.
+- SRB printed 1028 visually confirmed despite OCR 1128. SRB has limited spinal differential coverage and no dedicated pars section located. Use Bailey and the cited reviews for S2. Cobb definition follows Bailey p 520. Brace and operative ranges are approximate for growing adolescents. S3 uses open neural tissue to distinguish lesions and the Indian newborn screening pathway for protection. Confirm local neonatal antibiotics and referral pathways with faculty. No empirical drug regimen included. Audit concerns about protocol wording and rights remain open.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- `node check51.cjs` compared sources, parsePage, compile, group assets and references. All other chapters and eleven remaining articles unchanged. Order, IDs, digests, titles and internal links stable. Index byte-identical. Editorial 7 replaces generic 6–7 in these seven entries. Seven cores and 18 strong spans retained. `python vis51.py` checked length, nine-word sequences against legacy and bounded textbook text (zero matches) and 320-wide reflow. Two SVGs inspected separately at width 320 without visible clipping. Adjusted posterior arch leader.
+- Stored highlights and ink may shift with changed text. Verify annotation migration, stylus, phone, tablet, Android, adjustable type, handwriting, Liquid Glass and both themes before release. No integration, device or deployment verification.
 
 ## Regional disorders · chapter 50 · PDF 54 · written first pass complete 11/11
 
@@ -1331,10 +1356,10 @@ The anchor links join to the permanent register below for reader position, group
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
 |dev/reader-login|32dd4d6c6257cf4df44334f56e418d089e596b1b|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through regional disorders have 42 later replacements outside this pin.|
+|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through regional disorders plus orthomisc S1–S3B have 49 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|4195541abcbb4e41ba32cf45a570d0e29a077073|Markup and tracking example only. Newer checkpoint reports 185 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|c84ada69e72b4f0a655bc579aae10b9a968ee763|Markup and tracking example only. Newer checkpoint reports 188 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1444,7 +1469,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |25|[metabolic.html](metabolic.html)|300–304|0/5/0|4|2|5|48 / 53|
 |26|[amputations.html](amputations.html)|305–312|0/8/0|8|2|8|49 / 53–54|
 |27|[regional.html](regional.html)|313–323|0/11/0|11|2|11|50 / 54|
-|28|[orthomisc.html](orthomisc.html)|324–341|0/18/0|18|3|0|51 / 55|
+|28|[orthomisc.html](orthomisc.html)|324–341|0/18/0|18|3|7|51 / 55|
 |29|[anaesthesia.html](anaesthesia.html)|342–348|0/7/0|7|1|0|52 / 56|
 |30|[oncology.html](oncology.html)|349–353|0/5/0|5|2|0|53 / 57|
 |31|[radiology.html](radiology.html)|354–359|0/6/0|6|2|0|54 / 57|
@@ -1925,13 +1950,13 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|324|1|1|S1|p2-28-S1|3d6579d577b41096|SAQ|6–7|—|P|
-|325|2|2|S2A|p2-28-S2A|3766ce1a8e003eac|SAQ|6–7|—|P|
-|326|3|3|S2B|p2-28-S2B|4b9f56777d61874c|SAQ|6–7|—|P|
-|327|4|4|S2C|p2-28-S2C|ad40453077c4a469|SAQ|6–7|—|P|
-|328|5|5|S2D|p2-28-S2D|0301033bf88f2a8c|SAQ|6–7|—|P|
-|329|6|6|S3A|p2-28-S3A|d002121e4e776a1d|SAQ|6–7|—|P|
-|330|7|7|S3B|p2-28-S3B|1850434ff031699d|SAQ|6–7|—|P|
+|324|1|1|S1|p2-28-S1|3d6579d577b41096|SAQ|7|55 / 1 / 1|D|
+|325|2|2|S2A|p2-28-S2A|3766ce1a8e003eac|SAQ|7|55 / 2 / 2A|D|
+|326|3|3|S2B|p2-28-S2B|4b9f56777d61874c|SAQ|7|55 / 3 / 2B|D|
+|327|4|4|S2C|p2-28-S2C|ad40453077c4a469|SAQ|7|55 / 4 / 2C|D|
+|328|5|5|S2D|p2-28-S2D|0301033bf88f2a8c|SAQ|7|55 / 5 / 2D|D|
+|329|6|6|S3A|p2-28-S3A|d002121e4e776a1d|SAQ|7|55 / 6 / 3A|D|
+|330|7|7|S3B|p2-28-S3B|1850434ff031699d|SAQ|7|55 / 7 / 3B|D|
 |331|8|8|S4|p2-28-S4|b2b90b2a5bcbea30|SAQ|6–7|—|P|
 |332|9|9|S5A|p2-28-S5A|767701656ec76fec|SAQ|6–7|—|P|
 |333|10|10|S5B|p2-28-S5B|4e0c6cb285fce9d4|SAQ|6–7|—|P|
