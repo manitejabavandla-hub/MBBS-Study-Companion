@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-41/60 draft chapters complete. 207/317 theory (9 L, 2 LS, 78 S, 115 V, 3 mixed LSV), 110 remaining. 8/9 facts, 215/326 covered, 14 SVG. Next 42 L1 PDF34 trismus causes and quinsy.
+41/60 draft chapters complete, 42 partial (1/12). 208/317 theory (10 L, 2 LS, 78 S, 115 V, 3 mixed LSV), 109 remaining. 8/9 facts, 216/326 covered, 14 SVG. Next 42 L2 PDF34 retropharyngeal space anatomy and abscess.
+
+## 2 Jan 2027 • 42 ent-head-neck-space-infections
+eab4bf8ad6cad16c2f00dfb8134b155d0d022e8f → 8b32a7afabe6bea9674db10725cdbe143eec08bc HTML exact readback. +1 LAQ ent-trismus-quinsy, inferred 15, no diagrams or facts added. HAQ (3) PDF34 L1 T1. Quinsy SAQ overlap S2, checklist only NTRUHS Aug 2015, Feb 2016 and KNRUHS Jan 2024, Jun 2025 suppl. Abcess / Quincy variants. Trismus also Clinical Methods.
+- L1 printed/PDF Dhingra 7 ch52 quinsy 298–299/313–314, Logan Turner 11 pharyngeal infections 177–178/198–199 and ch31 deep neck management 285–286/306–307. [AFP 2017 drainage and review](https://www.aafp.org/pubs/afp/issues/2017/0415/p501.html), [RCH Oct 2024 paediatric sore throat](https://www.rch.org.au/clinicalguide/guideline_index/sore_throat/). Indian protocol and local susceptibility unverified.
+- Medical self-review 1 anatomy and clinical scope, 2 airway, drainage and follow-up. Originality 1 independent structure, 2 wording and Python ten-word comparison against both books zero matches. Faculty and commercial rights review pending.
+- dev/reader-login 32dd4d6c6257cf4df44334f56e418d089e596b1b isolated node parsePage historical 08ca93d 15, pin 3a0c8d5 167, base 207 → 208. First 41 chapters deep equal including markup, references and order. 250 unique IDs, local links resolved, 42 reference sections, marks 15. node --test app/ent.test.cjs 4/4 twice (fixtures). No prior annotation shift expected or new category. Chromium executable missing /usr/lib/chromium/chromium, clipping and narrow views untested. Root AGENTS.md and HANDOVER.md 404. Full external link audit, developer inventory and release pin pending.
 
 ## 2 Jan 2027 • 41 ent-tonsillitis complete
 a0ca2ee2be47af11057dc1b5a9be136bda81fdce → 6de98388f3a34620c10b14e4f5deb62b5fa899dd HTML verified by exact readback. HAQ (3) PDF33, +3 separate VSAQs inferred 3 each, no new facts or diagrams. Years from checklist only. Dhingra 7 ch51 and Logan Turner 11 pages below printed/PDF.
