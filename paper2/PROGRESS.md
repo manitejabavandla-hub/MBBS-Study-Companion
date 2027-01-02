@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · AETCOM · first pass complete · retrospective pending**
+**2 January 2027 · content/surgery-paper-ii · retrospective in progress · Thyroid 2/13**
+
+[Content be15eb07cedb682c272d38100c8c7bd55b28eb23](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/be15eb07cedb682c272d38100c8c7bd55b28eb23) follows first-pass ledger ed3e319584793342d0ac81d7e800e1467cf7d05a.
 
 [Content 963e6f66dd9ecb0696c080987f859d30f24661e5](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/963e6f66dd9ecb0696c080987f859d30f24661e5) follows ledger 5bca3f0cee0adc851dd8bf21b53e3ee6ba246a1c.
 
@@ -118,25 +120,40 @@ AI-assisted student revision notes — faculty review pending
 
 [Thyroid short answers cb01e68c8c1dc082552fa9f6718b2a6b30d1bcaf](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/cb01e68c8c1dc082552fa9f6718b2a6b30d1bcaf) follows ledger dd3781138746344e5f7917226e4a1f175978c8d4. [Essays 927506d046ccbc60b1d2413e1f95b2841bc4e286](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/927506d046ccbc60b1d2413e1f95b2841bc4e286) followed inventory 33cec255285780127ad1148a568943ab81e59531. First pass includes independent drafting and a second factual and safety check of each new answer. The historical [tracker](PAPER2.md) and audit receive no completion credit.
 
-|Measure|Legacy baseline|This batch|Redeveloped to date|
+|Measure|Legacy baseline|Retrospective batch|Current total|
 |---|---:|---:|---:|
-|Chapters|32|1|32 of 32|
-|Imported entries|367|8 replacements|374 of 374|
-|Distinct indexed targets|363|8|363 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 4 / 4|18 / 343 / 13|
+|Chapters|32|0 complete|32 of 32 first pass|
+|Imported entries|367|2 reviewed|374 of 374|
+|Distinct indexed targets|363|2|363 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|2 / 0 / 0|18 / 343 / 13|
 |Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
-|Answer SVGs|132|1 new drawing|154|
-|Classification trees / flow blocks|240 / 214|0 / 4|184 / 99|
-|Tables|0|1|35|
+|Answer SVGs|132|1 revised, 0 added|154|
+|Classification trees / flow blocks|240 / 214|1 added / 0 added|185 / 99|
+|Tables|0|0|35|
 |Imported chapter reference sections|32|1 updated|374 answers mapped across 32 chapters|
 
-**Remaining** — No legacy reader answers remain in the first pass. All 374 drafts in 32 chapters await independent retrospective review, including point length, selective emphasis, stems, evidence, safety and rights. The 33 shared urology destinations are separate. Final developer handover remains open.
+**Remaining** — First pass complete with zero legacy answers in each group. Retrospective 2/374 (2 LAQ, 0 SAQ, 0 VSAQ), 372 remain (16/343/13). No full chapter reviewed yet, 32 remain. All 36 shared Paper I routes checked separately. Final developer handover open.
 
-**Last completed chapter** — [AETCOM](aetcom.html) 8/8. Earlier chapters include [radiology](radiology.html) 6/6, [oncology](oncology.html) 5/5, [anaesthesia](anaesthesia.html) 7/7, [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter (first pass)** — [AETCOM](aetcom.html) 8/8. Earlier chapters include [radiology](radiology.html) 6/6, [oncology](oncology.html) 5/5, [anaesthesia](anaesthesia.html) 7/7, [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Start the independent retrospective with shared chapter 18 PDF 19 position 1, polycystic kidney disease, theory.html#p1-18-saq1, UID p1-ch18-p1-18-saq1, grouped local 3. Reconcile chapters 18–21 and their three A1 gaps read-only. Then review [Thyroid L1](thyroid.html#L1), chapter 24 PDF 25 position 1, p2-01-L1, index and reader 1. Recheck current guidance including the existing breast staging hold before handover.
+**Next** — [Thyroid S1A](thyroid.html#S1A), chapter 24 PDF 25 position 3A, ectopic thyroid including lingual presentation, UID p2-01-S1A, reader and index 3, SAQ 7 with separate three-mark core. Continue 1B and 1C separately. Retain breast staging hold for recheck before handover.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Independent retrospective · 01 · shared routes and thyroid essays
+
+Shared chapters 18–21 reconciled read-only against PDF 19–23 and the pinned import. See the 36-row inventory for actual anchors, UIDs, order, categories, marks and evidence. The earlier three unmatched additions now have primary destinations. Shared answers remain outside the 374.
+
+- [L1](thyroid.html#L1) p2-01-L1 · chapter 24 PDF 25 position 1, index/reader 1, primary LAQ 15. A surgical anatomy, B goitre definition and branching classification, C causes, features, investigations and management with Graves variant. Tier 1, C seven stars. Preserve B four stars as reader metadata only, unconfirmed in source text. Jan 2017 NTRUHS and May 2022 and Jun 2025 supplementary KNRUHS II essay cluster, no inference of identical subparts. Rechecked SRB 6e ch 6 pp 443–445 anatomy, 450 classification, 458–467 thyrotoxicosis and 481–485 operation. Bailey & Love 28e ch 55 pp 850–852 anatomy, 855 enlargement and 861–866 toxicity and surgery. Clarified nerve injury effects, redrew two leader endpoints, branched hormone sources, separated storm, cardiac and eye warnings. Stable non-pregnant adult monitoring follows Indian six-week intervals until TSH normalises. ETA early 3–4 week review remains a different protocol. Do not extrapolate that schedule to pregnancy or emergencies. [Indian Thyroid Society, Management of Hyperthyroidism in Adults in India (2025), sections 2–5](https://www.indianthyroidsociety.in/assets/img/guidelines/Management_of_Hyperthyroidism%20in%20Adults%20in%20India_Abridged.pdf) · [American Thyroid Association · Hyperthyroidism in pregnancy](https://www.thyroid.org/hyperthyroidism-in-pregnancy/) · [American Thyroid Association · Surgery for Graves disease](https://www.thyroid.org/surgical-management-graves-disease/) · [European Thyroid Association 2018 · Graves disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/) · [American and European Thyroid Associations 2022 · thyroid eye disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC9807259/) · [Endotext · Thyroid Storm](https://www.ncbi.nlm.nih.gov/books/NBK278927/) · [Difficult Airway Society and partner societies 2022 · haematoma after thyroid surgery](https://pmc.ncbi.nlm.nih.gov/articles/PMC9291554/).
+- [L2](thyroid.html#L2) p2-01-L2 · chapter 24 PDF 25 position 2, index/reader 2, primary LAQ 15. Four stars, tier 2. NTRUHS Jul 2016 short and Jan 2019 / Jan 2020 long, pooled topic only. Aetiology, presentation and management of multinodular goitre. Rechecked SRB 6e ch 6 pp 450–453 and 458 nodular and retrosternal goitre, 481–485 surgery. Bailey & Love 28e ch 55 pp 855–859 imaging and sampling, 861–866 autonomy and surgery. Separated airway priorities, functional mapping, risk-directed cytology, operative extent and follow-up. [Indian Thyroid Society, Management of Hyperthyroidism in Adults in India (2025), sections 2–5](https://www.indianthyroidsociety.in/assets/img/guidelines/Management_of_Hyperthyroidism%20in%20Adults%20in%20India_Abridged.pdf) · [European Thyroid Association · Thyroid nodule management (2023), tables and surgical indications](https://doi.org/10.1530/ETJ-23-0067) · [NICE NG145, updated 2023 · thyroid assessment and treatment](https://www.nice.org.uk/guidance/ng145/chapter/Recommendations) · [Difficult Airway Society and partner societies 2022 · haematoma after thyroid surgery](https://pmc.ncbi.nlm.nih.gov/articles/PMC9291554/) · [American Thyroid Association 2025 · preoperative voice assessment in thyroid cancer](https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/) · [American Thyroid Association · postoperative review](https://www.thyroid.org/post-operative-expectations/).
+- Both primary entries reviewed, no new clinical vignettes, CQ labels, splits or OR options inferred. Shortened points and retained treatment exceptions. Prior source concordance and book PDF locators below still apply. AI-assisted student revision notes — faculty review pending. Technical import passed locally. Faculty review of indications and emergency pathways pending. Commercial rights clearance remains separate and outstanding.
+
+- Baseline 963e6f66dd9ecb0696c080987f859d30f24661e5 → ed3e319584793342d0ac81d7e800e1467cf7d05a. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model c0d17d93801f37da9c252aefa8868ea2db817c8f with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Firebase b73e5d3be593abb945d00b5c95d2737ae91478a5, audit findings 5a7e4723a8922b6a149eea32ab55a62ead2a2808. Historical first-pass figures below remain dated to their batches.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 307db4e883eee6cffae08da4f20fc6557e6f1ab16ad9fa28d2d659a9619f71fc → 25c8bcea0d68f4b6b8eec43b2cc8d9078dc91cf010974bc506407e7855a6d435.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- Scratch checks `node review57.cjs` and `node inventory56.cjs` compared grouped assets, references, anchors, order, marks, categories, legacy digests and index. All 374 mapped, zero broken index links. Corrected an unintended S6B wording change before commit. All 11 shorter thyroid entries and other chapters compare unchanged. L1/L2 retained 15 and 8 strong spans respectively. One existing SVG adjusted, one new tree, unchanged flow count.
+- `python -W ignore vis57.py` checked 320-unit text layout (rightmost word below 278), rendered SVG separately at 320 px and flagged no multi-sentence or over-97-character bullets. No exact nine-word matches against bounded book text in this check. This is a limited screen only. No device or production validation. Test phone/tablet, Android, Liquid Glass, themes, handwriting, text scaling and stylus in the reader. Preserve old ink and highlight versions because rewriting changes offsets and layout even with stable IDs. No release, integration or final handover.
 
 ## AETCOM · reader chapter 32 · first pass complete 8/8
 
@@ -1493,7 +1510,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through AETCOM have 86 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|88a08afe8070989e351b1afeb45e273bfba5005e|Markup and tracking example only. Newer checkpoint reports 200 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|c0d17d93801f37da9c252aefa8868ea2db817c8f|Markup and tracking example only. Newer checkpoint reports 201 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1525,50 +1542,50 @@ The index generator resolves the reuse link before building each href. The impor
 
 ## Shared urology routing inventory
 
-The 12-year shared section is on PDF 19–23. The 33 anchors below were checked against the pinned theory.html and discovered in main. U means read-only shared target. The final column gives PDF page and source number within the chapter. The table is in source sequence. Local order means grouped reader position. Reader marks reflect the 187d3205cef4f779085b98d2f5e4087fa099790d import, not historical exam allocations. New rows are recorded at chapter ends. No urology files were created or edited.
+PDF 19–23 in source order. U denotes Paper I primary, Paper II shared reuse only. Verified grouped local order and marks from theory.html at 187d3205cef4f779085b98d2f5e4087fa099790d. HTML gives the ungrouped local position. N = NTRUHS, K = KNRUHS, T = source tier, two-digit dates denote 20xx. Sessions are topic associations unless a specific component is shown. No additional CQ or OR inferred. Stars recorded where marked. Blank exam evidence means no verified independent sitting. These are route checks only, with clinical and rights review left to Paper I.
 
 - 18.3 retains renal stone mechanisms, types, presentation, complications and treatment including lithotripsy (3 marks) and percutaneous removal. 18.4 includes hydronephrosis and both pyelography methods. Both entries have 15/6 variants.
 - 19.3A and 19.6 retain 3 marks. Keep 19.4A and B separate. 20.1A retention causes, 1B prostatic enlargement and 2 focused management are distinct. Preserve both original 21.2 rows, 21.5A (3 marks) and B, and 21.8 A classification with B seminoma (15/6), plus 21.11 (3 marks).
-- **Routing gaps** — A1 following each of chapters 18, 19 and 20 has no dedicated match among these 33. Ask developer and Paper I owner to resolve routes for transplant family counselling, bladder exstrophy presentation and prostate cancer TNM respectively. Do not create duplicate Paper I material. Chapters 22 and 23 in the intervening section correspond to Paper I thoracic surgery and neurosurgery.
+- **Developer request** — All three A1 entries exist in the pinned reader. Main theory.html lacks them and contains the other 33 anchors. Expose all 36 from Paper II in source order using shared UIDs, including both 21.2 rows. Keep category access and add a mixed view. Links below identify pinned source files and fragments, without implying working cross-paper navigation. No duplication or Paper I edits. Chapters 22 and 23 map to Paper I thoracic surgery and neurosurgery.
 
 |Chapter|Local order|Anchor in theory.html|Pinned UID|Group|Reader marks|Source / review|
 |---|---:|---|---|---|---|---|
-|ch18|3|p1-18-saq1|p1-ch18-p1-18-saq1|SAQ|7|U · 19 / 1|
-|ch18|4|p1-18-saq2|p1-ch18-p1-18-saq2|SAQ|7|U · 20 / 2|
-|ch18|1|p1-18-laq3|p1-ch18-p1-18-laq3|LAQ|15 / 6|U · 20 / 3|
-|ch18|2|p1-18-laq4|p1-ch18-p1-18-laq4|LAQ|15 / 6|U · 20 / 4|
-|ch18|5|p1-18-saq5|p1-ch18-p1-18-saq5|SAQ|7|U · 20 / 5|
-|ch18|6|p1-18-saq6|p1-ch18-p1-18-saq6|SAQ|7|U · 20 / 6|
-|ch18|7|p1-18-saq7|p1-ch18-p1-18-saq7|SAQ|7|U · 20 / 7|
-|ch18|8|p1-18-saq8|p1-ch18-p1-18-saq8|SAQ|7|U · 20 / 8|
-|ch18|—|—|—|Unassigned|—|20 / A1 · routing gap|
-|ch19|1|p1-19-saq1|p1-ch19-p1-19-saq1|SAQ|7|U · 21 / 1|
-|ch19|2|p1-19-saq2|p1-ch19-p1-19-saq2|SAQ|7|U · 21 / 2|
-|ch19|7|p1-19-vsaq3a|p1-ch19-p1-19-vsaq3a|VSAQ|3|U · 21 / 3A|
-|ch19|3|p1-19-saq3b|p1-ch19-p1-19-saq3b|SAQ|7|U · 21 / 3B|
-|ch19|4|p1-19-saq4a|p1-ch19-p1-19-saq4a|SAQ|7|U · 21 / 4A|
-|ch19|5|p1-19-saq4b|p1-ch19-p1-19-saq4b|SAQ|7|U · 21 / 4B|
-|ch19|6|p1-19-saq5|p1-ch19-p1-19-saq5|SAQ|7|U · 21 / 5|
-|ch19|8|p1-19-vsaq6|p1-ch19-p1-19-vsaq6|VSAQ|3|U · 21 / 6|
-|ch19|—|—|—|Unassigned|—|21 / A1 · routing gap|
-|ch20|1|p1-20-saq1a|p1-ch20-p1-20-saq1a|SAQ|7|U · 21 / 1A|
-|ch20|2|p1-20-saq1b|p1-ch20-p1-20-saq1b|SAQ|7|U · 21 / 1B|
-|ch20|3|p1-20-saq2|p1-ch20-p1-20-saq2|SAQ|7|U · 22 / 2|
-|ch20|4|p1-20-vsaq3|p1-ch20-p1-20-vsaq3|VSAQ|3|U · 22 / 3|
-|ch20|—|—|—|Unassigned|—|22 / A1 · routing gap|
-|ch21|2|p1-21-saq1|p1-ch21-p1-21-saq1|SAQ|7|U · 22 / 1|
-|ch21|3|p1-21-saq2a|p1-ch21-p1-21-saq2a|SAQ|7|U · 22 / 2 (first)|
-|ch21|4|p1-21-saq2b|p1-ch21-p1-21-saq2b|SAQ|7|U · 22 / 2 (second)|
-|ch21|5|p1-21-saq3|p1-ch21-p1-21-saq3|SAQ|7|U · 22 / 3|
-|ch21|6|p1-21-saq4|p1-ch21-p1-21-saq4|SAQ|7|U · 22 / 4|
-|ch21|12|p1-21-vsaq5a|p1-ch21-p1-21-vsaq5a|VSAQ|3|U · 22 / 5A|
-|ch21|7|p1-21-saq5b|p1-ch21-p1-21-saq5b|SAQ|7|U · 22 / 5B|
-|ch21|8|p1-21-saq6|p1-ch21-p1-21-saq6|SAQ|7|U · 22 / 6|
-|ch21|9|p1-21-saq7|p1-ch21-p1-21-saq7|SAQ|7|U · 23 / 7|
-|ch21|1|p1-21-laq8|p1-ch21-p1-21-laq8|LAQ|15 / 6|U · 23 / 8|
-|ch21|10|p1-21-saq9|p1-ch21-p1-21-saq9|SAQ|7|U · 23 / 9|
-|ch21|11|p1-21-saq10|p1-ch21-p1-21-saq10|SAQ|7|U · 23 / 10|
-|ch21|13|p1-21-vsaq11|p1-ch21-p1-21-vsaq11|VSAQ|3|U · 23 / 11|
+|ch18|3|p1-18-saq1|p1-ch18-p1-18-saq1|SAQ|7|U · 19 / 1 · [HTML 1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-18-saq1) · Polycystic kidney ★★★ T3 K Apr21 haematuria component only|
+|ch18|4|p1-18-saq2|p1-ch18-p1-18-saq2|SAQ|7|U · 20 / 2 · [HTML 2](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-18-saq2) · Horseshoe kidney, no sitting found 2015–26|
+|ch18|1|p1-18-laq3|p1-ch18-p1-18-laq3|LAQ|15 / 6|U · 20 / 3 · [HTML 3](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-18-laq3) · Stones ★★★★ T1 A mechanism B types C features and complications D management including shock waves (3) and percutaneous removal. N Aug15 Jul16 SAQ, Jan17 ureteric VSAQ related. K Jun25 supp Apr26 MCQ only|
+|ch18|2|p1-18-laq4|p1-ch18-p1-18-laq4|LAQ|15 / 6|U · 20 / 4 · [HTML 4](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-18-laq4) · Hydronephrosis ★★★★ T1 A definition, causes, evolution, features and care B intravenous and retrograde pyelography. N Jan16 SAQ, Jan19 junction obstruction and K May24 supp SAQ. K Apr21 urography VSAQ separate|
+|ch18|5|p1-18-saq5|p1-ch18-p1-18-saq5|SAQ|7|U · 20 / 5 · [HTML 5](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-18-saq5) · Renal tuberculosis complications T3 N Jan17 II VSAQ|
+|ch18|6|p1-18-saq6|p1-ch18-p1-18-saq6|SAQ|7|U · 20 / 6 · [HTML 6](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-18-saq6) · Wilms tumour ★★★★ T3 N Jan15 II SAQ|
+|ch18|7|p1-18-saq7|p1-ch18-p1-18-saq7|SAQ|7|U · 20 / 7 · [HTML 7](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-18-saq7) · Renal cell carcinoma T2 N Jul17 haematuria essay related, K Feb25 II LAQ despite reader SAQ|
+|ch18|8|p1-18-saq8|p1-ch18-p1-18-saq8|SAQ|7|U · 20 / 8 · [HTML 8](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-18-saq8) · Dietl crisis T3 K May24 supp hydronephrosis SAQ component|
+|ch18|9|surg1-kidney-waitlist-counselling|surg1-kidney-waitlist-counselling|SAQ|6|U · 20 / A1 · [HTML 9](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#surg1-kidney-waitlist-counselling) · Counsel family awaiting renal transplant T3 K Feb25|
+|ch19|1|p1-19-saq1|p1-ch19-p1-19-saq1|SAQ|7|U · 21 / 1 · [HTML 1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-19-saq1) · Vesical calculus ★★ T1 types, features, tests and care. N Jul19 K May24 supp VSAQ. N Jan17 ureteric only|
+|ch19|2|p1-19-saq2|p1-ch19-p1-19-saq2|SAQ|7|U · 21 / 2 · [HTML 2](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-19-saq2) · Bladder carcinoma T2 N Jan16 LAQ Jul17 SAQ|
+|ch19|7|p1-19-vsaq3a|p1-ch19-p1-19-vsaq3a|VSAQ|3|U · 21 / 3A · [HTML 3](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-19-vsaq3a) · Bladder diverticulum (3)|
+|ch19|3|p1-19-saq3b|p1-ch19-p1-19-saq3b|SAQ|7|U · 21 / 3B · [HTML 4](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-19-saq3b) · Interstitial cystitis ★★★★|
+|ch19|4|p1-19-saq4a|p1-ch19-p1-19-saq4a|SAQ|7|U · 21 / 4A · [HTML 5](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-19-saq4a) · Bladder rupture|
+|ch19|5|p1-19-saq4b|p1-ch19-p1-19-saq4b|SAQ|7|U · 21 / 4B · [HTML 6](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-19-saq4b) · Urethral rupture T3 N Jul16 II VSAQ|
+|ch19|6|p1-19-saq5|p1-ch19-p1-19-saq5|SAQ|7|U · 21 / 5 · [HTML 7](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-19-saq5) · Urethral stricture ★★★★ T2 causes, features, treatment and complications N Jan16 Jul17 II SAQ|
+|ch19|8|p1-19-vsaq6|p1-ch19-p1-19-vsaq6|VSAQ|3|U · 21 / 6 · [HTML 8](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-19-vsaq6) · Hypospadias types (3)|
+|ch19|9|surg1-bladder-exstrophy-features|surg1-bladder-exstrophy-features|VSAQ|3|U · 21 / A1 · [HTML 9](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#surg1-bladder-exstrophy-features) · Bladder exstrophy presentation T2 N Aug15 Jan18|
+|ch20|1|p1-20-saq1a|p1-ch20-p1-20-saq1a|SAQ|7|U · 21 / 1A · [HTML 1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-20-saq1a) · List causes of acute retention N Jul19 essay component|
+|ch20|2|p1-20-saq1b|p1-ch20-p1-20-saq1b|SAQ|7|U · 21 / 1B · [HTML 2](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-20-saq1b) · Benign prostatic enlargement ★★★★★★ T1 mechanism, features, complications, diagnosis and tests. N Jan16 and Jan19 management VSAQ, Jul17 SAQ, Jul19 LAQ|
+|ch20|3|p1-20-saq2|p1-ch20-p1-20-saq2|SAQ|7|U · 22 / 2 · [HTML 3](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-20-saq2) · Management alone, same cluster as 1B without extra credit|
+|ch20|4|p1-20-vsaq3|p1-ch20-p1-20-vsaq3|VSAQ|3|U · 22 / 3 · [HTML 4](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-20-vsaq3) · Prostate-specific antigen T3 K May22 combined VSAQ component|
+|ch20|5|surg1-prostate-cancer-tnm|surg1-prostate-cancer-tnm|VSAQ|3|U · 22 / A1 · [HTML 5](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#surg1-prostate-cancer-tnm) · Prostate cancer TNM T3 K May22 same VSAQ|
+|ch21|2|p1-21-saq1|p1-ch21-p1-21-saq1|SAQ|7|U · 22 / 1 · [HTML 1](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-21-saq1) · Phimosis ★★★★ T1 II VSAQ N Jul16 Jul19 Jan20 K May24 supp. K Jun25 supp MCQ|
+|ch21|3|p1-21-saq2a|p1-ch21-p1-21-saq2a|SAQ|7|U · 22 / 2 (first) · [HTML 2](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-21-saq2a) · Paraphimosis T1 N Jan19 II K Jun25 supp I Apr26 II VSAQs|
+|ch21|4|p1-21-saq2b|p1-ch21-p1-21-saq2b|SAQ|7|U · 22 / 2 (second) · [HTML 3](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-21-saq2b) · Premalignant lesions, features and management of penile carcinoma T2 N Jan18 Sep20 II SAQ|
+|ch21|5|p1-21-saq3|p1-ch21-p1-21-saq3|SAQ|7|U · 22 / 3 · [HTML 4](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-21-saq3) · Penile ulcer differential|
+|ch21|6|p1-21-saq4|p1-ch21-p1-21-saq4|SAQ|7|U · 22 / 4 · [HTML 5](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-21-saq4) · Hydrocele T1 N Jan15 LAQ Jan16 Sep20 SAQ K Apr26 secondary VSAQ|
+|ch21|12|p1-21-vsaq5a|p1-ch21-p1-21-vsaq5a|VSAQ|3|U · 22 / 5A · [HTML 6](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-21-vsaq5a) · Undescended testis complications (3) T2 K Apr21 II VSAQ Apr26 I SAQ. Jan24 tumour association MCQ only|
+|ch21|7|p1-21-saq5b|p1-ch21-p1-21-saq5b|SAQ|7|U · 22 / 5B · [HTML 7](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-21-saq5b) · Ectopic testis ★★★ no independent sitting|
+|ch21|8|p1-21-saq6|p1-ch21-p1-21-saq6|SAQ|7|U · 22 / 6 · [HTML 8](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-21-saq6) · Varicocele ★★★★|
+|ch21|9|p1-21-saq7|p1-ch21-p1-21-saq7|SAQ|7|U · 23 / 7 · [HTML 9](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-21-saq7) · Torsion ★★★★ T2 N Jan17 Jul19 SAQ Sep20 VSAQ|
+|ch21|1|p1-21-laq8|p1-ch21-p1-21-laq8|LAQ|15 / 6|U · 23 / 8 · [HTML 10](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-21-laq8) · Testicular tumour classification and seminoma presentation, diagnosis and management ★★★★ T3 K Jan24 II MCQ only|
+|ch21|10|p1-21-saq9|p1-ch21-p1-21-saq9|SAQ|7|U · 23 / 9 · [HTML 11](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-21-saq9) · Fournier gangrene T2 N Jan17 I VSAQ Jul18 II SAQ|
+|ch21|11|p1-21-saq10|p1-ch21-p1-21-saq10|SAQ|7|U · 23 / 10 · [HTML 12](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-21-saq10) · Acute epididymo-orchitis ★★★★ T3 N Jan19 II SAQ|
+|ch21|13|p1-21-vsaq11|p1-ch21-p1-21-vsaq11|VSAQ|3|U · 23 / 11 · [HTML 13](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/blob/187d3205cef4f779085b98d2f5e4087fa099790d/theory.html#p1-21-vsaq11) · Circumcision indications ★★★ (3) T3 K May24 supp phimosis association and Jun25 supp MCQ, no direct written sitting|
 
 ## Dedicated chapters
 
