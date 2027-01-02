@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-40/60 draft chapters complete, 41 partial (1/9). 200/317 theory (9 L, 2 LS, 74 S, 112 V, 3 mixed LSV), 117 remaining. 7/9 facts, 207/326 covered, 14 SVG. Next 41 S2 acute tonsillitis clinical features and management PDF 33.
+40/60 draft chapters complete, 41 partial (2/9). 201/317 theory (9 L, 2 LS, 75 S, 112 V, 3 mixed LSV), 116 remaining. 7/9 facts, 208/326 covered, 14 SVG. Next 41 S3 membranous tonsillitis / differential of a white tonsillar patch PDF 33.
+
+## 2 Jan 2027 • 41 ent-tonsillitis S2 ent-acute-tonsillitis
+Base 88a08afe8070989e351b1afeb45e273bfba5005e → 9147df3931780b5d73f065a3fb584b1a20bcb741 HTML exact readback. +1 SAQ inferred 7 marks, +0 facts and diagrams. HAQ (3) PDF33 T3 KNRUHS Jan 2024 MCQ5 follicular diagnosis only per checklist, no original paper verification. Retain SAQ placement.
+- Dhingra 7 ch51 Acute tonsillitis symptoms, signs, treatment and complications printed 293/PDF308. Logan Turner 11 ch56 infection discussion and recurrent acute tonsillitis printed 534/PDF555. [CDC GAS 18 Nov 2025](https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html) testing and adult regimen, [RCH sore throat](https://www.rch.org.au/clinicalguide/guideline_index/sore_throat/) emergency signs and quinsy, [CDC mono](https://www.cdc.gov/epstein-barr/about/mononucleosis.html) aminopenicillin caution. Online guidance consulted 2 Jan 2027. Indian local protocol and RCH revision date unverified.
+- Two medical self-checks for presentation, triage, test interpretation and drug safety. Two originality checks including Python ten-word comparison against consulted extracts (zero matches). Faculty, rights and release approval pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage and fixture font compile historical 08ca93d 15, pin 3a0c8d5 167, baseline 200 → 201 with prior parsed questions deep equal. 242 unique IDs, anchor, marks and reference markup checked. No annotation shift expected. node --test app/ent.test.cjs 4/4 twice (fixtures). AGENTS.md and HANDOVER.md both roots and ent/AGENTS.md content 404. chromium --version missing /usr/lib/chromium/chromium. Narrow clipping, live rendering and full link crawl untested. No release changes.
 
 ## 2 Jan 2027 • 41 ent-tonsillitis S1 ent-palatine-tonsil-anatomy
 Base f1d8951a7e73313614019ab9a856e42531d015ab → a5ec10f168e262259ed3515e2f504795376cf3a6 HTML confirmed byte-equivalent text. +1 SAQ inferred 7 marks, no new facts or diagrams. HAQ (3) PDF33 T3 KNRUHS Apr 2026 Suppl Part I component of Waldeyer’s ring only, no independent paper verification. S2 remains SAQ despite MCQ-only provenance.
