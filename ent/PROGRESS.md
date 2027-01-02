@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-41/60 draft chapters complete, 42 partial (1/12). 208/317 theory (10 L, 2 LS, 78 S, 115 V, 3 mixed LSV), 109 remaining. 8/9 facts, 216/326 covered, 14 SVG. Next 42 L2 PDF34 retropharyngeal space anatomy and abscess.
+41/60 draft chapters complete, 42 partial (2/12). 209/317 theory (11 L, 2 LS, 78 S, 115 V, 3 mixed LSV), 108 remaining. 8/9 facts, 217/326 covered, 14 SVG. Next 42 S1 Ludwig’s angina PDF34 T3 ****, distinguish short note from MCQ-only provenance.
+
+## 2 Jan 2027 • 42 ent-head-neck-space-infections L2
+75d830cc887c3e963078b432125e2a0a4e323858 → 18af40774f7575e4ba76aafc4d9edce096c66283 HTML exact readback. +1 ent-retropharyngeal-space-abscess LAQ inferred 15, no new facts or diagrams. HAQ (3) PDF34 T3, Jan 2015 NTRUHS child stridor component only, cluster twice, zero named, paper unverified. S3 separate.
+- Printed/PDF Dhingra 7 ch52 acute and chronic 299–301/314–316, Logan Turner 11 ch31 spaces and management 279/300 and 285–286/306–307. [RCH Oct 2024 airway and CT](https://www.rch.org.au/clinicalguide/guideline_index/sore_throat/) and [UCSF paediatric empiric therapy, undated](https://idmp.ucsf.edu/content/peritonsillar-retropharyngeal-abscess). Indian protocol, TB details and local susceptibility pending.
+- Medical self-review 1 planes, nodal vs vertebral origin and scope, 2 airway, imaging and drainage. Originality 1 independent outline, 2 prose check and Python ten-word comparison zero matches both texts. Faculty and commercial review pending.
+- dev/reader-login 32dd4d6c6257cf4df44334f56e418d089e596b1b isolated node check.cjs parsePage historical 08ca93d 15, current pin 3a0c8d5 167, baseline 208 → 209. Prior 41 chapters and all old parsed questions deep equal, 251 unique IDs, local links resolved, 42 reference groups, L2 15. node --test app/ent.test.cjs fixtures 4/4 twice. No annotation shift expected or new category. Chromium missing /usr/lib/chromium/chromium, narrow views and clipping untested. Root AGENTS.md and root and ENT HANDOVER.md 404. Full external link audit, developer inventory and pin pending.
 
 ## 2 Jan 2027 • 42 ent-head-neck-space-infections
 eab4bf8ad6cad16c2f00dfb8134b155d0d022e8f → 8b32a7afabe6bea9674db10725cdbe143eec08bc HTML exact readback. +1 LAQ ent-trismus-quinsy, inferred 15, no diagrams or facts added. HAQ (3) PDF34 L1 T1. Quinsy SAQ overlap S2, checklist only NTRUHS Aug 2015, Feb 2016 and KNRUHS Jan 2024, Jun 2025 suppl. Abcess / Quincy variants. Trismus also Clinical Methods.
