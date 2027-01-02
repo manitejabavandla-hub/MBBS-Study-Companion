@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · Part B · Anaesthesia · S1–S6**
+**2 January 2027 · content/surgery-paper-ii · Part B · Oncology · S1–S5**
+
+[Content f345e52079b0596a98473f4b77309e32f8488c8f](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/f345e52079b0596a98473f4b77309e32f8488c8f) follows ledger 0054b6a2f6389337cb054bd5e3463af1bdde8881.
 
 [Content 222f51b41f8fa92fec0886720dcb5911bc899342](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/222f51b41f8fa92fec0886720dcb5911bc899342) follows ledger 4fa96b585c3980022cbab475bffb7554077cfa7f.
 
@@ -114,23 +116,44 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|1|29 of 32|
-|Imported entries|367|7 replacements|355 of 374|
-|Distinct indexed targets|363|7|344 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 7 / 0|18 / 328 / 9|
+|Chapters|32|1|30 of 32|
+|Imported entries|367|5 replacements|360 of 374|
+|Distinct indexed targets|363|5|349 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 5 / 0|18 / 333 / 9|
 |Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
-|Answer SVGs|132|2 new drawings|148|
-|Classification trees / flow blocks|240 / 214|4 / 2|180 / 85|
-|Tables|0|1|33|
-|Imported chapter reference sections|32|1 updated|355 answers mapped across 29 chapters|
+|Answer SVGs|132|2 new drawings|150|
+|Classification trees / flow blocks|240 / 214|4 / 4|184 / 89|
+|Tables|0|0|33|
+|Imported chapter reference sections|32|1 updated|360 answers mapped across 30 chapters|
 
-**Remaining** — 3 unfinished chapters, 19 primary reader entries (0/15/4). The 355 drafts include 344 distinct indexed destinations, seven unindexed additions and all four local reuse entries. Final source count awaits reconciliation. The 33 shared urology entries remain outside the Paper II importer count.
+**Remaining** — 2 unfinished chapters, 14 primary reader entries (0/10/4). The 360 drafts include 349 distinct indexed destinations, seven unindexed additions and all four local reuse entries. Final source count awaits reconciliation. The 33 shared urology entries remain outside the Paper II importer count.
 
-**Last completed chapter** — [Anaesthesia](anaesthesia.html) 7/7. Earlier chapters include [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Oncology](oncology.html) 5/5. Earlier chapters include [anaesthesia](anaesthesia.html) 7/7, [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Part B, chapter 53 PDF 57 [Oxygen effect](oncology.html#S1), p2-30-S1, index 349, reader 356, local 1.
+**Next** — Part B, chapter 54 PDF 57 [Ultrasonography and endoscopic ultrasonography](radiology.html#S1), p2-31-S1, index 354, reader 361, local 1. Check both scopes and the source variants.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Oncology · Part B · chapter 53 · PDF 57 · first pass complete 5/5
+
+Five primary combined short routes in source order. Each receives editorial seven-mark depth and a separate three-mark core. No printed numerical split, case, CQ or OR. The legacy reader chapter number 30 and p. 33 label remain for compatibility. Use PDF 57 for this source edition. All dated associations below are NTRUHS Paper I as reported by the checklist, without independent exam-paper authentication. No KNRUHS dates assigned. Retrospective, faculty and commercial rights checks remain open per row.
+
+|PDF · local · index · reader · anchor and UID|Requirement and exam evidence|Sections and checks|
+|---|---|---|
+|57 · 1 · 349 · 356 [S1](oncology.html#S1) p2-30-S1|1 · Unstarred. Oxygen fixation, dose ratio, survival plot and reoxygenation. No recorded written or MCQ sitting in 2015–2026. Preserve as a listed topic only.|SRB 6e p 1126 radiation action and reoxygenation. Bailey & Love 28e pp 209–210 radiobiology and fractionation. [IAEA Radiation Biology §2](https://videoserver1.iaea.org/media/HHW/Radiotherapy/Radiation_Biology_Handbook_slides/Section_2.pdf#page=67) · [IAEA §3](https://videoserver1.iaea.org/media/HHW/Radiotherapy/Radiation_Biology_Handbook_slides/Section_3.pdf#page=178) · [Oxygen fixation review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8856011/)|
+|57 · 2 · 350 · 357 [S2](oncology.html#S2) p2-30-S2|2 · ★★★★ · Tier 3. Brachytherapy placement, timing, cervical application, source safety and sectional sketch. One occurrence, July 2016 VSAQ.|SRB 6e pp 1127–1128 brachytherapy. Bailey & Love 28e p 210 implanted sources. [NCI implants](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/brachytherapy) · [Indian Brachytherapy Society cervical guideline 2019](https://www.termedia.pl/Indian-Brachytherapy-Society-Guidelines-for-radiotherapeutic-management-of-cervical-cancer-with-special-emphasis-on-high-dose-rate-brachytherapy%2C54%2C37456%2C1%2C1.html) · [NHS East Midlands prostate protocol](https://eastmidlandscanceralliance.nhs.uk/images/EMCP_-_2-13_-_Radiotherapy_Protocol_For_The_Management_of_Prostate_Cancer.pdf#page=5)|
+|57 · 3 · 351 · 358 [S3](oncology.html#S3) p2-30-S3|3 · Unstarred · Tier 3. Neoadjuvant chemotherapy objectives, selection, work-up, response and surgical decisions. One occurrence, January 2015 SAQ.|SRB 6e pp 541, 547–548 systemic therapy in breast cancer. Bailey & Love 28e p 933 neoadjuvant breast treatment. [NCI breast chemotherapy](https://www.cancer.gov/types/breast/treatment/chemotherapy) · [ASCO breast guideline 2021, principles and monitoring](https://ascopubs.org/doi/full/10.1200/JCO.20.03399) · [European preoperative imaging consensus](https://pmc.ncbi.nlm.nih.gov/articles/PMC13574875/)|
+|57 · 4 · 352 · 359 [S4](oncology.html#S4) p2-30-S4|4 · ★★★ · Tier 2. Enumerate acute, subacute and late radiation complications including surgical sequelae. Three effects or complications associations, January 2017, January 2018 and January 2020 VSAQ pool. No identical-stem claim.|SRB 6e pp 1127–1128 complications of irradiation. Bailey & Love 28e pp 210–211 normal tissue exposure and treatment planning. [NCI acute effects](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/side-effects) · [NCI late effects](https://www.cancer.gov/about-cancer/coping/survivorship/late-effects) · [eviQ 1895 lung injury](https://www.eviq.org.au/clinical-resources/side-effect-and-toxicity-management/respiratory/1895-radiation-induced-lung-injury-pneumonitis-an) · [Treatment complications review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8192650/) · [NHS radiotherapy effects](https://www.nhs.uk/tests-and-treatments/radiotherapy/side-effects/) · [Irradiated wound review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7951225/)|
+|57 · 5 · 353 · 360 [S5](oncology.html#S5) p2-30-S5|5 · Unstarred · Tier 2. Cyclophosphamide action, uses, toxicities and prevention. Corrected drug spelling. Two SAQ associations, January 2016 and January 2019.|SRB 6e pp 1129–1130 alkylating agents and adverse effects. Bailey & Love 28e p 212 cytotoxic mechanisms. [DailyMed injection label updated 12 March 2026](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d3396d8-4c03-4a28-890a-d87c6c53a74e) · [Cancer Care Ontario drug monograph](https://www.cancercareontario.ca/sites/ccocancercare/files/cyclophosphamide.pdf#page=2) · [NCI infection safety](https://www.cancer.gov/about-cancer/treatment/side-effects/infection)|
+
+### Chapter 53 verification
+
+- Baseline 222f51b41f8fa92fec0886720dcb5911bc899342 → 0054b6a2f6389337cb054bd5e3463af1bdde8881. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model 8da6c1c88b35569bdbeb236c207da2a36b0a4f3c with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 977787b50b928e32e8e9350523fb6afc180981833c5b8e040a09bc75d8a315cf → 61db1d83c383d9a001acda7aed2df5259f47e73d40719185960dee868a0d62f9.
+- Both books checked per topic. SRB 541 and 547–548 at PDF 553 and 559–560. Printed 1126–1127 assigned by contiguous sequence between visible 1125 and 1128 because the chapter opener lacks a clear folio and the next is smeared. Confirmed 1128–1130 at PDF 1140–1142. Bailey 209–212 and 933 at PDF 230–233 and 954. IAEA supports the oxygen ratio, with the graph schematic only. Indian cervical guidance informs technique. ASCO cited for general principles only. No regimen or dose schedule. Faculty to check local radiation safety and systemic treatment pathways. No rights clearance.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- `bash test.sh` results above. `node check54.cjs` compared imports, references, category assets, IDs, digests, links and unchanged chapters. Index identical. Editorial 7 replaces generic 6–7 in these bodies. Five cores and 15 strong spans retained. `python vis54.py` found no long or multi-sentence bullet flags and no nine-word matches against legacy chapter and bounded extracts after revision. Checked two SVG renders and text reflow at 320 px. No clipping seen.
+- Stored highlights and ink may shift with changed text. Verify annotation migration, stylus, phone, tablet, Android, adjustable type, handwriting, Liquid Glass and both themes before release. No integration, device or deployment verification.
 
 ## Anaesthesia · Part B · chapter 52 · PDF 56 · first pass complete 7/7
 
@@ -1414,10 +1437,10 @@ The anchor links join to the permanent register below for reader position, group
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
 |dev/reader-login|32dd4d6c6257cf4df44334f56e418d089e596b1b|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through anaesthesia have 67 later replacements outside this pin.|
+|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through oncology have 72 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|22a642d2cf54053ebd81ae9a6bbde36c910de314|Markup and tracking example only. Newer checkpoint reports 193 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|8da6c1c88b35569bdbeb236c207da2a36b0a4f3c|Markup and tracking example only. Newer checkpoint reports 197 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1529,7 +1552,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |27|[regional.html](regional.html)|313–323|0/11/0|11|2|11|50 / 54|
 |28|[orthomisc.html](orthomisc.html)|324–341|0/18/0|18|3|18|51 / 55–56|
 |29|[anaesthesia.html](anaesthesia.html)|342–348|0/7/0|7|1|7|52 / 56|
-|30|[oncology.html](oncology.html)|349–353|0/5/0|5|2|0|53 / 57|
+|30|[oncology.html](oncology.html)|349–353|0/5/0|5|2|5|53 / 57|
 |31|[radiology.html](radiology.html)|354–359|0/6/0|6|2|0|54 / 57|
 |32|[aetcom.html](aetcom.html)|360–367|0/4/4|8|0|0|App practice after 54|
 
@@ -2043,11 +2066,11 @@ The source column holds the PDF page, sequence and original number when verified
 
 |Index|HTML|Reader|Anchor|Effective UID|Digest|Group|Marks|Source|State|
 |---:|---:|---:|---|---|---|---|---|---|---|
-|349|1|1|S1|p2-30-S1|8d6686ac2a06d9b2|SAQ|6–7|—|P|
-|350|2|2|S2|p2-30-S2|84e54a346266e8ab|SAQ|6–7|—|P|
-|351|3|3|S3|p2-30-S3|1f2fca06ea9dea64|SAQ|6–7|—|P|
-|352|4|4|S4|p2-30-S4|ee376ac691b902f7|SAQ|6–7|—|P|
-|353|5|5|S5|p2-30-S5|52da392a9071ef31|SAQ|6–7|—|P|
+|349|1|1|S1|p2-30-S1|8d6686ac2a06d9b2|SAQ|7|57 / 1 / 1|D|
+|350|2|2|S2|p2-30-S2|84e54a346266e8ab|SAQ|7|57 / 2 / 2|D|
+|351|3|3|S3|p2-30-S3|1f2fca06ea9dea64|SAQ|7|57 / 3 / 3|D|
+|352|4|4|S4|p2-30-S4|ee376ac691b902f7|SAQ|7|57 / 4 / 4|D|
+|353|5|5|S5|p2-30-S5|52da392a9071ef31|SAQ|7|57 / 5 / 5|D|
 
 ### 31 · radiology.html
 
