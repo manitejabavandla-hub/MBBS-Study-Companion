@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · retrospective in progress · Breast 21/21**
+**2 January 2027 · content/surgery-paper-ii · retrospective in progress · Upper gastrointestinal tract 3/31**
+
+[Content 6c981e97762844d85354b8fd4b7e05ef9b84900d](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/6c981e97762844d85354b8fd4b7e05ef9b84900d) follows ledger 06cab92cb975e2c0672ca768371ae27c9c704f89.
 
 [Content 2bf18983cd9569bbd2c82d7b96081784467f0555](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/2bf18983cd9569bbd2c82d7b96081784467f0555) follows ledger c6c2c6690a4ab2db8dcb8085024768a53c65b52e.
 
@@ -136,23 +138,42 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|Retrospective batch|Current total|
 |---|---:|---:|---:|
-|Chapters|32|1 complete|32 of 32 first pass|
-|Imported entries|367|7 reviewed|374 of 374|
-|Distinct indexed targets|363|7|363 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 7 / 0|18 / 343 / 13|
+|Chapters|32|0 complete|32 of 32 first pass|
+|Imported entries|367|3 reviewed|374 of 374|
+|Distinct indexed targets|363|3|363 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|3 / 0 / 0|18 / 343 / 13|
 |Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
-|Answer SVGs|132|0 added, 2 retained in batch|156|
-|Classification trees / flow blocks|240 / 214|0 added / 2 added|191 / 101|
-|Tables|0|0 revised|35|
+|Answer SVGs|132|0 added, 3 retained in batch|156|
+|Classification trees / flow blocks|240 / 214|1 added / 1 added|192 / 102|
+|Tables|0|1 revised|35|
 |Imported chapter reference sections|32|1 updated|374 answers mapped across 32 chapters|
 
-**Remaining** — First pass complete with zero legacy answers in each group. Retrospective 40/374 (3 LAQ, 37 SAQ, 0 VSAQ by route), 334 remain (15/306/13). Last chapter reviewed [Breast](breast.html), 3/32 complete, 29 remaining. All 36 shared Paper I routes checked separately. Release holds and final developer handover open.
+**Remaining** — First pass complete with zero legacy answers in each group. Retrospective 43/374 (6 LAQ, 37 SAQ, 0 VSAQ by route), 331 remain (12/306/13). Last chapter reviewed [Breast](breast.html), 3/32 complete, 29 remaining. All 36 shared Paper I routes checked separately. Release holds and final developer handover open.
 
 **Last completed chapter (first pass)** — [AETCOM](aetcom.html) 8/8. Earlier chapters include [radiology](radiology.html) 6/6, [oncology](oncology.html) 5/5, [anaesthesia](anaesthesia.html) 7/7, [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — [Upper gastrointestinal L1](uppergi.html#L1), chapter 27 PDF 28 position 1, p2-04-L1, index 41 and local reader 1, LAQ 15. Review A dysphagia causes and distinguishing features, B lower-third oesophageal carcinoma pathogenesis, presentation, investigation and treatment. Preserve the unindexed A1. Breast L1 AJCC protocol hold remains open.
+**Next** — [Upper gastrointestinal S4](uppergi.html#S4), chapter 27 PDF 29 position 4, p2-04-S4, index 44 and local reader 4, SAQ 7. Review reflux pathogenesis, features, care and complications, then S5 hiatus hernia. Retain the unindexed A1. Breast L1 AJCC protocol hold remains open.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Independent retrospective · 09 · upper gastrointestinal essays
+
+Chapter 27 PDF 28. Three primary LAQs of 15 reader marks each. Source / index / local reader positions below. No extra vignette, OR, CQ or mark split inferred. NTRUHS associations from the source, original sittings unconfirmed. L3 now illustrates UICC TNM 9 clinical staging for non-cardia gastric cancer. This supersedes the first-pass note about AJCC 8 pathological examples. Do not substitute clinical groups for postoperative stage.
+
+|Position and UID|Review and corrections|SRB 6e and Bailey & Love 28e printed pages (PDF) · clinical references|
+|---|---|---|
+|1 / 41 / 1 [p2-04-L1](uppergi.html#L1)|T3, 1B ★★★. Jul 2017 essay cluster only. A dysphagia causes, matched clues and urgent obstruction. B distal carcinoma pathogenesis, presentation, biopsy, staging, fitness, histology-directed treatment, operative sequence and palliation. Check local systemic therapy eligibility.|dysphagia and oesophageal cancer. SRB ch 19, 779–780 (791–792), 795–796 (807–808), 798–801 (810–813). Bailey ch 66, 1107 (1128), 1122 (1143), 1136–1139 (1157–1160), 1143 (1164), 1146 (1167). [NICE NG83](https://www.nice.org.uk/guidance/ng83/chapter/Recommendations), [adenocarcinoma](https://www.esmo.org/guidelines/living-guidelines/esmo-living-guideline-gastric-and-oesophageal-cancer/management-of-local-and-locoregional-disease/management-of-local-and-locoregional-disease-goac), [squamous carcinoma](https://www.esmo.org/guidelines/living-guidelines/esmo-living-guideline-gastric-and-oesophageal-cancer/management-of-local-and-locoregional-disease/management-of-local-and-locoregional-disease-oscc). [Royal College of Pathologists, UICC TNM 9 oesophagus and stomach](https://www.rcpath.org/static/87e3d976-1a65-4c5d-916b72c5664a36da/OesophagusTNM9.pdf) · [American College of Gastroenterology, oesophageal physiology testing, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC9468980/) · [ESMO interim update, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC11889489/) · [NICE TA746, 2021](https://www.nice.org.uk/guidance/ta746) · [ESGE acute obstruction guideline, 2016](https://www.esge.com/assets/downloads/pdfs/guidelines/2016_s_0042_100456.pdf)|
+|2 / 42 / 2 [p2-04-L2](uppergi.html#L2)|T3 ★★★. Jan 2018 component only. Jan 2016 and Jan 2018 parent bleeding dates are not additional perforation essays. Reviewed mechanism, signs, resuscitation, sealed leak exception, repair selection, complications and eradication testing. Local antibiotic and resistance policy pending.|ulcer disease and perforation. SRB ch 20, 816 (828), 820 (832), 822–824 (834–836). Bailey ch 67, 1157 (1178), 1159 (1180), 1164–1165 (1185–1186). [World Society of Emergency Surgery ulcer guidelines, 2020](https://doi.org/10.1186/s13017-019-0283-9), [American College of Gastroenterology, H. pylori, 2024](https://gi.org/wp-content/uploads/2025/01/ACG-Hpylori-Guidelines-Highlights-2024-FINAL.pdf.pdf). Selective patch and strict criteria for observation. |
+|3 / 43 / 3 [p2-04-L3](uppergi.html#L3)|T1 ★★★★★. Jan 2015 SAQ and Jan 2017, Jul 2018, Jan 2020 LAQ cluster. A risks and precursors, B pathways, C presentation including ★★★★ three-mark umbilical deposit, D depth, nodes, clinical examples and spread, E tests, surgery, systemic treatment and follow-up. No separate umbilical or ovarian date. Confirm local drug eligibility and availability. US approval alone cannot establish Indian indications.|gastric cancer. SRB ch 20, 836–837 (848–849), 839–843 (851–855), 845 (857). Bailey ch 67, 1169–1171 (1190–1192), 1174–1177 (1195–1198). [NICE NG83](https://www.nice.org.uk/guidance/ng83/chapter/Recommendations), [adenocarcinoma](https://www.esmo.org/guidelines/living-guidelines/esmo-living-guideline-gastric-and-oesophageal-cancer/management-of-local-and-locoregional-disease/management-of-local-and-locoregional-disease-goac), [Pan-Asian adapted gastric cancer guidelines, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC10937212/), [National Cancer Institute gastric cancer PDQ, staging](https://www.cancer.gov/types/stomach/hp/stomach-treatment-pdq), [Umbilical metastasis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4022570/), [US FDA, perioperative durvalumab, 2025](https://www.fda.gov/drugs/cancer-approvals/fda-approves-durvalumab-resectable-gastric-or-gastroesophageal-junction-adenocarcinoma). [Royal College of Pathologists, UICC TNM 9 oesophagus and stomach](https://www.rcpath.org/static/87e3d976-1a65-4c5d-916b72c5664a36da/OesophagusTNM9.pdf) · [NHS England, non-cardia stomach clinical and pathological staging, TNM 9](https://digital.nhs.uk/ndrs/data/cancer-data-training-materials/staging-sheets-v9/stomach) · [Indian Council of Medical Research gastric cancer consensus, 2014, surgical principles](https://pmc.ncbi.nlm.nih.gov/articles/PMC4264267/) · [NICE NG239, vitamin B12 replacement, 2024](https://www.nice.org.uk/guidance/ng239/chapter/Recommendations)|
+
+- Baseline 2bf18983cd9569bbd2c82d7b96081784467f0555 → 06cab92cb975e2c0672ca768371ae27c9c704f89. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model 5cc59ffb2e82c4510df267ecb51792365ef1de4d with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Firebase b73e5d3be593abb945d00b5c95d2737ae91478a5, audit findings 5a7e4723a8922b6a149eea32ab55a62ead2a2808. Historical first-pass figures below remain dated to their batches.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 0a123064f0b57befc4c353ff168e3a69db76366d0e93a15a52fd1d0ef04ec6e4 → 7d732f077b248f02fc0a0a880e30532bce69323086a19eb692a93f90b5f665a5.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- Matched 34 remote fixture files and reader modules. Verified printed folios individually. Checked living guidance on 2 January 2027, partly via indexed extracts. Compared previous answers after drafting. Scratch comparison initially mismatched chapter indices and numeric versus string marks. Corrected only the scratch harness to use the fourth chapter on both sides and exact string marks. No repository tests changed.
+- `node review65.cjs` passed unchanged chapter, later body, metadata, reference, anchor, grouped asset and markup checks. All three answers preserved 15 marks and together retained 22 strong spans, three SVGs, four trees, three flows and one table. `node inventory56.cjs` found 374 unique UIDs, zero metadata or order differences, 367 working links, 363 distinct targets and 36 shared Paper I routes.
+- `python -W ignore vis65.py` laid out text at width 320, rightmost word below 278. No multi-sentence or over-97-character points flagged and no exact nine-word matches against bounded textbook text. Limited screening only. Inspected three drawings and the table at width 320. Preserve earlier ink and highlights across reflow. Actual devices, Liquid Glass, Android, handwriting, themes, text scaling and stylus remain untested.
+- Isolated technical checks passed for each row. AI-assisted student revision notes — faculty review pending. Commercial rights review remains separate and open, including staging. No integration, deployment, release or final handover.
 
 ## Independent retrospective · 08 · breast review complete with release holds
 
@@ -1665,7 +1686,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through AETCOM have 86 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|3b3972a672f15f68388d3c98b99b932dc35485c9|Markup and tracking example only. Newer checkpoint reports 212 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|5cc59ffb2e82c4510df267ecb51792365ef1de4d|Markup and tracking example only. Newer checkpoint reports 213 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
