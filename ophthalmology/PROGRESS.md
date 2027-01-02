@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 2 January 2027 IST · Operative Ophthalmology and Miscellaneous
+
+Current checkpoint. 337/339 draft answers from 338 source questions, 2 remaining. 14 LAQs, 135 SAQs and 188 VSAQ group entries. 323 SVGs and 56 tables. Chapters 1–23 drafted. Chapter 23 has 3/3 and Chapter 24 has 3/5. Baseline c5bf40df1dc072a597021179c6cf4d1c0b638059. Run a8e01807-610c-8323-9caa-d89f206b59f1.
+
+Ophthalmology-HAQ-12Year(3).pdf leaves 39–40 control order. Ophthalmology-Coverage.csv indices 331–335 (zero-based) crosswalk only. Both groups are SAQs & VSAQs, 7 marks with a 3-mark core. K = Khurana 6th edition, P = Parsons 23rd edition. All numbers below are PDF leaves. Online checks linked in the chapter references.
+
+| Leaf, item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| 39 S2 `oph-operative-anaesthesia` | Ch 26, 598–600 | 1471–1475 | Enumerate techniques. NICE NG77 for adult cataract choices. |
+| 39 S3 `oph-operative-anaesthetic-complications` | Ch 26, 599–600 | 1474–1475 | Six complications. Regional block review, EyeWiki compartment syndrome and ASRA toxicity checklist. |
+| 40 S1 `oph-clinical-apex` | Ch 17, 422 | 1139 | Orbital cellulitis association only. Apex syndrome review and Indian Journal of Ophthalmology guidance on mucormycosis. |
+| 40 S2 `oph-clinical-sebaceous` | Ch 15, 394 | 1090–1091 | Meibomian origin. EyeWiki on biopsy, surface spread and margin control. |
+| 40 S3 `oph-clinical-hutchinson` | Ch 6, 130 | 479–482 (keratitis), 470–471 (zoster sign) | Congenital syphilis triad checked against PMC3139286. Jan 2015 and Feb 2017 NTRUHS relate to interstitial keratitis only. |
+
+Academic self-check complete. No independent theory years assigned. Faculty review pending. Commercial review pending for original wording and illustrations. No clearance claimed.
+
+Technical checks passed for Chapter 23 and first three Chapter 24 items. HAQ sequence, marks, reserved IDs, HTML, references and six rendered SVGs checked. Isolated dev/reader-login 32dd4d6c6257cf4df44334f56e418d089e596b1b imported 337 unique entries with all prior 332 unchanged. Read-only ENT model f1d8951a7e73313614019ab9a856e42531d015ab imported 199. Mobile, dark mode and Apple Pencil device checks pending.
+
+Next — Chapter 24, Miscellaneous, SAQs & VSAQs 4. Six causes of nodule at limbus. `oph-clinical-limbal-nodules` (7 marks with 3-mark core).
+
 ## 2 January 2027 IST · Dark Room Procedures and Operative Ophthalmology
 
-Current checkpoint. 332/339 draft answers from 338 source questions, 7 remaining. 14 LAQs, 130 SAQs and 188 VSAQ group entries. 317 SVGs and 56 tables. Chapters 1–22 drafted. Chapter 22 has 4/4 and Chapter 23 has 1/3. Baseline b4000355bad8b2d88ca0b04f3b460059b9e2f79d. Run f4675598-eb4c-8323-ac4b-f8a64b99cf3a.
+Earlier checkpoint. 332/339 draft answers from 338 source questions, 7 remaining. 14 LAQs, 130 SAQs and 188 VSAQ group entries. 317 SVGs and 56 tables. Chapters 1–22 drafted. Chapter 22 has 4/4 and Chapter 23 has 1/3. Baseline b4000355bad8b2d88ca0b04f3b460059b9e2f79d. Run f4675598-eb4c-8323-ac4b-f8a64b99cf3a.
 
 Ophthalmology-HAQ-12Year(3).pdf leaf 39 controls both chapters. Ophthalmology-Coverage.csv indices 326–330 (zero-based) crosswalk only. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves. Online checks linked in the chapter references. MCQ associations do not establish theory years.
 
