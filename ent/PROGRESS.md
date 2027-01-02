@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-41/60 draft chapters complete, 42 partial (2/12). 209/317 theory (11 L, 2 LS, 78 S, 115 V, 3 mixed LSV), 108 remaining. 8/9 facts, 217/326 covered, 14 SVG. Next 42 S1 Ludwig’s angina PDF34 T3 ****, distinguish short note from MCQ-only provenance.
+41/60 draft chapters complete, 42 partial (3/12). 210/317 theory (11 L, 2 LS, 79 S, 115 V, 3 mixed LSV), 107 remaining. 8/9 facts, 218/326 covered, 14 SVG. Next 42 S2 quinsy PDF34 definition, etiopathogenesis, features and management.
+
+## 2 Jan 2027 • 42 ent-head-neck-space-infections S1
+1c887fddc1f616177d4c6fdcc5fd69bbd3ce6e80 → d52a8a4cd9b55a8895036df8c55e07936e7a142b exact HTML readback. +1 ent-ludwig-angina inferred SAQ 7, no new facts or diagrams. HAQ (3) PDF34 T3 **** KNRUHS April 2026 supplementary Part I MCQ10 only, cluster once, named zero, original paper unverified. V1 separate.
+- Printed/PDF Dhingra 7 ch52 Ludwig anatomy 297/312, Logan Turner 11 ch31 clinical findings and spaces 283–284/304–305. [StatPearls airway management, online consulted 2 Jan 2027](https://www.ncbi.nlm.nih.gov/books/NBK482354/). Indian protocol and local susceptibility pending.
+- Medical self-review 1 anatomy and presentation, 2 escalation, imaging and source control. Originality 1 independent outline, 2 prose review plus Python ten-word comparison zero hits both books. Faculty and rights review pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage historical 08ca93d 15, pin 3a0c8d5 167, baseline 209 → 210, 7 marks, first 41 chapters and all old parsed answers deep equal. 252 unique IDs, internal links resolved, 42 reference groups. node --test app/ent.test.cjs initially ENOENT app/app.js, fetched matching fixture then 4/4 twice. No expected annotation shift or new importer requirement. Chromium binary missing, narrow views and clipping untested. AGENTS.md, HANDOVER.md and ent/HANDOVER.md returned 404. Full external link audit and release integration pending.
 
 ## 2 Jan 2027 • 42 ent-head-neck-space-infections L2
 75d830cc887c3e963078b432125e2a0a4e323858 → 18af40774f7575e4ba76aafc4d9edce096c66283 HTML exact readback. +1 ent-retropharyngeal-space-abscess LAQ inferred 15, no new facts or diagrams. HAQ (3) PDF34 T3, Jan 2015 NTRUHS child stridor component only, cluster twice, zero named, paper unverified. S3 separate.
