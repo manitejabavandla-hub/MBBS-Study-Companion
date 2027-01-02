@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · retrospective in progress · Thyroid 5/13**
+**2 January 2027 · content/surgery-paper-ii · retrospective in progress · Thyroid 13/13**
+
+[Content b3c5415d03403883510ec3a384ede1c1ea82b26c](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/b3c5415d03403883510ec3a384ede1c1ea82b26c) follows ledger b019b5d6a186f9a9990ca5adb320251edbef4299.
 
 [Content a05a52d745de8ae1c8b2352193b605d7a70106ec](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/a05a52d745de8ae1c8b2352193b605d7a70106ec) follows ledger e33b31f0e3ef8d1dd6ae27e9118bc18c75ab996e.
 
@@ -124,23 +126,46 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|Retrospective batch|Current total|
 |---|---:|---:|---:|
-|Chapters|32|0 complete|32 of 32 first pass|
-|Imported entries|367|3 reviewed|374 of 374|
-|Distinct indexed targets|363|3|363 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 3 / 0|18 / 343 / 13|
+|Chapters|32|1 complete|32 of 32 first pass|
+|Imported entries|367|8 reviewed|374 of 374|
+|Distinct indexed targets|363|8|363 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 8 / 0|18 / 343 / 13|
 |Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
-|Answer SVGs|132|1 added, 1 retained in batch|155|
-|Classification trees / flow blocks|240 / 214|0 added / 0 added|185 / 99|
-|Tables|0|0|35|
+|Answer SVGs|132|0 added, 2 retained in batch|155|
+|Classification trees / flow blocks|240 / 214|1 added / 0 added|186 / 99|
+|Tables|0|1 revised|35|
 |Imported chapter reference sections|32|1 updated|374 answers mapped across 32 chapters|
 
-**Remaining** — First pass complete with zero legacy answers in each group. Retrospective 5/374 (2 LAQ, 3 SAQ, 0 VSAQ), 369 remain (16/340/13). No full chapter reviewed yet, 32 remain. All 36 shared Paper I routes checked separately. Final developer handover open.
+**Remaining** — First pass complete with zero legacy answers in each group. Retrospective 13/374 (2 LAQ, 11 SAQ, 0 VSAQ by route), 361 remain (16/332/13). Last fully reviewed chapter [Thyroid](thyroid.html), 1/32 complete, 31 remaining. All 36 shared Paper I routes checked separately. Final developer handover open.
 
 **Last completed chapter (first pass)** — [AETCOM](aetcom.html) 8/8. Earlier chapters include [radiology](radiology.html) 6/6, [oncology](oncology.html) 5/5, [anaesthesia](anaesthesia.html) 7/7, [miscellaneous orthopaedics](orthomisc.html) 18/18, [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — [Thyroid S2A](thyroid.html#S2A), chapter 24 PDF 25 position 4A, thyroid function tests and interpretation, UID p2-01-S2A, reader and index 6, SAQ 7 with separate three-mark core. Continue with S2B scan as its own three-mark entry. Keep the breast staging hold open.
+**Next** — [Parathyroid S1](parathyroid.html#S1), chapter 25 PDF 26 position 1, p2-02-S1, index 14 and local reader 1, SAQ 7. Check hyperparathyroidism forms, primary work-up, operative indications, selection and follow-up. Retain the breast staging hold.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Independent retrospective · 03 · thyroid complete
+
+Chapter 24 PDF 25 positions 4–8 and PDF 26 position 9. Primary entries only. Index and local reader numbers agree. SAQ 7 with separate three-mark cores except S2B and S7, both explicitly 3 with additional notes. Preserve those two SAQ routes and add a three-mark view using the existing UIDs. No extra CQ, OR or case details inferred. Stars below refer to source groups and do not assign repeat counts to subparts. Printed pages precede PDF locators.
+
+|Position · reader · destination|Evidence and corrections|SRB 6e ch 6 · Bailey & Love 28e ch 55 · clinical checks|
+|---|---|---|
+|4A · 6 · [p2-01-S2A](thyroid.html#S2A)|S2 ★★★ T3. No separate sitting inferred. Adult cascade, pituitary exception, six matched patterns, assay interference and monitoring.|Function and investigations 449, 453–455 (461, 465–467) · tests 852–855 (873–876) · [NICE NG145, 2023 update](https://www.nice.org.uk/guidance/ng145/chapter/Recommendations) §1.2|
+|4B · 7 · [p2-01-S2B](thyroid.html#S2B)|Same group. Sep 2020 NTRUHS uptake scan VSAQ. Preserved pattern drawing. Separated distribution from uptake, pregnancy and lactation precautions.|Scanning 453–455, 463 (465–467, 475) · 852–855 (873–876) · [EANM/SNMMI 2019](https://doi.org/10.1007/s00259-019-04472-8) · [ETA nodules 2023](https://doi.org/10.1530/ETJ-23-0067)|
+|5 · 8 · [p2-01-S3](thyroid.html#S3)|S3 ★★★★★ T2. Jan 2016 and Jan 2018 NTRUHS SAQ. Solitary nodule causes, signs, functional and structural assessment, new Bethesda tree and cytology-led treatment.|Solitary nodule 454–457 (466–469) · 858–860 (879–881) · [ETA nodules 2023](https://doi.org/10.1530/ETJ-23-0067) · [ATA toxic nodules](https://www.thyroid.org/toxic-nodule-multinodular-goiter/)|
+|6 · 9 · [p2-01-S4](thyroid.html#S4)|S4 T2 cluster. Jul 2017 NTRUHS papillary SAQ only. Jul 2018 medullary and May 2024 supplementary Hürthle-cell MCQ excluded. Distinguished age-based staging from recurrence risk, surveillance eligibility, operative extent, radioiodine selection and palliation.|Carcinoma 468–470, 472 (480–482, 484) · 867–870 (888–891) · [ATA adult differentiated cancer 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/) · [AJCC eighth edition](https://pmc.ncbi.nlm.nih.gov/articles/PMC5467103/) · [NCI treatment PDQ](https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq)|
+|7 · 10 · [p2-01-S5](thyroid.html#S5)|S5 ★★★ T3. 2022 and Jun 2025 classification associations only. Hashimoto pathology, functional states, nodules, lymphoma red flags and treatment indications.|Thyroiditis 478, 485 (490, 497) · 871–872 (892–893) · [ATA Hashimoto](https://www.thyroid.org/hashimotos-thyroiditis/) · [NICE NG145, 2023 update](https://www.nice.org.uk/guidance/ng145/chapter/Recommendations)|
+|8A · 11 · [p2-01-S6A](thyroid.html#S6A)|S6 ★★★★ T3. Jul 2017 NTRUHS complications SAQ. Timing, early recognition, bedside wound release with airway rescue, calcium and nerve protection.|Operations and complications 479, 482–485 (491, 494–497) · 863–866 (884–887) · [DAS/BAETS/ENT-UK 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9291554/) · [Society for Endocrinology adult guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC5314808/)|
+|8B · 12 · [p2-01-S6B](thyroid.html#S6B)|Same group, no separate sitting. Preserved anterior extent drawing. Clarified capsular dissection, consent, tissue preservation and scope of post-hyperthyroidism testing intervals.|Surgery 479, 482–485 (491, 494–497) · 863–870 (884–891) · [ATA adult differentiated cancer 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/) · [NICE NG145, 2023 update](https://www.nice.org.uk/guidance/ng145/chapter/Recommendations) §1.7.8 · [laryngeal assessment](https://pubmed.ncbi.nlm.nih.gov/26970554/)|
+|9 · 13 · [p2-01-S7](thyroid.html#S7)|S7 ★★★ T3. Jun 2025 supplementary KNRUHS Graves essay component. Clinical diagnosis, immediate support, Graves-specific sequence, cardiac hazards and triggers.|Crisis 464, 483–484 (476, 495–496) · 866 (887) · [Indian Thyroid Society 2025 §5](https://www.indianthyroidsociety.in/assets/img/guidelines/Management_of_Hyperthyroidism%20in%20Adults%20in%20India_Abridged.pdf) · [Endotext table 3](https://www.ncbi.nlm.nih.gov/books/NBK278927/table/thyroid-storm.T.treatment_of_thyroid_sto/) · [cardiac precautions](https://pmc.ncbi.nlm.nih.gov/articles/PMC13506520/)|
+
+- Baseline a05a52d745de8ae1c8b2352193b605d7a70106ec → b019b5d6a186f9a9990ca5adb320251edbef4299. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model a0ca2ee2be47af11057dc1b5a9be136bda81fdce with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Firebase b73e5d3be593abb945d00b5c95d2737ae91478a5, audit findings 5a7e4723a8922b6a149eea32ab55a62ead2a2808. Historical first-pass figures below remain dated to their batches.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 b937d829e0ffa2a5f8b53934649cf43519bdfe6d67ecd4e4b0181186e0806a8a → 11dddec1dc975a32ee579553ffdd173629092774256010f70e973ef2ccfad3e3.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- Matched all 34 baseline HTML and register files against remote. Checked ambiguous printed SRB folios 456, 464 and 482 visually. Scratch `node review59.cjs` compared unchanged answers, parsed metadata, grouped assets and references. Retained all eight three-mark cores and 27 strong spans. `node inventory56.cjs` found 374 unique UIDs, no differences in digests, order, categories or marks, all 367 index links resolving to 363 targets and 36 shared Paper I matches.
+- `python -W ignore vis59.py` rendered text at width 320 (rightmost word below 278) and the two retained drawings separately at 320 px. No multi-sentence or over-97-character bullets flagged. No exact nine-word match flagged against bounded book text. Limited screen only. Thyroid total five SVGs, eight branching charts and one table. Preserve old highlights and ink versions across reflow. Real devices, Android, themes, Liquid Glass, handwriting, stylus and text scaling untested.
+- Technical checks local only for each row. AI-assisted student revision notes — faculty review pending, particularly cancer selection and emergency treatment. Commercial rights review outstanding separately. No integration, release or deployment. Final developer handover remains open.
 
 ## Independent retrospective · 02 · thyroid developmental lesions
 
@@ -1528,7 +1553,7 @@ The anchor links join to the permanent register below for reader position, group
 |Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through AETCOM have 86 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|2575736bc114f3213f0b620c02e0b20afcc19c0b|Markup and tracking example only. Newer checkpoint reports 203 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|a0ca2ee2be47af11057dc1b5a9be136bda81fdce|Markup and tracking example only. Newer checkpoint reports 204 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
