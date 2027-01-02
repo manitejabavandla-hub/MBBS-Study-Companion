@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-41/60 draft chapters complete, 42 partial (3/12). 210/317 theory (11 L, 2 LS, 79 S, 115 V, 3 mixed LSV), 107 remaining. 8/9 facts, 218/326 covered, 14 SVG. Next 42 S2 quinsy PDF34 definition, etiopathogenesis, features and management.
+41/60 draft chapters complete, 42 partial (5/12). 212/317 theory (11 L, 2 LS, 81 S, 115 V, 3 mixed LSV), 105 remaining. 8/9 facts, 220/326 covered, 14 SVG. Next 42 S4 parapharyngeal space and abscess PDF34.
+
+## 2 Jan 2027 • 42 ent-head-neck-space-infections S2–S3
+00d5d64d15d17cdabd2d50520a406769c1840d86 → 40b0edf565cfb0b690c5f01a5de4d9772201b779 HTML verified by exact readback. +2 SAQ inferred 7 each, +0 facts/SVG. HAQ (3) PDF34, years checklist only, original papers pending. VSAQs remain separate.
+- ent-quinsy S2 T1 **** named Aug 2015, Feb 2016 NTRUHS and Jan 2024, Jun 2025 supplementary KNRUHS (Quincy variant). Printed/PDF Dhingra 7 ch52 peritonsillar abscess 298–299/313–314 and Logan Turner 11 pharyngeal infection PTA 177–178/198–199. [AFP 2017](https://www.aafp.org/pubs/afp/issues/2017/0415/p501.html).
+- ent-retropharyngeal-abscess-saq S3 T3 **** Jan 2015 NTRUHS child stridor component only, cluster 2 named 0. Dhingra ch52 acute/chronic 299–301/314–316, Logan Turner ch31 spaces and drainage 279,285–286/300,306–307. [RCH 2024](https://www.rch.org.au/clinicalguide/guideline_index/sore_throat/) and [UCSF paediatric antimicrobial guidance, undated](https://idmp.ucsf.edu/content/peritonsillar-retropharyngeal-abscess), consulted 2 Jan 2027.
+- Both self-reviewed for scope/anatomy then airway, antimicrobial and drainage decisions. Independent outlines then prose review and Python ten-word overlap zero both books. Indian protocol, local resistance, faculty and rights clearance pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage historical 08ca93d 15, pin 3a0c8d5 inventory 167 matched. 210 → 212. Deep comparison after removing additions differed only in expected ch42 references, all old questions identical. 254 unique IDs, internal links resolved, 42 reference groups. node --test app/ent.test.cjs 4/4 twice. No annotation shift expected or importer change for batch. Chromium launcher missing /usr/lib/chromium/chromium, clipping and narrow views untested. External link audit and release integration pending.
 
 ## 2 Jan 2027 • 42 ent-head-neck-space-infections S1
 1c887fddc1f616177d4c6fdcc5fd69bbd3ce6e80 → d52a8a4cd9b55a8895036df8c55e07936e7a142b exact HTML readback. +1 ent-ludwig-angina inferred SAQ 7, no new facts or diagrams. HAQ (3) PDF34 T3 **** KNRUHS April 2026 supplementary Part I MCQ10 only, cluster once, named zero, original paper unverified. V1 separate.
