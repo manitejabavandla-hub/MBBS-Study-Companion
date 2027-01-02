@@ -1,6 +1,16 @@
 # ENT theory • content/ent-theory
 
-41/60 draft chapters complete, 42 partial (7/12). 213/317 theory (11 L, 2 LS, 82 S, 115 V, 3 mixed LSV), 104 remaining. 9/9 facts, 222/326 covered, 14 SVG. Next 42 V2 Quinsy PDF35 T1 separate 3 marks.
+42/60 draft chapters complete. 218/317 theory (11 L, 2 LS, 82 S, 120 V, 3 mixed LSV), 99 remaining. 9/9 facts, 227/326 covered, 14 SVG. Next 43 S1 Causes of oropharyngeal cancer PDF35 T0, SAQ per checklist (heading inferred).
+
+## 2 Jan 2027 • 42 ent-head-neck-space-infections complete 12/12
+Base 5cc59ffb2e82c4510df267ecb51792365ef1de4d → de0b107a99f249db0684b698aea9b45cacac334a (+3 V, 216 theory) → c9d37834ddc2d8d558653f429ab342fdf3e05528 (+2 V, 218 theory). Exact remote HTML verified twice. No new diagrams. HAQ (3) PDF35 checklist only, original papers unverified. Separate inferred 3 marks each. Dhingra 7 ch52 and Logan Turner 11 ch31 printed/PDF.
+- V2 ent-quinsy-short T1 Quincy variant, SAQ cluster Aug 2015 and Feb 2016 NTRUHS, Jan 2024 and Jun 2025 supplementary KNRUHS. D quinsy 298–299/313–314, L space and drainage 279,285–286/300,306–307. [RCH Oct 2024](https://www.rch.org.au/clinicalguide/guideline_index/sore_throat/).
+- V3 ent-gillette-spaces T0 no hits. D paired spaces 299–300/314–315, L anatomy 279/300 distinguishes alar fascia and danger space. Anatomy only.
+- V4 ent-acute-retropharyngeal-short T3 Jan 2015 NTRUHS stridor component only, cluster 2 named 0. D acute abscess 299–300/314–315, L anatomy and infection 279,285–286/300,306–307. [RCH Oct 2024](https://www.rch.org.au/clinicalguide/guideline_index/sore_throat/).
+- Repeated V4 ent-chronic-retropharyngeal-short T0 no hits. D chronic abscess 301/316, L prevertebral plane and TB 279,284/300,305. [India INDEX-TB 2016 §17](https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/5585665076Index-TB-Guidelines.pdf#page=94). No regimen specified.
+- V5 ent-parapharyngeal-space T3 July 2018 NTRUHS S4 abscess linkage only. D boundaries and spread 301–302/316–317, L compartments and signs 279,285/300,306. Anatomy only.
+- Pass 1 scope, anatomy and airway checked. Pass 2 wording, safety and source overlap self-reviewed. Local antimicrobial policy, faculty and commercial rights review pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage historical 08ca93d 15, current 3a0c8d5 167, 213 → 216 → 218. Prior parsed questions deep equal each time, new marks 3, 260 unique IDs, fragment links resolved, 42 reference groups. No annotation shift or importer change expected. node --test app/ent.test.cjs 4/4 baseline and both candidates after adding missing app.js to isolated fixture directory. Root and ent AGENTS.md and HANDOVER.md HTTP 404. /usr/lib/chromium/chromium missing, narrow view and clipping untested. Full external link and release integration pending.
 
 ## 2 Jan 2027 • 42 ent-head-neck-space-infections S4 and V1
 3b3972a672f15f68388d3c98b99b932dc35485c9 → 85b15672126c1faa7334226ab4a7f91f5b495851 HTML verified by exact readback. HAQ (3) PDF34, checklist only, papers pending.
