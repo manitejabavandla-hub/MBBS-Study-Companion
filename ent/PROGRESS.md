@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-37/60 draft chapters complete. 191/317 theory (8 L, 2 LS, 69 S, 109 V, 3 mixed LSV), 126 remaining. 7/9 facts, 198/326 covered, 14 SVG. Next 38 Adenoids PDF 31 S1 adenoiditis **** T3 aetiology, clinical features and management, then S2.
+38/60 draft chapters complete. 193/317 theory (8 L, 2 LS, 71 S, 109 V, 3 mixed LSV), 124 remaining. 7/9 facts, 200/326 covered, 14 SVG. Next 39 Tumours of nasopharynx PDF 31 L1 juvenile nasopharyngeal angiofibroma **** T1 aetiopathology, clinical features, diagnosis and management.
+
+## 2 Jan 2027 • 38 ent-adenoids complete 2/2
+99d2935e27e0216b55bb0ba37a8c5e66c4efc5d7 → a880a092c47c6d51dbec5f4de91194652dc78e28 exact readback. +2 SAQ, no new facts or SVG. HAQ (3) PDF 31 checklist only, original papers unverified. Book pages printed/PDF.
+- S1 ent-adenoiditis **** T3 inferred 7. KNRUHS Apr 2026 Suppl I hypertrophy/effusion component only, no standalone naming in six-event cluster. D7 ch48 adenoids 275–276/290–291. LT11 ch56 infection, sleep and palatal precautions 533–534,539/554–555,560. [S2k 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10409824/) and [StatPearls Adenoiditis online consulted 2 Jan 2027](https://www.ncbi.nlm.nih.gov/books/NBK536931/). No specific Indian antibiotic schedule verified or prescribed.
+- S2 ent-adenoid-facies **** T1 printed 5/3 shared SAQ, explicit core. NTRUHS Feb 2017 LAQ, KNRUHS Jul 2021 and Jan 2024 VSAQ. D7 ch48 facies 275–276/290–291, LT11 ch56 obstruction context 533–534/554–555, [S2k 2023 examination](https://pmc.ncbi.nlm.nih.gov/articles/PMC10409824/).
+- Both self-reviewed twice for clinical scope, red flags, obstruction versus infection and diagnostic limits. Expression and rights self-review twice, Python ten-word matches zero against both extracted books. Faculty and rights clearance pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage and fixture-font compile historical 08ca93d 15, pin 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 167, base 191 → 193. Prior parsed questions identical, 231 unique IDs, fragments resolved. node --test ent.test.cjs 4/4 twice. No importer change or annotation shift expected. Root AGENTS.md and HANDOVER.md both branches and content ent/AGENTS.md HTTP 404. /usr/lib/chromium/chromium missing, narrow views and clipping untested. Full release integration and all prior external links unchecked.
 
 ## 2 Jan 2027 • 37 ent-pharynx-anatomy complete 7/7
 Base c84ada69e72b4f0a655bc579aae10b9a968ee763 → 7a73ab6d6e07973c395a4f3ea29c0c248d4e8749 exact remote readback. +3 VSAQs at inferred 3 marks, +1 fact, +0 SVG. HAQ (3) PDF 31 checklist only, original papers unverified. D7 and LT11 printed/PDF. Anatomy sources checked 2 Jan, no clinical guideline threshold or drug recommendations.
