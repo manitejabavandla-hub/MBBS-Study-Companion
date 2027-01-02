@@ -2,9 +2,29 @@
 
 AI-assisted student revision notes — faculty review pending
 
+## 2 January 2027 IST · Clinical Methods VSAQs 4–8
+
+Current checkpoint. 322/339 draft answers from 338 source questions, 17 remaining. 14 LAQs, 125 SAQs and 183 VSAQ group entries. 308 SVGs and 54 tables. Chapters 1–20 drafted. Chapter 21 has 12/17. Baseline b8eea2864ee775ff3223421075400b38045d811c. Run 3f517840-bba8-8323-b76c-9e76ff4770b3.
+
+Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaf 38 controls order, numbering and categories. Ophthalmology-Coverage.csv indices 316–320 (zero-based) crosswalk only. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
+
+| Item and ID | K | P | Scope and checks |
+|---|---|---|---|
+| V4 `oph-exam-diplopia` | 495 | 228, 621 | Monocular and binocular causes. NHS warning signs. Feb 2018 NTRUHS concerned paralytic squint only. |
+| V5 `oph-exam-snellen` | 496–497 | 235 | Letter dimensions, testing and interpretation. Jun 2025 Suppl KNRUHS visual acuity association and Jan 2024 MCQ option only. |
+| V6 `oph-exam-follicles` | 523 | 369, 380 | Causes of follicles, distinct from papillae. PMC5621260. No independent year assigned. |
+| V7 `oph-exam-nodules` | 156, 504, 524 | 275, 540 | Inflammatory and other nodules. PMC3744777. No independent year assigned. |
+| V8 `oph-exam-pupils` | 504, 544 | 96, 603, 911 | Three definitions under one ID. PMC8056339 and AAPOS. Jun 2025 Suppl, Nov 2025 and Apr 2026 Suppl Part I KNRUHS cluster concerns leukocoria. Anisocoria was an MCQ association only. |
+
+Commercial review pending. Independent text and three original diagrams. No clearance claimed.
+
+Technical checks passed. Chapter 21 through V8 checked for order, marks, reserved IDs, references, strict HTML and rendered SVG labels. 343 unique HTML IDs. Isolated reader 32dd4d6c6257cf4df44334f56e418d089e596b1b imported 322 unique questions, preserving all 317 prior records. Read-only ENT model 99d2935e27e0216b55bb0ba37a8c5e66c4efc5d7 imported 191. Physical device, Apple Pencil and release integration checks pending. No deployment.
+
+Next — Chapter 21 Clinical Methods in Ophthalmology, VSAQ 9, Mydriasis - define, causes, `oph-exam-mydriasis`. HAQ leaf 38. Continue inside the existing VSAQ group before references.
+
 ## 2 January 2027 IST · Clinical Methods in Ophthalmology
 
-Current checkpoint. 317/339 draft answers from 338 source questions, 22 remaining. 14 LAQs, 125 SAQs and 178 VSAQ group entries. 305 SVGs and 54 tables. Chapters 1–20 drafted. Chapter 21 has 7/17. Baseline 11984dcc83016baeb4226e9551fc0e4eb0b7c5bc. Run a30cd6cc-c218-8323-a7cd-719446c20a98.
+Earlier checkpoint. 317/339 draft answers from 338 source questions, 22 remaining. 14 LAQs, 125 SAQs and 178 VSAQ group entries. 305 SVGs and 54 tables. Chapters 1–20 drafted. Chapter 21 has 7/17. Baseline 11984dcc83016baeb4226e9551fc0e4eb0b7c5bc. Run a30cd6cc-c218-8323-a7cd-719446c20a98.
 
 Academic self-check completed. Faculty review pending. Ophthalmology-HAQ-12Year(3).pdf leaves 37–38 control order, numbering and categories. Ophthalmology-Coverage.csv indices 311–315 (zero-based) crosswalk only. K = Khurana 6th edition printed pages. P = Parsons 23rd edition PDF leaves.
 
