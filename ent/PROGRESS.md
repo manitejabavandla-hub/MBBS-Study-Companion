@@ -1,6 +1,12 @@
 # ENT theory • content/ent-theory
 
-44/60 draft chapters complete, 45 partial 1/7. 223/317 theory (11 L, 2 LS, 87 S, 120 V, 3 mixed LSV), 94 remaining. 9/9 facts, 232/326 covered, 14 SVG. Next 45 S2 infant versus adult larynx PDF36.
+44/60 draft chapters complete, 45 partial 2/7. 224/317 theory (11 L, 2 LS, 88 S, 120 V, 3 mixed LSV), 93 remaining. 9/9 facts, 233/326 covered, 14 SVG. Next 45 S3 functions of larynx PDF36.
+
+## 2 Jan 2027 • 45 ent-larynx-anatomy 2/7
+cfa2c19046ab70f2cf06bcadd7ae4e0dca45b888 → 73744d2226dbab4f212ececd9a128e8fbd92ad5e HTML read back identical (+1 S, +0 SVG).
+- ent-infant-adult-larynx S2 HAQ (3) PDF36 T3 *** inferred 7. KNRUHS Nov 2025 component only, laryngomalacia T2 cluster ×2, named ×0, original paper unverified. D7 ch56 Paediatric larynx printed 323/PDF338, L11 ch17 Infant larynx 153/174. [2020 airway review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7288604/) and [2022 imaging discussion](https://pmc.ncbi.nlm.nih.gov/articles/PMC9600057/) checked 2 Jan 2027. Anatomy only.
+- Pass 1 checked level, oedema and fixed cricoid vs measured lumen. Pass 2 checked scope, safety and original wording. Faculty and rights approval pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage 08ca93d 15, release 3a0c8d5 167, 223 → 224. Prior chapters and S1 deep equal, 269 unique IDs, 45 references, fragment links resolved. node --test app/ent.test.cjs initially ENOENT app/app.js, fetched matching dependency then 4/4 twice. No annotation shift expected or new category. Narrow views, clipping, external link audit and live routes untested. Release inventory and pin pending. AGENTS.md, ent/AGENTS.md and HANDOVER.md returned 404.
 
 ## 2 Jan 2027 • 45 ent-larynx-anatomy started
 4548c92ee0184a578105c26652c9e8aafdba8260 → e6a4b3480f67d377581cabfb7020f822766b8f94 read back identical (+1 S, +0 SVG).
