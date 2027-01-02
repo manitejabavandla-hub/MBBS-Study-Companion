@@ -2,7 +2,9 @@
 
 AI-assisted student revision notes — faculty review pending
 
-**2 January 2027 · content/surgery-paper-ii · Miscellaneous orthopaedics · S1–S3B**
+**2 January 2027 · content/surgery-paper-ii · Miscellaneous orthopaedics · S4–S13**
+
+[Content 249cde6071384e376955f0f85c875fb9459885cd](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/249cde6071384e376955f0f85c875fb9459885cd) follows ledger 76e696c6de8b72ae8a95b790e42e616d3fb3e54c.
 
 [Content 82af80d031e536418f5e195597ff14490f1926ba](https://github.com/manitejabavandla-hub/MBBS-Study-Companion/commit/82af80d031e536418f5e195597ff14490f1926ba) follows ledger 449a52b14706b2397fb83051bed151719ccb0842.
 
@@ -110,23 +112,52 @@ AI-assisted student revision notes — faculty review pending
 
 |Measure|Legacy baseline|This batch|Redeveloped to date|
 |---|---:|---:|---:|
-|Chapters|32|0|27 of 32|
-|Imported entries|367|7 replacements|337 of 374|
-|Distinct indexed targets|363|7|326 of 363|
-|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 7 / 0|18 / 310 / 9|
+|Chapters|32|1|28 of 32|
+|Imported entries|367|11 replacements|348 of 374|
+|Distinct indexed targets|363|11|337 of 363|
+|LAQ / SAQ / VSAQ entries|18 / 336 / 13|0 / 11 / 0|18 / 321 / 9|
 |Reuse entries within Paper II|4|0|4 of 4 independently rewritten|
-|Answer SVGs|132|2 new drawings|144|
-|Classification trees / flow blocks|240 / 214|6 / 2|170 / 80|
-|Tables|0|1|31|
-|Imported chapter reference sections|32|1 updated|337 answers mapped across 27 chapters and part of chapter 51|
+|Answer SVGs|132|2 new drawings|146|
+|Classification trees / flow blocks|240 / 214|6 / 3|176 / 83|
+|Tables|0|1|32|
+|Imported chapter reference sections|32|1 updated|348 answers mapped across 28 chapters|
 
-**Remaining** — 5 unfinished chapters, 37 primary reader entries (0/33/4). The 337 drafts include 326 distinct indexed destinations, seven unindexed additions and all four local reuse entries. Final source count awaits reconciliation. The 33 shared urology entries remain outside the Paper II importer count.
+**Remaining** — 4 unfinished chapters, 26 primary reader entries (0/22/4). The 348 drafts include 337 distinct indexed destinations, seven unindexed additions and all four local reuse entries. Final source count awaits reconciliation. The 33 shared urology entries remain outside the Paper II importer count.
 
-**Last completed chapter** — [Regional disorders](regional.html) 11/11. Earlier chapters include [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
+**Last completed chapter** — [Miscellaneous orthopaedics](orthomisc.html) 18/18. Earlier chapters include [regional disorders](regional.html) 11/11, [amputations](amputations.html) 8/8, [metabolic bone disease](metabolic.html) 5/5, [soft tissue disorders](softtissue.html) 6/6, [arthritis](arthritis.html) 6/6, [bone tumours](bonetumours.html) 6/6, [bone infections](boneinfection.html) 11/11, [congenital malformations](congenital.html) 4/4, [lower limb injuries](lowerlimb.html) 11/11, [upper limb injuries](upperlimb.html) 16/16, [peripheral nerve injuries](nerves.html) 12/12, [fractures](fractures.html) 23/23, [operative surgery](operative.html) 14/14, [miscellaneous](miscellaneous.html) 9/9, [spleen](spleen.html) 6/6, [liver](liver.html) 13/13, [gallbladder and pancreas](biliary.html) 21/21, peritoneum 10 including A1, hernia 22, rectum and anal canal 17, appendix 4, obstruction 12, intestine 12, upper GI 31, breast 21, parathyroid and adrenals 6, thyroid 13. All await retrospective and faculty review.
 
-**Next** — Chapter 51 PDF 55 [Management of residual post-polio paralysis in a 12-year-old](orthomisc.html#S4), p2-28-S4, index 331, reader 338, local 8. Then separate S5A and S5B. Eleven legacy entries remain here.
+**Next** — Part B, chapter 52 PDF 56 [Common drugs in general anaesthesia](anaesthesia.html#S1), p2-29-S1, index 342, reader 349, local 1. Check the chapter heading count against all seven routes before writing.
 
 **Integration hold** — Manifest count reconciled at 374 (18/343/13), 370 primary and four reuse entries. Index remains 367 links to 363 targets. Developer review still needed for seven unindexed A1 routes (upper GI, intestine, hernia, peritoneum, liver, fractures and lower limb), mixed source order and a separate MCQ view. Preserve every existing route. No release change.
+
+## Miscellaneous orthopaedics · chapter 51 · PDF 55–56 · first pass complete 18/18
+
+Eleven primary replacements after the seven entries below. S4–S13 retain their combined short-answer order, including the split S5. No printed numerical marks, CQ label or OR. Seven denotes editorial SAQ depth with a separate three-mark core. No sitting means none verified in the available 2015–26 set. All eleven passed scope, technical and safety checks. Independent retrospective, faculty and commercial rights reviews remain open per ID.
+
+|PDF · local · index · reader · route and UID|Source number, requirements and appearances|Sections and guidance checked 2 January 2027|
+|---|---|---|
+|55 · 8 · 331 · 338 [S4](orthomisc.html#S4) p2-28-S4|4 unstarred. Management of residual polio paralysis in a 12-year-old. No limb, strength or deformity assumed. Functional assessment, orthoses, reconstruction and growth surveillance. No sitting.|SRB 6e p 774 muscle weakness context only. Bailey & Love 28e pp 632–633 poliomyelitis and contractures. [Joseph and Watts 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4619376/)|
+|55 · 9 · 332 · 339 [S5A](orthomisc.html#S5A) p2-28-S5A|5A unstarred. Arthroscopy, indications, knee technique and aftercare. Meniscus and cruciate associations only. No separate sitting attributed from the T3 pair.|Bailey & Love 28e pp 503–504 arthroscopic assessment and pp 564–565 meniscal surgery. [NHS arthroscopy](https://www.nhs.uk/tests-and-treatments/arthroscopy/) · [NICE NG226 §1.7](https://www.nice.org.uk/guidance/ng226/resources/osteoarthritis-in-over-16s-diagnosis-andmanagement-pdf-66143839026373) · [AAOS acute isolated meniscal pathology 2024](https://new.aaos.org/globalassets/quality-and-practice-resources/acute-meniscal-pathology/amp-cpg.pdf)|
+|55 · 10 · 333 · 340 [S5B](orthomisc.html#S5B) p2-28-S5B|5B unstarred T3 pair. Arthroplasty with selection and knee principles. May 2024 KNRUHS supplementary knee osteoarthritis SAQ management component only, papers I/II pooled.|SRB 6e pp 236, 315 replacement thrombosis and prosthesis context. Bailey & Love 28e pp 558, 561, 565, 567 hip and knee reconstruction. [NICE NG157](https://www.nice.org.uk/guidance/ng157/resources/joint-replacement-primary-hip-knee-and-shoulder-pdf-66141845322181) · [NICE NG226 §1.7](https://www.nice.org.uk/guidance/ng226/resources/osteoarthritis-in-over-16s-diagnosis-andmanagement-pdf-66143839026373) · [NHS knee replacement complications](https://www.nhs.uk/tests-and-treatments/knee-replacement/complications/)|
+|55 · 11 · 334 · 341 [S6](orthomisc.html#S6) p2-28-S6|6 ★★★★ T2 bone scintigraphy. NTRUHS Jul 2018 and KNRUHS Apr 2021 Paper I VSAQ cluster. Tracer, indications, phases and limitations.|SRB 6e pp 148, 537 bone scan applications. Bailey & Love 28e pp 126, 129–130 nuclear imaging. [SNMMI bone scintigraphy 4.0](https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2023/Bone%20Scintigraphy_UPDATED2024.pdf) · [EANM bone scintigraphy guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC4932135/)|
+|55 · 12 · 335 · 342 [S7](orthomisc.html#S7) p2-28-S7|7 unstarred T3 hip abductor test. Jun 2025 KNRUHS supplementary femoral neck fracture LAQ component only, pooled I/II. Hip dysplasia and Perthes associations are not extra sittings.|Bailey & Love 28e pp 489–490 hip examination and p 551 abductor function. [Trendelenburg sign review](https://www.ncbi.nlm.nih.gov/sites/books/NBK555987/)|
+|55 · 13 · 336 · 343 [S8](orthomisc.html#S8) p2-28-S8|8 unstarred T3. McMurray technique, side-specific rotation and limitations. No named written sitting. Related MCQ recorded separately below.|Bailey & Love 28e pp 493, 564–565 knee examination and meniscal lesions. [AAOS acute isolated meniscal pathology 2024](https://new.aaos.org/globalassets/quality-and-practice-resources/acute-meniscal-pathology/amp-cpg.pdf) · [McMurray test review](https://pmc.ncbi.nlm.nih.gov/articles/PMC2704345/) · [Meniscal anatomy review](https://pmc.ncbi.nlm.nih.gov/articles/PMC2796951/)|
+|55 · 14 · 337 · 344 [S9](orthomisc.html#S9) p2-28-S9|9 ★★★ T3 role of orthopaedic physiotherapy. NTRUHS I Jan 2015 SAQ. Protection, restoration, tasks and reassessment.|SRB 6e pp 129, 157 rehabilitation and splinting. Bailey & Love 28e pp 561, 564–565 rehabilitation after hip and knee treatment. [NICE NG211](https://www.nice.org.uk/guidance/ng211/resources/rehabilitation-after-traumatic-injury-pdf-66143770162117) · [NICE NG157](https://www.nice.org.uk/guidance/ng157/resources/joint-replacement-primary-hip-knee-and-shoulder-pdf-66141845322181) · [NHS venous thrombosis](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/)|
+|55 · 15 · 338 · 345 [S10](orthomisc.html#S10) p2-28-S10|10 unstarred T2 therapeutic ultrasound in orthopaedics. VSAQ topic cluster NTRUHS Jan 2016 and KNRUHS May 2024 supplementary, papers I/II pooled. No per-year paper inferred.|Bailey & Love 28e p 575 exercise context only. Technique and safety from the following sources. [Therapeutic ultrasound review](https://pmc.ncbi.nlm.nih.gov/articles/PMC7802764/) · [Electrophysical precautions 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3031347/) · [Medtronic India InterStim alert](https://www.medtronic.com/in-en/patients/treatments-therapies/neurostimulator-urinary-retention/important-safety-information/product-advisories.html) · [NICE NG226 electrotherapy](https://www.ncbi.nlm.nih.gov/sites/books/NBK588843/?report=printable)|
+|55 · 16 · 339 · 346 [S11](orthomisc.html#S11) p2-28-S11|11 ★★★ shortwave diathermy treatment. Modes, safe application and burn prevention. No sitting.|SRB 6e p 20 wound therapy mention only. Modality and restrictions from the following sources. [Electromagnetic modalities review](https://pmc.ncbi.nlm.nih.gov/articles/PMC6746309/) · [Electrophysical precautions 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3031347/) · [Medtronic India InterStim alert](https://www.medtronic.com/in-en/patients/treatments-therapies/neurostimulator-urinary-retention/important-safety-information/product-advisories.html) · [NICE NG226 electrotherapy](https://www.ncbi.nlm.nih.gov/sites/books/NBK588843/?report=printable)|
+|55 · 17 · 340 · 347 [S12](orthomisc.html#S12) p2-28-S12|12 unstarred bursa. Origin, anatomical examples, inflammation and infection. No sitting.|SRB 6e pp 82–84 bursae and bursitis. Bailey & Love 28e pp 539–540 elbow bursae. [AAFP superficial bursitis 2017](https://www.aafp.org/afp/2017/0215/p224)|
+|56 · 18 · 341 · 348 [S13](orthomisc.html#S13) p2-28-S13|13 unstarred T3 knee deformity. Feb 2025 KNRUHS knee tuberculosis VSAQ component only, papers I/II pooled. Describe flexion, valgus, external rotation and associated posterior tibial displacement.|Bailey & Love 28e pp 607–608 osteoarticular tuberculosis. Knee deformity description from Indian guidance. [India INDEX-TB knee section](https://tbcindia.mohfw.gov.in/wp-content/uploads/2023/05/5585665076Index-TB-Guidelines.pdf)|
+
+**MCQ only** — PDF 55 near S8, KNRUHS II Jan 2024. Firm capsular attachments reduce medial meniscal mobility and increase vulnerability. See [meniscal anatomy review](https://pmc.ncbi.nlm.nih.gov/articles/PMC2796951/). Developer request for a separate fact view remains open. No extra route, UID or written credit.
+
+### Chapter 51 verification · S4–S13
+
+- Baseline 82af80d031e536418f5e195597ff14490f1926ba → 76e696c6de8b72ae8a95b790e42e616d3fb3e54c. No competing change or open head PR visible. Read register, index, chapter, instructions, handovers and findings. Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b unchanged. Pinned ENT 3a0c8d5a562caa80aee63ca2654e016bfbfd3f69 and Ophthalmology 60c31c3c3cb9307ff15fa782d85fb46b9fcb4ae6 remain isolated fixtures. Compared current ENT model 99d2935e27e0216b55bb0ba37a8c5e66c4efc5d7 with historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c. Unchanged Firebase and audit revisions below.
+- Verified SHA-256 for HAQ a44a43549bfb2789c8f55d7b7e958c0ef93a7ccd60365377a12e1be77020118f, SRB f8f0bf8cc593f9d7d998d986047c7bbda4b56973f38b729d9f829d9698505b6a and Bailey 6a2b353706624bb430b899af864a82244c5fc4671a39985e8bbbd848b17d74cb. Chapter SHA-256 361de922a57c91be311a6e6c1e635caf380fc65ef7dc33d8adc1f5912535bc9a → 8c3b0dd28ac7254efb412559f80b731a38921e04470b6e65739d56731ad1e062.
+- Both textbooks searched per topic. SRB provides no adequate dedicated S5A, S7, S8, S10 or S13 account located. Venous testing and gastrointestinal meniscus signs do not answer hip and knee questions. Neither volume established a full physiotherapy device protocol. Use the cited safety sources and confirm the local equipment and implant instructions before clinical use. NICE NG226 limits osteoarthritis indications. INDEX-TB describes four findings under the traditional triple heading. No historical drug schedule imported. Faculty to review orthotic selection, modality safety and local tuberculosis pathway. External protocol rights still require assessment.
+- NOTES_REF 187d3205cef4f779085b98d2f5e4087fa099790d and separate before/after NOTES_ROOT fixtures. `node --test reader/app/{content,ent,notes-release}.test.cjs` passed 12/12 twice. Main d02f6489b676979e8aa37f87a232336c9beba363 theory.html control with `node --test reader/app/content.test.cjs` failed 5/5 on unsupported font-weight. No tests or app code changed.
+- `node check52.cjs` compared sources, parsePage, compile, group assets and references. All other chapters and first seven articles unchanged. Preserved order, IDs, labels, digests and links. Index byte-identical. Editorial 7 replaces generic 6–7 for these eleven. Eleven cores and 25 strong spans survived import. `python vis52.py` checked point lengths, nine-word sequences against legacy and bounded textbook text (zero matches after revision) and text reflow at 320. Two separate SVG renders inspected at 320 after leader adjustments. No clipping seen.
+- Stored highlights and ink may shift with changed text. Verify annotation migration, stylus, phone, tablet, Android, adjustable type, handwriting, Liquid Glass and both themes before release. No integration, device or deployment verification.
 
 ## Miscellaneous orthopaedics · chapter 51 · PDF 55 · first pass 7/18
 
@@ -1356,10 +1387,10 @@ The anchor links join to the permanent register below for reader position, group
 |---|---|---|
 |Authoritative main at branch creation|d02f6489b676979e8aa37f87a232336c9beba363|Historical base, identical Paper II files to the original pin ee22459f613809544fcd1c1b967fc8fe381895a0.|
 |dev/reader-login|32dd4d6c6257cf4df44334f56e418d089e596b1b|Reader, source discovery, validator, release manifest, tests and route inspection only.|
-|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through regional disorders plus orthomisc S1–S3B have 49 later replacements outside this pin.|
+|Surgery manifest pin|187d3205cef4f779085b98d2f5e4087fa099790d|Use its Paper I fixture. Bone tumours through miscellaneous orthopaedics have 60 later replacements outside this pin.|
 |dev/firebase-auth|b73e5d3be593abb945d00b5c95d2737ae91478a5|Project and development handovers, setup and gateway documentation. No other Paper II assignment found.|
 |audit/surgery-paper-ii-copyright|5a7e4723a8922b6a149eea32ab55a62ead2a2808|Read-only findings. No source text or rewritten answers imported.|
-|content/ent-theory|c84ada69e72b4f0a655bc579aae10b9a968ee763|Markup and tracking example only. Newer checkpoint reports 188 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
+|content/ent-theory|99d2935e27e0216b55bb0ba37a8c5e66c4efc5d7|Markup and tracking example only. Newer checkpoint reports 191 theory drafts. Historical 08ca93d371b6a9bcb94cbc801d4818cb1fcc323c is not the current model.|
 
 Earlier essay checkpoint used reader acfc9aac6aa0729df6611087bcb14d49ee776e22 and handover branch 5be28b5963f8ca2af0c706f0b933b5b030997e50. This checkpoint supersedes reader 0c48ed3ae8639bc37ead0b5b22241a3afa021fc9. Baseline uses manifest ENT 50892c08776aaa302b6020da09c58f35f3752609 and ophthalmology eb34b9e631011b628bc300e4b54c93f676b3f382. This inventory describes code and pinned files only. Live production was not verified. No application, release, schedule or hosting changes.
 
@@ -1469,7 +1500,7 @@ L/S/V counts are imported entries. Each has one parsed reference section. The ad
 |25|[metabolic.html](metabolic.html)|300–304|0/5/0|4|2|5|48 / 53|
 |26|[amputations.html](amputations.html)|305–312|0/8/0|8|2|8|49 / 53–54|
 |27|[regional.html](regional.html)|313–323|0/11/0|11|2|11|50 / 54|
-|28|[orthomisc.html](orthomisc.html)|324–341|0/18/0|18|3|7|51 / 55|
+|28|[orthomisc.html](orthomisc.html)|324–341|0/18/0|18|3|18|51 / 55–56|
 |29|[anaesthesia.html](anaesthesia.html)|342–348|0/7/0|7|1|0|52 / 56|
 |30|[oncology.html](oncology.html)|349–353|0/5/0|5|2|0|53 / 57|
 |31|[radiology.html](radiology.html)|354–359|0/6/0|6|2|0|54 / 57|
@@ -1957,17 +1988,17 @@ The source column holds the PDF page, sequence and original number when verified
 |328|5|5|S2D|p2-28-S2D|0301033bf88f2a8c|SAQ|7|55 / 5 / 2D|D|
 |329|6|6|S3A|p2-28-S3A|d002121e4e776a1d|SAQ|7|55 / 6 / 3A|D|
 |330|7|7|S3B|p2-28-S3B|1850434ff031699d|SAQ|7|55 / 7 / 3B|D|
-|331|8|8|S4|p2-28-S4|b2b90b2a5bcbea30|SAQ|6–7|—|P|
-|332|9|9|S5A|p2-28-S5A|767701656ec76fec|SAQ|6–7|—|P|
-|333|10|10|S5B|p2-28-S5B|4e0c6cb285fce9d4|SAQ|6–7|—|P|
-|334|11|11|S6|p2-28-S6|adc5881e841ddf23|SAQ|6–7|—|P|
-|335|12|12|S7|p2-28-S7|3d1a55f40e2b20fb|SAQ|6–7|—|P|
-|336|13|13|S8|p2-28-S8|3ba8125261d4488c|SAQ|6–7|—|P|
-|337|14|14|S9|p2-28-S9|ce715ffe9edeee0d|SAQ|6–7|—|P|
-|338|15|15|S10|p2-28-S10|32763452ed5be374|SAQ|6–7|—|P|
-|339|16|16|S11|p2-28-S11|d030030dbf1eef2e|SAQ|6–7|—|P|
-|340|17|17|S12|p2-28-S12|b43378f4de769eea|SAQ|6–7|—|P|
-|341|18|18|S13|p2-28-S13|268537fe11a10ba4|SAQ|6–7|—|P|
+|331|8|8|S4|p2-28-S4|b2b90b2a5bcbea30|SAQ|7|55 / 8 / 4|D|
+|332|9|9|S5A|p2-28-S5A|767701656ec76fec|SAQ|7|55 / 9 / 5A|D|
+|333|10|10|S5B|p2-28-S5B|4e0c6cb285fce9d4|SAQ|7|55 / 10 / 5B|D|
+|334|11|11|S6|p2-28-S6|adc5881e841ddf23|SAQ|7|55 / 11 / 6|D|
+|335|12|12|S7|p2-28-S7|3d1a55f40e2b20fb|SAQ|7|55 / 12 / 7|D|
+|336|13|13|S8|p2-28-S8|3ba8125261d4488c|SAQ|7|55 / 13 / 8|D|
+|337|14|14|S9|p2-28-S9|ce715ffe9edeee0d|SAQ|7|55 / 14 / 9|D|
+|338|15|15|S10|p2-28-S10|32763452ed5be374|SAQ|7|55 / 15 / 10|D|
+|339|16|16|S11|p2-28-S11|d030030dbf1eef2e|SAQ|7|55 / 16 / 11|D|
+|340|17|17|S12|p2-28-S12|b43378f4de769eea|SAQ|7|55 / 17 / 12|D|
+|341|18|18|S13|p2-28-S13|268537fe11a10ba4|SAQ|7|56 / 18 / 13|D|
 
 ### 29 · anaesthesia.html
 
