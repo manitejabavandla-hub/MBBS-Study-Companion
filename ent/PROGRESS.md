@@ -1,6 +1,13 @@
 # ENT theory • content/ent-theory
 
-41/60 draft chapters complete, 42 partial (5/12). 212/317 theory (11 L, 2 LS, 81 S, 115 V, 3 mixed LSV), 105 remaining. 8/9 facts, 220/326 covered, 14 SVG. Next 42 S4 parapharyngeal space and abscess PDF34.
+41/60 draft chapters complete, 42 partial (7/12). 213/317 theory (11 L, 2 LS, 82 S, 115 V, 3 mixed LSV), 104 remaining. 9/9 facts, 222/326 covered, 14 SVG. Next 42 V2 Quinsy PDF35 T1 separate 3 marks.
+
+## 2 Jan 2027 • 42 ent-head-neck-space-infections S4 and V1
+3b3972a672f15f68388d3c98b99b932dc35485c9 → 85b15672126c1faa7334226ab4a7f91f5b495851 HTML verified by exact readback. HAQ (3) PDF34, checklist only, papers pending.
+- ent-parapharyngeal-abscess S4 T3 July 2018 NTRUHS named once, +1 SAQ inferred 7. Printed/PDF Dhingra 7 ch52 lateral space and abscess 301–303/316–318, Logan Turner 11 ch31 spaces and management 279,286/300,307. [MSD June 2026](https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/parapharyngeal-abscess?media=print), [Deep Neck Infections 2024](https://www.ncbi.nlm.nih.gov/sites/books/NBK513262/).
+- V1 T3 +1 separate fact in chapter references, no theory ID. Same cluster as S1, KNRUHS Apr 2026 supplementary Part I MCQ10, named zero. Dhingra Ludwig anatomy 297/312, Logan Turner Ludwig and spaces 283–284/304–305. S1 source [StatPearls](https://www.ncbi.nlm.nih.gov/books/NBK482354/) online version unconfirmed. No new SVG.
+- Both self-checked for anatomy and scope then safety and wording. Python ten-word check S4 against sampled book extracts zero matches. Local antibiotic policy, faculty and rights reviews pending.
+- Reader 32dd4d6c6257cf4df44334f56e418d089e596b1b node check.cjs parsePage 08ca93d 15, 3a0c8d5 167, baseline 212 → 213, 255 unique IDs, internal links resolved, 42 reference groups. Existing parsed content deep equal excluding changed ch42 references and new S4. No annotation shift or importer change expected. node --test app/ent.test.cjs fixtures 4/4 twice. Chromium executable missing /usr/lib/chromium/chromium, narrow views and clipping untested. Root and ent AGENTS.md and HANDOVER.md HTTP 404. External links and release integration pending.
 
 ## 2 Jan 2027 • 42 ent-head-neck-space-infections S2–S3
 00d5d64d15d17cdabd2d50520a406769c1840d86 → 40b0edf565cfb0b690c5f01a5de4d9772201b779 HTML verified by exact readback. +2 SAQ inferred 7 each, +0 facts/SVG. HAQ (3) PDF34, years checklist only, original papers pending. VSAQs remain separate.
